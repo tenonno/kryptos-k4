@@ -1,0 +1,27 @@
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+.pytest_cache/
+target/
+*.tmp
+*.log
+.DS_Store
+Thumbs.db
+.impeccable/
+data/*.txt
+
+# Rust/MSVC build outputs compiled outside target/
+*.exe
+*.pdb
+
+# Regenerable caches and bulk intermediates
+experiments/running_key_followup/clue_blind/corpus_cache/
+experiments/myszkowski_autokey/hetero_primer/mysz_routes.bin
+
+# Browser automation output
+.playwright-mcp/
+
+# Godot local editor/shader cache
+.godot/

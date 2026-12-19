@@ -1,0 +1,42 @@
+MIT License
+
+Copyright (c) 2026 tenonno
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+-------------------------------------------------------------------------------
+Third-Party Rights & Non-Commercial Research Notice
+-------------------------------------------------------------------------------
+The MIT License above applies solely to the original source code, solvers,
+3D simulation scripts, and experimental analysis authored in this repository.
+
+1. Kryptos Sculpture & Ciphertext:
+   The Kryptos sculpture, its carved texts (K0-K4), and Vigenere tableau are
+   creative works of Jim Sanborn (and associated rights holders). Short quotes
+   of the public ciphertext and published cribs ("EASTNORTHEAST", "BERLINCLOCK")
+   are included strictly for non-commercial cryptanalytic research and academic
+   verification. This repository is unaffiliated with and not endorsed by the
+   creators or rights holders of Kryptos.
+
+2. External Corpora & Academic References:
+   External texts used for running-key or statistical baseline tests (such as
+   Project Gutenberg public-domain books, Howard Carter excavation transcripts,
+   or American Cryptogram Association cipher specifications) are NOT bundled in
+   this repository; where referenced, scripts fetch public sources on demand into
+   temporary local directories and verify them via SHA-256 digests.
