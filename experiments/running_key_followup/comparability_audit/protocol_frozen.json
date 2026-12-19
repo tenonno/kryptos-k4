@@ -1,0 +1,29 @@
+{
+  "frozen_at_jst": "2026-12-07T11:14:30.613299+09:00",
+  "spec_sha256": "eb4c72611910b5cb7fe3559f504c03389cc5970de1809343c9d62df04036ae5b",
+  "identical_crib_phrases": {
+    "ENE_21_33": "EASTNORTHEAST",
+    "BC_63_73": "BERLINCLOCK"
+  },
+  "identical_estimator_budget": {
+    "estimator": "Tempered-AIS",
+    "n_particles": 96,
+    "n_betas": 12,
+    "n_sweeps": 1,
+    "n_repeats": 2,
+    "applies_identically_to": [
+      "positives",
+      "k4_shuffles",
+      "periodic_controls",
+      "real_k4"
+    ]
+  },
+  "sample_sizes": {
+    "N_POS": 12,
+    "N_PER_HARD_MAP": 3,
+    "N_SHUF": 12,
+    "N_PERIODIC": 8
+  },
+  "real_k4_evaluated": true,
+  "real_k4_evaluated_at_jst": "2026-12-07T11:17:02.436083+09:00"
+}

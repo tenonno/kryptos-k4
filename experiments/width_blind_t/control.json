@@ -1,0 +1,154 @@
+{
+  "test_pt": {
+    "short": {
+      "positive": {
+        "n": 49152,
+        "hit": 6664,
+        "actual_T": 4472,
+        "guess_T": 20981,
+        "correct_T": 2898,
+        "same": 797,
+        "same_truth_T": 106,
+        "same_hit": 106
+      },
+      "negative": {
+        "n": 49152,
+        "hit": 5488,
+        "actual_T": 4472,
+        "guess_T": 18451,
+        "correct_T": 1686,
+        "same": 789,
+        "same_truth_T": 86,
+        "same_hit": 86
+      },
+      "paired": {
+        "unchanged_pattern": 5519,
+        "gain": 3081,
+        "loss": 1905
+      },
+      "all": {
+        "total": 20919599844,
+        "hits": 2832325122,
+        "accuracy": 0.13539097990023677,
+        "always_T": 0.0898970700216038,
+        "predict_T": 8958060894,
+        "correct_T": 1223284626,
+        "same_prediction": "T",
+        "same_weight_T": 0.11197257582025444
+      }
+    },
+    "long": {
+      "positive": {
+        "n": 49152,
+        "hit": 6683,
+        "actual_T": 4472,
+        "guess_T": 19117,
+        "correct_T": 2695,
+        "same": 17,
+        "same_truth_T": 2,
+        "same_hit": 2
+      },
+      "negative": {
+        "n": 49152,
+        "hit": 5464,
+        "actual_T": 4472,
+        "guess_T": 16350,
+        "correct_T": 1509,
+        "same": 6,
+        "same_truth_T": 0,
+        "same_hit": 0
+      },
+      "paired": {
+        "unchanged_pattern": 168,
+        "gain": 3493,
+        "loss": 2274
+      },
+      "all": {
+        "total": 20919599844,
+        "hits": 2841447782,
+        "accuracy": 0.13582706185534243,
+        "always_T": 0.0898970700216038,
+        "predict_T": 8163760477,
+        "correct_T": 1142246455,
+        "same_prediction": "T",
+        "same_weight_T": 0.10807021887869729
+      }
+    }
+  },
+  "test_key": {
+    "short": {
+      "positive": {
+        "n": 49152,
+        "hit": 6841,
+        "actual_T": 4511,
+        "guess_T": 18644,
+        "correct_T": 2742,
+        "same": 754,
+        "same_truth_T": 98,
+        "same_hit": 98
+      },
+      "negative": {
+        "n": 49152,
+        "hit": 5573,
+        "actual_T": 4511,
+        "guess_T": 16046,
+        "correct_T": 1475,
+        "same": 731,
+        "same_truth_T": 57,
+        "same_hit": 57
+      },
+      "paired": {
+        "unchanged_pattern": 5391,
+        "gain": 3148,
+        "loss": 1880
+      },
+      "all": {
+        "total": 18250066692,
+        "hits": 2552230651,
+        "accuracy": 0.13984774379585047,
+        "always_T": 0.09333219372544307,
+        "predict_T": 6889135269,
+        "correct_T": 1024151605,
+        "same_prediction": "T",
+        "same_weight_T": 0.1205627706577352
+      }
+    },
+    "long": {
+      "positive": {
+        "n": 49152,
+        "hit": 6890,
+        "actual_T": 4511,
+        "guess_T": 17603,
+        "correct_T": 2633,
+        "same": 12,
+        "same_truth_T": 1,
+        "same_hit": 1
+      },
+      "negative": {
+        "n": 49152,
+        "hit": 5521,
+        "actual_T": 4511,
+        "guess_T": 14765,
+        "correct_T": 1345,
+        "same": 12,
+        "same_truth_T": 2,
+        "same_hit": 2
+      },
+      "paired": {
+        "unchanged_pattern": 168,
+        "gain": 3595,
+        "loss": 2226
+      },
+      "all": {
+        "total": 18250066692,
+        "hits": 2554781634,
+        "accuracy": 0.13998752317545776,
+        "always_T": 0.09333219372544307,
+        "predict_T": 6506647615,
+        "correct_T": 979549630,
+        "same_prediction": "T",
+        "same_weight_T": 0.11480025500115272
+      }
+    }
+  }
+}

@@ -1,0 +1,142 @@
+{
+  "experiment": "dynamic_channel_switch",
+  "elapsed_sec": 3.54,
+  "positive_controls": {
+    "passed": 12,
+    "total": 12,
+    "cases": [
+      {
+        "part": "A",
+        "trig": "KRYPTOS_7",
+        "drive": "ct_prev",
+        "cmode": "global",
+        "param": 6,
+        "recovered": true
+      },
+      {
+        "part": "A",
+        "trig": "VOWELS_5",
+        "drive": "ct_curr",
+        "cmode": "local",
+        "param": 5,
+        "recovered": true
+      },
+      {
+        "part": "A",
+        "trig": "FIRST_HALF_AM",
+        "drive": "pt_prev",
+        "cmode": "global",
+        "param": 7,
+        "recovered": true
+      },
+      {
+        "part": "A",
+        "trig": "KRY_ODD",
+        "drive": "ct_prev",
+        "cmode": "local",
+        "param": 8,
+        "recovered": true
+      },
+      {
+        "part": "B",
+        "trig": "KRYPTOS_7",
+        "drive": "ct_prev",
+        "cmode": "global",
+        "param": 6,
+        "recovered": true
+      },
+      {
+        "part": "B",
+        "trig": "STD_ODD",
+        "drive": "ct_curr",
+        "cmode": "local",
+        "param": 5,
+        "recovered": true
+      },
+      {
+        "part": "B",
+        "trig": "VOWELS_5",
+        "drive": "pt_prev",
+        "cmode": "global",
+        "param": 7,
+        "recovered": true
+      },
+      {
+        "part": "B",
+        "trig": "YARLW_5",
+        "drive": "ct_prev",
+        "cmode": "global",
+        "param": 8,
+        "recovered": true
+      },
+      {
+        "part": "C",
+        "trig": "KRYPTOS_7",
+        "drive": "ct_prev",
+        "cmode": "global",
+        "param": [
+          3,
+          4
+        ],
+        "recovered": true
+      },
+      {
+        "part": "C",
+        "trig": "VOWELS_5",
+        "drive": "ct_curr",
+        "cmode": "local",
+        "param": [
+          4,
+          3
+        ],
+        "recovered": true
+      },
+      {
+        "part": "C",
+        "trig": "FIRST_HALF_AM",
+        "drive": "pt_prev",
+        "cmode": "global",
+        "param": [
+          3,
+          3
+        ],
+        "recovered": true
+      },
+      {
+        "part": "C",
+        "trig": "STD_ODD",
+        "drive": "ct_prev",
+        "cmode": "local",
+        "param": [
+          2,
+          4
+        ],
+        "recovered": true
+      }
+    ]
+  },
+  "k4": {
+    "tested": {
+      "A": 2160,
+      "B": 4320,
+      "C": 6480
+    },
+    "hits_a_count": 0,
+    "hits_b_count": 0,
+    "hits_c_count": 0,
+    "hits_a": [],
+    "hits_b": [],
+    "hits_c": [],
+    "holdout": {
+      "best_bc": 9,
+      "best_ene": 1
+    }
+  },
+  "shuffles_100": {
+    "with_hits_a": 0,
+    "with_hits_b": 0,
+    "with_hits_c": 0,
+    "holdout_ge_k4_ene": 76,
+    "holdout_max_ene": 4
+  }
+}

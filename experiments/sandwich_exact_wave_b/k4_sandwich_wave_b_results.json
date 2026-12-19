@@ -1,0 +1,55 @@
+{
+  "ctrl_b1": {
+    "b1_checks": 4505760,
+    "b1_sat": 1,
+    "b1_elapsed_s": 0.04,
+    "b2_checks": 0,
+    "b2_sat": 0,
+    "b2_elapsed_s": 0.0,
+    "top_hits": [
+      {
+        "part": "B1_bipartite",
+        "trans": "col_w7_3051624",
+        "alpha_pair": "KRY->KRY",
+        "mode_pair": "opp_sign",
+        "p1": 7,
+        "p2": 6,
+        "outer_key": "exact_all",
+        "score": -1.8166,
+        "ioc": 0.0704,
+        "pt": "BETWEENSHADINGANDTHEAEASTNORTHEASTOFTHESECRETUNDERGROUNDPASSAGEBERLINCLOCKCKINTHECENTEROFTHESQUAR"
+      }
+    ]
+  },
+  "ctrl_b2": {
+    "b1_checks": 0,
+    "b1_sat": 0,
+    "b1_elapsed_s": 0.0,
+    "b2_checks": 3281417568,
+    "b2_sat": 1,
+    "b2_elapsed_s": 5.717,
+    "top_hits": [
+      {
+        "part": "B2_noncommuting",
+        "trans": "dbl_rotCW10_rotCCW11",
+        "alpha_pair": "KRY->STD",
+        "mode_pair": "Beau->Vig",
+        "p1": 8,
+        "p2": 3,
+        "outer_key": "YAR",
+        "score": -1.8166,
+        "ioc": 0.0704,
+        "pt": "BETWEENSHADINGANDTHEAEASTNORTHEASTOFTHESECRETUNDERGROUNDPASSAGEBERLINCLOCKCKINTHECENTEROFTHESQUAR"
+      }
+    ]
+  },
+  "real_k4": {
+    "b1_checks": 4505760,
+    "b1_sat": 0,
+    "b1_elapsed_s": 0.04,
+    "b2_checks": 3281417568,
+    "b2_sat": 0,
+    "b2_elapsed_s": 5.713,
+    "top_hits": []
+  }
+}

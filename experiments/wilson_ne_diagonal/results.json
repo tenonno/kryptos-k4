@@ -1,0 +1,121 @@
+{
+  "captures": [
+    "20040813122728",
+    "20050204142453"
+  ],
+  "target": "NORTHEAST",
+  "boards": {
+    "compass": {
+      "row_lengths": [
+        32,
+        30,
+        31,
+        30,
+        32,
+        30,
+        32,
+        31,
+        33,
+        29,
+        31,
+        31,
+        31,
+        31
+      ],
+      "straight": {
+        "candidates": 135,
+        "hits": 0,
+        "planted_hits": 1,
+        "shuffled_hits": 0
+      },
+      "anchored": {
+        "k4_26": {
+          "start_row_col": [
+            12,
+            22
+          ],
+          "read": "QDMDIRRAE"
+        },
+        "lower_v": {
+          "start_row_col": [
+            12,
+            21
+          ],
+          "read": "VVFDREETO"
+        },
+        "beyond_vv": {
+          "start_row_col": [
+            10,
+            23
+          ],
+          "read": "FDREETOA"
+        }
+      },
+      "transcription": {
+        "from_top_left": {
+          "read": "SSWEOGKLD",
+          "candidates": 1,
+          "hits": 0,
+          "planted_hits": 1,
+          "shuffled_hits": 0
+        },
+        "from_bottom_right": {
+          "read": "HWRUAPKIQ",
+          "candidates": 1,
+          "hits": 0,
+          "planted_hits": 1,
+          "shuffled_hits": 0
+        }
+      }
+    },
+    "wrapped": {
+      "row_lengths": [
+        32,
+        30,
+        31,
+        30,
+        32,
+        30,
+        32,
+        31,
+        33,
+        29,
+        31,
+        31,
+        31,
+        31
+      ],
+      "straight": {
+        "candidates": 135,
+        "hits": 0,
+        "planted_hits": 1,
+        "shuffled_hits": 0
+      },
+      "anchored": {
+        "k4_26": {
+          "start_row_col": [
+            12,
+            13
+          ],
+          "read": "QNDTWOAED"
+        }
+      },
+      "transcription": {
+        "from_top_left": {
+          "read": "ZLHWRUAVA",
+          "candidates": 1,
+          "hits": 0,
+          "planted_hits": 1,
+          "shuffled_hits": 0
+        },
+        "from_bottom_right": {
+          "read": "FBXZFOMNU",
+          "candidates": 1,
+          "hits": 0,
+          "planted_hits": 1,
+          "shuffled_hits": 0
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "experiment": "hill3_all_dictionary_pairs",
+  "catalog_source": "Identical 132,989 deduped ENABLE1 + documented sculpture keyword-mixed catalog",
+  "catalog_alphabets_sha256": "26e9577c5ebbe23f",
+  "threads_limit": 4,
+  "counts_accounting": {
+    "full_cartesian_product_x3_aligns": 53058222363,
+    "bucket_0_diagonal_shared_prior": 398967,
+    "bucket_1_kryptos_one_side_prior": 797928,
+    "bucket_2_sculpture78_x_dict_prior": 62219898,
+    "bucket_3_new_non_sculpture_dict_x_dict": 52994805570,
+    "sum_check_matches_full_cartesian": true
+  }
+}

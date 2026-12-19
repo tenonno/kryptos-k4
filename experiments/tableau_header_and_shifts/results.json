@@ -1,0 +1,837 @@
+{
+  "seed": 2026120851,
+  "threads": 4,
+  "total_wall_sec": 666.714,
+  "corpora_summary": [
+    {
+      "idx": 0,
+      "name": "sculpture/left_rows",
+      "stride": 1,
+      "chars": 865,
+      "windows": 769
+    },
+    {
+      "idx": 1,
+      "name": "sculpture/left_cols",
+      "stride": 1,
+      "chars": 865,
+      "windows": 769
+    },
+    {
+      "idx": 2,
+      "name": "sculpture/right_rows",
+      "stride": 1,
+      "chars": 867,
+      "windows": 771
+    },
+    {
+      "idx": 3,
+      "name": "sculpture/right_cols",
+      "stride": 1,
+      "chars": 867,
+      "windows": 771
+    },
+    {
+      "idx": 4,
+      "name": "sculpture/screen_rows",
+      "stride": 1,
+      "chars": 1732,
+      "windows": 1636
+    },
+    {
+      "idx": 5,
+      "name": "sculpture/k123_pt_carved",
+      "stride": 1,
+      "chars": 768,
+      "windows": 672
+    },
+    {
+      "idx": 6,
+      "name": "sculpture/k123_pt_intended",
+      "stride": 1,
+      "chars": 769,
+      "windows": 673
+    },
+    {
+      "idx": 7,
+      "name": "carter_v1/carter_vol1_clean",
+      "stride": 1,
+      "chars": 261680,
+      "windows": 261584
+    },
+    {
+      "idx": 8,
+      "name": "carter_v1/carter_vol1_raw_djvu",
+      "stride": 1,
+      "chars": 284914,
+      "windows": 284818
+    },
+    {
+      "idx": 9,
+      "name": "carter_v23/vol2_doran_1927",
+      "stride": 1,
+      "chars": 341030,
+      "windows": 340934
+    },
+    {
+      "idx": 10,
+      "name": "carter_v23/vol2_cassell_1927",
+      "stride": 1,
+      "chars": 347651,
+      "windows": 347555
+    },
+    {
+      "idx": 11,
+      "name": "carter_v23/vol3_cassell_1933_ignca",
+      "stride": 1,
+      "chars": 260421,
+      "windows": 260325
+    },
+    {
+      "idx": 12,
+      "name": "carter_v23/vol3_cassell_1933_dli106169",
+      "stride": 1,
+      "chars": 259190,
+      "windows": 259094
+    },
+    {
+      "idx": 13,
+      "name": "carter_v23/vol3_cassell_1933_dli77360",
+      "stride": 1,
+      "chars": 258824,
+      "windows": 258728
+    },
+    {
+      "idx": 14,
+      "name": "carter_journals/season-1_journal",
+      "stride": 1,
+      "chars": 19957,
+      "windows": 19861
+    },
+    {
+      "idx": 15,
+      "name": "carter_journals/season-1_diary",
+      "stride": 1,
+      "chars": 8301,
+      "windows": 8205
+    },
+    {
+      "idx": 16,
+      "name": "carter_journals/season-1_mace",
+      "stride": 1,
+      "chars": 2742,
+      "windows": 2646
+    },
+    {
+      "idx": 17,
+      "name": "carter_journals/season-2_journal",
+      "stride": 1,
+      "chars": 36779,
+      "windows": 36683
+    },
+    {
+      "idx": 18,
+      "name": "carter_journals/season-2_diary",
+      "stride": 1,
+      "chars": 5330,
+      "windows": 5234
+    },
+    {
+      "idx": 19,
+      "name": "carter_journals/season-2_mace",
+      "stride": 1,
+      "chars": 9216,
+      "windows": 9120
+    },
+    {
+      "idx": 20,
+      "name": "carter_journals/season-3_journal",
+      "stride": 1,
+      "chars": 10915,
+      "windows": 10819
+    },
+    {
+      "idx": 21,
+      "name": "carter_journals/season-3_diary",
+      "stride": 1,
+      "chars": 2278,
+      "windows": 2182
+    },
+    {
+      "idx": 22,
+      "name": "carter_journals/season-4_journal",
+      "stride": 1,
+      "chars": 71023,
+      "windows": 70927
+    },
+    {
+      "idx": 23,
+      "name": "carter_journals/season-5_journal",
+      "stride": 1,
+      "chars": 18063,
+      "windows": 17967
+    },
+    {
+      "idx": 24,
+      "name": "carter_journals/season-6_journal",
+      "stride": 1,
+      "chars": 2791,
+      "windows": 2695
+    },
+    {
+      "idx": 25,
+      "name": "carter_journals/season-7_journal",
+      "stride": 1,
+      "chars": 2549,
+      "windows": 2453
+    },
+    {
+      "idx": 26,
+      "name": "carter_journals/season-8_journal",
+      "stride": 1,
+      "chars": 686,
+      "windows": 590
+    },
+    {
+      "idx": 27,
+      "name": "carter_journals/season-9_journal",
+      "stride": 1,
+      "chars": 4748,
+      "windows": 4652
+    },
+    {
+      "idx": 28,
+      "name": "carter_journals/all_pages",
+      "stride": 1,
+      "chars": 195378,
+      "windows": 195282
+    },
+    {
+      "idx": 29,
+      "name": "berlin_docs/reagan_1987",
+      "stride": 1,
+      "chars": 12595,
+      "windows": 12499
+    },
+    {
+      "idx": 30,
+      "name": "berlin_docs/schabowski_de_1989",
+      "stride": 1,
+      "chars": 2784,
+      "windows": 2688
+    },
+    {
+      "idx": 31,
+      "name": "berlin_docs/schabowski_de_1989_umlaut_digraph",
+      "stride": 1,
+      "chars": 2843,
+      "windows": 2747
+    },
+    {
+      "idx": 32,
+      "name": "berlin_docs/schabowski_en_excerpt",
+      "stride": 1,
+      "chars": 1945,
+      "windows": 1849
+    },
+    {
+      "idx": 33,
+      "name": "berlin_docs/kennedy_1963",
+      "stride": 1,
+      "chars": 2825,
+      "windows": 2729
+    },
+    {
+      "idx": 34,
+      "name": "berlin_docs/schabowski_note_de_1989",
+      "stride": 1,
+      "chars": 819,
+      "windows": 723
+    },
+    {
+      "idx": 35,
+      "name": "berlin_docs/schabowski_note_de_1989_umlaut_digraph",
+      "stride": 1,
+      "chars": 840,
+      "windows": 744
+    },
+    {
+      "idx": 36,
+      "name": "tableau_2d_shifts/all_expanded",
+      "stride": 97,
+      "chars": 18622448,
+      "windows": 191984
+    }
+  ],
+  "part_a_mixed_header_body": {
+    "num_models": 24,
+    "models": [
+      "C:KRY_P:+STD_K:+STD",
+      "C:KRY_P:-STD_K:+STD",
+      "C:KRY_P:+STD_K:-STD",
+      "C:KRY_P:-STD_K:-STD",
+      "C:STD_P:+KRY_K:+STD",
+      "C:STD_P:-KRY_K:+STD",
+      "C:STD_P:+KRY_K:-STD",
+      "C:STD_P:-KRY_K:-STD",
+      "C:STD_P:+STD_K:+KRY",
+      "C:STD_P:-STD_K:+KRY",
+      "C:STD_P:+STD_K:-KRY",
+      "C:STD_P:-STD_K:-KRY",
+      "C:STD_P:+KRY_K:+KRY",
+      "C:STD_P:-KRY_K:+KRY",
+      "C:STD_P:+KRY_K:-KRY",
+      "C:STD_P:-KRY_K:-KRY",
+      "C:KRY_P:+STD_K:+KRY",
+      "C:KRY_P:-STD_K:+KRY",
+      "C:KRY_P:+STD_K:-KRY",
+      "C:KRY_P:-STD_K:-KRY",
+      "C:KRY_P:+KRY_K:+STD",
+      "C:KRY_P:-KRY_K:+STD",
+      "C:KRY_P:+KRY_K:-STD",
+      "C:KRY_P:-KRY_K:-STD"
+    ],
+    "num_maps": 92,
+    "positive_controls_recovered": "9/12",
+    "positive_controls": [
+      {
+        "case": 0,
+        "planted_stream": "sculpture/left_rows",
+        "planted_offset": 357,
+        "planted_map_id": 23,
+        "planted_model": "C:KRY_P:-STD_K:-STD",
+        "planted_d": 16,
+        "bc11_candidates": 2,
+        "full24_candidates": 1,
+        "holdout_ene_13": 13,
+        "unknown_73_recovered": 73,
+        "exact_97_recovered": true
+      },
+      {
+        "case": 1,
+        "planted_stream": "sculpture/right_cols",
+        "planted_offset": 523,
+        "planted_map_id": 18,
+        "planted_model": "C:STD_P:-KRY_K:+STD",
+        "planted_d": 17,
+        "bc11_candidates": 5,
+        "full24_candidates": 1,
+        "holdout_ene_13": 0,
+        "unknown_73_recovered": 16,
+        "exact_97_recovered": false
+      },
+      {
+        "case": 2,
+        "planted_stream": "sculpture/k123_pt_intended",
+        "planted_offset": 318,
+        "planted_map_id": 46,
+        "planted_model": "C:STD_P:-STD_K:-KRY",
+        "planted_d": 3,
+        "bc11_candidates": 2,
+        "full24_candidates": 2,
+        "holdout_ene_13": 13,
+        "unknown_73_recovered": 73,
+        "exact_97_recovered": true
+      },
+      {
+        "case": 3,
+        "planted_stream": "carter_v23/vol2_doran_1927",
+        "planted_offset": 97508,
+        "planted_map_id": 62,
+        "planted_model": "C:STD_P:+KRY_K:+KRY",
+        "planted_d": 7,
+        "bc11_candidates": 2,
+        "full24_candidates": 2,
+        "holdout_ene_13": 13,
+        "unknown_73_recovered": 73,
+        "exact_97_recovered": true
+      },
+      {
+        "case": 4,
+        "planted_stream": "carter_v23/vol3_cassell_1933_dli106169",
+        "planted_offset": 138271,
+        "planted_map_id": 16,
+        "planted_model": "C:KRY_P:-STD_K:+KRY",
+        "planted_d": 3,
+        "bc11_candidates": 3,
+        "full24_candidates": 2,
+        "holdout_ene_13": 12,
+        "unknown_73_recovered": 70,
+        "exact_97_recovered": false
+      },
+      {
+        "case": 5,
+        "planted_stream": "carter_journals/season-1_diary",
+        "planted_offset": 12,
+        "planted_map_id": 7,
+        "planted_model": "C:KRY_P:-KRY_K:-STD",
+        "planted_d": 13,
+        "bc11_candidates": 2,
+        "full24_candidates": 2,
+        "holdout_ene_13": 13,
+        "unknown_73_recovered": 73,
+        "exact_97_recovered": true
+      },
+      {
+        "case": 6,
+        "planted_stream": "carter_journals/season-2_diary",
+        "planted_offset": 1916,
+        "planted_map_id": 26,
+        "planted_model": "C:KRY_P:-STD_K:+STD",
+        "planted_d": 8,
+        "bc11_candidates": 2,
+        "full24_candidates": 2,
+        "holdout_ene_13": 13,
+        "unknown_73_recovered": 73,
+        "exact_97_recovered": true
+      },
+      {
+        "case": 7,
+        "planted_stream": "carter_journals/season-3_diary",
+        "planted_offset": 1948,
+        "planted_map_id": 11,
+        "planted_model": "C:STD_P:+KRY_K:+STD",
+        "planted_d": 19,
+        "bc11_candidates": 2,
+        "full24_candidates": 2,
+        "holdout_ene_13": 13,
+        "unknown_73_recovered": 73,
+        "exact_97_recovered": true
+      },
+      {
+        "case": 8,
+        "planted_stream": "carter_journals/season-6_journal",
+        "planted_offset": 2340,
+        "planted_map_id": 39,
+        "planted_model": "C:STD_P:-STD_K:-KRY",
+        "planted_d": 6,
+        "bc11_candidates": 2,
+        "full24_candidates": 2,
+        "holdout_ene_13": 13,
+        "unknown_73_recovered": 73,
+        "exact_97_recovered": true
+      },
+      {
+        "case": 9,
+        "planted_stream": "carter_journals/season-9_journal",
+        "planted_offset": 1439,
+        "planted_map_id": 52,
+        "planted_model": "C:STD_P:-KRY_K:-KRY",
+        "planted_d": 12,
+        "bc11_candidates": 4,
+        "full24_candidates": 2,
+        "holdout_ene_13": 0,
+        "unknown_73_recovered": 9,
+        "exact_97_recovered": false
+      },
+      {
+        "case": 10,
+        "planted_stream": "berlin_docs/schabowski_de_1989",
+        "planted_offset": 1734,
+        "planted_map_id": 6,
+        "planted_model": "C:KRY_P:-STD_K:-KRY",
+        "planted_d": 1,
+        "bc11_candidates": 2,
+        "full24_candidates": 2,
+        "holdout_ene_13": 13,
+        "unknown_73_recovered": 73,
+        "exact_97_recovered": true
+      },
+      {
+        "case": 11,
+        "planted_stream": "berlin_docs/kennedy_1963",
+        "planted_offset": 1311,
+        "planted_map_id": 78,
+        "planted_model": "C:KRY_P:+KRY_K:-STD",
+        "planted_d": 4,
+        "bc11_candidates": 1,
+        "full24_candidates": 1,
+        "holdout_ene_13": 13,
+        "unknown_73_recovered": 73,
+        "exact_97_recovered": true
+      }
+    ],
+    "k4": {
+      "tag": "k4",
+      "full24_count": 0,
+      "bc11_count": 0,
+      "max_bc_ge9": 0,
+      "full24_hits": [],
+      "bc11_hits": [],
+      "top_ge9_hits": [],
+      "windows_per_job": 2624378,
+      "num_jobs": 2208,
+      "evaluations_per_ct": 5794626624,
+      "batch_elapsed_sec": 310.9426
+    },
+    "shuffle_controls": {
+      "n": 20,
+      "shuffles_with_full24": 0,
+      "total_full24": 0,
+      "shuffles_with_bc11": 0,
+      "total_bc11": 0,
+      "runs": [
+        {
+          "shuffle_idx": 0,
+          "full24_count": 0,
+          "bc11_count": 0,
+          "max_bc_ge9": 9,
+          "holdout_top1_ene": 0
+        },
+        {
+          "shuffle_idx": 1,
+          "full24_count": 0,
+          "bc11_count": 0,
+          "max_bc_ge9": 0,
+          "holdout_top1_ene": null
+        },
+        {
+          "shuffle_idx": 2,
+          "full24_count": 0,
+          "bc11_count": 0,
+          "max_bc_ge9": 0,
+          "holdout_top1_ene": null
+        },
+        {
+          "shuffle_idx": 3,
+          "full24_count": 0,
+          "bc11_count": 0,
+          "max_bc_ge9": 0,
+          "holdout_top1_ene": null
+        },
+        {
+          "shuffle_idx": 4,
+          "full24_count": 0,
+          "bc11_count": 0,
+          "max_bc_ge9": 9,
+          "holdout_top1_ene": 2
+        },
+        {
+          "shuffle_idx": 5,
+          "full24_count": 0,
+          "bc11_count": 0,
+          "max_bc_ge9": 9,
+          "holdout_top1_ene": 1
+        },
+        {
+          "shuffle_idx": 6,
+          "full24_count": 0,
+          "bc11_count": 0,
+          "max_bc_ge9": 0,
+          "holdout_top1_ene": null
+        },
+        {
+          "shuffle_idx": 7,
+          "full24_count": 0,
+          "bc11_count": 0,
+          "max_bc_ge9": 0,
+          "holdout_top1_ene": null
+        },
+        {
+          "shuffle_idx": 8,
+          "full24_count": 0,
+          "bc11_count": 0,
+          "max_bc_ge9": 0,
+          "holdout_top1_ene": null
+        },
+        {
+          "shuffle_idx": 9,
+          "full24_count": 0,
+          "bc11_count": 0,
+          "max_bc_ge9": 0,
+          "holdout_top1_ene": null
+        },
+        {
+          "shuffle_idx": 10,
+          "full24_count": 0,
+          "bc11_count": 0,
+          "max_bc_ge9": 9,
+          "holdout_top1_ene": 0
+        },
+        {
+          "shuffle_idx": 11,
+          "full24_count": 0,
+          "bc11_count": 0,
+          "max_bc_ge9": 9,
+          "holdout_top1_ene": 0
+        },
+        {
+          "shuffle_idx": 12,
+          "full24_count": 0,
+          "bc11_count": 0,
+          "max_bc_ge9": 9,
+          "holdout_top1_ene": 0
+        },
+        {
+          "shuffle_idx": 13,
+          "full24_count": 0,
+          "bc11_count": 0,
+          "max_bc_ge9": 0,
+          "holdout_top1_ene": null
+        },
+        {
+          "shuffle_idx": 14,
+          "full24_count": 0,
+          "bc11_count": 0,
+          "max_bc_ge9": 9,
+          "holdout_top1_ene": 1
+        },
+        {
+          "shuffle_idx": 15,
+          "full24_count": 0,
+          "bc11_count": 0,
+          "max_bc_ge9": 9,
+          "holdout_top1_ene": 0
+        },
+        {
+          "shuffle_idx": 16,
+          "full24_count": 0,
+          "bc11_count": 0,
+          "max_bc_ge9": 9,
+          "holdout_top1_ene": 0
+        },
+        {
+          "shuffle_idx": 17,
+          "full24_count": 0,
+          "bc11_count": 0,
+          "max_bc_ge9": 0,
+          "holdout_top1_ene": null
+        },
+        {
+          "shuffle_idx": 18,
+          "full24_count": 0,
+          "bc11_count": 0,
+          "max_bc_ge9": 9,
+          "holdout_top1_ene": 0
+        },
+        {
+          "shuffle_idx": 19,
+          "full24_count": 0,
+          "bc11_count": 0,
+          "max_bc_ge9": 0,
+          "holdout_top1_ene": null
+        }
+      ]
+    }
+  },
+  "part_b_tableau_all_2d_shifts_any_alphabet": {
+    "tableau_shifts_meta": {
+      "raw_configs": 13400,
+      "per_grid_unique_templates": {
+        "28x31_trunc": 3472,
+        "28_ragged_extraL": 3488,
+        "26x30_inner": 3120,
+        "26_ragged_inner_extraL": 3136
+      },
+      "unique_templates_total": 7584,
+      "templates_by_blank_count": {
+        "2": 264,
+        "1": 248,
+        "0": 7072
+      },
+      "expanded_unique_97char_keys": 191984,
+      "concat_sha256": "a8d6a65799b945cc028feb272c3e89a3fefb79e000797ad52a500dd63efd2536"
+    },
+    "positive_controls_recovered": "8/8",
+    "positive_controls": [
+      {
+        "case": 0,
+        "key_idx": 689,
+        "expected_offset": 66833,
+        "map_id": 46,
+        "mode": "var",
+        "recovered": true,
+        "total_sat": 676,
+        "total_unknown": 0
+      },
+      {
+        "case": 1,
+        "key_idx": 139478,
+        "expected_offset": 13529366,
+        "map_id": 44,
+        "mode": "var",
+        "recovered": true,
+        "total_sat": 1352,
+        "total_unknown": 0
+      },
+      {
+        "case": 2,
+        "key_idx": 95720,
+        "expected_offset": 9284840,
+        "map_id": 37,
+        "mode": "vig",
+        "recovered": true,
+        "total_sat": 4,
+        "total_unknown": 0
+      },
+      {
+        "case": 3,
+        "key_idx": 153959,
+        "expected_offset": 14934023,
+        "map_id": 64,
+        "mode": "var",
+        "recovered": true,
+        "total_sat": 1,
+        "total_unknown": 0
+      },
+      {
+        "case": 4,
+        "key_idx": 72073,
+        "expected_offset": 6991081,
+        "map_id": 78,
+        "mode": "var",
+        "recovered": true,
+        "total_sat": 104,
+        "total_unknown": 0
+      },
+      {
+        "case": 5,
+        "key_idx": 28118,
+        "expected_offset": 2727446,
+        "map_id": 1,
+        "mode": "beau",
+        "recovered": true,
+        "total_sat": 26,
+        "total_unknown": 0
+      },
+      {
+        "case": 6,
+        "key_idx": 69177,
+        "expected_offset": 6710169,
+        "map_id": 17,
+        "mode": "var",
+        "recovered": true,
+        "total_sat": 1,
+        "total_unknown": 0
+      },
+      {
+        "case": 7,
+        "key_idx": 130841,
+        "expected_offset": 12691577,
+        "map_id": 39,
+        "mode": "vig",
+        "recovered": true,
+        "total_sat": 26,
+        "total_unknown": 0
+      }
+    ],
+    "k4": {
+      "windows_per_map": 191984,
+      "num_jobs": 276,
+      "total_elapsed_sec": 10.3464,
+      "total_sat": 0,
+      "total_unsat": 52987584,
+      "total_unknown": 0,
+      "total_nodes": 328640,
+      "sat_jobs": []
+    },
+    "shuffle_controls": {
+      "n": 20,
+      "shuffles_with_sat": 0,
+      "total_sat": 0,
+      "total_unknown": 0,
+      "runs": [
+        {
+          "shuffle_idx": 0,
+          "total_sat": 0,
+          "total_unknown": 0
+        },
+        {
+          "shuffle_idx": 1,
+          "total_sat": 0,
+          "total_unknown": 0
+        },
+        {
+          "shuffle_idx": 2,
+          "total_sat": 0,
+          "total_unknown": 0
+        },
+        {
+          "shuffle_idx": 3,
+          "total_sat": 0,
+          "total_unknown": 0
+        },
+        {
+          "shuffle_idx": 4,
+          "total_sat": 0,
+          "total_unknown": 0
+        },
+        {
+          "shuffle_idx": 5,
+          "total_sat": 0,
+          "total_unknown": 0
+        },
+        {
+          "shuffle_idx": 6,
+          "total_sat": 0,
+          "total_unknown": 0
+        },
+        {
+          "shuffle_idx": 7,
+          "total_sat": 0,
+          "total_unknown": 0
+        },
+        {
+          "shuffle_idx": 8,
+          "total_sat": 0,
+          "total_unknown": 0
+        },
+        {
+          "shuffle_idx": 9,
+          "total_sat": 0,
+          "total_unknown": 0
+        },
+        {
+          "shuffle_idx": 10,
+          "total_sat": 0,
+          "total_unknown": 0
+        },
+        {
+          "shuffle_idx": 11,
+          "total_sat": 0,
+          "total_unknown": 0
+        },
+        {
+          "shuffle_idx": 12,
+          "total_sat": 0,
+          "total_unknown": 0
+        },
+        {
+          "shuffle_idx": 13,
+          "total_sat": 0,
+          "total_unknown": 0
+        },
+        {
+          "shuffle_idx": 14,
+          "total_sat": 0,
+          "total_unknown": 0
+        },
+        {
+          "shuffle_idx": 15,
+          "total_sat": 0,
+          "total_unknown": 0
+        },
+        {
+          "shuffle_idx": 16,
+          "total_sat": 0,
+          "total_unknown": 0
+        },
+        {
+          "shuffle_idx": 17,
+          "total_sat": 0,
+          "total_unknown": 0
+        },
+        {
+          "shuffle_idx": 18,
+          "total_sat": 0,
+          "total_unknown": 0
+        },
+        {
+          "shuffle_idx": 19,
+          "total_sat": 0,
+          "total_unknown": 0
+        }
+      ]
+    }
+  }
+}

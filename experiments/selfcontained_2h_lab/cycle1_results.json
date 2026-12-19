@@ -1,0 +1,35 @@
+[
+  {
+    "name": "1A: OBKR / KCAR / Row-Start Indicator Models",
+    "elapsed_sec": 0.02,
+    "total_evals": 79209,
+    "best": {
+      "matches": 7,
+      "ioc": 0.0451,
+      "meta": "ind=OBKRKCAR/col_ind/vbeau/step=12/sh=23",
+      "sample": "UYJGPOWBFGLPJXWRLLKRLBJSEOQZKLZSEWCYXQZLAYOCKAMLITNXNKYGWHPLAPTBEKLRNGLKCAPATYYPYEYWGQATBSOFPIBWP"
+    }
+  },
+  {
+    "name": "1B: Translucent Copper Overlay (Left 28x31 x Right Tableau 4 Orientations x 868 Shifts)",
+    "elapsed_sec": 0.09,
+    "total_evals": 541632,
+    "best": {
+      "matches": 7,
+      "ioc": 0.03651,
+      "meta": "overlay_direct/STD/beau/dr=2,dc=19/sh=20",
+      "sample": "MASMTASCLLZJUEJNMQVWCUPKHNOQPUCZSTYUSWAZJDCDSNZVZWEPPPHZVEJYUDIXNXLORCQLCJIFPZVHSJHKAGKBPDYFWRADO"
+    }
+  },
+  {
+    "name": "1C: 31x3 Vertical 3-Char Column Block Transformations (Rows 26-28)",
+    "elapsed_sec": 0.02,
+    "total_evals": 936,
+    "best": {
+      "matches": 15,
+      "ioc": 0.0378,
+      "meta": "vsum_fwd/STD/beau/p=12",
+      "sample": "NCUPQGNWECOYALQVCPJJOEXSGNORTHEASRUWRNAIUKHROLYCACKBVYZMMTXKBSTBURCHBTLOCQPEJAEMQGBRXMWONPLQVOBTH"
+    }
+  }
+]

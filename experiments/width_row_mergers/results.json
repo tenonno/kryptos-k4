@@ -1,0 +1,6215 @@
+{
+  "seed": 25743,
+  "queries": [
+    "base",
+    "41A",
+    "42N",
+    "43S",
+    "44T",
+    "45I",
+    "46N",
+    "45H",
+    "46A",
+    "IN",
+    "HA",
+    "ANSTIN",
+    "ANSTHA"
+  ],
+  "limit": 200000,
+  "first16": {
+    "graph": {
+      "groups": [
+        [
+          1,
+          3,
+          11
+        ],
+        [
+          2,
+          4,
+          12
+        ],
+        [
+          5
+        ],
+        [
+          6
+        ],
+        [
+          7
+        ],
+        [
+          8
+        ],
+        [
+          9
+        ],
+        [
+          10
+        ],
+        [
+          13
+        ],
+        [
+          14
+        ],
+        [
+          15
+        ],
+        [
+          16
+        ]
+      ],
+      "edges": [
+        [
+          1,
+          2,
+          2,
+          19,
+          "parity"
+        ],
+        [
+          1,
+          4,
+          1,
+          6,
+          "parity"
+        ],
+        [
+          1,
+          5,
+          67,
+          71,
+          "one_plain_two_cipher"
+        ],
+        [
+          1,
+          6,
+          1,
+          8,
+          "parity"
+        ],
+        [
+          1,
+          7,
+          25,
+          67,
+          "one_cipher_two_plain"
+        ],
+        [
+          1,
+          8,
+          3,
+          74,
+          "parity"
+        ],
+        [
+          1,
+          10,
+          3,
+          46,
+          "parity"
+        ],
+        [
+          1,
+          11,
+          31,
+          65,
+          "one_plain_two_cipher"
+        ],
+        [
+          1,
+          12,
+          3,
+          32,
+          "parity"
+        ],
+        [
+          2,
+          3,
+          5,
+          92,
+          "parity"
+        ],
+        [
+          2,
+          5,
+          12,
+          23,
+          "parity"
+        ],
+        [
+          2,
+          7,
+          9,
+          76,
+          "parity"
+        ],
+        [
+          2,
+          9,
+          2,
+          13,
+          "parity"
+        ],
+        [
+          2,
+          11,
+          2,
+          63,
+          "parity"
+        ],
+        [
+          3,
+          4,
+          38,
+          69,
+          "parity"
+        ],
+        [
+          3,
+          6,
+          5,
+          88,
+          "parity"
+        ],
+        [
+          3,
+          8,
+          5,
+          90,
+          "parity"
+        ],
+        [
+          3,
+          10,
+          46,
+          53,
+          "parity"
+        ],
+        [
+          3,
+          12,
+          32,
+          53,
+          "parity"
+        ],
+        [
+          4,
+          5,
+          23,
+          54,
+          "parity"
+        ],
+        [
+          4,
+          6,
+          22,
+          72,
+          "one_cipher_two_plain"
+        ],
+        [
+          4,
+          7,
+          9,
+          86,
+          "parity"
+        ],
+        [
+          4,
+          11,
+          6,
+          15,
+          "parity"
+        ],
+        [
+          5,
+          6,
+          55,
+          88,
+          "parity"
+        ],
+        [
+          5,
+          8,
+          26,
+          39,
+          "parity"
+        ],
+        [
+          5,
+          10,
+          46,
+          87,
+          "parity"
+        ],
+        [
+          5,
+          12,
+          7,
+          80,
+          "parity"
+        ],
+        [
+          6,
+          9,
+          24,
+          29,
+          "one_cipher_two_plain"
+        ],
+        [
+          6,
+          11,
+          8,
+          15,
+          "parity"
+        ],
+        [
+          7,
+          8,
+          10,
+          89,
+          "parity"
+        ],
+        [
+          7,
+          9,
+          25,
+          29,
+          "one_plain_two_cipher"
+        ],
+        [
+          8,
+          12,
+          32,
+          74,
+          "one_cipher_two_plain"
+        ],
+        [
+          9,
+          10,
+          30,
+          61,
+          "parity"
+        ],
+        [
+          9,
+          12,
+          61,
+          64,
+          "parity"
+        ],
+        [
+          10,
+          12,
+          30,
+          64,
+          "one_cipher_two_plain"
+        ],
+        [
+          11,
+          12,
+          47,
+          48,
+          "parity"
+        ]
+      ],
+      "odd": {
+        "vertices": 6,
+        "edges": 4,
+        "by_rows": [
+          0,
+          0,
+          2,
+          22,
+          31,
+          11,
+          1
+        ]
+      },
+      "even": {
+        "vertices": 6,
+        "edges": 3,
+        "by_rows": [
+          0,
+          0,
+          4,
+          32,
+          38,
+          12,
+          1
+        ]
+      },
+      "four": {
+        "67,71": "one_plain_two_cipher",
+        "3,32": "parity",
+        "3,74": "parity",
+        "3,46": "parity",
+        "87,32": "parity",
+        "87,74": "parity",
+        "87,46": "parity",
+        "32,74": "one_cipher_two_plain",
+        "64,30": "one_cipher_two_plain",
+        "25,67": "one_cipher_two_plain",
+        "89,10": "parity"
+      }
+    },
+    "minimum_keys": [
+      "ABABABCDCBABABCD",
+      "ABABABCDCDABADCB",
+      "ABABABCDDBABABCD",
+      "ABABABCDDBABCBCD",
+      "ABABACDBDBABABDC",
+      "ABABACDBDCABACDB",
+      "ABABCBCDCBABABCD",
+      "ABABCBCDCDABADCB",
+      "ABABCBCDDBABABCD",
+      "ABABCBCDDBABCBCD",
+      "ABABCDCBCBABABCD",
+      "ABABCDCBCDABADCB"
+    ],
+    "front": {
+      "all": {
+        "minimum": 3,
+        "by_rows": {
+          "3": {
+            "n": 28,
+            "counts": {
+              "base": 28
+            },
+            "forced": {
+              "direct": {
+                "66": "R"
+              },
+              "extra": {},
+              "unknown": [],
+              "hit": 1,
+              "miss": 0
+            }
+          },
+          "4": {
+            "n": 934,
+            "counts": {
+              "base": 934
+            }
+          },
+          "5": {
+            "n": 6651,
+            "counts": {
+              "base": 6651
+            }
+          },
+          "6": {
+            "n": 17095,
+            "counts": {
+              "base": 17095
+            }
+          },
+          "7": {
+            "n": 19492,
+            "counts": {
+              "base": 19492
+            }
+          },
+          "8": {
+            "n": 10988,
+            "counts": {
+              "base": 10988
+            }
+          },
+          "9": {
+            "n": 3217,
+            "counts": {
+              "base": 3217
+            }
+          },
+          "10": {
+            "n": 489,
+            "counts": {
+              "base": 489
+            }
+          },
+          "11": {
+            "n": 36,
+            "counts": {
+              "base": 36
+            }
+          },
+          "12": {
+            "n": 1,
+            "counts": {
+              "base": 1
+            }
+          }
+        }
+      },
+      "pure": {
+        "minimum": 3,
+        "by_rows": {
+          "3": {
+            "n": 16,
+            "counts": {
+              "base": 16
+            },
+            "forced": {
+              "direct": {
+                "64": "H",
+                "66": "R",
+                "72": "E",
+                "74": "A"
+              },
+              "extra": {},
+              "unknown": [],
+              "hit": 1,
+              "miss": 3
+            }
+          },
+          "4": {
+            "n": 561,
+            "counts": {
+              "base": 561
+            }
+          },
+          "5": {
+            "n": 3510,
+            "counts": {
+              "base": 3510
+            }
+          },
+          "6": {
+            "n": 8609,
+            "counts": {
+              "base": 8609
+            }
+          },
+          "7": {
+            "n": 9850,
+            "counts": {
+              "base": 9850
+            }
+          },
+          "8": {
+            "n": 5857,
+            "counts": {
+              "base": 5857
+            }
+          },
+          "9": {
+            "n": 1890,
+            "counts": {
+              "base": 1890
+            }
+          },
+          "10": {
+            "n": 330,
+            "counts": {
+              "base": 330
+            }
+          },
+          "11": {
+            "n": 29,
+            "counts": {
+              "base": 29
+            }
+          },
+          "12": {
+            "n": 1,
+            "counts": {
+              "base": 1
+            }
+          }
+        }
+      }
+    },
+    "public": {
+      "all": {
+        "minimum": 4,
+        "by_rows": {
+          "4": {
+            "n": 12,
+            "counts": {
+              "base": 12,
+              "41A": 0,
+              "42N": 12,
+              "43S": 12,
+              "44T": 12,
+              "45I": 12,
+              "46N": 0,
+              "45H": 12,
+              "46A": 0,
+              "IN": 0,
+              "HA": 0,
+              "ANSTIN": 0,
+              "ANSTHA": 0
+            },
+            "domains": {
+              "41": "DFGJKLMNPQUVWXYZ",
+              "42": "N",
+              "43": "S",
+              "44": "T",
+              "45": "BDFGHIJMOPQRSUVWXYZ",
+              "46": "K"
+            },
+            "forced": {
+              "direct": {
+                "36": "I",
+                "42": "N",
+                "43": "S",
+                "44": "T",
+                "46": "K",
+                "47": "L",
+                "78": "K",
+                "79": "L",
+                "94": "K"
+              },
+              "extra": {},
+              "unknown": [],
+              "shared": {
+                "41": [],
+                "42": [
+                  26
+                ],
+                "43": [
+                  33
+                ],
+                "44": [
+                  34
+                ],
+                "45": [
+                  93
+                ],
+                "46": [
+                  74,
+                  78,
+                  94
+                ]
+              }
+            }
+          },
+          "5": {
+            "n": 392,
+            "counts": {
+              "base": 392,
+              "41A": 130,
+              "42N": 392,
+              "43S": 392,
+              "44T": 392,
+              "45I": 392,
+              "46N": 188,
+              "45H": 392,
+              "46A": 0,
+              "IN": 188,
+              "HA": 0,
+              "ANSTIN": 62,
+              "ANSTHA": 0
+            },
+            "domains": {
+              "41": "ADFGJKLMNPQUVWXYZ",
+              "42": "N",
+              "43": "S",
+              "44": "T",
+              "45": "BDEFGHIJMOPQRSUVWXYZ",
+              "46": "CDFGJKLMNPQTUVWXYZ"
+            }
+          },
+          "6": {
+            "n": 2436,
+            "counts": {
+              "base": 2436,
+              "41A": 1218,
+              "42N": 2436,
+              "43S": 2436,
+              "44T": 2436,
+              "45I": 2436,
+              "46N": 1612,
+              "45H": 2436,
+              "46A": 0,
+              "IN": 1612,
+              "HA": 0,
+              "ANSTIN": 804,
+              "ANSTHA": 0
+            },
+            "domains": {
+              "41": "ADFGJKLMNPQUVWXYZ",
+              "42": "N",
+              "43": "S",
+              "44": "T",
+              "45": "BDEFGHIJMOPQRSUVWXYZ",
+              "46": "CDFGJKLMNPQTUVWXYZ"
+            }
+          },
+          "7": {
+            "n": 4936,
+            "counts": {
+              "base": 4936,
+              "41A": 3044,
+              "42N": 4936,
+              "43S": 4936,
+              "44T": 4936,
+              "45I": 4936,
+              "46N": 3777,
+              "45H": 4936,
+              "46A": 0,
+              "IN": 3777,
+              "HA": 0,
+              "ANSTIN": 2315,
+              "ANSTHA": 0
+            },
+            "domains": {
+              "41": "ADFGJKLMNPQUVWXYZ",
+              "42": "N",
+              "43": "S",
+              "44": "T",
+              "45": "BDEFGHIJMOPQRSUVWXYZ",
+              "46": "CDFGJKLMNPQTUVWXYZ"
+            }
+          },
+          "8": {
+            "n": 4202,
+            "counts": {
+              "base": 4202,
+              "41A": 2982,
+              "42N": 4202,
+              "43S": 4202,
+              "44T": 4202,
+              "45I": 4202,
+              "46N": 3510,
+              "45H": 4202,
+              "46A": 0,
+              "IN": 3510,
+              "HA": 0,
+              "ANSTIN": 2475,
+              "ANSTHA": 0
+            },
+            "domains": {
+              "41": "ADFGJKLMNPQUVWXYZ",
+              "42": "N",
+              "43": "S",
+              "44": "T",
+              "45": "BDEFGHIJMOPQRSUVWXYZ",
+              "46": "CDFGJKLMNPQTUVWXYZ"
+            }
+          },
+          "9": {
+            "n": 1686,
+            "counts": {
+              "base": 1686,
+              "41A": 1332,
+              "42N": 1686,
+              "43S": 1686,
+              "44T": 1686,
+              "45I": 1686,
+              "46N": 1497,
+              "45H": 1686,
+              "46A": 0,
+              "IN": 1497,
+              "HA": 0,
+              "ANSTIN": 1176,
+              "ANSTHA": 0
+            },
+            "domains": {
+              "41": "ADFGJKLMNPQUVWXYZ",
+              "42": "N",
+              "43": "S",
+              "44": "T",
+              "45": "BDEFGHIJMOPQRSUVWXYZ",
+              "46": "CDFGJKLMNPQTUVWXYZ"
+            }
+          },
+          "10": {
+            "n": 330,
+            "counts": {
+              "base": 330,
+              "41A": 285,
+              "42N": 330,
+              "43S": 330,
+              "44T": 330,
+              "45I": 330,
+              "46N": 307,
+              "45H": 330,
+              "46A": 0,
+              "IN": 307,
+              "HA": 0,
+              "ANSTIN": 264,
+              "ANSTHA": 0
+            },
+            "domains": {
+              "41": "ADFGJKLMNPQUVWXYZ",
+              "42": "N",
+              "43": "S",
+              "44": "T",
+              "45": "BDEFGHIJMOPQRSUVWXYZ",
+              "46": "CDFGJKLMNPQTUVWXYZ"
+            }
+          },
+          "11": {
+            "n": 30,
+            "counts": {
+              "base": 30,
+              "41A": 28,
+              "42N": 30,
+              "43S": 30,
+              "44T": 30,
+              "45I": 30,
+              "46N": 29,
+              "45H": 30,
+              "46A": 0,
+              "IN": 29,
+              "HA": 0,
+              "ANSTIN": 27,
+              "ANSTHA": 0
+            },
+            "domains": {
+              "41": "ADFGJKLMNPQUVWXYZ",
+              "42": "N",
+              "43": "S",
+              "44": "T",
+              "45": "BDEFGHIJMOPQRSUVWXYZ",
+              "46": "CDFGJKLMNPQTUVWXYZ"
+            },
+            "forced": {
+              "direct": {
+                "36": "I",
+                "42": "N",
+                "43": "S",
+                "44": "T"
+              },
+              "extra": {},
+              "unknown": [],
+              "shared": {
+                "41": [],
+                "42": [
+                  26
+                ],
+                "43": [
+                  33
+                ],
+                "44": [
+                  34
+                ],
+                "45": [
+                  93
+                ],
+                "46": [
+                  78,
+                  94
+                ]
+              }
+            }
+          },
+          "12": {
+            "n": 1,
+            "counts": {
+              "base": 1,
+              "41A": 1,
+              "42N": 1,
+              "43S": 1,
+              "44T": 1,
+              "45I": 1,
+              "46N": 1,
+              "45H": 1,
+              "46A": 0,
+              "IN": 1,
+              "HA": 0,
+              "ANSTIN": 1,
+              "ANSTHA": 0
+            },
+            "domains": {
+              "41": "ADFGJKLMNPQUVWXYZ",
+              "42": "N",
+              "43": "S",
+              "44": "T",
+              "45": "BDEFGHIJMOPQRSUVWXYZ",
+              "46": "CDFGJLMNPQTUVWXYZ"
+            },
+            "forced": {
+              "direct": {
+                "36": "I",
+                "42": "N",
+                "43": "S",
+                "44": "T"
+              },
+              "extra": {},
+              "unknown": [],
+              "shared": {
+                "41": [],
+                "42": [
+                  26
+                ],
+                "43": [
+                  33
+                ],
+                "44": [
+                  34
+                ],
+                "45": [
+                  93
+                ],
+                "46": [
+                  78,
+                  94
+                ]
+              }
+            }
+          }
+        }
+      },
+      "pure": {
+        "minimum": 4,
+        "by_rows": {
+          "4": {
+            "n": 8,
+            "counts": {
+              "base": 8,
+              "41A": 0,
+              "42N": 8,
+              "43S": 8,
+              "44T": 8,
+              "45I": 8,
+              "46N": 0,
+              "45H": 8,
+              "46A": 0,
+              "IN": 0,
+              "HA": 0,
+              "ANSTIN": 0,
+              "ANSTHA": 0
+            },
+            "domains": {
+              "41": "DFGJKMNPQUVWXYZ",
+              "42": "N",
+              "43": "S",
+              "44": "T",
+              "45": "BDFGHIJMPQRUVWXYZ",
+              "46": "K"
+            },
+            "forced": {
+              "direct": {
+                "9": "E",
+                "36": "I",
+                "42": "N",
+                "43": "S",
+                "44": "T",
+                "46": "K",
+                "47": "L",
+                "78": "K",
+                "79": "L",
+                "94": "K",
+                "97": "T"
+              },
+              "extra": {},
+              "unknown": [],
+              "shared": {
+                "41": [],
+                "42": [
+                  26
+                ],
+                "43": [
+                  33
+                ],
+                "44": [
+                  34
+                ],
+                "45": [
+                  93
+                ],
+                "46": [
+                  74,
+                  78,
+                  94
+                ]
+              }
+            }
+          },
+          "5": {
+            "n": 152,
+            "counts": {
+              "base": 152,
+              "41A": 48,
+              "42N": 152,
+              "43S": 152,
+              "44T": 152,
+              "45I": 152,
+              "46N": 36,
+              "45H": 152,
+              "46A": 0,
+              "IN": 36,
+              "HA": 0,
+              "ANSTIN": 0,
+              "ANSTHA": 0
+            },
+            "domains": {
+              "41": "ADFGJKLMNPQUVWXYZ",
+              "42": "N",
+              "43": "S",
+              "44": "T",
+              "45": "BDEFGHIJMOPQRSUVWXYZ",
+              "46": "CDFGJKLMNPQTUVWXYZ"
+            }
+          },
+          "6": {
+            "n": 904,
+            "counts": {
+              "base": 904,
+              "41A": 480,
+              "42N": 904,
+              "43S": 904,
+              "44T": 904,
+              "45I": 904,
+              "46N": 456,
+              "45H": 904,
+              "46A": 0,
+              "IN": 456,
+              "HA": 0,
+              "ANSTIN": 216,
+              "ANSTHA": 0
+            },
+            "domains": {
+              "41": "ADFGJKLMNPQUVWXYZ",
+              "42": "N",
+              "43": "S",
+              "44": "T",
+              "45": "BDEFGHIJMOPQRSUVWXYZ",
+              "46": "CDFGJKLMNPQTUVWXYZ"
+            }
+          },
+          "7": {
+            "n": 1896,
+            "counts": {
+              "base": 1896,
+              "41A": 1264,
+              "42N": 1896,
+              "43S": 1896,
+              "44T": 1896,
+              "45I": 1896,
+              "46N": 1240,
+              "45H": 1896,
+              "46A": 0,
+              "IN": 1240,
+              "HA": 0,
+              "ANSTIN": 792,
+              "ANSTHA": 0
+            },
+            "domains": {
+              "41": "ADFGJKLMNPQUVWXYZ",
+              "42": "N",
+              "43": "S",
+              "44": "T",
+              "45": "BDEFGHIJMOPQRSUVWXYZ",
+              "46": "CDFGJKLMNPQTUVWXYZ"
+            }
+          },
+          "8": {
+            "n": 1800,
+            "counts": {
+              "base": 1800,
+              "41A": 1380,
+              "42N": 1800,
+              "43S": 1800,
+              "44T": 1800,
+              "45I": 1800,
+              "46N": 1372,
+              "45H": 1800,
+              "46A": 0,
+              "IN": 1372,
+              "HA": 0,
+              "ANSTIN": 1032,
+              "ANSTHA": 0
+            },
+            "domains": {
+              "41": "ADFGJKLMNPQUVWXYZ",
+              "42": "N",
+              "43": "S",
+              "44": "T",
+              "45": "BDEFGHIJMOPQRSUVWXYZ",
+              "46": "CDFGJKLMNPQTUVWXYZ"
+            }
+          },
+          "9": {
+            "n": 844,
+            "counts": {
+              "base": 844,
+              "41A": 712,
+              "42N": 844,
+              "43S": 844,
+              "44T": 844,
+              "45I": 844,
+              "46N": 711,
+              "45H": 844,
+              "46A": 0,
+              "IN": 711,
+              "HA": 0,
+              "ANSTIN": 594,
+              "ANSTHA": 0
+            },
+            "domains": {
+              "41": "ADFGJKLMNPQUVWXYZ",
+              "42": "N",
+              "43": "S",
+              "44": "T",
+              "45": "BDEFGHIJMOPQRSUVWXYZ",
+              "46": "CDFGJKLMNPQTUVWXYZ"
+            }
+          },
+          "10": {
+            "n": 201,
+            "counts": {
+              "base": 201,
+              "41A": 182,
+              "42N": 201,
+              "43S": 201,
+              "44T": 201,
+              "45I": 201,
+              "46N": 182,
+              "45H": 201,
+              "46A": 0,
+              "IN": 182,
+              "HA": 0,
+              "ANSTIN": 164,
+              "ANSTHA": 0
+            },
+            "domains": {
+              "41": "ADFGJKLMNPQUVWXYZ",
+              "42": "N",
+              "43": "S",
+              "44": "T",
+              "45": "BDEFGHIJMOPQRSUVWXYZ",
+              "46": "CDFGJKLMNPQTUVWXYZ"
+            }
+          },
+          "11": {
+            "n": 23,
+            "counts": {
+              "base": 23,
+              "41A": 22,
+              "42N": 23,
+              "43S": 23,
+              "44T": 23,
+              "45I": 23,
+              "46N": 22,
+              "45H": 23,
+              "46A": 0,
+              "IN": 22,
+              "HA": 0,
+              "ANSTIN": 21,
+              "ANSTHA": 0
+            },
+            "domains": {
+              "41": "ADFGJKLMNPQUVWXYZ",
+              "42": "N",
+              "43": "S",
+              "44": "T",
+              "45": "BDEFGHIJMOPQRSUVWXYZ",
+              "46": "CDFGJKLMNPQTUVWXYZ"
+            },
+            "forced": {
+              "direct": {
+                "36": "I",
+                "42": "N",
+                "43": "S",
+                "44": "T"
+              },
+              "extra": {},
+              "unknown": [],
+              "shared": {
+                "41": [],
+                "42": [
+                  26
+                ],
+                "43": [
+                  33
+                ],
+                "44": [
+                  34
+                ],
+                "45": [
+                  93
+                ],
+                "46": [
+                  78,
+                  94
+                ]
+              }
+            }
+          },
+          "12": {
+            "n": 1,
+            "counts": {
+              "base": 1,
+              "41A": 1,
+              "42N": 1,
+              "43S": 1,
+              "44T": 1,
+              "45I": 1,
+              "46N": 1,
+              "45H": 1,
+              "46A": 0,
+              "IN": 1,
+              "HA": 0,
+              "ANSTIN": 1,
+              "ANSTHA": 0
+            },
+            "domains": {
+              "41": "ADFGJKLMNPQUVWXYZ",
+              "42": "N",
+              "43": "S",
+              "44": "T",
+              "45": "BDEFGHIJMOPQRSUVWXYZ",
+              "46": "CDFGJLMNPQTUVWXYZ"
+            },
+            "forced": {
+              "direct": {
+                "36": "I",
+                "42": "N",
+                "43": "S",
+                "44": "T"
+              },
+              "extra": {},
+              "unknown": [],
+              "shared": {
+                "41": [],
+                "42": [
+                  26
+                ],
+                "43": [
+                  33
+                ],
+                "44": [
+                  34
+                ],
+                "45": [
+                  93
+                ],
+                "46": [
+                  78,
+                  94
+                ]
+              }
+            }
+          }
+        }
+      }
+    },
+    "single": {
+      "ABABCDEFGHABIJJK": {
+        "merged": [
+          [
+            14
+          ],
+          [
+            15
+          ]
+        ],
+        "new": {},
+        "pure": false,
+        "status": {
+          "base": 0,
+          "41A": 0,
+          "42N": 0,
+          "43S": 0,
+          "44T": 0,
+          "45I": 0,
+          "46N": 0,
+          "45H": 0,
+          "46A": 4,
+          "IN": 0,
+          "HA": 4,
+          "ANSTIN": 0,
+          "ANSTHA": 4
+        }
+      },
+      "ABABCDEFGHABIJIK": {
+        "merged": [
+          [
+            13
+          ],
+          [
+            15
+          ]
+        ],
+        "new": {},
+        "pure": true,
+        "status": {
+          "base": 0,
+          "41A": 0,
+          "42N": 0,
+          "43S": 0,
+          "44T": 0,
+          "45I": 0,
+          "46N": 0,
+          "45H": 0,
+          "46A": 4,
+          "IN": 0,
+          "HA": 4,
+          "ANSTIN": 0,
+          "ANSTHA": 4
+        }
+      },
+      "ABABCDEFGHABHIJK": {
+        "merged": [
+          [
+            10
+          ],
+          [
+            13
+          ]
+        ],
+        "new": {},
+        "pure": false,
+        "status": {
+          "base": 0,
+          "41A": 0,
+          "42N": 0,
+          "43S": 0,
+          "44T": 0,
+          "45I": 0,
+          "46N": 0,
+          "45H": 0,
+          "46A": 4,
+          "IN": 0,
+          "HA": 4,
+          "ANSTIN": 0,
+          "ANSTHA": 4
+        }
+      },
+      "ABABCDEFGHABIHJK": {
+        "merged": [
+          [
+            10
+          ],
+          [
+            14
+          ]
+        ],
+        "new": {
+          "46": "K",
+          "78": "K",
+          "94": "K"
+        },
+        "pure": true,
+        "status": {
+          "base": 0,
+          "41A": 0,
+          "42N": 0,
+          "43S": 0,
+          "44T": 0,
+          "45I": 0,
+          "46N": 2,
+          "45H": 0,
+          "46A": 2,
+          "IN": 2,
+          "HA": 2,
+          "ANSTIN": 2,
+          "ANSTHA": 2
+        }
+      },
+      "ABABCDEFGHABIJHK": {
+        "merged": [
+          [
+            10
+          ],
+          [
+            15
+          ]
+        ],
+        "new": {},
+        "pure": false,
+        "status": {
+          "base": 0,
+          "41A": 0,
+          "42N": 0,
+          "43S": 0,
+          "44T": 0,
+          "45I": 0,
+          "46N": 0,
+          "45H": 0,
+          "46A": 4,
+          "IN": 0,
+          "HA": 4,
+          "ANSTIN": 0,
+          "ANSTHA": 4
+        }
+      },
+      "ABABCDEFGHABIGJK": {
+        "merged": [
+          [
+            9
+          ],
+          [
+            14
+          ]
+        ],
+        "new": {},
+        "pure": false,
+        "status": {
+          "base": 0,
+          "41A": 0,
+          "42N": 0,
+          "43S": 0,
+          "44T": 0,
+          "45I": 0,
+          "46N": 0,
+          "45H": 0,
+          "46A": 4,
+          "IN": 0,
+          "HA": 4,
+          "ANSTIN": 0,
+          "ANSTHA": 3
+        }
+      },
+      "ABABCDEFGHABIJGK": {
+        "merged": [
+          [
+            9
+          ],
+          [
+            15
+          ]
+        ],
+        "new": {
+          "9": "E"
+        },
+        "pure": true,
+        "status": {
+          "base": 0,
+          "41A": 0,
+          "42N": 0,
+          "43S": 0,
+          "44T": 0,
+          "45I": 0,
+          "46N": 0,
+          "45H": 0,
+          "46A": 4,
+          "IN": 0,
+          "HA": 4,
+          "ANSTIN": 0,
+          "ANSTHA": 4
+        }
+      },
+      "ABABCDEFGHABIJKG": {
+        "merged": [
+          [
+            9
+          ],
+          [
+            16
+          ]
+        ],
+        "new": {},
+        "pure": false,
+        "status": {
+          "base": 0,
+          "41A": 3,
+          "42N": 0,
+          "43S": 0,
+          "44T": 0,
+          "45I": 0,
+          "46N": 0,
+          "45H": 0,
+          "46A": 4,
+          "IN": 0,
+          "HA": 4,
+          "ANSTIN": 3,
+          "ANSTHA": 3
+        }
+      },
+      "ABABCDEFFGABHIJK": {
+        "merged": [
+          [
+            8
+          ],
+          [
+            9
+          ]
+        ],
+        "new": {},
+        "pure": false,
+        "status": {
+          "base": 0,
+          "41A": 0,
+          "42N": 0,
+          "43S": 0,
+          "44T": 0,
+          "45I": 0,
+          "46N": 0,
+          "45H": 0,
+          "46A": 4,
+          "IN": 0,
+          "HA": 4,
+          "ANSTIN": 0,
+          "ANSTHA": 4
+        }
+      },
+      "ABABCDEFGFABHIJK": {
+        "merged": [
+          [
+            8
+          ],
+          [
+            10
+          ]
+        ],
+        "new": {},
+        "pure": true,
+        "status": {
+          "base": 0,
+          "41A": 0,
+          "42N": 0,
+          "43S": 0,
+          "44T": 0,
+          "45I": 0,
+          "46N": 0,
+          "45H": 0,
+          "46A": 4,
+          "IN": 0,
+          "HA": 4,
+          "ANSTIN": 0,
+          "ANSTHA": 4
+        }
+      },
+      "ABABCDEFGHABIFJK": {
+        "merged": [
+          [
+            8
+          ],
+          [
+            14
+          ]
+        ],
+        "new": {
+          "62": "O"
+        },
+        "pure": true,
+        "status": {
+          "base": 0,
+          "41A": 0,
+          "42N": 0,
+          "43S": 0,
+          "44T": 0,
+          "45I": 0,
+          "46N": 0,
+          "45H": 0,
+          "46A": 4,
+          "IN": 0,
+          "HA": 4,
+          "ANSTIN": 0,
+          "ANSTHA": 4
+        }
+      },
+      "ABABCDEFGHABIJKF": {
+        "merged": [
+          [
+            8
+          ],
+          [
+            16
+          ]
+        ],
+        "new": {},
+        "pure": true,
+        "status": {
+          "base": 0,
+          "41A": 0,
+          "42N": 0,
+          "43S": 0,
+          "44T": 0,
+          "45I": 0,
+          "46N": 0,
+          "45H": 0,
+          "46A": 4,
+          "IN": 0,
+          "HA": 4,
+          "ANSTIN": 0,
+          "ANSTHA": 4
+        }
+      },
+      "ABABCDEFEGABHIJK": {
+        "merged": [
+          [
+            7
+          ],
+          [
+            9
+          ]
+        ],
+        "new": {},
+        "pure": true,
+        "status": {
+          "base": 0,
+          "41A": 3,
+          "42N": 0,
+          "43S": 0,
+          "44T": 0,
+          "45I": 0,
+          "46N": 0,
+          "45H": 0,
+          "46A": 4,
+          "IN": 0,
+          "HA": 4,
+          "ANSTIN": 3,
+          "ANSTHA": 3
+        }
+      },
+      "ABABCDEFGHABEIJK": {
+        "merged": [
+          [
+            7
+          ],
+          [
+            13
+          ]
+        ],
+        "new": {},
+        "pure": true,
+        "status": {
+          "base": 0,
+          "41A": 0,
+          "42N": 0,
+          "43S": 0,
+          "44T": 0,
+          "45I": 0,
+          "46N": 0,
+          "45H": 0,
+          "46A": 4,
+          "IN": 0,
+          "HA": 4,
+          "ANSTIN": 0,
+          "ANSTHA": 4
+        }
+      },
+      "ABABCDEFGHABIJEK": {
+        "merged": [
+          [
+            7
+          ],
+          [
+            15
+          ]
+        ],
+        "new": {
+          "47": "L",
+          "79": "L"
+        },
+        "pure": true,
+        "status": {
+          "base": 0,
+          "41A": 0,
+          "42N": 0,
+          "43S": 0,
+          "44T": 0,
+          "45I": 0,
+          "46N": 0,
+          "45H": 0,
+          "46A": 4,
+          "IN": 0,
+          "HA": 4,
+          "ANSTIN": 0,
+          "ANSTHA": 4
+        }
+      },
+      "ABABCDEFGDABHIJK": {
+        "merged": [
+          [
+            6
+          ],
+          [
+            10
+          ]
+        ],
+        "new": {},
+        "pure": true,
+        "status": {
+          "base": 0,
+          "41A": 0,
+          "42N": 0,
+          "43S": 0,
+          "44T": 0,
+          "45I": 0,
+          "46N": 0,
+          "45H": 0,
+          "46A": 4,
+          "IN": 0,
+          "HA": 4,
+          "ANSTIN": 0,
+          "ANSTHA": 4
+        }
+      },
+      "ABABCDEFGHABDIJK": {
+        "merged": [
+          [
+            6
+          ],
+          [
+            13
+          ]
+        ],
+        "new": {},
+        "pure": false,
+        "status": {
+          "base": 0,
+          "41A": 0,
+          "42N": 0,
+          "43S": 0,
+          "44T": 0,
+          "45I": 0,
+          "46N": 0,
+          "45H": 0,
+          "46A": 4,
+          "IN": 0,
+          "HA": 4,
+          "ANSTIN": 0,
+          "ANSTHA": 4
+        }
+      },
+      "ABABCDEFGHABIDJK": {
+        "merged": [
+          [
+            6
+          ],
+          [
+            14
+          ]
+        ],
+        "new": {
+          "62": "E"
+        },
+        "pure": true,
+        "status": {
+          "base": 0,
+          "41A": 0,
+          "42N": 0,
+          "43S": 0,
+          "44T": 0,
+          "45I": 0,
+          "46N": 0,
+          "45H": 0,
+          "46A": 4,
+          "IN": 0,
+          "HA": 4,
+          "ANSTIN": 0,
+          "ANSTHA": 4
+        }
+      },
+      "ABABCDEFGHABIJKD": {
+        "merged": [
+          [
+            6
+          ],
+          [
+            16
+          ]
+        ],
+        "new": {},
+        "pure": true,
+        "status": {
+          "base": 0,
+          "41A": 0,
+          "42N": 0,
+          "43S": 0,
+          "44T": 0,
+          "45I": 0,
+          "46N": 0,
+          "45H": 0,
+          "46A": 4,
+          "IN": 0,
+          "HA": 4,
+          "ANSTIN": 0,
+          "ANSTHA": 4
+        }
+      },
+      "ABABCDCEFGABHIJK": {
+        "merged": [
+          [
+            5
+          ],
+          [
+            7
+          ]
+        ],
+        "new": {},
+        "pure": true,
+        "status": {
+          "base": 0,
+          "41A": 0,
+          "42N": 0,
+          "43S": 0,
+          "44T": 0,
+          "45I": 0,
+          "46N": 0,
+          "45H": 0,
+          "46A": 4,
+          "IN": 0,
+          "HA": 4,
+          "ANSTIN": 0,
+          "ANSTHA": 4
+        }
+      },
+      "ABABCDEFCGABHIJK": {
+        "merged": [
+          [
+            5
+          ],
+          [
+            9
+          ]
+        ],
+        "new": {},
+        "pure": true,
+        "status": {
+          "base": 0,
+          "41A": 0,
+          "42N": 0,
+          "43S": 0,
+          "44T": 0,
+          "45I": 0,
+          "46N": 0,
+          "45H": 0,
+          "46A": 4,
+          "IN": 0,
+          "HA": 4,
+          "ANSTIN": 0,
+          "ANSTHA": 4
+        }
+      },
+      "ABABCDEFGHABCIJK": {
+        "merged": [
+          [
+            5
+          ],
+          [
+            13
+          ]
+        ],
+        "new": {},
+        "pure": true,
+        "status": {
+          "base": 0,
+          "41A": 0,
+          "42N": 0,
+          "43S": 0,
+          "44T": 0,
+          "45I": 0,
+          "46N": 0,
+          "45H": 0,
+          "46A": 4,
+          "IN": 0,
+          "HA": 4,
+          "ANSTIN": 0,
+          "ANSTHA": 4
+        }
+      },
+      "ABABCDEFGHABIJCK": {
+        "merged": [
+          [
+            5
+          ],
+          [
+            15
+          ]
+        ],
+        "new": {},
+        "pure": true,
+        "status": {
+          "base": 0,
+          "41A": 0,
+          "42N": 0,
+          "43S": 0,
+          "44T": 0,
+          "45I": 0,
+          "46N": 0,
+          "45H": 0,
+          "46A": 4,
+          "IN": 0,
+          "HA": 4,
+          "ANSTIN": 0,
+          "ANSTHA": 4
+        }
+      },
+      "ABABCBDEFGABHIJK": {
+        "merged": [
+          [
+            2,
+            4,
+            12
+          ],
+          [
+            6
+          ]
+        ],
+        "new": {
+          "18": "E",
+          "38": "I"
+        },
+        "pure": true,
+        "status": {
+          "base": 0,
+          "41A": 0,
+          "42N": 0,
+          "43S": 0,
+          "44T": 0,
+          "45I": 0,
+          "46N": 0,
+          "45H": 0,
+          "46A": 4,
+          "IN": 0,
+          "HA": 4,
+          "ANSTIN": 0,
+          "ANSTHA": 4
+        }
+      },
+      "ABABCDEBFGABHIJK": {
+        "merged": [
+          [
+            2,
+            4,
+            12
+          ],
+          [
+            8
+          ]
+        ],
+        "new": {
+          "4": "S",
+          "18": "O",
+          "40": "T"
+        },
+        "pure": true,
+        "status": {
+          "base": 0,
+          "41A": 0,
+          "42N": 0,
+          "43S": 0,
+          "44T": 0,
+          "45I": 0,
+          "46N": 0,
+          "45H": 0,
+          "46A": 4,
+          "IN": 0,
+          "HA": 4,
+          "ANSTIN": 0,
+          "ANSTHA": 4
+        }
+      },
+      "ABABCDEFGBABHIJK": {
+        "merged": [
+          [
+            2,
+            4,
+            12
+          ],
+          [
+            10
+          ]
+        ],
+        "new": {},
+        "pure": true,
+        "status": {
+          "base": 0,
+          "41A": 0,
+          "42N": 0,
+          "43S": 0,
+          "44T": 0,
+          "45I": 0,
+          "46N": 0,
+          "45H": 0,
+          "46A": 4,
+          "IN": 0,
+          "HA": 4,
+          "ANSTIN": 0,
+          "ANSTHA": 4
+        }
+      },
+      "ABABCDEFGHABIBJK": {
+        "merged": [
+          [
+            2,
+            4,
+            12
+          ],
+          [
+            14
+          ]
+        ],
+        "new": {
+          "14": "T"
+        },
+        "pure": true,
+        "status": {
+          "base": 0,
+          "41A": 0,
+          "42N": 0,
+          "43S": 0,
+          "44T": 0,
+          "45I": 0,
+          "46N": 0,
+          "45H": 0,
+          "46A": 4,
+          "IN": 0,
+          "HA": 4,
+          "ANSTIN": 0,
+          "ANSTHA": 4
+        }
+      },
+      "ABABCDEFGHABIJKB": {
+        "merged": [
+          [
+            2,
+            4,
+            12
+          ],
+          [
+            16
+          ]
+        ],
+        "new": {},
+        "pure": true,
+        "status": {
+          "base": 0,
+          "41A": 0,
+          "42N": 0,
+          "43S": 0,
+          "44T": 0,
+          "45I": 0,
+          "46N": 0,
+          "45H": 0,
+          "46A": 4,
+          "IN": 0,
+          "HA": 4,
+          "ANSTIN": 0,
+          "ANSTHA": 4
+        }
+      },
+      "ABABACDEFGABHIJK": {
+        "merged": [
+          [
+            1,
+            3,
+            11
+          ],
+          [
+            5
+          ]
+        ],
+        "new": {
+          "51": "N",
+          "81": "N"
+        },
+        "pure": true,
+        "status": {
+          "base": 0,
+          "41A": 0,
+          "42N": 0,
+          "43S": 0,
+          "44T": 0,
+          "45I": 0,
+          "46N": 0,
+          "45H": 0,
+          "46A": 4,
+          "IN": 0,
+          "HA": 4,
+          "ANSTIN": 0,
+          "ANSTHA": 4
+        }
+      },
+      "ABABCDEFGHABAIJK": {
+        "merged": [
+          [
+            1,
+            3,
+            11
+          ],
+          [
+            13
+          ]
+        ],
+        "new": {
+          "97": "T"
+        },
+        "pure": true,
+        "status": {
+          "base": 0,
+          "41A": 0,
+          "42N": 0,
+          "43S": 0,
+          "44T": 0,
+          "45I": 0,
+          "46N": 0,
+          "45H": 0,
+          "46A": 4,
+          "IN": 0,
+          "HA": 4,
+          "ANSTIN": 0,
+          "ANSTHA": 4
+        }
+      }
+    },
+    "controls": {
+      "actual_shuffled": {
+        "minima": {
+          "4": 1
+        },
+        "totals": {
+          "n": 1,
+          "front_ok": 1,
+          "holdout_hits": 1,
+          "holdout_misses": 0,
+          "full_ok": 1,
+          "minimum_base": 1,
+          "minimum_41A": 0,
+          "minimum_42N": 0,
+          "minimum_43S": 1,
+          "minimum_44T": 1,
+          "minimum_45I": 1,
+          "minimum_46N": 0,
+          "minimum_45H": 1,
+          "minimum_46A": 0,
+          "minimum_IN": 0,
+          "minimum_HA": 0,
+          "minimum_ANSTIN": 0,
+          "minimum_ANSTHA": 0
+        }
+      },
+      "positive": {
+        "minima": {
+          "4": 10,
+          "3": 2
+        },
+        "totals": {
+          "n": 12,
+          "front_ok": 12,
+          "holdout_hits": 11,
+          "holdout_misses": 7,
+          "full_ok": 12,
+          "minimum_base": 12,
+          "minimum_41A": 5,
+          "minimum_42N": 0,
+          "minimum_43S": 4,
+          "minimum_44T": 2,
+          "minimum_45I": 3,
+          "minimum_46N": 3,
+          "minimum_45H": 4,
+          "minimum_46A": 0,
+          "minimum_IN": 2,
+          "minimum_HA": 0,
+          "minimum_ANSTIN": 0,
+          "minimum_ANSTHA": 0,
+          "rows_match": 2,
+          "added_wrong": 13,
+          "prior": 362,
+          "any_wrong": 3
+        }
+      },
+      "negative": {
+        "minima": {
+          "4": 12
+        },
+        "totals": {
+          "n": 12,
+          "front_ok": 12,
+          "holdout_hits": 11,
+          "holdout_misses": 9,
+          "full_ok": 12,
+          "minimum_base": 12,
+          "minimum_41A": 4,
+          "minimum_42N": 0,
+          "minimum_43S": 3,
+          "minimum_44T": 2,
+          "minimum_45I": 4,
+          "minimum_46N": 3,
+          "minimum_45H": 6,
+          "minimum_46A": 0,
+          "minimum_IN": 1,
+          "minimum_HA": 0,
+          "minimum_ANSTIN": 0,
+          "minimum_ANSTHA": 0
+        }
+      }
+    }
+  },
+  "second16": {
+    "graph": {
+      "groups": [
+        [
+          1
+        ],
+        [
+          2,
+          12,
+          14
+        ],
+        [
+          3,
+          15
+        ],
+        [
+          4,
+          8
+        ],
+        [
+          5,
+          9
+        ],
+        [
+          6
+        ],
+        [
+          7
+        ],
+        [
+          10
+        ],
+        [
+          11
+        ],
+        [
+          13
+        ],
+        [
+          16
+        ]
+      ],
+      "edges": [
+        [
+          1,
+          2,
+          14,
+          33,
+          "parity"
+        ],
+        [
+          1,
+          3,
+          31,
+          65,
+          "one_plain_two_cipher"
+        ],
+        [
+          1,
+          4,
+          1,
+          8,
+          "parity"
+        ],
+        [
+          1,
+          6,
+          1,
+          6,
+          "parity"
+        ],
+        [
+          2,
+          3,
+          2,
+          19,
+          "parity"
+        ],
+        [
+          2,
+          5,
+          5,
+          92,
+          "parity"
+        ],
+        [
+          2,
+          7,
+          12,
+          23,
+          "parity"
+        ],
+        [
+          2,
+          9,
+          11,
+          92,
+          "parity"
+        ],
+        [
+          2,
+          10,
+          2,
+          13,
+          "parity"
+        ],
+        [
+          2,
+          11,
+          30,
+          64,
+          "one_cipher_two_plain"
+        ],
+        [
+          3,
+          4,
+          8,
+          15,
+          "parity"
+        ],
+        [
+          3,
+          5,
+          25,
+          67,
+          "one_cipher_two_plain"
+        ],
+        [
+          3,
+          6,
+          6,
+          15,
+          "parity"
+        ],
+        [
+          3,
+          7,
+          67,
+          71,
+          "one_plain_two_cipher"
+        ],
+        [
+          3,
+          8,
+          3,
+          74,
+          "parity"
+        ],
+        [
+          3,
+          11,
+          3,
+          32,
+          "parity"
+        ],
+        [
+          4,
+          5,
+          5,
+          88,
+          "parity"
+        ],
+        [
+          4,
+          6,
+          22,
+          72,
+          "one_cipher_two_plain"
+        ],
+        [
+          4,
+          7,
+          55,
+          88,
+          "parity"
+        ],
+        [
+          4,
+          9,
+          11,
+          88,
+          "parity"
+        ],
+        [
+          4,
+          10,
+          4,
+          29,
+          "parity"
+        ],
+        [
+          5,
+          6,
+          9,
+          86,
+          "parity"
+        ],
+        [
+          5,
+          8,
+          5,
+          90,
+          "parity"
+        ],
+        [
+          5,
+          10,
+          25,
+          29,
+          "one_plain_two_cipher"
+        ],
+        [
+          5,
+          11,
+          32,
+          53,
+          "parity"
+        ],
+        [
+          6,
+          7,
+          23,
+          54,
+          "parity"
+        ],
+        [
+          7,
+          8,
+          26,
+          39,
+          "parity"
+        ],
+        [
+          7,
+          11,
+          7,
+          80,
+          "parity"
+        ],
+        [
+          8,
+          9,
+          11,
+          90,
+          "parity"
+        ],
+        [
+          8,
+          11,
+          32,
+          74,
+          "one_cipher_two_plain"
+        ],
+        [
+          9,
+          11,
+          91,
+          96,
+          "parity"
+        ],
+        [
+          10,
+          11,
+          61,
+          64,
+          "parity"
+        ]
+      ],
+      "odd": {
+        "vertices": 6,
+        "edges": 4,
+        "by_rows": [
+          0,
+          0,
+          2,
+          22,
+          31,
+          11,
+          1
+        ]
+      },
+      "even": {
+        "vertices": 5,
+        "edges": 3,
+        "by_rows": [
+          0,
+          0,
+          2,
+          10,
+          7,
+          1
+        ]
+      },
+      "four": {
+        "67,71": "one_plain_two_cipher",
+        "3,32": "parity",
+        "3,74": "parity",
+        "3,46": "parity",
+        "87,32": "parity",
+        "87,74": "parity",
+        "87,46": "parity",
+        "32,74": "one_cipher_two_plain",
+        "64,30": "one_cipher_two_plain",
+        "25,67": "one_cipher_two_plain",
+        "89,10": "parity"
+      }
+    },
+    "minimum_keys": [
+      "ABCBADABABABCBCD",
+      "ABCBADABABCBCBCD",
+      "ABCDABADABABCBCD",
+      "ABCDABADABCBCBCD"
+    ],
+    "front": {
+      "all": {
+        "minimum": 3,
+        "by_rows": {
+          "3": {
+            "n": 25,
+            "counts": {
+              "base": 12
+            },
+            "forced": {
+              "direct": {
+                "64": "H"
+              },
+              "extra": {},
+              "unknown": [],
+              "hit": 0,
+              "miss": 1
+            }
+          },
+          "4": {
+            "n": 831,
+            "counts": {
+              "base": 608
+            }
+          },
+          "5": {
+            "n": 5815,
+            "counts": {
+              "base": 4946
+            }
+          },
+          "6": {
+            "n": 14924,
+            "counts": {
+              "base": 13699
+            }
+          },
+          "7": {
+            "n": 17189,
+            "counts": {
+              "base": 16452
+            }
+          },
+          "8": {
+            "n": 9867,
+            "counts": {
+              "base": 9666
+            }
+          },
+          "9": {
+            "n": 2958,
+            "counts": {
+              "base": 2934
+            }
+          },
+          "10": {
+            "n": 462,
+            "counts": {
+              "base": 461
+            }
+          },
+          "11": {
+            "n": 35,
+            "counts": {
+              "base": 35
+            }
+          },
+          "12": {
+            "n": 1,
+            "counts": {
+              "base": 1
+            }
+          }
+        }
+      },
+      "pure": {
+        "minimum": 3,
+        "by_rows": {
+          "3": {
+            "n": 16,
+            "counts": {
+              "base": 8
+            },
+            "forced": {
+              "direct": {
+                "64": "H",
+                "66": "R",
+                "72": "E",
+                "74": "A"
+              },
+              "extra": {},
+              "unknown": [],
+              "hit": 1,
+              "miss": 3
+            }
+          },
+          "4": {
+            "n": 561,
+            "counts": {
+              "base": 422
+            }
+          },
+          "5": {
+            "n": 3510,
+            "counts": {
+              "base": 3016
+            }
+          },
+          "6": {
+            "n": 8609,
+            "counts": {
+              "base": 7918
+            }
+          },
+          "7": {
+            "n": 9850,
+            "counts": {
+              "base": 9412
+            }
+          },
+          "8": {
+            "n": 5857,
+            "counts": {
+              "base": 5723
+            }
+          },
+          "9": {
+            "n": 1890,
+            "counts": {
+              "base": 1871
+            }
+          },
+          "10": {
+            "n": 330,
+            "counts": {
+              "base": 329
+            }
+          },
+          "11": {
+            "n": 29,
+            "counts": {
+              "base": 29
+            }
+          },
+          "12": {
+            "n": 1,
+            "counts": {
+              "base": 1
+            }
+          }
+        }
+      }
+    },
+    "public": {
+      "all": {
+        "minimum": 4,
+        "by_rows": {
+          "4": {
+            "n": 4,
+            "counts": {
+              "base": 4,
+              "41A": 0,
+              "42N": 4,
+              "43S": 2,
+              "44T": 4,
+              "45I": 4,
+              "46N": 0,
+              "45H": 4,
+              "46A": 0,
+              "IN": 0,
+              "HA": 0,
+              "ANSTIN": 0,
+              "ANSTHA": 0
+            },
+            "domains": {
+              "41": "DFGJKMPQUVWXYZ",
+              "42": "N",
+              "43": "BDFGHIJMPQRSUVWXYZ",
+              "44": "T",
+              "45": "BDFGHIJMOPQRSUVWXYZ",
+              "46": "K"
+            },
+            "forced": {
+              "direct": {
+                "4": "S",
+                "14": "T",
+                "36": "I",
+                "42": "N",
+                "44": "T",
+                "46": "K",
+                "78": "K",
+                "81": "N",
+                "94": "K"
+              },
+              "extra": {},
+              "unknown": [],
+              "shared": {
+                "41": [],
+                "42": [
+                  26
+                ],
+                "43": [],
+                "44": [
+                  14,
+                  34
+                ],
+                "45": [
+                  93
+                ],
+                "46": [
+                  74,
+                  78,
+                  94
+                ]
+              }
+            }
+          },
+          "5": {
+            "n": 102,
+            "counts": {
+              "base": 102,
+              "41A": 24,
+              "42N": 102,
+              "43S": 30,
+              "44T": 102,
+              "45I": 102,
+              "46N": 34,
+              "45H": 102,
+              "46A": 0,
+              "IN": 34,
+              "HA": 0,
+              "ANSTIN": 0,
+              "ANSTHA": 0
+            },
+            "domains": {
+              "41": "ADFGJKLMPQUVWXYZ",
+              "42": "N",
+              "43": "BDEFGHIJMPQRSUVWXYZ",
+              "44": "T",
+              "45": "BDEFGHIJMOPQRSUVWXYZ",
+              "46": "CDFGJKLMNPQUVWXYZ"
+            }
+          },
+          "6": {
+            "n": 539,
+            "counts": {
+              "base": 539,
+              "41A": 267,
+              "42N": 539,
+              "43S": 116,
+              "44T": 539,
+              "45I": 539,
+              "46N": 309,
+              "45H": 539,
+              "46A": 0,
+              "IN": 309,
+              "HA": 0,
+              "ANSTIN": 32,
+              "ANSTHA": 0
+            },
+            "domains": {
+              "41": "ADFGJKLMPQUVWXYZ",
+              "42": "N",
+              "43": "BDEFGHIJMPQRSUVWXYZ",
+              "44": "T",
+              "45": "BDEFGHIJMOPQRSUVWXYZ",
+              "46": "CDFGJKLMNPQUVWXYZ"
+            }
+          },
+          "7": {
+            "n": 913,
+            "counts": {
+              "base": 913,
+              "41A": 623,
+              "42N": 913,
+              "43S": 147,
+              "44T": 913,
+              "45I": 913,
+              "46N": 663,
+              "45H": 913,
+              "46A": 0,
+              "IN": 663,
+              "HA": 0,
+              "ANSTIN": 74,
+              "ANSTHA": 0
+            },
+            "domains": {
+              "41": "ADFGJKLMPQUVWXYZ",
+              "42": "N",
+              "43": "BDEFGHIJMPQRSUVWXYZ",
+              "44": "T",
+              "45": "BDEFGHIJMOPQRSUVWXYZ",
+              "46": "CDFGJKLMNPQUVWXYZ"
+            }
+          },
+          "8": {
+            "n": 617,
+            "counts": {
+              "base": 617,
+              "41A": 499,
+              "42N": 617,
+              "43S": 74,
+              "44T": 617,
+              "45I": 617,
+              "46N": 511,
+              "45H": 617,
+              "46A": 0,
+              "IN": 511,
+              "HA": 0,
+              "ANSTIN": 52,
+              "ANSTHA": 0
+            },
+            "domains": {
+              "41": "ADFGJKLMPQUVWXYZ",
+              "42": "N",
+              "43": "BDEFGHIJMPQRSUVWXYZ",
+              "44": "T",
+              "45": "BDEFGHIJMOPQRSUVWXYZ",
+              "46": "CDFGJKLMNPQUVWXYZ"
+            }
+          },
+          "9": {
+            "n": 182,
+            "counts": {
+              "base": 182,
+              "41A": 163,
+              "42N": 182,
+              "43S": 15,
+              "44T": 182,
+              "45I": 182,
+              "46N": 164,
+              "45H": 182,
+              "46A": 0,
+              "IN": 164,
+              "HA": 0,
+              "ANSTIN": 13,
+              "ANSTHA": 0
+            },
+            "domains": {
+              "41": "ADFGJKLMPQUVWXYZ",
+              "42": "N",
+              "43": "BDEFGHIJMPQRSUVWXYZ",
+              "44": "T",
+              "45": "BDEFGHIJMOPQRSUVWXYZ",
+              "46": "CDFGJKLMNPQUVWXYZ"
+            }
+          },
+          "10": {
+            "n": 23,
+            "counts": {
+              "base": 23,
+              "41A": 22,
+              "42N": 23,
+              "43S": 1,
+              "44T": 23,
+              "45I": 23,
+              "46N": 22,
+              "45H": 23,
+              "46A": 0,
+              "IN": 22,
+              "HA": 0,
+              "ANSTIN": 1,
+              "ANSTHA": 0
+            },
+            "domains": {
+              "41": "ADFGJKLMPQUVWXYZ",
+              "42": "N",
+              "43": "BDEFGHIJMPQRSUVWXYZ",
+              "44": "T",
+              "45": "BDEFGHIJMOPQRSUVWXYZ",
+              "46": "CDFGJKLMNPQUVWXYZ"
+            },
+            "forced": {
+              "direct": {
+                "4": "S",
+                "14": "T",
+                "36": "I",
+                "42": "N",
+                "44": "T"
+              },
+              "extra": {},
+              "unknown": [],
+              "shared": {
+                "41": [],
+                "42": [
+                  26
+                ],
+                "43": [],
+                "44": [
+                  14,
+                  34
+                ],
+                "45": [
+                  93
+                ],
+                "46": [
+                  78,
+                  94
+                ]
+              }
+            }
+          },
+          "11": {
+            "n": 1,
+            "counts": {
+              "base": 1,
+              "41A": 1,
+              "42N": 1,
+              "43S": 0,
+              "44T": 1,
+              "45I": 1,
+              "46N": 1,
+              "45H": 1,
+              "46A": 0,
+              "IN": 1,
+              "HA": 0,
+              "ANSTIN": 0,
+              "ANSTHA": 0
+            },
+            "domains": {
+              "41": "ADFGJKLMPQUVWXYZ",
+              "42": "N",
+              "43": "BDEFGHIJMPQRUVWXYZ",
+              "44": "T",
+              "45": "BDEFGHIJMOPQRSUVWXYZ",
+              "46": "CDFGJLMNPQUVWXYZ"
+            },
+            "forced": {
+              "direct": {
+                "4": "S",
+                "14": "T",
+                "36": "I",
+                "42": "N",
+                "44": "T"
+              },
+              "extra": {},
+              "unknown": [],
+              "shared": {
+                "41": [],
+                "42": [
+                  26
+                ],
+                "43": [],
+                "44": [
+                  14,
+                  34
+                ],
+                "45": [
+                  93
+                ],
+                "46": [
+                  78,
+                  94
+                ]
+              }
+            }
+          }
+        }
+      },
+      "pure": {
+        "minimum": 4,
+        "by_rows": {
+          "4": {
+            "n": 4,
+            "counts": {
+              "base": 4,
+              "41A": 0,
+              "42N": 4,
+              "43S": 2,
+              "44T": 4,
+              "45I": 4,
+              "46N": 0,
+              "45H": 4,
+              "46A": 0,
+              "IN": 0,
+              "HA": 0,
+              "ANSTIN": 0,
+              "ANSTHA": 0
+            },
+            "domains": {
+              "41": "DFGJKMPQUVWXYZ",
+              "42": "N",
+              "43": "BDFGHIJMPQRSUVWXYZ",
+              "44": "T",
+              "45": "BDFGHIJMOPQRSUVWXYZ",
+              "46": "K"
+            },
+            "forced": {
+              "direct": {
+                "4": "S",
+                "14": "T",
+                "36": "I",
+                "42": "N",
+                "44": "T",
+                "46": "K",
+                "78": "K",
+                "81": "N",
+                "94": "K"
+              },
+              "extra": {},
+              "unknown": [],
+              "shared": {
+                "41": [],
+                "42": [
+                  26
+                ],
+                "43": [],
+                "44": [
+                  14,
+                  34
+                ],
+                "45": [
+                  93
+                ],
+                "46": [
+                  74,
+                  78,
+                  94
+                ]
+              }
+            }
+          },
+          "5": {
+            "n": 64,
+            "counts": {
+              "base": 64,
+              "41A": 24,
+              "42N": 64,
+              "43S": 24,
+              "44T": 64,
+              "45I": 64,
+              "46N": 12,
+              "45H": 64,
+              "46A": 0,
+              "IN": 12,
+              "HA": 0,
+              "ANSTIN": 0,
+              "ANSTHA": 0
+            },
+            "domains": {
+              "41": "ADFGJKLMPQUVWXYZ",
+              "42": "N",
+              "43": "BDEFGHIJMPQRSUVWXYZ",
+              "44": "T",
+              "45": "BDEFGHIJMOPQRSUVWXYZ",
+              "46": "CDFGJKLMNPQUVWXYZ"
+            }
+          },
+          "6": {
+            "n": 296,
+            "counts": {
+              "base": 296,
+              "41A": 168,
+              "42N": 296,
+              "43S": 89,
+              "44T": 296,
+              "45I": 296,
+              "46N": 144,
+              "45H": 296,
+              "46A": 0,
+              "IN": 144,
+              "HA": 0,
+              "ANSTIN": 24,
+              "ANSTHA": 0
+            },
+            "domains": {
+              "41": "ADFGJKLMPQUVWXYZ",
+              "42": "N",
+              "43": "BDEFGHIJMPQRSUVWXYZ",
+              "44": "T",
+              "45": "BDEFGHIJMOPQRSUVWXYZ",
+              "46": "CDFGJKLMNPQUVWXYZ"
+            }
+          },
+          "7": {
+            "n": 488,
+            "counts": {
+              "base": 488,
+              "41A": 344,
+              "42N": 488,
+              "43S": 112,
+              "44T": 488,
+              "45I": 488,
+              "46N": 320,
+              "45H": 488,
+              "46A": 0,
+              "IN": 320,
+              "HA": 0,
+              "ANSTIN": 54,
+              "ANSTHA": 0
+            },
+            "domains": {
+              "41": "ADFGJKLMPQUVWXYZ",
+              "42": "N",
+              "43": "BDEFGHIJMPQRSUVWXYZ",
+              "44": "T",
+              "45": "BDEFGHIJMOPQRSUVWXYZ",
+              "46": "CDFGJKLMNPQUVWXYZ"
+            }
+          },
+          "8": {
+            "n": 351,
+            "counts": {
+              "base": 351,
+              "41A": 282,
+              "42N": 351,
+              "43S": 59,
+              "44T": 351,
+              "45I": 351,
+              "46N": 274,
+              "45H": 351,
+              "46A": 0,
+              "IN": 274,
+              "HA": 0,
+              "ANSTIN": 40,
+              "ANSTHA": 0
+            },
+            "domains": {
+              "41": "ADFGJKLMPQUVWXYZ",
+              "42": "N",
+              "43": "BDEFGHIJMPQRSUVWXYZ",
+              "44": "T",
+              "45": "BDEFGHIJMOPQRSUVWXYZ",
+              "46": "CDFGJKLMNPQUVWXYZ"
+            }
+          },
+          "9": {
+            "n": 118,
+            "counts": {
+              "base": 118,
+              "41A": 104,
+              "42N": 118,
+              "43S": 13,
+              "44T": 118,
+              "45I": 118,
+              "46N": 103,
+              "45H": 118,
+              "46A": 0,
+              "IN": 103,
+              "HA": 0,
+              "ANSTIN": 11,
+              "ANSTHA": 0
+            },
+            "domains": {
+              "41": "ADFGJKLMPQUVWXYZ",
+              "42": "N",
+              "43": "BDEFGHIJMPQRSUVWXYZ",
+              "44": "T",
+              "45": "BDEFGHIJMOPQRSUVWXYZ",
+              "46": "CDFGJKLMNPQUVWXYZ"
+            }
+          },
+          "10": {
+            "n": 18,
+            "counts": {
+              "base": 18,
+              "41A": 17,
+              "42N": 18,
+              "43S": 1,
+              "44T": 18,
+              "45I": 18,
+              "46N": 17,
+              "45H": 18,
+              "46A": 0,
+              "IN": 17,
+              "HA": 0,
+              "ANSTIN": 1,
+              "ANSTHA": 0
+            },
+            "domains": {
+              "41": "ADFGJKLMPQUVWXYZ",
+              "42": "N",
+              "43": "BDEFGHIJMPQRSUVWXYZ",
+              "44": "T",
+              "45": "BDEFGHIJMOPQRSUVWXYZ",
+              "46": "CDFGJKLMNPQUVWXYZ"
+            },
+            "forced": {
+              "direct": {
+                "4": "S",
+                "14": "T",
+                "36": "I",
+                "42": "N",
+                "44": "T"
+              },
+              "extra": {},
+              "unknown": [],
+              "shared": {
+                "41": [],
+                "42": [
+                  26
+                ],
+                "43": [],
+                "44": [
+                  14,
+                  34
+                ],
+                "45": [
+                  93
+                ],
+                "46": [
+                  78,
+                  94
+                ]
+              }
+            }
+          },
+          "11": {
+            "n": 1,
+            "counts": {
+              "base": 1,
+              "41A": 1,
+              "42N": 1,
+              "43S": 0,
+              "44T": 1,
+              "45I": 1,
+              "46N": 1,
+              "45H": 1,
+              "46A": 0,
+              "IN": 1,
+              "HA": 0,
+              "ANSTIN": 0,
+              "ANSTHA": 0
+            },
+            "domains": {
+              "41": "ADFGJKLMPQUVWXYZ",
+              "42": "N",
+              "43": "BDEFGHIJMPQRUVWXYZ",
+              "44": "T",
+              "45": "BDEFGHIJMOPQRSUVWXYZ",
+              "46": "CDFGJLMNPQUVWXYZ"
+            },
+            "forced": {
+              "direct": {
+                "4": "S",
+                "14": "T",
+                "36": "I",
+                "42": "N",
+                "44": "T"
+              },
+              "extra": {},
+              "unknown": [],
+              "shared": {
+                "41": [],
+                "42": [
+                  26
+                ],
+                "43": [],
+                "44": [
+                  14,
+                  34
+                ],
+                "45": [
+                  93
+                ],
+                "46": [
+                  78,
+                  94
+                ]
+              }
+            }
+          }
+        }
+      }
+    },
+    "single": {
+      "ABCDEFGDEHIBIBCJ": {
+        "merged": [
+          [
+            11
+          ],
+          [
+            13
+          ]
+        ],
+        "new": {},
+        "pure": true,
+        "status": {
+          "base": 0,
+          "41A": 0,
+          "42N": 0,
+          "43S": 4,
+          "44T": 0,
+          "45I": 0,
+          "46N": 0,
+          "45H": 0,
+          "46A": 4,
+          "IN": 0,
+          "HA": 4,
+          "ANSTIN": 4,
+          "ANSTHA": 4
+        }
+      },
+      "ABCDEFGDEHIBHBCJ": {
+        "merged": [
+          [
+            10
+          ],
+          [
+            13
+          ]
+        ],
+        "new": {},
+        "pure": false,
+        "status": {
+          "base": 0,
+          "41A": 0,
+          "42N": 0,
+          "43S": 4,
+          "44T": 0,
+          "45I": 0,
+          "46N": 0,
+          "45H": 0,
+          "46A": 4,
+          "IN": 0,
+          "HA": 4,
+          "ANSTIN": 4,
+          "ANSTHA": 4
+        }
+      },
+      "ABCDEFGDEHGBIBCJ": {
+        "merged": [
+          [
+            7
+          ],
+          [
+            11
+          ]
+        ],
+        "new": {
+          "39": "O"
+        },
+        "pure": true,
+        "status": {
+          "base": 0,
+          "41A": 0,
+          "42N": 0,
+          "43S": 4,
+          "44T": 0,
+          "45I": 0,
+          "46N": 0,
+          "45H": 0,
+          "46A": 4,
+          "IN": 0,
+          "HA": 4,
+          "ANSTIN": 4,
+          "ANSTHA": 4
+        }
+      },
+      "ABCDEFGDEHIBGBCJ": {
+        "merged": [
+          [
+            7
+          ],
+          [
+            13
+          ]
+        ],
+        "new": {},
+        "pure": true,
+        "status": {
+          "base": 0,
+          "41A": 0,
+          "42N": 0,
+          "43S": 4,
+          "44T": 0,
+          "45I": 0,
+          "46N": 0,
+          "45H": 0,
+          "46A": 4,
+          "IN": 0,
+          "HA": 4,
+          "ANSTIN": 4,
+          "ANSTHA": 4
+        }
+      },
+      "ABCDEFGDEFHBIBCJ": {
+        "merged": [
+          [
+            6
+          ],
+          [
+            10
+          ]
+        ],
+        "new": {},
+        "pure": true,
+        "status": {
+          "base": 0,
+          "41A": 0,
+          "42N": 0,
+          "43S": 4,
+          "44T": 0,
+          "45I": 0,
+          "46N": 0,
+          "45H": 0,
+          "46A": 4,
+          "IN": 0,
+          "HA": 4,
+          "ANSTIN": 4,
+          "ANSTHA": 4
+        }
+      },
+      "ABCDEFGDEHFBIBCJ": {
+        "merged": [
+          [
+            6
+          ],
+          [
+            11
+          ]
+        ],
+        "new": {},
+        "pure": false,
+        "status": {
+          "base": 0,
+          "41A": 0,
+          "42N": 0,
+          "43S": 4,
+          "44T": 0,
+          "45I": 0,
+          "46N": 0,
+          "45H": 0,
+          "46A": 4,
+          "IN": 0,
+          "HA": 4,
+          "ANSTIN": 4,
+          "ANSTHA": 4
+        }
+      },
+      "ABCDEFGDEHIBFBCJ": {
+        "merged": [
+          [
+            6
+          ],
+          [
+            13
+          ]
+        ],
+        "new": {},
+        "pure": false,
+        "status": {
+          "base": 0,
+          "41A": 0,
+          "42N": 0,
+          "43S": 4,
+          "44T": 0,
+          "45I": 0,
+          "46N": 0,
+          "45H": 0,
+          "46A": 4,
+          "IN": 0,
+          "HA": 4,
+          "ANSTIN": 4,
+          "ANSTHA": 4
+        }
+      },
+      "ABCDEFGDEHIBJBCF": {
+        "merged": [
+          [
+            6
+          ],
+          [
+            16
+          ]
+        ],
+        "new": {},
+        "pure": true,
+        "status": {
+          "base": 0,
+          "41A": 0,
+          "42N": 0,
+          "43S": 4,
+          "44T": 0,
+          "45I": 0,
+          "46N": 0,
+          "45H": 0,
+          "46A": 4,
+          "IN": 0,
+          "HA": 4,
+          "ANSTIN": 4,
+          "ANSTHA": 4
+        }
+      },
+      "ABCDEFEDEGHBIBCJ": {
+        "merged": [
+          [
+            5,
+            9
+          ],
+          [
+            7
+          ]
+        ],
+        "new": {},
+        "pure": true,
+        "status": {
+          "base": 0,
+          "41A": 3,
+          "42N": 0,
+          "43S": 4,
+          "44T": 0,
+          "45I": 0,
+          "46N": 0,
+          "45H": 0,
+          "46A": 4,
+          "IN": 0,
+          "HA": 4,
+          "ANSTIN": 3,
+          "ANSTHA": 3
+        }
+      },
+      "ABCDEFGDEHEBIBCJ": {
+        "merged": [
+          [
+            5,
+            9
+          ],
+          [
+            11
+          ]
+        ],
+        "new": {},
+        "pure": true,
+        "status": {
+          "base": 0,
+          "41A": 0,
+          "42N": 0,
+          "43S": 4,
+          "44T": 0,
+          "45I": 0,
+          "46N": 0,
+          "45H": 0,
+          "46A": 4,
+          "IN": 0,
+          "HA": 4,
+          "ANSTIN": 4,
+          "ANSTHA": 4
+        }
+      },
+      "ABCDEFGDEDHBIBCJ": {
+        "merged": [
+          [
+            4,
+            8
+          ],
+          [
+            10
+          ]
+        ],
+        "new": {},
+        "pure": true,
+        "status": {
+          "base": 0,
+          "41A": 0,
+          "42N": 0,
+          "43S": 4,
+          "44T": 0,
+          "45I": 0,
+          "46N": 0,
+          "45H": 0,
+          "46A": 4,
+          "IN": 0,
+          "HA": 4,
+          "ANSTIN": 4,
+          "ANSTHA": 4
+        }
+      },
+      "ABCDEFGDEHIBJBCD": {
+        "merged": [
+          [
+            4,
+            8
+          ],
+          [
+            16
+          ]
+        ],
+        "new": {},
+        "pure": true,
+        "status": {
+          "base": 0,
+          "41A": 0,
+          "42N": 0,
+          "43S": 4,
+          "44T": 0,
+          "45I": 0,
+          "46N": 0,
+          "45H": 0,
+          "46A": 4,
+          "IN": 0,
+          "HA": 4,
+          "ANSTIN": 4,
+          "ANSTHA": 4
+        }
+      },
+      "ABCDEFGDEHCBIBCJ": {
+        "merged": [
+          [
+            3,
+            15
+          ],
+          [
+            11
+          ]
+        ],
+        "new": {},
+        "pure": true,
+        "status": {
+          "base": 0,
+          "41A": 0,
+          "42N": 0,
+          "43S": 4,
+          "44T": 0,
+          "45I": 0,
+          "46N": 0,
+          "45H": 0,
+          "46A": 4,
+          "IN": 0,
+          "HA": 4,
+          "ANSTIN": 4,
+          "ANSTHA": 4
+        }
+      },
+      "ABCDEFGDEHIBCBCJ": {
+        "merged": [
+          [
+            3,
+            15
+          ],
+          [
+            13
+          ]
+        ],
+        "new": {},
+        "pure": true,
+        "status": {
+          "base": 0,
+          "41A": 0,
+          "42N": 0,
+          "43S": 4,
+          "44T": 0,
+          "45I": 0,
+          "46N": 0,
+          "45H": 0,
+          "46A": 4,
+          "IN": 0,
+          "HA": 4,
+          "ANSTIN": 4,
+          "ANSTHA": 4
+        }
+      },
+      "ABCBDEFBDGHBIBCJ": {
+        "merged": [
+          [
+            2,
+            12,
+            14
+          ],
+          [
+            4,
+            8
+          ]
+        ],
+        "new": {
+          "18": "O",
+          "40": "T",
+          "62": "O"
+        },
+        "pure": true,
+        "status": {
+          "base": 0,
+          "41A": 0,
+          "42N": 0,
+          "43S": 4,
+          "44T": 0,
+          "45I": 0,
+          "46N": 0,
+          "45H": 0,
+          "46A": 4,
+          "IN": 0,
+          "HA": 4,
+          "ANSTIN": 4,
+          "ANSTHA": 4
+        }
+      },
+      "ABCDEBFDEGHBIBCJ": {
+        "merged": [
+          [
+            2,
+            12,
+            14
+          ],
+          [
+            6
+          ]
+        ],
+        "new": {
+          "18": "E",
+          "62": "E"
+        },
+        "pure": true,
+        "status": {
+          "base": 0,
+          "41A": 0,
+          "42N": 0,
+          "43S": 4,
+          "44T": 0,
+          "45I": 0,
+          "46N": 0,
+          "45H": 0,
+          "46A": 4,
+          "IN": 0,
+          "HA": 4,
+          "ANSTIN": 4,
+          "ANSTHA": 4
+        }
+      },
+      "ABCDEFGDEBHBIBCJ": {
+        "merged": [
+          [
+            2,
+            12,
+            14
+          ],
+          [
+            10
+          ]
+        ],
+        "new": {
+          "46": "K",
+          "78": "K",
+          "94": "K"
+        },
+        "pure": true,
+        "status": {
+          "base": 0,
+          "41A": 0,
+          "42N": 0,
+          "43S": 4,
+          "44T": 0,
+          "45I": 0,
+          "46N": 2,
+          "45H": 0,
+          "46A": 2,
+          "IN": 2,
+          "HA": 2,
+          "ANSTIN": 2,
+          "ANSTHA": 2
+        }
+      },
+      "ABCDAEFDAGHBIBCJ": {
+        "merged": [
+          [
+            1
+          ],
+          [
+            5,
+            9
+          ]
+        ],
+        "new": {
+          "81": "N"
+        },
+        "pure": true,
+        "status": {
+          "base": 0,
+          "41A": 0,
+          "42N": 0,
+          "43S": 4,
+          "44T": 0,
+          "45I": 0,
+          "46N": 0,
+          "45H": 0,
+          "46A": 4,
+          "IN": 0,
+          "HA": 4,
+          "ANSTIN": 4,
+          "ANSTHA": 4
+        }
+      },
+      "ABCDEFADEGHBIBCJ": {
+        "merged": [
+          [
+            1
+          ],
+          [
+            7
+          ]
+        ],
+        "new": {},
+        "pure": true,
+        "status": {
+          "base": 0,
+          "41A": 0,
+          "42N": 0,
+          "43S": 4,
+          "44T": 0,
+          "45I": 0,
+          "46N": 0,
+          "45H": 0,
+          "46A": 4,
+          "IN": 0,
+          "HA": 4,
+          "ANSTIN": 4,
+          "ANSTHA": 4
+        }
+      },
+      "ABCDEFGDEAHBIBCJ": {
+        "merged": [
+          [
+            1
+          ],
+          [
+            10
+          ]
+        ],
+        "new": {},
+        "pure": false,
+        "status": {
+          "base": 0,
+          "41A": 0,
+          "42N": 0,
+          "43S": 4,
+          "44T": 0,
+          "45I": 0,
+          "46N": 0,
+          "45H": 0,
+          "46A": 4,
+          "IN": 0,
+          "HA": 4,
+          "ANSTIN": 4,
+          "ANSTHA": 4
+        }
+      },
+      "ABCDEFGDEHABIBCJ": {
+        "merged": [
+          [
+            1
+          ],
+          [
+            11
+          ]
+        ],
+        "new": {
+          "43": "S"
+        },
+        "pure": true,
+        "status": {
+          "base": 0,
+          "41A": 0,
+          "42N": 0,
+          "43S": 0,
+          "44T": 0,
+          "45I": 0,
+          "46N": 0,
+          "45H": 0,
+          "46A": 4,
+          "IN": 0,
+          "HA": 4,
+          "ANSTIN": 0,
+          "ANSTHA": 4
+        }
+      },
+      "ABCDEFGDEHIBABCJ": {
+        "merged": [
+          [
+            1
+          ],
+          [
+            13
+          ]
+        ],
+        "new": {
+          "97": "T"
+        },
+        "pure": true,
+        "status": {
+          "base": 0,
+          "41A": 0,
+          "42N": 0,
+          "43S": 4,
+          "44T": 0,
+          "45I": 0,
+          "46N": 0,
+          "45H": 0,
+          "46A": 4,
+          "IN": 0,
+          "HA": 4,
+          "ANSTIN": 4,
+          "ANSTHA": 4
+        }
+      },
+      "ABCDEFGDEHIBJBCA": {
+        "merged": [
+          [
+            1
+          ],
+          [
+            16
+          ]
+        ],
+        "new": {},
+        "pure": false,
+        "status": {
+          "base": 0,
+          "41A": 0,
+          "42N": 0,
+          "43S": 4,
+          "44T": 0,
+          "45I": 0,
+          "46N": 0,
+          "45H": 0,
+          "46A": 4,
+          "IN": 0,
+          "HA": 4,
+          "ANSTIN": 4,
+          "ANSTHA": 4
+        }
+      }
+    },
+    "controls": {
+      "actual_shuffled": {
+        "minima": {
+          "4": 1
+        },
+        "totals": {
+          "n": 1,
+          "front_ok": 1,
+          "holdout_hits": 0,
+          "holdout_misses": 3,
+          "full_ok": 1,
+          "minimum_base": 1,
+          "minimum_41A": 1,
+          "minimum_42N": 0,
+          "minimum_43S": 1,
+          "minimum_44T": 0,
+          "minimum_45I": 1,
+          "minimum_46N": 0,
+          "minimum_45H": 1,
+          "minimum_46A": 0,
+          "minimum_IN": 0,
+          "minimum_HA": 0,
+          "minimum_ANSTIN": 0,
+          "minimum_ANSTHA": 0
+        }
+      },
+      "positive": {
+        "minima": {
+          "4": 6,
+          "5": 2,
+          "6": 1,
+          "2": 1,
+          "3": 2
+        },
+        "totals": {
+          "n": 12,
+          "front_ok": 12,
+          "holdout_hits": 7,
+          "holdout_misses": 4,
+          "full_ok": 12,
+          "minimum_base": 12,
+          "minimum_41A": 2,
+          "minimum_42N": 0,
+          "minimum_43S": 2,
+          "minimum_44T": 4,
+          "minimum_45I": 3,
+          "minimum_46N": 4,
+          "minimum_45H": 3,
+          "minimum_46A": 2,
+          "minimum_IN": 2,
+          "minimum_HA": 0,
+          "minimum_ANSTIN": 0,
+          "minimum_ANSTHA": 0,
+          "rows_match": 3,
+          "prior": 372,
+          "any_wrong": 3,
+          "added_wrong": 7,
+          "added_right": 1
+        }
+      },
+      "negative": {
+        "minima": {
+          "4": 6,
+          "5": 2,
+          "6": 1,
+          "2": 1,
+          "3": 1,
+          "None": 1
+        },
+        "totals": {
+          "n": 12,
+          "front_ok": 12,
+          "holdout_hits": 7,
+          "holdout_misses": 8,
+          "full_ok": 11,
+          "minimum_base": 11,
+          "minimum_41A": 2,
+          "minimum_42N": 2,
+          "minimum_43S": 2,
+          "minimum_44T": 5,
+          "minimum_45I": 6,
+          "minimum_46N": 3,
+          "minimum_45H": 6,
+          "minimum_46A": 3,
+          "minimum_IN": 3,
+          "minimum_HA": 2,
+          "minimum_ANSTIN": 0,
+          "minimum_ANSTHA": 0
+        }
+      }
+    }
+  },
+  "both24": {
+    "graph": {
+      "groups": [
+        [
+          1
+        ],
+        [
+          2
+        ],
+        [
+          3,
+          9,
+          11,
+          13,
+          15,
+          19
+        ],
+        [
+          4,
+          10,
+          14,
+          18,
+          20
+        ],
+        [
+          5
+        ],
+        [
+          6,
+          22
+        ],
+        [
+          7,
+          23
+        ],
+        [
+          8,
+          12
+        ],
+        [
+          16
+        ],
+        [
+          17
+        ],
+        [
+          21
+        ],
+        [
+          24
+        ]
+      ],
+      "edges": [
+        [
+          1,
+          3,
+          25,
+          67,
+          "one_cipher_two_plain"
+        ],
+        [
+          1,
+          4,
+          4,
+          97,
+          "parity"
+        ],
+        [
+          1,
+          5,
+          25,
+          29,
+          "one_plain_two_cipher"
+        ],
+        [
+          1,
+          6,
+          1,
+          6,
+          "parity"
+        ],
+        [
+          1,
+          8,
+          1,
+          8,
+          "parity"
+        ],
+        [
+          1,
+          12,
+          24,
+          97,
+          "parity"
+        ],
+        [
+          2,
+          3,
+          2,
+          13,
+          "parity"
+        ],
+        [
+          2,
+          5,
+          53,
+          74,
+          "parity"
+        ],
+        [
+          2,
+          8,
+          32,
+          74,
+          "one_cipher_two_plain"
+        ],
+        [
+          2,
+          11,
+          26,
+          69,
+          "one_plain_two_cipher"
+        ],
+        [
+          3,
+          4,
+          9,
+          76,
+          "parity"
+        ],
+        [
+          3,
+          6,
+          3,
+          46,
+          "parity"
+        ],
+        [
+          3,
+          7,
+          67,
+          71,
+          "one_plain_two_cipher"
+        ],
+        [
+          3,
+          8,
+          3,
+          32,
+          "parity"
+        ],
+        [
+          3,
+          9,
+          11,
+          88,
+          "parity"
+        ],
+        [
+          3,
+          12,
+          24,
+          33,
+          "one_plain_two_cipher"
+        ],
+        [
+          4,
+          5,
+          4,
+          29,
+          "parity"
+        ],
+        [
+          4,
+          7,
+          31,
+          76,
+          "parity"
+        ],
+        [
+          4,
+          10,
+          10,
+          89,
+          "parity"
+        ],
+        [
+          4,
+          11,
+          38,
+          69,
+          "parity"
+        ],
+        [
+          5,
+          6,
+          46,
+          53,
+          "parity"
+        ],
+        [
+          5,
+          8,
+          32,
+          53,
+          "parity"
+        ],
+        [
+          5,
+          9,
+          5,
+          88,
+          "parity"
+        ],
+        [
+          5,
+          12,
+          24,
+          29,
+          "one_cipher_two_plain"
+        ],
+        [
+          6,
+          7,
+          22,
+          31,
+          "one_plain_two_cipher"
+        ],
+        [
+          6,
+          9,
+          30,
+          64,
+          "one_cipher_two_plain"
+        ],
+        [
+          6,
+          10,
+          22,
+          65,
+          "one_plain_two_cipher"
+        ],
+        [
+          6,
+          12,
+          22,
+          72,
+          "one_cipher_two_plain"
+        ],
+        [
+          7,
+          8,
+          7,
+          80,
+          "parity"
+        ],
+        [
+          7,
+          9,
+          16,
+          23,
+          "parity"
+        ],
+        [
+          7,
+          10,
+          31,
+          65,
+          "one_plain_two_cipher"
+        ],
+        [
+          7,
+          12,
+          47,
+          48,
+          "parity"
+        ],
+        [
+          8,
+          10,
+          17,
+          60,
+          "parity"
+        ],
+        [
+          8,
+          11,
+          36,
+          69,
+          "parity"
+        ]
+      ],
+      "odd": {
+        "vertices": 6,
+        "edges": 4,
+        "by_rows": [
+          0,
+          0,
+          2,
+          22,
+          31,
+          11,
+          1
+        ]
+      },
+      "even": {
+        "vertices": 6,
+        "edges": 3,
+        "by_rows": [
+          0,
+          0,
+          4,
+          32,
+          38,
+          12,
+          1
+        ]
+      },
+      "four": {
+        "independent": true,
+        "phases": [
+          [
+            1
+          ],
+          [
+            5
+          ],
+          [
+            22
+          ],
+          [
+            24
+          ]
+        ],
+        "witnesses": [
+          [
+            25,
+            29,
+            "one_plain_two_cipher"
+          ],
+          [
+            70,
+            73,
+            "one_plain_two_cipher"
+          ],
+          [
+            24,
+            97,
+            "parity"
+          ],
+          [
+            46,
+            53,
+            "parity"
+          ],
+          [
+            24,
+            29,
+            "one_cipher_two_plain"
+          ],
+          [
+            22,
+            72,
+            "one_cipher_two_plain"
+          ]
+        ]
+      }
+    },
+    "minimum_keys": [
+      "AABCBCACBCBCBCBDBCBCBCAD",
+      "AABCBCACBCBCBCBDBCBCDCAD",
+      "AABCBCACBCBCBCBDDCBCBCAD",
+      "AABCBCACBCBCBCBDDCBCDCAD",
+      "AABCBCADBCBDBCBDBCBCBCAD",
+      "AABCBDACBCBCBCBCBCBCBDAC",
+      "AABCBDACBCBCBCBCBCBCDDAC",
+      "AABCBDADBCBDBCBCBCBCBDAC",
+      "ABCBCBADCBCDCBCDCBCBABAD",
+      "ABCBCBADCBCDCBCDCBCBCBAD",
+      "ABCBCDADCBCDCBCBCBCBADAB",
+      "ABCBCDADCBCDCBCBCBCBCDAB",
+      "ABCDCBADCDCDCDCDCDCDABAD",
+      "ABCDCBADCDCDCDCDCDCDCBAD",
+      "ABCDCDADCDCDCDCBBDCDADAB",
+      "ABCDCDADCDCDCDCBBDCDCDAB",
+      "ABCDCDADCDCDCDCBCDCDADAB",
+      "ABCDCDADCDCDCDCBCDCDCDAB"
+    ],
+    "front": {
+      "all": {
+        "minimum": 3,
+        "by_rows": {
+          "3": {
+            "n": 32,
+            "counts": {
+              "base": 24
+            },
+            "forced": {
+              "direct": {
+                "66": "R",
+                "72": "E"
+              },
+              "extra": {},
+              "unknown": [],
+              "hit": 1,
+              "miss": 1
+            }
+          },
+          "4": {
+            "n": 1326,
+            "counts": {
+              "base": 900
+            }
+          },
+          "5": {
+            "n": 9992,
+            "counts": {
+              "base": 7068
+            }
+          },
+          "6": {
+            "n": 25791,
+            "counts": {
+              "base": 19622
+            }
+          },
+          "7": {
+            "n": 28684,
+            "counts": {
+              "base": 23383
+            }
+          },
+          "8": {
+            "n": 15439,
+            "counts": {
+              "base": 13352
+            }
+          },
+          "9": {
+            "n": 4242,
+            "counts": {
+              "base": 3852
+            }
+          },
+          "10": {
+            "n": 596,
+            "counts": {
+              "base": 563
+            }
+          },
+          "11": {
+            "n": 40,
+            "counts": {
+              "base": 39
+            }
+          },
+          "12": {
+            "n": 1,
+            "counts": {
+              "base": 1
+            }
+          }
+        }
+      },
+      "pure": {
+        "minimum": 3,
+        "by_rows": {
+          "3": {
+            "n": 16,
+            "counts": {
+              "base": 8
+            },
+            "forced": {
+              "direct": {
+                "64": "H",
+                "66": "R",
+                "72": "E",
+                "74": "A"
+              },
+              "extra": {},
+              "unknown": [],
+              "hit": 1,
+              "miss": 3
+            }
+          },
+          "4": {
+            "n": 561,
+            "counts": {
+              "base": 294
+            }
+          },
+          "5": {
+            "n": 3510,
+            "counts": {
+              "base": 2192
+            }
+          },
+          "6": {
+            "n": 8609,
+            "counts": {
+              "base": 6099
+            }
+          },
+          "7": {
+            "n": 9850,
+            "counts": {
+              "base": 7654
+            }
+          },
+          "8": {
+            "n": 5857,
+            "counts": {
+              "base": 4889
+            }
+          },
+          "9": {
+            "n": 1890,
+            "counts": {
+              "base": 1671
+            }
+          },
+          "10": {
+            "n": 330,
+            "counts": {
+              "base": 306
+            }
+          },
+          "11": {
+            "n": 29,
+            "counts": {
+              "base": 28
+            }
+          },
+          "12": {
+            "n": 1,
+            "counts": {
+              "base": 1
+            }
+          }
+        }
+      }
+    },
+    "public": {
+      "all": {
+        "minimum": 4,
+        "by_rows": {
+          "4": {
+            "n": 18,
+            "counts": {
+              "base": 18,
+              "41A": 18,
+              "42N": 4,
+              "43S": 18,
+              "44T": 18,
+              "45I": 18,
+              "46N": 2,
+              "45H": 17,
+              "46A": 11,
+              "IN": 2,
+              "HA": 11,
+              "ANSTIN": 0,
+              "ANSTHA": 2
+            },
+            "domains": {
+              "41": "ACDFGJKLMNPQTUVWXYZ",
+              "42": "CDFGJKLMNPQUVWXYZ",
+              "43": "S",
+              "44": "T",
+              "45": "BDFGHIJMOPQRSUVWXYZ",
+              "46": "ADFGJKLMNPQTUVWXYZ"
+            },
+            "forced": {
+              "direct": {
+                "14": "T",
+                "38": "I",
+                "39": "O",
+                "43": "S",
+                "44": "T",
+                "47": "L",
+                "79": "L"
+              },
+              "extra": {},
+              "unknown": [],
+              "shared": {
+                "41": [],
+                "42": [],
+                "43": [
+                  33
+                ],
+                "44": [
+                  14,
+                  34
+                ],
+                "45": [
+                  93
+                ],
+                "46": [
+                  78,
+                  94
+                ]
+              }
+            }
+          },
+          "5": {
+            "n": 544,
+            "counts": {
+              "base": 544,
+              "41A": 544,
+              "42N": 116,
+              "43S": 544,
+              "44T": 544,
+              "45I": 544,
+              "46N": 130,
+              "45H": 507,
+              "46A": 265,
+              "IN": 130,
+              "HA": 265,
+              "ANSTIN": 8,
+              "ANSTHA": 52
+            },
+            "domains": {
+              "41": "ACDFGJKLMNPQTUVWXYZ",
+              "42": "CDFGJKLMNPQUVWXYZ",
+              "43": "S",
+              "44": "T",
+              "45": "BDEFGHIJMOPQRSUVWXYZ",
+              "46": "ADFGJKLMNPQTUVWXYZ"
+            }
+          },
+          "6": {
+            "n": 3136,
+            "counts": {
+              "base": 3136,
+              "41A": 3136,
+              "42N": 622,
+              "43S": 3136,
+              "44T": 3136,
+              "45I": 3136,
+              "46N": 1178,
+              "45H": 2877,
+              "46A": 1123,
+              "IN": 1178,
+              "HA": 1123,
+              "ANSTIN": 142,
+              "ANSTHA": 217
+            },
+            "domains": {
+              "41": "ACDFGJKLMNPQTUVWXYZ",
+              "42": "CDFGJKLMNPQUVWXYZ",
+              "43": "S",
+              "44": "T",
+              "45": "BDEFGHIJMOPQRSUVWXYZ",
+              "46": "ADFGJKLMNPQTUVWXYZ"
+            }
+          },
+          "7": {
+            "n": 6096,
+            "counts": {
+              "base": 6096,
+              "41A": 6096,
+              "42N": 1031,
+              "43S": 6096,
+              "44T": 6096,
+              "45I": 6096,
+              "46N": 3040,
+              "45H": 5554,
+              "46A": 1576,
+              "IN": 3040,
+              "HA": 1576,
+              "ANSTIN": 418,
+              "ANSTHA": 260
+            },
+            "domains": {
+              "41": "ACDFGJKLMNPQTUVWXYZ",
+              "42": "CDFGJKLMNPQUVWXYZ",
+              "43": "S",
+              "44": "T",
+              "45": "BDEFGHIJMOPQRSUVWXYZ",
+              "46": "ADFGJKLMNPQTUVWXYZ"
+            }
+          },
+          "8": {
+            "n": 5040,
+            "counts": {
+              "base": 5040,
+              "41A": 5040,
+              "42N": 681,
+              "43S": 5040,
+              "44T": 5040,
+              "45I": 5040,
+              "46N": 3073,
+              "45H": 4605,
+              "46A": 911,
+              "IN": 3073,
+              "HA": 911,
+              "ANSTIN": 393,
+              "ANSTHA": 114
+            },
+            "domains": {
+              "41": "ACDFGJKLMNPQTUVWXYZ",
+              "42": "CDFGJKLMNPQUVWXYZ",
+              "43": "S",
+              "44": "T",
+              "45": "BDEFGHIJMOPQRSUVWXYZ",
+              "46": "ADFGJKLMNPQTUVWXYZ"
+            }
+          },
+          "9": {
+            "n": 1963,
+            "counts": {
+              "base": 1963,
+              "41A": 1963,
+              "42N": 196,
+              "43S": 1963,
+              "44T": 1963,
+              "45I": 1963,
+              "46N": 1399,
+              "45H": 1815,
+              "46A": 234,
+              "IN": 1399,
+              "HA": 234,
+              "ANSTIN": 144,
+              "ANSTHA": 19
+            },
+            "domains": {
+              "41": "ACDFGJKLMNPQTUVWXYZ",
+              "42": "CDFGJKLMNPQUVWXYZ",
+              "43": "S",
+              "44": "T",
+              "45": "BDEFGHIJMOPQRSUVWXYZ",
+              "46": "ADFGJKLMNPQTUVWXYZ"
+            }
+          },
+          "10": {
+            "n": 370,
+            "counts": {
+              "base": 370,
+              "41A": 370,
+              "42N": 24,
+              "43S": 370,
+              "44T": 370,
+              "45I": 370,
+              "46N": 300,
+              "45H": 349,
+              "46A": 26,
+              "IN": 300,
+              "HA": 26,
+              "ANSTIN": 21,
+              "ANSTHA": 1
+            },
+            "domains": {
+              "41": "ACDFGJKLMNPQTUVWXYZ",
+              "42": "CDFGJKLMNPQUVWXYZ",
+              "43": "S",
+              "44": "T",
+              "45": "BDEFGHIJMOPQRSUVWXYZ",
+              "46": "ADFGJKLMNPQTUVWXYZ"
+            }
+          },
+          "11": {
+            "n": 32,
+            "counts": {
+              "base": 32,
+              "41A": 32,
+              "42N": 1,
+              "43S": 32,
+              "44T": 32,
+              "45I": 32,
+              "46N": 29,
+              "45H": 31,
+              "46A": 1,
+              "IN": 29,
+              "HA": 1,
+              "ANSTIN": 1,
+              "ANSTHA": 0
+            },
+            "domains": {
+              "41": "ACDFGJKLMNPQTUVWXYZ",
+              "42": "CDFGJKLMNPQUVWXYZ",
+              "43": "S",
+              "44": "T",
+              "45": "BDEFGHIJMOPQRSUVWXYZ",
+              "46": "ADFGJKLMNPQTUVWXYZ"
+            },
+            "forced": {
+              "direct": {
+                "14": "T",
+                "38": "I",
+                "39": "O",
+                "43": "S",
+                "44": "T",
+                "47": "L",
+                "79": "L"
+              },
+              "extra": {},
+              "unknown": [],
+              "shared": {
+                "41": [],
+                "42": [],
+                "43": [
+                  33
+                ],
+                "44": [
+                  14,
+                  34
+                ],
+                "45": [
+                  93
+                ],
+                "46": [
+                  78,
+                  94
+                ]
+              }
+            }
+          },
+          "12": {
+            "n": 1,
+            "counts": {
+              "base": 1,
+              "41A": 1,
+              "42N": 0,
+              "43S": 1,
+              "44T": 1,
+              "45I": 1,
+              "46N": 1,
+              "45H": 1,
+              "46A": 0,
+              "IN": 1,
+              "HA": 0,
+              "ANSTIN": 0,
+              "ANSTHA": 0
+            },
+            "domains": {
+              "41": "ACDFGJKLMNPQTUVWXYZ",
+              "42": "CDFGJKLMPQUVWXYZ",
+              "43": "S",
+              "44": "T",
+              "45": "BDEFGHIJMOPQRSUVWXYZ",
+              "46": "DFGJLMNPQTUVWXYZ"
+            },
+            "forced": {
+              "direct": {
+                "14": "T",
+                "38": "I",
+                "39": "O",
+                "43": "S",
+                "44": "T",
+                "47": "L",
+                "79": "L"
+              },
+              "extra": {},
+              "unknown": [],
+              "shared": {
+                "41": [],
+                "42": [],
+                "43": [
+                  33
+                ],
+                "44": [
+                  14,
+                  34
+                ],
+                "45": [
+                  93
+                ],
+                "46": [
+                  78,
+                  94
+                ]
+              }
+            }
+          }
+        }
+      },
+      "pure": {
+        "minimum": 4,
+        "by_rows": {
+          "4": {
+            "n": 8,
+            "counts": {
+              "base": 8,
+              "41A": 8,
+              "42N": 4,
+              "43S": 8,
+              "44T": 8,
+              "45I": 8,
+              "46N": 0,
+              "45H": 8,
+              "46A": 4,
+              "IN": 0,
+              "HA": 4,
+              "ANSTIN": 0,
+              "ANSTHA": 2
+            },
+            "domains": {
+              "41": "ACDFGJKMNPQUVWXYZ",
+              "42": "CDFGJKLMNPQUVWXYZ",
+              "43": "S",
+              "44": "T",
+              "45": "BDFGHIJMOPQRSUVWXYZ",
+              "46": "AK"
+            },
+            "forced": {
+              "direct": {
+                "14": "T",
+                "38": "I",
+                "39": "O",
+                "43": "S",
+                "44": "T",
+                "47": "L",
+                "79": "L"
+              },
+              "extra": {},
+              "unknown": [],
+              "shared": {
+                "41": [],
+                "42": [],
+                "43": [
+                  33
+                ],
+                "44": [
+                  14,
+                  34
+                ],
+                "45": [
+                  93
+                ],
+                "46": [
+                  78,
+                  94
+                ]
+              }
+            }
+          },
+          "5": {
+            "n": 152,
+            "counts": {
+              "base": 152,
+              "41A": 152,
+              "42N": 64,
+              "43S": 152,
+              "44T": 152,
+              "45I": 152,
+              "46N": 24,
+              "45H": 152,
+              "46A": 64,
+              "IN": 24,
+              "HA": 64,
+              "ANSTIN": 8,
+              "ANSTHA": 28
+            },
+            "domains": {
+              "41": "ACDFGJKLMNPQTUVWXYZ",
+              "42": "CDFGJKLMNPQUVWXYZ",
+              "43": "S",
+              "44": "T",
+              "45": "BDEFGHIJMOPQRSUVWXYZ",
+              "46": "ADFGJKLMNPQTUVWXYZ"
+            }
+          },
+          "6": {
+            "n": 904,
+            "counts": {
+              "base": 904,
+              "41A": 904,
+              "42N": 296,
+              "43S": 904,
+              "44T": 904,
+              "45I": 904,
+              "46N": 312,
+              "45H": 904,
+              "46A": 296,
+              "IN": 312,
+              "HA": 296,
+              "ANSTIN": 98,
+              "ANSTHA": 99
+            },
+            "domains": {
+              "41": "ACDFGJKLMNPQTUVWXYZ",
+              "42": "CDFGJKLMNPQUVWXYZ",
+              "43": "S",
+              "44": "T",
+              "45": "BDEFGHIJMOPQRSUVWXYZ",
+              "46": "ADFGJKLMNPQTUVWXYZ"
+            }
+          },
+          "7": {
+            "n": 1896,
+            "counts": {
+              "base": 1896,
+              "41A": 1896,
+              "42N": 488,
+              "43S": 1896,
+              "44T": 1896,
+              "45I": 1896,
+              "46N": 920,
+              "45H": 1896,
+              "46A": 488,
+              "IN": 920,
+              "HA": 488,
+              "ANSTIN": 236,
+              "ANSTHA": 126
+            },
+            "domains": {
+              "41": "ACDFGJKLMNPQTUVWXYZ",
+              "42": "CDFGJKLMNPQUVWXYZ",
+              "43": "S",
+              "44": "T",
+              "45": "BDEFGHIJMOPQRSUVWXYZ",
+              "46": "ADFGJKLMNPQTUVWXYZ"
+            }
+          },
+          "8": {
+            "n": 1800,
+            "counts": {
+              "base": 1800,
+              "41A": 1800,
+              "42N": 351,
+              "43S": 1800,
+              "44T": 1800,
+              "45I": 1800,
+              "46N": 1098,
+              "45H": 1800,
+              "46A": 351,
+              "IN": 1098,
+              "HA": 351,
+              "ANSTIN": 221,
+              "ANSTHA": 65
+            },
+            "domains": {
+              "41": "ACDFGJKLMNPQTUVWXYZ",
+              "42": "CDFGJKLMNPQUVWXYZ",
+              "43": "S",
+              "44": "T",
+              "45": "BDEFGHIJMOPQRSUVWXYZ",
+              "46": "ADFGJKLMNPQTUVWXYZ"
+            }
+          },
+          "9": {
+            "n": 844,
+            "counts": {
+              "base": 844,
+              "41A": 844,
+              "42N": 118,
+              "43S": 844,
+              "44T": 844,
+              "45I": 844,
+              "46N": 608,
+              "45H": 844,
+              "46A": 118,
+              "IN": 608,
+              "HA": 118,
+              "ANSTIN": 90,
+              "ANSTHA": 14
+            },
+            "domains": {
+              "41": "ACDFGJKLMNPQTUVWXYZ",
+              "42": "CDFGJKLMNPQUVWXYZ",
+              "43": "S",
+              "44": "T",
+              "45": "BDEFGHIJMOPQRSUVWXYZ",
+              "46": "ADFGJKLMNPQTUVWXYZ"
+            }
+          },
+          "10": {
+            "n": 201,
+            "counts": {
+              "base": 201,
+              "41A": 201,
+              "42N": 18,
+              "43S": 201,
+              "44T": 201,
+              "45I": 201,
+              "46N": 165,
+              "45H": 201,
+              "46A": 18,
+              "IN": 165,
+              "HA": 18,
+              "ANSTIN": 16,
+              "ANSTHA": 1
+            },
+            "domains": {
+              "41": "ACDFGJKLMNPQTUVWXYZ",
+              "42": "CDFGJKLMNPQUVWXYZ",
+              "43": "S",
+              "44": "T",
+              "45": "BDEFGHIJMOPQRSUVWXYZ",
+              "46": "ADFGJKLMNPQTUVWXYZ"
+            }
+          },
+          "11": {
+            "n": 23,
+            "counts": {
+              "base": 23,
+              "41A": 23,
+              "42N": 1,
+              "43S": 23,
+              "44T": 23,
+              "45I": 23,
+              "46N": 21,
+              "45H": 23,
+              "46A": 1,
+              "IN": 21,
+              "HA": 1,
+              "ANSTIN": 1,
+              "ANSTHA": 0
+            },
+            "domains": {
+              "41": "ACDFGJKLMNPQTUVWXYZ",
+              "42": "CDFGJKLMNPQUVWXYZ",
+              "43": "S",
+              "44": "T",
+              "45": "BDEFGHIJMOPQRSUVWXYZ",
+              "46": "ADFGJKLMNPQTUVWXYZ"
+            },
+            "forced": {
+              "direct": {
+                "14": "T",
+                "38": "I",
+                "39": "O",
+                "43": "S",
+                "44": "T",
+                "47": "L",
+                "79": "L"
+              },
+              "extra": {},
+              "unknown": [],
+              "shared": {
+                "41": [],
+                "42": [],
+                "43": [
+                  33
+                ],
+                "44": [
+                  14,
+                  34
+                ],
+                "45": [
+                  93
+                ],
+                "46": [
+                  78,
+                  94
+                ]
+              }
+            }
+          },
+          "12": {
+            "n": 1,
+            "counts": {
+              "base": 1,
+              "41A": 1,
+              "42N": 0,
+              "43S": 1,
+              "44T": 1,
+              "45I": 1,
+              "46N": 1,
+              "45H": 1,
+              "46A": 0,
+              "IN": 1,
+              "HA": 0,
+              "ANSTIN": 0,
+              "ANSTHA": 0
+            },
+            "domains": {
+              "41": "ACDFGJKLMNPQTUVWXYZ",
+              "42": "CDFGJKLMPQUVWXYZ",
+              "43": "S",
+              "44": "T",
+              "45": "BDEFGHIJMOPQRSUVWXYZ",
+              "46": "DFGJLMNPQTUVWXYZ"
+            },
+            "forced": {
+              "direct": {
+                "14": "T",
+                "38": "I",
+                "39": "O",
+                "43": "S",
+                "44": "T",
+                "47": "L",
+                "79": "L"
+              },
+              "extra": {},
+              "unknown": [],
+              "shared": {
+                "41": [],
+                "42": [],
+                "43": [
+                  33
+                ],
+                "44": [
+                  14,
+                  34
+                ],
+                "45": [
+                  93
+                ],
+                "46": [
+                  78,
+                  94
+                ]
+              }
+            }
+          }
+        }
+      }
+    },
+    "single": {
+      "ABCDEFGHCDCHCDCIJDCDKFGK": {
+        "merged": [
+          [
+            21
+          ],
+          [
+            24
+          ]
+        ],
+        "new": {},
+        "pure": false,
+        "status": {
+          "base": 0,
+          "41A": 0,
+          "42N": 4,
+          "43S": 0,
+          "44T": 0,
+          "45I": 0,
+          "46N": 0,
+          "45H": 0,
+          "46A": 4,
+          "IN": 0,
+          "HA": 4,
+          "ANSTIN": 4,
+          "ANSTHA": 4
+        }
+      },
+      "ABCDEFGHCDCHCDCIJDCDJFGK": {
+        "merged": [
+          [
+            17
+          ],
+          [
+            21
+          ]
+        ],
+        "new": {},
+        "pure": true,
+        "status": {
+          "base": 0,
+          "41A": 0,
+          "42N": 4,
+          "43S": 0,
+          "44T": 0,
+          "45I": 0,
+          "46N": 0,
+          "45H": 0,
+          "46A": 4,
+          "IN": 0,
+          "HA": 4,
+          "ANSTIN": 4,
+          "ANSTHA": 4
+        }
+      },
+      "ABCDEFGHCDCHCDCIJDCDKFGJ": {
+        "merged": [
+          [
+            17
+          ],
+          [
+            24
+          ]
+        ],
+        "new": {},
+        "pure": false,
+        "status": {
+          "base": 0,
+          "41A": 0,
+          "42N": 4,
+          "43S": 0,
+          "44T": 0,
+          "45I": 0,
+          "46N": 0,
+          "45H": 0,
+          "46A": 4,
+          "IN": 0,
+          "HA": 4,
+          "ANSTIN": 4,
+          "ANSTHA": 4
+        }
+      },
+      "ABCDEFGHCDCHCDCIIDCDJFGK": {
+        "merged": [
+          [
+            16
+          ],
+          [
+            17
+          ]
+        ],
+        "new": {},
+        "pure": false,
+        "status": {
+          "base": 0,
+          "41A": 0,
+          "42N": 4,
+          "43S": 0,
+          "44T": 0,
+          "45I": 0,
+          "46N": 0,
+          "45H": 0,
+          "46A": 4,
+          "IN": 0,
+          "HA": 4,
+          "ANSTIN": 4,
+          "ANSTHA": 4
+        }
+      },
+      "ABCDEFGHCDCHCDCIJDCDIFGK": {
+        "merged": [
+          [
+            16
+          ],
+          [
+            21
+          ]
+        ],
+        "new": {},
+        "pure": false,
+        "status": {
+          "base": 0,
+          "41A": 0,
+          "42N": 4,
+          "43S": 0,
+          "44T": 0,
+          "45I": 0,
+          "46N": 0,
+          "45H": 0,
+          "46A": 4,
+          "IN": 0,
+          "HA": 4,
+          "ANSTIN": 4,
+          "ANSTHA": 4
+        }
+      },
+      "ABCDEFGHCDCHCDCIJDCDKFGI": {
+        "merged": [
+          [
+            16
+          ],
+          [
+            24
+          ]
+        ],
+        "new": {},
+        "pure": true,
+        "status": {
+          "base": 0,
+          "41A": 0,
+          "42N": 4,
+          "43S": 0,
+          "44T": 0,
+          "45I": 0,
+          "46N": 0,
+          "45H": 0,
+          "46A": 4,
+          "IN": 0,
+          "HA": 4,
+          "ANSTIN": 4,
+          "ANSTHA": 4
+        }
+      },
+      "ABCDEFGHCDCHCDCHIDCDJFGK": {
+        "merged": [
+          [
+            8,
+            12
+          ],
+          [
+            16
+          ]
+        ],
+        "new": {},
+        "pure": true,
+        "status": {
+          "base": 0,
+          "41A": 0,
+          "42N": 4,
+          "43S": 0,
+          "44T": 0,
+          "45I": 0,
+          "46N": 0,
+          "45H": 0,
+          "46A": 4,
+          "IN": 0,
+          "HA": 4,
+          "ANSTIN": 4,
+          "ANSTHA": 4
+        }
+      },
+      "ABCDEFGHCDCHCDCIJDCDKFGH": {
+        "merged": [
+          [
+            8,
+            12
+          ],
+          [
+            24
+          ]
+        ],
+        "new": {},
+        "pure": true,
+        "status": {
+          "base": 0,
+          "41A": 0,
+          "42N": 4,
+          "43S": 0,
+          "44T": 0,
+          "45I": 0,
+          "46N": 0,
+          "45H": 0,
+          "46A": 4,
+          "IN": 0,
+          "HA": 4,
+          "ANSTIN": 4,
+          "ANSTHA": 4
+        }
+      },
+      "ABCDEFGHCDCHCDCIJDCDGFGK": {
+        "merged": [
+          [
+            7,
+            23
+          ],
+          [
+            21
+          ]
+        ],
+        "new": {},
+        "pure": true,
+        "status": {
+          "base": 0,
+          "41A": 0,
+          "42N": 4,
+          "43S": 0,
+          "44T": 0,
+          "45I": 0,
+          "46N": 0,
+          "45H": 0,
+          "46A": 4,
+          "IN": 0,
+          "HA": 4,
+          "ANSTIN": 4,
+          "ANSTHA": 4
+        }
+      },
+      "ABCDEFGFCDCFCDCHIDCDJFGK": {
+        "merged": [
+          [
+            6,
+            22
+          ],
+          [
+            8,
+            12
+          ]
+        ],
+        "new": {
+          "46": "A",
+          "78": "A",
+          "94": "A"
+        },
+        "pure": true,
+        "status": {
+          "base": 0,
+          "41A": 0,
+          "42N": 4,
+          "43S": 0,
+          "44T": 0,
+          "45I": 0,
+          "46N": 2,
+          "45H": 0,
+          "46A": 0,
+          "IN": 2,
+          "HA": 0,
+          "ANSTIN": 2,
+          "ANSTHA": 4
+        }
+      },
+      "ABCDEFGHCDCHCDCIJDCDFFGK": {
+        "merged": [
+          [
+            6,
+            22
+          ],
+          [
+            21
+          ]
+        ],
+        "new": {},
+        "pure": false,
+        "status": {
+          "base": 0,
+          "41A": 0,
+          "42N": 4,
+          "43S": 0,
+          "44T": 0,
+          "45I": 0,
+          "46N": 3,
+          "45H": 3,
+          "46A": 4,
+          "IN": 3,
+          "HA": 3,
+          "ANSTIN": 4,
+          "ANSTHA": 4
+        }
+      },
+      "ABCDEFEGCDCGCDCHIDCDJFEK": {
+        "merged": [
+          [
+            5
+          ],
+          [
+            7,
+            23
+          ]
+        ],
+        "new": {},
+        "pure": true,
+        "status": {
+          "base": 0,
+          "41A": 0,
+          "42N": 4,
+          "43S": 0,
+          "44T": 0,
+          "45I": 0,
+          "46N": 0,
+          "45H": 0,
+          "46A": 4,
+          "IN": 0,
+          "HA": 4,
+          "ANSTIN": 4,
+          "ANSTHA": 4
+        }
+      },
+      "ABCDEFGHCDCHCDCIEDCDJFGK": {
+        "merged": [
+          [
+            5
+          ],
+          [
+            17
+          ]
+        ],
+        "new": {},
+        "pure": true,
+        "status": {
+          "base": 0,
+          "41A": 0,
+          "42N": 4,
+          "43S": 0,
+          "44T": 0,
+          "45I": 0,
+          "46N": 0,
+          "45H": 0,
+          "46A": 4,
+          "IN": 0,
+          "HA": 4,
+          "ANSTIN": 4,
+          "ANSTHA": 4
+        }
+      },
+      "ABCDEFGHCDCHCDCIJDCDEFGK": {
+        "merged": [
+          [
+            5
+          ],
+          [
+            21
+          ]
+        ],
+        "new": {},
+        "pure": true,
+        "status": {
+          "base": 0,
+          "41A": 0,
+          "42N": 4,
+          "43S": 0,
+          "44T": 0,
+          "45I": 0,
+          "46N": 0,
+          "45H": 0,
+          "46A": 4,
+          "IN": 0,
+          "HA": 4,
+          "ANSTIN": 4,
+          "ANSTHA": 4
+        }
+      },
+      "ABCDEDFGCDCGCDCHIDCDJDFK": {
+        "merged": [
+          [
+            4,
+            10,
+            14,
+            18,
+            20
+          ],
+          [
+            6,
+            22
+          ]
+        ],
+        "new": {
+          "18": "E",
+          "62": "E"
+        },
+        "pure": true,
+        "status": {
+          "base": 0,
+          "41A": 0,
+          "42N": 4,
+          "43S": 0,
+          "44T": 0,
+          "45I": 0,
+          "46N": 0,
+          "45H": 0,
+          "46A": 4,
+          "IN": 0,
+          "HA": 4,
+          "ANSTIN": 4,
+          "ANSTHA": 4
+        }
+      },
+      "ABCDEFGDCDCDCDCHIDCDJFGK": {
+        "merged": [
+          [
+            4,
+            10,
+            14,
+            18,
+            20
+          ],
+          [
+            8,
+            12
+          ]
+        ],
+        "new": {
+          "36": "I"
+        },
+        "pure": true,
+        "status": {
+          "base": 0,
+          "41A": 0,
+          "42N": 4,
+          "43S": 0,
+          "44T": 0,
+          "45I": 0,
+          "46N": 0,
+          "45H": 0,
+          "46A": 4,
+          "IN": 0,
+          "HA": 4,
+          "ANSTIN": 4,
+          "ANSTHA": 4
+        }
+      },
+      "ABCDEFGHCDCHCDCDIDCDJFGK": {
+        "merged": [
+          [
+            4,
+            10,
+            14,
+            18,
+            20
+          ],
+          [
+            16
+          ]
+        ],
+        "new": {
+          "40": "T"
+        },
+        "pure": true,
+        "status": {
+          "base": 0,
+          "41A": 0,
+          "42N": 4,
+          "43S": 0,
+          "44T": 0,
+          "45I": 0,
+          "46N": 0,
+          "45H": 0,
+          "46A": 4,
+          "IN": 0,
+          "HA": 4,
+          "ANSTIN": 4,
+          "ANSTHA": 4
+        }
+      },
+      "ABCDEFGHCDCHCDCIJDCDKFGD": {
+        "merged": [
+          [
+            4,
+            10,
+            14,
+            18,
+            20
+          ],
+          [
+            24
+          ]
+        ],
+        "new": {
+          "4": "S",
+          "18": "O",
+          "62": "O"
+        },
+        "pure": true,
+        "status": {
+          "base": 0,
+          "41A": 0,
+          "42N": 4,
+          "43S": 0,
+          "44T": 0,
+          "45I": 0,
+          "46N": 0,
+          "45H": 0,
+          "46A": 4,
+          "IN": 0,
+          "HA": 4,
+          "ANSTIN": 4,
+          "ANSTHA": 4
+        }
+      },
+      "ABCDCEFGCDCGCDCHIDCDJEFK": {
+        "merged": [
+          [
+            3,
+            9,
+            11,
+            13,
+            15,
+            19
+          ],
+          [
+            5
+          ]
+        ],
+        "new": {},
+        "pure": true,
+        "status": {
+          "base": 0,
+          "41A": 0,
+          "42N": 4,
+          "43S": 0,
+          "44T": 0,
+          "45I": 0,
+          "46N": 0,
+          "45H": 0,
+          "46A": 4,
+          "IN": 0,
+          "HA": 4,
+          "ANSTIN": 4,
+          "ANSTHA": 4
+        }
+      },
+      "ABCDEFGHCDCHCDCICDCDJFGK": {
+        "merged": [
+          [
+            3,
+            9,
+            11,
+            13,
+            15,
+            19
+          ],
+          [
+            17
+          ]
+        ],
+        "new": {},
+        "pure": true,
+        "status": {
+          "base": 0,
+          "41A": 0,
+          "42N": 4,
+          "43S": 0,
+          "44T": 0,
+          "45I": 0,
+          "46N": 0,
+          "45H": 0,
+          "46A": 4,
+          "IN": 0,
+          "HA": 4,
+          "ANSTIN": 4,
+          "ANSTHA": 4
+        }
+      },
+      "ABCDEFGHCDCHCDCIJDCDCFGK": {
+        "merged": [
+          [
+            3,
+            9,
+            11,
+            13,
+            15,
+            19
+          ],
+          [
+            21
+          ]
+        ],
+        "new": {
+          "51": "N",
+          "81": "N"
+        },
+        "pure": true,
+        "status": {
+          "base": 0,
+          "41A": 0,
+          "42N": 4,
+          "43S": 0,
+          "44T": 0,
+          "45I": 0,
+          "46N": 0,
+          "45H": 0,
+          "46A": 4,
+          "IN": 0,
+          "HA": 4,
+          "ANSTIN": 4,
+          "ANSTHA": 4
+        }
+      },
+      "ABCBDEFGCBCGCBCHIBCBJEFK": {
+        "merged": [
+          [
+            2
+          ],
+          [
+            4,
+            10,
+            14,
+            18,
+            20
+          ]
+        ],
+        "new": {
+          "42": "N"
+        },
+        "pure": true,
+        "status": {
+          "base": 0,
+          "41A": 0,
+          "42N": 0,
+          "43S": 0,
+          "44T": 0,
+          "45I": 0,
+          "46N": 0,
+          "45H": 0,
+          "46A": 4,
+          "IN": 0,
+          "HA": 4,
+          "ANSTIN": 0,
+          "ANSTHA": 4
+        }
+      },
+      "ABCDEBFGCDCGCDCHIDCDJBFK": {
+        "merged": [
+          [
+            2
+          ],
+          [
+            6,
+            22
+          ]
+        ],
+        "new": {
+          "46": "K",
+          "78": "K",
+          "94": "K"
+        },
+        "pure": true,
+        "status": {
+          "base": 0,
+          "41A": 0,
+          "42N": 4,
+          "43S": 0,
+          "44T": 0,
+          "45I": 0,
+          "46N": 2,
+          "45H": 0,
+          "46A": 2,
+          "IN": 2,
+          "HA": 2,
+          "ANSTIN": 2,
+          "ANSTHA": 2
+        }
+      },
+      "ABCDEFBGCDCGCDCHIDCDJFBK": {
+        "merged": [
+          [
+            2
+          ],
+          [
+            7,
+            23
+          ]
+        ],
+        "new": {},
+        "pure": false,
+        "status": {
+          "base": 0,
+          "41A": 0,
+          "42N": 4,
+          "43S": 0,
+          "44T": 0,
+          "45I": 0,
+          "46N": 0,
+          "45H": 0,
+          "46A": 4,
+          "IN": 0,
+          "HA": 4,
+          "ANSTIN": 4,
+          "ANSTHA": 4
+        }
+      },
+      "ABCDEFGHCDCHCDCBIDCDJFGK": {
+        "merged": [
+          [
+            2
+          ],
+          [
+            16
+          ]
+        ],
+        "new": {},
+        "pure": true,
+        "status": {
+          "base": 0,
+          "41A": 0,
+          "42N": 4,
+          "43S": 0,
+          "44T": 0,
+          "45I": 0,
+          "46N": 0,
+          "45H": 0,
+          "46A": 4,
+          "IN": 0,
+          "HA": 4,
+          "ANSTIN": 4,
+          "ANSTHA": 4
+        }
+      },
+      "ABCDEFGHCDCHCDCIBDCDJFGK": {
+        "merged": [
+          [
+            2
+          ],
+          [
+            17
+          ]
+        ],
+        "new": {},
+        "pure": false,
+        "status": {
+          "base": 0,
+          "41A": 0,
+          "42N": 4,
+          "43S": 0,
+          "44T": 0,
+          "45I": 0,
+          "46N": 0,
+          "45H": 0,
+          "46A": 4,
+          "IN": 0,
+          "HA": 4,
+          "ANSTIN": 4,
+          "ANSTHA": 4
+        }
+      },
+      "ABCDEFGHCDCHCDCIJDCDKFGB": {
+        "merged": [
+          [
+            2
+          ],
+          [
+            24
+          ]
+        ],
+        "new": {},
+        "pure": true,
+        "status": {
+          "base": 0,
+          "41A": 0,
+          "42N": 4,
+          "43S": 0,
+          "44T": 0,
+          "45I": 0,
+          "46N": 0,
+          "45H": 0,
+          "46A": 4,
+          "IN": 0,
+          "HA": 4,
+          "ANSTIN": 4,
+          "ANSTHA": 4
+        }
+      },
+      "AABCDEFGBCBGBCBHICBCJEFK": {
+        "merged": [
+          [
+            1
+          ],
+          [
+            2
+          ]
+        ],
+        "new": {},
+        "pure": false,
+        "status": {
+          "base": 0,
+          "41A": 0,
+          "42N": 4,
+          "43S": 0,
+          "44T": 0,
+          "45I": 0,
+          "46N": 0,
+          "45H": 0,
+          "46A": 4,
+          "IN": 0,
+          "HA": 4,
+          "ANSTIN": 4,
+          "ANSTHA": 4
+        }
+      },
+      "ABCDEFAGCDCGCDCHIDCDJFAK": {
+        "merged": [
+          [
+            1
+          ],
+          [
+            7,
+            23
+          ]
+        ],
+        "new": {},
+        "pure": true,
+        "status": {
+          "base": 0,
+          "41A": 0,
+          "42N": 4,
+          "43S": 0,
+          "44T": 0,
+          "45I": 0,
+          "46N": 0,
+          "45H": 0,
+          "46A": 4,
+          "IN": 0,
+          "HA": 4,
+          "ANSTIN": 4,
+          "ANSTHA": 4
+        }
+      },
+      "ABCDEFGHCDCHCDCAIDCDJFGK": {
+        "merged": [
+          [
+            1
+          ],
+          [
+            16
+          ]
+        ],
+        "new": {},
+        "pure": false,
+        "status": {
+          "base": 0,
+          "41A": 0,
+          "42N": 4,
+          "43S": 0,
+          "44T": 0,
+          "45I": 0,
+          "46N": 0,
+          "45H": 0,
+          "46A": 4,
+          "IN": 0,
+          "HA": 4,
+          "ANSTIN": 4,
+          "ANSTHA": 4
+        }
+      },
+      "ABCDEFGHCDCHCDCIADCDJFGK": {
+        "merged": [
+          [
+            1
+          ],
+          [
+            17
+          ]
+        ],
+        "new": {},
+        "pure": true,
+        "status": {
+          "base": 0,
+          "41A": 0,
+          "42N": 4,
+          "43S": 0,
+          "44T": 0,
+          "45I": 0,
+          "46N": 0,
+          "45H": 0,
+          "46A": 4,
+          "IN": 0,
+          "HA": 4,
+          "ANSTIN": 4,
+          "ANSTHA": 4
+        }
+      },
+      "ABCDEFGHCDCHCDCIJDCDAFGK": {
+        "merged": [
+          [
+            1
+          ],
+          [
+            21
+          ]
+        ],
+        "new": {},
+        "pure": true,
+        "status": {
+          "base": 0,
+          "41A": 0,
+          "42N": 4,
+          "43S": 0,
+          "44T": 0,
+          "45I": 0,
+          "46N": 0,
+          "45H": 0,
+          "46A": 4,
+          "IN": 0,
+          "HA": 4,
+          "ANSTIN": 4,
+          "ANSTHA": 4
+        }
+      }
+    },
+    "controls": {
+      "actual_shuffled": {
+        "minima": {
+          "4": 1
+        },
+        "totals": {
+          "n": 1,
+          "front_ok": 1,
+          "holdout_hits": 1,
+          "holdout_misses": 1,
+          "full_ok": 1,
+          "minimum_base": 1,
+          "minimum_41A": 1,
+          "minimum_42N": 1,
+          "minimum_43S": 1,
+          "minimum_44T": 1,
+          "minimum_45I": 1,
+          "minimum_46N": 0,
+          "minimum_45H": 1,
+          "minimum_46A": 1,
+          "minimum_IN": 0,
+          "minimum_HA": 1,
+          "minimum_ANSTIN": 0,
+          "minimum_ANSTHA": 1
+        }
+      },
+      "positive": {
+        "minima": {
+          "4": 4,
+          "2": 3,
+          "3": 5
+        },
+        "totals": {
+          "n": 12,
+          "front_ok": 12,
+          "holdout_hits": 18,
+          "holdout_misses": 6,
+          "full_ok": 12,
+          "minimum_base": 12,
+          "minimum_41A": 3,
+          "minimum_42N": 2,
+          "minimum_43S": 1,
+          "minimum_44T": 2,
+          "minimum_45I": 2,
+          "minimum_46N": 3,
+          "minimum_45H": 4,
+          "minimum_46A": 0,
+          "minimum_IN": 1,
+          "minimum_HA": 0,
+          "minimum_ANSTIN": 0,
+          "minimum_ANSTHA": 0,
+          "rows_match": 4,
+          "prior": 455,
+          "added_wrong": 8,
+          "any_wrong": 6,
+          "added_right": 8
+        }
+      },
+      "negative": {
+        "minima": {
+          "4": 3,
+          "2": 3,
+          "3": 3,
+          "None": 2,
+          "5": 1
+        },
+        "totals": {
+          "n": 12,
+          "front_ok": 11,
+          "holdout_hits": 17,
+          "holdout_misses": 6,
+          "full_ok": 10,
+          "minimum_base": 10,
+          "minimum_41A": 1,
+          "minimum_42N": 3,
+          "minimum_43S": 1,
+          "minimum_44T": 1,
+          "minimum_45I": 2,
+          "minimum_46N": 3,
+          "minimum_45H": 4,
+          "minimum_46A": 0,
+          "minimum_IN": 0,
+          "minimum_HA": 0,
+          "minimum_ANSTIN": 0,
+          "minimum_ANSTHA": 0
+        }
+      }
+    }
+  },
+  "effort": {
+    "front": {
+      "partitions": 679497,
+      "actual": 197181,
+      "max_tries": 5656,
+      "responses": {
+        "yes": 639700,
+        "duplicate": 259,
+        "pairs": 40332
+      },
+      "examples": 672
+    },
+    "public": {
+      "partitions": 164639,
+      "actual": 33606,
+      "max_tries": 3652,
+      "responses": {
+        "yes": 948081,
+        "column": 328541,
+        "duplicate": 4042829,
+        "row": 1243686,
+        "parity": 6720429,
+        "pairs": 81717
+      },
+      "examples": 2938
+    }
+  }
+}

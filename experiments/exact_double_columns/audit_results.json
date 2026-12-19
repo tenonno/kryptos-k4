@@ -1,0 +1,15 @@
+{
+  "positive_branch_audit": {
+    "positive_fixture_reencrypted_exact": true,
+    "witness_crib_matches": 24,
+    "bc_trained_forced_ene_hits": 13,
+    "bc_trained_forced_ene_denom": 13
+  },
+  "zero_branch_audit": {
+    "slice": "K4 (5,8) fwd_fwd T1_S_T2 STD Vig pi1=[0,1,2,3,4], all 8!=40320 pi2",
+    "brute_python_solutions": {
+      "p=2": 0,
+      "p=7": 0
+    }
+  }
+}

@@ -1,0 +1,79 @@
+{
+  "protocol_version": "1.0",
+  "frozen_at_utc": "2026-12-06T23:40:03.239267+00:00",
+  "study_type": "independent_replayable_power_benchmark_frozen_before_inference",
+  "scope_note": "Independent bookless detectability & decoy-separation power benchmark using contiguous natural English passages from strictly disjoint authors/works. Not a search for K4 candidate books.",
+  "design": {
+    "independent_work_clusters": 24,
+    "passages_per_cluster": 2,
+    "total_passage_pairs": 48,
+    "conditions_per_pair": 5,
+    "condition_names": [
+      "positive_rk",
+      "null_shuffle",
+      "decoy_periodic_rand",
+      "decoy_periodic_word",
+      "decoy_autokey"
+    ],
+    "total_anonymous_trials": 240,
+    "crib_geometry": {
+      "segment_1_0idx": [
+        21,
+        34
+      ],
+      "len_1": 13,
+      "segment_2_0idx": [
+        63,
+        74
+      ],
+      "len_2": 11,
+      "total_exposed": 24
+    },
+    "tableaux_balanced": [
+      "STD/vigenere",
+      "STD/beaufort",
+      "STD/variant",
+      "KRYPTOS/vigenere",
+      "KRYPTOS/beaufort",
+      "KRYPTOS/variant"
+    ],
+    "master_seed_hex": "0x20261207a0d17001"
+  },
+  "disjoint_training_lm": {
+    "lm_path": "experiments\\running_key_followup\\audit\\train_lm.npz",
+    "lm_sha256": "b6101e4a23546648817dfec8f5635e0386edaf1b76b78055c073ee0b2a2ee746",
+    "train_total_chars": 5780087,
+    "alpha123": 0.05,
+    "alpha4": 0.01,
+    "loao_entropy_bits_per_char": {
+      "h0": {
+        "mean": 4.1692,
+        "sd": 0.0155
+      },
+      "h1": {
+        "mean": 3.6112,
+        "sd": 0.0272
+      },
+      "h2": {
+        "mean": 3.1974,
+        "sd": 0.0387
+      },
+      "h3": {
+        "mean": 2.8172,
+        "sd": 0.0504
+      }
+    }
+  },
+  "predetermined_primary_metrics": [
+    "Work-cluster-bootstrapped ROC-AUC and TPR at fixed FPR (alpha=0.05, 0.01) for positive_rk vs null_shuffle using 11-char, 13-char, and 24-char (13+11) exposed cribs under both M=1 (oracle tableau) and M=6 (unknown K1/K2-style tableau).",
+    "Decoy false-positive / separation rates against decoy_periodic_rand, decoy_periodic_word, and decoy_autokey (before and after blind periodicity/autokey filters).",
+    "Multiple-testing power degradation across effective hypothesis space sizes M in {1, 6, 12, 276, 142170} via extreme-value / Bonferroni null calibration."
+  ],
+  "frozen_hashes_sha256": {
+    "corpus_manifest_json": "f792bf99a58cd6426ad778faa1a96ddd674d10990e7a227ac860cceecf6fb7fa",
+    "generate_and_freeze_py": "13683232adbd4501583a366c5f79821535b6be24713d96ca4cf95a3e0493e474",
+    "train_lm_npz": "b6101e4a23546648817dfec8f5635e0386edaf1b76b78055c073ee0b2a2ee746",
+    "public_tsv": "92b6d0740d2f8eefc518b6bcfa8f1c287e8b882fb1f25ddb9fcafaac88bc8b02",
+    "truth_json": "802a7faf628d10c01c08b9a8dc56ebe495d7c295e856da058b2445ad585c920b"
+  }
+}

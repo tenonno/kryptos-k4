@@ -1,0 +1,33 @@
+{
+  "k3_grid": [
+    14,
+    24
+  ],
+  "key": "EDYNOHRARPWNDITEOETFOQHEENCTWENATAMAFIOTUETUAIBSEDDNIAAGRIEWFEBAECEGOEAOSDDRYDAGTDHARDPNEOHDMRIPF",
+  "alphabet": "KRYPTOSABCDEFGHIJLMNQUVWXZ",
+  "key_offset": 0,
+  "direction": "rows top down, left to right; Quagmire III decrypt",
+  "calibration_position": 22,
+  "result": {
+    "indicator": "N",
+    "candidate": "GLLRCDJLOTLLLDQZPQWIEEVCTQTMWRGFUMSJTBBUHYUTWTDFOJGJTPAJAEOEKQNODGTDMKEKJCSORCETNZHVAVJUVCFTFMGWB",
+    "holdouts": [
+      {
+        "start": 23,
+        "prediction": "VCTQTMWRGFUM",
+        "expected": "ASTNORTHEAST",
+        "matched": 1
+      },
+      {
+        "start": 64,
+        "prediction": "ODGTDMKEKJC",
+        "expected": "BERLINCLOCK",
+        "matched": 0
+      }
+    ],
+    "survived": false
+  },
+  "controls_each": 26,
+  "positive_recovered": 26,
+  "negative_survived": 0
+}

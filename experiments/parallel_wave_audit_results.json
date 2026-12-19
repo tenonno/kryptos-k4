@@ -1,0 +1,292 @@
+{
+  "h94_reverse_plaintext": [
+    {
+      "length": 1,
+      "distinct_crib_residues": 1,
+      "max_crib": 3,
+      "feasible_labels": 0,
+      "example": null
+    },
+    {
+      "length": 2,
+      "distinct_crib_residues": 2,
+      "max_crib": 6,
+      "feasible_labels": 0,
+      "example": null
+    },
+    {
+      "length": 3,
+      "distinct_crib_residues": 3,
+      "max_crib": 7,
+      "feasible_labels": 0,
+      "example": null
+    },
+    {
+      "length": 4,
+      "distinct_crib_residues": 4,
+      "max_crib": 7,
+      "feasible_labels": 0,
+      "example": null
+    },
+    {
+      "length": 5,
+      "distinct_crib_residues": 5,
+      "max_crib": 8,
+      "feasible_labels": 0,
+      "example": null
+    },
+    {
+      "length": 6,
+      "distinct_crib_residues": 6,
+      "max_crib": 9,
+      "feasible_labels": 0,
+      "example": null
+    },
+    {
+      "length": 7,
+      "distinct_crib_residues": 7,
+      "max_crib": 10,
+      "feasible_labels": 0,
+      "example": null
+    },
+    {
+      "length": 8,
+      "distinct_crib_residues": 8,
+      "max_crib": 11,
+      "feasible_labels": 0,
+      "example": null
+    },
+    {
+      "length": 9,
+      "distinct_crib_residues": 9,
+      "max_crib": 10,
+      "feasible_labels": 0,
+      "example": null
+    },
+    {
+      "length": 10,
+      "distinct_crib_residues": 10,
+      "max_crib": 15,
+      "feasible_labels": 0,
+      "example": null
+    },
+    {
+      "length": 11,
+      "distinct_crib_residues": 11,
+      "max_crib": 13,
+      "feasible_labels": 0,
+      "example": null
+    },
+    {
+      "length": 12,
+      "distinct_crib_residues": 12,
+      "max_crib": 14,
+      "feasible_labels": 0,
+      "example": null
+    },
+    {
+      "length": 13,
+      "distinct_crib_residues": 13,
+      "max_crib": 14,
+      "feasible_labels": 0,
+      "example": null
+    },
+    {
+      "length": 14,
+      "distinct_crib_residues": 13,
+      "max_crib": 15,
+      "feasible_labels": 0,
+      "example": null
+    },
+    {
+      "length": 15,
+      "distinct_crib_residues": 15,
+      "max_crib": 16,
+      "feasible_labels": 0,
+      "example": null
+    },
+    {
+      "length": 16,
+      "distinct_crib_residues": 16,
+      "max_crib": 17,
+      "feasible_labels": 0,
+      "example": null
+    },
+    {
+      "length": 17,
+      "distinct_crib_residues": 17,
+      "max_crib": 19,
+      "feasible_labels": 0,
+      "example": null
+    },
+    {
+      "length": 18,
+      "distinct_crib_residues": 17,
+      "max_crib": 17,
+      "feasible_labels": 0,
+      "example": null
+    },
+    {
+      "length": 19,
+      "distinct_crib_residues": 15,
+      "max_crib": 16,
+      "feasible_labels": 0,
+      "example": null
+    },
+    {
+      "length": 20,
+      "distinct_crib_residues": 13,
+      "max_crib": 15,
+      "feasible_labels": 0,
+      "example": null
+    },
+    {
+      "length": 21,
+      "distinct_crib_residues": 13,
+      "max_crib": 15,
+      "feasible_labels": 0,
+      "example": null
+    },
+    {
+      "length": 22,
+      "distinct_crib_residues": 15,
+      "max_crib": 17,
+      "feasible_labels": 0,
+      "example": null
+    },
+    {
+      "length": 23,
+      "distinct_crib_residues": 17,
+      "max_crib": 18,
+      "feasible_labels": 0,
+      "example": null
+    },
+    {
+      "length": 24,
+      "distinct_crib_residues": 19,
+      "max_crib": 20,
+      "feasible_labels": 0,
+      "example": null
+    },
+    {
+      "length": 25,
+      "distinct_crib_residues": 21,
+      "max_crib": 22,
+      "feasible_labels": 0,
+      "example": null
+    },
+    {
+      "length": 26,
+      "distinct_crib_residues": 23,
+      "max_crib": 24,
+      "feasible_labels": 2,
+      "example": {
+        "text_alphabet": "ABCDEFGHIJKLMNOPQRSTUVWXYZ",
+        "feedback_alphabet": "KRYPTOSABCDEFGHIJLMNQUVWXZ",
+        "mode": "var",
+        "primer_in_read_order": "HCHXOTMGKKKVZZSWKCAVJOCKGC"
+      }
+    },
+    {
+      "length": 27,
+      "distinct_crib_residues": 24,
+      "max_crib": 24,
+      "feasible_labels": 12,
+      "example": {
+        "text_alphabet": "ABCDEFGHIJKLMNOPQRSTUVWXYZ",
+        "feedback_alphabet": "ABCDEFGHIJKLMNOPQRSTUVWXYZ",
+        "mode": "vig",
+        "primer_in_read_order": "HURAGAOAAGCUKBXNKQSQOLAANRO"
+      }
+    },
+    {
+      "length": 28,
+      "distinct_crib_residues": 24,
+      "max_crib": 24,
+      "feasible_labels": 12,
+      "example": {
+        "text_alphabet": "ABCDEFGHIJKLMNOPQRSTUVWXYZ",
+        "feedback_alphabet": "ABCDEFGHIJKLMNOPQRSTUVWXYZ",
+        "mode": "vig",
+        "primer_in_read_order": "LPSMKIAOUWQMYYKBLNRLAAAANROK"
+      }
+    },
+    {
+      "length": 29,
+      "distinct_crib_residues": 24,
+      "max_crib": 24,
+      "feasible_labels": 12,
+      "example": {
+        "text_alphabet": "ABCDEFGHIJKLMNOPQRSTUVWXYZ",
+        "feedback_alphabet": "ABCDEFGHIJKLMNOPQRSTUVWXYZ",
+        "mode": "vig",
+        "primer_in_read_order": "GQEQSSVRBEIWHMTYVFAAAAAANROKG"
+      }
+    },
+    {
+      "length": 30,
+      "distinct_crib_residues": 23,
+      "max_crib": 24,
+      "feasible_labels": 1,
+      "example": {
+        "text_alphabet": "ABCDEFGHIJKLMNOPQRSTUVWXYZ",
+        "feedback_alphabet": "ABCDEFGHIJKLMNOPQRSTUVWXYZ",
+        "mode": "var",
+        "primer_in_read_order": "ZCEEVRLSZIGOWNDHAAAAAAAANJMQUP"
+      }
+    }
+  ],
+  "h100": {
+    "positive_controls": 4,
+    "canonical": 1248,
+    "feasible": 0
+  },
+  "h101_no_trans": {
+    "labels": 816,
+    "feasible": 133,
+    "feasible_without_cycles": 132,
+    "examples_with_cycles": [
+      [
+        12,
+        15,
+        "KRYPTOSABCDEFGHIJLMNQUVWXZ",
+        "beau",
+        1
+      ]
+    ]
+  },
+  "east": {
+    "seed": 901207,
+    "shuffles": 100000,
+    "observed_east": 6,
+    "observed_best_anywhere": 6,
+    "num_offsets": 85,
+    "tail_counts": [
+      481,
+      27304,
+      27304
+    ],
+    "p_plus_one_fixed_east_anywhere_as_good_as_east_anywhere_as_good_as_best": [
+      0.004819951800481995,
+      0.27304726952730474,
+      0.27304726952730474
+    ]
+  },
+  "frequency_and_corpus": {
+    "top_eight_counts": [
+      8,
+      6,
+      6,
+      6,
+      5,
+      5,
+      5,
+      4
+    ],
+    "k4_top_eight_sum": 45,
+    "direct_books": 98,
+    "direct_evaluations": 631232280,
+    "route_books": 60,
+    "route_evaluations": 12626380104
+  }
+}

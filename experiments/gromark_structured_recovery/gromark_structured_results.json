@@ -1,0 +1,103 @@
+{
+  "calibration": {
+    "heldout_english_trigram_nats_per_char": -1.95716,
+    "random_ct_trigram_nats_per_char": -5.05988
+  },
+  "surviving_primers": {
+    "base10_L5_count": 39,
+    "base10_L4_count": 3,
+    "base8_L5_count": 4,
+    "extended_L5_counts": {
+      "B5L5": 0,
+      "B6L5": 0,
+      "B7L5": 1,
+      "B9L5": 23,
+      "B12L5": 52
+    },
+    "total_primers": 122,
+    "base10_L4_primers": [
+      "3301",
+      "6740",
+      "9903"
+    ],
+    "base8_L5_primers": [
+      "00351",
+      "00537",
+      "40311",
+      "40577"
+    ]
+  },
+  "k4_exact_scan_summary": {
+    "kw_std": {
+      "n_unique_alphabets": 132983,
+      "by_role_sign": {
+        "struct_PT_free_CT_sign+1": 0,
+        "struct_PT_free_CT_sign-1": 0,
+        "struct_CT_free_PT_sign+1": 0,
+        "struct_CT_free_PT_sign-1": 0
+      }
+    },
+    "aca_keyed_column": {
+      "n_unique_alphabets": 134222,
+      "by_role_sign": {
+        "struct_PT_free_CT_sign+1": 0,
+        "struct_PT_free_CT_sign-1": 0,
+        "struct_CT_free_PT_sign+1": 0,
+        "struct_CT_free_PT_sign-1": 0
+      }
+    },
+    "kw_rev_rem": {
+      "n_unique_alphabets": 133957,
+      "by_role_sign": {
+        "struct_PT_free_CT_sign+1": 0,
+        "struct_PT_free_CT_sign-1": 0,
+        "struct_CT_free_PT_sign+1": 0,
+        "struct_CT_free_PT_sign-1": 0
+      }
+    },
+    "sculpture_pair_std": {
+      "n_unique_alphabets": 1889,
+      "by_role_sign": {
+        "struct_PT_free_CT_sign+1": 0,
+        "struct_PT_free_CT_sign-1": 0,
+        "struct_CT_free_PT_sign+1": 0,
+        "struct_CT_free_PT_sign-1": 0
+      }
+    },
+    "sculpture_pair_aca_col": {
+      "n_unique_alphabets": 1904,
+      "by_role_sign": {
+        "struct_PT_free_CT_sign+1": 0,
+        "struct_PT_free_CT_sign-1": 0,
+        "struct_CT_free_PT_sign+1": 0,
+        "struct_CT_free_PT_sign-1": 0
+      }
+    }
+  },
+  "k4_total_exact_24crib_survivors": 0,
+  "k4_evaluated_top_survivors": [],
+  "synthetic_recovery_controls": {
+    "control_1_roleA_aca_col_LABYRINTH": {
+      "true_keyword": "LABYRINTH",
+      "n_24crib_survivors_in_172k": 1,
+      "top1_blind_keyword": "LABYRINTH",
+      "top1_is_true": true,
+      "top1_acc97": 97,
+      "top1_hidden73_nats": -2.1268,
+      "top1_reencrypt_97_ok": true,
+      "bc_only_n_survivors": 4,
+      "bc_only_ene_pred_true_kw": "????NOR?H???T",
+      "bc_only_ene_hits_on_non_abstained": "5/5"
+    },
+    "control_2_roleB_kw_std_PENDULUM": {
+      "true_keyword": "PENDULUM",
+      "n_24crib_survivors_in_172k": 1,
+      "top1_blind_keyword": "PENDULUM",
+      "top1_is_true": true,
+      "top1_acc97": 96,
+      "top1_hidden73_nats": -2.12099,
+      "top1_reencrypt_97_ok": true
+    }
+  },
+  "elapsed_seconds": 7.23
+}

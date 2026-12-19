@@ -1,0 +1,407 @@
+{
+ "target": [
+  36,
+  42,
+  46
+ ],
+ "other": "DFGJMPQUVWXYZ",
+ "classes": 2787,
+ "cases": {
+  "actual": {
+   "20": {
+    "singles": [
+     "DEFGHIJMOPQRUVWXYZ",
+     "N",
+     "CDFGJKLMPQTUVWXYZ"
+    ],
+    "cartesian": 306,
+    "pairs": {
+     "36_42": 18,
+     "36_46": 293,
+     "42_46": 17
+    },
+    "three_only": 0,
+    "allowed": 293,
+    "forbidden_pairs": {
+     "36_42": [],
+     "36_46": [
+      "DD"
+     ],
+     "42_46": []
+    },
+    "forbidden_triples": []
+   },
+   "24": {
+    "singles": [
+     "BDEFGHIJMOPQRSUVWXYZ",
+     "CDFGJKLMNPQUVWXYZ",
+     "ADFGJKLMNPQTUVWXYZ"
+    ],
+    "cartesian": 6120,
+    "pairs": {
+     "36_42": 326,
+     "36_46": 345,
+     "42_46": 306
+    },
+    "three_only": 1,
+    "allowed": 5625,
+    "forbidden_pairs": {
+     "36_42": [
+      "DD",
+      "IN"
+     ],
+     "36_46": [
+      "DD",
+      "EA",
+      "HA"
+     ],
+     "42_46": []
+    },
+    "forbidden_triples": [
+     "ICA"
+    ]
+   }
+  },
+  "first16": {
+   "20": {
+    "singles": [
+     "",
+     "",
+     ""
+    ],
+    "cartesian": 0,
+    "pairs": {
+     "36_42": 0,
+     "36_46": 0,
+     "42_46": 0
+    },
+    "three_only": 0,
+    "allowed": 0,
+    "forbidden_pairs": {
+     "36_42": [],
+     "36_46": [],
+     "42_46": []
+    },
+    "forbidden_triples": []
+   },
+   "24": {
+    "singles": [
+     "BDFGHJKMNOPQSUVWXYZ",
+     "CDEFGJLMPQUVWXYZ",
+     "ADFGIJLMPQRUVWXYZ"
+    ],
+    "cartesian": 5168,
+    "pairs": {
+     "36_42": 291,
+     "36_46": 310,
+     "42_46": 272
+    },
+    "three_only": 0,
+    "allowed": 4752,
+    "forbidden_pairs": {
+     "36_42": [
+      "DD"
+     ],
+     "36_46": [
+      "DD"
+     ],
+     "42_46": []
+    },
+    "forbidden_triples": []
+   }
+  },
+  "second16": {
+   "20": {
+    "singles": [
+     "CDEFGHJMOPQUVWXYZ",
+     "CDFGHJMOPQUVWXYZ",
+     "ABDFGIJKLMPQSTUVWXYZ"
+    ],
+    "cartesian": 5440,
+    "pairs": {
+     "36_42": 272,
+     "36_46": 327,
+     "42_46": 307
+    },
+    "three_only": 0,
+    "allowed": 5024,
+    "forbidden_pairs": {
+     "36_42": [],
+     "36_46": [
+      "DD"
+     ],
+     "42_46": [
+      "DD"
+     ]
+    },
+    "forbidden_triples": []
+   },
+   "24": {
+    "singles": [
+     "",
+     "",
+     ""
+    ],
+    "cartesian": 0,
+    "pairs": {
+     "36_42": 0,
+     "36_46": 0,
+     "42_46": 0
+    },
+    "three_only": 0,
+    "allowed": 0,
+    "forbidden_pairs": {
+     "36_42": [],
+     "36_46": [],
+     "42_46": []
+    },
+    "forbidden_triples": []
+   }
+  },
+  "both24": {
+   "20": {
+    "singles": [
+     "ADFGHJKMNPQUVWXYZ",
+     "CDFGJLMOPQTUVWXYZ",
+     "DFGJLMOPQTUVWXYZ"
+    ],
+    "cartesian": 4624,
+    "pairs": {
+     "36_42": 276,
+     "36_46": 259,
+     "42_46": 256
+    },
+    "three_only": 0,
+    "allowed": 3949,
+    "forbidden_pairs": {
+     "36_42": [
+      "DD"
+     ],
+     "36_46": [
+      "DD"
+     ],
+     "42_46": [
+      "DD",
+      "LL",
+      "OO",
+      "TT"
+     ]
+    },
+    "forbidden_triples": []
+   },
+   "24": {
+    "singles": [
+     "BDFGHJMNPQSUVWXYZ",
+     "T",
+     "DFGIJLMOPQTUVWXYZ"
+    ],
+    "cartesian": 289,
+    "pairs": {
+     "36_42": 17,
+     "36_46": 276,
+     "42_46": 17
+    },
+    "three_only": 0,
+    "allowed": 276,
+    "forbidden_pairs": {
+     "36_42": [],
+     "36_46": [
+      "DD"
+     ],
+     "42_46": []
+    },
+    "forbidden_triples": []
+   }
+  },
+  "mix_actual": {
+   "20": {
+    "singles": [
+     "",
+     "",
+     ""
+    ],
+    "cartesian": 0,
+    "pairs": {
+     "36_42": 0,
+     "36_46": 0,
+     "42_46": 0
+    },
+    "three_only": 0,
+    "allowed": 0,
+    "forbidden_pairs": {
+     "36_42": [],
+     "36_46": [],
+     "42_46": []
+    },
+    "forbidden_triples": []
+   },
+   "24": {
+    "singles": [
+     "",
+     "",
+     ""
+    ],
+    "cartesian": 0,
+    "pairs": {
+     "36_42": 0,
+     "36_46": 0,
+     "42_46": 0
+    },
+    "three_only": 0,
+    "allowed": 0,
+    "forbidden_pairs": {
+     "36_42": [],
+     "36_46": [],
+     "42_46": []
+    },
+    "forbidden_triples": []
+   }
+  },
+  "mix_first16": {
+   "20": {
+    "singles": [
+     "",
+     "",
+     ""
+    ],
+    "cartesian": 0,
+    "pairs": {
+     "36_42": 0,
+     "36_46": 0,
+     "42_46": 0
+    },
+    "three_only": 0,
+    "allowed": 0,
+    "forbidden_pairs": {
+     "36_42": [],
+     "36_46": [],
+     "42_46": []
+    },
+    "forbidden_triples": []
+   },
+   "24": {
+    "singles": [
+     "",
+     "",
+     ""
+    ],
+    "cartesian": 0,
+    "pairs": {
+     "36_42": 0,
+     "36_46": 0,
+     "42_46": 0
+    },
+    "three_only": 0,
+    "allowed": 0,
+    "forbidden_pairs": {
+     "36_42": [],
+     "36_46": [],
+     "42_46": []
+    },
+    "forbidden_triples": []
+   }
+  },
+  "mix_second16": {
+   "20": {
+    "singles": [
+     "CDEFGHJMOPQUVWXYZ",
+     "CDFGHJMOPQUVWXYZ",
+     "ABDFGIJKLMPQTUVWXYZ"
+    ],
+    "cartesian": 5168,
+    "pairs": {
+     "36_42": 272,
+     "36_46": 310,
+     "42_46": 291
+    },
+    "three_only": 0,
+    "allowed": 4752,
+    "forbidden_pairs": {
+     "36_42": [],
+     "36_46": [
+      "DD"
+     ],
+     "42_46": [
+      "DD"
+     ]
+    },
+    "forbidden_triples": []
+   },
+   "24": {
+    "singles": [
+     "CDEFGHJMOPQUVWXYZ",
+     "CDEFGHJMOPQUVWXYZ",
+     "ABDFGIJKLMNPQRTUVWXYZ"
+    ],
+    "cartesian": 6069,
+    "pairs": {
+     "36_42": 289,
+     "36_46": 344,
+     "42_46": 344
+    },
+    "three_only": 0,
+    "allowed": 5640,
+    "forbidden_pairs": {
+     "36_42": [],
+     "36_46": [
+      "DD"
+     ],
+     "42_46": [
+      "DD"
+     ]
+    },
+    "forbidden_triples": []
+   }
+  },
+  "mix_both24": {
+   "20": {
+    "singles": [
+     "ABDFGHJMPQSUVWXYZ",
+     "CDFGIJLMOPQRTUVWXYZ",
+     "CDEFGJLMOPQUVWXYZ"
+    ],
+    "cartesian": 5491,
+    "pairs": {
+     "36_42": 310,
+     "36_46": 276,
+     "42_46": 322
+    },
+    "three_only": 0,
+    "allowed": 5019,
+    "forbidden_pairs": {
+     "36_42": [
+      "DD"
+     ],
+     "36_46": [
+      "DD"
+     ],
+     "42_46": [
+      "TE"
+     ]
+    },
+    "forbidden_triples": []
+   },
+   "24": {
+    "singles": [
+     "",
+     "",
+     ""
+    ],
+    "cartesian": 0,
+    "pairs": {
+     "36_42": 0,
+     "36_46": 0,
+     "42_46": 0
+    },
+    "three_only": 0,
+    "allowed": 0,
+    "forbidden_pairs": {
+     "36_42": [],
+     "36_46": [],
+     "42_46": []
+    },
+    "forbidden_triples": []
+   }
+  }
+ }
+}

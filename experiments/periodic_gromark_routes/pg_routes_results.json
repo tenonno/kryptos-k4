@@ -1,0 +1,104 @@
+{
+  "aca_worked_example_verified": true,
+  "n_unique_non_identity_routes": 31,
+  "n_distinct_two_stage_models": 62,
+  "synthetic_off_identity_positives": {
+    "off_identity_pg_then_perm_QXZVJM": {
+      "roundtrip_97_ok": true,
+      "survivors_across_both_orders": 1,
+      "recovered_true_order": true,
+      "recovered_true_sigma": true
+    },
+    "off_identity_perm_then_pg_WKVZBX": {
+      "roundtrip_97_ok": true,
+      "survivors_across_both_orders": 1,
+      "recovered_true_order": true,
+      "recovered_true_sigma": true
+    }
+  },
+  "k4_exact_rank_pruning_L2_to_L9": {
+    "2": {
+      "L": 2,
+      "rank_perms_per_model": 2,
+      "total_rank_checks_62_models": 124,
+      "arbitrary_non_dict_keys_per_model": 650,
+      "total_keys_x_62_models": 40300,
+      "exact_24crib_survivors": 0,
+      "survivors": []
+    },
+    "3": {
+      "L": 3,
+      "rank_perms_per_model": 6,
+      "total_rank_checks_62_models": 372,
+      "arbitrary_non_dict_keys_per_model": 15600,
+      "total_keys_x_62_models": 967200,
+      "exact_24crib_survivors": 0,
+      "survivors": []
+    },
+    "4": {
+      "L": 4,
+      "rank_perms_per_model": 24,
+      "total_rank_checks_62_models": 1488,
+      "arbitrary_non_dict_keys_per_model": 358800,
+      "total_keys_x_62_models": 22245600,
+      "exact_24crib_survivors": 0,
+      "survivors": []
+    },
+    "5": {
+      "L": 5,
+      "rank_perms_per_model": 120,
+      "total_rank_checks_62_models": 7440,
+      "arbitrary_non_dict_keys_per_model": 7893600,
+      "total_keys_x_62_models": 489403200,
+      "exact_24crib_survivors": 0,
+      "survivors": []
+    },
+    "6": {
+      "L": 6,
+      "rank_perms_per_model": 720,
+      "total_rank_checks_62_models": 44640,
+      "arbitrary_non_dict_keys_per_model": 165765600,
+      "total_keys_x_62_models": 10277467200,
+      "exact_24crib_survivors": 0,
+      "survivors": []
+    },
+    "7": {
+      "L": 7,
+      "rank_perms_per_model": 5040,
+      "total_rank_checks_62_models": 312480,
+      "arbitrary_non_dict_keys_per_model": 3315312000,
+      "total_keys_x_62_models": 205549344000,
+      "exact_24crib_survivors": 0,
+      "survivors": []
+    },
+    "8": {
+      "L": 8,
+      "rank_perms_per_model": 40320,
+      "total_rank_checks_62_models": 2499840,
+      "arbitrary_non_dict_keys_per_model": 62990928000,
+      "total_keys_x_62_models": 3905437536000,
+      "exact_24crib_survivors": 0,
+      "survivors": []
+    },
+    "9": {
+      "L": 9,
+      "rank_perms_per_model": 362880,
+      "total_rank_checks_62_models": 22498560,
+      "arbitrary_non_dict_keys_per_model": 1133836704000,
+      "total_keys_x_62_models": 70297875648000,
+      "exact_24crib_survivors": 0,
+      "survivors": []
+    }
+  },
+  "k4_total_rank_survivors_L2_to_L9": 0,
+  "k4_total_arbitrary_key_x_models_eliminated_L2_to_L9": 74419652651500,
+  "k4_dictionary_scan_L2_to_L15": {
+    "n_unique_keywords": 136097,
+    "n_distinct_models": 62,
+    "total_evaluations": 8438014,
+    "L_gt_9_convention": "rank % 10 (explicitly labeled extension; official ACA spec defines 1-digit ranks 1..9)",
+    "exact_24crib_hits_count": 0,
+    "hits_24": []
+  },
+  "elapsed_seconds": 7.98
+}

@@ -1,0 +1,151 @@
+{
+ "seed": 2026120851,
+ "book": "carter_vol1_clean.alpha",
+ "passed": 12,
+ "cases": [
+  {
+   "truth": {
+    "offset": 47488,
+    "map_id": 58,
+    "alphabet": "STD",
+    "mode": "beau",
+    "p": 9
+   },
+   "recovered": true,
+   "hits": 1,
+   "reference_failures": 0
+  },
+  {
+   "truth": {
+    "offset": 109413,
+    "map_id": 51,
+    "alphabet": "KRY",
+    "mode": "vig",
+    "p": 4
+   },
+   "recovered": true,
+   "hits": 1,
+   "reference_failures": 0
+  },
+  {
+   "truth": {
+    "offset": 236896,
+    "map_id": 72,
+    "alphabet": "KRY",
+    "mode": "vig",
+    "p": 10
+   },
+   "recovered": true,
+   "hits": 1,
+   "reference_failures": 0
+  },
+  {
+   "truth": {
+    "offset": 261171,
+    "map_id": 84,
+    "alphabet": "STD",
+    "mode": "beau",
+    "p": 1
+   },
+   "recovered": true,
+   "hits": 1,
+   "reference_failures": 0
+  },
+  {
+   "truth": {
+    "offset": 142121,
+    "map_id": 0,
+    "alphabet": "STD",
+    "mode": "vig",
+    "p": 7
+   },
+   "recovered": true,
+   "hits": 1,
+   "reference_failures": 0
+  },
+  {
+   "truth": {
+    "offset": 14653,
+    "map_id": 47,
+    "alphabet": "KRY",
+    "mode": "var",
+    "p": 5
+   },
+   "recovered": true,
+   "hits": 1,
+   "reference_failures": 0
+  },
+  {
+   "truth": {
+    "offset": 181742,
+    "map_id": 58,
+    "alphabet": "KRY",
+    "mode": "var",
+    "p": 8
+   },
+   "recovered": true,
+   "hits": 1,
+   "reference_failures": 0
+  },
+  {
+   "truth": {
+    "offset": 33151,
+    "map_id": 1,
+    "alphabet": "KRY",
+    "mode": "beau",
+    "p": 10
+   },
+   "recovered": true,
+   "hits": 1,
+   "reference_failures": 0
+  },
+  {
+   "truth": {
+    "offset": 236167,
+    "map_id": 34,
+    "alphabet": "KRY",
+    "mode": "var",
+    "p": 1
+   },
+   "recovered": true,
+   "hits": 1,
+   "reference_failures": 0
+  },
+  {
+   "truth": {
+    "offset": 155281,
+    "map_id": 13,
+    "alphabet": "STD",
+    "mode": "var",
+    "p": 8
+   },
+   "recovered": true,
+   "hits": 1,
+   "reference_failures": 0
+  },
+  {
+   "truth": {
+    "offset": 208866,
+    "map_id": 56,
+    "alphabet": "STD",
+    "mode": "beau",
+    "p": 2
+   },
+   "recovered": true,
+   "hits": 1,
+   "reference_failures": 0
+  },
+  {
+   "truth": {
+    "offset": 211977,
+    "map_id": 56,
+    "alphabet": "KRY",
+    "mode": "var",
+    "p": 2
+   },
+   "recovered": true,
+   "hits": 1,
+   "reference_failures": 0
+  }
+ ]
+}

@@ -1,0 +1,55 @@
+{
+  "indicator": "ITSEEMEDTOUSASWEWATCHEDUNTILATLASTWEHADTHEWHOLEDOORCLEARBEFOREUSTHEDECISIVEMOMENTHADARRIVEDDARKNE",
+  "actual": {
+    "training_consistent": true,
+    "all_cribs_consistent": true,
+    "predictions": [
+      {
+        "position": 14,
+        "letter": "S",
+        "row": "S",
+        "cipher": "S",
+        "sources": [
+          33
+        ]
+      },
+      {
+        "position": 40,
+        "letter": "T",
+        "row": "T",
+        "cipher": "S",
+        "sources": [
+          34
+        ]
+      },
+      {
+        "position": 62,
+        "letter": "E",
+        "row": "E",
+        "cipher": "F",
+        "sources": [
+          22
+        ]
+      }
+    ],
+    "holdout_count": 0,
+    "holdout_hits": 0
+  },
+  "controls": {
+    "synthetic": {
+      "trials": 1000,
+      "all_cribs_consistent": 1000,
+      "holdout_predictions": 0,
+      "holdout_hits": 0,
+      "unknown_predictions": 2385
+    },
+    "shuffle": {
+      "trials": 1000,
+      "all_cribs_consistent": 504,
+      "holdout_predictions": 291,
+      "holdout_hits": 0,
+      "unknown_predictions": 1910
+    }
+  },
+  "seed": 130
+}

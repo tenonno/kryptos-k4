@@ -1,0 +1,5587 @@
+[
+  {
+    "truth": {
+      "plaintext": "LNLPKNWNIFUNSBATANSCWEASTNORTHEASTLCIWCXSSETORPOIPEKCXUEOWSCOCUBERLINCLOCKWLRXWBWONLOHUNPSOLAPURC",
+      "period": 2,
+      "input": "MLSBEZAFKPOXWRYHIDQTUVCNGJ",
+      "output": "MLSBEZAFKPOXWRYHIDQTUVCNGJ",
+      "key": [
+        8,
+        1
+      ],
+      "first_phase": 1,
+      "direction": "forward",
+      "operation": "add",
+      "odd": "ACDEIJKOSUVWZ"
+    },
+    "cases": {
+      "positive": {
+        "cipher": "PGPOIGUGGKSGOEYUYGONUZYBLGQYLIWFOUPNGREWOBWUQYDXGOWPEWSZQRONQNSEWYPDZNPXEPUSVWUEUXZSQISGDBQSYOSYE",
+        "front": {
+          "2": {
+            "hold": {
+              "65": "E",
+              "66": "R"
+            },
+            "hits": 2
+          },
+          "4": {
+            "hold": {},
+            "hits": 0
+          },
+          "6": {
+            "hold": {
+              "65": "E"
+            },
+            "hits": 1
+          },
+          "8": {
+            "hold": {},
+            "hits": 0
+          },
+          "10": {
+            "hold": {},
+            "hits": 0
+          },
+          "12": {
+            "hold": {},
+            "hits": 0
+          },
+          "14": {
+            "hold": {},
+            "hits": 0
+          },
+          "16": {
+            "hold": {},
+            "hits": 0
+          },
+          "18": {
+            "hold": {},
+            "hits": 0
+          },
+          "20": {
+            "hold": {},
+            "hits": 0
+          },
+          "22": {
+            "hold": {},
+            "hits": 0
+          },
+          "24": {
+            "hold": {},
+            "hits": 0
+          },
+          "26": {
+            "hold": {},
+            "hits": 0
+          },
+          "28": {
+            "hold": {},
+            "hits": 0
+          },
+          "30": {
+            "hold": {},
+            "hits": 0
+          },
+          "32": {
+            "hold": {},
+            "hits": 0
+          },
+          "34": {
+            "hold": {
+              "65": "E"
+            },
+            "hits": 1
+          },
+          "36": {
+            "hold": {},
+            "hits": 0
+          },
+          "38": {
+            "hold": {
+              "66": "R"
+            },
+            "hits": 1
+          },
+          "40": {
+            "hold": {},
+            "hits": 0
+          },
+          "42": {
+            "hold": {},
+            "hits": 0
+          },
+          "44": {
+            "hold": {},
+            "hits": 0
+          },
+          "46": {
+            "hold": {},
+            "hits": 0
+          },
+          "48": {
+            "hold": {},
+            "hits": 0
+          }
+        },
+        "public": [
+          2,
+          4,
+          6,
+          8,
+          10,
+          11,
+          12,
+          13,
+          14,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30,
+          31,
+          32,
+          33,
+          34,
+          35,
+          36,
+          37,
+          38,
+          39,
+          40,
+          41,
+          42,
+          44,
+          46,
+          48
+        ],
+        "remaining": [
+          2,
+          4,
+          6,
+          8,
+          10,
+          12,
+          14,
+          16,
+          18,
+          20,
+          22,
+          24,
+          26,
+          28,
+          30,
+          32,
+          34,
+          36,
+          38,
+          40,
+          42,
+          44,
+          46,
+          48
+        ]
+      },
+      "hidden": {
+        "cipher": "EGUEOIQWSKUGUNDSQOWSBZYBLGQYLIWFOUBGVYEQEESPQYNQIGZONZWSGSPGYGYEWYPDZNPXEPOPRRXOOUUUUPSWXGDWYOSNG",
+        "front": {
+          "2": {
+            "hold": {
+              "65": "E",
+              "66": "R"
+            },
+            "hits": 2
+          },
+          "4": {
+            "hold": {},
+            "hits": 0
+          },
+          "6": {
+            "hold": {
+              "65": "E"
+            },
+            "hits": 1
+          },
+          "8": {
+            "hold": {},
+            "hits": 0
+          },
+          "10": {
+            "hold": {},
+            "hits": 0
+          },
+          "12": {
+            "hold": {},
+            "hits": 0
+          },
+          "14": {
+            "hold": {},
+            "hits": 0
+          },
+          "16": {
+            "hold": {},
+            "hits": 0
+          },
+          "18": {
+            "hold": {},
+            "hits": 0
+          },
+          "20": {
+            "hold": {},
+            "hits": 0
+          },
+          "22": {
+            "hold": {},
+            "hits": 0
+          },
+          "24": {
+            "hold": {},
+            "hits": 0
+          },
+          "26": {
+            "hold": {},
+            "hits": 0
+          },
+          "28": {
+            "hold": {},
+            "hits": 0
+          },
+          "30": {
+            "hold": {},
+            "hits": 0
+          },
+          "32": {
+            "hold": {},
+            "hits": 0
+          },
+          "34": {
+            "hold": {
+              "65": "E"
+            },
+            "hits": 1
+          },
+          "36": {
+            "hold": {},
+            "hits": 0
+          },
+          "38": {
+            "hold": {
+              "66": "R"
+            },
+            "hits": 1
+          },
+          "40": {
+            "hold": {},
+            "hits": 0
+          },
+          "42": {
+            "hold": {},
+            "hits": 0
+          },
+          "44": {
+            "hold": {},
+            "hits": 0
+          },
+          "46": {
+            "hold": {},
+            "hits": 0
+          },
+          "48": {
+            "hold": {},
+            "hits": 0
+          }
+        },
+        "public": [
+          2,
+          4,
+          6,
+          8,
+          10,
+          11,
+          12,
+          13,
+          14,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30,
+          31,
+          32,
+          33,
+          34,
+          35,
+          36,
+          37,
+          38,
+          39,
+          40,
+          41,
+          42,
+          44,
+          46,
+          48
+        ],
+        "remaining": [
+          2,
+          4,
+          6,
+          8,
+          10,
+          12,
+          14,
+          16,
+          18,
+          20,
+          22,
+          24,
+          26,
+          28,
+          30,
+          32,
+          34,
+          36,
+          38,
+          40,
+          42,
+          44,
+          46,
+          48
+        ]
+      },
+      "all": {
+        "cipher": "ZDSWWQIXXEPBYPOQZGKWUDEWGPVRGUNNZSDGGLZGGNEUQYIPRUEWOWQYSYYYPSGOEBPONWUOSIQSEUNSPGOGUBYFULXSYOOQE",
+        "front": {},
+        "public": [],
+        "remaining": []
+      }
+    }
+  },
+  {
+    "truth": {
+      "plaintext": "IYNWHATRDKHTAKGRCXDRSEASTNORTHEASTEGPIASDPWKHELCRVEXENNHPDSEHILBERLINCLOCKGCYWWDSWDSWPRYRPKBVTBNL",
+      "period": 8,
+      "input": "UPWTQBCDYZMLAREXSJOVGHKNIF",
+      "output": "UPWTQBCDYZMLAREXSJOVGHKNIF",
+      "key": [
+        20,
+        19,
+        10,
+        5,
+        8,
+        19,
+        18,
+        11
+      ],
+      "first_phase": 1,
+      "direction": "forward",
+      "operation": "add",
+      "odd": "ACEFGIJKOSWYZ"
+    },
+    "cases": {
+      "positive": {
+        "cipher": "OPDDTBHIPXBYGXAIUYJOIDQPNSWOLECNMKIFZJQPPGAPTDTJDAIGKSXCHUUVTJTSYCHTBFTTUXQLSHGOMHJHMGBVDGCMPKNYB",
+        "front": {
+          "6": {
+            "hold": {},
+            "hits": 0
+          },
+          "8": {
+            "hold": {},
+            "hits": 0
+          },
+          "10": {
+            "hold": {},
+            "hits": 0
+          },
+          "12": {
+            "hold": {},
+            "hits": 0
+          },
+          "14": {
+            "hold": {},
+            "hits": 0
+          },
+          "16": {
+            "hold": {},
+            "hits": 0
+          },
+          "18": {
+            "hold": {},
+            "hits": 0
+          },
+          "20": {
+            "hold": {},
+            "hits": 0
+          },
+          "22": {
+            "hold": {},
+            "hits": 0
+          },
+          "24": {
+            "hold": {},
+            "hits": 0
+          },
+          "26": {
+            "hold": {},
+            "hits": 0
+          },
+          "28": {
+            "hold": {},
+            "hits": 0
+          },
+          "30": {
+            "hold": {},
+            "hits": 0
+          },
+          "32": {
+            "hold": {},
+            "hits": 0
+          },
+          "33": {
+            "hold": {},
+            "hits": 0
+          },
+          "34": {
+            "hold": {},
+            "hits": 0
+          },
+          "36": {
+            "hold": {},
+            "hits": 0
+          },
+          "38": {
+            "hold": {
+              "64": "N"
+            },
+            "hits": 0
+          },
+          "40": {
+            "hold": {},
+            "hits": 0
+          },
+          "42": {
+            "hold": {},
+            "hits": 0
+          },
+          "44": {
+            "hold": {},
+            "hits": 0
+          },
+          "46": {
+            "hold": {},
+            "hits": 0
+          },
+          "48": {
+            "hold": {},
+            "hits": 0
+          }
+        },
+        "public": [
+          6,
+          8,
+          10,
+          11,
+          12,
+          13,
+          14,
+          16,
+          18,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30,
+          31,
+          32,
+          33,
+          36,
+          37,
+          39,
+          40,
+          41,
+          42,
+          44,
+          46,
+          47,
+          48
+        ],
+        "remaining": [
+          6,
+          8,
+          10,
+          12,
+          14,
+          16,
+          18,
+          20,
+          22,
+          24,
+          26,
+          28,
+          30,
+          32,
+          33,
+          36,
+          40,
+          42,
+          44,
+          46,
+          48
+        ]
+      },
+      "hidden": {
+        "cipher": "TXHPAOVPYXUTIZDMGHBDNDQPNSWOLECNMKSIOJICUITITDTDXHAGLPUABBQJSMYSYCHTBFTTUXDGFMHGPOCVJGQYHBPJPKGKJ",
+        "front": {
+          "6": {
+            "hold": {},
+            "hits": 0
+          },
+          "8": {
+            "hold": {},
+            "hits": 0
+          },
+          "10": {
+            "hold": {},
+            "hits": 0
+          },
+          "12": {
+            "hold": {},
+            "hits": 0
+          },
+          "14": {
+            "hold": {},
+            "hits": 0
+          },
+          "16": {
+            "hold": {},
+            "hits": 0
+          },
+          "18": {
+            "hold": {},
+            "hits": 0
+          },
+          "20": {
+            "hold": {},
+            "hits": 0
+          },
+          "22": {
+            "hold": {},
+            "hits": 0
+          },
+          "24": {
+            "hold": {},
+            "hits": 0
+          },
+          "26": {
+            "hold": {},
+            "hits": 0
+          },
+          "28": {
+            "hold": {},
+            "hits": 0
+          },
+          "30": {
+            "hold": {},
+            "hits": 0
+          },
+          "32": {
+            "hold": {},
+            "hits": 0
+          },
+          "34": {
+            "hold": {},
+            "hits": 0
+          },
+          "36": {
+            "hold": {},
+            "hits": 0
+          },
+          "38": {
+            "hold": {
+              "64": "N"
+            },
+            "hits": 0
+          },
+          "40": {
+            "hold": {},
+            "hits": 0
+          },
+          "41": {
+            "hold": {},
+            "hits": 0
+          },
+          "42": {
+            "hold": {},
+            "hits": 0
+          },
+          "44": {
+            "hold": {},
+            "hits": 0
+          },
+          "46": {
+            "hold": {},
+            "hits": 0
+          },
+          "48": {
+            "hold": {},
+            "hits": 0
+          }
+        },
+        "public": [
+          6,
+          8,
+          10,
+          11,
+          12,
+          13,
+          14,
+          16,
+          18,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30,
+          31,
+          32,
+          33,
+          36,
+          37,
+          39,
+          40,
+          41,
+          42,
+          44,
+          46,
+          47,
+          48
+        ],
+        "remaining": [
+          6,
+          8,
+          10,
+          12,
+          14,
+          16,
+          18,
+          20,
+          22,
+          24,
+          26,
+          28,
+          30,
+          32,
+          36,
+          40,
+          41,
+          42,
+          44,
+          46,
+          48
+        ]
+      },
+      "all": {
+        "cipher": "JHTYIMUAQQJXCHBPMDPVAOTTNQJHICXKBTDWJXSDIJUVTDBPBSMTPNDGUFLGTOYYIOOIGCTGLHYBZACUPXMHSNKGEFSPPKHDG",
+        "front": {},
+        "public": [],
+        "remaining": []
+      }
+    }
+  },
+  {
+    "truth": {
+      "plaintext": "HKLBBAARTMLYYIBTIYINYEASTNORTHEASTZPOLEXKOVBINCXIVCXSINSAEVBPCYBERLINCLOCKMWAAZYVSBRKWCWSRPCOPVYI",
+      "period": 12,
+      "input": "AZWNMHQVGDIJEPYRSXKBUTCFOL",
+      "output": "AZWNMHQVGDIJEPYRSXKBUTCFOL",
+      "key": [
+        16,
+        15,
+        14,
+        3,
+        8,
+        15,
+        12,
+        9,
+        16,
+        13,
+        22,
+        13
+      ],
+      "first_phase": 1,
+      "direction": "forward",
+      "operation": "add",
+      "odd": "ACDEFIJKMOSWY"
+    },
+    "cases": {
+      "positive": {
+        "cipher": "TVPCZREOJXTZMLVOKNCEMLCNJKEKNUODQGFAYYAUAPBWASKMACIUOLRLSLNQNJWCUMJBBDTJEVKHGRPFFNRWGXIHOMLHYANZA",
+        "front": {
+          "6": {
+            "hold": {
+              "67": "T"
+            },
+            "hits": 0
+          },
+          "8": {
+            "hold": {},
+            "hits": 0
+          },
+          "10": {
+            "hold": {},
+            "hits": 0
+          },
+          "12": {
+            "hold": {},
+            "hits": 0
+          },
+          "14": {
+            "hold": {
+              "67": "T"
+            },
+            "hits": 0
+          },
+          "16": {
+            "hold": {},
+            "hits": 0
+          },
+          "18": {
+            "hold": {},
+            "hits": 0
+          },
+          "20": {
+            "hold": {},
+            "hits": 0
+          },
+          "22": {
+            "hold": {},
+            "hits": 0
+          },
+          "24": {
+            "hold": {},
+            "hits": 0
+          },
+          "26": {
+            "hold": {},
+            "hits": 0
+          },
+          "28": {
+            "hold": {},
+            "hits": 0
+          },
+          "29": {
+            "hold": {},
+            "hits": 0
+          },
+          "30": {
+            "hold": {},
+            "hits": 0
+          },
+          "32": {
+            "hold": {},
+            "hits": 0
+          },
+          "34": {
+            "hold": {},
+            "hits": 0
+          },
+          "36": {
+            "hold": {},
+            "hits": 0
+          },
+          "38": {
+            "hold": {
+              "70": "A"
+            },
+            "hits": 0
+          },
+          "40": {
+            "hold": {},
+            "hits": 0
+          },
+          "42": {
+            "hold": {
+              "67": "T"
+            },
+            "hits": 0
+          },
+          "44": {
+            "hold": {},
+            "hits": 0
+          },
+          "46": {
+            "hold": {
+              "73": "O"
+            },
+            "hits": 0
+          },
+          "48": {
+            "hold": {},
+            "hits": 0
+          }
+        },
+        "public": [
+          8,
+          10,
+          11,
+          12,
+          13,
+          16,
+          18,
+          20,
+          22,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30,
+          31,
+          32,
+          33,
+          36,
+          37,
+          39,
+          40,
+          44,
+          48
+        ],
+        "remaining": [
+          8,
+          10,
+          12,
+          16,
+          18,
+          20,
+          22,
+          24,
+          26,
+          28,
+          29,
+          30,
+          32,
+          36,
+          40,
+          44,
+          48
+        ]
+      },
+      "hidden": {
+        "cipher": "POAHFKTUMHOWRLQIMALNNLCNJKEKNUODQGSKZLCLPUMAASTXFVPIVCWARFRYGHMCUMJBBDTJEVKZOJZCGXYLJNORENNAYAWEB",
+        "front": {
+          "6": {
+            "hold": {
+              "67": "T"
+            },
+            "hits": 0
+          },
+          "8": {
+            "hold": {},
+            "hits": 0
+          },
+          "10": {
+            "hold": {},
+            "hits": 0
+          },
+          "12": {
+            "hold": {},
+            "hits": 0
+          },
+          "14": {
+            "hold": {
+              "67": "T"
+            },
+            "hits": 0
+          },
+          "16": {
+            "hold": {},
+            "hits": 0
+          },
+          "18": {
+            "hold": {},
+            "hits": 0
+          },
+          "20": {
+            "hold": {},
+            "hits": 0
+          },
+          "22": {
+            "hold": {},
+            "hits": 0
+          },
+          "24": {
+            "hold": {},
+            "hits": 0
+          },
+          "26": {
+            "hold": {},
+            "hits": 0
+          },
+          "28": {
+            "hold": {},
+            "hits": 0
+          },
+          "30": {
+            "hold": {},
+            "hits": 0
+          },
+          "32": {
+            "hold": {},
+            "hits": 0
+          },
+          "33": {
+            "hold": {},
+            "hits": 0
+          },
+          "34": {
+            "hold": {},
+            "hits": 0
+          },
+          "36": {
+            "hold": {},
+            "hits": 0
+          },
+          "37": {
+            "hold": {},
+            "hits": 0
+          },
+          "38": {
+            "hold": {
+              "70": "A"
+            },
+            "hits": 0
+          },
+          "40": {
+            "hold": {},
+            "hits": 0
+          },
+          "42": {
+            "hold": {
+              "67": "T"
+            },
+            "hits": 0
+          },
+          "44": {
+            "hold": {},
+            "hits": 0
+          },
+          "45": {
+            "hold": {},
+            "hits": 0
+          },
+          "46": {
+            "hold": {
+              "73": "O"
+            },
+            "hits": 0
+          },
+          "48": {
+            "hold": {},
+            "hits": 0
+          }
+        },
+        "public": [
+          8,
+          10,
+          11,
+          12,
+          13,
+          16,
+          18,
+          20,
+          22,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30,
+          31,
+          32,
+          33,
+          36,
+          37,
+          39,
+          40,
+          44,
+          48
+        ],
+        "remaining": [
+          8,
+          10,
+          12,
+          16,
+          18,
+          20,
+          22,
+          24,
+          26,
+          28,
+          30,
+          32,
+          33,
+          36,
+          37,
+          40,
+          44,
+          48
+        ]
+      },
+      "all": {
+        "cipher": "EAFLCBNMDOLNEPYALWERGAVBLDSITMFKNNCHZNORXQJZASAWMUGGEJOMCVIOHKNFPJLOTBCCJKZRUVJNQKLKPHRUXMYUYAWTA",
+        "front": {},
+        "public": [],
+        "remaining": []
+      }
+    }
+  },
+  {
+    "truth": {
+      "plaintext": "GVKAYTUIJVPVBBCMYDLOVEASTNORTHEASTQKVZFFPIXJUCVXUYGCNIGVREPDGOCBERLINCLOCKUJLRKEGTOXGRSYKJWEUISKC",
+      "period": 13,
+      "input": "CHQUZPNSFBTEGVRLAJXYIOMWKD",
+      "output": "CHQUZPNSFBTEGVRLAJXYIOMWKD",
+      "key": [
+        1,
+        1,
+        6,
+        22,
+        24,
+        5,
+        22,
+        25,
+        5,
+        14,
+        10,
+        1,
+        3
+      ],
+      "first_phase": 1,
+      "direction": "forward",
+      "operation": "add",
+      "odd": "BFJLNOQRSTVWZ"
+    },
+    "cases": {
+      "positive": {
+        "cipher": "VRZGJLDYMHLRGTHQLWIJGAZJEBMLAWBOUBSGWPEBNCRLFMGWJUVUSOXBGAHKJBTTRLACQKIJDUJHAJDGXNYWFVGSFXCGZCUMP",
+        "front": {
+          "6": {
+            "hold": {
+              "72": "S"
+            },
+            "hits": 0
+          },
+          "10": {
+            "hold": {},
+            "hits": 0
+          },
+          "12": {
+            "hold": {
+              "72": "S"
+            },
+            "hits": 0
+          },
+          "13": {
+            "hold": {},
+            "hits": 0
+          },
+          "14": {
+            "hold": {},
+            "hits": 0
+          },
+          "16": {
+            "hold": {
+              "72": "S"
+            },
+            "hits": 0
+          },
+          "18": {
+            "hold": {},
+            "hits": 0
+          },
+          "20": {
+            "hold": {},
+            "hits": 0
+          },
+          "22": {
+            "hold": {},
+            "hits": 0
+          },
+          "24": {
+            "hold": {
+              "72": "S"
+            },
+            "hits": 0
+          },
+          "26": {
+            "hold": {},
+            "hits": 0
+          },
+          "28": {
+            "hold": {},
+            "hits": 0
+          },
+          "30": {
+            "hold": {},
+            "hits": 0
+          },
+          "32": {
+            "hold": {},
+            "hits": 0
+          },
+          "34": {
+            "hold": {},
+            "hits": 0
+          },
+          "36": {
+            "hold": {},
+            "hits": 0
+          },
+          "38": {
+            "hold": {
+              "66": "R",
+              "67": "T"
+            },
+            "hits": 1
+          },
+          "39": {
+            "hold": {},
+            "hits": 0
+          },
+          "40": {
+            "hold": {},
+            "hits": 0
+          },
+          "42": {
+            "hold": {},
+            "hits": 0
+          },
+          "44": {
+            "hold": {},
+            "hits": 0
+          },
+          "46": {
+            "hold": {},
+            "hits": 0
+          },
+          "48": {
+            "hold": {
+              "72": "S"
+            },
+            "hits": 0
+          }
+        },
+        "public": [
+          10,
+          11,
+          13,
+          14,
+          18,
+          20,
+          21,
+          22,
+          23,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30,
+          31,
+          32,
+          33,
+          35,
+          36,
+          37,
+          39,
+          40,
+          42,
+          44,
+          46,
+          47
+        ],
+        "remaining": [
+          10,
+          13,
+          14,
+          18,
+          20,
+          22,
+          26,
+          28,
+          30,
+          32,
+          36,
+          39,
+          40,
+          42,
+          44,
+          46
+        ]
+      },
+      "hidden": {
+        "cipher": "QUWGHRJYUTFJVHTNISLGXAZJEBMLAWBOUBBCMGJVXMJGFMJBRGOGVZPHWDXALRLTRLACQKIJDUWLGYBUFCKANEHPSSJGZCGWD",
+        "front": {
+          "6": {
+            "hold": {
+              "72": "S"
+            },
+            "hits": 0
+          },
+          "10": {
+            "hold": {},
+            "hits": 0
+          },
+          "12": {
+            "hold": {
+              "72": "S"
+            },
+            "hits": 0
+          },
+          "14": {
+            "hold": {},
+            "hits": 0
+          },
+          "16": {
+            "hold": {
+              "72": "S"
+            },
+            "hits": 0
+          },
+          "18": {
+            "hold": {},
+            "hits": 0
+          },
+          "20": {
+            "hold": {},
+            "hits": 0
+          },
+          "22": {
+            "hold": {},
+            "hits": 0
+          },
+          "24": {
+            "hold": {
+              "72": "S"
+            },
+            "hits": 0
+          },
+          "26": {
+            "hold": {},
+            "hits": 0
+          },
+          "28": {
+            "hold": {},
+            "hits": 0
+          },
+          "30": {
+            "hold": {},
+            "hits": 0
+          },
+          "32": {
+            "hold": {},
+            "hits": 0
+          },
+          "34": {
+            "hold": {},
+            "hits": 0
+          },
+          "36": {
+            "hold": {},
+            "hits": 0
+          },
+          "37": {
+            "hold": {},
+            "hits": 0
+          },
+          "38": {
+            "hold": {
+              "66": "R",
+              "67": "T"
+            },
+            "hits": 1
+          },
+          "40": {
+            "hold": {},
+            "hits": 0
+          },
+          "42": {
+            "hold": {},
+            "hits": 0
+          },
+          "44": {
+            "hold": {},
+            "hits": 0
+          },
+          "46": {
+            "hold": {},
+            "hits": 0
+          },
+          "48": {
+            "hold": {
+              "72": "S"
+            },
+            "hits": 0
+          }
+        },
+        "public": [
+          10,
+          11,
+          13,
+          14,
+          18,
+          20,
+          21,
+          22,
+          23,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30,
+          31,
+          32,
+          33,
+          35,
+          36,
+          37,
+          39,
+          40,
+          42,
+          44,
+          46,
+          47
+        ],
+        "remaining": [
+          10,
+          14,
+          18,
+          20,
+          22,
+          26,
+          28,
+          30,
+          32,
+          36,
+          37,
+          40,
+          42,
+          44,
+          46
+        ]
+      },
+      "all": {
+        "cipher": "QTGMJXGRLKYDNALPQJGVPHWLCGJLJHOTWWLHGHVLUFRJFMUGSWCYDRAUFSAXXJBGGZGUROABIZDBBKTVEINUBJCAJMSBZCMEW",
+        "front": {},
+        "public": [],
+        "remaining": []
+      }
+    }
+  },
+  {
+    "truth": {
+      "plaintext": "CNIHRNHAINBKSETKAEBAOEASTNORTHEASTKKOLAIEOOSOLOZABSCZLEAHLHIHSTBERLINCLOCKSEELIKCNBECCBLEKOACTTSL",
+      "period": 16,
+      "input": "UXILQZKTOFGRMJEDSPCBWVANYH",
+      "output": "UXILQZKTOFGRMJEDSPCBWVANYH",
+      "key": [
+        16,
+        5,
+        20,
+        5,
+        20,
+        21,
+        24,
+        23,
+        2,
+        7,
+        10,
+        1,
+        4,
+        25,
+        14,
+        3
+      ],
+      "first_phase": 1,
+      "direction": "forward",
+      "operation": "add",
+      "odd": "ACDEFIJKOPSVX"
+    },
+    "cases": {
+      "positive": {
+        "cipher": "OIAQZCNBQQLTWJVFMBJXIFWJFQCMRYIHKMURIYWHSDCPMIAOMYGNHYMBXGFLLDVAQSNTPJXZWJUDCISFOIJBMJPUSJCNAKVBB",
+        "front": {
+          "8": {
+            "hold": {},
+            "hits": 0
+          },
+          "10": {
+            "hold": {
+              "73": "A",
+              "74": "S"
+            },
+            "hits": 0
+          },
+          "12": {
+            "hold": {},
+            "hits": 0
+          },
+          "14": {
+            "hold": {},
+            "hits": 0
+          },
+          "16": {
+            "hold": {},
+            "hits": 0
+          },
+          "18": {
+            "hold": {},
+            "hits": 0
+          },
+          "20": {
+            "hold": {},
+            "hits": 0
+          },
+          "22": {
+            "hold": {},
+            "hits": 0
+          },
+          "24": {
+            "hold": {},
+            "hits": 0
+          },
+          "26": {
+            "hold": {},
+            "hits": 0
+          },
+          "28": {
+            "hold": {},
+            "hits": 0
+          },
+          "30": {
+            "hold": {},
+            "hits": 0
+          },
+          "31": {
+            "hold": {},
+            "hits": 0
+          },
+          "32": {
+            "hold": {},
+            "hits": 0
+          },
+          "34": {
+            "hold": {},
+            "hits": 0
+          },
+          "36": {
+            "hold": {},
+            "hits": 0
+          },
+          "38": {
+            "hold": {},
+            "hits": 0
+          },
+          "40": {
+            "hold": {},
+            "hits": 0
+          },
+          "42": {
+            "hold": {},
+            "hits": 0
+          },
+          "44": {
+            "hold": {},
+            "hits": 0
+          },
+          "46": {
+            "hold": {
+              "70": "S"
+            },
+            "hits": 0
+          },
+          "48": {
+            "hold": {},
+            "hits": 0
+          }
+        },
+        "public": [
+          7,
+          8,
+          11,
+          12,
+          14,
+          16,
+          18,
+          20,
+          21,
+          22,
+          24,
+          26,
+          27,
+          28,
+          29,
+          30,
+          31,
+          32,
+          33,
+          35,
+          36,
+          37,
+          40,
+          41,
+          42,
+          44,
+          47,
+          48
+        ],
+        "remaining": [
+          8,
+          12,
+          14,
+          16,
+          18,
+          20,
+          22,
+          24,
+          26,
+          28,
+          30,
+          31,
+          32,
+          36,
+          40,
+          42,
+          44,
+          48
+        ]
+      },
+      "hidden": {
+        "cipher": "JCVCDPSHCFIMQAOVZUDQMFWJFQCMRYIHKMBXTQLUMNHIMIUYBBGOIBMWLJNBCOFAQSNTPJXZWJGRLDPNSYVIIWJXYAJFAKJSB",
+        "front": {
+          "8": {
+            "hold": {},
+            "hits": 0
+          },
+          "10": {
+            "hold": {
+              "73": "A",
+              "74": "S"
+            },
+            "hits": 0
+          },
+          "12": {
+            "hold": {},
+            "hits": 0
+          },
+          "14": {
+            "hold": {},
+            "hits": 0
+          },
+          "16": {
+            "hold": {},
+            "hits": 0
+          },
+          "18": {
+            "hold": {},
+            "hits": 0
+          },
+          "20": {
+            "hold": {},
+            "hits": 0
+          },
+          "22": {
+            "hold": {},
+            "hits": 0
+          },
+          "24": {
+            "hold": {},
+            "hits": 0
+          },
+          "26": {
+            "hold": {},
+            "hits": 0
+          },
+          "28": {
+            "hold": {},
+            "hits": 0
+          },
+          "30": {
+            "hold": {},
+            "hits": 0
+          },
+          "32": {
+            "hold": {},
+            "hits": 0
+          },
+          "34": {
+            "hold": {},
+            "hits": 0
+          },
+          "36": {
+            "hold": {},
+            "hits": 0
+          },
+          "38": {
+            "hold": {},
+            "hits": 0
+          },
+          "40": {
+            "hold": {},
+            "hits": 0
+          },
+          "42": {
+            "hold": {},
+            "hits": 0
+          },
+          "44": {
+            "hold": {},
+            "hits": 0
+          },
+          "46": {
+            "hold": {
+              "70": "S"
+            },
+            "hits": 0
+          },
+          "48": {
+            "hold": {},
+            "hits": 0
+          }
+        },
+        "public": [
+          7,
+          8,
+          11,
+          12,
+          14,
+          16,
+          18,
+          20,
+          21,
+          22,
+          24,
+          26,
+          27,
+          28,
+          29,
+          30,
+          31,
+          32,
+          33,
+          35,
+          36,
+          37,
+          40,
+          41,
+          42,
+          44,
+          47,
+          48
+        ],
+        "remaining": [
+          8,
+          12,
+          14,
+          16,
+          18,
+          20,
+          22,
+          24,
+          26,
+          28,
+          30,
+          32,
+          36,
+          40,
+          42,
+          44,
+          48
+        ]
+      },
+      "all": {
+        "cipher": "IJCNBCXFNWDFYYFZLYDJAUIUQIIRSHRYFXTNJSWVBLOSMIBCPVAMKMZMHXMPCFGWQJOJBDJCQOQIQTMPJUWSIMHBBVANAKLJG",
+        "front": {},
+        "public": [],
+        "remaining": []
+      }
+    }
+  },
+  {
+    "truth": {
+      "plaintext": "QJXLUXNNNISKITPEIVBRXEASTNORTHEASTKHTPPUCJETCQBPCXNSAERBHHUMHBKBERLINCLOCKRMXABCBJSVPMCJJLLASXRMH",
+      "period": 24,
+      "input": "ABKPQVUTENSLMJWZIDCROHYFGX",
+      "output": "ABKPQVUTENSLMJWZIDCROHYFGX",
+      "key": [
+        4,
+        25,
+        4,
+        7,
+        22,
+        21,
+        10,
+        19,
+        18,
+        7,
+        8,
+        7,
+        6,
+        7,
+        18,
+        25,
+        10,
+        25,
+        0,
+        5,
+        6,
+        17,
+        0,
+        21
+      ],
+      "first_phase": 1,
+      "direction": "forward",
+      "operation": "add",
+      "odd": "ACDEFIKMOQSUZ"
+    },
+    "cases": {
+      "positive": {
+        "cipher": "EMPCKORKBFCNYWHTAQBGVXAVLEGAPICRKWSKJSHVKMEMGHBGYGJDYPPOJKWRBEOACCLHZNLZYBFRHHLLROCMNRSMFSLVIIRTX",
+        "front": {
+          "12": {
+            "hold": {
+              "64": "R",
+              "71": "L"
+            },
+            "hits": 1
+          },
+          "14": {
+            "hold": {
+              "65": "C",
+              "67": "T"
+            },
+            "hits": 0
+          },
+          "16": {
+            "hold": {
+              "71": "L"
+            },
+            "hits": 1
+          },
+          "18": {
+            "hold": {
+              "64": "R"
+            },
+            "hits": 0
+          },
+          "20": {
+            "hold": {},
+            "hits": 0
+          },
+          "22": {
+            "hold": {
+              "67": "L"
+            },
+            "hits": 1
+          },
+          "24": {
+            "hold": {
+              "71": "L"
+            },
+            "hits": 1
+          },
+          "26": {
+            "hold": {},
+            "hits": 0
+          },
+          "28": {
+            "hold": {},
+            "hits": 0
+          },
+          "30": {
+            "hold": {},
+            "hits": 0
+          },
+          "32": {
+            "hold": {},
+            "hits": 0
+          },
+          "34": {
+            "hold": {
+              "65": "E"
+            },
+            "hits": 1
+          },
+          "36": {
+            "hold": {
+              "64": "R"
+            },
+            "hits": 0
+          },
+          "38": {
+            "hold": {},
+            "hits": 0
+          },
+          "40": {
+            "hold": {},
+            "hits": 0
+          },
+          "42": {
+            "hold": {
+              "65": "C",
+              "67": "T"
+            },
+            "hits": 0
+          },
+          "43": {
+            "hold": {
+              "66": "C"
+            },
+            "hits": 0
+          },
+          "44": {
+            "hold": {
+              "67": "L"
+            },
+            "hits": 1
+          },
+          "46": {
+            "hold": {
+              "69": "Z",
+              "71": "T"
+            },
+            "hits": 0
+          },
+          "48": {
+            "hold": {
+              "71": "L"
+            },
+            "hits": 1
+          }
+        },
+        "public": [
+          16,
+          24,
+          26,
+          27,
+          28,
+          29,
+          30,
+          31,
+          32,
+          48
+        ],
+        "remaining": [
+          16,
+          24,
+          26,
+          28,
+          30,
+          32,
+          48
+        ]
+      },
+      "hidden": {
+        "cipher": "OWVTKYNVSBYJHSEHOEMBFXAVLEGAPICRKWJHAPGNPTERGHRGMBMQGLCFOHFVWMMACCLHZNLZYBRORXKRCKLKJLPBDKSSIICYR",
+        "front": {
+          "12": {
+            "hold": {
+              "64": "R",
+              "71": "L"
+            },
+            "hits": 1
+          },
+          "14": {
+            "hold": {
+              "65": "C",
+              "67": "T"
+            },
+            "hits": 0
+          },
+          "16": {
+            "hold": {
+              "71": "L"
+            },
+            "hits": 1
+          },
+          "18": {
+            "hold": {
+              "64": "R"
+            },
+            "hits": 0
+          },
+          "20": {
+            "hold": {},
+            "hits": 0
+          },
+          "22": {
+            "hold": {
+              "67": "L"
+            },
+            "hits": 1
+          },
+          "24": {
+            "hold": {
+              "71": "L"
+            },
+            "hits": 1
+          },
+          "26": {
+            "hold": {},
+            "hits": 0
+          },
+          "28": {
+            "hold": {},
+            "hits": 0
+          },
+          "30": {
+            "hold": {},
+            "hits": 0
+          },
+          "32": {
+            "hold": {},
+            "hits": 0
+          },
+          "34": {
+            "hold": {
+              "65": "E"
+            },
+            "hits": 1
+          },
+          "36": {
+            "hold": {
+              "64": "R"
+            },
+            "hits": 0
+          },
+          "37": {
+            "hold": {},
+            "hits": 0
+          },
+          "38": {
+            "hold": {},
+            "hits": 0
+          },
+          "39": {
+            "hold": {},
+            "hits": 0
+          },
+          "40": {
+            "hold": {},
+            "hits": 0
+          },
+          "42": {
+            "hold": {
+              "65": "C",
+              "67": "T"
+            },
+            "hits": 0
+          },
+          "44": {
+            "hold": {
+              "67": "L"
+            },
+            "hits": 1
+          },
+          "46": {
+            "hold": {
+              "69": "Z",
+              "71": "T"
+            },
+            "hits": 0
+          },
+          "48": {
+            "hold": {
+              "71": "L"
+            },
+            "hits": 1
+          }
+        },
+        "public": [
+          16,
+          24,
+          26,
+          27,
+          28,
+          29,
+          30,
+          31,
+          32,
+          48
+        ],
+        "remaining": [
+          16,
+          24,
+          26,
+          28,
+          30,
+          32,
+          48
+        ]
+      },
+      "all": {
+        "cipher": "HIKLKDMYBARHRHYMAMRRBLKSHPVEPHOFSLNZLJECVWNSGHRBTBXCKONXFZRGWSGLJAFCEOJKYPYGCVRGAWMELBCQOTKPIIVCM",
+        "front": {},
+        "public": [],
+        "remaining": []
+      }
+    }
+  },
+  {
+    "truth": {
+      "plaintext": "JCNKBHJCGWLGWRXBWOSKMEASTNORTHEASTXEKXBVTWESYTVGJUECYIGAOCOQPRPBERLINCLOCKQEEBAJXQBCMQATLEPBYRASY",
+      "period": 27,
+      "input": "DBZXKTAWSPOCEUGVRJMHINYLQF",
+      "output": "DBZXKTAWSPOCEUGVRJMHINYLQF",
+      "key": [
+        24,
+        4,
+        8,
+        15,
+        8,
+        9,
+        2,
+        16,
+        24,
+        3,
+        17,
+        2,
+        14,
+        23,
+        0,
+        17,
+        14,
+        17,
+        7,
+        25,
+        2,
+        12,
+        11,
+        5,
+        20,
+        15,
+        23
+      ],
+      "first_phase": 1,
+      "direction": "forward",
+      "operation": "add",
+      "odd": "CDGHIKLMOPVYZ"
+    },
+    "cases": {
+      "positive": {
+        "cipher": "VVXHPZHBEOGRNUXMNBVXIQJUFOWGPBBGJWHOWIXXZWXYUEGRXQJTCJEOMDMWCAWKXMCJNZCBMXDQLADADYTHWAVWUOEMQKXSU",
+        "front": {
+          "6": {
+            "hold": {
+              "72": "H"
+            },
+            "hits": 0
+          },
+          "8": {
+            "hold": {},
+            "hits": 0
+          },
+          "12": {
+            "hold": {},
+            "hits": 0
+          },
+          "14": {
+            "hold": {
+              "72": "H"
+            },
+            "hits": 0
+          },
+          "16": {
+            "hold": {},
+            "hits": 0
+          },
+          "18": {
+            "hold": {},
+            "hits": 0
+          },
+          "20": {
+            "hold": {},
+            "hits": 0
+          },
+          "22": {
+            "hold": {},
+            "hits": 0
+          },
+          "24": {
+            "hold": {},
+            "hits": 0
+          },
+          "26": {
+            "hold": {},
+            "hits": 0
+          },
+          "27": {
+            "hold": {},
+            "hits": 0
+          },
+          "28": {
+            "hold": {},
+            "hits": 0
+          },
+          "30": {
+            "hold": {},
+            "hits": 0
+          },
+          "32": {
+            "hold": {},
+            "hits": 0
+          },
+          "34": {
+            "hold": {},
+            "hits": 0
+          },
+          "36": {
+            "hold": {},
+            "hits": 0
+          },
+          "38": {
+            "hold": {},
+            "hits": 0
+          },
+          "39": {
+            "hold": {},
+            "hits": 0
+          },
+          "40": {
+            "hold": {},
+            "hits": 0
+          },
+          "42": {
+            "hold": {
+              "72": "H"
+            },
+            "hits": 0
+          },
+          "44": {
+            "hold": {},
+            "hits": 0
+          },
+          "46": {
+            "hold": {},
+            "hits": 0
+          },
+          "47": {
+            "hold": {},
+            "hits": 0
+          },
+          "48": {
+            "hold": {},
+            "hits": 0
+          }
+        },
+        "public": [
+          16,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30,
+          31,
+          32,
+          33,
+          48
+        ],
+        "remaining": [
+          16,
+          24,
+          26,
+          27,
+          28,
+          32,
+          48
+        ]
+      },
+      "hidden": {
+        "cipher": "WXVNXNJOXCGXZZLAMMOXDQJUFOWGPBBGJWDTHOCVOTYRUEHWRXSWVJIQWBHXYIAKXMCJNZCBMXGADEUMAMWUWPEXUHVBQKEDQ",
+        "front": {
+          "6": {
+            "hold": {
+              "72": "H"
+            },
+            "hits": 0
+          },
+          "8": {
+            "hold": {},
+            "hits": 0
+          },
+          "12": {
+            "hold": {},
+            "hits": 0
+          },
+          "14": {
+            "hold": {
+              "72": "H"
+            },
+            "hits": 0
+          },
+          "16": {
+            "hold": {},
+            "hits": 0
+          },
+          "18": {
+            "hold": {},
+            "hits": 0
+          },
+          "20": {
+            "hold": {},
+            "hits": 0
+          },
+          "22": {
+            "hold": {},
+            "hits": 0
+          },
+          "24": {
+            "hold": {},
+            "hits": 0
+          },
+          "26": {
+            "hold": {},
+            "hits": 0
+          },
+          "28": {
+            "hold": {},
+            "hits": 0
+          },
+          "30": {
+            "hold": {},
+            "hits": 0
+          },
+          "32": {
+            "hold": {},
+            "hits": 0
+          },
+          "34": {
+            "hold": {},
+            "hits": 0
+          },
+          "36": {
+            "hold": {},
+            "hits": 0
+          },
+          "38": {
+            "hold": {},
+            "hits": 0
+          },
+          "39": {
+            "hold": {},
+            "hits": 0
+          },
+          "40": {
+            "hold": {},
+            "hits": 0
+          },
+          "42": {
+            "hold": {
+              "72": "H"
+            },
+            "hits": 0
+          },
+          "44": {
+            "hold": {},
+            "hits": 0
+          },
+          "46": {
+            "hold": {},
+            "hits": 0
+          },
+          "48": {
+            "hold": {},
+            "hits": 0
+          }
+        },
+        "public": [
+          16,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30,
+          31,
+          32,
+          33,
+          48
+        ],
+        "remaining": [
+          24,
+          28,
+          30,
+          48
+        ]
+      },
+      "all": {
+        "cipher": "PGDQJRWWVIHCCCAKHXAUXYHXLOOMHXFNTDPVYXBBZXWWUEXEDEVZMZMUJMGAVDOXNWTWUBCGJBGBNUWIJAOQMXWMEJXOQKRSQ",
+        "front": {},
+        "public": [],
+        "remaining": []
+      }
+    }
+  },
+  {
+    "truth": {
+      "plaintext": "TXEELJOBLICJLLITTLCTAEASTNORTHEASTJTKOLTKJCCAYOKRIXIBYICHIEOENIBERLINCLOCKXJIJYRIOHTCSYNAHTTKLCER",
+      "period": 28,
+      "input": "APWXMFEJODGTQBIZUVKRCNYHSL",
+      "output": "APWXMFEJODGTQBIZUVKRCNYHSL",
+      "key": [
+        16,
+        19,
+        22,
+        9,
+        20,
+        25,
+        22,
+        15,
+        2,
+        13,
+        10,
+        3,
+        2,
+        3,
+        12,
+        5,
+        4,
+        21,
+        10,
+        15,
+        8,
+        7,
+        10,
+        17,
+        22,
+        5,
+        20,
+        15
+      ],
+      "first_phase": 1,
+      "direction": "forward",
+      "operation": "add",
+      "odd": "ACDEFIKOPSVYZ"
+    },
+    "cases": {
+      "positive": {
+        "cipher": "PYWZREMWPPMGPWAUZCMAOBGZJAWOPUWDKGXACNDICGELMVKJPNBFDPODBJWVACGWOEDVHHTBSBBYYIEGGBVAGVKMCYJACQMDN",
+        "front": {
+          "6": {
+            "hold": {},
+            "hits": 0
+          },
+          "8": {
+            "hold": {},
+            "hits": 0
+          },
+          "10": {
+            "hold": {
+              "72": "E"
+            },
+            "hits": 0
+          },
+          "12": {
+            "hold": {},
+            "hits": 0
+          },
+          "14": {
+            "hold": {},
+            "hits": 0
+          },
+          "16": {
+            "hold": {},
+            "hits": 0
+          },
+          "18": {
+            "hold": {},
+            "hits": 0
+          },
+          "20": {
+            "hold": {},
+            "hits": 0
+          },
+          "22": {
+            "hold": {},
+            "hits": 0
+          },
+          "24": {
+            "hold": {},
+            "hits": 0
+          },
+          "26": {
+            "hold": {
+              "74": "E"
+            },
+            "hits": 0
+          },
+          "28": {
+            "hold": {},
+            "hits": 0
+          },
+          "30": {
+            "hold": {},
+            "hits": 0
+          },
+          "32": {
+            "hold": {},
+            "hits": 0
+          },
+          "34": {
+            "hold": {},
+            "hits": 0
+          },
+          "36": {
+            "hold": {},
+            "hits": 0
+          },
+          "38": {
+            "hold": {},
+            "hits": 0
+          },
+          "40": {
+            "hold": {},
+            "hits": 0
+          },
+          "42": {
+            "hold": {},
+            "hits": 0
+          },
+          "44": {
+            "hold": {},
+            "hits": 0
+          },
+          "46": {
+            "hold": {},
+            "hits": 0
+          },
+          "48": {
+            "hold": {},
+            "hits": 0
+          }
+        },
+        "public": [
+          6,
+          8,
+          12,
+          14,
+          16,
+          18,
+          20,
+          21,
+          22,
+          23,
+          24,
+          27,
+          28,
+          29,
+          30,
+          31,
+          32,
+          36,
+          39,
+          40,
+          41,
+          42,
+          44,
+          46,
+          47,
+          48
+        ],
+        "remaining": [
+          6,
+          8,
+          12,
+          14,
+          16,
+          18,
+          20,
+          22,
+          24,
+          28,
+          30,
+          32,
+          36,
+          40,
+          42,
+          44,
+          46,
+          48
+        ]
+      },
+      "hidden": {
+        "cipher": "NFAKNCZDZBGVVPMAYIMRABGZJAWOPUWDKGOLGKJCJOVIMVBPDBXWYAUGWJAGPWEWOEDVHHTBSBBWMCDCYGDPMAMPNCEYCQGEP",
+        "front": {
+          "6": {
+            "hold": {},
+            "hits": 0
+          },
+          "8": {
+            "hold": {},
+            "hits": 0
+          },
+          "10": {
+            "hold": {
+              "72": "E"
+            },
+            "hits": 0
+          },
+          "12": {
+            "hold": {},
+            "hits": 0
+          },
+          "14": {
+            "hold": {},
+            "hits": 0
+          },
+          "16": {
+            "hold": {},
+            "hits": 0
+          },
+          "18": {
+            "hold": {},
+            "hits": 0
+          },
+          "20": {
+            "hold": {},
+            "hits": 0
+          },
+          "22": {
+            "hold": {},
+            "hits": 0
+          },
+          "24": {
+            "hold": {},
+            "hits": 0
+          },
+          "26": {
+            "hold": {
+              "74": "E"
+            },
+            "hits": 0
+          },
+          "28": {
+            "hold": {},
+            "hits": 0
+          },
+          "30": {
+            "hold": {},
+            "hits": 0
+          },
+          "32": {
+            "hold": {},
+            "hits": 0
+          },
+          "34": {
+            "hold": {},
+            "hits": 0
+          },
+          "36": {
+            "hold": {},
+            "hits": 0
+          },
+          "38": {
+            "hold": {},
+            "hits": 0
+          },
+          "40": {
+            "hold": {},
+            "hits": 0
+          },
+          "42": {
+            "hold": {},
+            "hits": 0
+          },
+          "44": {
+            "hold": {},
+            "hits": 0
+          },
+          "46": {
+            "hold": {},
+            "hits": 0
+          },
+          "48": {
+            "hold": {},
+            "hits": 0
+          }
+        },
+        "public": [
+          6,
+          8,
+          12,
+          14,
+          16,
+          18,
+          20,
+          21,
+          22,
+          23,
+          24,
+          27,
+          28,
+          29,
+          30,
+          31,
+          32,
+          36,
+          39,
+          40,
+          41,
+          42,
+          44,
+          46,
+          47,
+          48
+        ],
+        "remaining": [
+          6,
+          8,
+          12,
+          14,
+          16,
+          18,
+          20,
+          22,
+          24,
+          28,
+          30,
+          32,
+          36,
+          40,
+          42,
+          44,
+          46,
+          48
+        ]
+      },
+      "all": {
+        "cipher": "PVBJCGSIDEDHIZZAWGGCXUEMWGEKMMWWPAZPEBGOBDBYMVOHWPCVUPAYKNDCANBBAGPJBWOPDGLJATKVVMFGWMYJNCYRCQDOA",
+        "front": {},
+        "public": [],
+        "remaining": []
+      }
+    }
+  },
+  {
+    "truth": {
+      "plaintext": "PAMTJPRMULLZVHQECRHMAEASTNORTHEASTFCSYODBXLUAKSKIBIWNUWNIFBIBKPBERLINCLOCKOPLHLVQGDZKPZFUAMRJGWIH",
+      "period": 29,
+      "input": "KBSCTGNIHVMUWJZRFYEXPDAQLO",
+      "output": "KBSCTGNIHVMUWJZRFYEXPDAQLO",
+      "key": [
+        22,
+        20,
+        25,
+        10,
+        12,
+        23,
+        18,
+        0,
+        17,
+        14,
+        10,
+        11,
+        10,
+        8,
+        19,
+        3,
+        22,
+        5,
+        3,
+        16,
+        0,
+        16,
+        9,
+        18,
+        21,
+        19,
+        20,
+        5,
+        1
+      ],
+      "first_phase": 1,
+      "direction": "forward",
+      "operation": "add",
+      "odd": "ABCEHIJRSTUWY"
+    },
+    "cases": {
+      "positive": {
+        "cipher": "FFVZOYIMSWHOXFFDOPUKAHGPOOXPGTWDWFJDSHJGWCNTOAICQBQDLNGKWYQBKMNLMRRDFZHIACDOBLLONQFIPORWGDPBMQWLA",
+        "front": {
+          "8": {
+            "hold": {},
+            "hits": 0
+          },
+          "10": {
+            "hold": {},
+            "hits": 0
+          },
+          "12": {
+            "hold": {
+              "68": "A"
+            },
+            "hits": 0
+          },
+          "14": {
+            "hold": {},
+            "hits": 0
+          },
+          "16": {
+            "hold": {},
+            "hits": 0
+          },
+          "18": {
+            "hold": {
+              "68": "A"
+            },
+            "hits": 0
+          },
+          "20": {
+            "hold": {},
+            "hits": 0
+          },
+          "22": {
+            "hold": {},
+            "hits": 0
+          },
+          "24": {
+            "hold": {},
+            "hits": 0
+          },
+          "26": {
+            "hold": {},
+            "hits": 0
+          },
+          "28": {
+            "hold": {},
+            "hits": 0
+          },
+          "29": {
+            "hold": {},
+            "hits": 0
+          },
+          "30": {
+            "hold": {},
+            "hits": 0
+          },
+          "32": {
+            "hold": {},
+            "hits": 0
+          },
+          "34": {
+            "hold": {},
+            "hits": 0
+          },
+          "36": {
+            "hold": {
+              "68": "A"
+            },
+            "hits": 0
+          },
+          "38": {
+            "hold": {},
+            "hits": 0
+          },
+          "40": {
+            "hold": {},
+            "hits": 0
+          },
+          "42": {
+            "hold": {},
+            "hits": 0
+          },
+          "44": {
+            "hold": {},
+            "hits": 0
+          },
+          "45": {
+            "hold": {},
+            "hits": 0
+          },
+          "46": {
+            "hold": {},
+            "hits": 0
+          },
+          "48": {
+            "hold": {},
+            "hits": 0
+          }
+        },
+        "public": [
+          23,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30,
+          31,
+          46,
+          47,
+          48
+        ],
+        "remaining": [
+          26,
+          28,
+          29,
+          46,
+          48
+        ]
+      },
+      "hidden": {
+        "cipher": "FMBFNIQWBIKHPWTMZQPBHHGPOOXPGTWDWFJKOOPRGYXWOANYSNDSAAQQJWLFGKOLMRRDFZHIACCDWFFIDLDOONUBVDGCMQLOL",
+        "front": {
+          "8": {
+            "hold": {},
+            "hits": 0
+          },
+          "10": {
+            "hold": {},
+            "hits": 0
+          },
+          "12": {
+            "hold": {
+              "68": "A"
+            },
+            "hits": 0
+          },
+          "14": {
+            "hold": {},
+            "hits": 0
+          },
+          "16": {
+            "hold": {},
+            "hits": 0
+          },
+          "18": {
+            "hold": {
+              "68": "A"
+            },
+            "hits": 0
+          },
+          "20": {
+            "hold": {},
+            "hits": 0
+          },
+          "22": {
+            "hold": {},
+            "hits": 0
+          },
+          "24": {
+            "hold": {},
+            "hits": 0
+          },
+          "26": {
+            "hold": {},
+            "hits": 0
+          },
+          "28": {
+            "hold": {},
+            "hits": 0
+          },
+          "29": {
+            "hold": {},
+            "hits": 0
+          },
+          "30": {
+            "hold": {},
+            "hits": 0
+          },
+          "32": {
+            "hold": {},
+            "hits": 0
+          },
+          "34": {
+            "hold": {},
+            "hits": 0
+          },
+          "36": {
+            "hold": {
+              "68": "A"
+            },
+            "hits": 0
+          },
+          "38": {
+            "hold": {},
+            "hits": 0
+          },
+          "40": {
+            "hold": {},
+            "hits": 0
+          },
+          "41": {
+            "hold": {},
+            "hits": 0
+          },
+          "42": {
+            "hold": {},
+            "hits": 0
+          },
+          "43": {
+            "hold": {},
+            "hits": 0
+          },
+          "44": {
+            "hold": {},
+            "hits": 0
+          },
+          "46": {
+            "hold": {},
+            "hits": 0
+          },
+          "48": {
+            "hold": {},
+            "hits": 0
+          }
+        },
+        "public": [
+          23,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30,
+          31,
+          46,
+          47,
+          48
+        ],
+        "remaining": [
+          24,
+          46,
+          48
+        ]
+      },
+      "all": {
+        "cipher": "WPHPFHISFWHPNDBAFSIYGPFWMDODCGZLFLBLKGOODKMOOADBQIGXOWCQXAFWOYTNJVQLCJNRZOFWBOWRARNQGHDITMUPMQDLK",
+        "front": {},
+        "public": [],
+        "remaining": []
+      }
+    }
+  },
+  {
+    "truth": {
+      "plaintext": "XWJIRSOLNYENNSRRKISYPEASTNORTHEASTIPIBNLAWLJTCYSSJHHEIKRYPJINYEBERLINCLOCKXLICXCSSPPEEOBTCIWOKROT",
+      "period": 30,
+      "input": "ILGNARCTYXUBSFQVWZKPEDOJMH",
+      "output": "ILGNARCTYXUBSFQVWZKPEDOJMH",
+      "key": [
+        6,
+        25,
+        22,
+        9,
+        22,
+        11,
+        18,
+        1,
+        8,
+        13,
+        2,
+        5,
+        10,
+        21,
+        20,
+        9,
+        12,
+        1,
+        22,
+        9,
+        4,
+        1,
+        2,
+        9,
+        18,
+        5,
+        24,
+        23,
+        20,
+        7
+      ],
+      "first_phase": 1,
+      "direction": "forward",
+      "operation": "add",
+      "odd": "ACDEFIKOSVWYZ"
+    },
+    "cases": {
+      "positive": {
+        "cipher": "VVPXLJQGBDOYFTHQALYZJDCDHYEGLCINYWOAKSBQCDBKLVEFYCNIOXUUCWZTXTWEWWPLBPNLWFNUSTRVWFDGSHEYLFCVKLLTH",
+        "front": {
+          "6": {
+            "hold": {},
+            "hits": 0
+          },
+          "8": {
+            "hold": {
+              "66": "T"
+            },
+            "hits": 0
+          },
+          "10": {
+            "hold": {},
+            "hits": 0
+          },
+          "12": {
+            "hold": {},
+            "hits": 0
+          },
+          "14": {
+            "hold": {},
+            "hits": 0
+          },
+          "16": {
+            "hold": {
+              "66": "T"
+            },
+            "hits": 0
+          },
+          "18": {
+            "hold": {},
+            "hits": 0
+          },
+          "20": {
+            "hold": {},
+            "hits": 0
+          },
+          "22": {
+            "hold": {},
+            "hits": 0
+          },
+          "24": {
+            "hold": {},
+            "hits": 0
+          },
+          "25": {
+            "hold": {},
+            "hits": 0
+          },
+          "26": {
+            "hold": {},
+            "hits": 0
+          },
+          "28": {
+            "hold": {},
+            "hits": 0
+          },
+          "30": {
+            "hold": {},
+            "hits": 0
+          },
+          "32": {
+            "hold": {
+              "66": "T"
+            },
+            "hits": 0
+          },
+          "34": {
+            "hold": {},
+            "hits": 0
+          },
+          "36": {
+            "hold": {},
+            "hits": 0
+          },
+          "38": {
+            "hold": {},
+            "hits": 0
+          },
+          "40": {
+            "hold": {},
+            "hits": 0
+          },
+          "42": {
+            "hold": {},
+            "hits": 0
+          },
+          "44": {
+            "hold": {},
+            "hits": 0
+          },
+          "45": {
+            "hold": {},
+            "hits": 0
+          },
+          "46": {
+            "hold": {},
+            "hits": 0
+          },
+          "48": {
+            "hold": {},
+            "hits": 0
+          }
+        },
+        "public": [
+          6,
+          10,
+          11,
+          12,
+          14,
+          18,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30,
+          33,
+          35,
+          36,
+          40,
+          41,
+          42,
+          44,
+          46,
+          47,
+          48
+        ],
+        "remaining": [
+          6,
+          10,
+          12,
+          14,
+          18,
+          20,
+          22,
+          24,
+          25,
+          26,
+          28,
+          30,
+          36,
+          40,
+          42,
+          44,
+          46,
+          48
+        ]
+      },
+      "hidden": {
+        "cipher": "CSPXAYBOOFLDLVHCBTYTUDCDHYEGLCINYWFQNCZOTXWVLVXGKUHJUNETLRASEGDEWWPLBPNLWFIYJHFVCDVQBWYKQSTWKLFLZ",
+        "front": {
+          "6": {
+            "hold": {},
+            "hits": 0
+          },
+          "8": {
+            "hold": {
+              "66": "T"
+            },
+            "hits": 0
+          },
+          "10": {
+            "hold": {},
+            "hits": 0
+          },
+          "12": {
+            "hold": {},
+            "hits": 0
+          },
+          "14": {
+            "hold": {},
+            "hits": 0
+          },
+          "16": {
+            "hold": {
+              "66": "T"
+            },
+            "hits": 0
+          },
+          "18": {
+            "hold": {},
+            "hits": 0
+          },
+          "20": {
+            "hold": {},
+            "hits": 0
+          },
+          "22": {
+            "hold": {},
+            "hits": 0
+          },
+          "24": {
+            "hold": {},
+            "hits": 0
+          },
+          "26": {
+            "hold": {},
+            "hits": 0
+          },
+          "28": {
+            "hold": {},
+            "hits": 0
+          },
+          "30": {
+            "hold": {},
+            "hits": 0
+          },
+          "32": {
+            "hold": {
+              "66": "T"
+            },
+            "hits": 0
+          },
+          "33": {
+            "hold": {},
+            "hits": 0
+          },
+          "34": {
+            "hold": {},
+            "hits": 0
+          },
+          "36": {
+            "hold": {},
+            "hits": 0
+          },
+          "38": {
+            "hold": {},
+            "hits": 0
+          },
+          "40": {
+            "hold": {},
+            "hits": 0
+          },
+          "42": {
+            "hold": {},
+            "hits": 0
+          },
+          "44": {
+            "hold": {},
+            "hits": 0
+          },
+          "45": {
+            "hold": {},
+            "hits": 0
+          },
+          "46": {
+            "hold": {},
+            "hits": 0
+          },
+          "47": {
+            "hold": {},
+            "hits": 0
+          },
+          "48": {
+            "hold": {},
+            "hits": 0
+          }
+        },
+        "public": [
+          6,
+          10,
+          11,
+          12,
+          14,
+          18,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30,
+          33,
+          35,
+          36,
+          40,
+          41,
+          42,
+          44,
+          46,
+          47,
+          48
+        ],
+        "remaining": [
+          6,
+          10,
+          12,
+          14,
+          18,
+          20,
+          22,
+          24,
+          26,
+          28,
+          30,
+          33,
+          36,
+          40,
+          42,
+          44,
+          46,
+          47,
+          48
+        ]
+      },
+      "all": {
+        "cipher": "YFVEYQYPWGJUWHPNFXBDHEGWYTTBWVSCDXLFWUVOLNIKLVHCDXSQBFTFZBCCLDLSRWEPEWAZALTULCJINTDQVGYKLNYHKLOOC",
+        "front": {},
+        "public": [],
+        "remaining": []
+      }
+    }
+  },
+  {
+    "truth": {
+      "plaintext": "REVSOVMFREKTKKTTIVLTLEASTNORTHEASTDSDTQQSSNQADAEPHCLOAHGSDOCNPVBERLINCLOCKAMPKRTROOCFFISNSVEMFRNQ",
+      "period": 32,
+      "input": "AFORINGZYDMVUXELQHCPWJSTKB",
+      "output": "AFORINGZYDMVUXELQHCPWJSTKB",
+      "key": [
+        18,
+        13,
+        0,
+        9,
+        20,
+        19,
+        0,
+        21,
+        24,
+        7,
+        10,
+        3,
+        12,
+        19,
+        22,
+        13,
+        22,
+        25,
+        6,
+        21,
+        12,
+        13,
+        22,
+        19,
+        24,
+        9,
+        18,
+        1,
+        0,
+        23,
+        0,
+        3
+      ],
+      "first_phase": 1,
+      "direction": "forward",
+      "operation": "add",
+      "odd": "ACEGIJKMOQSXZ"
+    },
+    "cases": {
+      "positive": {
+        "cipher": "JFVNSIMSFJYAMHPMAMJCFFSLJEWITEEREMDNRQQVWRLPUOSFLQKMEXXBWCWPNQVOGQLXBVLTQNMXNHBMBFYXXEALRNRLMKRYY",
+        "front": {
+          "10": {
+            "hold": {
+              "69": "B",
+              "71": "L"
+            },
+            "hits": 1
+          },
+          "12": {
+            "hold": {
+              "65": "G",
+              "67": "L"
+            },
+            "hits": 1
+          },
+          "14": {
+            "hold": {
+              "71": "L",
+              "73": "Q"
+            },
+            "hits": 1
+          },
+          "16": {
+            "hold": {},
+            "hits": 0
+          },
+          "18": {
+            "hold": {
+              "65": "G",
+              "67": "L"
+            },
+            "hits": 1
+          },
+          "20": {
+            "hold": {
+              "69": "B",
+              "71": "L"
+            },
+            "hits": 1
+          },
+          "22": {
+            "hold": {
+              "73": "Q"
+            },
+            "hits": 0
+          },
+          "24": {
+            "hold": {},
+            "hits": 0
+          },
+          "26": {
+            "hold": {},
+            "hits": 0
+          },
+          "28": {
+            "hold": {},
+            "hits": 0
+          },
+          "30": {
+            "hold": {},
+            "hits": 0
+          },
+          "32": {
+            "hold": {},
+            "hits": 0
+          },
+          "34": {
+            "hold": {
+              "65": "G"
+            },
+            "hits": 0
+          },
+          "36": {
+            "hold": {
+              "65": "G",
+              "67": "L"
+            },
+            "hits": 1
+          },
+          "38": {
+            "hold": {
+              "67": "L",
+              "69": "B"
+            },
+            "hits": 1
+          },
+          "40": {
+            "hold": {
+              "69": "B",
+              "71": "L"
+            },
+            "hits": 1
+          },
+          "42": {
+            "hold": {
+              "71": "L",
+              "73": "Q"
+            },
+            "hits": 1
+          },
+          "44": {
+            "hold": {
+              "73": "Q"
+            },
+            "hits": 0
+          },
+          "46": {
+            "hold": {},
+            "hits": 0
+          },
+          "48": {
+            "hold": {},
+            "hits": 0
+          }
+        },
+        "public": [
+          25,
+          26,
+          27,
+          28,
+          29,
+          30,
+          31,
+          32
+        ],
+        "remaining": [
+          26,
+          28,
+          30,
+          32
+        ]
+      },
+      "hidden": {
+        "cipher": "SLFAJWAQIJMALPSNHNBMKFSLJEWITEEREMVMRLMRQYNYUOYPJRQLXWEHBYFSCRQOGQLXBVLTQNFWEMMVNCDXVBXNFXXFMKRMP",
+        "front": {
+          "10": {
+            "hold": {
+              "69": "B",
+              "71": "L"
+            },
+            "hits": 1
+          },
+          "12": {
+            "hold": {
+              "65": "G",
+              "67": "L"
+            },
+            "hits": 1
+          },
+          "14": {
+            "hold": {
+              "71": "L",
+              "73": "Q"
+            },
+            "hits": 1
+          },
+          "16": {
+            "hold": {},
+            "hits": 0
+          },
+          "18": {
+            "hold": {
+              "65": "G",
+              "67": "L"
+            },
+            "hits": 1
+          },
+          "20": {
+            "hold": {
+              "69": "B",
+              "71": "L"
+            },
+            "hits": 1
+          },
+          "22": {
+            "hold": {
+              "73": "Q"
+            },
+            "hits": 0
+          },
+          "24": {
+            "hold": {},
+            "hits": 0
+          },
+          "26": {
+            "hold": {},
+            "hits": 0
+          },
+          "28": {
+            "hold": {},
+            "hits": 0
+          },
+          "30": {
+            "hold": {},
+            "hits": 0
+          },
+          "32": {
+            "hold": {},
+            "hits": 0
+          },
+          "34": {
+            "hold": {
+              "65": "G"
+            },
+            "hits": 0
+          },
+          "36": {
+            "hold": {
+              "65": "G",
+              "67": "L"
+            },
+            "hits": 1
+          },
+          "38": {
+            "hold": {
+              "67": "L",
+              "69": "B"
+            },
+            "hits": 1
+          },
+          "40": {
+            "hold": {
+              "69": "B",
+              "71": "L"
+            },
+            "hits": 1
+          },
+          "42": {
+            "hold": {
+              "71": "L",
+              "73": "Q"
+            },
+            "hits": 1
+          },
+          "44": {
+            "hold": {
+              "73": "Q"
+            },
+            "hits": 0
+          },
+          "46": {
+            "hold": {},
+            "hits": 0
+          },
+          "48": {
+            "hold": {},
+            "hits": 0
+          }
+        },
+        "public": [
+          25,
+          26,
+          27,
+          28,
+          29,
+          30,
+          31,
+          32
+        ],
+        "remaining": [
+          26,
+          28,
+          30,
+          32
+        ]
+      },
+      "all": {
+        "cipher": "JNFQNANGFLXQFFQVERBEXIQYMYRXSCMSHLDJEOMLVNPWUOQMYFMYIWXSMRQCWANRXPJVWRBVPHRLJFELMTTBLXEBEMSAMKLKN",
+        "front": {},
+        "public": [],
+        "remaining": []
+      }
+    }
+  },
+  {
+    "truth": {
+      "plaintext": "KURIOKXRPAOWSKASHUHHPEASTNORTHEASTMALTHCXFTKKSICIFKFMMIDHRXUCTRBERLINCLOCKIDHUKMECPTDMWWMEODTPDLW",
+      "period": 38,
+      "input": "QHEPYTORIDCBSZAVKXWJULGNMF",
+      "output": "QHEPYTORIDCBSZAVKXWJULGNMF",
+      "key": [
+        0,
+        19,
+        4,
+        5,
+        24,
+        9,
+        18,
+        19,
+        20,
+        25,
+        12,
+        5,
+        6,
+        25,
+        22,
+        9,
+        10,
+        1,
+        22,
+        25,
+        18,
+        17,
+        10,
+        19,
+        14,
+        21,
+        16,
+        23,
+        12,
+        25,
+        12,
+        15,
+        24,
+        7,
+        24,
+        5,
+        10,
+        15
+      ],
+      "first_phase": 1,
+      "direction": "forward",
+      "operation": "add",
+      "odd": "ACEIJKMOSUVWZ"
+    },
+    "cases": {
+      "positive": {
+        "cipher": "KZBZYFDQNZWNWVCLBLNQLJMTJWGYXQAPCSGJTUHPLYPFITEDUYGMURWCNODBUMLOWYRRDFJZILWMHZUPQJLMPNYNYHEWVYTUC",
+        "front": {
+          "6": {
+            "hold": {},
+            "hits": 0
+          },
+          "8": {
+            "hold": {},
+            "hits": 0
+          },
+          "10": {
+            "hold": {},
+            "hits": 0
+          },
+          "12": {
+            "hold": {},
+            "hits": 0
+          },
+          "14": {
+            "hold": {},
+            "hits": 0
+          },
+          "16": {
+            "hold": {},
+            "hits": 0
+          },
+          "18": {
+            "hold": {},
+            "hits": 0
+          },
+          "20": {
+            "hold": {},
+            "hits": 0
+          },
+          "22": {
+            "hold": {},
+            "hits": 0
+          },
+          "24": {
+            "hold": {},
+            "hits": 0
+          },
+          "26": {
+            "hold": {},
+            "hits": 0
+          },
+          "28": {
+            "hold": {},
+            "hits": 0
+          },
+          "30": {
+            "hold": {},
+            "hits": 0
+          },
+          "32": {
+            "hold": {},
+            "hits": 0
+          },
+          "34": {
+            "hold": {},
+            "hits": 0
+          },
+          "36": {
+            "hold": {},
+            "hits": 0
+          },
+          "38": {
+            "hold": {
+              "66": "R"
+            },
+            "hits": 1
+          },
+          "40": {
+            "hold": {},
+            "hits": 0
+          },
+          "42": {
+            "hold": {},
+            "hits": 0
+          },
+          "44": {
+            "hold": {},
+            "hits": 0
+          },
+          "46": {
+            "hold": {
+              "71": "T"
+            },
+            "hits": 0
+          },
+          "48": {
+            "hold": {},
+            "hits": 0
+          }
+        },
+        "public": [
+          6,
+          8,
+          10,
+          11,
+          12,
+          14,
+          16,
+          18,
+          19,
+          20,
+          21,
+          22,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30,
+          31,
+          32,
+          33,
+          35,
+          36,
+          37,
+          38,
+          40,
+          41,
+          42,
+          44,
+          47,
+          48
+        ],
+        "remaining": [
+          6,
+          8,
+          10,
+          12,
+          14,
+          16,
+          18,
+          20,
+          22,
+          24,
+          26,
+          28,
+          30,
+          32,
+          36,
+          38,
+          40,
+          42,
+          44,
+          48
+        ]
+      },
+      "hidden": {
+        "cipher": "QWEHYBDKZCYUHDDQHNJBCJMTJWGYXQAPCSNMVZLPJNCRITZPUNWMLLWETGFPMTLOWYRRDFJZILWUWLBNZUUYFOLYMUPNVYGYQ",
+        "front": {
+          "6": {
+            "hold": {},
+            "hits": 0
+          },
+          "8": {
+            "hold": {},
+            "hits": 0
+          },
+          "10": {
+            "hold": {},
+            "hits": 0
+          },
+          "12": {
+            "hold": {},
+            "hits": 0
+          },
+          "14": {
+            "hold": {},
+            "hits": 0
+          },
+          "16": {
+            "hold": {},
+            "hits": 0
+          },
+          "18": {
+            "hold": {},
+            "hits": 0
+          },
+          "20": {
+            "hold": {},
+            "hits": 0
+          },
+          "22": {
+            "hold": {},
+            "hits": 0
+          },
+          "24": {
+            "hold": {},
+            "hits": 0
+          },
+          "26": {
+            "hold": {},
+            "hits": 0
+          },
+          "28": {
+            "hold": {},
+            "hits": 0
+          },
+          "30": {
+            "hold": {},
+            "hits": 0
+          },
+          "32": {
+            "hold": {},
+            "hits": 0
+          },
+          "34": {
+            "hold": {},
+            "hits": 0
+          },
+          "36": {
+            "hold": {},
+            "hits": 0
+          },
+          "38": {
+            "hold": {
+              "66": "R"
+            },
+            "hits": 1
+          },
+          "40": {
+            "hold": {},
+            "hits": 0
+          },
+          "42": {
+            "hold": {},
+            "hits": 0
+          },
+          "44": {
+            "hold": {},
+            "hits": 0
+          },
+          "46": {
+            "hold": {
+              "71": "T"
+            },
+            "hits": 0
+          },
+          "47": {
+            "hold": {},
+            "hits": 0
+          },
+          "48": {
+            "hold": {},
+            "hits": 0
+          }
+        },
+        "public": [
+          6,
+          8,
+          10,
+          11,
+          12,
+          14,
+          16,
+          18,
+          19,
+          20,
+          21,
+          22,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30,
+          31,
+          32,
+          33,
+          35,
+          36,
+          37,
+          38,
+          40,
+          41,
+          42,
+          44,
+          47,
+          48
+        ],
+        "remaining": [
+          6,
+          8,
+          10,
+          12,
+          14,
+          16,
+          18,
+          20,
+          22,
+          24,
+          26,
+          28,
+          30,
+          32,
+          36,
+          38,
+          40,
+          42,
+          44,
+          47,
+          48
+        ]
+      },
+      "all": {
+        "cipher": "TEFWDLYJQWUGWDPUZRCENWLYIGLTDCCRYPMJYLQUKUYJITQYNZYNNPAQJXMMMRBWCOFLZDOLTMWFGPNHBZVPUHUJSNBWVYZLH",
+        "front": {},
+        "public": [],
+        "remaining": []
+      }
+    }
+  },
+  {
+    "truth": {
+      "plaintext": "ZUUBAPVQQVCJSDZWWUIZSEASTNORTHEASTUPYTQFCDPRFJFCMPBAURCREHQTOAOBERLINCLOCKPOXQQYTUFZUQUGHFZVNLVMX",
+      "period": 41,
+      "input": "JVHQYRXPBOIGZLSNCEKAUDFMWT",
+      "output": "JVHQYRXPBOIGZLSNCEKAUDFMWT",
+      "key": [
+        13,
+        11,
+        25,
+        24,
+        16,
+        14,
+        5,
+        5,
+        21,
+        15,
+        8,
+        10,
+        12,
+        20,
+        19,
+        25,
+        15,
+        7,
+        17,
+        7,
+        7,
+        11,
+        18,
+        6,
+        9,
+        13,
+        8,
+        5,
+        6,
+        9,
+        6,
+        2,
+        1,
+        10,
+        4,
+        19,
+        12,
+        11,
+        21,
+        16,
+        2
+      ],
+      "first_phase": 1,
+      "direction": "forward",
+      "operation": "add",
+      "odd": "ABCDEFGNOPQUY"
+    },
+    "cases": {
+      "positive": {
+        "cipher": "TRAXODXBWCWIJNRMLVVADHGUBHEIRGMDNOWJCIWZKBKYUCIDHHMVYEIWCEICCJUJMSJKUFFNKAELTNSTNFOMAVITPVPCMMLET",
+        "front": {
+          "6": {
+            "hold": {},
+            "hits": 0
+          },
+          "8": {
+            "hold": {},
+            "hits": 0
+          },
+          "10": {
+            "hold": {},
+            "hits": 0
+          },
+          "12": {
+            "hold": {},
+            "hits": 0
+          },
+          "14": {
+            "hold": {},
+            "hits": 0
+          },
+          "16": {
+            "hold": {},
+            "hits": 0
+          },
+          "18": {
+            "hold": {},
+            "hits": 0
+          },
+          "20": {
+            "hold": {},
+            "hits": 0
+          },
+          "22": {
+            "hold": {},
+            "hits": 0
+          },
+          "24": {
+            "hold": {},
+            "hits": 0
+          },
+          "26": {
+            "hold": {},
+            "hits": 0
+          },
+          "28": {
+            "hold": {},
+            "hits": 0
+          },
+          "30": {
+            "hold": {},
+            "hits": 0
+          },
+          "32": {
+            "hold": {},
+            "hits": 0
+          },
+          "34": {
+            "hold": {
+              "65": "E"
+            },
+            "hits": 1
+          },
+          "36": {
+            "hold": {},
+            "hits": 0
+          },
+          "37": {
+            "hold": {},
+            "hits": 0
+          },
+          "38": {
+            "hold": {},
+            "hits": 0
+          },
+          "40": {
+            "hold": {},
+            "hits": 0
+          },
+          "41": {
+            "hold": {},
+            "hits": 0
+          },
+          "42": {
+            "hold": {},
+            "hits": 0
+          },
+          "44": {
+            "hold": {},
+            "hits": 0
+          },
+          "46": {
+            "hold": {},
+            "hits": 0
+          },
+          "48": {
+            "hold": {},
+            "hits": 0
+          }
+        },
+        "public": [
+          8,
+          10,
+          11,
+          12,
+          14,
+          16,
+          17,
+          18,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30,
+          31,
+          32,
+          33,
+          34,
+          35,
+          36,
+          37,
+          40,
+          41,
+          42,
+          44,
+          46,
+          47,
+          48
+        ],
+        "remaining": [
+          8,
+          10,
+          12,
+          14,
+          16,
+          18,
+          20,
+          22,
+          24,
+          26,
+          28,
+          30,
+          32,
+          34,
+          36,
+          37,
+          40,
+          41,
+          42,
+          44,
+          46,
+          48
+        ]
+      },
+      "hidden": {
+        "cipher": "VONLTJHTAMVOETBJDYHACHGUBHEIRGMDNOTURAEWPWDCUCSZMENJNPKFXTXBCIEJMSJKUFFNKAVKLCVCIWCWIIIWYRLDMMIMV",
+        "front": {
+          "6": {
+            "hold": {},
+            "hits": 0
+          },
+          "8": {
+            "hold": {},
+            "hits": 0
+          },
+          "10": {
+            "hold": {},
+            "hits": 0
+          },
+          "12": {
+            "hold": {},
+            "hits": 0
+          },
+          "14": {
+            "hold": {},
+            "hits": 0
+          },
+          "16": {
+            "hold": {},
+            "hits": 0
+          },
+          "18": {
+            "hold": {},
+            "hits": 0
+          },
+          "20": {
+            "hold": {},
+            "hits": 0
+          },
+          "22": {
+            "hold": {},
+            "hits": 0
+          },
+          "24": {
+            "hold": {},
+            "hits": 0
+          },
+          "26": {
+            "hold": {},
+            "hits": 0
+          },
+          "28": {
+            "hold": {},
+            "hits": 0
+          },
+          "30": {
+            "hold": {},
+            "hits": 0
+          },
+          "32": {
+            "hold": {},
+            "hits": 0
+          },
+          "34": {
+            "hold": {
+              "65": "E"
+            },
+            "hits": 1
+          },
+          "36": {
+            "hold": {},
+            "hits": 0
+          },
+          "38": {
+            "hold": {},
+            "hits": 0
+          },
+          "40": {
+            "hold": {},
+            "hits": 0
+          },
+          "41": {
+            "hold": {},
+            "hits": 0
+          },
+          "42": {
+            "hold": {},
+            "hits": 0
+          },
+          "43": {
+            "hold": {},
+            "hits": 0
+          },
+          "44": {
+            "hold": {},
+            "hits": 0
+          },
+          "46": {
+            "hold": {},
+            "hits": 0
+          },
+          "48": {
+            "hold": {},
+            "hits": 0
+          }
+        },
+        "public": [
+          8,
+          10,
+          11,
+          12,
+          14,
+          16,
+          17,
+          18,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30,
+          31,
+          32,
+          33,
+          34,
+          35,
+          36,
+          37,
+          40,
+          41,
+          42,
+          44,
+          46,
+          47,
+          48
+        ],
+        "remaining": [
+          8,
+          10,
+          12,
+          14,
+          16,
+          18,
+          20,
+          22,
+          24,
+          26,
+          28,
+          30,
+          32,
+          34,
+          36,
+          40,
+          41,
+          42,
+          44,
+          46,
+          48
+        ]
+      },
+      "all": {
+        "cipher": "EKLVEVDNMCWNKEHBIZDJECJAAKTLCJFGOMHWXFIJSGITUCWBLAEYRIPVJOPDIYIMCMTUOWUIUKNHHDNCCRFSMNARVBTVMMXTW",
+        "front": {},
+        "public": [],
+        "remaining": []
+      }
+    }
+  },
+  {
+    "truth": {
+      "plaintext": "IVFOTEDECUFQNQULQTUNLEASTNORTHEASTIVRNQHLZFIKVDZEKULTDMCMUNHRZABERLINCLOCKTHNNABTAFCIQDZQCDLMEZFL",
+      "period": 42,
+      "input": "IXKBUHCNAZGTSFOLWDYRQJEVMP",
+      "output": "IXKBUHCNAZGTSFOLWDYRQJEVMP",
+      "key": [
+        18,
+        23,
+        16,
+        15,
+        16,
+        17,
+        6,
+        1,
+        8,
+        19,
+        8,
+        9,
+        24,
+        23,
+        16,
+        1,
+        20,
+        25,
+        8,
+        13,
+        2,
+        19,
+        4,
+        17,
+        14,
+        11,
+        8,
+        7,
+        2,
+        17,
+        24,
+        9,
+        6,
+        9,
+        16,
+        9,
+        4,
+        5,
+        10,
+        1,
+        14,
+        17
+      ],
+      "first_phase": 1,
+      "direction": "forward",
+      "operation": "add",
+      "odd": "ACEIJKMOPQSUX"
+    },
+    "cases": {
+      "positive": {
+        "cipher": "YQBBXFVVOVJBHDQWOGSQDLSBPYEIFEQDYQWCVSUCBIHVYSNIKBSARIEBOHXUXEGEIGBTLFDHUTDOVWSAJZXVYDNMGVVWCLDEF",
+        "front": {
+          "6": {
+            "hold": {},
+            "hits": 0
+          },
+          "8": {
+            "hold": {},
+            "hits": 0
+          },
+          "10": {
+            "hold": {},
+            "hits": 0
+          },
+          "12": {
+            "hold": {},
+            "hits": 0
+          },
+          "14": {
+            "hold": {},
+            "hits": 0
+          },
+          "16": {
+            "hold": {},
+            "hits": 0
+          },
+          "18": {
+            "hold": {},
+            "hits": 0
+          },
+          "20": {
+            "hold": {},
+            "hits": 0
+          },
+          "22": {
+            "hold": {},
+            "hits": 0
+          },
+          "24": {
+            "hold": {},
+            "hits": 0
+          },
+          "26": {
+            "hold": {},
+            "hits": 0
+          },
+          "28": {
+            "hold": {},
+            "hits": 0
+          },
+          "30": {
+            "hold": {},
+            "hits": 0
+          },
+          "31": {
+            "hold": {},
+            "hits": 0
+          },
+          "32": {
+            "hold": {},
+            "hits": 0
+          },
+          "34": {
+            "hold": {
+              "64": "H"
+            },
+            "hits": 0
+          },
+          "36": {
+            "hold": {},
+            "hits": 0
+          },
+          "38": {
+            "hold": {},
+            "hits": 0
+          },
+          "40": {
+            "hold": {},
+            "hits": 0
+          },
+          "42": {
+            "hold": {},
+            "hits": 0
+          },
+          "44": {
+            "hold": {},
+            "hits": 0
+          },
+          "46": {
+            "hold": {},
+            "hits": 0
+          },
+          "48": {
+            "hold": {},
+            "hits": 0
+          }
+        },
+        "public": [
+          8,
+          10,
+          11,
+          12,
+          14,
+          16,
+          18,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30,
+          31,
+          32,
+          33,
+          35,
+          36,
+          40,
+          42,
+          44,
+          46,
+          48
+        ],
+        "remaining": [
+          8,
+          10,
+          12,
+          14,
+          16,
+          18,
+          20,
+          22,
+          24,
+          26,
+          28,
+          30,
+          31,
+          32,
+          36,
+          40,
+          42,
+          44,
+          46,
+          48
+        ]
+      },
+      "hidden": {
+        "cipher": "WHVUMBDBXENIVOXRBESGFLSBPYEIFEQDYQEDHDNSKUQXYSDVVSVOAVIJSHBWZQGEIGBTLFDHUTWDCYIYCFOQBOGVXJBACLWVV",
+        "front": {
+          "6": {
+            "hold": {},
+            "hits": 0
+          },
+          "8": {
+            "hold": {},
+            "hits": 0
+          },
+          "10": {
+            "hold": {},
+            "hits": 0
+          },
+          "12": {
+            "hold": {},
+            "hits": 0
+          },
+          "14": {
+            "hold": {},
+            "hits": 0
+          },
+          "16": {
+            "hold": {},
+            "hits": 0
+          },
+          "18": {
+            "hold": {},
+            "hits": 0
+          },
+          "20": {
+            "hold": {},
+            "hits": 0
+          },
+          "22": {
+            "hold": {},
+            "hits": 0
+          },
+          "24": {
+            "hold": {},
+            "hits": 0
+          },
+          "26": {
+            "hold": {},
+            "hits": 0
+          },
+          "28": {
+            "hold": {},
+            "hits": 0
+          },
+          "30": {
+            "hold": {},
+            "hits": 0
+          },
+          "32": {
+            "hold": {},
+            "hits": 0
+          },
+          "34": {
+            "hold": {
+              "64": "H"
+            },
+            "hits": 0
+          },
+          "36": {
+            "hold": {},
+            "hits": 0
+          },
+          "38": {
+            "hold": {},
+            "hits": 0
+          },
+          "40": {
+            "hold": {},
+            "hits": 0
+          },
+          "42": {
+            "hold": {},
+            "hits": 0
+          },
+          "44": {
+            "hold": {},
+            "hits": 0
+          },
+          "46": {
+            "hold": {},
+            "hits": 0
+          },
+          "48": {
+            "hold": {},
+            "hits": 0
+          }
+        },
+        "public": [
+          8,
+          10,
+          11,
+          12,
+          14,
+          16,
+          18,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30,
+          31,
+          32,
+          33,
+          35,
+          36,
+          40,
+          42,
+          44,
+          46,
+          48
+        ],
+        "remaining": [
+          8,
+          10,
+          12,
+          14,
+          16,
+          18,
+          20,
+          22,
+          24,
+          26,
+          28,
+          30,
+          32,
+          36,
+          40,
+          42,
+          44,
+          46,
+          48
+        ]
+      },
+      "all": {
+        "cipher": "BVYVEILIBYATQBONWZDSVDXCVMHDFGQCAQTDFQISSVEUYSWBEDVOBDHEKFHIRBESXJOFDBVIVHLYWBJUGYXSOWGGNVXECLQPU",
+        "front": {},
+        "public": [],
+        "remaining": []
+      }
+    }
+  },
+  {
+    "truth": {
+      "plaintext": "GFIBONJZGJIDNDASIGNUHEASTNORTHEASTSILZBUFLKEFKXAEHINYHBDKOMHCKNBERLINCLOCKYZNFNIZCLYTJLGOLTYIOTOK",
+      "period": 46,
+      "input": "OTKNQLMXUFGVWRSJAZYDEBCHIP",
+      "output": "OTKNQLMXUFGVWRSJAZYDEBCHIP",
+      "key": [
+        18,
+        21,
+        14,
+        25,
+        2,
+        23,
+        8,
+        9,
+        10,
+        7,
+        20,
+        1,
+        2,
+        5,
+        20,
+        19,
+        0,
+        3,
+        20,
+        21,
+        2,
+        19,
+        14,
+        15,
+        18,
+        1,
+        2,
+        23,
+        4,
+        15,
+        20,
+        21,
+        8,
+        15,
+        12,
+        13,
+        6,
+        25,
+        22,
+        5,
+        12,
+        9,
+        22,
+        25,
+        6,
+        3
+      ],
+      "first_phase": 1,
+      "direction": "forward",
+      "operation": "add",
+      "odd": "ACEGIKMOPSUVY"
+    },
+    "cases": {
+      "positive": {
+        "cipher": "KQWEKOHOECYELIGXIRHNPRQNDQKGLWSVCAOVVAZRBSIDJLPVUCOOOMLOCTUKABNISUXZZVHTIPCMHQVRNFVZHEZDCQXBABJPQ",
+        "front": {
+          "6": {
+            "hold": {},
+            "hits": 0
+          },
+          "8": {
+            "hold": {},
+            "hits": 0
+          },
+          "10": {
+            "hold": {},
+            "hits": 0
+          },
+          "12": {
+            "hold": {},
+            "hits": 0
+          },
+          "14": {
+            "hold": {},
+            "hits": 0
+          },
+          "16": {
+            "hold": {},
+            "hits": 0
+          },
+          "18": {
+            "hold": {},
+            "hits": 0
+          },
+          "20": {
+            "hold": {},
+            "hits": 0
+          },
+          "22": {
+            "hold": {},
+            "hits": 0
+          },
+          "24": {
+            "hold": {},
+            "hits": 0
+          },
+          "26": {
+            "hold": {},
+            "hits": 0
+          },
+          "28": {
+            "hold": {},
+            "hits": 0
+          },
+          "30": {
+            "hold": {},
+            "hits": 0
+          },
+          "32": {
+            "hold": {},
+            "hits": 0
+          },
+          "34": {
+            "hold": {
+              "65": "E"
+            },
+            "hits": 1
+          },
+          "36": {
+            "hold": {},
+            "hits": 0
+          },
+          "37": {
+            "hold": {},
+            "hits": 0
+          },
+          "38": {
+            "hold": {
+              "70": "A"
+            },
+            "hits": 0
+          },
+          "40": {
+            "hold": {},
+            "hits": 0
+          },
+          "41": {
+            "hold": {},
+            "hits": 0
+          },
+          "42": {
+            "hold": {},
+            "hits": 0
+          },
+          "44": {
+            "hold": {},
+            "hits": 0
+          },
+          "46": {
+            "hold": {},
+            "hits": 0
+          },
+          "48": {
+            "hold": {},
+            "hits": 0
+          }
+        },
+        "public": [
+          7,
+          8,
+          10,
+          11,
+          12,
+          13,
+          14,
+          16,
+          17,
+          18,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30,
+          31,
+          32,
+          33,
+          34,
+          35,
+          36,
+          37,
+          39,
+          40,
+          41,
+          42,
+          44,
+          46,
+          47,
+          48
+        ],
+        "remaining": [
+          8,
+          10,
+          12,
+          14,
+          16,
+          18,
+          20,
+          22,
+          24,
+          26,
+          28,
+          30,
+          32,
+          34,
+          36,
+          37,
+          40,
+          41,
+          42,
+          44,
+          46,
+          48
+        ]
+      },
+      "hidden": {
+        "cipher": "BZNQOEAVOBQKSFYXDHICQRQNDQKGLWSVCAOZONCGHOHLJLHLTUPVBUPOVWNMPRXISUXZZVHTIPZIJEEMRCIVADCVKEQRABCOK",
+        "front": {
+          "6": {
+            "hold": {},
+            "hits": 0
+          },
+          "8": {
+            "hold": {},
+            "hits": 0
+          },
+          "10": {
+            "hold": {},
+            "hits": 0
+          },
+          "12": {
+            "hold": {},
+            "hits": 0
+          },
+          "14": {
+            "hold": {},
+            "hits": 0
+          },
+          "16": {
+            "hold": {},
+            "hits": 0
+          },
+          "18": {
+            "hold": {},
+            "hits": 0
+          },
+          "20": {
+            "hold": {},
+            "hits": 0
+          },
+          "22": {
+            "hold": {},
+            "hits": 0
+          },
+          "24": {
+            "hold": {},
+            "hits": 0
+          },
+          "26": {
+            "hold": {},
+            "hits": 0
+          },
+          "28": {
+            "hold": {},
+            "hits": 0
+          },
+          "30": {
+            "hold": {},
+            "hits": 0
+          },
+          "32": {
+            "hold": {},
+            "hits": 0
+          },
+          "34": {
+            "hold": {
+              "65": "E"
+            },
+            "hits": 1
+          },
+          "36": {
+            "hold": {},
+            "hits": 0
+          },
+          "38": {
+            "hold": {
+              "70": "A"
+            },
+            "hits": 0
+          },
+          "40": {
+            "hold": {},
+            "hits": 0
+          },
+          "41": {
+            "hold": {},
+            "hits": 0
+          },
+          "42": {
+            "hold": {},
+            "hits": 0
+          },
+          "44": {
+            "hold": {},
+            "hits": 0
+          },
+          "46": {
+            "hold": {},
+            "hits": 0
+          },
+          "48": {
+            "hold": {},
+            "hits": 0
+          }
+        },
+        "public": [
+          7,
+          8,
+          10,
+          11,
+          12,
+          13,
+          14,
+          16,
+          17,
+          18,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30,
+          31,
+          32,
+          33,
+          34,
+          35,
+          36,
+          37,
+          39,
+          40,
+          41,
+          42,
+          44,
+          46,
+          47,
+          48
+        ],
+        "remaining": [
+          8,
+          10,
+          12,
+          14,
+          16,
+          18,
+          20,
+          22,
+          24,
+          26,
+          28,
+          30,
+          32,
+          34,
+          36,
+          40,
+          41,
+          42,
+          44,
+          46,
+          48
+        ]
+      },
+      "all": {
+        "cipher": "EBORQEOOIZMVLSZQALVKYEKPWHGGDNRQVCKJFVVDKCQOJLZZCIPCTHOCUIXLIHNSPWZORQUMVAVHARBEXNCBTQOXHUINABSPD",
+        "front": {},
+        "public": [],
+        "remaining": []
+      }
+    }
+  },
+  {
+    "truth": {
+      "plaintext": "TAEUIBNTVUCSCEFEBOSVVEASTNORTHEASTDEWWBNCEVKBBTNCHSSTHNDNAFOIVVBERLINCLOCKLDRSIFSONFWEVNBBVBKEAUN",
+      "period": 48,
+      "input": "ODUNAJYREVQTWZSFGLIPKBMHCX",
+      "output": "ODUNAJYREVQTWZSFGLIPKBMHCX",
+      "key": [
+        12,
+        23,
+        24,
+        11,
+        22,
+        21,
+        14,
+        25,
+        16,
+        23,
+        18,
+        21,
+        14,
+        21,
+        14,
+        13,
+        14,
+        9,
+        4,
+        25,
+        24,
+        17,
+        10,
+        5,
+        12,
+        25,
+        22,
+        9,
+        12,
+        25,
+        22,
+        25,
+        4,
+        11,
+        0,
+        19,
+        12,
+        1,
+        8,
+        23,
+        18,
+        25,
+        12,
+        7,
+        22,
+        25,
+        22,
+        21
+      ],
+      "first_phase": 1,
+      "direction": "forward",
+      "operation": "add",
+      "odd": "ACEIJKOPSUWXZ"
+    },
+    "cases": {
+      "positive": {
+        "cipher": "HDYZSGLQXXGVWNNBVVIERXSPHUMGHMANIMDDCZNOGRBDLKRCQKWXRILOPDRBYAHEMGBLDFDJQPZQPZSSITNECVLOZKBUGROHF",
+        "front": {
+          "6": {
+            "hold": {},
+            "hits": 0
+          },
+          "8": {
+            "hold": {},
+            "hits": 0
+          },
+          "10": {
+            "hold": {
+              "74": "S"
+            },
+            "hits": 0
+          },
+          "12": {
+            "hold": {},
+            "hits": 0
+          },
+          "14": {
+            "hold": {},
+            "hits": 0
+          },
+          "16": {
+            "hold": {},
+            "hits": 0
+          },
+          "18": {
+            "hold": {},
+            "hits": 0
+          },
+          "20": {
+            "hold": {},
+            "hits": 0
+          },
+          "22": {
+            "hold": {},
+            "hits": 0
+          },
+          "24": {
+            "hold": {},
+            "hits": 0
+          },
+          "26": {
+            "hold": {},
+            "hits": 0
+          },
+          "28": {
+            "hold": {},
+            "hits": 0
+          },
+          "29": {
+            "hold": {},
+            "hits": 0
+          },
+          "30": {
+            "hold": {},
+            "hits": 0
+          },
+          "32": {
+            "hold": {},
+            "hits": 0
+          },
+          "34": {
+            "hold": {},
+            "hits": 0
+          },
+          "36": {
+            "hold": {},
+            "hits": 0
+          },
+          "38": {
+            "hold": {
+              "65": "O",
+              "66": "R"
+            },
+            "hits": 1
+          },
+          "40": {
+            "hold": {},
+            "hits": 0
+          },
+          "42": {
+            "hold": {},
+            "hits": 0
+          },
+          "44": {
+            "hold": {},
+            "hits": 0
+          },
+          "45": {
+            "hold": {},
+            "hits": 0
+          },
+          "46": {
+            "hold": {},
+            "hits": 0
+          },
+          "47": {
+            "hold": {},
+            "hits": 0
+          },
+          "48": {
+            "hold": {},
+            "hits": 0
+          }
+        },
+        "public": [
+          8,
+          11,
+          12,
+          13,
+          16,
+          18,
+          20,
+          22,
+          23,
+          24,
+          26,
+          27,
+          28,
+          29,
+          30,
+          32,
+          33,
+          36,
+          37,
+          39,
+          40,
+          41,
+          44,
+          46,
+          47,
+          48
+        ],
+        "remaining": [
+          8,
+          12,
+          16,
+          18,
+          20,
+          22,
+          24,
+          26,
+          28,
+          29,
+          30,
+          32,
+          36,
+          40,
+          44,
+          46,
+          47,
+          48
+        ]
+      },
+      "hidden": {
+        "cipher": "FDZKLQBHCSZOYISKUHBRAXSPHUMGHMANIMZCRLDLNDYPLKQOXZZGNXGNBTXOVWNEMGBLDFDJQPRDOVIPEHGDVCWSIRBVGRREQ",
+        "front": {
+          "6": {
+            "hold": {},
+            "hits": 0
+          },
+          "8": {
+            "hold": {},
+            "hits": 0
+          },
+          "10": {
+            "hold": {
+              "74": "S"
+            },
+            "hits": 0
+          },
+          "12": {
+            "hold": {},
+            "hits": 0
+          },
+          "14": {
+            "hold": {},
+            "hits": 0
+          },
+          "16": {
+            "hold": {},
+            "hits": 0
+          },
+          "18": {
+            "hold": {},
+            "hits": 0
+          },
+          "20": {
+            "hold": {},
+            "hits": 0
+          },
+          "22": {
+            "hold": {},
+            "hits": 0
+          },
+          "24": {
+            "hold": {},
+            "hits": 0
+          },
+          "26": {
+            "hold": {},
+            "hits": 0
+          },
+          "28": {
+            "hold": {},
+            "hits": 0
+          },
+          "30": {
+            "hold": {},
+            "hits": 0
+          },
+          "32": {
+            "hold": {},
+            "hits": 0
+          },
+          "34": {
+            "hold": {},
+            "hits": 0
+          },
+          "36": {
+            "hold": {},
+            "hits": 0
+          },
+          "38": {
+            "hold": {
+              "65": "O",
+              "66": "R"
+            },
+            "hits": 1
+          },
+          "40": {
+            "hold": {},
+            "hits": 0
+          },
+          "42": {
+            "hold": {},
+            "hits": 0
+          },
+          "43": {
+            "hold": {},
+            "hits": 0
+          },
+          "44": {
+            "hold": {},
+            "hits": 0
+          },
+          "46": {
+            "hold": {},
+            "hits": 0
+          },
+          "48": {
+            "hold": {},
+            "hits": 0
+          }
+        },
+        "public": [
+          8,
+          11,
+          12,
+          13,
+          16,
+          18,
+          20,
+          22,
+          23,
+          24,
+          26,
+          27,
+          28,
+          29,
+          30,
+          32,
+          33,
+          36,
+          37,
+          39,
+          40,
+          41,
+          44,
+          46,
+          47,
+          48
+        ],
+        "remaining": [
+          8,
+          12,
+          16,
+          18,
+          20,
+          22,
+          24,
+          26,
+          28,
+          30,
+          32,
+          36,
+          40,
+          44,
+          46,
+          48
+        ]
+      },
+      "all": {
+        "cipher": "JBONULGSVZOOHGMMNCDTWQLSIGWPNQFXEBDSNFIAMXXYLKHGGQDCRPRSNOIZULBKZVILVCXDHDYBHVRBDAHPQRMEZKEPGRDRZ",
+        "front": {},
+        "public": [],
+        "remaining": []
+      }
+    }
+  }
+]

@@ -1,0 +1,2710 @@
+[
+ {
+  "source_index": 2,
+  "group": "test_pt",
+  "book": 45,
+  "start": 142322,
+  "35_46": "SORRELANDDRI",
+  "starts": [
+   35,
+   41,
+   44
+  ],
+  "kind": "cross",
+  "within": [
+   "SORREL",
+   "AND"
+  ],
+  "before": "THE",
+  "after": "DRIVE",
+  "keys": {
+   "parity_all": {
+    "43": 93
+   }
+  }
+ },
+ {
+  "source_index": 35,
+  "group": "test_pt",
+  "book": 289,
+  "start": 29326,
+  "35_46": "ROWBYLANESAN",
+  "starts": [
+   38,
+   40,
+   45
+  ],
+  "kind": "prefix",
+  "within": [
+   "LANES"
+  ],
+  "keys": {
+   "parity_small": {
+    "43": 24
+   },
+   "parity_all": {
+    "43": 94
+   }
+  }
+ },
+ {
+  "source_index": 42,
+  "group": "test_pt",
+  "book": 289,
+  "start": 93238,
+  "35_46": "JOYFULANDCLA",
+  "starts": [
+   35,
+   41,
+   44
+  ],
+  "kind": "cross",
+  "within": [
+   "JOYFUL",
+   "AND"
+  ],
+  "before": "A",
+  "after": "CLANGOROUS",
+  "keys": {
+   "parity_small": {
+    "43": 25,
+    "44": 65
+   },
+   "parity_all": {
+    "43": 95,
+    "44": 159
+   }
+  }
+ },
+ {
+  "source_index": 48,
+  "group": "test_pt",
+  "book": 289,
+  "start": 223187,
+  "35_46": "ROURPLANISSE",
+  "starts": [
+   36,
+   39,
+   43,
+   45
+  ],
+  "kind": "cross",
+  "within": [
+   "PLAN",
+   "IS"
+  ],
+  "keys": {
+   "parity_small": {
+    "43": 26
+   },
+   "parity_all": {
+    "43": 96
+   }
+  }
+ },
+ {
+  "source_index": 144,
+  "group": "test_pt",
+  "book": 541,
+  "start": 361897,
+  "35_46": "YOURPLANFORU",
+  "starts": [
+   35,
+   39,
+   43,
+   46
+  ],
+  "kind": "cross",
+  "within": [
+   "PLAN",
+   "FOR"
+  ],
+  "keys": {
+   "parity_small": {
+    "43": 27
+   },
+   "parity_all": {
+    "43": 97
+   }
+  }
+ },
+ {
+  "source_index": 179,
+  "group": "test_pt",
+  "book": 233,
+  "start": 351722,
+  "35_46": "WOODBLANDLYH",
+  "starts": [
+   39,
+   46
+  ],
+  "kind": "internal",
+  "within": [
+   "BLANDLY"
+  ],
+  "before": "HURSTWOOD",
+  "after": "HE",
+  "keys": {
+   "parity_small": {
+    "43": 28
+   },
+   "parity_all": {
+    "43": 98,
+    "44": 160,
+    "45": 199
+   }
+  }
+ },
+ {
+  "source_index": 181,
+  "group": "test_pt",
+  "book": 233,
+  "start": 405174,
+  "35_46": "WOODBLANDLYB",
+  "starts": [
+   39,
+   46
+  ],
+  "kind": "internal",
+  "within": [
+   "BLANDLY"
+  ],
+  "before": "HURSTWOOD",
+  "after": "BUT",
+  "keys": {
+   "parity_small": {
+    "43": 28
+   },
+   "parity_all": {
+    "43": 98,
+    "44": 160,
+    "45": 199
+   }
+  }
+ },
+ {
+  "source_index": 184,
+  "group": "test_pt",
+  "book": 233,
+  "start": 438525,
+  "35_46": "ROUGHLANESOF",
+  "starts": [
+   40,
+   45,
+   47
+  ],
+  "kind": "prefix",
+  "within": [
+   "LANES"
+  ],
+  "keys": {
+   "parity_small": {
+    "43": 29
+   },
+   "parity_all": {
+    "43": 99
+   }
+  }
+ },
+ {
+  "source_index": 191,
+  "group": "test_pt",
+  "book": 543,
+  "start": 35290,
+  "35_46": "EOVERLANDAND",
+  "starts": [
+   36,
+   44,
+   47
+  ],
+  "kind": "suffix",
+  "within": [
+   "OVERLAND"
+  ],
+  "before": "THE",
+  "after": "AND",
+  "keys": {
+   "parity_all": {
+    "43": 100,
+    "44": 161
+   }
+  }
+ },
+ {
+  "source_index": 219,
+  "group": "test_pt",
+  "book": 543,
+  "start": 425561,
+  "35_46": "YOURPLANFORG",
+  "starts": [
+   35,
+   39,
+   43,
+   46
+  ],
+  "kind": "cross",
+  "within": [
+   "PLAN",
+   "FOR"
+  ],
+  "keys": {
+   "parity_small": {
+    "43": 27
+   },
+   "parity_all": {
+    "43": 97
+   }
+  }
+ },
+ {
+  "source_index": 226,
+  "group": "test_pt",
+  "book": 543,
+  "start": 662594,
+  "35_46": "EOVERLANDINE",
+  "starts": [
+   36,
+   44,
+   45
+  ],
+  "kind": "suffix",
+  "within": [
+   "OVERLAND"
+  ],
+  "before": "THE",
+  "after": "I",
+  "keys": {
+   "parity_all": {
+    "43": 100
+   }
+  }
+ },
+ {
+  "source_index": 245,
+  "group": "test_pt",
+  "book": 144,
+  "start": 14616,
+  "35_46": "DOWOFLANDHER",
+  "starts": [
+   38,
+   40,
+   44
+  ],
+  "kind": "word",
+  "within": [
+   "LAND"
+  ],
+  "before": "OF",
+  "after": "HERE",
+  "keys": {
+   "parity_small": {
+    "43": 30
+   },
+   "parity_all": {
+    "43": 101
+   }
+  }
+ },
+ {
+  "source_index": 252,
+  "group": "test_pt",
+  "book": 144,
+  "start": 137332,
+  "35_46": "OORISLANDWHI",
+  "starts": [
+   38,
+   44
+  ],
+  "kind": "suffix",
+  "within": [
+   "ISLAND"
+  ],
+  "before": "POOR",
+  "after": "WHICH",
+  "keys": {
+   "parity_all": {
+    "43": 102,
+    "44": 162,
+    "45": 200
+   }
+  }
+ },
+ {
+  "source_index": 315,
+  "group": "test_pt",
+  "book": 3409,
+  "start": 116555,
+  "35_46": "ROMMILANWHOM",
+  "starts": [
+   38,
+   43,
+   47
+  ],
+  "kind": "cross",
+  "within": [
+   "MILAN",
+   "WHOM"
+  ],
+  "keys": {
+   "parity_small": {
+    "43": 31
+   },
+   "parity_all": {
+    "43": 103
+   }
+  }
+ },
+ {
+  "source_index": 316,
+  "group": "test_pt",
+  "book": 3409,
+  "start": 119535,
+  "35_46": "SOFMILANFREQ",
+  "starts": [
+   36,
+   38,
+   43
+  ],
+  "kind": "cross",
+  "within": [
+   "MILAN",
+   "FREQUENTED"
+  ],
+  "keys": {
+   "parity_small": {
+    "43": 32
+   },
+   "parity_all": {
+    "43": 104
+   }
+  }
+ },
+ {
+  "source_index": 325,
+  "group": "test_pt",
+  "book": 3409,
+  "start": 449767,
+  "35_46": "ROWFULANDILL",
+  "starts": [
+   41,
+   44,
+   47
+  ],
+  "kind": "cross",
+  "within": [
+   "SORROWFUL",
+   "AND"
+  ],
+  "before": "VEXED",
+  "after": "ILL",
+  "keys": {
+   "parity_small": {
+    "43": 33
+   },
+   "parity_all": {
+    "43": 105
+   }
+  }
+ },
+ {
+  "source_index": 369,
+  "group": "test_pt",
+  "book": 599,
+  "start": 732079,
+  "35_46": "HOUSELANDLAD",
+  "starts": [
+   35,
+   40
+  ],
+  "kind": "prefix",
+  "within": [
+   "LANDLADYS"
+  ],
+  "before": "HOUSE",
+  "after": "HUSBAND",
+  "keys": {
+   "parity_small": {
+    "43": 34
+   },
+   "parity_all": {
+    "43": 106,
+    "44": 163
+   }
+  }
+ },
+ {
+  "source_index": 389,
+  "group": "test_pt",
+  "book": 829,
+  "start": 132305,
+  "35_46": "SORRELANDTHE",
+  "starts": [
+   35,
+   41,
+   44
+  ],
+  "kind": "cross",
+  "within": [
+   "SORREL",
+   "AND"
+  ],
+  "before": "OF",
+  "after": "THERE",
+  "keys": {
+   "parity_all": {
+    "43": 93,
+    "44": 164,
+    "45": 201
+   }
+  }
+ },
+ {
+  "source_index": 407,
+  "group": "test_pt",
+  "book": 829,
+  "start": 390685,
+  "35_46": "SORRELANDTHE",
+  "starts": [
+   35,
+   41,
+   44,
+   47
+  ],
+  "kind": "cross",
+  "within": [
+   "SORREL",
+   "AND"
+  ],
+  "before": "THE",
+  "after": "THE",
+  "keys": {
+   "parity_all": {
+    "43": 93,
+    "44": 164,
+    "45": 201
+   }
+  }
+ },
+ {
+  "source_index": 423,
+  "group": "test_pt",
+  "book": 521,
+  "start": 159866,
+  "35_46": "YOFMYLANDING",
+  "starts": [
+   36,
+   38,
+   40,
+   47
+  ],
+  "kind": "prefix",
+  "within": [
+   "LANDING"
+  ],
+  "before": "MY",
+  "after": "I",
+  "keys": {
+   "parity_small": {
+    "43": 35
+   },
+   "parity_all": {
+    "43": 107
+   }
+  }
+ },
+ {
+  "source_index": 425,
+  "group": "test_pt",
+  "book": 521,
+  "start": 173219,
+  "35_46": "YOFMYLANDING",
+  "starts": [
+   36,
+   38,
+   40,
+   47
+  ],
+  "kind": "prefix",
+  "within": [
+   "LANDING"
+  ],
+  "before": "MY",
+  "after": "ON",
+  "keys": {
+   "parity_small": {
+    "43": 35
+   },
+   "parity_all": {
+    "43": 107
+   }
+  }
+ },
+ {
+  "source_index": 426,
+  "group": "test_pt",
+  "book": 521,
+  "start": 215881,
+  "35_46": "DORISLANDFOR",
+  "starts": [
+   36,
+   38,
+   44,
+   47
+  ],
+  "kind": "suffix",
+  "within": [
+   "ISLAND"
+  ],
+  "before": "OR",
+  "after": "FOR",
+  "keys": {
+   "parity_all": {
+    "43": 108,
+    "44": 165
+   }
+  }
+ },
+ {
+  "source_index": 434,
+  "group": "test_pt",
+  "book": 521,
+  "start": 341988,
+  "35_46": "DOEVILANDTOD",
+  "starts": [
+   35,
+   37,
+   41,
+   44,
+   46
+  ],
+  "kind": "cross",
+  "within": [
+   "EVIL",
+   "AND"
+  ],
+  "before": "DO",
+  "after": "TO",
+  "keys": {
+   "parity_small": {
+    "43": 36,
+    "44": 66
+   },
+   "parity_all": {
+    "43": 109,
+    "44": 166
+   }
+  }
+ },
+ {
+  "source_index": 436,
+  "group": "test_pt",
+  "book": 521,
+  "start": 360410,
+  "35_46": "YOFMYLANDING",
+  "starts": [
+   36,
+   38,
+   40,
+   47
+  ],
+  "kind": "prefix",
+  "within": [
+   "LANDING"
+  ],
+  "before": "MY",
+  "after": "HERE",
+  "keys": {
+   "parity_small": {
+    "43": 35
+   },
+   "parity_all": {
+    "43": 107
+   }
+  }
+ },
+ {
+  "source_index": 451,
+  "group": "test_pt",
+  "book": 521,
+  "start": 452945,
+  "35_46": "SOMEFLANDERS",
+  "starts": [
+   35,
+   39,
+   47
+  ],
+  "kind": "internal",
+  "within": [
+   "FLANDERS"
+  ],
+  "before": "SOME",
+  "after": "LACE",
+  "keys": {
+   "parity_all": {
+    "43": 110
+   }
+  }
+ },
+ {
+  "source_index": 454,
+  "group": "test_pt",
+  "book": 521,
+  "start": 455042,
+  "35_46": "EOFMYLANDJOU",
+  "starts": [
+   36,
+   38,
+   40,
+   44
+  ],
+  "kind": "word",
+  "within": [
+   "LAND"
+  ],
+  "before": "MY",
+  "after": "JOURNALS",
+  "keys": {
+   "parity_small": {
+    "43": 37,
+    "44": 67
+   },
+   "parity_all": {
+    "43": 111,
+    "44": 167
+   }
+  }
+ },
+ {
+  "source_index": 459,
+  "group": "test_pt",
+  "book": 6593,
+  "start": 495669,
+  "35_46": "MORSELANDBEA",
+  "starts": [
+   35,
+   41,
+   44
+  ],
+  "kind": "cross",
+  "within": [
+   "MORSEL",
+   "AND"
+  ],
+  "before": "HARD",
+  "after": "BEARING",
+  "keys": {
+   "parity_all": {
+    "43": 112
+   }
+  }
+ },
+ {
+  "source_index": 460,
+  "group": "test_pt",
+  "book": 6593,
+  "start": 501329,
+  "35_46": "DOURPLANMUST",
+  "starts": [
+   36,
+   39,
+   43,
+   47
+  ],
+  "kind": "cross",
+  "within": [
+   "PLAN",
+   "MUST"
+  ],
+  "keys": {
+   "parity_small": {
+    "43": 38
+   },
+   "parity_all": {
+    "43": 113
+   }
+  }
+ },
+ {
+  "source_index": 470,
+  "group": "test_pt",
+  "book": 6593,
+  "start": 583730,
+  "35_46": "FORMYLANDLAD",
+  "starts": [
+   35,
+   38,
+   40
+  ],
+  "kind": "prefix",
+  "within": [
+   "LANDLADY"
+  ],
+  "before": "MY",
+  "after": "WAS",
+  "keys": {
+   "parity_all": {
+    "43": 114,
+    "44": 168
+   }
+  }
+ },
+ {
+  "source_index": 474,
+  "group": "test_pt",
+  "book": 6593,
+  "start": 612934,
+  "35_46": "FORMYLANDLAD",
+  "starts": [
+   35,
+   38,
+   40
+  ],
+  "kind": "prefix",
+  "within": [
+   "LANDLADY"
+  ],
+  "before": "MY",
+  "after": "FOR",
+  "keys": {
+   "parity_all": {
+    "43": 114,
+    "44": 168
+   }
+  }
+ },
+ {
+  "source_index": 476,
+  "group": "test_pt",
+  "book": 6593,
+  "start": 617898,
+  "35_46": "YOUMYLANDLAD",
+  "starts": [
+   35,
+   38,
+   40
+  ],
+  "kind": "prefix",
+  "within": [
+   "LANDLADY"
+  ],
+  "before": "MY",
+  "after": "WAS",
+  "keys": {
+   "parity_small": {
+    "43": 39
+   },
+   "parity_all": {
+    "43": 115,
+    "44": 169
+   }
+  }
+ },
+ {
+  "source_index": 480,
+  "group": "test_pt",
+  "book": 6593,
+  "start": 746968,
+  "35_46": "SOFOULANDCON",
+  "starts": [
+   35,
+   37,
+   41,
+   44
+  ],
+  "kind": "cross",
+  "within": [
+   "FOUL",
+   "AND"
+  ],
+  "before": "SO",
+  "after": "CONTAGIOUS",
+  "keys": {
+   "parity_small": {
+    "43": 40,
+    "44": 68
+   },
+   "parity_all": {
+    "43": 116,
+    "44": 170
+   }
+  }
+ },
+ {
+  "source_index": 482,
+  "group": "test_pt",
+  "book": 6593,
+  "start": 759139,
+  "35_46": "HOFMYLANDLAD",
+  "starts": [
+   36,
+   38,
+   40
+  ],
+  "kind": "prefix",
+  "within": [
+   "LANDLADY"
+  ],
+  "before": "MY",
+  "after": "AND",
+  "keys": {
+   "parity_small": {
+    "43": 41
+   },
+   "parity_all": {
+    "43": 117,
+    "44": 171
+   }
+  }
+ },
+ {
+  "source_index": 483,
+  "group": "test_pt",
+  "book": 6593,
+  "start": 777838,
+  "35_46": "FORMYLANDLOR",
+  "starts": [
+   35,
+   38,
+   40
+  ],
+  "kind": "prefix",
+  "within": [
+   "LANDLORD"
+  ],
+  "before": "MY",
+  "after": "DRINKING",
+  "keys": {
+   "parity_all": {
+    "43": 114,
+    "44": 168
+   }
+  }
+ },
+ {
+  "source_index": 485,
+  "group": "test_pt",
+  "book": 6593,
+  "start": 805183,
+  "35_46": "YOFMYLANDLAD",
+  "starts": [
+   36,
+   38,
+   40
+  ],
+  "kind": "prefix",
+  "within": [
+   "LANDLADY"
+  ],
+  "before": "MY",
+  "after": "HE",
+  "keys": {
+   "parity_small": {
+    "43": 35
+   },
+   "parity_all": {
+    "43": 107,
+    "44": 172
+   }
+  }
+ },
+ {
+  "source_index": 486,
+  "group": "test_pt",
+  "book": 6593,
+  "start": 807024,
+  "35_46": "MORSELANSWER",
+  "starts": [
+   35,
+   41
+  ],
+  "kind": "cross",
+  "within": [
+   "MORSEL",
+   "ANSWERED"
+  ],
+  "keys": {
+   "parity_all": {
+    "43": 118,
+    "44": 173,
+    "45": 202
+   },
+   "both_all": {
+    "43": 10
+   }
+  }
+ },
+ {
+  "source_index": 487,
+  "group": "test_pt",
+  "book": 6593,
+  "start": 808525,
+  "35_46": "FORMYLANDLAD",
+  "starts": [
+   35,
+   38,
+   40
+  ],
+  "kind": "prefix",
+  "within": [
+   "LANDLADY"
+  ],
+  "before": "MY",
+  "after": "THOUGH",
+  "keys": {
+   "parity_all": {
+    "43": 114,
+    "44": 168
+   }
+  }
+ },
+ {
+  "source_index": 495,
+  "group": "test_pt",
+  "book": 6593,
+  "start": 868084,
+  "35_46": "FORMYLANDLOR",
+  "starts": [
+   35,
+   38,
+   40
+  ],
+  "kind": "prefix",
+  "within": [
+   "LANDLORD"
+  ],
+  "before": "MY",
+  "after": "HAD",
+  "keys": {
+   "parity_all": {
+    "43": 114,
+    "44": 168
+   }
+  }
+ },
+ {
+  "source_index": 501,
+  "group": "test_pt",
+  "book": 6593,
+  "start": 977962,
+  "35_46": "HOMMYLANDLAD",
+  "starts": [
+   38,
+   40
+  ],
+  "kind": "prefix",
+  "within": [
+   "LANDLADY"
+  ],
+  "before": "MY",
+  "after": "HAD",
+  "keys": {
+   "parity_small": {
+    "43": 42
+   },
+   "parity_all": {
+    "43": 119,
+    "44": 174
+   }
+  }
+ },
+ {
+  "source_index": 544,
+  "group": "test_pt",
+  "book": 1597,
+  "start": 57200,
+  "35_46": "ROWFULANDGAZ",
+  "starts": [
+   41,
+   44
+  ],
+  "kind": "cross",
+  "within": [
+   "SORROWFUL",
+   "AND"
+  ],
+  "before": "QUITE",
+  "after": "GAZED",
+  "keys": {
+   "parity_small": {
+    "43": 33,
+    "44": 69
+   },
+   "parity_all": {
+    "43": 105,
+    "44": 175
+   }
+  }
+ },
+ {
+  "source_index": 574,
+  "group": "test_key",
+  "book": 4276,
+  "start": 229754,
+  "35_46": "DOURPLANSDES",
+  "starts": [
+   36,
+   39,
+   44
+  ],
+  "kind": "suffix",
+  "within": [
+   "PLANS"
+  ],
+  "keys": {
+   "parity_small": {
+    "43": 43
+   },
+   "parity_all": {
+    "43": 120
+   },
+   "both_small": {
+    "43": 0
+   },
+   "both_all": {
+    "43": 11
+   }
+  }
+ },
+ {
+  "source_index": 593,
+  "group": "test_key",
+  "book": 4276,
+  "start": 606482,
+  "35_46": "HOPEPLANSWHI",
+  "starts": [
+   35,
+   39,
+   44
+  ],
+  "kind": "suffix",
+  "within": [
+   "PLANS"
+  ],
+  "keys": {
+   "parity_all": {
+    "43": 121,
+    "44": 176,
+    "45": 203
+   },
+   "both_all": {
+    "43": 12
+   }
+  }
+ },
+ {
+  "source_index": 605,
+  "group": "test_key",
+  "book": 969,
+  "start": 73127,
+  "35_46": "SOFOILANDVAR",
+  "starts": [
+   36,
+   38,
+   41,
+   44
+  ],
+  "kind": "cross",
+  "within": [
+   "OIL",
+   "AND"
+  ],
+  "before": "OF",
+  "after": "VARNISH",
+  "keys": {
+   "parity_small": {
+    "43": 44,
+    "44": 70
+   },
+   "parity_all": {
+    "43": 122,
+    "44": 177
+   }
+  }
+ },
+ {
+  "source_index": 610,
+  "group": "test_key",
+  "book": 969,
+  "start": 110838,
+  "35_46": "ROUGHLANEWHI",
+  "starts": [
+   35,
+   40,
+   44
+  ],
+  "kind": "word",
+  "within": [
+   "LANE"
+  ],
+  "keys": {
+   "parity_small": {
+    "43": 29,
+    "44": 71,
+    "45": 85
+   },
+   "parity_all": {
+    "43": 99,
+    "44": 178,
+    "45": 204
+   }
+  }
+ },
+ {
+  "source_index": 612,
+  "group": "test_key",
+  "book": 969,
+  "start": 145650,
+  "35_46": "ROUGHLANEAND",
+  "starts": [
+   35,
+   40,
+   44,
+   47
+  ],
+  "kind": "word",
+  "within": [
+   "LANE"
+  ],
+  "keys": {
+   "parity_small": {
+    "43": 29,
+    "44": 72
+   },
+   "parity_all": {
+    "43": 99,
+    "44": 179
+   }
+  }
+ },
+ {
+  "source_index": 627,
+  "group": "test_key",
+  "book": 969,
+  "start": 572476,
+  "35_46": "SOMESLANDERO",
+  "starts": [
+   35,
+   39
+  ],
+  "kind": "internal",
+  "within": [
+   "SLANDEROUS"
+  ],
+  "before": "SOME",
+  "after": "FALSEHOOD",
+  "keys": {
+   "parity_all": {
+    "43": 123
+   }
+  }
+ },
+ {
+  "source_index": 632,
+  "group": "test_key",
+  "book": 351,
+  "start": 78616,
+  "35_46": "GOSPELANDFOU",
+  "starts": [
+   35,
+   41,
+   44
+  ],
+  "kind": "cross",
+  "within": [
+   "GOSPEL",
+   "AND"
+  ],
+  "before": "THE",
+  "after": "FOUND",
+  "keys": {
+   "parity_small": {
+    "43": 45,
+    "44": 73
+   },
+   "parity_all": {
+    "43": 124,
+    "44": 180
+   }
+  }
+ },
+ {
+  "source_index": 670,
+  "group": "test_key",
+  "book": 351,
+  "start": 1039665,
+  "35_46": "ROMMELANESIA",
+  "starts": [
+   38,
+   47
+  ],
+  "kind": "internal",
+  "within": [
+   "MELANESIA"
+  ],
+  "keys": {
+   "parity_small": {
+    "43": 46
+   },
+   "parity_all": {
+    "43": 125
+   }
+  }
+ },
+ {
+  "source_index": 679,
+  "group": "test_key",
+  "book": 308,
+  "start": 8579,
+  "35_46": "ROWSYLANESSO",
+  "starts": [
+   40,
+   45
+  ],
+  "kind": "prefix",
+  "within": [
+   "LANES"
+  ],
+  "keys": {
+   "parity_small": {
+    "43": 47
+   },
+   "parity_all": {
+    "43": 126
+   }
+  }
+ },
+ {
+  "source_index": 680,
+  "group": "test_key",
+  "book": 308,
+  "start": 25324,
+  "35_46": "EOURPLANSHAR",
+  "starts": [
+   36,
+   39,
+   44
+  ],
+  "kind": "suffix",
+  "within": [
+   "PLANS"
+  ],
+  "keys": {
+   "parity_small": {
+    "43": 48
+   },
+   "parity_all": {
+    "43": 127
+   },
+   "both_small": {
+    "43": 1
+   },
+   "both_all": {
+    "43": 13
+   }
+  }
+ },
+ {
+  "source_index": 698,
+  "group": "test_key",
+  "book": 95,
+  "start": 106167,
+  "35_46": "EOURPLANSWER",
+  "starts": [
+   36,
+   39,
+   44
+  ],
+  "kind": "suffix",
+  "within": [
+   "PLANS"
+  ],
+  "keys": {
+   "parity_small": {
+    "43": 48,
+    "44": 74,
+    "45": 86
+   },
+   "parity_all": {
+    "43": 127,
+    "44": 181,
+    "45": 205
+   },
+   "both_small": {
+    "43": 1
+   },
+   "both_all": {
+    "43": 13
+   }
+  }
+ },
+ {
+  "source_index": 706,
+  "group": "test_key",
+  "book": 62,
+  "start": 106065,
+  "35_46": "YOURPLANETFU",
+  "starts": [
+   35,
+   39,
+   45
+  ],
+  "kind": "internal",
+  "within": [
+   "PLANET"
+  ],
+  "keys": {
+   "parity_small": {
+    "43": 49,
+    "44": 75,
+    "45": 87
+   },
+   "parity_all": {
+    "43": 128,
+    "44": 182,
+    "45": 206
+   }
+  }
+ },
+ {
+  "source_index": 707,
+  "group": "test_key",
+  "book": 62,
+  "start": 169444,
+  "35_46": "HOURPLANHADB",
+  "starts": [
+   36,
+   39,
+   43,
+   46
+  ],
+  "kind": "cross",
+  "within": [
+   "PLAN",
+   "HAD"
+  ],
+  "keys": {
+   "parity_small": {
+    "43": 50,
+    "44": 76,
+    "45": 88
+   },
+   "parity_all": {
+    "43": 129,
+    "44": 183,
+    "45": 207
+   }
+  }
+ },
+ {
+  "source_index": 709,
+  "group": "test_key",
+  "book": 62,
+  "start": 223021,
+  "35_46": "IOUSPLANETSA",
+  "starts": [
+   39,
+   46
+  ],
+  "kind": "internal",
+  "within": [
+   "PLANETS"
+  ],
+  "keys": {
+   "parity_small": {
+    "43": 51,
+    "44": 77,
+    "45": 89,
+    "46": 92
+   },
+   "parity_all": {
+    "43": 130,
+    "44": 184,
+    "45": 208,
+    "46": 215
+   }
+  }
+ },
+ {
+  "source_index": 710,
+  "group": "test_key",
+  "book": 62,
+  "start": 251148,
+  "35_46": "FOURPLANSFOR",
+  "starts": [
+   36,
+   39,
+   44,
+   47
+  ],
+  "kind": "suffix",
+  "within": [
+   "PLANS"
+  ],
+  "keys": {
+   "parity_small": {
+    "43": 52
+   },
+   "parity_all": {
+    "43": 131
+   },
+   "both_small": {
+    "43": 2
+   },
+   "both_all": {
+    "43": 14
+   }
+  }
+ },
+ {
+  "source_index": 711,
+  "group": "test_key",
+  "book": 62,
+  "start": 265504,
+  "35_46": "SOURPLANSWOR",
+  "starts": [
+   36,
+   39,
+   44
+  ],
+  "kind": "suffix",
+  "within": [
+   "PLANS"
+  ],
+  "keys": {
+   "parity_small": {
+    "43": 53,
+    "44": 78
+   },
+   "parity_all": {
+    "43": 132,
+    "44": 185
+   },
+   "both_small": {
+    "43": 3
+   },
+   "both_all": {
+    "43": 15
+   }
+  }
+ },
+ {
+  "source_index": 733,
+  "group": "test_key",
+  "book": 60,
+  "start": 246881,
+  "35_46": "ROUSPLANSTHE",
+  "starts": [
+   39,
+   44,
+   47
+  ],
+  "kind": "suffix",
+  "within": [
+   "PLANS"
+  ],
+  "keys": {
+   "parity_small": {
+    "43": 54,
+    "44": 79,
+    "45": 90
+   },
+   "parity_all": {
+    "43": 133,
+    "44": 186,
+    "45": 209
+   },
+   "both_small": {
+    "43": 4,
+    "44": 8
+   },
+   "both_all": {
+    "43": 16,
+    "44": 21,
+    "45": 23
+   }
+  }
+ },
+ {
+  "source_index": 736,
+  "group": "test_key",
+  "book": 60,
+  "start": 287557,
+  "35_46": "SOMEPLANBYWH",
+  "starts": [
+   35,
+   39,
+   43,
+   45
+  ],
+  "kind": "cross",
+  "within": [
+   "PLAN",
+   "BY"
+  ],
+  "keys": {
+   "parity_all": {
+    "43": 134,
+    "44": 187,
+    "45": 210
+   }
+  }
+ },
+ {
+  "source_index": 747,
+  "group": "test_key",
+  "book": 1947,
+  "start": 427607,
+  "35_46": "HOSEBLANDDAI",
+  "starts": [
+   39,
+   44
+  ],
+  "kind": "suffix",
+  "within": [
+   "BLAND"
+  ],
+  "before": "THOSE",
+  "after": "DAILY",
+  "keys": {
+   "parity_all": {
+    "43": 135
+   }
+  }
+ },
+ {
+  "source_index": 765,
+  "group": "test_key",
+  "book": 3207,
+  "start": 332778,
+  "35_46": "ROPERLANGUAG",
+  "starts": [
+   40
+  ],
+  "kind": "prefix",
+  "within": [
+   "LANGUAGE"
+  ],
+  "keys": {
+   "parity_all": {
+    "43": 136,
+    "44": 188
+   }
+  }
+ },
+ {
+  "source_index": 781,
+  "group": "test_key",
+  "book": 3207,
+  "start": 679681,
+  "35_46": "GOSPELANDEVE",
+  "starts": [
+   35,
+   41,
+   44
+  ],
+  "kind": "cross",
+  "within": [
+   "GOSPEL",
+   "AND"
+  ],
+  "before": "OWN",
+  "after": "EVERY",
+  "keys": {
+   "parity_small": {
+    "43": 45
+   },
+   "parity_all": {
+    "43": 124
+   }
+  }
+ },
+ {
+  "source_index": 783,
+  "group": "test_key",
+  "book": 3207,
+  "start": 705420,
+  "35_46": "GOSPELANDMAI",
+  "starts": [
+   35,
+   41,
+   44
+  ],
+  "kind": "cross",
+  "within": [
+   "GOSPEL",
+   "AND"
+  ],
+  "before": "THE",
+  "after": "MAINTAIN",
+  "keys": {
+   "parity_small": {
+    "43": 45,
+    "44": 80
+   },
+   "parity_all": {
+    "43": 124,
+    "44": 189
+   }
+  }
+ },
+ {
+  "source_index": 788,
+  "group": "test_key",
+  "book": 3207,
+  "start": 802617,
+  "35_46": "GOSPELANDOFT",
+  "starts": [
+   35,
+   41,
+   44,
+   46
+  ],
+  "kind": "cross",
+  "within": [
+   "GOSPEL",
+   "AND"
+  ],
+  "before": "THE",
+  "after": "OF",
+  "keys": {
+   "parity_small": {
+    "43": 45
+   },
+   "parity_all": {
+    "43": 124
+   }
+  }
+ },
+ {
+  "source_index": 794,
+  "group": "test_key",
+  "book": 3207,
+  "start": 906814,
+  "35_46": "GOSPELANDFOR",
+  "starts": [
+   35,
+   41,
+   44
+  ],
+  "kind": "cross",
+  "within": [
+   "GOSPEL",
+   "AND"
+  ],
+  "before": "THE",
+  "after": "FORCED",
+  "keys": {
+   "parity_small": {
+    "43": 45,
+    "44": 73
+   },
+   "parity_all": {
+    "43": 124,
+    "44": 180
+   }
+  }
+ },
+ {
+  "source_index": 796,
+  "group": "test_key",
+  "book": 7370,
+  "start": 39257,
+  "35_46": "ROVEDLANDVER",
+  "starts": [
+   40,
+   44
+  ],
+  "kind": "word",
+  "within": [
+   "LAND"
+  ],
+  "before": "IMPROVED",
+  "after": "VERY",
+  "keys": {
+   "parity_all": {
+    "43": 137
+   }
+  }
+ },
+ {
+  "source_index": 808,
+  "group": "test_key",
+  "book": 3300,
+  "start": 5220,
+  "35_46": "HOSEPLANSHAV",
+  "starts": [
+   39,
+   44
+  ],
+  "kind": "suffix",
+  "within": [
+   "PLANS"
+  ],
+  "keys": {
+   "parity_all": {
+    "43": 138
+   },
+   "both_all": {
+    "43": 17
+   }
+  }
+ },
+ {
+  "source_index": 811,
+  "group": "test_key",
+  "book": 3300,
+  "start": 13495,
+  "35_46": "EOFPOLANDBUT",
+  "starts": [
+   36,
+   38,
+   44,
+   47
+  ],
+  "kind": "suffix",
+  "within": [
+   "POLAND"
+  ],
+  "before": "OF",
+  "after": "BUT",
+  "keys": {
+   "parity_small": {
+    "43": 55
+   },
+   "parity_all": {
+    "43": 139
+   }
+  }
+ },
+ {
+  "source_index": 828,
+  "group": "test_key",
+  "book": 3300,
+  "start": 267073,
+  "35_46": "ROVEDLANDAND",
+  "starts": [
+   40,
+   44,
+   47
+  ],
+  "kind": "word",
+  "within": [
+   "LAND"
+  ],
+  "before": "UNIMPROVED",
+  "after": "AND",
+  "keys": {
+   "parity_all": {
+    "43": 137,
+    "44": 190
+   }
+  }
+ },
+ {
+  "source_index": 834,
+  "group": "test_key",
+  "book": 3300,
+  "start": 275402,
+  "35_46": "ROVEDLANDTHE",
+  "starts": [
+   40,
+   44,
+   47
+  ],
+  "kind": "word",
+  "within": [
+   "LAND"
+  ],
+  "before": "IMPROVED",
+  "after": "THE",
+  "keys": {
+   "parity_all": {
+    "43": 137,
+    "44": 191,
+    "45": 211
+   }
+  }
+ },
+ {
+  "source_index": 835,
+  "group": "test_key",
+  "book": 3300,
+  "start": 276772,
+  "35_46": "ROVEDLANDSOF",
+  "starts": [
+   40,
+   45,
+   47
+  ],
+  "kind": "prefix",
+  "within": [
+   "LANDS"
+  ],
+  "before": "IMPROVED",
+  "after": "OF",
+  "keys": {
+   "parity_all": {
+    "43": 137
+   }
+  }
+ },
+ {
+  "source_index": 859,
+  "group": "test_key",
+  "book": 3300,
+  "start": 370000,
+  "35_46": "SOFPOLANDHAV",
+  "starts": [
+   36,
+   38,
+   44
+  ],
+  "kind": "suffix",
+  "within": [
+   "POLAND"
+  ],
+  "before": "OF",
+  "after": "HAVE",
+  "keys": {
+   "parity_small": {
+    "43": 56
+   },
+   "parity_all": {
+    "43": 140
+   }
+  }
+ },
+ {
+  "source_index": 860,
+  "group": "test_key",
+  "book": 3300,
+  "start": 380968,
+  "35_46": "OOVERLANDTHR",
+  "starts": [
+   36,
+   40,
+   44
+  ],
+  "kind": "word",
+  "within": [
+   "LAND"
+  ],
+  "before": "OVER",
+  "after": "THROUGH",
+  "keys": {
+   "parity_all": {
+    "43": 141,
+    "44": 192,
+    "45": 212
+   }
+  }
+ },
+ {
+  "source_index": 864,
+  "group": "test_key",
+  "book": 3300,
+  "start": 412046,
+  "35_46": "ROVEDLANDSWO",
+  "starts": [
+   40,
+   45
+  ],
+  "kind": "prefix",
+  "within": [
+   "LANDS"
+  ],
+  "before": "UNIMPROVED",
+  "after": "WOULD",
+  "keys": {
+   "parity_all": {
+    "43": 137
+   }
+  }
+ },
+ {
+  "source_index": 870,
+  "group": "test_key",
+  "book": 3300,
+  "start": 471840,
+  "35_46": "HOSEPLANSAND",
+  "starts": [
+   39,
+   44,
+   47
+  ],
+  "kind": "suffix",
+  "within": [
+   "PLANS"
+  ],
+  "keys": {
+   "parity_all": {
+    "43": 138,
+    "44": 193
+   },
+   "both_all": {
+    "43": 17
+   }
+  }
+ },
+ {
+  "source_index": 878,
+  "group": "test_key",
+  "book": 3300,
+  "start": 661992,
+  "35_46": "EOFPOLANDAND",
+  "starts": [
+   36,
+   38,
+   44,
+   47
+  ],
+  "kind": "suffix",
+  "within": [
+   "POLAND"
+  ],
+  "before": "OF",
+  "after": "AND",
+  "keys": {
+   "parity_small": {
+    "43": 55,
+    "44": 81
+   },
+   "parity_all": {
+    "43": 139,
+    "44": 194
+   }
+  }
+ },
+ {
+  "source_index": 934,
+  "group": "test_key",
+  "book": 3300,
+  "start": 1378774,
+  "35_46": "HOSEPLANSSEE",
+  "starts": [
+   39,
+   44
+  ],
+  "kind": "suffix",
+  "within": [
+   "PLANS"
+  ],
+  "keys": {
+   "parity_all": {
+    "43": 138
+   },
+   "both_all": {
+    "43": 17
+   }
+  }
+ },
+ {
+  "source_index": 954,
+  "group": "test_key",
+  "book": 3300,
+  "start": 1536520,
+  "35_46": "YOFMILANWHIC",
+  "starts": [
+   36,
+   38,
+   43
+  ],
+  "kind": "cross",
+  "within": [
+   "MILAN",
+   "WHICH"
+  ],
+  "keys": {
+   "parity_small": {
+    "43": 57
+   },
+   "parity_all": {
+    "43": 142
+   }
+  }
+ },
+ {
+  "source_index": 959,
+  "group": "test_key",
+  "book": 3300,
+  "start": 1541100,
+  "35_46": "OORERLANDSON",
+  "starts": [
+   40,
+   45,
+   47
+  ],
+  "kind": "prefix",
+  "within": [
+   "LANDS"
+  ],
+  "before": "POORER",
+  "after": "ON",
+  "keys": {
+   "parity_all": {
+    "43": 143
+   }
+  }
+ },
+ {
+  "source_index": 960,
+  "group": "test_key",
+  "book": 3300,
+  "start": 1541658,
+  "35_46": "OORERLANDSIT",
+  "starts": [
+   40,
+   45,
+   47
+  ],
+  "kind": "prefix",
+  "within": [
+   "LANDS"
+  ],
+  "before": "POORER",
+  "after": "IT",
+  "keys": {
+   "parity_all": {
+    "43": 143
+   }
+  }
+ },
+ {
+  "source_index": 971,
+  "group": "test_key",
+  "book": 3300,
+  "start": 1589543,
+  "35_46": "SOROFLANDSHE",
+  "starts": [
+   36,
+   38,
+   40,
+   45
+  ],
+  "kind": "prefix",
+  "within": [
+   "LANDS"
+  ],
+  "before": "OF",
+  "after": "HELD",
+  "keys": {
+   "parity_all": {
+    "43": 144
+   }
+  }
+ },
+ {
+  "source_index": 977,
+  "group": "test_key",
+  "book": 3300,
+  "start": 1673249,
+  "35_46": "YOFMILANISDI",
+  "starts": [
+   36,
+   38,
+   43,
+   45
+  ],
+  "kind": "cross",
+  "within": [
+   "MILAN",
+   "IS"
+  ],
+  "keys": {
+   "parity_small": {
+    "43": 58
+   },
+   "parity_all": {
+    "43": 145
+   }
+  }
+ },
+ {
+  "source_index": 1004,
+  "group": "test_key",
+  "book": 1448,
+  "start": 9686,
+  "35_46": "YOURPLANSAND",
+  "starts": [
+   35,
+   39,
+   44,
+   47
+  ],
+  "kind": "suffix",
+  "within": [
+   "PLANS"
+  ],
+  "keys": {
+   "parity_small": {
+    "43": 59,
+    "44": 82
+   },
+   "parity_all": {
+    "43": 146,
+    "44": 195
+   },
+   "both_small": {
+    "43": 5
+   },
+   "both_all": {
+    "43": 18
+   }
+  }
+ },
+ {
+  "source_index": 1094,
+  "group": "test_key",
+  "book": 23,
+  "start": 113847,
+  "35_46": "IOUSPLANSTOM",
+  "starts": [
+   39,
+   44,
+   46
+  ],
+  "kind": "suffix",
+  "within": [
+   "PLANS"
+  ],
+  "keys": {
+   "parity_small": {
+    "43": 60,
+    "44": 83
+   },
+   "parity_all": {
+    "43": 147,
+    "44": 196
+   },
+   "both_small": {
+    "43": 6,
+    "44": 9
+   },
+   "both_all": {
+    "43": 19,
+    "44": 22
+   }
+  }
+ },
+ {
+  "source_index": 1097,
+  "group": "test_key",
+  "book": 23,
+  "start": 169161,
+  "35_46": "GOSPELANDBAB",
+  "starts": [
+   35,
+   41,
+   44
+  ],
+  "kind": "cross",
+  "within": [
+   "GOSPEL",
+   "AND"
+  ],
+  "before": "THE",
+  "after": "BABES",
+  "keys": {
+   "parity_small": {
+    "43": 45
+   },
+   "parity_all": {
+    "43": 124
+   }
+  }
+ },
+ {
+  "source_index": 1102,
+  "group": "test_key",
+  "book": 573,
+  "start": 18819,
+  "35_46": "EOFMILANOFWH",
+  "starts": [
+   36,
+   38,
+   43,
+   45
+  ],
+  "kind": "cross",
+  "within": [
+   "MILAN",
+   "OF"
+  ],
+  "keys": {
+   "parity_small": {
+    "43": 61
+   },
+   "parity_all": {
+    "43": 148
+   }
+  }
+ },
+ {
+  "source_index": 1105,
+  "group": "test_key",
+  "book": 573,
+  "start": 75220,
+  "35_46": "ROWFULANDHEP",
+  "starts": [
+   41,
+   44,
+   46
+  ],
+  "kind": "cross",
+  "within": [
+   "SORROWFUL",
+   "AND"
+  ],
+  "before": "VERY",
+  "after": "HE",
+  "keys": {
+   "parity_small": {
+    "43": 33
+   },
+   "parity_all": {
+    "43": 105
+   }
+  }
+ },
+ {
+  "source_index": 1106,
+  "group": "test_key",
+  "book": 573,
+  "start": 81898,
+  "35_46": "ROFORLANDOHA",
+  "starts": [
+   36,
+   38,
+   45
+  ],
+  "kind": "internal",
+  "within": [
+   "ORLANDO"
+  ],
+  "before": "OF",
+  "after": "HAD",
+  "keys": {
+   "parity_all": {
+    "43": 149
+   }
+  }
+ },
+ {
+  "source_index": 1108,
+  "group": "test_key",
+  "book": 573,
+  "start": 83531,
+  "35_46": "GOFORLANDOFR",
+  "starts": [
+   36,
+   38,
+   45
+  ],
+  "kind": "internal",
+  "within": [
+   "ORLANDO"
+  ],
+  "before": "OF",
+  "after": "FREDERICK",
+  "keys": {
+   "parity_all": {
+    "43": 150
+   }
+  }
+ },
+ {
+  "source_index": 1109,
+  "group": "test_key",
+  "book": 573,
+  "start": 89020,
+  "35_46": "YOUORLANDOWO",
+  "starts": [
+   35,
+   38,
+   45
+  ],
+  "kind": "internal",
+  "within": [
+   "ORLANDO"
+  ],
+  "before": "YOU",
+  "after": "WONDERING",
+  "keys": {
+   "parity_all": {
+    "43": 151
+   }
+  }
+ },
+ {
+  "source_index": 1111,
+  "group": "test_key",
+  "book": 573,
+  "start": 94168,
+  "35_46": "YOUORLANDOHA",
+  "starts": [
+   35,
+   38,
+   45
+  ],
+  "kind": "internal",
+  "within": [
+   "ORLANDO"
+  ],
+  "before": "YOU",
+  "after": "HAD",
+  "keys": {
+   "parity_all": {
+    "43": 151
+   }
+  }
+ },
+ {
+  "source_index": 1112,
+  "group": "test_key",
+  "book": 573,
+  "start": 95128,
+  "35_46": "ROMORLANDOGA",
+  "starts": [
+   38,
+   45
+  ],
+  "kind": "internal",
+  "within": [
+   "ORLANDO"
+  ],
+  "before": "FROM",
+  "after": "GANYMEDE",
+  "keys": {
+   "parity_all": {
+    "43": 152
+   }
+  }
+ },
+ {
+  "source_index": 1113,
+  "group": "test_key",
+  "book": 573,
+  "start": 97115,
+  "35_46": "HOWORLANDOHA",
+  "starts": [
+   35,
+   38,
+   45
+  ],
+  "kind": "internal",
+  "within": [
+   "ORLANDO"
+  ],
+  "before": "HOW",
+  "after": "HAD",
+  "keys": {
+   "parity_all": {
+    "43": 153
+   }
+  }
+ },
+ {
+  "source_index": 1114,
+  "group": "test_key",
+  "book": 573,
+  "start": 97167,
+  "35_46": "YOFORLANDOSB",
+  "starts": [
+   36,
+   38,
+   46
+  ],
+  "kind": "internal",
+  "within": [
+   "ORLANDOS"
+  ],
+  "before": "OF",
+  "after": "BRAVERY",
+  "keys": {
+   "parity_all": {
+    "43": 154
+   }
+  }
+ },
+ {
+  "source_index": 1116,
+  "group": "test_key",
+  "book": 573,
+  "start": 98734,
+  "35_46": "HOMORLANDOHA",
+  "starts": [
+   38,
+   45
+  ],
+  "kind": "internal",
+  "within": [
+   "ORLANDO"
+  ],
+  "before": "WHOM",
+  "after": "HAD",
+  "keys": {
+   "parity_all": {
+    "43": 155
+   }
+  }
+ },
+ {
+  "source_index": 1118,
+  "group": "test_key",
+  "book": 573,
+  "start": 106836,
+  "35_46": "EOFMILANWHOD",
+  "starts": [
+   36,
+   38,
+   43,
+   46
+  ],
+  "kind": "cross",
+  "within": [
+   "MILAN",
+   "WHO"
+  ],
+  "keys": {
+   "parity_small": {
+    "43": 62
+   },
+   "parity_all": {
+    "43": 156
+   }
+  }
+ },
+ {
+  "source_index": 1119,
+  "group": "test_key",
+  "book": 573,
+  "start": 107396,
+  "35_46": "EOFMILANSCOU",
+  "starts": [
+   36,
+   38,
+   44
+  ],
+  "kind": "suffix",
+  "within": [
+   "MILANS"
+  ],
+  "keys": {
+   "parity_small": {
+    "43": 63,
+    "44": 84
+   },
+   "parity_all": {
+    "43": 157,
+    "44": 197
+   },
+   "both_small": {
+    "43": 7
+   },
+   "both_all": {
+    "43": 20
+   }
+  }
+ },
+ {
+  "source_index": 1120,
+  "group": "test_key",
+  "book": 573,
+  "start": 107948,
+  "35_46": "EOFMILANSCOU",
+  "starts": [
+   36,
+   38,
+   44
+  ],
+  "kind": "suffix",
+  "within": [
+   "MILANS"
+  ],
+  "keys": {
+   "parity_small": {
+    "43": 63,
+    "44": 84
+   },
+   "parity_all": {
+    "43": 157,
+    "44": 197
+   },
+   "both_small": {
+    "43": 7
+   },
+   "both_all": {
+    "43": 20
+   }
+  }
+ },
+ {
+  "source_index": 1123,
+  "group": "test_key",
+  "book": 573,
+  "start": 114930,
+  "35_46": "YOFMILANFORE",
+  "starts": [
+   36,
+   38,
+   43,
+   46
+  ],
+  "kind": "cross",
+  "within": [
+   "MILAN",
+   "FOR"
+  ],
+  "keys": {
+   "parity_small": {
+    "43": 64
+   },
+   "parity_all": {
+    "43": 158
+   }
+  }
+ },
+ {
+  "source_index": 1124,
+  "group": "test_key",
+  "book": 573,
+  "start": 118320,
+  "35_46": "ROMMILANWHER",
+  "starts": [
+   38,
+   43
+  ],
+  "kind": "cross",
+  "within": [
+   "MILAN",
+   "WHERE"
+  ],
+  "keys": {
+   "parity_small": {
+    "43": 31
+   },
+   "parity_all": {
+    "43": 103
+   }
+  }
+ },
+ {
+  "source_index": 1132,
+  "group": "test_key",
+  "book": 573,
+  "start": 357991,
+  "35_46": "JOYFULANDLIG",
+  "starts": [
+   35,
+   41,
+   44
+  ],
+  "kind": "cross",
+  "within": [
+   "JOYFUL",
+   "AND"
+  ],
+  "before": "UNUSUALLY",
+  "after": "LIGHT",
+  "keys": {
+   "parity_small": {
+    "43": 25
+   },
+   "parity_all": {
+    "43": 95,
+    "44": 198,
+    "45": 213,
+    "46": 216
+   }
+  }
+ },
+ {
+  "source_index": 1136,
+  "group": "test_key",
+  "book": 2500,
+  "start": 10913,
+  "35_46": "YOURPLANSIDD",
+  "starts": [
+   35,
+   39,
+   43
+  ],
+  "kind": "cross",
+  "within": [
+   "PLAN",
+   "SIDDHARTHA"
+  ],
+  "keys": {
+   "parity_small": {
+    "43": 59
+   },
+   "parity_all": {
+    "43": 146
+   },
+   "both_small": {
+    "43": 5
+   },
+   "both_all": {
+    "43": 18
+   }
+  }
+ },
+ {
+  "source_index": 1137,
+  "group": "test_key",
+  "book": 2500,
+  "start": 12820,
+  "35_46": "JOYFULANDBEA",
+  "starts": [
+   35,
+   41,
+   44
+  ],
+  "kind": "cross",
+  "within": [
+   "JOYFUL",
+   "AND"
+  ],
+  "before": "AND",
+  "after": "BEAUTIFUL",
+  "keys": {
+   "parity_small": {
+    "43": 25
+   },
+   "parity_all": {
+    "43": 95
+   }
+  }
+ },
+ {
+  "source_index": 1139,
+  "group": "test_key",
+  "book": 2500,
+  "start": 97789,
+  "35_46": "JOYFULANDCUR",
+  "starts": [
+   35,
+   41,
+   44
+  ],
+  "kind": "cross",
+  "within": [
+   "JOYFUL",
+   "AND"
+  ],
+  "before": "AWAKE",
+  "after": "CURIOUS",
+  "keys": {
+   "parity_small": {
+    "43": 25,
+    "44": 65,
+    "45": 91
+   },
+   "parity_all": {
+    "43": 95,
+    "44": 159,
+    "45": 214
+   }
+  }
+ }
+]

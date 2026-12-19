@@ -1,0 +1,236 @@
+{
+  "created_jst": "2026-12-07T08:31:03.866472+09:00",
+  "cache_dir": "%TEMP%\\running_key_followup_corpus",
+  "splits": {
+    "TRAIN_EN": {
+      "num_books": 6,
+      "total_chars": 3891197,
+      "split_sha256": "0c5f3691dbe6a3ad21832a06916dc1e6083f7f1906d09e14b54e9ad7c6bd77c8",
+      "books": [
+        {
+          "pg_id": 1342,
+          "author": "Jane Austen",
+          "title": "Pride and Prejudice",
+          "year": 1813,
+          "genre": "fiction",
+          "url": "https://gutenberg.pglaf.org/cache/epub/1342/pg1342.txt",
+          "raw_bytes": 772386,
+          "raw_sha256": "3f6bb9d6f78e0293b56acd4714dd68cb7d6d1d293402031ce9d5a216bcaf9d75",
+          "cleaned_chars": 563941,
+          "cleaned_sha256": "59ac67874a4840775c5ed493b242c8e3879d016400852b983aa758ab6f024975",
+          "alpha_file": "%TEMP%\\running_key_followup_corpus\\alpha\\pg1342.alpha"
+        },
+        {
+          "pg_id": 1400,
+          "author": "Charles Dickens",
+          "title": "Great Expectations",
+          "year": 1861,
+          "genre": "fiction",
+          "url": "https://gutenberg.pglaf.org/cache/epub/1400/pg1400.txt",
+          "raw_bytes": 1058204,
+          "raw_sha256": "9a637118af8e953e9764ec603d9b0a032883384d465acac2e27966a80cf1c6f8",
+          "cleaned_chars": 762678,
+          "cleaned_sha256": "d14d2c91379bae5099d945df92fe12ebfd2cfc327f2fea0e09bf4b583e13a336",
+          "alpha_file": "%TEMP%\\running_key_followup_corpus\\alpha\\pg1400.alpha"
+        },
+        {
+          "pg_id": 2701,
+          "author": "Herman Melville",
+          "title": "Moby-Dick",
+          "year": 1851,
+          "genre": "fiction",
+          "url": "https://gutenberg.pglaf.org/cache/epub/2701/pg2701.txt",
+          "raw_bytes": 1276315,
+          "raw_sha256": "b5e88b71a1cda068e9ab1d94344c9d932338ba6da1a66def97a1aecd9cfcc87d",
+          "cleaned_chars": 955234,
+          "cleaned_sha256": "553b9bb98cef1d921c3f029d224f396eb9132af6d590fb0a910c3cb19afb2a37",
+          "alpha_file": "%TEMP%\\running_key_followup_corpus\\alpha\\pg2701.alpha"
+        },
+        {
+          "pg_id": 1228,
+          "author": "Charles Darwin",
+          "title": "On the Origin of Species",
+          "year": 1859,
+          "genre": "science",
+          "url": "https://gutenberg.pglaf.org/cache/epub/1228/pg1228.txt",
+          "raw_bytes": 970611,
+          "raw_sha256": "362142cb7c6f90850477520cfe2a62fe423ae92ea8eb6d9cd8b30ddb39de60b9",
+          "cleaned_chars": 750036,
+          "cleaned_sha256": "a952c6151c36d0ecaca2d3904c4d8c150e096add0b7fddafe5138c81c5b12360",
+          "alpha_file": "%TEMP%\\running_key_followup_corpus\\alpha\\pg1228.alpha"
+        },
+        {
+          "pg_id": 1661,
+          "author": "Arthur Conan Doyle",
+          "title": "The Adventures of Sherlock Holmes",
+          "year": 1892,
+          "genre": "mystery",
+          "url": "https://gutenberg.pglaf.org/cache/epub/1661/pg1661.txt",
+          "raw_bytes": 607606,
+          "raw_sha256": "922e2a12ccb43a4c9544c260b2166c6ad2097aeb5957faeee113f173bb857cd0",
+          "cleaned_chars": 431493,
+          "cleaned_sha256": "fee74d4bb700d6fd6a9a428a4cc6d67a035ae278de901d42e0dbf97d41ac82cf",
+          "alpha_file": "%TEMP%\\running_key_followup_corpus\\alpha\\pg1661.alpha"
+        },
+        {
+          "pg_id": 76,
+          "author": "Mark Twain",
+          "title": "Adventures of Huckleberry Finn",
+          "year": 1884,
+          "genre": "fiction",
+          "url": "https://gutenberg.pglaf.org/cache/epub/76/pg76.txt",
+          "raw_bytes": 622460,
+          "raw_sha256": "d617a37aa7ae1e1a93dcde2634db2bccb86824e31e29a55230bdbf77d6872d59",
+          "cleaned_chars": 427815,
+          "cleaned_sha256": "1826a639a66cd81edc1c036e2587cf95f399db27a4e2ef6936e7259005f19f6a",
+          "alpha_file": "%TEMP%\\running_key_followup_corpus\\alpha\\pg76.alpha"
+        }
+      ]
+    },
+    "POWER_EN": {
+      "num_books": 6,
+      "total_chars": 2323457,
+      "split_sha256": "9a1f128bb7732a92bcc9ee55bf4ec08bc51dc88e1cf6972323cbd224ef8e5edb",
+      "books": [
+        {
+          "pg_id": 84,
+          "author": "Mary Shelley",
+          "title": "Frankenstein",
+          "year": 1818,
+          "genre": "fiction",
+          "url": "https://gutenberg.pglaf.org/cache/epub/84/pg84.txt",
+          "raw_bytes": 448885,
+          "raw_sha256": "2b97b7f8aad508649481d8dd4f6b54f9b965ddb3ba634e9151c815f537b49e42",
+          "cleaned_chars": 332444,
+          "cleaned_sha256": "c18c86b173b078929f63268c7286d866b8c7072971ca8226b2b710e02bf33984",
+          "alpha_file": "%TEMP%\\running_key_followup_corpus\\alpha\\pg84.alpha"
+        },
+        {
+          "pg_id": 120,
+          "author": "Robert Louis Stevenson",
+          "title": "Treasure Island",
+          "year": 1883,
+          "genre": "adventure",
+          "url": "https://gutenberg.pglaf.org/cache/epub/120/pg120.txt",
+          "raw_bytes": 399873,
+          "raw_sha256": "5bc08275eacea8640b1aa185c645283bb8c564d7b23df6b03437d229b4fc6ebd",
+          "cleaned_chars": 275924,
+          "cleaned_sha256": "689ff853eba0ee7be9251c554ee26b089478125b58ef6ebea571ef61d7f692d0",
+          "alpha_file": "%TEMP%\\running_key_followup_corpus\\alpha\\pg120.alpha"
+        },
+        {
+          "pg_id": 36,
+          "author": "H. G. Wells",
+          "title": "The War of the Worlds",
+          "year": 1898,
+          "genre": "scifi",
+          "url": "https://www.gutenberg.org/cache/epub/36/pg36.txt",
+          "raw_bytes": 366624,
+          "raw_sha256": "8417469e3ab664749f7b36ebb85799075818207b0380b54c27d07d592a44117d",
+          "cleaned_chars": 266356,
+          "cleaned_sha256": "7709acdb6fb73386f3536886bafc40cf7b93b7e10575927220a353211675218b",
+          "alpha_file": "%TEMP%\\running_key_followup_corpus\\alpha\\pg36.alpha"
+        },
+        {
+          "pg_id": 1260,
+          "author": "Charlotte Bronte",
+          "title": "Jane Eyre",
+          "year": 1847,
+          "genre": "fiction",
+          "url": "https://gutenberg.pglaf.org/cache/epub/1260/pg1260.txt",
+          "raw_bytes": 1084803,
+          "raw_sha256": "13414dee2951c3ee731d76d2ffd822016b2479c892162760c5d0eb2aa5fa7631",
+          "cleaned_chars": 788347,
+          "cleaned_sha256": "1e52d423e51279c8de708c313f57a0e8a3ac115e22fefadaa07e6fd21793623e",
+          "alpha_file": "%TEMP%\\running_key_followup_corpus\\alpha\\pg1260.alpha"
+        },
+        {
+          "pg_id": 219,
+          "author": "Joseph Conrad",
+          "title": "Heart of Darkness",
+          "year": 1899,
+          "genre": "fiction",
+          "url": "https://www.gutenberg.org/cache/epub/219/pg219.txt",
+          "raw_bytes": 237074,
+          "raw_sha256": "1bcdf0a1ac611dd6b70a20d100a07085754da4e90a949d6031717b86cd6d020a",
+          "cleaned_chars": 163579,
+          "cleaned_sha256": "feb096a1296dd4e2b432321b4d2acbe13e7cd84eac4ebdc36877750748f077e1",
+          "alpha_file": "%TEMP%\\running_key_followup_corpus\\alpha\\pg219.alpha"
+        },
+        {
+          "pg_id": 205,
+          "author": "Henry David Thoreau",
+          "title": "Walden",
+          "year": 1854,
+          "genre": "essay",
+          "url": "https://gutenberg.pglaf.org/cache/epub/205/pg205.txt",
+          "raw_bytes": 667957,
+          "raw_sha256": "2d9a76a2e3e8195c69430516ebd33c4d0757a53ad432ff6186b7b794e6fe99f9",
+          "cleaned_chars": 496807,
+          "cleaned_sha256": "3f9d9549529ba1a3072dfcf948711ff9aa4367efe29f90be5181be2b7de2e6be",
+          "alpha_file": "%TEMP%\\running_key_followup_corpus\\alpha\\pg205.alpha"
+        }
+      ]
+    },
+    "CONFIRM_EN_UNLIKE": {
+      "num_books": 4,
+      "total_chars": 3395685,
+      "split_sha256": "4077efbec22c67c28a673fcd60a87a03251cf4a7b9724c3b0f77823534dace18",
+      "books": [
+        {
+          "pg_id": 1404,
+          "author": "Hamilton/Madison/Jay",
+          "title": "The Federalist Papers",
+          "year": 1788,
+          "genre": "political_essay",
+          "url": "https://www.gutenberg.org/cache/epub/1404/pg1404.txt",
+          "raw_bytes": 1186849,
+          "raw_sha256": "0b92fadc9d7afd767eefd27805a20e44417ff26d1fb2f964229f39dcc7b2a65d",
+          "cleaned_chars": 929823,
+          "cleaned_sha256": "b7373285268eda5c62b3c440b9c1c9dcf7fa5c9fb7ffef86760f4b4cb8614418",
+          "alpha_file": "%TEMP%\\running_key_followup_corpus\\alpha\\pg1404.alpha"
+        },
+        {
+          "pg_id": 3300,
+          "author": "Adam Smith",
+          "title": "The Wealth of Nations",
+          "year": 1776,
+          "genre": "economics",
+          "url": "https://gutenberg.pglaf.org/cache/epub/3300/pg3300.txt",
+          "raw_bytes": 2468951,
+          "raw_sha256": "e91d52dca43fd0fd69baf7776b00a5d8e74b69675b6b608ca8a0378aaf3ae58d",
+          "cleaned_chars": 1769316,
+          "cleaned_sha256": "0d91a06e20c27d7f1519bd6ff78a1c4a40ab1a355d4166acf184ae1d0fed86f1",
+          "alpha_file": "%TEMP%\\running_key_followup_corpus\\alpha\\pg3300.alpha"
+        },
+        {
+          "pg_id": 34901,
+          "author": "John Stuart Mill",
+          "title": "On Liberty",
+          "year": 1859,
+          "genre": "philosophy",
+          "url": "https://gutenberg.pglaf.org/cache/epub/34901/pg34901.txt",
+          "raw_bytes": 331030,
+          "raw_sha256": "9ecc51191d7ba36f99b0f17b2f60ed54c3929577856f47f0616d8f198422b657",
+          "cleaned_chars": 246596,
+          "cleaned_sha256": "e0eea23692dcd3c1e5d038cc05c36d14119c0e73d6510b2c5bb1239586869943",
+          "alpha_file": "%TEMP%\\running_key_followup_corpus\\alpha\\pg34901.alpha"
+        },
+        {
+          "pg_id": 2940,
+          "author": "Thomas Henry Huxley",
+          "title": "Evolution and Ethics and Other Essays",
+          "year": 1894,
+          "genre": "science_essay",
+          "url": "https://gutenberg.pglaf.org/cache/epub/2940/pg2940.txt",
+          "raw_bytes": 604771,
+          "raw_sha256": "cb59647c2f04ea4e9d60ac02af1aeed5b01e6f2945e8fb8027f60bcccae35fd6",
+          "cleaned_chars": 449950,
+          "cleaned_sha256": "4ab697a2b5bf9b7f31f2b7c4612c928c05b067dff5c4c3ed4c7745d2df8df74f",
+          "alpha_file": "%TEMP%\\running_key_followup_corpus\\alpha\\pg2940.alpha"
+        }
+      ]
+    }
+  },
+  "elapsed_sec": 296.485
+}

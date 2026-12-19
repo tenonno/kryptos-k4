@@ -1,0 +1,592 @@
+{
+ "seed": 2026120831,
+ "texts": {
+  "season-1_journal": {
+   "chars": 19957,
+   "positive_controls": [
+    {
+     "truth": {
+      "start": 17198,
+      "map_id": 10,
+      "mode": "var",
+      "d": 0,
+      "alphabet": "QBRSLDYOZMVEJWUGHPTFAIKXCN"
+     },
+     "recovered": true,
+     "total_sat": 1
+    },
+    {
+     "truth": {
+      "start": 2632,
+      "map_id": 6,
+      "mode": "vig",
+      "d": 20,
+      "alphabet": "WGBDYEPRFHOZILAKSVMUQTCNXJ"
+     },
+     "recovered": true,
+     "total_sat": 1
+    }
+   ],
+   "k4": {
+    "windows_per_map": 19861,
+    "total_elapsed_sec": 0.4054,
+    "total_sat": 0,
+    "total_unsat": 5481636,
+    "total_unknown": 0,
+    "total_nodes": 0,
+    "sat_jobs": []
+   },
+   "shuffles": {
+    "n": 50,
+    "with_sat": 0,
+    "total_sat": 0
+   }
+  },
+  "season-1_diary": {
+   "chars": 8301,
+   "positive_controls": [
+    {
+     "truth": {
+      "start": 3867,
+      "map_id": 90,
+      "mode": "vig",
+      "d": 21,
+      "alphabet": "HXWMEODIPVGLAKUJRYQNTCFSBZ"
+     },
+     "recovered": true,
+     "total_sat": 1
+    },
+    {
+     "truth": {
+      "start": 4595,
+      "map_id": 58,
+      "mode": "beau",
+      "d": 5,
+      "alphabet": "XMTSVJIADFHUZEWRQGLPNKBCOY"
+     },
+     "recovered": true,
+     "total_sat": 1
+    }
+   ],
+   "k4": {
+    "windows_per_map": 8205,
+    "total_elapsed_sec": 0.1672,
+    "total_sat": 0,
+    "total_unsat": 2264580,
+    "total_unknown": 0,
+    "total_nodes": 0,
+    "sat_jobs": []
+   },
+   "shuffles": {
+    "n": 50,
+    "with_sat": 0,
+    "total_sat": 0
+   }
+  },
+  "season-1_mace": {
+   "chars": 2742,
+   "positive_controls": [
+    {
+     "truth": {
+      "start": 743,
+      "map_id": 71,
+      "mode": "beau",
+      "d": 25,
+      "alphabet": "QJODSUBHPNYTVGCMIZLWFXEKRA"
+     },
+     "recovered": true,
+     "total_sat": 1
+    },
+    {
+     "truth": {
+      "start": 2028,
+      "map_id": 16,
+      "mode": "vig",
+      "d": 10,
+      "alphabet": "GTUJHMCANLFZSYKPVBRDEIWOQX"
+     },
+     "recovered": true,
+     "total_sat": 1
+    }
+   ],
+   "k4": {
+    "windows_per_map": 2646,
+    "total_elapsed_sec": 0.0618,
+    "total_sat": 0,
+    "total_unsat": 730296,
+    "total_unknown": 0,
+    "total_nodes": 0,
+    "sat_jobs": []
+   },
+   "shuffles": {
+    "n": 50,
+    "with_sat": 0,
+    "total_sat": 0
+   }
+  },
+  "season-2_journal": {
+   "chars": 36779,
+   "positive_controls": [
+    {
+     "truth": {
+      "start": 13436,
+      "map_id": 50,
+      "mode": "var",
+      "d": 17,
+      "alphabet": "QATJCEFLVSODUHNKBWIMRGXZYP"
+     },
+     "recovered": true,
+     "total_sat": 1
+    },
+    {
+     "truth": {
+      "start": 19061,
+      "map_id": 58,
+      "mode": "var",
+      "d": 17,
+      "alphabet": "MVBQGKTAWZIUNYSJHELXCRDFOP"
+     },
+     "recovered": true,
+     "total_sat": 1
+    }
+   ],
+   "k4": {
+    "windows_per_map": 36683,
+    "total_elapsed_sec": 0.7668,
+    "total_sat": 0,
+    "total_unsat": 10124508,
+    "total_unknown": 0,
+    "total_nodes": 49,
+    "sat_jobs": []
+   },
+   "shuffles": {
+    "n": 50,
+    "with_sat": 0,
+    "total_sat": 0
+   }
+  },
+  "season-2_diary": {
+   "chars": 5330,
+   "positive_controls": [
+    {
+     "truth": {
+      "start": 60,
+      "map_id": 67,
+      "mode": "vig",
+      "d": 7,
+      "alphabet": "BYDHZEFLKUXTQGCOWNSAJIPMRV"
+     },
+     "recovered": true,
+     "total_sat": 1
+    },
+    {
+     "truth": {
+      "start": 4897,
+      "map_id": 35,
+      "mode": "beau",
+      "d": 7,
+      "alphabet": "FLMDTGSYKRZWQNHVCAJOUBEIPX"
+     },
+     "recovered": true,
+     "total_sat": 1
+    }
+   ],
+   "k4": {
+    "windows_per_map": 5234,
+    "total_elapsed_sec": 0.1112,
+    "total_sat": 0,
+    "total_unsat": 1444584,
+    "total_unknown": 0,
+    "total_nodes": 0,
+    "sat_jobs": []
+   },
+   "shuffles": {
+    "n": 50,
+    "with_sat": 0,
+    "total_sat": 0
+   }
+  },
+  "season-2_mace": {
+   "chars": 9216,
+   "positive_controls": [
+    {
+     "truth": {
+      "start": 8357,
+      "map_id": 41,
+      "mode": "beau",
+      "d": 21,
+      "alphabet": "MUTRZSIFPYQCHVXOBDNLGKJAEW"
+     },
+     "recovered": true,
+     "total_sat": 1
+    },
+    {
+     "truth": {
+      "start": 3386,
+      "map_id": 33,
+      "mode": "beau",
+      "d": 16,
+      "alphabet": "BXLGAIDHYUSVKEJNTRFWCPQMOZ"
+     },
+     "recovered": true,
+     "total_sat": 1
+    }
+   ],
+   "k4": {
+    "windows_per_map": 9120,
+    "total_elapsed_sec": 0.1758,
+    "total_sat": 0,
+    "total_unsat": 2517120,
+    "total_unknown": 0,
+    "total_nodes": 0,
+    "sat_jobs": []
+   },
+   "shuffles": {
+    "n": 50,
+    "with_sat": 0,
+    "total_sat": 0
+   }
+  },
+  "season-3_journal": {
+   "chars": 10915,
+   "positive_controls": [
+    {
+     "truth": {
+      "start": 5545,
+      "map_id": 27,
+      "mode": "vig",
+      "d": 7,
+      "alphabet": "FHETZMRIWJAUNQBSCPXYLKOGDV"
+     },
+     "recovered": true,
+     "total_sat": 1
+    },
+    {
+     "truth": {
+      "start": 5100,
+      "map_id": 46,
+      "mode": "var",
+      "d": 9,
+      "alphabet": "IRSTAWJKUGBOHEDLXQYVFNPZCM"
+     },
+     "recovered": true,
+     "total_sat": 1
+    }
+   ],
+   "k4": {
+    "windows_per_map": 10819,
+    "total_elapsed_sec": 0.2797,
+    "total_sat": 0,
+    "total_unsat": 2986044,
+    "total_unknown": 0,
+    "total_nodes": 0,
+    "sat_jobs": []
+   },
+   "shuffles": {
+    "n": 50,
+    "with_sat": 0,
+    "total_sat": 0
+   }
+  },
+  "season-3_diary": {
+   "chars": 2278,
+   "positive_controls": [
+    {
+     "truth": {
+      "start": 1505,
+      "map_id": 36,
+      "mode": "vig",
+      "d": 6,
+      "alphabet": "NGMJCTLXSKHWEQBVIPYUODZARF"
+     },
+     "recovered": true,
+     "total_sat": 1
+    },
+    {
+     "truth": {
+      "start": 1204,
+      "map_id": 2,
+      "mode": "var",
+      "d": 1,
+      "alphabet": "UFYALJCQMWNEDHTXIOVBPSKGZR"
+     },
+     "recovered": true,
+     "total_sat": 1
+    }
+   ],
+   "k4": {
+    "windows_per_map": 2182,
+    "total_elapsed_sec": 0.0481,
+    "total_sat": 0,
+    "total_unsat": 602232,
+    "total_unknown": 0,
+    "total_nodes": 0,
+    "sat_jobs": []
+   },
+   "shuffles": {
+    "n": 50,
+    "with_sat": 0,
+    "total_sat": 0
+   }
+  },
+  "season-4_journal": {
+   "chars": 71023,
+   "positive_controls": [
+    {
+     "truth": {
+      "start": 40907,
+      "map_id": 84,
+      "mode": "beau",
+      "d": 4,
+      "alphabet": "HSLUMECYRZTIAVWDJXBPGKFQON"
+     },
+     "recovered": true,
+     "total_sat": 1
+    },
+    {
+     "truth": {
+      "start": 66129,
+      "map_id": 39,
+      "mode": "var",
+      "d": 14,
+      "alphabet": "VSFTRBQCZJLHXPGIOKDUMWANYE"
+     },
+     "recovered": true,
+     "total_sat": 1
+    }
+   ],
+   "k4": {
+    "windows_per_map": 70927,
+    "total_elapsed_sec": 1.443,
+    "total_sat": 0,
+    "total_unsat": 19575852,
+    "total_unknown": 0,
+    "total_nodes": 32,
+    "sat_jobs": []
+   },
+   "shuffles": {
+    "n": 50,
+    "with_sat": 1,
+    "total_sat": 1
+   }
+  },
+  "season-5_journal": {
+   "chars": 18063,
+   "positive_controls": [
+    {
+     "truth": {
+      "start": 4114,
+      "map_id": 8,
+      "mode": "vig",
+      "d": 6,
+      "alphabet": "BJEVLPXTWOSGCDINMKZRHFUQYA"
+     },
+     "recovered": true,
+     "total_sat": 1
+    },
+    {
+     "truth": {
+      "start": 6830,
+      "map_id": 13,
+      "mode": "beau",
+      "d": 13,
+      "alphabet": "UGZJWQLTBCIVPOAMKNDYFXHRES"
+     },
+     "recovered": true,
+     "total_sat": 1
+    }
+   ],
+   "k4": {
+    "windows_per_map": 17967,
+    "total_elapsed_sec": 0.353,
+    "total_sat": 0,
+    "total_unsat": 4958892,
+    "total_unknown": 0,
+    "total_nodes": 0,
+    "sat_jobs": []
+   },
+   "shuffles": {
+    "n": 50,
+    "with_sat": 0,
+    "total_sat": 0
+   }
+  },
+  "season-6_journal": {
+   "chars": 2791,
+   "positive_controls": [
+    {
+     "truth": {
+      "start": 2234,
+      "map_id": 14,
+      "mode": "var",
+      "d": 3,
+      "alphabet": "GTZSYVJUPWOXDNIKACBRMFQEHL"
+     },
+     "recovered": true,
+     "total_sat": 1
+    },
+    {
+     "truth": {
+      "start": 912,
+      "map_id": 72,
+      "mode": "var",
+      "d": 16,
+      "alphabet": "LFJZVKXIRATPDGYSOHNEWCQMUB"
+     },
+     "recovered": true,
+     "total_sat": 1
+    }
+   ],
+   "k4": {
+    "windows_per_map": 2695,
+    "total_elapsed_sec": 0.0571,
+    "total_sat": 0,
+    "total_unsat": 743820,
+    "total_unknown": 0,
+    "total_nodes": 0,
+    "sat_jobs": []
+   },
+   "shuffles": {
+    "n": 50,
+    "with_sat": 0,
+    "total_sat": 0
+   }
+  },
+  "season-7_journal": {
+   "chars": 2549,
+   "positive_controls": [
+    {
+     "truth": {
+      "start": 2429,
+      "map_id": 79,
+      "mode": "beau",
+      "d": 8,
+      "alphabet": "LCZDKOJSVQFTYHIENABGUWMRXP"
+     },
+     "recovered": true,
+     "total_sat": 1
+    },
+    {
+     "truth": {
+      "start": 552,
+      "map_id": 32,
+      "mode": "vig",
+      "d": 22,
+      "alphabet": "BSFNAJXZUKWHMDQTILGVRYPEOC"
+     },
+     "recovered": true,
+     "total_sat": 1
+    }
+   ],
+   "k4": {
+    "windows_per_map": 2453,
+    "total_elapsed_sec": 0.0564,
+    "total_sat": 0,
+    "total_unsat": 677028,
+    "total_unknown": 0,
+    "total_nodes": 0,
+    "sat_jobs": []
+   },
+   "shuffles": {
+    "n": 50,
+    "with_sat": 0,
+    "total_sat": 0
+   }
+  },
+  "season-8_journal": {
+   "chars": 686,
+   "positive_controls": [
+    {
+     "truth": {
+      "start": 145,
+      "map_id": 51,
+      "mode": "vig",
+      "d": 10,
+      "alphabet": "ULRJVFXTKMGOZSHDBIECYNQWAP"
+     },
+     "recovered": true,
+     "total_sat": 1
+    },
+    {
+     "truth": {
+      "start": 523,
+      "map_id": 54,
+      "mode": "vig",
+      "d": 8,
+      "alphabet": "NVPEGQRLCBTZMJDHIAYUXSWKFO"
+     },
+     "recovered": true,
+     "total_sat": 1
+    }
+   ],
+   "k4": {
+    "windows_per_map": 590,
+    "total_elapsed_sec": 0.0112,
+    "total_sat": 0,
+    "total_unsat": 162840,
+    "total_unknown": 0,
+    "total_nodes": 0,
+    "sat_jobs": []
+   },
+   "shuffles": {
+    "n": 50,
+    "with_sat": 0,
+    "total_sat": 0
+   }
+  },
+  "season-9_journal": {
+   "chars": 4748,
+   "positive_controls": [
+    {
+     "truth": {
+      "start": 3630,
+      "map_id": 15,
+      "mode": "var",
+      "d": 22,
+      "alphabet": "IJXYTPEDQKMBVHNWAOFGRLSCUZ"
+     },
+     "recovered": true,
+     "total_sat": 1
+    },
+    {
+     "truth": {
+      "start": 1321,
+      "map_id": 23,
+      "mode": "var",
+      "d": 25,
+      "alphabet": "XNJQGKFMTBSYRZIAUELDHWVCPO"
+     },
+     "recovered": true,
+     "total_sat": 1
+    }
+   ],
+   "k4": {
+    "windows_per_map": 4652,
+    "total_elapsed_sec": 0.0903,
+    "total_sat": 0,
+    "total_unsat": 1283952,
+    "total_unknown": 0,
+    "total_nodes": 0,
+    "sat_jobs": []
+   },
+   "shuffles": {
+    "n": 50,
+    "with_sat": 0,
+    "total_sat": 0
+   }
+  },
+  "all_pages": {
+   "chars": 195378,
+   "positive_controls": [],
+   "k4": {
+    "windows_per_map": 195282,
+    "total_elapsed_sec": 4.2085,
+    "total_sat": 0,
+    "total_unsat": 53897832,
+    "total_unknown": 0,
+    "total_nodes": 81,
+    "sat_jobs": []
+   }
+  }
+ }
+}

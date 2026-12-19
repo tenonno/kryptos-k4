@@ -1,0 +1,359 @@
+{
+  "real": {
+    "candidates": 911,
+    "tables": 15411,
+    "training_winner": {
+      "book": "40558",
+      "offset": 7733,
+      "map_id": 43,
+      "mode": "var",
+      "score": -16.48142719268799,
+      "ties": 1,
+      "train": -16.48142719268799,
+      "valid": -20.245868301391603,
+      "all": -17.657815039157867,
+      "alphabet": "MLIBCZKDRJUTHSWYEVNQGFAPOX",
+      "plaintext": "TZSAGEWCOMROWLANITIFEEASTNORTHEASTDPVHMXVWNQVEHXZENZBHPURSCSYSLBERLINCLOCKJZIVUVJIWFBESJHQSKCUFMN",
+      "id": 804
+    },
+    "all_unknown_diagnostic": {
+      "book": "51472",
+      "offset": 521762,
+      "map_id": 20,
+      "mode": "beau",
+      "score": -17.095086127519608,
+      "ties": 1,
+      "train": -18.48471394452182,
+      "valid": -14.037904930114745,
+      "all": -17.095086127519608,
+      "alphabet": "QAPMSURHBFWIGVYEKDXJNZTOLC",
+      "plaintext": "DXVJZWYWYOBOSVJKPRGZGEASTNORTHEASTNUOKXIRTFIRMVSGMAVYBAXLDVITHNBERLINCLOCKICERENTPIMECTLYMBQDWELY",
+      "id": 123
+    }
+  },
+  "conditional_shuffles": [
+    {
+      "candidates": 911,
+      "tables": 15411,
+      "training_winner": {
+        "book": "9881",
+        "offset": 425508,
+        "map_id": 23,
+        "mode": "beau",
+        "score": -16.27060003714128,
+        "ties": 1,
+        "train": -16.27060003714128,
+        "valid": -19.318278884887697,
+        "all": -17.222999677062035,
+        "alphabet": "SUHCMPYIXABOTVFEWKQJGZDRNL",
+        "plaintext": "FWSOFMVENDYJFBFODOUBLEASTNORTHEASTOSDEPREEBVFNSHHUYGOJOFKSIEWEWBERLINCLOCKDOFHYOYCZLLSNMMFIJIDHLI",
+        "id": 379
+      },
+      "all_unknown_diagnostic": {
+        "book": "8350",
+        "offset": 81824,
+        "map_id": 90,
+        "mode": "var",
+        "score": -17.097230702638626,
+        "ties": 1,
+        "train": -16.874272758310493,
+        "valid": -17.58773818016052,
+        "all": -17.097230702638626,
+        "alphabet": "ZGFKACNVYRQTMIWLSEDBOUJXHP",
+        "plaintext": "GBGZCTYTEWEPTWNNXEKPZEASTNORTHEASTZBKOGHROWBNWSDRAGOOVGCYMANEEVBERLINCLOCKMQCLEBTOGSSHWTBTZRELPEX",
+        "id": 548
+      }
+    },
+    {
+      "candidates": 911,
+      "tables": 15411,
+      "training_winner": {
+        "book": "33747",
+        "offset": 274612,
+        "map_id": 90,
+        "mode": "vig",
+        "score": -16.293799465352837,
+        "ties": 1,
+        "train": -16.293799465352837,
+        "valid": -19.049083137512206,
+        "all": -17.15482561290264,
+        "alphabet": "JPZRQSGVLEOMDCUAIFYXBKHNTW",
+        "plaintext": "TPLSHIRREOYJYWUSPHMUJEASTNORTHEASTYDVDBVSIMSKYMOIDSONEDLETFUMIABERLINCLOCKRSWEHVGBMDWPBESDXRRCJXH",
+        "id": 669
+      },
+      "all_unknown_diagnostic": {
+        "book": "2270",
+        "offset": 862873,
+        "map_id": 43,
+        "mode": "beau",
+        "score": -17.083072900772095,
+        "ties": 1,
+        "train": -16.90241713957353,
+        "valid": -17.480515575408937,
+        "all": -17.083072900772095,
+        "alphabet": "NLAXKDUTOCQPYZWBISEGVJRFHM",
+        "plaintext": "NYTCCYFAOOSHYONHOMSINEASTNORTHEASTWRDXMSSWNIJMJSPKMYMRDAYSGRGYFBERLINCLOCKZZDEPAGPCCELTPITNFJQJLG",
+        "id": 870
+      }
+    },
+    {
+      "candidates": 911,
+      "tables": 15411,
+      "training_winner": {
+        "book": "6632",
+        "offset": 458782,
+        "map_id": 12,
+        "mode": "var",
+        "score": -16.37524951588024,
+        "ties": 1,
+        "train": -16.37524951588024,
+        "valid": -17.9369393825531,
+        "all": -16.863277599215508,
+        "alphabet": "KWVOBFCRGNZJTPHMELXDAQISYU",
+        "plaintext": "FYOJORYLOREDBPVRMQAGNEASTNORTHEASTGYROOFADDMEGIGTHNXIPBYQSUBOSDBERLINCLOCKCSSOWRLVPIYUAEVCZOPELEB",
+        "id": 850
+      },
+      "all_unknown_diagnostic": {
+        "book": "35845",
+        "offset": 158006,
+        "map_id": 30,
+        "mode": "var",
+        "score": -16.685567751526833,
+        "ties": 1,
+        "train": -16.77017406983809,
+        "valid": -16.499433851242067,
+        "all": -16.685567751526833,
+        "alphabet": "AXJIHLEGTYNUPOBWFMRDZQSKVC",
+        "plaintext": "RIKAVMKUWODITREAEGPGZEASTNORTHEASTVJTJOIFNURTDZKIPENDILOSXXPZMABERLINCLOCKHXEOGTYONOBTAPLPLEXBQSI",
+        "id": 199
+      }
+    }
+  ],
+  "first_504": {
+    "candidates": 9,
+    "tables": 205,
+    "training_winner": {
+      "book": "10619",
+      "offset": 177900,
+      "map_id": 24,
+      "mode": "beau",
+      "score": -17.675013867291536,
+      "ties": 1,
+      "train": -17.675013867291536,
+      "valid": -20.164426422119142,
+      "all": -18.452955290675163,
+      "alphabet": "SZQBAIXLNCDVTOWKGPMFHJURYE",
+      "plaintext": "UULTGPWCUTYHUNDKIKZSYEASTNORTHEASTKDOHNGFKYFOFREEYWUEDQYAPBKVJOBERLINCLOCKOOZUXUVCVEHTTDSXCHZISJG",
+      "id": 53
+    },
+    "all_unknown_diagnostic": {
+      "book": "10619",
+      "offset": 177900,
+      "map_id": 24,
+      "mode": "beau",
+      "score": -18.351058065891266,
+      "ties": 1,
+      "train": -17.96915613521229,
+      "valid": -19.19124231338501,
+      "all": -18.351058065891266,
+      "alphabet": "SZQBAIXLNCDYTOPKGVWFHJURME",
+      "plaintext": "UULTGVPCUWMHUNRKZKZSMEASTNORTHEASTJPOHNGFKHFOUREEMPUTDQMAVBKLEOBERLINCLOCKGLJUDUYCLBHTNDSCBHZISJG",
+      "id": 53
+    }
+  },
+  "archive_shuffles": [
+    {
+      "candidates": 8,
+      "tables": 68,
+      "training_winner": {
+        "book": "10602",
+        "offset": 152811,
+        "map_id": 83,
+        "mode": "var",
+        "score": -18.637784719467163,
+        "ties": 1,
+        "train": -18.637784719467163,
+        "valid": -20.395182418823243,
+        "all": -19.186971500515938,
+        "alphabet": "NXSBEZQHARDMVLPYKOJWFICUTG",
+        "plaintext": "JJYQBUJLXBBUGSHBIBZEPEASTNORTHEASTFCHYSQVWOUTYFXQZUJEDSFLLEEIIXBERLINCLOCKUAOQMVVAUYEMWUTFKFRTXDR",
+        "id": 4
+      },
+      "all_unknown_diagnostic": {
+        "book": "10649",
+        "offset": 136286,
+        "map_id": 63,
+        "mode": "vig",
+        "score": -18.876929439604282,
+        "ties": 1,
+        "train": -18.667039621960033,
+        "valid": -19.338687038421632,
+        "all": -18.876929439604282,
+        "alphabet": "XYJSWZAEMTVDKBCRUPIGLHFNQO",
+        "plaintext": "WEPXDQJOTUBJPSAVWPAJOEASTNORTHEASTKRHRASJZACZCNSHLILGSXGATERBWWBERLINCLOCKOITNSDXNUBMNQTWYVICTKLB",
+        "id": 0
+      }
+    },
+    {
+      "candidates": 23,
+      "tables": 189,
+      "training_winner": {
+        "book": "10539",
+        "offset": 44317,
+        "map_id": 26,
+        "mode": "var",
+        "score": -18.175744338469073,
+        "ties": 1,
+        "train": -18.175744338469073,
+        "valid": -18.418431282043457,
+        "all": -18.251584008336067,
+        "alphabet": "YZASLQOMKBJFVXCGTPWDEUNIHR",
+        "plaintext": "JIQOLDAHGHEMTWEPSBCTCEASTNORTHEASTOHYEMOBVJJZSZEPCHVVPIVUFTFPFGBERLINCLOCKNWPAOPAGOVJYGBWHYKOBLOP",
+        "id": 4
+      },
+      "all_unknown_diagnostic": {
+        "book": "10096",
+        "offset": 11852,
+        "map_id": 64,
+        "mode": "vig",
+        "score": -18.19648453593254,
+        "ties": 1,
+        "train": -18.674456011165272,
+        "valid": -17.144947290420532,
+        "all": -18.19648453593254,
+        "alphabet": "WVBTMSQCLRIYJKDUZHXNAEFGOP",
+        "plaintext": "BJOGJOBDADRYHUYUNNWOKEASTNORTHEASTRCMQFSIGZRRTAAMUFDCCAKQTMKIDLBERLINCLOCKOKELBEKFTERKBHOLUENJREH",
+        "id": 0
+      }
+    },
+    {
+      "candidates": 8,
+      "tables": 76,
+      "training_winner": {
+        "book": "10058",
+        "offset": 155886,
+        "map_id": 24,
+        "mode": "beau",
+        "score": -18.00134918906472,
+        "ties": 1,
+        "train": -18.00134918906472,
+        "valid": -18.280147886276247,
+        "all": -18.08847378194332,
+        "alphabet": "VNSBDFAHLXIZPJWQEGORYCMUKT",
+        "plaintext": "HCDRZAQDPZBIOYASRETCDEASTNORTHEASTSTKRZIDZMEJKINURSTLBICYFRQSXRBERLINCLOCKDABUXKEKBRENCUVMKQVUHGM",
+        "id": 1
+      },
+      "all_unknown_diagnostic": {
+        "book": "10058",
+        "offset": 155886,
+        "map_id": 24,
+        "mode": "beau",
+        "score": -18.08847378194332,
+        "ties": 1,
+        "train": -18.00134918906472,
+        "valid": -18.280147886276247,
+        "all": -18.08847378194332,
+        "alphabet": "VNSBDFAHLXIZPJWQEGORYCMUKT",
+        "plaintext": "HCDRZAQDPZBIOYASRETCDEASTNORTHEASTSTKRZIDZMEJKINURSTLBICYFRQSXRBERLINCLOCKDABUXKEKBRENCUVMKQVUHGM",
+        "id": 1
+      }
+    }
+  ],
+  "positive_total": 12,
+  "positive_full_recovery": 12,
+  "english_windows": 2000,
+  "english": {
+    "train": {
+      "0": -12.490406589074569,
+      "0.01": -10.981236086325213,
+      "0.05": -10.471130990982056,
+      "0.5": -9.59487425739115,
+      "1": -7.900171594186262
+    },
+    "valid": {
+      "0": -13.338749194145203,
+      "0.01": -11.649101964473724,
+      "0.05": -10.90936670422554,
+      "0.5": -9.62449631690979,
+      "1": -7.850288653373719
+    },
+    "all": {
+      "0": -12.281699821352959,
+      "0.01": -10.712325467020273,
+      "0.05": -10.345943841338158,
+      "0.5": -9.611903451383114,
+      "1": -8.433400519192219
+    }
+  },
+  "matched_domains": 911,
+  "tables_per_candidate": [
+    [
+      1,
+      63
+    ],
+    [
+      2,
+      282
+    ],
+    [
+      4,
+      63
+    ],
+    [
+      6,
+      270
+    ],
+    [
+      8,
+      10
+    ],
+    [
+      10,
+      1
+    ],
+    [
+      12,
+      40
+    ],
+    [
+      18,
+      3
+    ],
+    [
+      24,
+      106
+    ],
+    [
+      48,
+      18
+    ],
+    [
+      72,
+      6
+    ],
+    [
+      96,
+      1
+    ],
+    [
+      120,
+      40
+    ],
+    [
+      192,
+      1
+    ],
+    [
+      240,
+      3
+    ],
+    [
+      480,
+      1
+    ],
+    [
+      720,
+      3
+    ]
+  ]
+}

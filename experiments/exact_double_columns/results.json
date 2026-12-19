@@ -1,0 +1,34 @@
+{
+  "max_threads": 2,
+  "brute_oracle": {"passed": 240, "total": 240},
+  "synthetic_power": {"passed": 24, "total": 24, "audit_fixture": {"w1":5,"w2":8,"is_inv":true,"layer":"T1_S_T2","alpha":"KRYPTOS","mode":1,"p":6,"pi1":[0, 1, 3, 4, 2],"pi2":[7, 0, 4, 2, 1, 6, 3, 5],"key":[19, 19, 17, 18, 12, 4],"witness_pi1":[0, 1, 3, 4, 2],"witness_pi2":[7, 0, 4, 2, 1, 6, 3, 5],"witness_key":[19, 19, 17, 18, 12, 4],"ct":"BKHKKGGPEMMLXAFUMARJVBKHFRDARCANSXKNNEMXKDGOKYIMQTZPHBZBFDYEGOULSZQLEWCPHVXZELPLQGBLOXOYPRKZMQNWE","pt":"JFDSENNZYXZIMFCYSSLSXEASTNORTHEASTZORDEZZHBZREAZQNSJMVNHGPUHRZABERLINCLOCKJQNUPYETMVTOSVENOQKEGDF"}},
+  "k4_scan": {
+    "total_settings": 2112,
+    "exact": 2112,
+    "unresolved": 0,
+    "settings_with_solutions": 0,
+    "total_solutions": 0,
+    "total_nodes": 120783160,
+    "elapsed_sec": 5.798,
+    "by_width_pair": [
+    {"w1":5,"w2":8,"settings":264,"exact":264,"unresolved":0,"solutions":0,"nodes":932924,"sum_ms":27},
+    {"w1":8,"w2":5,"settings":264,"exact":264,"unresolved":0,"solutions":0,"nodes":457564,"sum_ms":18},
+    {"w1":6,"w2":8,"settings":264,"exact":264,"unresolved":0,"solutions":0,"nodes":4694923,"sum_ms":564},
+    {"w1":8,"w2":6,"settings":264,"exact":264,"unresolved":0,"solutions":0,"nodes":2699048,"sum_ms":457},
+    {"w1":5,"w2":9,"settings":264,"exact":264,"unresolved":0,"solutions":0,"nodes":8547321,"sum_ms":581},
+    {"w1":9,"w2":5,"settings":264,"exact":264,"unresolved":0,"solutions":0,"nodes":8314783,"sum_ms":572},
+    {"w1":6,"w2":9,"settings":264,"exact":264,"unresolved":0,"solutions":0,"nodes":49368072,"sum_ms":4430},
+    {"w1":9,"w2":6,"settings":264,"exact":264,"unresolved":0,"solutions":0,"nodes":45768525,"sum_ms":3934}
+    ],
+    "survivors_or_unresolved": [
+
+    ]
+  },
+  "matched_null_5_8": {
+    "shuffles": 99,
+    "settings_per_shuffle": 528,
+    "shuffles_with_any_survivor": 0,
+    "elapsed_sec": 11.542
+  },
+  "total_elapsed_sec": 17.447
+}

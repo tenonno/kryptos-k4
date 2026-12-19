@@ -1,0 +1,352 @@
+{
+  "provenance": {
+    "bean_2021_pdf_url": "https://richardbean.id.au/papers/03_Bean_HistoCrypt2021.pdf",
+    "bean_2021_doi": "https://doi.org/10.3384/ecp183153",
+    "bean_2021_pdf_sha256": "07c226740739d4e688faa018fb228da603aa3b2415f02896caee8fac8d211730",
+    "bean_k4_testy_c_url": "https://raw.githubusercontent.com/RichardBean/k4testing/main/k4-testy.c",
+    "bean_k4_testy_c_sha256": "d8420b5b95449639c74e693f20b85c6537fff0120753540364082f9333f9d38c",
+    "bean_readme_sha256": "7e9396ce4efef01a2c7e9c41eac5be8caf40f9c2e78653d9840a29757ddc97a9",
+    "seed": 20261207,
+    "mc_trials_main": 500000,
+    "mc_trials_lag9": 50000
+  },
+  "table3_exact_reproduction": {
+    "published_std_exact_match": true,
+    "published_kry_exact_match": true,
+    "n_repeated_pt_letters": 9,
+    "n_pairwise_minor_diffs": 13,
+    "observed_std_sum13": 47,
+    "observed_std_mean13": 3.61538,
+    "observed_std_count_lt5": 10,
+    "observed_kry_sum13": 88,
+    "observed_kry_mult5_count": 7,
+    "pairs": [
+      {
+        "pt": "A",
+        "pos1_1b": 23,
+        "pos2_1b": 32,
+        "ct1": "L",
+        "ct2": "K",
+        "std_minor_diff": 1,
+        "kry_minor_diff": 9,
+        "is_east_lag9_pair": true
+      },
+      {
+        "pt": "C",
+        "pos1_1b": 70,
+        "pos2_1b": 73,
+        "ct1": "M",
+        "ct2": "P",
+        "std_minor_diff": 3,
+        "kry_minor_diff": 11,
+        "is_east_lag9_pair": false
+      },
+      {
+        "pt": "E",
+        "pos1_1b": 22,
+        "pos2_1b": 31,
+        "ct1": "F",
+        "ct2": "G",
+        "std_minor_diff": 1,
+        "kry_minor_diff": 1,
+        "is_east_lag9_pair": true
+      },
+      {
+        "pt": "E",
+        "pos1_1b": 22,
+        "pos2_1b": 65,
+        "ct1": "F",
+        "ct2": "Y",
+        "std_minor_diff": 7,
+        "kry_minor_diff": 10,
+        "is_east_lag9_pair": false
+      },
+      {
+        "pt": "E",
+        "pos1_1b": 31,
+        "pos2_1b": 65,
+        "ct1": "G",
+        "ct2": "Y",
+        "std_minor_diff": 8,
+        "kry_minor_diff": 11,
+        "is_east_lag9_pair": false
+      },
+      {
+        "pt": "L",
+        "pos1_1b": 67,
+        "pos2_1b": 71,
+        "ct1": "V",
+        "ct2": "Z",
+        "std_minor_diff": 4,
+        "kry_minor_diff": 3,
+        "is_east_lag9_pair": false
+      },
+      {
+        "pt": "N",
+        "pos1_1b": 26,
+        "pos2_1b": 69,
+        "ct1": "Q",
+        "ct2": "T",
+        "std_minor_diff": 3,
+        "kry_minor_diff": 10,
+        "is_east_lag9_pair": false
+      },
+      {
+        "pt": "O",
+        "pos1_1b": 27,
+        "pos2_1b": 72,
+        "ct1": "Q",
+        "ct2": "F",
+        "std_minor_diff": 11,
+        "kry_minor_diff": 8,
+        "is_east_lag9_pair": false
+      },
+      {
+        "pt": "R",
+        "pos1_1b": 28,
+        "pos2_1b": 66,
+        "ct1": "P",
+        "ct2": "P",
+        "std_minor_diff": 0,
+        "kry_minor_diff": 0,
+        "is_east_lag9_pair": false
+      },
+      {
+        "pt": "S",
+        "pos1_1b": 24,
+        "pos2_1b": 33,
+        "ct1": "R",
+        "ct2": "S",
+        "std_minor_diff": 1,
+        "kry_minor_diff": 5,
+        "is_east_lag9_pair": true
+      },
+      {
+        "pt": "T",
+        "pos1_1b": 25,
+        "pos2_1b": 29,
+        "ct1": "V",
+        "ct2": "R",
+        "std_minor_diff": 4,
+        "kry_minor_diff": 5,
+        "is_east_lag9_pair": false
+      },
+      {
+        "pt": "T",
+        "pos1_1b": 25,
+        "pos2_1b": 34,
+        "ct1": "V",
+        "ct2": "S",
+        "std_minor_diff": 3,
+        "kry_minor_diff": 10,
+        "is_east_lag9_pair": true
+      },
+      {
+        "pt": "T",
+        "pos1_1b": 29,
+        "pos2_1b": 34,
+        "ct1": "R",
+        "ct2": "S",
+        "std_minor_diff": 1,
+        "kry_minor_diff": 5,
+        "is_east_lag9_pair": false
+      }
+    ],
+    "bean_paper_note_p6_typo": "Bean (2021) p.6 col.2 bullet 6 prints 'p(L)+k_66=c(Q)' (typo for c(V)); Table 3 and p.6 col.1 correctly use c(V)."
+  },
+  "bean_original_published_null_reproduction": {
+    "sampling_frame": "Uniform random Fisher-Yates permutations of all 97 K4 ciphertext letters (preserving exact K4 CT multiset); 24 known PT positions fixed; zero conditioning on FLRV or EAST.",
+    "bean1_sum_le_47_exact_code": {
+      "hits": 2195,
+      "trials": 500000,
+      "prob": 0.00439,
+      "ci95_lo": 0.0042105,
+      "ci95_hi": 0.0045771,
+      "one_in": 227.8,
+      "one_in_ci95": [
+        218.5,
+        237.5
+      ]
+    },
+    "bean1_sum_le_46_literal_rounded_3_6": {
+      "hits": 1762,
+      "trials": 500000,
+      "prob": 0.003524,
+      "ci95_lo": 0.0033635,
+      "ci95_hi": 0.0036921,
+      "one_in": 283.8,
+      "one_in_ci95": [
+        270.8,
+        297.3
+      ]
+    },
+    "bean2_count_lt5_ge_10": {
+      "hits": 1626,
+      "trials": 500000,
+      "prob": 0.003252,
+      "ci95_lo": 0.003098,
+      "ci95_hi": 0.0034137,
+      "one_in": 307.5,
+      "one_in_ci95": [
+        292.9,
+        322.8
+      ]
+    },
+    "published_in_paper": {
+      "bean1_one_in": 240,
+      "bean2_one_in": 310
+    }
+  },
+  "separate_alphabet_tests_on_same_13_pairs": {
+    "kry_sum_le_47": {
+      "hits": 2119,
+      "trials": 500000,
+      "prob": 0.004238,
+      "ci95_lo": 0.0040617,
+      "ci95_hi": 0.0044219,
+      "one_in": 236.0,
+      "one_in_ci95": [
+        226.1,
+        246.2
+      ]
+    },
+    "kry_mult5_ge_7_footnote2": {
+      "hits": 3266,
+      "trials": 500000,
+      "prob": 0.006532,
+      "ci95_lo": 0.0063125,
+      "ci95_hi": 0.0067591,
+      "one_in": 153.1,
+      "one_in_ci95": [
+        147.9,
+        158.4
+      ]
+    }
+  },
+  "preregistered_trio_decompositions_and_corrections": {
+    "trio1_leave_east_out_decomposition": {
+      "east4_pairs_only_sum_le_6": {
+        "hits": 1334,
+        "trials": 500000,
+        "prob": 0.002668,
+        "ci95_lo": 0.0025288,
+        "ci95_hi": 0.0028149,
+        "one_in": 374.8,
+        "one_in_ci95": [
+          355.3,
+          395.4
+        ]
+      },
+      "non_east9_pairs_only_sum_le_41": {
+        "hits": 32847,
+        "trials": 500000,
+        "prob": 0.065694,
+        "ci95_lo": 0.0650106,
+        "ci95_hi": 0.066384,
+        "one_in": 15.2,
+        "one_in_ci95": [
+          15.1,
+          15.4
+        ]
+      },
+      "non_east9_pairs_only_count_lt5_ge_6": {
+        "hits": 24676,
+        "trials": 500000,
+        "prob": 0.049352,
+        "ci95_lo": 0.0487551,
+        "ci95_hi": 0.0499558,
+        "one_in": 20.3,
+        "one_in_ci95": [
+          20.0,
+          20.5
+        ]
+      }
+    },
+    "trio2_multiple_search_fwer": {
+      "bean1_OR_bean2_STD": {
+        "hits": 2873,
+        "trials": 500000,
+        "prob": 0.005746,
+        "ci95_lo": 0.0055403,
+        "ci95_hi": 0.0059593,
+        "one_in": 174.0,
+        "one_in_ci95": [
+          167.8,
+          180.5
+        ]
+      },
+      "dual_alphabet_STD_or_KRY_sum_le_47": {
+        "hits": 4182,
+        "trials": 500000,
+        "prob": 0.008364,
+        "ci95_lo": 0.0081153,
+        "ci95_hi": 0.0086202,
+        "one_in": 119.6,
+        "one_in_ci95": [
+          116.0,
+          123.2
+        ]
+      },
+      "dual_alphabet_AND_bean1_or_bean2": {
+        "hits": 5492,
+        "trials": 500000,
+        "prob": 0.010984,
+        "ci95_lo": 0.0106988,
+        "ci95_hi": 0.0112767,
+        "one_in": 91.0,
+        "one_in_ci95": [
+          88.7,
+          93.5
+        ]
+      }
+    },
+    "trio3_lag9_85window_look_elsewhere": {
+      "any_85_windows_STD_sum_le_6": {
+        "hits": 8324,
+        "trials": 50000,
+        "prob": 0.16648,
+        "ci95_lo": 0.1632405,
+        "ci95_hi": 0.1697707,
+        "one_in": 6.0,
+        "one_in_ci95": [
+          5.9,
+          6.1
+        ]
+      },
+      "any_85_windows_STD_or_KRY_sum_le_6": {
+        "hits": 13784,
+        "trials": 50000,
+        "prob": 0.27568,
+        "ci95_lo": 0.2717805,
+        "ci95_hi": 0.2796139,
+        "one_in": 3.6,
+        "one_in_ci95": [
+          3.6,
+          3.7
+        ]
+      },
+      "east_repeat_report_reference_dual": 0.273
+    }
+  },
+  "independent_papers_evidence_trace": [
+    {
+      "citation": "Bauer, Link, and Molle (2016), 'James Sanborn's Kryptos and the matrix encryption conjecture', Cryptologia 40(6):541-552, DOI 10.1080/01611194.2016.1141556",
+      "relationship_to_bean2021": "Contradictory / complementary constraint: Bauer et al. tested 2x2 and 3x3 Hill/matrix ciphers on K4 (using STD, KRYPTOS, and Hill 1929 alphabets with BERLIN/CLOCK clues). Bean (2021, p.2) explicitly cites Bauer et al. and argues against Hill/polygraphic ciphers using K4's prime length 97 and his Table 2/3 one-to-one minor-difference evidence.",
+      "shared_evidence": [
+        "K4 length 97 (prime)",
+        "BERLIN/CLOCK known plaintext",
+        "KRYPTOS keyed alphabet"
+      ]
+    },
+    {
+      "citation": "NSA Redacted (2007), 'The CIA Kryptos Sculpture: A summary of previous work and new revelations in working toward its complete solution' (and Gillogly 1999a), cited in Bean (2021) p.3 & p.9",
+      "relationship_to_bean2021": "Direct contradictory interpretation of the SAME ciphertext evidence: NSA (2007) and Gillogly (1999a) interpreted width-7 doublet column alignment (BB, QQ, SS, ZZ, TT) as evidence for combined polyalphabetic substitution + transposition; Bean (2021, pp.3-5, 8) uses Table 2/3 minor differences to argue AGAINST transposition and proposes Gromark (explaining width-21/width-7 structure via even-base 5-digit primer parity without transposition).",
+      "shared_evidence": [
+        "Width-7 doublet alignment (BB, QQ, SS, ZZ, TT)",
+        "Width-21 repeated vertical bigrams (11 bigrams, 1 in 6,750)",
+        "K4 flat IC (0.03608)"
+      ]
+    }
+  ],
+  "elapsed_seconds": 0.81
+}

@@ -1,0 +1,7301 @@
+{
+ "seed": 20536,
+ "direction": "先頭から9列、上から各行を左→右。A=0で初期値b、送りd。二字組の出力は初出順にpairs、97字目はlast。",
+ "reference": {
+  "4_73": {
+   "carved": {
+    "count": 672,
+    "minimum": 36111500,
+    "start": 117
+   },
+   "intended": {
+    "count": 673,
+    "minimum": 36111500,
+    "start": 117
+   },
+   "target": 36111500
+  },
+  "2_73": {
+   "carved": {
+    "count": 672,
+    "minimum": 15199639,
+    "start": 39
+   },
+   "intended": {
+    "count": 673,
+    "minimum": 15199639,
+    "start": 39
+   },
+   "target": 15199639
+  },
+  "4_70": {
+   "carved": {
+    "count": 672,
+    "minimum": 33706269,
+    "start": 117
+   },
+   "intended": {
+    "count": 673,
+    "minimum": 33706269,
+    "start": 117
+   },
+   "target": 33706269
+  },
+  "2_70": {
+   "carved": {
+    "count": 672,
+    "minimum": 11144359,
+    "start": 44
+   },
+   "intended": {
+    "count": 673,
+    "minimum": 11144359,
+    "start": 44
+   },
+   "target": 11144359
+  }
+ },
+ "common": {
+  "19": {
+   "mask": "S??O??N?H?E???BER???HEASTNORTHEAST?O??RLANST???EO???BS???????R?BERLINCLOCK????N????OH????N?K?????",
+   "4_73": {
+    "fixed": [
+     [
+      496576,
+      1,
+      1,
+      "S"
+     ],
+     [
+      1273837,
+      39,
+      42,
+      "RLAN"
+     ],
+     [
+      -107494,
+      40,
+      43,
+      "LANS"
+     ],
+     [
+      391455,
+      41,
+      44,
+      "ANST"
+     ]
+    ],
+    "sum": 2054374
+   },
+   "2_73": {
+    "fixed": [
+     [
+      496576,
+      1,
+      1,
+      "S"
+     ],
+     [
+      2203879,
+      15,
+      16,
+      "BE"
+     ],
+     [
+      1368373,
+      16,
+      17,
+      "ER"
+     ],
+     [
+      -530791,
+      39,
+      40,
+      "RL"
+     ],
+     [
+      896659,
+      40,
+      41,
+      "LA"
+     ],
+     [
+      1657115,
+      41,
+      42,
+      "AN"
+     ],
+     [
+      276470,
+      42,
+      43,
+      "NS"
+     ],
+     [
+      1444399,
+      43,
+      44,
+      "ST"
+     ],
+     [
+      -469414,
+      48,
+      49,
+      "EO"
+     ],
+     [
+      -647750,
+      53,
+      54,
+      "BS"
+     ],
+     [
+      -726579,
+      84,
+      85,
+      "OH"
+     ]
+    ],
+    "sum": 5968937
+   },
+   "4_70": {
+    "fixed": [
+     [
+      680335,
+      4,
+      4,
+      "O"
+     ],
+     [
+      1273837,
+      39,
+      42,
+      "RLAN"
+     ],
+     [
+      -107494,
+      40,
+      43,
+      "LANS"
+     ],
+     [
+      391455,
+      41,
+      44,
+      "ANST"
+     ]
+    ],
+    "sum": 2238133
+   },
+   "2_70": {
+    "fixed": [
+     [
+      680335,
+      4,
+      4,
+      "O"
+     ],
+     [
+      2203879,
+      15,
+      16,
+      "BE"
+     ],
+     [
+      1368373,
+      16,
+      17,
+      "ER"
+     ],
+     [
+      -530791,
+      39,
+      40,
+      "RL"
+     ],
+     [
+      896659,
+      40,
+      41,
+      "LA"
+     ],
+     [
+      1657115,
+      41,
+      42,
+      "AN"
+     ],
+     [
+      276470,
+      42,
+      43,
+      "NS"
+     ],
+     [
+      1444399,
+      43,
+      44,
+      "ST"
+     ],
+     [
+      -469414,
+      48,
+      49,
+      "EO"
+     ],
+     [
+      -647750,
+      53,
+      54,
+      "BS"
+     ],
+     [
+      -726579,
+      84,
+      85,
+      "OH"
+     ]
+    ],
+    "sum": 6152696
+   }
+  },
+  "23": {
+   "mask": "S?EO??????E???RE????EEASTNORTHEAST?O???LANST??LHO????E???N??NBTBERLINCLOCK????????BS???KT??K???KK",
+   "4_73": {
+    "fixed": [
+     [
+      496576,
+      1,
+      1,
+      "S"
+     ],
+     [
+      -107494,
+      40,
+      43,
+      "LANS"
+     ],
+     [
+      391455,
+      41,
+      44,
+      "ANST"
+     ]
+    ],
+    "sum": 780537
+   },
+   "2_73": {
+    "fixed": [
+     [
+      496576,
+      1,
+      1,
+      "S"
+     ],
+     [
+      -469414,
+      3,
+      4,
+      "EO"
+     ],
+     [
+      1836000,
+      15,
+      16,
+      "RE"
+     ],
+     [
+      896659,
+      40,
+      41,
+      "LA"
+     ],
+     [
+      1657115,
+      41,
+      42,
+      "AN"
+     ],
+     [
+      276470,
+      42,
+      43,
+      "NS"
+     ],
+     [
+      1444399,
+      43,
+      44,
+      "ST"
+     ],
+     [
+      -1271143,
+      47,
+      48,
+      "LH"
+     ],
+     [
+      662932,
+      48,
+      49,
+      "HO"
+     ],
+     [
+      -1556136,
+      61,
+      62,
+      "NB"
+     ],
+     [
+      -1373080,
+      62,
+      63,
+      "BT"
+     ],
+     [
+      -647750,
+      83,
+      84,
+      "BS"
+     ],
+     [
+      66218,
+      88,
+      89,
+      "KT"
+     ],
+     [
+      -3914463,
+      96,
+      97,
+      "KK"
+     ]
+    ],
+    "sum": -1895617
+   },
+   "4_70": {
+    "fixed": [
+     [
+      680335,
+      4,
+      4,
+      "O"
+     ],
+     [
+      -107494,
+      40,
+      43,
+      "LANS"
+     ],
+     [
+      391455,
+      41,
+      44,
+      "ANST"
+     ]
+    ],
+    "sum": 964296
+   },
+   "2_70": {
+    "fixed": [
+     [
+      680335,
+      4,
+      4,
+      "O"
+     ],
+     [
+      1836000,
+      15,
+      16,
+      "RE"
+     ],
+     [
+      896659,
+      40,
+      41,
+      "LA"
+     ],
+     [
+      1657115,
+      41,
+      42,
+      "AN"
+     ],
+     [
+      276470,
+      42,
+      43,
+      "NS"
+     ],
+     [
+      1444399,
+      43,
+      44,
+      "ST"
+     ],
+     [
+      -1271143,
+      47,
+      48,
+      "LH"
+     ],
+     [
+      662932,
+      48,
+      49,
+      "HO"
+     ],
+     [
+      -1556136,
+      61,
+      62,
+      "NB"
+     ],
+     [
+      -1373080,
+      62,
+      63,
+      "BT"
+     ],
+     [
+      -647750,
+      83,
+      84,
+      "BS"
+     ],
+     [
+      66218,
+      88,
+      89,
+      "KT"
+     ],
+     [
+      -3914463,
+      96,
+      97,
+      "KK"
+     ]
+    ],
+    "sum": -1242444
+   }
+  },
+  "NT": {
+   "mask": "SHB?????E?EE???E????SEASTNORTHEAST?OH?BLANSTH?LR?????SO????????BERLINCLOCKB???????B????K???KH???K",
+   "4_73": {
+    "fixed": [
+     [
+      496576,
+      1,
+      1,
+      "S"
+     ],
+     [
+      974779,
+      1,
+      2,
+      "SH"
+     ],
+     [
+      -2812095,
+      1,
+      3,
+      "SHB"
+     ],
+     [
+      1690419,
+      39,
+      42,
+      "BLAN"
+     ],
+     [
+      -107494,
+      40,
+      43,
+      "LANS"
+     ],
+     [
+      391455,
+      41,
+      44,
+      "ANST"
+     ],
+     [
+      1369691,
+      42,
+      45,
+      "NSTH"
+     ],
+     [
+      -947210,
+      75,
+      75,
+      "B"
+     ]
+    ],
+    "sum": 1056121
+   },
+   "2_73": {
+    "fixed": [
+     [
+      496576,
+      1,
+      1,
+      "S"
+     ],
+     [
+      974779,
+      1,
+      2,
+      "SH"
+     ],
+     [
+      -2415223,
+      2,
+      3,
+      "HB"
+     ],
+     [
+      -22784,
+      11,
+      12,
+      "EE"
+     ],
+     [
+      -726579,
+      36,
+      37,
+      "OH"
+     ],
+     [
+      1083500,
+      39,
+      40,
+      "BL"
+     ],
+     [
+      896659,
+      40,
+      41,
+      "LA"
+     ],
+     [
+      1657115,
+      41,
+      42,
+      "AN"
+     ],
+     [
+      276470,
+      42,
+      43,
+      "NS"
+     ],
+     [
+      1444399,
+      43,
+      44,
+      "ST"
+     ],
+     [
+      2162273,
+      44,
+      45,
+      "TH"
+     ],
+     [
+      -1924990,
+      47,
+      48,
+      "LR"
+     ],
+     [
+      761676,
+      54,
+      55,
+      "SO"
+     ],
+     [
+      -947210,
+      75,
+      75,
+      "B"
+     ],
+     [
+      -387809,
+      92,
+      93,
+      "KH"
+     ]
+    ],
+    "sum": 3328852
+   },
+   "4_70": {
+    "fixed": [
+     [
+      1690419,
+      39,
+      42,
+      "BLAN"
+     ],
+     [
+      -107494,
+      40,
+      43,
+      "LANS"
+     ],
+     [
+      391455,
+      41,
+      44,
+      "ANST"
+     ],
+     [
+      1369691,
+      42,
+      45,
+      "NSTH"
+     ],
+     [
+      -947210,
+      75,
+      75,
+      "B"
+     ]
+    ],
+    "sum": 2396861
+   },
+   "2_70": {
+    "fixed": [
+     [
+      -22784,
+      11,
+      12,
+      "EE"
+     ],
+     [
+      -726579,
+      36,
+      37,
+      "OH"
+     ],
+     [
+      1083500,
+      39,
+      40,
+      "BL"
+     ],
+     [
+      896659,
+      40,
+      41,
+      "LA"
+     ],
+     [
+      1657115,
+      41,
+      42,
+      "AN"
+     ],
+     [
+      276470,
+      42,
+      43,
+      "NS"
+     ],
+     [
+      1444399,
+      43,
+      44,
+      "ST"
+     ],
+     [
+      2162273,
+      44,
+      45,
+      "TH"
+     ],
+     [
+      -1924990,
+      47,
+      48,
+      "LR"
+     ],
+     [
+      761676,
+      54,
+      55,
+      "SO"
+     ],
+     [
+      -947210,
+      75,
+      75,
+      "B"
+     ],
+     [
+      -387809,
+      92,
+      93,
+      "KH"
+     ]
+    ],
+    "sum": 4272720
+   }
+  }
+ },
+ "extra_pairs": {
+  "2": 13,
+  "5": 114,
+  "4": 86,
+  "6": 148,
+  "7": 123,
+  "8": 85,
+  "3": 43,
+  "9": 33,
+  "1": 5,
+  "10": 15,
+  "12": 2,
+  "11": 5
+ },
+ "truth": {
+  "19": {
+   "attempt": 100000,
+   "planted": null,
+   "passed_pairs": 0
+  },
+  "23": {
+   "attempt": 100000,
+   "planted": null,
+   "passed_pairs": 0
+  },
+  "NT": {
+   "attempt": 100000,
+   "planted": null,
+   "passed_pairs": 0
+  },
+  "constructed_19": {
+   "attempt": 3,
+   "start": 481,
+   "index": 15,
+   "planted": {
+    "mask": "010011011",
+    "pt": "HAVESDURBEREDTHROWDELEASTNORTHEASTWAYMATESSTZYCHISAPHISBALZCOULBERLINCLOCKUTMEANAPETHEUXPERNZYABO",
+    "odd": "BEGHIJMOPRSVZ",
+    "alphabet": [
+     "DSQICBWHYZKEFMUJAGXRNPLVTO",
+     "DELHXIUOKPWGQMTZNBASFVYRCJ"
+    ],
+    "d": "DFRBZBXPD",
+    "b": "NOHSVWDWD",
+    "rule": "19"
+   },
+   "scores": {
+    "4_73": 45055297,
+    "2_73": 20105245,
+    "4_70": 39974824,
+    "2_70": 16463138
+   },
+   "passes": 1,
+   "changes": 36
+  },
+  "constructed_23": {
+   "attempt": 1,
+   "start": 522,
+   "index": 18,
+   "planted": {
+    "mask": "001011000",
+    "pt": "ELOVEDITOBTRUMBLINGANEASTNORTHEASTARACIHBJSTMUCHESAJAYSAIDCONVEBERLINCLOCKEMIGHBAJMOMEANDTHEMURME",
+    "odd": "BEGHIJMORSVWY",
+    "alphabet": [
+     "DSNHCBPMUYAEZWQGFVKRXJLITO",
+     "DVUOFMTGPIQBLWCJZHXENRASKY"
+    ],
+    "d": "DFTBZBXDD",
+    "b": "NERSRSDIL",
+    "rule": "23"
+   },
+   "scores": {
+    "4_73": 67593507,
+    "2_73": 21414601,
+    "4_70": 62297694,
+    "2_70": 18631571
+   },
+   "passes": 2,
+   "changes": 36
+  },
+  "constructed_NT": {
+   "attempt": 4,
+   "start": 345,
+   "index": 121,
+   "planted": {
+    "mask": "010100100",
+    "pt": "NUTESSATDOINGFIRESENOEASTNORTHEASTMYSELENTSTHMADDIGYKRBBUTUPFORBERLINCLOCKNGWISHGYKKNOWOFLOWHMHEA",
+    "odd": "BEHIOPQRSVWYZ",
+    "alphabet": [
+     "GSJZCBTIMWUEFVDOXPKRAYLHNQ",
+     "GSJZCBNIMWUEFVDOXPKRAYLHTQ"
+    ],
+    "d": "DFVBZBXXD",
+    "b": "NEFSTODYV",
+    "rule": "NT"
+   },
+   "scores": {
+    "4_73": 46731656,
+    "2_73": 17508813,
+    "4_70": 42621972,
+    "2_70": 17467475
+   },
+   "passes": 1,
+   "changes": 29
+  }
+ },
+ "trials": {
+  "actual": {
+   "cipher": "OBKRUOXOGHULBSOLIFBBWFLRVQQPRNGKSSOTWTQSJQSSEKZZWATJKLUDIAWINFBNYPVTTMZFPKWGDKZXTJCDIGKUHUAUEKCAR",
+   "pairs": "OBKRUOXOGHULBSOLIFBBWFLRVQQPRNGKSSOTWTQSJQEKZZWATJKLUDIAWINFBNYPVTTMZFPKWGDKZXCDIGKUHUAUCA",
+   "last": "R",
+   "conditions": {
+    "19": {
+     "count": 16,
+     "classes": [
+      [
+       0
+      ],
+      [
+       1
+      ],
+      [
+       2
+      ],
+      [
+       3
+      ],
+      [
+       4
+      ],
+      [
+       5
+      ],
+      [
+       6
+      ],
+      [
+       7
+      ],
+      [
+       8
+      ],
+      [
+       9
+      ],
+      [
+       10
+      ],
+      [
+       11
+      ],
+      [
+       12
+      ],
+      [
+       13
+      ],
+      [
+       14
+      ],
+      [
+       15
+      ]
+     ],
+     "ranking": {
+      "4_73": {
+       "best": -30755996,
+       "index": 0,
+       "passed": 0,
+       "scores": [
+        -30755996,
+        -35108819,
+        -39645515,
+        -55087526,
+        -53068644,
+        -45118613,
+        -54437322,
+        -33111452,
+        -49047290,
+        -35075997,
+        -33298730,
+        -48477059,
+        -59825756,
+        -43136223,
+        -43974038,
+        -48316187
+       ],
+       "nodes": 2030805,
+       "sample": {
+        "mask": "000001011",
+        "pt": "SUPOHZNZHQEIYDBERGYIHEASTNORTHEASTGOUVRLANSTMYLEOKZVBSGVPXGJXRJBERLINCLOCKMDTJNQZVBOHXPKJNMKMYOFK",
+        "odd": "BEGHIMOPQRSUV",
+        "alphabet": [
+         "ASXPCBDHYMWEFIJGZQKRNVLUTO",
+         "AELHKPJOWVDQXITMNBZSFUYRCG"
+        ],
+        "d": "DFRBZBXPD",
+        "b": "NEHSNWDWD",
+        "rule": "19"
+       },
+       "parts": [
+        -5476728,
+        -12997201,
+        -12282067
+       ],
+       "lowest": [
+        [
+         -8352192,
+         47,
+         50,
+         "LEOK"
+        ],
+        [
+         -4004532,
+         37,
+         40,
+         "UVRL"
+        ],
+        [
+         -3931826,
+         3,
+         6,
+         "POHZ"
+        ],
+        [
+         -3007205,
+         83,
+         86,
+         "BOHX"
+        ],
+        [
+         -2958985,
+         75,
+         77,
+         "MDT"
+        ],
+        [
+         -2528801,
+         11,
+         14,
+         "EIYD"
+        ]
+       ]
+      },
+      "2_73": {
+       "best": -22969100,
+       "index": 3,
+       "passed": 0,
+       "scores": [
+        -60162363,
+        -44371857,
+        -37051141,
+        -22969100,
+        -29675982,
+        -35613876,
+        -25212288,
+        -52545604,
+        -25803136,
+        -68663347,
+        -38107436,
+        -26614945,
+        -35946571,
+        -35626382,
+        -28614025,
+        -30871039
+       ],
+       "nodes": 15508432,
+       "sample": {
+        "mask": "000001011",
+        "pt": "SFIOFANAHJEWPLBERYPWHEASTNORTHEASTYOFMRLANSTDPLEOPAMBSYMIGBUGRUBERLINCLOCKDQUUNJAMBOHKIKUNDKDPYVK",
+        "odd": "BDEFHIJMORSWY",
+        "alphabet": [
+         "XSGICBQHPDZEVWUYAJKRNMLFTO",
+         "XELHKIUOZMQJGWTDNBASVFPRCY"
+        ],
+        "d": "DFRBZBXPD",
+        "b": "NEHSXWDWD",
+        "rule": "19"
+       },
+       "parts": [
+        -945648,
+        3400879,
+        -25424331
+       ],
+       "lowest": [
+        [
+         -6917098,
+         96,
+         97,
+         "VK"
+        ],
+        [
+         -5180358,
+         85,
+         86,
+         "HK"
+        ],
+        [
+         -4617526,
+         9,
+         10,
+         "HJ"
+        ],
+        [
+         -4070197,
+         77,
+         78,
+         "UU"
+        ],
+        [
+         -3290357,
+         75,
+         76,
+         "DQ"
+        ],
+        [
+         -2829240,
+         79,
+         80,
+         "NJ"
+        ]
+       ]
+      },
+      "4_70": {
+       "best": -28729179,
+       "index": 10,
+       "passed": 0,
+       "scores": [
+        -29672869,
+        -37727218,
+        -31353311,
+        -44438120,
+        -48328921,
+        -45117672,
+        -47662023,
+        -33368154,
+        -38978296,
+        -37047497,
+        -28729179,
+        -41405147,
+        -50552207,
+        -41937229,
+        -41835806,
+        -41552554
+       ],
+       "nodes": 1683506,
+       "sample": {
+        "mask": "010001011",
+        "pt": "SQWOYJNJHXEQAZBERYAHHEASTNORTHEASTYOVXRLANSTMADEOFJIBSYXWDVZDRZBERLINCLOCKMPPZNXJIVOHKWGZNMKMAHUG",
+        "odd": "BEHIMOQRSVWXY",
+        "alphabet": [
+         "FSDWCBPHAMKEUQZYJXGRNILVTO",
+         "FELHGWZOKIPXDQTMNBJSUVARCY"
+        ],
+        "d": "DFRBZBXPD",
+        "b": "NOHSFWDWD",
+        "rule": "19"
+       },
+       "parts": [
+        -6700090,
+        -8608759,
+        -13420330
+       ],
+       "lowest": [
+        [
+         -5954840,
+         35,
+         38,
+         "YOVX"
+        ],
+        [
+         -5510011,
+         82,
+         85,
+         "IVOH"
+        ],
+        [
+         -4464051,
+         75,
+         77,
+         "MPP"
+        ],
+        [
+         -4072309,
+         52,
+         55,
+         "IBSY"
+        ],
+        [
+         -3402558,
+         4,
+         6,
+         "OYJ"
+        ],
+        [
+         -3007205,
+         50,
+         53,
+         "FJIB"
+        ]
+       ]
+      },
+      "2_70": {
+       "best": -20298084,
+       "index": 11,
+       "passed": 0,
+       "scores": [
+        -52677828,
+        -46344871,
+        -34354175,
+        -22796688,
+        -28679470,
+        -32660300,
+        -22816844,
+        -52033748,
+        -20850075,
+        -66320757,
+        -35133674,
+        -20298084,
+        -27709022,
+        -25387986,
+        -25640263,
+        -28520877
+       ],
+       "nodes": 14672853,
+       "sample": {
+        "mask": "010001011",
+        "pt": "SXIOFANAHWEXPLBERYPHHEASTNORTHEASTYOFWRLANSTDPMEOPAGBSYWIMBUMRUBERLINCLOCKDQUUNWAGFOHVIVUNDKDPYZV",
+        "odd": "BDEFGHIORSWXY",
+        "alphabet": [
+         "JSMICBQHPDKEZXUYAWVRNGLFTO",
+         "JELHVIUOKGQWMXTDNBASZFPRCY"
+        ],
+        "d": "DFRBZBXPD",
+        "b": "NOHSXWDWD",
+        "rule": "19"
+       },
+       "parts": [
+        3491181,
+        -889212,
+        -22900053
+       ],
+       "lowest": [
+        [
+         -6038050,
+         95,
+         96,
+         "YZ"
+        ],
+        [
+         -4674664,
+         85,
+         86,
+         "HV"
+        ],
+        [
+         -4070197,
+         77,
+         78,
+         "UU"
+        ],
+        [
+         -3290357,
+         75,
+         76,
+         "DQ"
+        ],
+        [
+         -2898301,
+         88,
+         89,
+         "VU"
+        ],
+        [
+         -2786533,
+         96,
+         97,
+         "ZV"
+        ]
+       ]
+      }
+     }
+    },
+    "23": {
+     "count": 5,
+     "classes": [
+      [
+       16
+      ],
+      [
+       17
+      ],
+      [
+       18
+      ],
+      [
+       19
+      ],
+      [
+       20
+      ]
+     ],
+     "ranking": {
+      "4_73": {
+       "best": -35375244,
+       "index": 16,
+       "passed": 0,
+       "scores": [
+        -35375244,
+        -54182673,
+        -59182309,
+        -48253286,
+        -40319109
+       ],
+       "nodes": 87262,
+       "sample": {
+        "mask": "001001000",
+        "pt": "SWEOQFMYIDEDAGREWDAXEEASTNORTHEASTWOWIDLANSTVALHOUFIXEQIQNWGNBTBERLINCLOCKWYYGMDFIBSVFWKTAZKVAVKK",
+        "odd": "BDEHIOQRSVWXZ",
+        "alphabet": [
+         "USNHCBYVAZFEJXGQPDKRMILWTO",
+         "UDAOPVTQYWGBLXCIJHMENRFSKZ"
+        ],
+        "d": "DFTBZBXDD",
+        "b": "NERSFSDIL",
+        "rule": "23"
+       },
+       "parts": [
+        -649864,
+        -9474361,
+        -25251019
+       ],
+       "lowest": [
+        [
+         -6764329,
+         52,
+         55,
+         "IXEQ"
+        ],
+        [
+         -6279099,
+         75,
+         77,
+         "WYY"
+        ],
+        [
+         -6102903,
+         17,
+         20,
+         "WDAX"
+        ],
+        [
+         -5090915,
+         2,
+         5,
+         "WEOQ"
+        ],
+        [
+         -4830979,
+         42,
+         45,
+         "NSTV"
+        ],
+        [
+         -4403901,
+         88,
+         91,
+         "KTAZ"
+        ]
+       ]
+      },
+      "2_73": {
+       "best": -17514043,
+       "index": 16,
+       "passed": 0,
+       "scores": [
+        -17514043,
+        -29612746,
+        -27157863,
+        -33737724,
+        -19853170
+       ],
+       "nodes": 342993,
+       "sample": {
+        "mask": "001001000",
+        "pt": "SDEOFYXPIMEMAUREDMAVEEASTNORTHEASTDODIMLANSTWALHOZYIVEFIFNDUNBTBERLINCLOCKDPPUXMYIBSWYDKTAGKWAWKK",
+        "odd": "BDEFGHIMORSVW",
+        "alphabet": [
+         "ZSNHCBPWAGYEJVUFQMKRXILDTO",
+         "ZMAOQWTFPDUBLVCIJHXENRYSKG"
+        ],
+        "d": "DFTBZBXDD",
+        "b": "NERSFSDIL",
+        "rule": "23"
+       },
+       "parts": [
+        6025714,
+        436116,
+        -23975873
+       ],
+       "lowest": [
+        [
+         -7041764,
+         6,
+         7,
+         "YX"
+        ],
+        [
+         -4563307,
+         49,
+         50,
+         "OZ"
+        ],
+        [
+         -4060930,
+         95,
+         96,
+         "WK"
+        ],
+        [
+         -3941319,
+         78,
+         79,
+         "UX"
+        ],
+        [
+         -3914463,
+         96,
+         97,
+         "KK"
+        ],
+        [
+         -3821555,
+         91,
+         92,
+         "GK"
+        ]
+       ]
+      },
+      "4_70": {
+       "best": -34724070,
+       "index": 20,
+       "passed": 0,
+       "scores": [
+        -35138807,
+        -45068043,
+        -51450303,
+        -49179296,
+        -34724070
+       ],
+       "nodes": 151659,
+       "sample": {
+        "mask": "001011000",
+        "pt": "SWEOWFUGIMEMAGREWMADEEASTNORTHEASTWOWIMLANSTVALHONFIDEXIXNHQNBTBERLINCLOCKWGJQUMFIBSVPWKTAZKVAMKK",
+        "odd": "BDEHIMORSVWXZ",
+        "alphabet": [
+         "JSNHCBGVAZFEYDQXPMKRUILWTO",
+         "JMAOPVTXGWQBLDCIYHUENRFSKZ"
+        ],
+        "d": "DFTBZBXDD",
+        "b": "NERSLSDIL",
+        "rule": "23"
+       },
+       "parts": [
+        286921,
+        -7466141,
+        -27544850
+       ],
+       "lowest": [
+        [
+         -8098479,
+         48,
+         51,
+         "HONF"
+        ],
+        [
+         -6417612,
+         5,
+         8,
+         "WFUG"
+        ],
+        [
+         -4869308,
+         75,
+         77,
+         "WGJ"
+        ],
+        [
+         -4830979,
+         42,
+         45,
+         "NSTV"
+        ],
+        [
+         -4403901,
+         88,
+         91,
+         "KTAZ"
+        ],
+        [
+         -4072309,
+         82,
+         85,
+         "IBSV"
+        ]
+       ]
+      },
+      "2_70": {
+       "best": -16702493,
+       "index": 16,
+       "passed": 0,
+       "scores": [
+        -16702493,
+        -29067126,
+        -27214103,
+        -32926174,
+        -19174807
+       ],
+       "nodes": 372342,
+       "sample": {
+        "mask": "001001000",
+        "pt": "SDEOFYXPIMEMAUREDMAVEEASTNORTHEASTDODIMLANSTWALHOZYIVEFIFNDUNBTBERLINCLOCKDPPUXMYIBSWYDKTAGKWAWKK",
+        "odd": "BDEFGHIMORSVW",
+        "alphabet": [
+         "ZSNHCBPWAGYEJVUFQMKRXILDTO",
+         "ZMAOQWTFPDUBLVCIJHXENRYSKG"
+        ],
+        "d": "DFTBZBXDD",
+        "b": "NERSFSDIL",
+        "rule": "23"
+       },
+       "parts": [
+        6837264,
+        436116,
+        -23975873
+       ],
+       "lowest": [
+        [
+         -7041764,
+         6,
+         7,
+         "YX"
+        ],
+        [
+         -4563307,
+         49,
+         50,
+         "OZ"
+        ],
+        [
+         -4060930,
+         95,
+         96,
+         "WK"
+        ],
+        [
+         -3941319,
+         78,
+         79,
+         "UX"
+        ],
+        [
+         -3914463,
+         96,
+         97,
+         "KK"
+        ],
+        [
+         -3821555,
+         91,
+         92,
+         "GK"
+        ]
+       ]
+      }
+     }
+    },
+    "NT": {
+     "count": 160,
+     "classes": [
+      [
+       21,
+       32,
+       61,
+       72,
+       127,
+       137,
+       167,
+       177
+      ],
+      [
+       22,
+       33,
+       62,
+       73,
+       128,
+       138,
+       168,
+       178
+      ],
+      [
+       23,
+       34,
+       63,
+       74,
+       129,
+       139,
+       169,
+       179
+      ],
+      [
+       24,
+       35,
+       64,
+       75,
+       130,
+       140,
+       170,
+       180
+      ],
+      [
+       25,
+       36,
+       65,
+       76,
+       123,
+       134,
+       163,
+       174
+      ],
+      [
+       26,
+       37,
+       66,
+       77,
+       124,
+       135,
+       164,
+       175
+      ],
+      [
+       27,
+       38,
+       67,
+       78,
+       125,
+       136,
+       165,
+       176
+      ],
+      [
+       28,
+       39,
+       68,
+       79,
+       120,
+       131,
+       160,
+       171
+      ],
+      [
+       29,
+       40,
+       69,
+       80,
+       121,
+       132,
+       161,
+       172
+      ],
+      [
+       30,
+       41,
+       70,
+       81,
+       122,
+       133,
+       162,
+       173
+      ],
+      [
+       31,
+       71,
+       126,
+       166
+      ],
+      [
+       42,
+       82,
+       116,
+       156
+      ],
+      [
+       43,
+       52,
+       83,
+       92,
+       107,
+       117,
+       147,
+       157
+      ],
+      [
+       44,
+       53,
+       84,
+       93,
+       108,
+       118,
+       148,
+       158
+      ],
+      [
+       45,
+       54,
+       85,
+       94,
+       109,
+       119,
+       149,
+       159
+      ],
+      [
+       46,
+       55,
+       86,
+       95,
+       104,
+       113,
+       144,
+       153
+      ],
+      [
+       47,
+       56,
+       87,
+       96,
+       105,
+       114,
+       145,
+       154
+      ],
+      [
+       48,
+       57,
+       88,
+       97,
+       106,
+       115,
+       146,
+       155
+      ],
+      [
+       49,
+       58,
+       89,
+       98,
+       101,
+       110,
+       141,
+       150
+      ],
+      [
+       50,
+       59,
+       90,
+       99,
+       102,
+       111,
+       142,
+       151
+      ],
+      [
+       51,
+       60,
+       91,
+       100,
+       103,
+       112,
+       143,
+       152
+      ]
+     ],
+     "ranking": {
+      "4_73": {
+       "best": -39048843,
+       "index": 27,
+       "passed": 0,
+       "scores": [
+        -49557398,
+        -45175946,
+        -40356451,
+        -41773540,
+        -49355989,
+        -48620538,
+        -39048843,
+        -49155225,
+        -47852526,
+        -39048843,
+        -52879884,
+        -56075200,
+        -48981160,
+        -44408455,
+        -41773540,
+        -47662341,
+        -46740077,
+        -41369752,
+        -47637565,
+        -48221778,
+        -41369752
+       ],
+       "nodes": 1505584,
+       "sample": {
+        "mask": "000001010",
+        "pt": "SHBPHVJAEQEEZLPEDMZDSEASTNORTHEASTPOHFBLANSTHZLRPZVFSSOFMYBUYPUBERLINCLOCKBNUUJHVFBQMKDKWTGKHZOYK",
+        "odd": "BDEFGHIMOPQRS",
+        "alphabet": [
+         "VSYICBNMZGWEXDUOAQKRJFLHTP",
+         "VSYICBTMZGWEXDUOAQKRJFLHNP"
+        ],
+        "d": "DFVBZBXXD",
+        "b": "NEFSXODYV",
+        "rule": "NT"
+       },
+       "parts": [
+        -19868240,
+        -11802743,
+        -7377860
+       ],
+       "lowest": [
+        [
+         -10624162,
+         43,
+         46,
+         "STHZ"
+        ],
+        [
+         -9269791,
+         16,
+         19,
+         "EDMZ"
+        ],
+        [
+         -5804440,
+         1,
+         4,
+         "SHBP"
+        ],
+        [
+         -5769042,
+         11,
+         14,
+         "EEZL"
+        ],
+        [
+         -4968875,
+         75,
+         76,
+         "BN"
+        ],
+        [
+         -4305104,
+         36,
+         39,
+         "OHFB"
+        ]
+       ]
+      },
+      "2_73": {
+       "best": -21976588,
+       "index": 42,
+       "passed": 0,
+       "scores": [
+        -43935643,
+        -25400183,
+        -24401611,
+        -56631711,
+        -48495257,
+        -36179426,
+        -66439381,
+        -48526724,
+        -38838320,
+        -70559450,
+        -23855036,
+        -21976588,
+        -41435643,
+        -26908203,
+        -54848148,
+        -47425990,
+        -34442684,
+        -66048923,
+        -44400942,
+        -37101578,
+        -70168992
+       ],
+       "nodes": 4277040,
+       "sample": {
+        "mask": "000101000",
+        "pt": "SHBYWAGMEJEEFMYEHWFISEASTNORTHEASTHOHDBLANSTHFLRYKADISODWTOUNBUBERLINCLOCKBMTUGJADBJWNIKTTPKHFYTK",
+        "odd": "BDEHIJOPQRSWY",
+        "alphabet": [
+         "ASNQCBMWFPVEXIUOZJKRGDLHTY",
+         "ASTQCBMWFPVEXIUOZJKRGDLHNY"
+        ],
+        "d": "DFVBZBXDD",
+        "b": "NEFSNODIV",
+        "rule": "NT"
+       },
+       "parts": [
+        -1331824,
+        4412476,
+        -25057240
+       ],
+       "lowest": [
+        [
+         -4679357,
+         91,
+         92,
+         "PK"
+        ],
+        [
+         -4344077,
+         84,
+         85,
+         "JW"
+        ],
+        [
+         -3285856,
+         75,
+         76,
+         "BM"
+        ],
+        [
+         -3223945,
+         79,
+         80,
+         "GJ"
+        ],
+        [
+         -3158128,
+         9,
+         10,
+         "EJ"
+        ],
+        [
+         -3113225,
+         96,
+         97,
+         "TK"
+        ]
+       ]
+      },
+      "4_70": {
+       "best": -35786110,
+       "index": 23,
+       "passed": 0,
+       "scores": [
+        -52758404,
+        -43135755,
+        -35786110,
+        -41444122,
+        -50315666,
+        -45114740,
+        -40283591,
+        -50315666,
+        -45114740,
+        -40283591,
+        -52778234,
+        -57752910,
+        -52832754,
+        -39838114,
+        -41444122,
+        -48759147,
+        -45063417,
+        -42604500,
+        -48798006,
+        -45063417,
+        -42604500
+       ],
+       "nodes": 2131708,
+       "sample": {
+        "mask": "000001000",
+        "pt": "SHBDSJAMEZEEVJDEHIVYSEASTNORTHEASTHOHFBLANSTHVLRDXJFYSOFINGUNBUBERLINCLOCKBMKUAZJFBZILYKTTGKHVRTK",
+        "odd": "BDEFGHIOPRSYZ",
+        "alphabet": [
+         "JSNPCBMIVGQEXYUOWZKRAFLHTD",
+         "JSTPCBMIVGQEXYUOWZKRAFLHND"
+        ],
+        "d": "DFVBZBXDD",
+        "b": "NEFSTODIV",
+        "rule": "NT"
+       },
+       "parts": [
+        -11153494,
+        -4921487,
+        -19711129
+       ],
+       "lowest": [
+        [
+         -9909863,
+         7,
+         10,
+         "AMEZ"
+        ],
+        [
+         -8155296,
+         11,
+         14,
+         "EEVJ"
+        ],
+        [
+         -6460626,
+         86,
+         89,
+         "LYKT"
+        ],
+        [
+         -6009041,
+         43,
+         46,
+         "STHV"
+        ],
+        [
+         -5394676,
+         44,
+         47,
+         "THVL"
+        ],
+        [
+         -4568347,
+         75,
+         77,
+         "BMK"
+        ]
+       ]
+      },
+      "2_70": {
+       "best": -19812430,
+       "index": 42,
+       "passed": 0,
+       "scores": [
+        -42257749,
+        -20701132,
+        -20097681,
+        -51135447,
+        -46817363,
+        -32923043,
+        -64228872,
+        -46848830,
+        -36487958,
+        -68348941,
+        -20134538,
+        -19812430,
+        -39757749,
+        -22209152,
+        -50195893,
+        -45748096,
+        -31186301,
+        -62499034,
+        -42723048,
+        -34751216,
+        -66619103
+       ],
+       "nodes": 4770618,
+       "sample": {
+        "mask": "000101000",
+        "pt": "SHBFUADYEJEEPYFEHUPISEASTNORTHEASTHOHMBLANSTHPLRFKAMISOMUTOWNBWBERLINCLOCKBYTWDJAMBJUNIKTTGKHPFTK",
+        "odd": "BEFGHIJMOQRSU",
+        "alphabet": [
+         "ASNQCBYUPGVEXIWOZJKRDMLHTF",
+         "ASTQCBYUPGVEXIWOZJKRDMLHNF"
+        ],
+        "d": "DFVBZBXDD",
+        "b": "NEFSNODIV",
+        "rule": "NT"
+       },
+       "parts": [
+        -2635615,
+        -1023440,
+        -16153375
+       ],
+       "lowest": [
+        [
+         -3821555,
+         91,
+         92,
+         "GK"
+        ],
+        [
+         -3749192,
+         62,
+         63,
+         "BW"
+        ],
+        [
+         -3542540,
+         49,
+         50,
+         "FK"
+        ],
+        [
+         -3158128,
+         9,
+         10,
+         "EJ"
+        ],
+        [
+         -3113225,
+         96,
+         97,
+         "TK"
+        ],
+        [
+         -2913062,
+         45,
+         46,
+         "HP"
+        ]
+       ]
+      }
+     }
+    }
+   }
+  },
+  "constructed_19": {
+   "cipher": "UGEDOWRTUBQJTIATSQTZLFLRVQQPRNGKSSZEHVNUSTSSEKLVAJTJWXGJVUEAKOXNYPVTTMZFPKBYAFVCTJICINLUKFKCEKDXY",
+   "pairs": "UGEDOWRTUBQJTIATSQTZLFLRVQQPRNGKSSZEHVNUSTEKLVAJTJWXGJVUEAKOXNYPVTTMZFPKBYAFVCICINLUKFKCDX",
+   "last": "Y",
+   "conditions": {
+    "19": {
+     "count": 7,
+     "classes": [
+      [
+       2
+      ],
+      [
+       3
+      ],
+      [
+       5
+      ],
+      [
+       10
+      ],
+      [
+       11
+      ],
+      [
+       13
+      ],
+      [
+       15
+      ]
+     ],
+     "ranking": {
+      "4_73": {
+       "best": 57257560,
+       "index": 15,
+       "passed": 1,
+       "scores": [
+        -34923161,
+        -16050180,
+        -22292797,
+        -21695986,
+        10310278,
+        -26395670,
+        57257560
+       ],
+       "nodes": 38848,
+       "sample": {
+        "mask": "010011011",
+        "pt": "HAVESDURBEREDTHROWDELEASTNORTHEASTWAYFATESSTMYCHISAGHISBALMCOULBERLINCLOCKUTFEANAGETHEUPGERNMYABO",
+        "odd": "BEFGHIMORSVXZ",
+        "alphabet": [
+         "DSJICBWHYMKEQFUXAZPRNGLVTO",
+         "DELHPIUOKGWZJFTMNBASQVYRCX"
+        ],
+        "d": "DFRBZBXPD",
+        "b": "NOHSVWDWD",
+        "rule": "19"
+       },
+       "parts": [
+        28676938,
+        13819423,
+        14761199
+       ],
+       "lowest": [
+        [
+         -9238128,
+         42,
+         45,
+         "SSTM"
+        ],
+        [
+         -2345448,
+         50,
+         53,
+         "SAGH"
+        ],
+        [
+         -2054163,
+         86,
+         89,
+         "EUPG"
+        ],
+        [
+         -1893982,
+         57,
+         60,
+         "ALMC"
+        ],
+        [
+         -1879493,
+         84,
+         87,
+         "THEU"
+        ],
+        [
+         -1576200,
+         3,
+         6,
+         "VESD"
+        ]
+       ]
+      },
+      "2_73": {
+       "best": 45185963,
+       "index": 15,
+       "passed": 3,
+       "scores": [
+        -14246552,
+        21518346,
+        -22277211,
+        -4420559,
+        30759333,
+        -19139885,
+        45185963
+       ],
+       "nodes": 423130,
+       "sample": {
+        "mask": "010011011",
+        "pt": "HAVESPURBEREPTHROFPELEASTNORTHEASTFADWATESSTYDCHISAMHISBALYCOULBERLINCLOCKUTWEANAMETHEUGMERNYDABO",
+        "odd": "BEHIMORSVWXYZ",
+        "alphabet": [
+         "PSJICBFHDYKEQWUXAZGRNMLVTO",
+         "PELHGIUOKMFZJWTYNBASQVDRCX"
+        ],
+        "d": "DFRBZBXPD",
+        "b": "NOHSVWDWD",
+        "rule": "19"
+       },
+       "parts": [
+        14457383,
+        18194284,
+        12534296
+       ],
+       "lowest": [
+        [
+         -2242200,
+         86,
+         87,
+         "EU"
+        ],
+        [
+         -1357265,
+         18,
+         19,
+         "FP"
+        ],
+        [
+         -1302917,
+         15,
+         16,
+         "HR"
+        ],
+        [
+         -1023030,
+         52,
+         53,
+         "MH"
+        ],
+        [
+         -872654,
+         8,
+         9,
+         "RB"
+        ],
+        [
+         -792941,
+         92,
+         93,
+         "NY"
+        ]
+       ]
+      },
+      "4_70": {
+       "best": 52177087,
+       "index": 15,
+       "passed": 1,
+       "scores": [
+        -32636228,
+        -5732254,
+        -24368219,
+        -14121997,
+        8190498,
+        -18719452,
+        52177087
+       ],
+       "nodes": 23725,
+       "sample": {
+        "mask": "010011011",
+        "pt": "HAJESDURBEREDTHROWDELEASTNORTHEASTWAYFATESSTMYCHISAGHISBALMCOULBERLINCLOCKUTFEANAGETHEUPGERNMYABO",
+        "odd": "BEFGHIJMORSXZ",
+        "alphabet": [
+         "DSQICBWHYMKEVFUXAZPRNGLJTO",
+         "DELHPIUOKGWZQFTMNBASVJYRCX"
+        ],
+        "d": "DFRBZBXPD",
+        "b": "NOHSVWDWD",
+        "rule": "19"
+       },
+       "parts": [
+        23596465,
+        13819423,
+        14761199
+       ],
+       "lowest": [
+        [
+         -9238128,
+         42,
+         45,
+         "SSTM"
+        ],
+        [
+         -2345448,
+         50,
+         53,
+         "SAGH"
+        ],
+        [
+         -2054163,
+         86,
+         89,
+         "EUPG"
+        ],
+        [
+         -1893982,
+         57,
+         60,
+         "ALMC"
+        ],
+        [
+         -1879493,
+         84,
+         87,
+         "THEU"
+        ],
+        [
+         -1550556,
+         4,
+         6,
+         "ESD"
+        ]
+       ]
+      },
+      "2_70": {
+       "best": 41543856,
+       "index": 15,
+       "passed": 3,
+       "scores": [
+        -6585915,
+        29394464,
+        -23575701,
+        -1780835,
+        29663706,
+        -17432058,
+        41543856
+       ],
+       "nodes": 361922,
+       "sample": {
+        "mask": "010011011",
+        "pt": "HAJESPURBEREPTHROFPELEASTNORTHEASTFADWATESSTYDCHISAMHISBALYCOULBERLINCLOCKUTWEANAMETHEUGMERNYDABO",
+        "odd": "BEHIJMORSWXYZ",
+        "alphabet": [
+         "PSQICBFHDYKEVWUXAZGRNMLJTO",
+         "PELHGIUOKMFZQWTYNBASVJDRCX"
+        ],
+        "d": "DFRBZBXPD",
+        "b": "NOHSVWDWD",
+        "rule": "19"
+       },
+       "parts": [
+        10815276,
+        18194284,
+        12534296
+       ],
+       "lowest": [
+        [
+         -2242200,
+         86,
+         87,
+         "EU"
+        ],
+        [
+         -1357265,
+         18,
+         19,
+         "FP"
+        ],
+        [
+         -1302917,
+         15,
+         16,
+         "HR"
+        ],
+        [
+         -1023030,
+         52,
+         53,
+         "MH"
+        ],
+        [
+         -872654,
+         8,
+         9,
+         "RB"
+        ],
+        [
+         -792941,
+         92,
+         93,
+         "NY"
+        ]
+       ]
+      }
+     }
+    },
+    "23": {
+     "count": 0,
+     "classes": [],
+     "ranking": {}
+    },
+    "NT": {
+     "count": 0,
+     "classes": [],
+     "ranking": {}
+    }
+   }
+  },
+  "constructed_23": {
+   "cipher": "YAUJKSAGKVHFBVEWIQIYXFLRVQQPRNGKSSBNJCYZYLSSEKHZIJTJHJGSKYZBNRONYPVTTMZFPKGHSHILTJEJIBXEJKUNEKCHK",
+   "pairs": "YAUJKSAGKVHFBVEWIQIYXFLRVQQPRNGKSSBNJCYZYLEKHZIJTJHJGSKYZBNRONYPVTTMZFPKGHSHILEJIBXEJKUNCH",
+   "last": "K",
+   "conditions": {
+    "19": {
+     "count": 0,
+     "classes": [],
+     "ranking": {}
+    },
+    "23": {
+     "count": 5,
+     "classes": [
+      [
+       16
+      ],
+      [
+       17
+      ],
+      [
+       18
+      ],
+      [
+       19
+      ],
+      [
+       20
+      ]
+     ],
+     "ranking": {
+      "4_73": {
+       "best": 67593507,
+       "index": 18,
+       "passed": 1,
+       "scores": [
+        -30170622,
+        -39306290,
+        67593507,
+        -31782516,
+        -36105181
+       ],
+       "nodes": 11197,
+       "sample": {
+        "mask": "001011000",
+        "pt": "ELOVEDITOBTRUMBLINGANEASTNORTHEASTARACIHBJSTMUCHESAJAYSAIDCONVEBERLINCLOCKEMIGHBAJMOMEANDTHEMURME",
+        "odd": "BEGHIJMOQRSVY",
+        "alphabet": [
+         "DSNHCBFMUYAEPQWGXVKRZJLITO",
+         "DVUOXMTGFIWBLQCJPHZENRASKY"
+        ],
+        "d": "DFTBZBXDD",
+        "b": "NERSRSDIL",
+        "rule": "23"
+       },
+       "parts": [
+        25056268,
+        19290965,
+        23246274
+       ],
+       "lowest": [
+        [
+         -5090915,
+         79,
+         82,
+         "HBAJ"
+        ],
+        [
+         -4943944,
+         49,
+         52,
+         "ESAJ"
+        ],
+        [
+         -3641712,
+         8,
+         11,
+         "TOBT"
+        ],
+        [
+         -3007205,
+         38,
+         41,
+         "CIHB"
+        ],
+        [
+         -2920751,
+         37,
+         40,
+         "ACIH"
+        ],
+        [
+         -1395997,
+         7,
+         10,
+         "ITOB"
+        ]
+       ]
+      },
+      "2_73": {
+       "best": 40668092,
+       "index": 18,
+       "passed": 3,
+       "scores": [
+        19091995,
+        3905645,
+        40668092,
+        1620142,
+        15892358
+       ],
+       "nodes": 1014,
+       "sample": {
+        "mask": "001011000",
+        "pt": "ELOVEDITOBTRUMBLINGANEASTNORTHEASTARACIHBYSTMUCHESAYAPSAIDCONVEBERLINCLOCKEMIGHBAYMOMEANDTHEMURME",
+        "odd": "BEGHIMOPQRSVY",
+        "alphabet": [
+         "DSNHCBFMUPAEJQWGXVKRZYLITO",
+         "DVUOXMTGFIWBLQCYJHZENRASKP"
+        ],
+        "d": "DFTBZBXDD",
+        "b": "NERSRSDIL",
+        "rule": "23"
+       },
+       "parts": [
+        13117562,
+        10344288,
+        17206242
+       ],
+       "lowest": [
+        [
+         -2415223,
+         40,
+         41,
+         "HB"
+        ],
+        [
+         -2415223,
+         79,
+         80,
+         "HB"
+        ],
+        [
+         -2209711,
+         61,
+         62,
+         "NV"
+        ],
+        [
+         -1600914,
+         39,
+         40,
+         "IH"
+        ],
+        [
+         -1373080,
+         10,
+         11,
+         "BT"
+        ],
+        [
+         -1021886,
+         44,
+         45,
+         "TM"
+        ]
+       ]
+      },
+      "4_70": {
+       "best": 62297694,
+       "index": 18,
+       "passed": 1,
+       "scores": [
+        -33893502,
+        -40155919,
+        62297694,
+        -35440673,
+        -38554631
+       ],
+       "nodes": 14522,
+       "sample": {
+        "mask": "001011000",
+        "pt": "ELOVEDITOBTRUMBLINGANEASTNORTHEASTARACIHBJSTMUCHESAJAYSAIDCONVEBERLINCLOCKEMIGHBAJMOMEANDTHEMURME",
+        "odd": "BEGHIJMOQRSVY",
+        "alphabet": [
+         "DSNHCBFMUYAEPQWGXVKRZJLITO",
+         "DVUOXMTGFIWBLQCJPHZENRASKY"
+        ],
+        "d": "DFTBZBXDD",
+        "b": "NERSRSDIL",
+        "rule": "23"
+       },
+       "parts": [
+        19760455,
+        19290965,
+        23246274
+       ],
+       "lowest": [
+        [
+         -5090915,
+         79,
+         82,
+         "HBAJ"
+        ],
+        [
+         -4943944,
+         49,
+         52,
+         "ESAJ"
+        ],
+        [
+         -3641712,
+         8,
+         11,
+         "TOBT"
+        ],
+        [
+         -3007205,
+         38,
+         41,
+         "CIHB"
+        ],
+        [
+         -2920751,
+         37,
+         40,
+         "ACIH"
+        ],
+        [
+         -1418822,
+         4,
+         4,
+         "V"
+        ]
+       ]
+      },
+      "2_70": {
+       "best": 37885062,
+       "index": 18,
+       "passed": 3,
+       "scores": [
+        17476699,
+        1347455,
+        37885062,
+        -27401,
+        14277062
+       ],
+       "nodes": 1054,
+       "sample": {
+        "mask": "001011000",
+        "pt": "ELOVEDITOBTRUMBLINGANEASTNORTHEASTARACIHBYSTMUCHESAYAPSAIDCONVEBERLINCLOCKEMIGHBAYMOMEANDTHEMURME",
+        "odd": "BEGHIMOPQRSVY",
+        "alphabet": [
+         "DSNHCBFMUPAEJQWGXVKRZYLITO",
+         "DVUOXMTGFIWBLQCYJHZENRASKP"
+        ],
+        "d": "DFTBZBXDD",
+        "b": "NERSRSDIL",
+        "rule": "23"
+       },
+       "parts": [
+        10334532,
+        10344288,
+        17206242
+       ],
+       "lowest": [
+        [
+         -2415223,
+         40,
+         41,
+         "HB"
+        ],
+        [
+         -2415223,
+         79,
+         80,
+         "HB"
+        ],
+        [
+         -2209711,
+         61,
+         62,
+         "NV"
+        ],
+        [
+         -1600914,
+         39,
+         40,
+         "IH"
+        ],
+        [
+         -1418822,
+         4,
+         4,
+         "V"
+        ],
+        [
+         -1373080,
+         10,
+         11,
+         "BT"
+        ]
+       ]
+      }
+     }
+    },
+    "NT": {
+     "count": 40,
+     "classes": [
+      [
+       21,
+       32,
+       43,
+       52,
+       147,
+       157,
+       167,
+       177
+      ],
+      [
+       22,
+       33,
+       168,
+       178
+      ],
+      [
+       23,
+       34,
+       44,
+       53,
+       148,
+       158,
+       169,
+       179
+      ],
+      [
+       61,
+       72,
+       83,
+       92,
+       107,
+       117,
+       127,
+       137
+      ],
+      [
+       62,
+       73,
+       128,
+       138
+      ],
+      [
+       63,
+       74,
+       84,
+       93,
+       108,
+       118,
+       129,
+       139
+      ]
+     ],
+     "ranking": {
+      "4_73": {
+       "best": -46848496,
+       "index": 62,
+       "passed": 0,
+       "scores": [
+        -51780529,
+        -47710038,
+        -68062696,
+        -46958225,
+        -46848496,
+        -66580880
+       ],
+       "nodes": 117089,
+       "sample": {
+        "mask": "001001000",
+        "pt": "ELOQBCHTOBTBAQOLHKOUTEASTNORTHEASTUWUCGFHRSTHACREWJIUVSUWJJDNQSBERLINCLOCKODIEFBJIDHDBJNJZFEHADWE",
+        "odd": "BDEFGHIOQRSVW",
+        "alphabet": [
+         "JSNFCBMDAWUEPGZOXQKRYILHTV",
+         "JSTFCBMDAWUEPGZOXQKRYILHNV"
+        ],
+        "d": "DFVBZBXDD",
+        "b": "NEFSFODIV",
+        "rule": "NT"
+       },
+       "parts": [
+        -27433300,
+        -11212557,
+        -8202639
+       ],
+       "lowest": [
+        [
+         -7922512,
+         82,
+         85,
+         "IDHD"
+        ],
+        [
+         -7190212,
+         35,
+         37,
+         "UWU"
+        ],
+        [
+         -6820436,
+         11,
+         14,
+         "TBAQ"
+        ],
+        [
+         -5654646,
+         9,
+         12,
+         "OBTB"
+        ],
+        [
+         -5510011,
+         2,
+         5,
+         "LOQB"
+        ],
+        [
+         -5017280,
+         15,
+         18,
+         "OLHK"
+        ]
+       ]
+      },
+      "2_73": {
+       "best": -10426699,
+       "index": 62,
+       "passed": 0,
+       "scores": [
+        -24029508,
+        -13689784,
+        -25404821,
+        -20766423,
+        -10426699,
+        -23224907
+       ],
+       "nodes": 31739,
+       "sample": {
+        "mask": "001001000",
+        "pt": "ELODBCHTOBTBADOLHKOFTEASTNORTHEASTFMFCQUHRSTHACREMYIFPSFMYYWNDSBERLINCLOCKOWIEUBYIWHWBYNYJUEHAWME",
+        "odd": "BDEHIMOPQRSUW",
+        "alphabet": [
+         "YSNUCBGWAMFEVQJOXDKRZILHTP",
+         "YSTUCBGWAMFEVQJOXDKRZILHNP"
+        ],
+        "d": "DFVBZBXDD",
+        "b": "NEFSFODIV",
+        "rule": "NT"
+       },
+       "parts": [
+        -6720752,
+        489909,
+        -4195856
+       ],
+       "lowest": [
+        [
+         -5270391,
+         5,
+         6,
+         "BC"
+        ],
+        [
+         -5180358,
+         17,
+         18,
+         "HK"
+        ],
+        [
+         -2700061,
+         38,
+         39,
+         "CQ"
+        ],
+        [
+         -2596791,
+         89,
+         90,
+         "YJ"
+        ],
+        [
+         -2242200,
+         78,
+         79,
+         "EU"
+        ],
+        [
+         -2139318,
+         85,
+         86,
+         "WB"
+        ]
+       ]
+      },
+      "4_70": {
+       "best": -42786798,
+       "index": 61,
+       "passed": 0,
+       "scores": [
+        -49144824,
+        -47295174,
+        -66859646,
+        -42786798,
+        -45347417,
+        -66859646
+       ],
+       "nodes": 70076,
+       "sample": {
+        "mask": "001001000",
+        "pt": "ELOXVCHTOBTBYGOLHKOUTEASTNORTHEASTUVUCWQSRSTHYCREWDGUISUVDCJNXSBERLINCLOCKOJIEQBDGJHJVDNDZQEHYEVE",
+        "odd": "BEGHIJOQRSVWX",
+        "alphabet": [
+         "DSNQCBFJYVUEAWZOMXKRPGLHTI",
+         "DSTQCBFJYVUEAWZOMXKRPGLHNI"
+        ],
+        "d": "DFVBZBXDD",
+        "b": "NEFSBODIV",
+        "rule": "NT"
+       },
+       "parts": [
+        -16432318,
+        -13286965,
+        -13067515
+       ],
+       "lowest": [
+        [
+         -7898525,
+         54,
+         57,
+         "ISUV"
+        ],
+        [
+         -5654646,
+         9,
+         12,
+         "OBTB"
+        ],
+        [
+         -5546679,
+         35,
+         37,
+         "UVU"
+        ],
+        [
+         -5017280,
+         15,
+         18,
+         "OLHK"
+        ],
+        [
+         -4615121,
+         5,
+         8,
+         "VCHT"
+        ],
+        [
+         -4355722,
+         92,
+         95,
+         "EHYE"
+        ]
+       ]
+      },
+      "2_70": {
+       "best": -12041995,
+       "index": 62,
+       "passed": 0,
+       "scores": [
+        -25644804,
+        -15164674,
+        -27020117,
+        -22381719,
+        -12041995,
+        -24840203
+       ],
+       "nodes": 28167,
+       "sample": {
+        "mask": "001001000",
+        "pt": "ELODBCHTOBTBADOLHKOFTEASTNORTHEASTFMFCQUHRSTHACREMYIFPSFMYYWNDSBERLINCLOCKOWIEUBYIWHWBYNYJUEHAWME",
+        "odd": "BDEHIMOPQRSUW",
+        "alphabet": [
+         "YSNUCBGWAMFEVQJOXDKRZILHTP",
+         "YSTUCBGWAMFEVQJOXDKRZILHNP"
+        ],
+        "d": "DFVBZBXDD",
+        "b": "NEFSFODIV",
+        "rule": "NT"
+       },
+       "parts": [
+        -8336048,
+        489909,
+        -4195856
+       ],
+       "lowest": [
+        [
+         -5270391,
+         5,
+         6,
+         "BC"
+        ],
+        [
+         -5180358,
+         17,
+         18,
+         "HK"
+        ],
+        [
+         -2700061,
+         38,
+         39,
+         "CQ"
+        ],
+        [
+         -2596791,
+         89,
+         90,
+         "YJ"
+        ],
+        [
+         -2242200,
+         78,
+         79,
+         "EU"
+        ],
+        [
+         -2139318,
+         85,
+         86,
+         "WB"
+        ]
+       ]
+      }
+     }
+    }
+   }
+  },
+  "constructed_NT": {
+   "cipher": "LOLDUPXEJFQYTEWTGZEUKFLRVQQPRNGKSSXZAJHHNYSSEKXULVTJBDKNLWXLXVGNYPVTTMZFPKPAUDGXTJPEHZGRJSGLEKGJT",
+   "pairs": "LOLDUPXEJFQYTEWTGZEUKFLRVQQPRNGKSSXZAJHHNYEKXULVTJBDKNLWXLXVGNYPVTTMZFPKPAUDGXPEHZGRJSGLGJ",
+   "last": "T",
+   "conditions": {
+    "19": {
+     "count": 6,
+     "classes": [
+      [
+       1
+      ],
+      [
+       2
+      ],
+      [
+       6
+      ],
+      [
+       7
+      ],
+      [
+       8
+      ],
+      [
+       15
+      ]
+     ],
+     "ranking": {
+      "4_73": {
+       "best": -38088505,
+       "index": 2,
+       "passed": 0,
+       "scores": [
+        -45047377,
+        -38088505,
+        -56432239,
+        -39520125,
+        -46488501,
+        -50024302
+       ],
+       "nodes": 644255,
+       "sample": {
+        "mask": "000001011",
+        "pt": "TWCEVSNWFVHJJJVRZSEDIEASTNORTHEASTWUSEWEMCSTYANDFIXIWPBBDTTIMUPBERLINCLOCKGJZVSPXIKJDQEVWTVYYAEHN",
+        "odd": "BEHIOPQRSUVYZ",
+        "alphabet": [
+         "JSGQCBDHAYWEMUFVXPKRNILZTO",
+         "JELHKQFOWIDPGUTYNBXSMZARCV"
+        ],
+        "d": "DFRBZBXPD",
+        "b": "NEHSFWDWD",
+        "rule": "19"
+       },
+       "parts": [
+        -17683574,
+        -7704535,
+        -12700396
+       ],
+       "lowest": [
+        [
+         -9362685,
+         1,
+         3,
+         "TWC"
+        ],
+        [
+         -6790616,
+         39,
+         42,
+         "WEMC"
+        ],
+        [
+         -5555639,
+         40,
+         43,
+         "EMCS"
+        ],
+        [
+         -4937789,
+         75,
+         77,
+         "GJZ"
+        ],
+        [
+         -4195465,
+         3,
+         6,
+         "CEVS"
+        ],
+        [
+         -3931826,
+         2,
+         5,
+         "WCEV"
+        ]
+       ]
+      },
+      "2_73": {
+       "best": -28150113,
+       "index": 6,
+       "passed": 0,
+       "scores": [
+        -44106388,
+        -36706929,
+        -28150113,
+        -34640247,
+        -61993773,
+        -57731972
+       ],
+       "nodes": 2688818,
+       "sample": {
+        "mask": "000011011",
+        "pt": "TDCEHSNDMGHFFTGRXSEYIEASTNORTHEASTDJSEDEFCSTPANYMIVIDUBBYTWIZJUBERLINCLOCKWFUGSUVIKFYBEGDTGPPAGHN",
+        "odd": "BEGHIJOPQRSUX",
+        "alphabet": [
+         "FSWQCBYHAPDEZJMGVUKRNILXTO",
+         "FELHKQMODIYUWJTPNBVSZXARCG"
+        ],
+        "d": "DFRBZBXPD",
+        "b": "NEHSRWDWD",
+        "rule": "19"
+       },
+       "parts": [
+        -9886589,
+        -8098075,
+        -10165449
+       ],
+       "lowest": [
+        [
+         -4627652,
+         36,
+         37,
+         "JS"
+        ],
+        [
+         -4071662,
+         16,
+         17,
+         "RX"
+        ],
+        [
+         -3007205,
+         61,
+         62,
+         "ZJ"
+        ],
+        [
+         -2970828,
+         60,
+         61,
+         "IZ"
+        ],
+        [
+         -2956718,
+         80,
+         81,
+         "UV"
+        ],
+        [
+         -2680205,
+         42,
+         43,
+         "CS"
+        ]
+       ]
+      },
+      "4_70": {
+       "best": -26916697,
+       "index": 2,
+       "passed": 0,
+       "scores": [
+        -40376756,
+        -26916697,
+        -38309651,
+        -37813661,
+        -34307293,
+        -43291276
+       ],
+       "nodes": 661927,
+       "sample": {
+        "mask": "000001011",
+        "pt": "TWCEVSNWFVHJJJVRZSEDIEASTNORTHEASTWUSEWEMCSTYANDFIXIWPBBDTTIMUPBERLINCLOCKGJZVSPXIKJDQEVWTVYYAEHN",
+        "odd": "BEHIOPQRSUVYZ",
+        "alphabet": [
+         "JSGQCBDHAYWEMUFVXPKRNILZTO",
+         "JELHKQFOWIDPGUTYNBXSMZARCV"
+        ],
+        "d": "DFRBZBXPD",
+        "b": "NEHSFWDWD",
+        "rule": "19"
+       },
+       "parts": [
+        -6511766,
+        -7704535,
+        -12700396
+       ],
+       "lowest": [
+        [
+         -6790616,
+         39,
+         42,
+         "WEMC"
+        ],
+        [
+         -6246142,
+         4,
+         6,
+         "EVS"
+        ],
+        [
+         -5555639,
+         40,
+         43,
+         "EMCS"
+        ],
+        [
+         -4937789,
+         75,
+         77,
+         "GJZ"
+        ],
+        [
+         -3931826,
+         92,
+         95,
+         "YYAE"
+        ],
+        [
+         -3223945,
+         75,
+         76,
+         "GJ"
+        ]
+       ]
+      },
+      "2_70": {
+       "best": -26892246,
+       "index": 6,
+       "passed": 0,
+       "scores": [
+        -45637696,
+        -35449062,
+        -26892246,
+        -36171555,
+        -60735906,
+        -56787643
+       ],
+       "nodes": 2804201,
+       "sample": {
+        "mask": "000011011",
+        "pt": "TDCEHSNDMGHFFTGRXSEYIEASTNORTHEASTDJSEDEFCSTPANYMIVIDUBBYTWIZJUBERLINCLOCKWFUGSUVIKFYBEGDTGPPAGHN",
+        "odd": "BEGHIJOPQRSUX",
+        "alphabet": [
+         "FSWQCBYHAPDEZJMGVUKRNILXTO",
+         "FELHKQMODIYUWJTPNBVSZXARCG"
+        ],
+        "d": "DFRBZBXPD",
+        "b": "NEHSRWDWD",
+        "rule": "19"
+       },
+       "parts": [
+        -8628722,
+        -8098075,
+        -10165449
+       ],
+       "lowest": [
+        [
+         -4627652,
+         36,
+         37,
+         "JS"
+        ],
+        [
+         -4071662,
+         16,
+         17,
+         "RX"
+        ],
+        [
+         -3007205,
+         61,
+         62,
+         "ZJ"
+        ],
+        [
+         -2970828,
+         60,
+         61,
+         "IZ"
+        ],
+        [
+         -2956718,
+         80,
+         81,
+         "UV"
+        ],
+        [
+         -2680205,
+         42,
+         43,
+         "CS"
+        ]
+       ]
+      }
+     }
+    },
+    "23": {
+     "count": 0,
+     "classes": [],
+     "ranking": {}
+    },
+    "NT": {
+     "count": 56,
+     "classes": [
+      [
+       22
+      ],
+      [
+       23
+      ],
+      [
+       26,
+       29
+      ],
+      [
+       33
+      ],
+      [
+       34
+      ],
+      [
+       37,
+       40
+      ],
+      [
+       44
+      ],
+      [
+       47,
+       50
+      ],
+      [
+       53
+      ],
+      [
+       56,
+       59
+      ],
+      [
+       62
+      ],
+      [
+       63
+      ],
+      [
+       66,
+       69
+      ],
+      [
+       73
+      ],
+      [
+       74
+      ],
+      [
+       77,
+       80
+      ],
+      [
+       84
+      ],
+      [
+       87,
+       90
+      ],
+      [
+       93
+      ],
+      [
+       96,
+       99
+      ],
+      [
+       102,
+       105
+      ],
+      [
+       108
+      ],
+      [
+       111,
+       114
+      ],
+      [
+       118
+      ],
+      [
+       121,
+       124
+      ],
+      [
+       128
+      ],
+      [
+       129
+      ],
+      [
+       132,
+       135
+      ],
+      [
+       138
+      ],
+      [
+       139
+      ],
+      [
+       142,
+       145
+      ],
+      [
+       148
+      ],
+      [
+       151,
+       154
+      ],
+      [
+       158
+      ],
+      [
+       161,
+       164
+      ],
+      [
+       168
+      ],
+      [
+       169
+      ],
+      [
+       172,
+       175
+      ],
+      [
+       178
+      ],
+      [
+       179
+      ]
+     ],
+     "ranking": {
+      "4_73": {
+       "best": 46731656,
+       "index": 121,
+       "passed": 8,
+       "scores": [
+        -37157954,
+        -38322259,
+        21464221,
+        -37117986,
+        -31356810,
+        23448043,
+        -39048034,
+        3696813,
+        -39608576,
+        5680635,
+        -35777355,
+        -20993007,
+        42437673,
+        -35737387,
+        -13736952,
+        44421495,
+        -20993007,
+        24999251,
+        -13579432,
+        26983073,
+        29293234,
+        -11246159,
+        27309412,
+        -20146457,
+        46731656,
+        -32567804,
+        -7570833,
+        44747834,
+        -31998188,
+        -18548242,
+        12716902,
+        -34680884,
+        10733080,
+        -38201484,
+        21388329,
+        -34774569,
+        -31774391,
+        19404507,
+        -33576376,
+        -35203777
+       ],
+       "nodes": 62574,
+       "sample": {
+        "mask": "010100100",
+        "pt": "NUTESSATDOINGFIRESENOEASTNORTHEASTMYSELENTSTHMADDIGYKRBBUTUPFORBERLINCLOCKNGWISHGYKKNOWOFLOWHMHEA",
+        "odd": "BEHIOPQRSVWYZ",
+        "alphabet": [
+         "GSJQCBTIMWUEFVDOXPKRAYLHNZ",
+         "GSJQCBNIMWUEFVDOXPKRAYLHTZ"
+        ],
+        "d": "DFVBZBXXD",
+        "b": "NEFSTODYV",
+        "rule": "NT"
+       },
+       "parts": [
+        26474083,
+        15913817,
+        4343756
+       ],
+       "lowest": [
+        [
+         -8829902,
+         91,
+         94,
+         "OWHM"
+        ],
+        [
+         -4964994,
+         79,
+         82,
+         "SHGY"
+        ],
+        [
+         -4917052,
+         43,
+         46,
+         "STHM"
+        ],
+        [
+         -3572778,
+         50,
+         53,
+         "IGYK"
+        ],
+        [
+         -2483907,
+         78,
+         81,
+         "ISHG"
+        ],
+        [
+         -2073592,
+         56,
+         59,
+         "BUTU"
+        ]
+       ]
+      },
+      "2_73": {
+       "best": 24011809,
+       "index": 77,
+       "passed": 30,
+       "scores": [
+        -6691112,
+        6499440,
+        17922499,
+        -5307720,
+        7135551,
+        19051257,
+        4674612,
+        15953011,
+        5310723,
+        17081769,
+        -2840176,
+        12355599,
+        22883051,
+        -1915326,
+        12314836,
+        24011809,
+        10530771,
+        20913563,
+        10490008,
+        22042321,
+        20883014,
+        10102499,
+        19754256,
+        10143262,
+        22852502,
+        -2302835,
+        11927327,
+        21723744,
+        -3227685,
+        11968090,
+        15922462,
+        4923214,
+        14793704,
+        4677460,
+        17891950,
+        -5695229,
+        6748042,
+        16763192,
+        -6889986,
+        6111931
+       ],
+       "nodes": 205633,
+       "sample": {
+        "mask": "001011010",
+        "pt": "TUTESSATPOINDFIRESENOEASTNORTHEASTMYSELENTSTHMAPPIDYKRBBUTUGFORBERLINCLOCKNDWISHDYKKNOWOFLOWHMHEA",
+        "odd": "BEGHIOQRSVWYZ",
+        "alphabet": [
+         "DSJQCBNIMWUEFVPOXGKRAYLHTZ",
+         "DSJQCBTIMWUEFVPOXGKRAYLHNZ"
+        ],
+        "d": "DFVBZBXXD",
+        "b": "NEFSTODYV",
+        "rule": "NT"
+       },
+       "parts": [
+        14075626,
+        6232832,
+        3703351
+       ],
+       "lowest": [
+        [
+         -3914463,
+         83,
+         84,
+         "KK"
+        ],
+        [
+         -2762172,
+         80,
+         81,
+         "HD"
+        ],
+        [
+         -2272465,
+         53,
+         54,
+         "KR"
+        ],
+        [
+         -2215823,
+         52,
+         53,
+         "YK"
+        ],
+        [
+         -2215823,
+         82,
+         83,
+         "YK"
+        ],
+        [
+         -1945810,
+         8,
+         9,
+         "TP"
+        ]
+       ]
+      },
+      "4_70": {
+       "best": 42621972,
+       "index": 77,
+       "passed": 8,
+       "scores": [
+        -33198862,
+        -33761920,
+        18514558,
+        -31953110,
+        -27565282,
+        20498380,
+        -33761920,
+        13101325,
+        -27565282,
+        15085147,
+        -28083748,
+        -13196045,
+        40638150,
+        -26505563,
+        -2093890,
+        42621972,
+        -13196045,
+        27326562,
+        -2093890,
+        29310384,
+        29310384,
+        -2093890,
+        27326562,
+        -13196045,
+        42621972,
+        -26505563,
+        -2093890,
+        40638150,
+        -28083748,
+        -13196045,
+        15085147,
+        -27565282,
+        13101325,
+        -33761920,
+        20498380,
+        -31953110,
+        -27565282,
+        18514558,
+        -33198862,
+        -33761920
+       ],
+       "nodes": 70524,
+       "sample": {
+        "mask": "001011010",
+        "pt": "TUTESSATDOINGFIRESENOEASTNORTHEASTMYSELENTSTHMADDIGYKRBBUTUPFORBERLINCLOCKNGWISHGYKKNOWOFLOWHMHEA",
+        "odd": "BEHIOPQRSVWYZ",
+        "alphabet": [
+         "GSJQCBNIMWUEFVDOXPKRAYLHTZ",
+         "GSJQCBTIMWUEFVDOXPKRAYLHNZ"
+        ],
+        "d": "DFVBZBXXD",
+        "b": "NEFSTODYV",
+        "rule": "NT"
+       },
+       "parts": [
+        22364399,
+        15913817,
+        4343756
+       ],
+       "lowest": [
+        [
+         -8829902,
+         91,
+         94,
+         "OWHM"
+        ],
+        [
+         -4964994,
+         79,
+         82,
+         "SHGY"
+        ],
+        [
+         -4917052,
+         43,
+         46,
+         "STHM"
+        ],
+        [
+         -3572778,
+         50,
+         53,
+         "IGYK"
+        ],
+        [
+         -2483907,
+         78,
+         81,
+         "ISHG"
+        ],
+        [
+         -2073592,
+         56,
+         59,
+         "BUTU"
+        ]
+       ]
+      },
+      "2_70": {
+       "best": 22811164,
+       "index": 77,
+       "passed": 36,
+       "scores": [
+        -6686710,
+        5642546,
+        17045147,
+        -5557655,
+        7084055,
+        18173905,
+        3817718,
+        15075659,
+        5259227,
+        16204417,
+        -3400641,
+        11498705,
+        21682406,
+        -2475791,
+        11457942,
+        22811164,
+        9673877,
+        19712918,
+        9633114,
+        20841676,
+        20841676,
+        9633114,
+        19712918,
+        9673877,
+        22811164,
+        -2475791,
+        11457942,
+        21682406,
+        -3400641,
+        11498705,
+        16204417,
+        5259227,
+        15075659,
+        3817718,
+        18173905,
+        -5557655,
+        7084055,
+        17045147,
+        -6686710,
+        5642546
+       ],
+       "nodes": 301608,
+       "sample": {
+        "mask": "001011010",
+        "pt": "TUTESSATPOINDFIRESENOEASTNORTHEASTMYSELENTSTHMAPPIDYKRBBUTUGFORBERLINCLOCKNDWISHDYKKNOWOFLOWHMHEA",
+        "odd": "BEGHIOQRSVWYZ",
+        "alphabet": [
+         "DSJQCBNIMWUEFVPOXGKRAYLHTZ",
+         "DSJQCBTIMWUEFVPOXGKRAYLHNZ"
+        ],
+        "d": "DFVBZBXXD",
+        "b": "NEFSTODYV",
+        "rule": "NT"
+       },
+       "parts": [
+        12874981,
+        6232832,
+        3703351
+       ],
+       "lowest": [
+        [
+         -3914463,
+         83,
+         84,
+         "KK"
+        ],
+        [
+         -2762172,
+         80,
+         81,
+         "HD"
+        ],
+        [
+         -2272465,
+         53,
+         54,
+         "KR"
+        ],
+        [
+         -2215823,
+         52,
+         53,
+         "YK"
+        ],
+        [
+         -2215823,
+         82,
+         83,
+         "YK"
+        ],
+        [
+         -1945810,
+         8,
+         9,
+         "TP"
+        ]
+       ]
+      }
+     }
+    }
+   }
+  },
+  "actual_shuffle": {
+   "cipher": "CLWGLWDWFGKUHIOBGUOFOFLRVQQPRNGKSSAHNUSTUDSSEKOADUTJBWKXWUJAQXONYPVTTMZFPKLIIZRKTJZCIBSTRQBZEKKBA",
+   "pairs": "CLWGLWDWFGKUHIOBGUOFLRVQQPRNGKSSAHNUSTUDEKOADUTJBWKXWUJAQXONYPVTTMZFPKLIIZRKZCIBRQBZKB",
+   "last": "A",
+   "conditions": {
+    "19": {
+     "count": 0,
+     "classes": [],
+     "ranking": {}
+    },
+    "23": {
+     "count": 0,
+     "classes": [],
+     "ranking": {}
+    },
+    "NT": {
+     "count": 0,
+     "classes": [],
+     "ranking": {}
+    }
+   }
+  },
+  "actual_filtered": {
+   "cipher": "FUOALCSDIIXLRLJBTDBZHFLRVQQPRNGKSSUIOGNHQKSSEKZKUTTJKCWBWWDFQWXNYPVTTMZFPKOUBGIOTJAGWZRASOAUEKKUB",
+   "pairs": "FUOALCSDIIXLRLJBTDBZHFLRVQQPRNGKSSUIOGNHQKEKZKUTTJKCWBWWDFQWXNYPVTTMZFPKOUBGIOAGWZRASOAUKU",
+   "last": "B",
+   "conditions": {
+    "19": {
+     "count": 0,
+     "classes": [],
+     "ranking": {}
+    },
+    "23": {
+     "count": 4,
+     "classes": [
+      [
+       16
+      ],
+      [
+       17
+      ],
+      [
+       18
+      ],
+      [
+       20
+      ]
+     ],
+     "ranking": {
+      "4_73": {
+       "best": -50813850,
+       "index": 17,
+       "passed": 0,
+       "scores": [
+        -61152841,
+        -50813850,
+        -57104888,
+        -58603825
+       ],
+       "nodes": 635959,
+       "sample": {
+        "mask": "001001000",
+        "pt": "KYSUKPWQJKPZTRVSUWUEYEASTNORTHEASTHPWUKESCSTIULUJBMQDNZRRTYWBLABERLINCLOCKZAYTHUMQHFQWVTXNXKIUSAN",
+        "odd": "BDEHIJOQRSWXZ",
+        "alphabet": [
+         "FSNHCBGIUXMEVDPWYZKRAQLJTO",
+         "FZUOYITWGJPBLDCQVHAENRMSKX"
+        ],
+        "d": "DFTBZBXDD",
+        "b": "NERSTSDIL",
+        "rule": "23"
+       },
+       "parts": [
+        -10066646,
+        -39406563,
+        -1340641
+       ],
+       "lowest": [
+        [
+         -8828212,
+         40,
+         43,
+         "ESCS"
+        ],
+        [
+         -7675475,
+         58,
+         61,
+         "TYWB"
+        ],
+        [
+         -7521401,
+         2,
+         5,
+         "YSUK"
+        ],
+        [
+         -6413837,
+         35,
+         37,
+         "HPW"
+        ],
+        [
+         -5462201,
+         44,
+         47,
+         "TIUL"
+        ],
+        [
+         -4813316,
+         43,
+         46,
+         "STIU"
+        ]
+       ]
+      },
+      "2_73": {
+       "best": -39545332,
+       "index": 20,
+       "passed": 0,
+       "scores": [
+        -40503325,
+        -44221037,
+        -44293626,
+        -39545332
+       ],
+       "nodes": 1612198,
+       "sample": {
+        "mask": "001011000",
+        "pt": "KXSAZYMIDKYFTFPSAMAEXEASTNORTHEASTHYMAKEDCSTJALADGVIGNFRRTKMBLUBERLINCLOCKFUKTHAVIHZISPTWNWKJADUN",
+        "odd": "BDEFGHIJMORSW",
+        "alphabet": [
+         "ZSNHCBQJAWVEPGYMXFKRUILDTO",
+         "ZFAOXJTMQDYBLGCIPHUENRVSKW"
+        ],
+        "d": "DFTBZBXDD",
+        "b": "NERSLSDIL",
+        "rule": "23"
+       },
+       "parts": [
+        -21208705,
+        -7321952,
+        -11014675
+       ],
+       "lowest": [
+        [
+         -7422448,
+         1,
+         2,
+         "KX"
+        ],
+        [
+         -7384922,
+         83,
+         84,
+         "HZ"
+        ],
+        [
+         -4395519,
+         19,
+         20,
+         "AE"
+        ],
+        [
+         -4060930,
+         91,
+         92,
+         "WK"
+        ],
+        [
+         -3781110,
+         92,
+         93,
+         "KJ"
+        ],
+        [
+         -3521326,
+         4,
+         5,
+         "AZ"
+        ]
+       ]
+      },
+      "4_70": {
+       "best": -46591452,
+       "index": 17,
+       "passed": 0,
+       "scores": [
+        -51832974,
+        -46591452,
+        -58859252,
+        -55403970
+       ],
+       "nodes": 431841,
+       "sample": {
+        "mask": "001001000",
+        "pt": "KGSPKFYQVKFZTRJSPYPEGEASTNORTHEASTHFYPKESCSTIPLPVBUQDNZRRTGYBLABERLINCLOCKZAGTHPUQHMQYJTXNXKIPSAN",
+        "odd": "BDEHIOQRSVXYZ",
+        "alphabet": [
+         "MSNHCBWIPXUEJDFYGZKRAQLVTO",
+         "MZPOGITYWVFBLDCQJHAENRUSKX"
+        ],
+        "d": "DFTBZBXDD",
+        "b": "NERSTSDIL",
+        "rule": "23"
+       },
+       "parts": [
+        -11458134,
+        -31350719,
+        -3782599
+       ],
+       "lowest": [
+        [
+         -8828212,
+         40,
+         43,
+         "ESCS"
+        ],
+        [
+         -6661560,
+         45,
+         48,
+         "IPLP"
+        ],
+        [
+         -5283984,
+         79,
+         82,
+         "HPUQ"
+        ],
+        [
+         -4679357,
+         4,
+         5,
+         "PK"
+        ],
+        [
+         -4648402,
+         75,
+         75,
+         "Z"
+        ],
+        [
+         -4615121,
+         57,
+         60,
+         "RTGY"
+        ]
+       ]
+      },
+      "2_70": {
+       "best": -29171582,
+       "index": 20,
+       "passed": 0,
+       "scores": [
+        -30733332,
+        -36060854,
+        -33882104,
+        -29171582
+       ],
+       "nodes": 510785,
+       "sample": {
+        "mask": "001011000",
+        "pt": "KXSAZYMIDKYFTFPSAMAEXEASTNORTHEASTHYMAKEDCSTJALADGVIGNFRRTKMBLUBERLINCLOCKFUKTHAVIHZISPTWNWKJADUN",
+        "odd": "BDEFGHIJMORSW",
+        "alphabet": [
+         "ZSNHCBQJAWVEPGYMXFKRUILDTO",
+         "ZFAOXJTMQDYBLGCIPHUENRVSKW"
+        ],
+        "d": "DFTBZBXDD",
+        "b": "NERSLSDIL",
+        "rule": "23"
+       },
+       "parts": [
+        -10834955,
+        -7321952,
+        -11014675
+       ],
+       "lowest": [
+        [
+         -7384922,
+         83,
+         84,
+         "HZ"
+        ],
+        [
+         -4395519,
+         19,
+         20,
+         "AE"
+        ],
+        [
+         -4060930,
+         91,
+         92,
+         "WK"
+        ],
+        [
+         -3781110,
+         92,
+         93,
+         "KJ"
+        ],
+        [
+         -3521326,
+         4,
+         5,
+         "AZ"
+        ],
+        [
+         -3371171,
+         44,
+         45,
+         "TJ"
+        ]
+       ]
+      }
+     }
+    },
+    "NT": {
+     "count": 0,
+     "classes": [],
+     "ranking": {}
+    }
+   }
+  },
+  "constructed_19_shuffle": {
+   "cipher": "GTKIJSWZOUAAIXRLJOGVVFLRVQQPRNGKSSVBYAWNTESSEKKTUTTJDNVUYSEHAKUNYPVTTMZFPKLFBFCUTJZICJXECQDTEKLXQ",
+   "pairs": "GTKIJSWZOUAAIXRLJOGVVFLRVQQPRNGKSSVBYAWNTEEKKTUTTJDNVUYSEHAKUNYPVTTMZFPKLFBFCUZICJXECQDTLX",
+   "last": "Q",
+   "conditions": {
+    "19": {
+     "count": 5,
+     "classes": [
+      [
+       0
+      ],
+      [
+       2
+      ],
+      [
+       6
+      ],
+      [
+       7
+      ],
+      [
+       8
+      ]
+     ],
+     "ranking": {
+      "4_73": {
+       "best": -39139749,
+       "index": 0,
+       "passed": 0,
+       "scores": [
+        -39139749,
+        -57050878,
+        -64548457,
+        -61950692,
+        -58818880
+       ],
+       "nodes": 1936663,
+       "sample": {
+        "mask": "000001011",
+        "pt": "RDGJLVRHPCPZDEYECXIHUEASTNORTHEASTFMOZOPXKSTMVHBQEJWUQJYRNQGDLDBERLINCLOCKTBLEQXJWZCSBJZEZYPMVVBP",
+        "odd": "BDEGHIMOPQRSW",
+        "alphabet": [
+         "ASZGCBUHVMXEYIFDJPKRNWLQTO",
+         "AELHKGFOXWUPZITMNBJSYQVRCD"
+        ],
+        "d": "DFRBZBXPD",
+        "b": "NEHSNWDWD",
+        "rule": "19"
+       },
+       "parts": [
+        -10495560,
+        -17246401,
+        -11397788
+       ],
+       "lowest": [
+        [
+         -7872484,
+         43,
+         46,
+         "STMV"
+        ],
+        [
+         -5181351,
+         77,
+         80,
+         "LEQX"
+        ],
+        [
+         -5090915,
+         1,
+         4,
+         "RDGJ"
+        ],
+        [
+         -5042432,
+         15,
+         18,
+         "YECX"
+        ],
+        [
+         -3458498,
+         84,
+         87,
+         "CSBJ"
+        ],
+        [
+         -2650594,
+         76,
+         79,
+         "BLEQ"
+        ]
+       ]
+      },
+      "2_73": {
+       "best": -43892786,
+       "index": 6,
+       "passed": 0,
+       "scores": [
+        -72015979,
+        -58046403,
+        -43892786,
+        -56080787,
+        -48094015
+       ],
+       "nodes": 5105341,
+       "sample": {
+        "mask": "000011011",
+        "pt": "RFWMMARHUCUDFOPECQXHVEASTNORTHEASTGJODOUGKSTJAHBYOMIVYMPRNSWFLFBERLINCLOCKTBMEYQMIDCSEMDEDPUJAKBU",
+        "odd": "BEFHIJORSUWXY",
+        "alphabet": [
+         "ZSDWCBVHAJQEPXGFMUKRNILYTO",
+         "ZELHKWGOQIVUDXTJNBMSPYARCF"
+        ],
+        "d": "DFRBZBXPD",
+        "b": "NEHSRWDWD",
+        "rule": "19"
+       },
+       "parts": [
+        -18028593,
+        -8289870,
+        -17574323
+       ],
+       "lowest": [
+        [
+         -8492632,
+         18,
+         19,
+         "QX"
+        ],
+        [
+         -5448110,
+         80,
+         81,
+         "QM"
+        ],
+        [
+         -4674664,
+         20,
+         21,
+         "HV"
+        ],
+        [
+         -4666826,
+         92,
+         93,
+         "UJ"
+        ],
+        [
+         -3821555,
+         41,
+         42,
+         "GK"
+        ],
+        [
+         -3371171,
+         44,
+         45,
+         "TJ"
+        ]
+       ]
+      },
+      "4_70": {
+       "best": -42340072,
+       "index": 0,
+       "passed": 0,
+       "scores": [
+        -42340072,
+        -50234559,
+        -68079982,
+        -63574615,
+        -54299268
+       ],
+       "nodes": 842747,
+       "sample": {
+        "mask": "000001011",
+        "pt": "RDFGLYRHPCPZDEJECXIHUEASTNORTHEASTMWOZOPXKSTWYHBQEGVUQGJRNQFDLDBERLINCLOCKTBLEQXGVZCSBGZEZJPWYYBP",
+        "odd": "BDEFHIOPQRSVW",
+        "alphabet": [
+         "ASZFCBUHYWXEJIMDGPKRNVLQTO",
+         "AELHKFMOXVUPZITWNBGSJQYRCD"
+        ],
+        "d": "DFRBZBXPD",
+        "b": "NEHSNWDWD",
+        "rule": "19"
+       },
+       "parts": [
+        -7358425,
+        -23100608,
+        -11881039
+       ],
+       "lowest": [
+        [
+         -8301961,
+         43,
+         46,
+         "STWY"
+        ],
+        [
+         -8186828,
+         15,
+         18,
+         "JECX"
+        ],
+        [
+         -5993961,
+         35,
+         38,
+         "MWOZ"
+        ],
+        [
+         -5181351,
+         77,
+         80,
+         "LEQX"
+        ],
+        [
+         -3458498,
+         84,
+         87,
+         "CSBG"
+        ],
+        [
+         -3305996,
+         5,
+         8,
+         "LYRH"
+        ]
+       ]
+      },
+      "2_70": {
+       "best": -37013876,
+       "index": 6,
+       "passed": 0,
+       "scores": [
+        -64757209,
+        -48784279,
+        -37013876,
+        -41984180,
+        -47107044
+       ],
+       "nodes": 3681343,
+       "sample": {
+        "mask": "000011011",
+        "pt": "RPXDDARHUCUMPOFECJZHVEASTNORTHEASTGWOMOUGKSTWAHBYODIVYDFRNSXPLPBERLINCLOCKTBDEYJDIMCSEDMEMFUWAKBU",
+        "odd": "BEHIOPRSUWXYZ",
+        "alphabet": [
+         "QSMXCBVHAWJEFZGPDUKRNILYTO",
+         "QELHKXGOJIVUMZTWNBDSFYARCP"
+        ],
+        "d": "DFRBZBXPD",
+        "b": "NEHSRWDWD",
+        "rule": "19"
+       },
+       "parts": [
+        -17474036,
+        -7574349,
+        -11965491
+       ],
+       "lowest": [
+        [
+         -8738526,
+         18,
+         19,
+         "JZ"
+        ],
+        [
+         -7464635,
+         59,
+         60,
+         "SX"
+        ],
+        [
+         -6066212,
+         17,
+         18,
+         "CJ"
+        ],
+        [
+         -4674664,
+         20,
+         21,
+         "HV"
+        ],
+        [
+         -4344077,
+         80,
+         81,
+         "JD"
+        ],
+        [
+         -3821555,
+         41,
+         42,
+         "GK"
+        ]
+       ]
+      }
+     }
+    },
+    "23": {
+     "count": 3,
+     "classes": [
+      [
+       17
+      ],
+      [
+       18
+      ],
+      [
+       20
+      ]
+     ],
+     "ranking": {
+      "4_73": {
+       "best": -39787173,
+       "index": 17,
+       "passed": 0,
+       "scores": [
+        -39787173,
+        -54238508,
+        -42829336
+       ],
+       "nodes": 354727,
+       "sample": {
+        "mask": "001001000",
+        "pt": "RUEJJYRZHCZVUBKETYPIAEASTNORTHEASTCIONUZCDSTIQIBWBXFDPJVSAZWUXZBERLINCLOCKKBJIWGXFNQSOXNRCVZIQNRZ",
+        "odd": "BEFHIMOPRSUWZ",
+        "alphabet": [
+         "YSNHCBDIQMXEVPGUJZKRAFLWTO",
+         "YZQOJITUDWGBLPCFVHAENRXSKM"
+        ],
+        "d": "DFTBZBXDD",
+        "b": "NERSTSDIL",
+        "rule": "23"
+       },
+       "parts": [
+        -6140543,
+        -21696473,
+        -11950157
+       ],
+       "lowest": [
+        [
+         -6535911,
+         37,
+         40,
+         "ONUZ"
+        ],
+        [
+         -5999700,
+         75,
+         77,
+         "KBJ"
+        ],
+        [
+         -5555639,
+         44,
+         47,
+         "TIQI"
+        ],
+        [
+         -5501501,
+         43,
+         46,
+         "STIQ"
+        ],
+        [
+         -3329453,
+         2,
+         5,
+         "UEJJ"
+        ],
+        [
+         -2528801,
+         47,
+         50,
+         "IBWB"
+        ]
+       ]
+      },
+      "2_73": {
+       "best": -48672054,
+       "index": 18,
+       "passed": 0,
+       "scores": [
+        -68838378,
+        -48672054,
+        -77024158
+       ],
+       "nodes": 4209696,
+       "sample": {
+        "mask": "001011000",
+        "pt": "RDEMJWRFHCFYDDKETWQUJEASTNORTHEASTCUONDFTPSTUGUBIDAXPQMYSJEIDAFBERLINCLOCKKBJUIVAXNGSFANRCYFUGMRF",
+        "odd": "BDEFHIOQRSUXZ",
+        "alphabet": [
+         "WSNHCBPUGZAEYQVDMFKRJXLITO",
+         "WFGOMUTDPIVBLQCXYHJENRASKZ"
+        ],
+        "d": "DFTBZBXDD",
+        "b": "NERSRSDIL",
+        "rule": "23"
+       },
+       "parts": [
+        -23073038,
+        -13254835,
+        -12344181
+       ],
+       "lowest": [
+        [
+         -5448110,
+         54,
+         55,
+         "QM"
+        ],
+        [
+         -5179149,
+         53,
+         54,
+         "PQ"
+        ],
+        [
+         -4907496,
+         18,
+         19,
+         "WQ"
+        ],
+        [
+         -4666826,
+         20,
+         21,
+         "UJ"
+        ],
+        [
+         -4344077,
+         5,
+         6,
+         "JW"
+        ],
+        [
+         -4172625,
+         10,
+         11,
+         "CF"
+        ]
+       ]
+      },
+      "4_70": {
+       "best": -41658836,
+       "index": 17,
+       "passed": 0,
+       "scores": [
+        -41658836,
+        -56752776,
+        -47196250
+       ],
+       "nodes": 666797,
+       "sample": {
+        "mask": "001001000",
+        "pt": "RWEFFURZHCZVWBKETUPIAEASTNORTHEASTCIONWZCDSTIQIBJBXGDPFVSAZJWXZBERLINCLOCKKBFIJMXGNQSOXNRCVZIQNRZ",
+        "odd": "BEGHIJOPRSWYZ",
+        "alphabet": [
+         "USNHCBDIQYXEVPMWFZKRAGLJTO",
+         "UZQOFITWDJMBLPCGVHAENRXSKY"
+        ],
+        "d": "DFTBZBXDD",
+        "b": "NERSTSDIL",
+        "rule": "23"
+       },
+       "parts": [
+        -8278476,
+        -18633860,
+        -14746500
+       ],
+       "lowest": [
+        [
+         -9060081,
+         37,
+         40,
+         "ONWZ"
+        ],
+        [
+         -5999700,
+         75,
+         77,
+         "KBF"
+        ],
+        [
+         -5555639,
+         44,
+         47,
+         "TIQI"
+        ],
+        [
+         -5501501,
+         43,
+         46,
+         "STIQ"
+        ],
+        [
+         -3145838,
+         5,
+         8,
+         "FURZ"
+        ],
+        [
+         -2796343,
+         6,
+         9,
+         "URZH"
+        ]
+       ]
+      },
+      "2_70": {
+       "best": -50390960,
+       "index": 18,
+       "passed": 0,
+       "scores": [
+        -69707658,
+        -50390960,
+        -79300380
+       ],
+       "nodes": 4970379,
+       "sample": {
+        "mask": "001011000",
+        "pt": "RDEMJWRFHCFYDDKETWQUJEASTNORTHEASTCUONDFTPSTUGUBIDAXPQMYSJEIDAFBERLINCLOCKKBJUIVAXNGSFANRCYFUGMRF",
+        "odd": "BDEFHIOQRSUXZ",
+        "alphabet": [
+         "WSNHCBPUGZAEYQVDMFKRJXLITO",
+         "WFGOMUTDPIVBLQCXYHJENRASKZ"
+        ],
+        "d": "DFTBZBXDD",
+        "b": "NERSRSDIL",
+        "rule": "23"
+       },
+       "parts": [
+        -24791944,
+        -13254835,
+        -12344181
+       ],
+       "lowest": [
+        [
+         -5448110,
+         54,
+         55,
+         "QM"
+        ],
+        [
+         -5179149,
+         53,
+         54,
+         "PQ"
+        ],
+        [
+         -4907496,
+         18,
+         19,
+         "WQ"
+        ],
+        [
+         -4666826,
+         20,
+         21,
+         "UJ"
+        ],
+        [
+         -4344077,
+         5,
+         6,
+         "JW"
+        ],
+        [
+         -4172625,
+         10,
+         11,
+         "CF"
+        ]
+       ]
+      }
+     }
+    },
+    "NT": {
+     "count": 56,
+     "classes": [
+      [
+       21,
+       32,
+       43,
+       52,
+       61,
+       72,
+       83,
+       92,
+       107,
+       117,
+       127,
+       137,
+       147,
+       157,
+       167,
+       177
+      ],
+      [
+       23,
+       44,
+       63,
+       84,
+       118,
+       139,
+       158,
+       179
+      ],
+      [
+       24,
+       45,
+       64,
+       85,
+       119,
+       140,
+       159,
+       180
+      ],
+      [
+       31,
+       42,
+       71,
+       82,
+       116,
+       126,
+       156,
+       166
+      ],
+      [
+       34,
+       53,
+       74,
+       93,
+       108,
+       129,
+       148,
+       169
+      ],
+      [
+       35,
+       54,
+       75,
+       94,
+       109,
+       130,
+       149,
+       170
+      ]
+     ],
+     "ranking": {
+      "4_73": {
+       "best": -39130724,
+       "index": 24,
+       "passed": 0,
+       "scores": [
+        -46111546,
+        -57538988,
+        -39130724,
+        -62646243,
+        -59117173,
+        -39130724
+       ],
+       "nodes": 495873,
+       "sample": {
+        "mask": "000001000",
+        "pt": "ROBAJCRQRCQYOSTETADMYEASTNORTHEASTCHUNEQYJSTHVMDHSYXZIAJHWDDOGMBERLINCLOCKWBJFHPYXNLSXYNRWJQHVTUQ",
+        "odd": "BDEFHIMOQRSUX",
+        "alphabet": [
+         "YSNICBZMVFGEJDPOAQKRWXLHTU",
+         "YSTICBZMVFGEJDPOAQKRWXLHNU"
+        ],
+        "d": "DFVBZBXDD",
+        "b": "NEFSXODIV",
+        "rule": "NT"
+       },
+       "parts": [
+        -5777386,
+        -24559949,
+        -8793389
+       ],
+       "lowest": [
+        [
+         -7589803,
+         2,
+         5,
+         "OBAJ"
+        ],
+        [
+         -6172664,
+         75,
+         77,
+         "WBJ"
+        ],
+        [
+         -6009041,
+         43,
+         46,
+         "STHV"
+        ],
+        [
+         -5494327,
+         38,
+         41,
+         "NEQY"
+        ],
+        [
+         -5394676,
+         44,
+         47,
+         "THVM"
+        ],
+        [
+         -4072309,
+         49,
+         52,
+         "HSYX"
+        ]
+       ]
+      },
+      "2_73": {
+       "best": -36607186,
+       "index": 31,
+       "passed": 0,
+       "scores": [
+        -40953985,
+        -42451836,
+        -45759067,
+        -36607186,
+        -40380399,
+        -45441035
+       ],
+       "nodes": 3363673,
+       "sample": {
+        "mask": "000011000",
+        "pt": "ROBULCRWRCWAOETETUIVAEASTNORTHEASTCHYNEWFGSTHZVIHEAMPQUGHDHIOFVBERLINCLOCKDBLXHJAMNLSBANRDGWHZZYW",
+        "odd": "BEHIMOQRSVWXY",
+        "alphabet": [
+         "ASNQCBPVZXFEGIJOUWKRDMLHTY",
+         "ASTQCBPVZXFEGIJOUWKRDMLHNY"
+        ],
+        "d": "DFVBZBXDD",
+        "b": "NEFSNODIV",
+        "rule": "NT"
+       },
+       "parts": [
+        -8180917,
+        -10801001,
+        -17625268
+       ],
+       "lowest": [
+        [
+         -7384922,
+         45,
+         46,
+         "HZ"
+        ],
+        [
+         -7384922,
+         93,
+         94,
+         "HZ"
+        ],
+        [
+         -5179149,
+         53,
+         54,
+         "PQ"
+        ],
+        [
+         -5052136,
+         77,
+         78,
+         "LX"
+        ],
+        [
+         -4617526,
+         79,
+         80,
+         "HJ"
+        ],
+        [
+         -4022139,
+         10,
+         11,
+         "CW"
+        ]
+       ]
+      },
+      "4_70": {
+       "best": -41922549,
+       "index": 24,
+       "passed": 0,
+       "scores": [
+        -47270724,
+        -60567608,
+        -41922549,
+        -65050567,
+        -62145793,
+        -41922549
+       ],
+       "nodes": 492500,
+       "sample": {
+        "mask": "000001000",
+        "pt": "ROBAZCRQRCQYOSTETADMYEASTNORTHEASTCHUNEQYZSTHVMDHSYXPIAZHWDDOGMBERLINCLOCKWBZFHJYXNLSXYNRWZQHVTUQ",
+        "odd": "BDEFHIMOQRSUX",
+        "alphabet": [
+         "YSNICBPMVFGEZDJOAQKRWXLHTU",
+         "YSTICBPMVFGEZDJOAQKRWXLHNU"
+        ],
+        "d": "DFVBZBXDD",
+        "b": "NEFSXODIV",
+        "rule": "NT"
+       },
+       "parts": [
+        -10421784,
+        -22707376,
+        -8793389
+       ],
+       "lowest": [
+        [
+         -6172664,
+         75,
+         77,
+         "WBZ"
+        ],
+        [
+         -6009041,
+         43,
+         46,
+         "STHV"
+        ],
+        [
+         -5494327,
+         38,
+         41,
+         "NEQY"
+        ],
+        [
+         -5394676,
+         44,
+         47,
+         "THVM"
+        ],
+        [
+         -4072309,
+         49,
+         52,
+         "HSYX"
+        ],
+        [
+         -3521326,
+         4,
+         5,
+         "AZ"
+        ]
+       ]
+      },
+      "2_70": {
+       "best": -38769547,
+       "index": 31,
+       "passed": 0,
+       "scores": [
+        -41710552,
+        -44614197,
+        -46057013,
+        -38769547,
+        -42542760,
+        -45738981
+       ],
+       "nodes": 4665350,
+       "sample": {
+        "mask": "000011000",
+        "pt": "ROBULCRWRCWAOETETUIVAEASTNORTHEASTCHYNEWFGSTHZVIHEAMPQUGHDHIOFVBERLINCLOCKDBLXHJAMNLSBANRDGWHZZYW",
+        "odd": "BEHIMOQRSVWXY",
+        "alphabet": [
+         "ASNQCBPVZXFEGIJOUWKRDMLHTY",
+         "ASTQCBPVZXFEGIJOUWKRDMLHNY"
+        ],
+        "d": "DFVBZBXDD",
+        "b": "NEFSNODIV",
+        "rule": "NT"
+       },
+       "parts": [
+        -10343278,
+        -10801001,
+        -17625268
+       ],
+       "lowest": [
+        [
+         -7384922,
+         45,
+         46,
+         "HZ"
+        ],
+        [
+         -7384922,
+         93,
+         94,
+         "HZ"
+        ],
+        [
+         -5179149,
+         53,
+         54,
+         "PQ"
+        ],
+        [
+         -5052136,
+         77,
+         78,
+         "LX"
+        ],
+        [
+         -4617526,
+         79,
+         80,
+         "HJ"
+        ],
+        [
+         -4022139,
+         10,
+         11,
+         "CW"
+        ]
+       ]
+      }
+     }
+    }
+   }
+  },
+  "constructed_19_filtered": {
+   "cipher": "TEXTOUITCHKEOIVVAUQTQFLRVQQPRNGKSSIALFJUGFSSEKXUJVTJJDDVBZCZXLSNYPVTTMZFPKNCURLTTJNSWYEAKKAYEKBWG",
+   "pairs": "TEXTOUITCHKEOIVVAUQTQFLRVQQPRNGKSSIALFJUGFEKXUJVTJJDDVBZCZXLSNYPVTTMZFPKNCURLTNSWYEAKKAYBW",
+   "last": "G",
+   "conditions": {
+    "19": {
+     "count": 0,
+     "classes": [],
+     "ranking": {}
+    },
+    "23": {
+     "count": 0,
+     "classes": [],
+     "ranking": {}
+    },
+    "NT": {
+     "count": 56,
+     "classes": [
+      [
+       21,
+       32
+      ],
+      [
+       22
+      ],
+      [
+       24,
+       35
+      ],
+      [
+       25,
+       28
+      ],
+      [
+       33
+      ],
+      [
+       36,
+       39
+      ],
+      [
+       61,
+       72
+      ],
+      [
+       62
+      ],
+      [
+       64,
+       75
+      ],
+      [
+       65,
+       68
+      ],
+      [
+       73
+      ],
+      [
+       76,
+       79
+      ],
+      [
+       83,
+       92
+      ],
+      [
+       85,
+       94
+      ],
+      [
+       86,
+       89
+      ],
+      [
+       95,
+       98
+      ],
+      [
+       101,
+       104
+      ],
+      [
+       107,
+       117
+      ],
+      [
+       109,
+       119
+      ],
+      [
+       110,
+       113
+      ],
+      [
+       120,
+       123
+      ],
+      [
+       127,
+       137
+      ],
+      [
+       128
+      ],
+      [
+       130,
+       140
+      ],
+      [
+       131,
+       134
+      ],
+      [
+       138
+      ],
+      [
+       160,
+       163
+      ],
+      [
+       167,
+       177
+      ],
+      [
+       168
+      ],
+      [
+       170,
+       180
+      ],
+      [
+       171,
+       174
+      ],
+      [
+       178
+      ]
+     ],
+     "ranking": {
+      "4_73": {
+       "best": -30716596,
+       "index": 120,
+       "passed": 0,
+       "scores": [
+        -56482780,
+        -79002957,
+        -55645230,
+        -35661789,
+        -76115327,
+        -34085144,
+        -54504165,
+        -79153822,
+        -60384759,
+        -36581468,
+        -76676862,
+        -31541763,
+        -55016064,
+        -54902187,
+        -32142735,
+        -32142735,
+        -31317568,
+        -60321536,
+        -53536456,
+        -31317568,
+        -30716596,
+        -57492213,
+        -72871598,
+        -58878187,
+        -35632201,
+        -76415797,
+        -33259977,
+        -58483032,
+        -72661797,
+        -54294462,
+        -35093842,
+        -76264932
+       ],
+       "nodes": 1133895,
+       "sample": {
+        "mask": "010100100",
+        "pt": "TXKSZTBJDVSCJMTJBLHBJEASTNORTHEASTRLADNTQZSTHMYPAIXJXRNZXSDBABBBERLINCLOCKLFSJNRXJGTJTDTZPQLHMUND",
+        "odd": "BDEHIJOQRSVWZ",
+        "alphabet": [
+         "XSFWCBTDMQUEAZPOGVKRYJLHNI",
+         "XSFWCBNDMQUEAZPOGVKRYJLHTI"
+        ],
+        "d": "DFVBZBXXD",
+        "b": "NEFSBODYV",
+        "rule": "NT"
+       },
+       "parts": [
+        -8920754,
+        -17065433,
+        -4730409
+       ],
+       "lowest": [
+        [
+         -7694974,
+         1,
+         2,
+         "TX"
+        ],
+        [
+         -5668022,
+         39,
+         42,
+         "NTQZ"
+        ],
+        [
+         -4917052,
+         43,
+         46,
+         "STHM"
+        ],
+        [
+         -2847563,
+         48,
+         51,
+         "PAIX"
+        ],
+        [
+         -2576251,
+         75,
+         78,
+         "LFSJ"
+        ],
+        [
+         -2162438,
+         49,
+         52,
+         "AIXJ"
+        ]
+       ]
+      },
+      "2_73": {
+       "best": -19598240,
+       "index": 22,
+       "passed": 0,
+       "scores": [
+        -51453534,
+        -19598240,
+        -46992426,
+        -41575010,
+        -23072802,
+        -44376917,
+        -51704621,
+        -20076705,
+        -47663744,
+        -35977958,
+        -23970345,
+        -38779865,
+        -51998955,
+        -46363528,
+        -38500207,
+        -41302114,
+        -42824448,
+        -50927857,
+        -43719596,
+        -40022541,
+        -41443604,
+        -49060689,
+        -25106186,
+        -47094421,
+        -39430940,
+        -21212546,
+        -42664829,
+        -48809602,
+        -24208643,
+        -45585214,
+        -41168426,
+        -20734081
+       ],
+       "nodes": 4952548,
+       "sample": {
+        "mask": "000001000",
+        "pt": "MWKSPMBEGFSCICMIOLHBIEASTNORTHEASTFLDGTTBYSTHAQUDIWIDRTYWSVBDEBBERLINCLOCKLNHIMYWIXMINGTSUPLHAMNG",
+        "odd": "BEFGHIOPRSVYZ",
+        "alphabet": [
+         "WSNVCBMGAPJEDYUOXFKRQILHTZ",
+         "WSTVCBMGAPJEDYUOXFKRQILHNZ"
+        ],
+        "d": "DFVBZBXDD",
+        "b": "NEFSFODIV",
+        "rule": "NT"
+       },
+       "parts": [
+        -15393108,
+        -6680445,
+        2475313
+       ],
+       "lowest": [
+        [
+         -6519796,
+         59,
+         60,
+         "VB"
+        ],
+        [
+         -4100348,
+         14,
+         15,
+         "CM"
+        ],
+        [
+         -4060930,
+         2,
+         3,
+         "WK"
+        ],
+        [
+         -3979534,
+         46,
+         47,
+         "AQ"
+        ],
+        [
+         -3521064,
+         60,
+         61,
+         "BD"
+        ],
+        [
+         -3128787,
+         82,
+         83,
+         "IX"
+        ]
+       ]
+      },
+      "4_70": {
+       "best": -28599982,
+       "index": 160,
+       "passed": 0,
+       "scores": [
+        -48075558,
+        -69444092,
+        -51667769,
+        -31257580,
+        -69297676,
+        -30003007,
+        -46045771,
+        -71467190,
+        -55486761,
+        -28689173,
+        -70444177,
+        -28689173,
+        -46117329,
+        -50924726,
+        -29870572,
+        -30414213,
+        -29011188,
+        -51422801,
+        -49661045,
+        -29011188,
+        -28857191,
+        -48934936,
+        -70212887,
+        -53312936,
+        -28857191,
+        -72626092,
+        -28599982,
+        -50075810,
+        -67654190,
+        -49831176,
+        -31209277,
+        -69612110
+       ],
+       "nodes": 901494,
+       "sample": {
+        "mask": "011100100",
+        "pt": "TVKSQTBJDZSCJMTJBLHBJEASTNORTHEASTRLADTTXQSTHMYWAIVJVRNQVSDBABBBERLINCLOCKLFSJNRVJGNJTDTQWXLHMUND",
+        "odd": "BDEHIJOPQRSXZ",
+        "alphabet": [
+         "VSFPCBTDMXUEAQWOGZKRYJLHNI",
+         "VSFPCBNDMXUEAQWOGZKRYJLHTI"
+        ],
+        "d": "DFVBZBXXD",
+        "b": "NEFSBODYV",
+        "rule": "NT"
+       },
+       "parts": [
+        -7241943,
+        -16627630,
+        -4730409
+       ],
+       "lowest": [
+        [
+         -8885175,
+         37,
+         40,
+         "ADTT"
+        ],
+        [
+         -4917052,
+         43,
+         46,
+         "STHM"
+        ],
+        [
+         -4403901,
+         49,
+         52,
+         "AIVJ"
+        ],
+        [
+         -2957194,
+         4,
+         5,
+         "SQ"
+        ],
+        [
+         -2618887,
+         4,
+         6,
+         "SQT"
+        ],
+        [
+         -2576251,
+         75,
+         78,
+         "LFSJ"
+        ]
+       ]
+      },
+      "2_70": {
+       "best": -13839245,
+       "index": 22,
+       "passed": 0,
+       "scores": [
+        -45570958,
+        -13839245,
+        -41804278,
+        -37758353,
+        -17656013,
+        -39611384,
+        -45822045,
+        -14317710,
+        -42055365,
+        -32161301,
+        -18211350,
+        -34963208,
+        -46254292,
+        -40755149,
+        -32752902,
+        -35554809,
+        -36890694,
+        -45045281,
+        -38111217,
+        -34088787,
+        -36299093,
+        -43178113,
+        -19347191,
+        -41486042,
+        -33497186,
+        -15453551,
+        -37694174,
+        -42927026,
+        -18791854,
+        -40805876,
+        -36197771,
+        -14975086
+       ],
+       "nodes": 4594692,
+       "sample": {
+        "mask": "000001000",
+        "pt": "MWKSPMBEGFSCICMIOLHBIEASTNORTHEASTFLDGTTBYSTHAQUDIWIDRTYWSVBDEBBERLINCLOCKLNHIMYWIXMINGTSUPLHAMNG",
+        "odd": "BEFGHIOPRSVYZ",
+        "alphabet": [
+         "WSNVCBMGAPJEDYUOXFKRQILHTZ",
+         "WSTVCBMGAPJEDYUOXFKRQILHNZ"
+        ],
+        "d": "DFVBZBXDD",
+        "b": "NEFSFODIV",
+        "rule": "NT"
+       },
+       "parts": [
+        -9634113,
+        -6680445,
+        2475313
+       ],
+       "lowest": [
+        [
+         -6519796,
+         59,
+         60,
+         "VB"
+        ],
+        [
+         -4100348,
+         14,
+         15,
+         "CM"
+        ],
+        [
+         -3979534,
+         46,
+         47,
+         "AQ"
+        ],
+        [
+         -3521064,
+         60,
+         61,
+         "BD"
+        ],
+        [
+         -3128787,
+         82,
+         83,
+         "IX"
+        ],
+        [
+         -2438754,
+         58,
+         59,
+         "SV"
+        ]
+       ]
+      }
+     }
+    }
+   }
+  },
+  "constructed_23_shuffle": {
+   "cipher": "GOJNHJUBYHVFZAHKBLSKHFLRVQQPRNGKSSJIBIWBAQSSEKEIZNTJCZIJYYKYJKCNYPVTTMZFPKHYHENRTJGXELISSXGKEKJUV",
+   "pairs": "GOJNHJUBYHVFZAHKBLSKHFLRVQQPRNGKSSJIBIWBAQEKEIZNTJCZIJYYKYJKCNYPVTTMZFPKHYHENRGXELISSXJU",
+   "last": "V",
+   "conditions": {
+    "19": {
+     "count": 0,
+     "classes": [],
+     "ranking": {}
+    },
+    "23": {
+     "count": 0,
+     "classes": [],
+     "ranking": {}
+    },
+    "NT": {
+     "count": 0,
+     "classes": [],
+     "ranking": {}
+    }
+   }
+  },
+  "constructed_23_filtered": {
+   "cipher": "BJSCYKZYYWHGLIBEBUJHJFLRVQQPRNGKSSEGCJANJYSSEKAHRITJLOKFUQVBKSZNYPVTTMZFPKKXYEHITJJSNZKVGHXIEKNIH",
+   "pairs": "BJSCYKZYYWHGLIBEBUJHJFLRVQQPRNGKSSEGCJANJYEKAHRITJLOKFUQVBKSZNYPVTTMZFPKKXYEHIJSNZKVGHXINI",
+   "last": "H",
+   "conditions": {
+    "19": {
+     "count": 4,
+     "classes": [
+      [
+       0
+      ],
+      [
+       4
+      ],
+      [
+       5
+      ],
+      [
+       6
+      ]
+     ],
+     "ranking": {
+      "4_73": {
+       "best": -42156088,
+       "index": 0,
+       "passed": 0,
+       "scores": [
+        -42156088,
+        -46065928,
+        -54974604,
+        -54868781
+       ],
+       "nodes": 701398,
+       "sample": {
+        "mask": "000001011",
+        "pt": "MBEWETLLPFTJKLKCNTURNEASTNORTHEASTXGQEQZACSTXJPRNAUDUJBPVKMVOFKBERLINCLOCKPPRAYJUDGMGDQRQHFFXJWLJ",
+        "odd": "BDEHIOPQRSVXZ",
+        "alphabet": [
+         "ASYQCBFHJXWEGIMVUZKRNDLPTO",
+         "AELHKQMOWDFZYITXNBUSGPJRCV"
+        ],
+        "d": "DFRBZBXPD",
+        "b": "NEHSNWDWD",
+        "rule": "19"
+       },
+       "parts": [
+        -22991617,
+        -19185336,
+        20865
+       ],
+       "lowest": [
+        [
+         -7427602,
+         5,
+         8,
+         "ETLL"
+        ],
+        [
+         -6185417,
+         82,
+         85,
+         "DGMG"
+        ],
+        [
+         -5478393,
+         42,
+         45,
+         "CSTX"
+        ],
+        [
+         -5223677,
+         8,
+         11,
+         "LPFT"
+        ],
+        [
+         -3931826,
+         14,
+         17,
+         "LKCN"
+        ],
+        [
+         -3931826,
+         51,
+         54,
+         "UDUJ"
+        ]
+       ]
+      },
+      "2_73": {
+       "best": -37135587,
+       "index": 6,
+       "passed": 0,
+       "scores": [
+        -64653817,
+        -55987004,
+        -60238387,
+        -37135587
+       ],
+       "nodes": 4719717,
+       "sample": {
+        "mask": "000011011",
+        "pt": "UBEXOTLLYFTAKMKCNTMRNEASTNORTHEASTWGDEDJACSTWAYRNAMIMABYPKFPOFKBERLINCLOCKYYWZVAMIGUGBDRDHFFWAULA",
+        "odd": "BDEHIJOPQRSWY",
+        "alphabet": [
+         "ZSVDCBFHAWXEGQUPMJKRNILYTO",
+         "ZELHKDUOXIFJVQTWNBMSGYARCP"
+        ],
+        "d": "DFRBZBXPD",
+        "b": "NEHSRWDWD",
+        "rule": "19"
+       },
+       "parts": [
+        -10716635,
+        -11227947,
+        -15191005
+       ],
+       "lowest": [
+        [
+         -7457197,
+         77,
+         78,
+         "WZ"
+        ],
+        [
+         -4769951,
+         16,
+         17,
+         "CN"
+        ],
+        [
+         -4679357,
+         57,
+         58,
+         "PK"
+        ],
+        [
+         -4640182,
+         14,
+         15,
+         "MK"
+        ],
+        [
+         -3542540,
+         62,
+         63,
+         "FK"
+        ],
+        [
+         -3521064,
+         86,
+         87,
+         "BD"
+        ]
+       ]
+      },
+      "4_70": {
+       "best": -41451714,
+       "index": 0,
+       "passed": 0,
+       "scores": [
+        -41451714,
+        -42910411,
+        -51286105,
+        -53363596
+       ],
+       "nodes": 303945,
+       "sample": {
+        "mask": "000001011",
+        "pt": "MBEWETLLPFTJKLKCNTURNEASTNORTHEASTXGQEQZACSTXJPRNAUDUJBPVKMVOFKBERLINCLOCKPPRAYJUDGMGDQRQHFFXJWLJ",
+        "odd": "BDEHIOPQRSVXZ",
+        "alphabet": [
+         "ASYQCBFHJXWEGIMVUZKRNDLPTO",
+         "AELHKQMOWDFZYITXNBUSGPJRCV"
+        ],
+        "d": "DFRBZBXPD",
+        "b": "NEHSNWDWD",
+        "rule": "19"
+       },
+       "parts": [
+        -22287243,
+        -19185336,
+        20865
+       ],
+       "lowest": [
+        [
+         -7427602,
+         5,
+         8,
+         "ETLL"
+        ],
+        [
+         -6185417,
+         82,
+         85,
+         "DGMG"
+        ],
+        [
+         -5478393,
+         42,
+         45,
+         "CSTX"
+        ],
+        [
+         -5223677,
+         8,
+         11,
+         "LPFT"
+        ],
+        [
+         -3931826,
+         14,
+         17,
+         "LKCN"
+        ],
+        [
+         -3931826,
+         51,
+         54,
+         "UDUJ"
+        ]
+       ]
+      },
+      "2_70": {
+       "best": -36406081,
+       "index": 6,
+       "passed": 0,
+       "scores": [
+        -63732130,
+        -50273707,
+        -55091222,
+        -36406081
+       ],
+       "nodes": 2979379,
+       "sample": {
+        "mask": "000011011",
+        "pt": "PBEJOTLLYFTAKDKCNTDRNEASTNORTHEASTWMUEUZACSTWAYRNADIDABYGKFGOFKBERLINCLOCKYYWXVADIMPMBURUHFFWAPLA",
+        "odd": "BEGHIOQRSUWYZ",
+        "alphabet": [
+         "XSVUCBFHAWJEMQPGDZKRNILYTO",
+         "XELHKUPOJIFZVQTWNBDSMYARCG"
+        ],
+        "d": "DFRBZBXPD",
+        "b": "NEHSRWDWD",
+        "rule": "19"
+       },
+       "parts": [
+        -10171750,
+        -15727276,
+        -10507055
+       ],
+       "lowest": [
+        [
+         -7854499,
+         77,
+         78,
+         "WX"
+        ],
+        [
+         -4769951,
+         16,
+         17,
+         "CN"
+        ],
+        [
+         -4391923,
+         39,
+         40,
+         "UZ"
+        ],
+        [
+         -3821555,
+         57,
+         58,
+         "GK"
+        ],
+        [
+         -3542540,
+         62,
+         63,
+         "FK"
+        ],
+        [
+         -3311097,
+         4,
+         4,
+         "J"
+        ]
+       ]
+      }
+     }
+    },
+    "23": {
+     "count": 4,
+     "classes": [
+      [
+       17
+      ],
+      [
+       18
+      ],
+      [
+       19
+      ],
+      [
+       20
+      ]
+     ],
+     "ranking": {
+      "4_73": {
+       "best": -31318757,
+       "index": 19,
+       "passed": 0,
+       "scores": [
+        -37306875,
+        -62765057,
+        -31318757,
+        -42274201
+       ],
+       "nodes": 388433,
+       "sample": {
+        "mask": "001011000",
+        "pt": "UBYJOALFDQTJKCQCFQFRTEASTNORTHEASTDWHEBYAPSTIPXVAAJGUUBXEKTOOKLBERLINCLOCKSXBFNNJGWLWDXRXGQQIPPTP",
+        "odd": "BDEGHIORSVXYZ",
+        "alphabet": [
+         "MSNHCBQIPVJEWDUZFYKRAGLXTO",
+         "MYPOFITZQXUBLDCGWHAENRJSKV"
+        ],
+        "d": "DFTBZBXDD",
+        "b": "NERSVSDIL",
+        "rule": "23"
+       },
+       "parts": [
+        -5385584,
+        -10492441,
+        -15440732
+       ],
+       "lowest": [
+        [
+         -7464635,
+         75,
+         76,
+         "SX"
+        ],
+        [
+         -6568834,
+         44,
+         47,
+         "TIPX"
+        ],
+        [
+         -6304730,
+         7,
+         10,
+         "LFDQ"
+        ],
+        [
+         -4891597,
+         36,
+         39,
+         "WHEB"
+        ],
+        [
+         -3112647,
+         43,
+         46,
+         "STIP"
+        ],
+        [
+         -2796343,
+         94,
+         97,
+         "PPTP"
+        ]
+       ]
+      },
+      "2_73": {
+       "best": -19544192,
+       "index": 18,
+       "passed": 0,
+       "scores": [
+        -43959949,
+        -19544192,
+        -44563788,
+        -29618879
+       ],
+       "nodes": 252911,
+       "sample": {
+        "mask": "001011000",
+        "pt": "MBJAVPLYGFTAKPFCYFYRTEASTNORTHEASTGWHEBJAUSTQUIXPAADMMBIEKMOOKLBERLINCLOCKSIDYNNADWLWHIRIDFFQUTTU",
+        "odd": "BDEGHIJOQRSVX",
+        "alphabet": [
+         "ZSNHCBFQUXAEWGMVYJKRPDLITO",
+         "ZJUOYQTVFIMBLGCDWHPENRASKX"
+        ],
+        "d": "DFTBZBXDD",
+        "b": "NERSRSDIL",
+        "rule": "23"
+       },
+       "parts": [
+        -15253389,
+        -5398874,
+        1108071
+       ],
+       "lowest": [
+        [
+         -6236221,
+         5,
+         6,
+         "VP"
+        ],
+        [
+         -4560496,
+         92,
+         93,
+         "FQ"
+        ],
+        [
+         -3901162,
+         44,
+         45,
+         "TQ"
+        ],
+        [
+         -3536680,
+         50,
+         51,
+         "AA"
+        ],
+        [
+         -3128787,
+         47,
+         48,
+         "IX"
+        ],
+        [
+         -2443876,
+         14,
+         15,
+         "PF"
+        ]
+       ]
+      },
+      "4_70": {
+       "best": -32719878,
+       "index": 19,
+       "passed": 0,
+       "scores": [
+        -37196869,
+        -57809539,
+        -32719878,
+        -43748789
+       ],
+       "nodes": 136467,
+       "sample": {
+        "mask": "001011000",
+        "pt": "MBPJOALFDVTJKCVCFVFRTEASTNORTHEASTDWHEBPAUSTIUQXAAJGMMBQEKTOOKLBERLINCLOCKSQBFNNJGWLWDQRQGVVIUUTU",
+        "odd": "BDEGHIOPQRSXZ",
+        "alphabet": [
+         "YSNHCBVIUXJEWDMZFPKRAGLQTO",
+         "YPUOFITZVQMBLDCGWHAENRJSKX"
+        ],
+        "d": "DFTBZBXDD",
+        "b": "NERSVSDIL",
+        "rule": "23"
+       },
+       "parts": [
+        -9616568,
+        -8774226,
+        -14329084
+       ],
+       "lowest": [
+        [
+         -9604267,
+         37,
+         40,
+         "HEBP"
+        ],
+        [
+         -6332460,
+         75,
+         77,
+         "SQB"
+        ],
+        [
+         -6304730,
+         7,
+         10,
+         "LFDV"
+        ],
+        [
+         -5462201,
+         44,
+         47,
+         "TIUQ"
+        ],
+        [
+         -4891597,
+         36,
+         39,
+         "WHEB"
+        ],
+        [
+         -4813316,
+         43,
+         46,
+         "STIU"
+        ]
+       ]
+      },
+      "2_70": {
+       "best": -16970381,
+       "index": 20,
+       "passed": 0,
+       "scores": [
+        -30884297,
+        -17698733,
+        -31488136,
+        -16970381
+       ],
+       "nodes": 56877,
+       "sample": {
+        "mask": "001011000",
+        "pt": "ZBJDMPLYMFTDKKFCYFYRTEASTNORTHEASTMGHEBJAASTWAUXPADIZZBUEKGOOKLBERLINCLOCKSURYNNDIGLGSURUIFFWALTA",
+        "odd": "BEHIJMORSUVWX",
+        "alphabet": [
+         "QSNHCBFWAXDEGMZVYJKRPILUTO",
+         "QJAOYWTVFUZBLMCIGHPENRDSKX"
+        ],
+        "d": "DFTBZBXDD",
+        "b": "NERSLSDIL",
+        "rule": "23"
+       },
+       "parts": [
+        -11204879,
+        -7887354,
+        2121852
+       ],
+       "lowest": [
+        [
+         -3941319,
+         47,
+         48,
+         "UX"
+        ],
+        [
+         -3914463,
+         13,
+         14,
+         "KK"
+        ],
+        [
+         -3536680,
+         41,
+         42,
+         "AA"
+        ],
+        [
+         -2970828,
+         52,
+         53,
+         "IZ"
+        ],
+        [
+         -2670273,
+         35,
+         36,
+         "MG"
+        ],
+        [
+         -2608000,
+         12,
+         13,
+         "DK"
+        ]
+       ]
+      }
+     }
+    },
+    "NT": {
+     "count": 64,
+     "classes": [
+      [
+       22,
+       33,
+       62,
+       73,
+       128,
+       138,
+       168,
+       178
+      ],
+      [
+       23,
+       34,
+       44,
+       53,
+       63,
+       74,
+       84,
+       93,
+       108,
+       118,
+       129,
+       139,
+       148,
+       158,
+       169,
+       179
+      ],
+      [
+       24,
+       35,
+       45,
+       54,
+       64,
+       75,
+       85,
+       94,
+       109,
+       119,
+       130,
+       140,
+       149,
+       159,
+       170,
+       180
+      ],
+      [
+       31,
+       42,
+       71,
+       82,
+       116,
+       126,
+       156,
+       166
+      ],
+      [
+       66,
+       69,
+       77,
+       80,
+       87,
+       90,
+       96,
+       99
+      ],
+      [
+       67,
+       70,
+       78,
+       81,
+       88,
+       91,
+       97,
+       100
+      ]
+     ],
+     "ranking": {
+      "4_73": {
+       "best": -40172228,
+       "index": 23,
+       "passed": 0,
+       "scores": [
+        -55577029,
+        -40172228,
+        -54609831,
+        -41988332,
+        -52892051,
+        -41719503
+       ],
+       "nodes": 63885,
+       "sample": {
+        "mask": "000001000",
+        "pt": "MBUYBLLZGDTDKZPCZLZRMEASTNORTHEASTUNGEOFADSTHVHSAAXJMCBHRKVIQKPBERLINCLOCKRHUVNNXJPDPOURHEDDHVCYV",
+        "odd": "BEFGHIJOQRSUW",
+        "alphabet": [
+         "XSNGCBDIVWYEPUMOZFKRAJLHTQ",
+         "XSTGCBDIVWYEPUMOZFKRAJLHNQ"
+        ],
+        "d": "DFVBZBXDD",
+        "b": "NEFSTODIV",
+        "rule": "NT"
+       },
+       "parts": [
+        -7908440,
+        -16565059,
+        -15698729
+       ],
+       "lowest": [
+        [
+         -8277823,
+         90,
+         93,
+         "EDDH"
+        ],
+        [
+         -7651998,
+         75,
+         78,
+         "RHUV"
+        ],
+        [
+         -7197147,
+         47,
+         50,
+         "HSAA"
+        ],
+        [
+         -6430092,
+         4,
+         7,
+         "YBLL"
+        ],
+        [
+         -6009041,
+         43,
+         46,
+         "STHV"
+        ],
+        [
+         -5394676,
+         44,
+         47,
+         "THVH"
+        ]
+       ]
+      },
+      "2_73": {
+       "best": -33762308,
+       "index": 22,
+       "passed": 0,
+       "scores": [
+        -33762308,
+        -50735676,
+        -48839715,
+        -37717456,
+        -53549489,
+        -37850359
+       ],
+       "nodes": 1323613,
+       "sample": {
+        "mask": "000001000",
+        "pt": "MBUPRLLYGDTDKCFCYLYRMEASTNORTHEASTUNGEOWADSTHAHSJAVIMCBHRKLXQKFBERLINCLOCKRHSANNVIFDFGURHEDDHAKPA",
+        "odd": "BEGHIOQRSUWXZ",
+        "alphabet": [
+         "VSNGCBDXAZPEFUMOYWKRJILHTQ",
+         "VSTGCBDXAZPEFUMOYWKRJILHNQ"
+        ],
+        "d": "DFVBZBXDD",
+        "b": "NEFSFODIV",
+        "rule": "NT"
+       },
+       "parts": [
+        -11451080,
+        -21704467,
+        -606761
+       ],
+       "lowest": [
+        [
+         -8492632,
+         61,
+         62,
+         "QK"
+        ],
+        [
+         -5052136,
+         59,
+         60,
+         "LX"
+        ],
+        [
+         -4223885,
+         54,
+         55,
+         "CB"
+        ],
+        [
+         -4172625,
+         14,
+         15,
+         "CF"
+        ],
+        [
+         -3088930,
+         55,
+         56,
+         "BH"
+        ],
+        [
+         -3057992,
+         48,
+         49,
+         "SJ"
+        ]
+       ]
+      },
+      "4_70": {
+       "best": -35274340,
+       "index": 31,
+       "passed": 0,
+       "scores": [
+        -51794424,
+        -40985379,
+        -55453581,
+        -35274340,
+        -50534699,
+        -43145120
+       ],
+       "nodes": 31130,
+       "sample": {
+        "mask": "000011000",
+        "pt": "ZBIMELLVUWTWKLQCVLVRZEASTNORTHEASTINUEOFAWSTHYHSXAAJZCBHRKZDGKQBERLINCLOCKRHRYNNAJQWQJIRHEWWHYMMY",
+        "odd": "BDEFGHIJOPRSU",
+        "alphabet": [
+         "ASNUCBWDYPMEQIZOVFKRXJLHTG",
+         "ASTUCBWDYPMEQIZOVFKRXJLHNG"
+        ],
+        "d": "DFVBZBXDD",
+        "b": "NEFSNODIV",
+        "rule": "NT"
+       },
+       "parts": [
+        -9043867,
+        -6992125,
+        -19238348
+       ],
+       "lowest": [
+        [
+         -8863866,
+         75,
+         77,
+         "RHR"
+        ],
+        [
+         -7356525,
+         79,
+         82,
+         "NNAJ"
+        ],
+        [
+         -6524691,
+         40,
+         43,
+         "FAWS"
+        ],
+        [
+         -6297676,
+         45,
+         48,
+         "HYHS"
+        ],
+        [
+         -4403901,
+         80,
+         83,
+         "NAJQ"
+        ],
+        [
+         -3853416,
+         10,
+         13,
+         "WTWK"
+        ]
+       ]
+      },
+      "2_70": {
+       "best": -27380082,
+       "index": 67,
+       "passed": 0,
+       "scores": [
+        -30987810,
+        -48541696,
+        -39938012,
+        -38471733,
+        -41164258,
+        -27380082
+       ],
+       "nodes": 722016,
+       "sample": {
+        "mask": "001001010",
+        "pt": "XBPMSLLDINTTKFFCTLARXEASTNORTHEASTOWIEOZATSTHYHSJADGWCBHRKCQUFFBERLINCLOCKRHVYWYDGFTFEPRVENNHYDMY",
+        "odd": "BEGHIOPQRSUVZ",
+        "alphabet": [
+         "DSWICBNQYVMEFPXOAZKRJGLHTU",
+         "DSWICBTQYVMEFPXOAZKRJGLHNU"
+        ],
+        "d": "DFVBZBXXD",
+        "b": "NEFSXODYV",
+        "rule": "NT"
+       },
+       "parts": [
+        -1066949,
+        -17131376,
+        -9181757
+       ],
+       "lowest": [
+        [
+         -4674664,
+         76,
+         77,
+         "HV"
+        ],
+        [
+         -4563307,
+         39,
+         40,
+         "OZ"
+        ],
+        [
+         -4223885,
+         54,
+         55,
+         "CB"
+        ],
+        [
+         -4071662,
+         20,
+         21,
+         "RX"
+        ],
+        [
+         -3113225,
+         12,
+         13,
+         "TK"
+        ],
+        [
+         -3088930,
+         55,
+         56,
+         "BH"
+        ]
+       ]
+      }
+     }
+    }
+   }
+  },
+  "constructed_NT_shuffle": {
+   "cipher": "WEKPGXAHUKHTHULEFJGZXFLRVQQPRNGKSSJJUPJLQXSSEKOTNGTJGYNPEDZLLEBNYPVTTMZFPKLSXXDTTJDAYWZGLVUREKGVX",
+   "pairs": "WEKPGXAHUKHTHULEFJGZXFLRVQQPRNGKSSJJUPJLQXEKOTNGTJGYNPEDZLBNYPVTTMZFPKLSXXDTDAYWZGLVURGV",
+   "last": "X",
+   "conditions": {
+    "19": {
+     "count": 0,
+     "classes": [],
+     "ranking": {}
+    },
+    "23": {
+     "count": 0,
+     "classes": [],
+     "ranking": {}
+    },
+    "NT": {
+     "count": 0,
+     "classes": [],
+     "ranking": {}
+    }
+   }
+  },
+  "constructed_NT_filtered": {
+   "cipher": "XWYHLGZNUELXGPJPZPJETFLRVQQPRNGKSSXEJHLKVLSSEKTXADTJAUGBUDYXGUDNYPVTTMZFPKLWGGZKTJSJLTXFVNEHEKQOR",
+   "pairs": "XWYHLGZNUELXGPJPZPJETFLRVQQPRNGKSSXEJHLKVLEKTXADTJAUGBUDYXGUDNYPVTTMZFPKLWGGZKSJLTXFVNEHQO",
+   "last": "R",
+   "conditions": {
+    "19": {
+     "count": 0,
+     "classes": [],
+     "ranking": {}
+    },
+    "23": {
+     "count": 1,
+     "classes": [
+      [
+       16
+      ]
+     ],
+     "ranking": {
+      "4_73": {
+       "best": -53703005,
+       "index": 16,
+       "passed": 0,
+       "scores": [
+        -53703005
+       ],
+       "nodes": 13394,
+       "sample": {
+        "mask": "001001000",
+        "pt": "QKXXJCLBWVNUUEZXVSYYZEASTNORTHEASTJQQWQVDISTMAYIHHQIHDSREBOWIDGBERLINCLOCKKLWTDCQIIOQFQHZSUBMAILK",
+        "odd": "BEFHIMOPRSUWX",
+        "alphabet": [
+         "GSNHCBJMAWQEZUVXYPKRDILFTO",
+         "GPAOYMTXJFVBLUCIZHDENRQSKW"
+        ],
+        "d": "DFTBZBXDD",
+        "b": "NERSFSDIL",
+        "rule": "23"
+       },
+       "parts": [
+        -17200628,
+        -15608464,
+        -20893913
+       ],
+       "lowest": [
+        [
+         -8738526,
+         35,
+         36,
+         "JQ"
+        ],
+        [
+         -8492632,
+         1,
+         2,
+         "QK"
+        ],
+        [
+         -8238964,
+         94,
+         97,
+         "AILK"
+        ],
+        [
+         -6613178,
+         75,
+         77,
+         "KLW"
+        ],
+        [
+         -6436274,
+         47,
+         50,
+         "YIHH"
+        ],
+        [
+         -4072309,
+         82,
+         85,
+         "IIOQ"
+        ]
+       ]
+      },
+      "2_73": {
+       "best": -52308305,
+       "index": 16,
+       "passed": 0,
+       "scores": [
+        -52308305
+       ],
+       "nodes": 471789,
+       "sample": {
+        "mask": "001001000",
+        "pt": "UKYYXCLBDWNGGEMYWSPPMEASTNORTHEASTXUUDUWFISTJAPIHHUIHFSREBODIFVBERLINCLOCKKLDTFCUIIOUQUHMSGBJAILK",
+        "odd": "BDEGHIJOQRSYZ",
+        "alphabet": [
+         "VSNHCBXJADUEMGWYPZKRFILQTO",
+         "VZAOPJTYXQWBLGCIMHFENRUSKD"
+        ],
+        "d": "DFTBZBXDD",
+        "b": "NERSFSDIL",
+        "rule": "23"
+       },
+       "parts": [
+        -15397556,
+        -22681131,
+        -14229618
+       ],
+       "lowest": [
+        [
+         -7041764,
+         4,
+         5,
+         "YX"
+        ],
+        [
+         -5294707,
+         85,
+         86,
+         "UQ"
+        ],
+        [
+         -4070197,
+         36,
+         37,
+         "UU"
+        ],
+        [
+         -3521064,
+         8,
+         9,
+         "BD"
+        ],
+        [
+         -3371171,
+         44,
+         45,
+         "TJ"
+        ],
+        [
+         -3288660,
+         35,
+         35,
+         "X"
+        ]
+       ]
+      },
+      "4_70": {
+       "best": -44517017,
+       "index": 16,
+       "passed": 0,
+       "scores": [
+        -44517017
+       ],
+       "nodes": 16405,
+       "sample": {
+        "mask": "001001000",
+        "pt": "QKUUPCLBWVNJJEZUVSYYZEASTNORTHEASTPQQWQVDISTMAYIHHQIHDSREBOWIDGBERLINCLOCKKLWTDCQIIOQFQHZSJBMAILK",
+        "odd": "BEFHIJMORSUWX",
+        "alphabet": [
+         "GSNHCBPMAWQEZJVUYXKRDILFTO",
+         "GXAOYMTUPFVBLJCIZHDENRQSKW"
+        ],
+        "d": "DFTBZBXDD",
+        "b": "NERSFSDIL",
+        "rule": "23"
+       },
+       "parts": [
+        -10362802,
+        -12410704,
+        -21743511
+       ],
+       "lowest": [
+        [
+         -8238964,
+         94,
+         97,
+         "AILK"
+        ],
+        [
+         -6613178,
+         75,
+         77,
+         "KLW"
+        ],
+        [
+         -6436274,
+         47,
+         50,
+         "YIHH"
+        ],
+        [
+         -5179149,
+         35,
+         36,
+         "PQ"
+        ],
+        [
+         -4072309,
+         82,
+         85,
+         "IIOQ"
+        ],
+        [
+         -3768330,
+         5,
+         8,
+         "PCLB"
+        ]
+       ]
+      },
+      "2_70": {
+       "best": -45013203,
+       "index": 16,
+       "passed": 0,
+       "scores": [
+        -45013203
+       ],
+       "nodes": 380891,
+       "sample": {
+        "mask": "001001000",
+        "pt": "MKQQXCLBYUNGGEWQUSPPWEASTNORTHEASTXMMYMUDISTJAPIHHMIHDSREBOYIDVBERLINCLOCKKLYTDCMIIOMFMHWSGBJAILK",
+        "odd": "BEFGHIJOQRSYZ",
+        "alphabet": [
+         "VSNHCBXJAYMEWGUQPZKRDILFTO",
+         "VZAOPJTQXFUBLGCIWHDENRMSKY"
+        ],
+        "d": "DFTBZBXDD",
+        "b": "NERSFSDIL",
+        "rule": "23"
+       },
+       "parts": [
+        -12879645,
+        -14456245,
+        -17677313
+       ],
+       "lowest": [
+        [
+         -8492632,
+         4,
+         5,
+         "QX"
+        ],
+        [
+         -4907496,
+         15,
+         16,
+         "WQ"
+        ],
+        [
+         -4100348,
+         80,
+         81,
+         "CM"
+        ],
+        [
+         -3557033,
+         4,
+         4,
+         "Q"
+        ],
+        [
+         -3371171,
+         44,
+         45,
+         "TJ"
+        ],
+        [
+         -3288660,
+         35,
+         35,
+         "X"
+        ]
+       ]
+      }
+     }
+    },
+    "NT": {
+     "count": 32,
+     "classes": [
+      [
+       22,
+       33,
+       168,
+       178
+      ],
+      [
+       24,
+       45,
+       159,
+       180
+      ],
+      [
+       31,
+       166
+      ],
+      [
+       35,
+       54,
+       149,
+       170
+      ],
+      [
+       42,
+       156
+      ],
+      [
+       62,
+       73,
+       128,
+       138
+      ],
+      [
+       64,
+       85,
+       119,
+       140
+      ],
+      [
+       71,
+       126
+      ],
+      [
+       75,
+       94,
+       109,
+       130
+      ],
+      [
+       82,
+       116
+      ]
+     ],
+     "ranking": {
+      "4_73": {
+       "best": -51698624,
+       "index": 64,
+       "passed": 0,
+       "scores": [
+        -57861442,
+        -53640261,
+        -72538772,
+        -56146620,
+        -72913526,
+        -57861442,
+        -51698624,
+        -72538772,
+        -53478078,
+        -72913526
+       ],
+       "nodes": 402592,
+       "sample": {
+        "mask": "001001000",
+        "pt": "VKROFKLBGFNHQRDOFMAANEASTNORTHEASTUPVWPFNRSTHYAMIEPXIVSRRBZIXDABERLINCLOCKDLMVDCPXXHVBPIJMQBHYIAK",
+        "odd": "BEGHIMOQRSWXZ",
+        "alphabet": [
+         "PSNICBUZYWVEJQFOAMKRDXLHTG",
+         "PSTICBUZYWVEJQFOAMKRDXLHNG"
+        ],
+        "d": "DFVBZBXDD",
+        "b": "NEFSXODIV",
+        "rule": "NT"
+       },
+       "parts": [
+        -22201457,
+        -13216866,
+        -16280301
+       ],
+       "lowest": [
+        [
+         -8634128,
+         75,
+         77,
+         "DLM"
+        ],
+        [
+         -6917098,
+         1,
+         2,
+         "VK"
+        ],
+        [
+         -6283416,
+         94,
+         97,
+         "YIAK"
+        ],
+        [
+         -6102903,
+         4,
+         7,
+         "OFKL"
+        ],
+        [
+         -5510011,
+         2,
+         5,
+         "KROF"
+        ],
+        [
+         -4756900,
+         49,
+         52,
+         "IEPX"
+        ]
+       ]
+      },
+      "2_73": {
+       "best": -40490859,
+       "index": 75,
+       "passed": 0,
+       "scores": [
+        -69248426,
+        -43941577,
+        -46881782,
+        -40884414,
+        -49401746,
+        -71206898,
+        -43548022,
+        -48186135,
+        -40490859,
+        -50706099
+       ],
+       "nodes": 3009427,
+       "sample": {
+        "mask": "001011000",
+        "pt": "DKROMKLBJMNHPRFOMYAANEASTNORTHEASTXUDQUMTRSTHWAYIEUGIDSRRBVIGFABERLINCLOCKFLYDFCUGGHDBUIZYPBHWIAK",
+        "odd": "BEGHIJOPQRSVY",
+        "alphabet": [
+         "USNICBXVWQDEZPMOAYKRFGLHTJ",
+         "USTICBXVWQDEZPMOAYKRFGLHNJ"
+        ],
+        "d": "DFVBZBXDD",
+        "b": "NEFSXODIV",
+        "rule": "NT"
+       },
+       "parts": [
+        -20040462,
+        -7159688,
+        -13290709
+       ],
+       "lowest": [
+        [
+         -5694003,
+         9,
+         10,
+         "JM"
+        ],
+        [
+         -4640182,
+         5,
+         6,
+         "MK"
+        ],
+        [
+         -4135306,
+         58,
+         59,
+         "BV"
+        ],
+        [
+         -3536680,
+         19,
+         20,
+         "AA"
+        ],
+        [
+         -3290357,
+         37,
+         38,
+         "DQ"
+        ],
+        [
+         -3288660,
+         35,
+         35,
+         "X"
+        ]
+       ]
+      },
+      "4_70": {
+       "best": -33871107,
+       "index": 64,
+       "passed": 0,
+       "scores": [
+        -42074668,
+        -35812744,
+        -52085380,
+        -42464415,
+        -47098413,
+        -42074668,
+        -33871107,
+        -52085380,
+        -40522778,
+        -47098413
+       ],
+       "nodes": 267862,
+       "sample": {
+        "mask": "001001000",
+        "pt": "QKROFKLBGFNHVRDOFMAANEASTNORTHEASTUPQWPFNRSTHYAMIEPXIQSRRBZIXDABERLINCLOCKDLMQDCPXXHQBPIJMVBHYIAK",
+        "odd": "BEGHIMORSVWXZ",
+        "alphabet": [
+         "PSNICBUZYWQEJVFOAMKRDXLHTG",
+         "PSTICBUZYWQEJVFOAMKRDXLHNG"
+        ],
+        "d": "DFVBZBXDD",
+        "b": "NEFSXODIV",
+        "rule": "NT"
+       },
+       "parts": [
+        -4922704,
+        -11089917,
+        -17858486
+       ],
+       "lowest": [
+        [
+         -8634128,
+         75,
+         77,
+         "DLM"
+        ],
+        [
+         -6283416,
+         94,
+         97,
+         "YIAK"
+        ],
+        [
+         -6102903,
+         4,
+         7,
+         "OFKL"
+        ],
+        [
+         -4756900,
+         49,
+         52,
+         "IEPX"
+        ],
+        [
+         -3871320,
+         35,
+         37,
+         "UPQ"
+        ],
+        [
+         -3620188,
+         43,
+         46,
+         "STHY"
+        ]
+       ]
+      },
+      "2_70": {
+       "best": -35186992,
+       "index": 75,
+       "passed": 0,
+       "scores": [
+        -62771890,
+        -38773730,
+        -40321031,
+        -35580547,
+        -42840995,
+        -64646147,
+        -38380175,
+        -41625384,
+        -35186992,
+        -44145348
+       ],
+       "nodes": 2643366,
+       "sample": {
+        "mask": "001011000",
+        "pt": "MKRODKLBJDNHFRPODYAANEASTNORTHEASTXUMQUDTRSTHWAYIEUGIMSRRBVIGPABERLINCLOCKPLYMPCUGGHMBUIZYFBHWIAK",
+        "odd": "BEFGHIJOQRSVY",
+        "alphabet": [
+         "USNICBXVWQMEZFDOAYKRPGLHTJ",
+         "USTICBXVWQMEZFDOAYKRPGLHNJ"
+        ],
+        "d": "DFVBZBXDD",
+        "b": "NEFSXODIV",
+        "rule": "NT"
+       },
+       "parts": [
+        -14524890,
+        -8447520,
+        -12214582
+       ],
+       "lowest": [
+        [
+         -4605726,
+         37,
+         38,
+         "MQ"
+        ],
+        [
+         -4344077,
+         9,
+         10,
+         "JD"
+        ],
+        [
+         -4135306,
+         58,
+         59,
+         "BV"
+        ],
+        [
+         -3536680,
+         19,
+         20,
+         "AA"
+        ],
+        [
+         -3423357,
+         79,
+         80,
+         "PC"
+        ],
+        [
+         -3288660,
+         35,
+         35,
+         "X"
+        ]
+       ]
+      }
+     }
+    }
+   }
+  }
+ }
+}

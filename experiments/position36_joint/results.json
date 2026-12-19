@@ -1,0 +1,787 @@
+{
+  "seed": 16536,
+  "real": {
+    "3": {
+      "possible": {
+        "36": "O",
+        "39": "BDEFGHIJMOPQSUVWXYZ",
+        "40": "L",
+        "41": "A",
+        "42": "N",
+        "43": "S",
+        "44": "T",
+        "45": "BDEFGIJMPQSUVWXYZ",
+        "46": "ADFGJKMNPQTUVWXYZ"
+      },
+      "pending": [],
+      "conflicts": [],
+      "front": {
+        "41": "A",
+        "43": "S",
+        "44": "T"
+      },
+      "held": {},
+      "hits": 0,
+      "index": {
+        "36": {
+          "O": 0
+        },
+        "39": {
+          "B": 1,
+          "D": 2,
+          "E": 3,
+          "F": 4,
+          "G": 5,
+          "H": 6,
+          "I": 7,
+          "J": 8,
+          "M": 9,
+          "O": 10,
+          "P": 11,
+          "Q": 12,
+          "S": 13,
+          "U": 14,
+          "V": 15,
+          "W": 16,
+          "X": 17,
+          "Y": 18,
+          "Z": 19
+        },
+        "40": {
+          "L": 20
+        },
+        "41": {
+          "A": 21
+        },
+        "42": {
+          "N": 22
+        },
+        "43": {
+          "S": 23
+        },
+        "44": {
+          "T": 24
+        },
+        "45": {
+          "B": 25,
+          "D": 26,
+          "E": 27,
+          "F": 28,
+          "G": 29,
+          "I": 30,
+          "J": 31,
+          "M": 32,
+          "P": 33,
+          "Q": 34,
+          "S": 35,
+          "U": 36,
+          "V": 37,
+          "W": 38,
+          "X": 39,
+          "Y": 40,
+          "Z": 41
+        },
+        "46": {
+          "A": 42,
+          "D": 43,
+          "F": 44,
+          "G": 45,
+          "J": 46,
+          "K": 47,
+          "M": 48,
+          "N": 49,
+          "P": 50,
+          "Q": 51,
+          "T": 52,
+          "U": 53,
+          "V": 54,
+          "W": 55,
+          "X": 56,
+          "Y": 57,
+          "Z": 58
+        }
+      }
+    },
+    "13": {
+      "possible": {
+        "36": "O",
+        "39": "BDEFGHIJMOPQRSUVWXYZ",
+        "40": "L",
+        "41": "A",
+        "42": "N",
+        "43": "S",
+        "44": "T",
+        "45": "BDEFGHIJMPQRSUVWXYZ",
+        "46": "ADFGJKMNPQTUVWXYZ"
+      },
+      "pending": [],
+      "conflicts": [],
+      "front": {
+        "41": "A",
+        "43": "S",
+        "44": "T"
+      },
+      "held": {},
+      "hits": 0,
+      "index": {
+        "36": {
+          "O": 59
+        },
+        "39": {
+          "B": 60,
+          "D": 61,
+          "E": 62,
+          "F": 63,
+          "G": 64,
+          "H": 65,
+          "I": 66,
+          "J": 67,
+          "M": 68,
+          "O": 69,
+          "P": 70,
+          "Q": 71,
+          "R": 72,
+          "S": 73,
+          "U": 74,
+          "V": 75,
+          "W": 76,
+          "X": 77,
+          "Y": 78,
+          "Z": 79
+        },
+        "40": {
+          "L": 80
+        },
+        "41": {
+          "A": 81
+        },
+        "42": {
+          "N": 82
+        },
+        "43": {
+          "S": 83
+        },
+        "44": {
+          "T": 84
+        },
+        "45": {
+          "B": 85,
+          "D": 86,
+          "E": 87,
+          "F": 88,
+          "G": 89,
+          "H": 90,
+          "I": 91,
+          "J": 92,
+          "M": 93,
+          "P": 94,
+          "Q": 95,
+          "R": 96,
+          "S": 97,
+          "U": 98,
+          "V": 99,
+          "W": 100,
+          "X": 101,
+          "Y": 102,
+          "Z": 103
+        },
+        "46": {
+          "A": 104,
+          "D": 105,
+          "F": 106,
+          "G": 107,
+          "J": 108,
+          "K": 109,
+          "M": 110,
+          "N": 111,
+          "P": 112,
+          "Q": 113,
+          "T": 114,
+          "U": 115,
+          "V": 116,
+          "W": 117,
+          "X": 118,
+          "Y": 119,
+          "Z": 120
+        }
+      }
+    }
+  },
+  "controls": [
+    {
+      "name": "planted",
+      "limit": 3,
+      "cipher": "QNXCLFGVZQIWUUHRMBDKVDZEHBWKPZEYHIYFFEEXJYTNTKJGNYSVBZMFIQAPNGCAEUQJKPWHUOZBPPVTKQGHXBRHGZXINXKXT",
+      "possible": {
+        "36": "CDEFGHIJLMNPQUVWXYZ",
+        "39": "CDEFGIJLMNOPQUVWXYZ",
+        "40": "CDFGHIJMNOPQUVWXYZ",
+        "41": "BDFGJKMPQRSTUVWXYZ",
+        "42": "ABDFGJKMPQRTUVWXYZ",
+        "43": "ABDFGJKMPQRSUVWXYZ",
+        "44": "CDEFGHIJLMOPQUVWXYZ",
+        "45": "ABDFGJKMPQRSTUVWXYZ",
+        "46": "ADFGJKMPQSTUVWXYZ"
+      },
+      "pending": [],
+      "conflicts": [],
+      "front": {},
+      "held": {},
+      "hits": 0,
+      "index": null
+    },
+    {
+      "name": "planted",
+      "limit": 13,
+      "cipher": "QNXCLFGVZQIWUUHRMBDKVDZEHBWKPZEYHIYFFEEXJYTNTKJGNYSVBZMFIQAPNGCAEUQJKPWHUOZBPPVTKQGHXBRHGZXINXKXT",
+      "possible": {
+        "36": "CDEFGHIJLMNPQUVWXYZ",
+        "39": "CDEFGHIJLMNOPQUVWXYZ",
+        "40": "CDFGHIJMNOPQUVWXYZ",
+        "41": "BDFGJKMPQRSTUVWXYZ",
+        "42": "ABDFGJKMPQRTUVWXYZ",
+        "43": "ABDFGJKMPQRSUVWXYZ",
+        "44": "CDEFGHIJLMNOPQUVWXYZ",
+        "45": "ABDFGJKMPQRSTUVWXYZ",
+        "46": "ABDFGJKMPQRSTUVWXYZ"
+      },
+      "pending": [],
+      "conflicts": [],
+      "front": {},
+      "held": {},
+      "hits": 0,
+      "index": null
+    },
+    {
+      "name": "shuffled",
+      "limit": 3,
+      "cipher": "NJVZVKZGDXNFXKMITCYQVDZEHBWKPZEYHIJZPLTFGWEGPQYXTTBSQICXBBMEKBNAEUQJKPWHUONHFQUANPHGGIRXFRUHVYKXZ",
+      "possible": {
+        "36": "CDEFGHIJLMNPQUVWXYZ",
+        "39": "ABDFGJKMPQSTUVWXYZ",
+        "40": "E",
+        "41": "CDEFGHJLMNOPQUVWXYZ",
+        "42": "ABDFGJKMPQRTUVWXYZ",
+        "43": "DEFGHIJLMNOPQUVWXYZ",
+        "44": "ABDFGJKMPQRSTUVWXYZ",
+        "45": "ABDFGJKMPQRSTUVWXYZ",
+        "46": "ADFGJKMPQRSTUVWXYZ"
+      },
+      "pending": [],
+      "conflicts": [],
+      "front": {
+        "40": "E"
+      },
+      "held": {},
+      "hits": 0,
+      "index": null
+    },
+    {
+      "name": "shuffled",
+      "limit": 13,
+      "cipher": "NJVZVKZGDXNFXKMITCYQVDZEHBWKPZEYHIJZPLTFGWEGPQYXTTBSQICXBBMEKBNAEUQJKPWHUONHFQUANPHGGIRXFRUHVYKXZ",
+      "possible": {
+        "36": "CDEFGHIJLMNPQUVWXYZ",
+        "39": "ABDFGJKMPQRSTUVWXYZ",
+        "40": "E",
+        "41": "CDEFGHJLMNOPQUVWXYZ",
+        "42": "ABDFGJKMPQRTUVWXYZ",
+        "43": "DEFGHIJLMNOPQUVWXYZ",
+        "44": "ABDFGJKMPQRSTUVWXYZ",
+        "45": "ABDFGJKMPQRSTUVWXYZ",
+        "46": "ABDFGJKMPQRSTUVWXYZ"
+      },
+      "pending": [],
+      "conflicts": [],
+      "front": {
+        "40": "E"
+      },
+      "held": {},
+      "hits": 0,
+      "index": null
+    },
+    {
+      "name": "real_shuffle",
+      "limit": 3,
+      "cipher": "KTIJKEFDOOARSHUSFOUGLFLRVQQPRNGKSSTIUWBLKBLBKDUAWUEBDWIAGSCXQZWNYPVTTMZFPKNKIRSOGOZUJTZCJBQXWAKTH",
+      "possible": {
+        "36": "ACDFGJKLMNPQTUVWXYZ",
+        "39": "ACDFGJKLMNPQTUVWXYZ",
+        "40": "BDFGHIJMOPQRSUVWXYZ",
+        "41": "BDEFGHJMOPQRSUVWXYZ",
+        "42": "BDEFGHIJMOPQRUVWXYZ",
+        "43": "ADFGJKLMNPQUVWXYZ",
+        "44": "BDEFGHIJMOPQRSUVWXYZ",
+        "45": "BDEFGHIJMPQRSUVWXYZ",
+        "46": "DEFGHIJMOPQSUVWXYZ"
+      },
+      "pending": [],
+      "conflicts": [],
+      "front": {},
+      "held": {},
+      "hits": 0,
+      "index": null
+    },
+    {
+      "name": "real_shuffle",
+      "limit": 13,
+      "cipher": "KTIJKEFDOOARSHUSFOUGLFLRVQQPRNGKSSTIUWBLKBLBKDUAWUEBDWIAGSCXQZWNYPVTTMZFPKNKIRSOGOZUJTZCJBQXWAKTH",
+      "possible": {
+        "36": "ACDFGJKLMNPQTUVWXYZ",
+        "39": "ACDFGJKLMNPQTUVWXYZ",
+        "40": "BDFGHIJMOPQRSUVWXYZ",
+        "41": "BDEFGHJMOPQRSUVWXYZ",
+        "42": "BDEFGHIJMOPQRUVWXYZ",
+        "43": "ADFGJKLMNPQUVWXYZ",
+        "44": "BDEFGHIJMOPQRSUVWXYZ",
+        "45": "BDEFGHIJMPQRSUVWXYZ",
+        "46": "BDEFGHIJMOPQRSUVWXYZ"
+      },
+      "pending": [],
+      "conflicts": [],
+      "front": {},
+      "held": {},
+      "hits": 0,
+      "index": null
+    },
+    {
+      "name": "planted",
+      "limit": 3,
+      "cipher": "GUYROKUSJUKHUOSRVNNDRFMWXYXHFMGJTYDYCDBFOFKDVGCQRNKGWVAVJEIFYVFDAHRHRONCJHSHVMRDJDZTDZUGEUPABEELW",
+      "possible": {
+        "36": "O",
+        "39": "CDFGJLMNOPQSTUVWXYZ",
+        "40": "ABDFGIJKMPQRUVWXYZ",
+        "41": "BDEFGJKMPQRUVWXYZ",
+        "42": "ABDEFGIJKMPQRUVWXYZ",
+        "43": "ABDEFGIJKMPQRUVWXYZ",
+        "44": "ABDEFGIJKMPQRUVWXYZ",
+        "45": "CDFGHJLMNPQSTUVWXYZ",
+        "46": "CDFGHJLMNOPQSTUVWXYZ"
+      },
+      "pending": [],
+      "conflicts": [],
+      "front": {},
+      "held": {},
+      "hits": 0,
+      "index": null
+    },
+    {
+      "name": "planted",
+      "limit": 13,
+      "cipher": "GUYROKUSJUKHUOSRVNNDRFMWXYXHFMGJTYDYCDBFOFKDVGCQRNKGWVAVJEIFYVFDAHRHRONCJHSHVMRDJDZTDZUGEUPABEELW",
+      "possible": {
+        "36": "O",
+        "39": "CDFGHJLMNOPQSTUVWXYZ",
+        "40": "ABDFGIJKMPQRUVWXYZ",
+        "41": "BDEFGJKMPQRUVWXYZ",
+        "42": "ABDEFGIJKMPQRUVWXYZ",
+        "43": "ABDEFGIJKMPQRUVWXYZ",
+        "44": "ABDEFGIJKMPQRUVWXYZ",
+        "45": "CDFGHJLMNPQSTUVWXYZ",
+        "46": "CDFGHJLMNOPQSTUVWXYZ"
+      },
+      "pending": [],
+      "conflicts": [],
+      "front": {},
+      "held": {},
+      "hits": 0,
+      "index": null
+    },
+    {
+      "name": "shuffled",
+      "limit": 3,
+      "cipher": "YVKYVKKWAFJNADNEORVSCFMWXYXHFMGJTYZFWUZQMUKFBDEECGFLSDRUGHVOBHTDAHRHRONCJHNRISDEJUDUVORPDJGVGDRUY",
+      "possible": {
+        "36": "ABDEFGIJKMPQRUVWXYZ",
+        "39": "CDFGJLMNOPQSTUVWXYZ",
+        "40": "CDFGHJMNOPQSTUVWXYZ",
+        "41": "BDEFGJKMPQRUVWXYZ",
+        "42": "CDFGHJLMOPQTUVWXYZ",
+        "43": "ABDEFGIJKMPQRUVWXYZ",
+        "44": "ABDEFGIJKMPQRUVWXYZ",
+        "45": "CDFGHJLMNPQSTUVWXYZ",
+        "46": "ADEFGIJKMPQUVWXYZ"
+      },
+      "pending": [],
+      "conflicts": [],
+      "front": {
+        "61": "T",
+        "79": "T"
+      },
+      "held": {},
+      "hits": 0,
+      "index": null
+    },
+    {
+      "name": "shuffled",
+      "limit": 13,
+      "cipher": "YVKYVKKWAFJNADNEORVSCFMWXYXHFMGJTYZFWUZQMUKFBDEECGFLSDRUGHVOBHTDAHRHRONCJHNRISDEJUDUVORPDJGVGDRUY",
+      "possible": {
+        "36": "ABDEFGIJKMPQRUVWXYZ",
+        "39": "CDFGHJLMNOPQSTUVWXYZ",
+        "40": "CDFGHJMNOPQSTUVWXYZ",
+        "41": "BDEFGJKMPQRUVWXYZ",
+        "42": "CDFGHJLMOPQTUVWXYZ",
+        "43": "ABDEFGIJKMPQRUVWXYZ",
+        "44": "ABDEFGIJKMPQRUVWXYZ",
+        "45": "CDFGHJLMNPQSTUVWXYZ",
+        "46": "ABDEFGIJKMPQRUVWXYZ"
+      },
+      "pending": [],
+      "conflicts": [],
+      "front": {
+        "61": "T",
+        "79": "T"
+      },
+      "held": {},
+      "hits": 0,
+      "index": null
+    },
+    {
+      "name": "real_shuffle",
+      "limit": 3,
+      "cipher": "BCWWIAOGEZSQILRCLTSLIFLRVQQPRNGKSSUHQHAAUBDKSJXTWXBOGJKOFDDAUETNYPVTTMZFPKOFWKNJWOZSIRUKUBTKGBUKZ",
+      "possible": {
+        "36": "BDEFGHIJMPQRSUVWXYZ",
+        "39": "BDEFGIJMOPQSUVWXYZ",
+        "40": "ACDFGJKMNPQTUVWXYZ",
+        "41": "BDEFGHJMOPQRSUVWXYZ",
+        "42": "BDEFGHIJMPQRUVWXYZ",
+        "43": "ADFGJKLMNPQUVWXYZ",
+        "44": "ACDFGJKMNPQTUVWXYZ",
+        "45": "BDEFGHIJMPQRSUVWXYZ",
+        "46": "DEFGHIJMOPQRSUVWXYZ"
+      },
+      "pending": [],
+      "conflicts": [],
+      "front": {},
+      "held": {},
+      "hits": 0,
+      "index": null
+    },
+    {
+      "name": "real_shuffle",
+      "limit": 13,
+      "cipher": "BCWWIAOGEZSQILRCLTSLIFLRVQQPRNGKSSUHQHAAUBDKSJXTWXBOGJKOFDDAUETNYPVTTMZFPKOFWKNJWOZSIRUKUBTKGBUKZ",
+      "possible": {
+        "36": "BDEFGHIJMPQRSUVWXYZ",
+        "39": "BDEFGHIJMOPQRSUVWXYZ",
+        "40": "ACDFGJKMNPQTUVWXYZ",
+        "41": "BDEFGHJMOPQRSUVWXYZ",
+        "42": "BDEFGHIJMPQRUVWXYZ",
+        "43": "ADFGJKLMNPQUVWXYZ",
+        "44": "ACDFGJKLMNPQTUVWXYZ",
+        "45": "BDEFGHIJMPQRSUVWXYZ",
+        "46": "BDEFGHIJMOPQRSUVWXYZ"
+      },
+      "pending": [],
+      "conflicts": [],
+      "front": {},
+      "held": {},
+      "hits": 0,
+      "index": null
+    },
+    {
+      "name": "planted",
+      "limit": 3,
+      "cipher": "TUCDSRIGDYIXHQZXJJSIDHKVBULKHAGNWCSYORGXEUCIOUVYOVJCGHYTYJJIZUTJCQIQXOQGVKKUEDCLHHDPOLTXCZJBBKHXM",
+      "possible": {
+        "36": "CDFGHIJKMNPQRTUVWXYZ",
+        "39": "ABDEFGJLMPQSUVWXYZ",
+        "40": "ABDFGJMPQSUVWXYZ",
+        "41": "BDEFGJLMPQSUVWXYZ",
+        "42": "N",
+        "43": "ABDEFGJLMPQSUVWXYZ",
+        "44": "CDFGHIJKMOPQRTUVWXYZ",
+        "45": "ABDEFGJLMPQSUVWXYZ",
+        "46": "DFGHIJKMNOPQTUVWXYZ"
+      },
+      "pending": [],
+      "conflicts": [],
+      "front": {},
+      "held": {},
+      "hits": 0,
+      "index": null
+    },
+    {
+      "name": "planted",
+      "limit": 13,
+      "cipher": "TUCDSRIGDYIXHQZXJJSIDHKVBULKHAGNWCSYORGXEUCIOUVYOVJCGHYTYJJIZUTJCQIQXOQGVKKUEDCLHHDPOLTXCZJBBKHXM",
+      "possible": {
+        "36": "CDFGHIJKMNPQRTUVWXYZ",
+        "39": "ABDEFGJLMPQSUVWXYZ",
+        "40": "ABDFGJMPQSUVWXYZ",
+        "41": "BDEFGJLMPQSUVWXYZ",
+        "42": "N",
+        "43": "ABDEFGJLMPQSUVWXYZ",
+        "44": "CDFGHIJKMNOPQRTUVWXYZ",
+        "45": "ABDEFGJLMPQSUVWXYZ",
+        "46": "CDFGHIJKMNOPQRTUVWXYZ"
+      },
+      "pending": [],
+      "conflicts": [],
+      "front": {},
+      "held": {},
+      "hits": 0,
+      "index": null
+    },
+    {
+      "name": "shuffled",
+      "limit": 3,
+      "cipher": "OYIHZKZTDSOUTCCCXIZSSHKVBULKHAGNWCCHGLXRJYXDDXYUUJQUPKJOBXJGELBJCQIQXOQGVKIDVJCHUHTGHYJVMYRIEDITO",
+      "possible": {
+        "36": "ABDEFGJMPQSUVWXYZ",
+        "39": "CDFGHIJKMNOPQTUVWXYZ",
+        "40": "ABDFGJMPQSUVWXYZ",
+        "41": "CDFGHJKMNOPQRTUVWXYZ",
+        "42": "CDFGHIJKMOPQRTUVWXYZ",
+        "43": "DFGHIJKMNOPQRUVWXYZ",
+        "44": "ABDEFGJMPQSUVWXYZ",
+        "45": "CDFGHIJKMNPQRTUVWXYZ",
+        "46": "ADEFGJLMPQSUVWXYZ"
+      },
+      "pending": [],
+      "conflicts": [],
+      "front": {
+        "7": "T",
+        "95": "A"
+      },
+      "held": {},
+      "hits": 0,
+      "index": null
+    },
+    {
+      "name": "shuffled",
+      "limit": 13,
+      "cipher": "OYIHZKZTDSOUTCCCXIZSSHKVBULKHAGNWCCHGLXRJYXDDXYUUJQUPKJOBXJGELBJCQIQXOQGVKIDVJCHUHTGHYJVMYRIEDITO",
+      "possible": {
+        "36": "ABDEFGJLMPQSUVWXYZ",
+        "39": "CDFGHIJKMNOPQRTUVWXYZ",
+        "40": "ABDFGJMPQSUVWXYZ",
+        "41": "CDFGHJKMNOPQRTUVWXYZ",
+        "42": "CDFGHIJKMOPQRTUVWXYZ",
+        "43": "DFGHIJKMNOPQRUVWXYZ",
+        "44": "ABDEFGJLMPQSUVWXYZ",
+        "45": "CDFGHIJKMNPQRTUVWXYZ",
+        "46": "ADEFGJLMPQSUVWXYZ"
+      },
+      "pending": [],
+      "conflicts": [
+        [
+          46,
+          "B",
+          [
+            45,
+            63
+          ]
+        ]
+      ],
+      "front": {
+        "7": "T",
+        "95": "A"
+      },
+      "held": {},
+      "hits": 0,
+      "index": null
+    },
+    {
+      "name": "real_shuffle",
+      "limit": 3,
+      "cipher": "JCLQOIIUDAZWHKGTWOTQKFLRVQQPRNGKSSZDLUBUDJCUEWGLOJKSKWXUKBOAZISNYPVTTMZFPKRGTTKBAUBNABOSEIRWXSFFH",
+      "possible": {
+        "36": "BDEFGHIJMPQRSUVWXYZ",
+        "39": "ACDFGJKLMNPQTUVWXYZ",
+        "40": "ACDFGJKMNPQTUVWXYZ",
+        "41": "CDFGJKLMNPQTUVWXYZ",
+        "42": "BDEFGHIJMOPQRUVWXYZ",
+        "43": "BDEFGHIJMOPQRSUVWXYZ",
+        "44": "ACDFGJKMPQTUVWXYZ",
+        "45": "BDEFGHIJMPQRSUVWXYZ",
+        "46": "ADFGJKLMNPQTUVWXYZ"
+      },
+      "pending": [],
+      "conflicts": [],
+      "front": {},
+      "held": {},
+      "hits": 0,
+      "index": null
+    },
+    {
+      "name": "real_shuffle",
+      "limit": 13,
+      "cipher": "JCLQOIIUDAZWHKGTWOTQKFLRVQQPRNGKSSZDLUBUDJCUEWGLOJKSKWXUKBOAZISNYPVTTMZFPKRGTTKBAUBNABOSEIRWXSFFH",
+      "possible": {
+        "36": "BDEFGHIJMPQRSUVWXYZ",
+        "39": "ACDFGJKLMNPQTUVWXYZ",
+        "40": "ACDFGJKMNPQTUVWXYZ",
+        "41": "CDFGJKLMNPQTUVWXYZ",
+        "42": "BDEFGHIJMOPQRUVWXYZ",
+        "43": "BDEFGHIJMOPQRSUVWXYZ",
+        "44": "ACDFGJKLMNPQTUVWXYZ",
+        "45": "BDEFGHIJMPQRSUVWXYZ",
+        "46": "ACDFGJKLMNPQTUVWXYZ"
+      },
+      "pending": [],
+      "conflicts": [],
+      "front": {},
+      "held": {},
+      "hits": 0,
+      "index": null
+    },
+    {
+      "name": "planted",
+      "limit": 3,
+      "cipher": "OPKDDGCGEQDJRWJFLADVMTZIKVWVQJQAHLWRRJNSNRXEGQQKTIEAWECDTQZEFWSIGHQIYICBZBAUGTUDLPHKBNJAFTPXYHLDS",
+      "possible": {
+        "36": "DEFGHJKLMNPQRTUVWXYZ",
+        "39": "ABCDFGIJMPQSUVWXYZ",
+        "40": "ABCDFGIJMPQSUVWXYZ",
+        "41": "BCDFGJMPQSUVWXYZ",
+        "42": "DEFGHJKLMOPQRTUVWXYZ",
+        "43": "ABDFGIJMPQSUVWXYZ",
+        "44": "ABCDFGIJMPQSUVWXYZ",
+        "45": "DEFGHJKLMNPQRTUVWXYZ",
+        "46": "ACDFGIJMPQSUVWXYZ"
+      },
+      "pending": [],
+      "conflicts": [],
+      "front": {
+        "15": "S",
+        "60": "S",
+        "97": "T"
+      },
+      "held": {},
+      "hits": 0,
+      "index": null
+    },
+    {
+      "name": "planted",
+      "limit": 13,
+      "cipher": "OPKDDGCGEQDJRWJFLADVMTZIKVWVQJQAHLWRRJNSNRXEGQQKTIEAWECDTQZEFWSIGHQIYICBZBAUGTUDLPHKBNJAFTPXYHLDS",
+      "possible": {
+        "36": "DEFGHJKLMNPQRTUVWXYZ",
+        "39": "ABCDFGIJMPQSUVWXYZ",
+        "40": "ABCDFGIJMPQSUVWXYZ",
+        "41": "BCDFGJMPQSUVWXYZ",
+        "42": "DEFGHJKLMOPQRTUVWXYZ",
+        "43": "ABDFGIJMPQSUVWXYZ",
+        "44": "ABCDFGIJMPQSUVWXYZ",
+        "45": "DEFGHJKLMNPQRTUVWXYZ",
+        "46": "ABCDFGIJMPQSUVWXYZ"
+      },
+      "pending": [],
+      "conflicts": [],
+      "front": {
+        "15": "S",
+        "60": "S",
+        "97": "T"
+      },
+      "held": {},
+      "hits": 0,
+      "index": null
+    },
+    {
+      "name": "shuffled",
+      "limit": 3,
+      "cipher": "EBTVWLMDNJTLDENEXTEKNTZIKVWVQJQAHLDRADCWULCKJIPJURGSQGQGATDZOAFIGHQIYICBZBPGDQYPRWSJXFHKEFSRADHWQ",
+      "possible": {
+        "36": "DEFGHJKLMNPQRTUVWXYZ",
+        "39": "DEFGJKLMNOPQTUVWXYZ",
+        "40": "ABCDFGIJMPQSUVWXYZ",
+        "41": "DEFGHJKLMNOPQRTUVWXYZ",
+        "42": "DEFGHJKLMOPQRTUVWXYZ",
+        "43": "DEFGHJKLMNOPQRUVWXYZ",
+        "44": "ABCDFGIJMPQSUVWXYZ",
+        "45": "ABCDFGIJMPQSUVWXYZ",
+        "46": "ACDFGIJMPQSUVWXYZ"
+      },
+      "pending": [],
+      "conflicts": [],
+      "front": {
+        "59": "A",
+        "61": "T",
+        "95": "A"
+      },
+      "held": {},
+      "hits": 0,
+      "index": null
+    },
+    {
+      "name": "shuffled",
+      "limit": 13,
+      "cipher": "EBTVWLMDNJTLDENEXTEKNTZIKVWVQJQAHLDRADCWULCKJIPJURGSQGQGATDZOAFIGHQIYICBZBPGDQYPRWSJXFHKEFSRADHWQ",
+      "possible": {
+        "36": "DEFGHJKLMNPQRTUVWXYZ",
+        "39": "DEFGJKLMNOPQTUVWXYZ",
+        "40": "ABCDFGIJMPQSUVWXYZ",
+        "41": "DEFGHJKLMNOPQRTUVWXYZ",
+        "42": "DEFGHJKLMOPQRTUVWXYZ",
+        "43": "DEFGHJKLMNOPQRUVWXYZ",
+        "44": "ABCDFGIJMPQSUVWXYZ",
+        "45": "ABCDFGIJMPQSUVWXYZ",
+        "46": "ABCDFGIJMPQSUVWXYZ"
+      },
+      "pending": [],
+      "conflicts": [],
+      "front": {
+        "59": "A",
+        "61": "T",
+        "95": "A"
+      },
+      "held": {},
+      "hits": 0,
+      "index": null
+    },
+    {
+      "name": "real_shuffle",
+      "limit": 3,
+      "cipher": "GAXWNQWJXDTTDJHSTUSAHFLRVQQPRNGKSSIUBZIKOBOEFWWGJISDZKQERRUCOAANYPVTTMZFPKCFOUTGWLOBKKUZBUSKILBLK",
+      "possible": {
+        "36": "ACDFGJKLMNPQTUVWXYZ",
+        "39": "BDEFGIJMOPQSUVWXYZ",
+        "40": "ACDFGJKMNPQTUVWXYZ",
+        "41": "BDFGHJMOPQRSUVWXYZ",
+        "42": "BDEFGIJMOPQUVWXYZ",
+        "43": "BDEFGHIJMOPQRSUVWXYZ",
+        "44": "ACDFGJKMPQTUVWXYZ",
+        "45": "ACDFGJKLMNPQTUVWXYZ",
+        "46": "ADFGJKLMNPQTUVWXYZ"
+      },
+      "pending": [],
+      "conflicts": [],
+      "front": {
+        "5": "A",
+        "50": "A"
+      },
+      "held": {},
+      "hits": 0,
+      "index": null
+    },
+    {
+      "name": "real_shuffle",
+      "limit": 13,
+      "cipher": "GAXWNQWJXDTTDJHSTUSAHFLRVQQPRNGKSSIUBZIKOBOEFWWGJISDZKQERRUCOAANYPVTTMZFPKCFOUTGWLOBKKUZBUSKILBLK",
+      "possible": {
+        "36": "ACDFGJKLMNPQTUVWXYZ",
+        "39": "BDEFGHIJMOPQRSUVWXYZ",
+        "40": "ACDFGJKMNPQTUVWXYZ",
+        "41": "BDEFGHJMOPQRSUVWXYZ",
+        "42": "BDEFGHIJMOPQRUVWXYZ",
+        "43": "BDEFGHIJMOPQRSUVWXYZ",
+        "44": "ACDFGJKMPQTUVWXYZ",
+        "45": "ACDFGJKLMNPQTUVWXYZ",
+        "46": "ACDFGJKLMNPQTUVWXYZ"
+      },
+      "pending": [],
+      "conflicts": [],
+      "front": {
+        "5": "A",
+        "50": "A"
+      },
+      "held": {},
+      "hits": 0,
+      "index": null
+    }
+  ]
+}

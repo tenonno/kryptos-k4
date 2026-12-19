@@ -1,0 +1,122 @@
+{
+  "small_direct_1sub_oracle": {
+    "m_size": 4,
+    "w": 4,
+    "n": 12,
+    "total_direct_1sub_checks": 27648,
+    "zero_error_hits_on_corrupted": 0,
+    "direct_crib_mapped_repairs": 3,
+    "drop_solver_repairs": 3,
+    "unmapped_rescues_count": 0,
+    "exact_set_equality": true,
+    "true_repair_recovered": true
+  },
+  "planted_97char_controls": [
+    {
+      "name": "planted1_mapped_w8_canonical",
+      "error_type": "crib_mapped",
+      "width": 8,
+      "keyword": "QZZXABBA",
+      "setting": "STD/STD/Vig",
+      "err_pt_pos_1based": 66,
+      "err_ct_pos_1based": 74,
+      "zero_error_hits": 0,
+      "one_error_hits": 2,
+      "true_repair_recovered": true,
+      "reenc_diff_count": 1,
+      "pt_exact_97": true,
+      "elapsed_s": 0.231
+    },
+    {
+      "name": "planted2_mapped_w10_ext_Beau",
+      "error_type": "crib_mapped",
+      "width": 10,
+      "keyword": "YRRTTKOOZZ",
+      "setting": "STD/KRYPTOS/Beau",
+      "err_pt_pos_1based": 26,
+      "err_ct_pos_1based": 3,
+      "zero_error_hits": 0,
+      "one_error_hits": 1,
+      "true_repair_recovered": true,
+      "reenc_diff_count": 1,
+      "pt_exact_97": true,
+      "elapsed_s": 0.221
+    },
+    {
+      "name": "planted3_unmapped_w9_ext_Var",
+      "error_type": "unmapped_non_crib",
+      "width": 9,
+      "keyword": "MKKPPZAAQ",
+      "setting": "KRYPTOS/STD/VarBeau",
+      "err_pt_pos_1based": 6,
+      "err_ct_pos_1based": 41,
+      "zero_error_hits": 1,
+      "one_error_hits": 0,
+      "admits_zero_error_true_key": true,
+      "pt_diff_positions_1based": [
+        6
+      ],
+      "elapsed_s": 0.237
+    }
+  ],
+  "real_k4_one_error_w8_10": {
+    "elapsed_s": 0.222,
+    "total_witnesses": 0,
+    "per_width": [
+      {
+        "width": 8,
+        "counted_orders": 40320,
+        "can_evals": 40320,
+        "ext_evals": 443520,
+        "can_0err_hits": 0,
+        "ext_0err_hits": 0,
+        "can_1err_col_ok": 0,
+        "ext_1err_col_ok": 0,
+        "can_1err_hits": 0,
+        "ext_1err_hits": 0,
+        "elapsed_s": 0.003
+      },
+      {
+        "width": 9,
+        "counted_orders": 362880,
+        "can_evals": 362880,
+        "ext_evals": 3991680,
+        "can_0err_hits": 0,
+        "ext_0err_hits": 0,
+        "can_1err_col_ok": 0,
+        "ext_1err_col_ok": 0,
+        "can_1err_hits": 0,
+        "ext_1err_hits": 0,
+        "elapsed_s": 0.023
+      },
+      {
+        "width": 10,
+        "counted_orders": 3628800,
+        "can_evals": 3628800,
+        "ext_evals": 39916800,
+        "can_0err_hits": 0,
+        "ext_0err_hits": 0,
+        "can_1err_col_ok": 0,
+        "ext_1err_col_ok": 0,
+        "can_1err_hits": 0,
+        "ext_1err_hits": 0,
+        "elapsed_s": 0.196
+      }
+    ],
+    "witnesses": []
+  },
+  "dedup_witnesses": [],
+  "totals": {
+    "counted_orders": 4032000,
+    "can_evals": 4032000,
+    "ext_evals": 44352000,
+    "total_evals": 48384000,
+    "can_1err_col_ok": 0,
+    "ext_1err_col_ok": 0,
+    "can_1err_hits": 0,
+    "ext_1err_hits": 0,
+    "unique_witnesses": 0,
+    "exact_edit_distance_lower_bound": 2
+  },
+  "total_elapsed_s": 1.12
+}

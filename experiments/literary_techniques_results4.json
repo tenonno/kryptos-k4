@@ -1,0 +1,68 @@
+[
+  {
+    "name": "Exp 16: Sanborn-Vocabulary Quagmire IV (529 Two-Alphabet Pairs)",
+    "elapsed_sec": 0.54,
+    "total_evals": 17457,
+    "best": {
+      "matches": -1,
+      "cv": -1,
+      "ioc": 0.0,
+      "meta": ""
+    }
+  },
+  {
+    "name": "Exp 17: Card-Shuffle Transpositions (Faro / Monge / Milk) x Sub",
+    "elapsed_sec": 2.56,
+    "unique_shuffles": 512,
+    "total_evals": 67584,
+    "best": {
+      "matches": 15,
+      "cv": 4,
+      "ioc": 0.03587,
+      "ll": -3.7906,
+      "meta": "KRY/vig/S->T/p=10",
+      "key": "BGPLZSXUKQ",
+      "sample": "NZOUMKNNOENUXMFRJOIIVFASTNSRYHEDFTRXZTEFBAQHAAPZVKUSWIOXBZSSLQGKERLLNCVOCCHQKUDNGBMCBZYKXNGUYXCLN",
+      "evals": 132,
+      "shuffle": "cut24_monge_bot_x1"
+    }
+  },
+  {
+    "name": "Exp 18: 1989 Physical Alphabets (QWERTY/Dvorak) & Morse/T9/Scrabble Shifts",
+    "elapsed_sec": 0.08,
+    "total_evals": 7458,
+    "best": {
+      "matches": 6,
+      "cv": 0,
+      "ioc": 0.03716,
+      "meta": "STD/vbeau/morse_len_lag3/sh=24",
+      "sample": "QBLSWPYPHJVMDTQNJGDBYHNSXSRRTPILSTPUXUPTISTUGLAYXCVKKKWEKBXINGBNARVVVOYEPMYIELAYULECKILUIVBWFKDZS"
+    }
+  },
+  {
+    "name": "Exp 19: Analog Clock Multi-Hand Gear Cipher (12/24/60 Ratios) x Trans",
+    "elapsed_sec": 1.49,
+    "total_evals": 7665840,
+    "best": {
+      "matches": 9,
+      "ioc": 0.03973,
+      "meta": "KRY/beau/col_BERLIN/gear=24/off=0/a=6/b=19/c0=16",
+      "sample": "EEQGMQPGIDOUATABANIAXOMATVFPTRVKETWVGVENPULORCPLUVYMJMBRKPOFSTQBVDLINQYOZKUKDIXSGGNQULXPOOGGDDVNA"
+    }
+  },
+  {
+    "name": "Exp 20: Literary-Guided Hill-Climbing (Unknown Columnar w=7..13 + 'THE' Soft Crib)",
+    "elapsed_sec": 3.42,
+    "total_evals": 68234,
+    "best": {
+      "matches": 14,
+      "soft_the": 1,
+      "cv": 2,
+      "ioc": 0.03694,
+      "ll": -3.7463,
+      "meta": "KRY/vig/w=9/p=7/col=[6, 0, 3, 5, 4, 2, 7, 8, 1]",
+      "key": "IBYBQRV",
+      "sample": "CCQXFIWPLNNEGFHIXGZYQMNSTNORMHEASTCFXMVUPTEZNXWZQMIYYNBTYILFOHABYCWUNCLMDLTGLWFYPWAJIGSGHKBDYKMIQ"
+    }
+  }
+]

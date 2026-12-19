@@ -1,0 +1,3636 @@
+{
+  "seed": 20193,
+  "cap": 150000,
+  "n_words": 19240,
+  "n_spellings": 133033,
+  "language": {
+    "single_long": 15086,
+    "multi_long": 111595,
+    "single5": 2194,
+    "multi5": 4468
+  },
+  "coverage": {
+    "76": {
+      "single_long": {
+        "total": 17457,
+        "dictionary": 14499,
+        "exact": 14499
+      },
+      "multi_long": {
+        "total": 67162,
+        "dictionary": 60884,
+        "exact": 40928
+      },
+      "single5": {
+        "total": 13516,
+        "dictionary": 12392,
+        "exact": 12392
+      },
+      "multi5": {
+        "total": 15223,
+        "dictionary": 14533,
+        "exact": 13170
+      }
+    },
+    "219": {
+      "single5": {
+        "total": 4578,
+        "dictionary": 4371,
+        "exact": 4371
+      },
+      "multi_long": {
+        "total": 20603,
+        "dictionary": 19609,
+        "exact": 13435
+      },
+      "single_long": {
+        "total": 9323,
+        "dictionary": 8299,
+        "exact": 8299
+      },
+      "multi5": {
+        "total": 4270,
+        "dictionary": 4247,
+        "exact": 4070
+      }
+    }
+  },
+  "trials": [
+    {
+      "source": "actual",
+      "conditions": {
+        "small": {
+          "tests": 932,
+          "pending": [],
+          "capped": false,
+          "solver": {},
+          "stats": {
+            "single5": {
+              "phrases": 2,
+              "spellings": 2,
+              "last5": 2,
+              "last3": 2,
+              "pairs": [
+                "IN",
+                "MA"
+              ],
+              "letters": [
+                "DM",
+                "AL",
+                "NY"
+              ],
+              "starts": {
+                "93": 2,
+                "94": 0,
+                "95": 0,
+                "96": 0,
+                "97": 0
+              }
+            },
+            "single_long": {
+              "phrases": 3,
+              "spellings": 3,
+              "last5": 3,
+              "last3": 3,
+              "pairs": [
+                "EN",
+                "IN",
+                "IT"
+              ],
+              "letters": [
+                "EFH",
+                "AUV",
+                "AL"
+              ],
+              "starts": {
+                "93": 0,
+                "94": 0,
+                "95": 0,
+                "96": 0,
+                "97": 0
+              }
+            },
+            "multi5": {
+              "phrases": 23,
+              "spellings": 22,
+              "last5": 22,
+              "last3": 15,
+              "pairs": [
+                "IF",
+                "IN",
+                "IT",
+                "MA",
+                "UN",
+                "WA"
+              ],
+              "letters": [
+                "BEHMORSVY",
+                "AFKLU",
+                "ADFLNW"
+              ],
+              "starts": {
+                "93": 23,
+                "94": 3,
+                "95": 15,
+                "96": 4,
+                "97": 1
+              }
+            },
+            "multi_long": {
+              "phrases": 32,
+              "spellings": 32,
+              "last5": 24,
+              "last3": 17,
+              "pairs": [
+                "EN",
+                "EP",
+                "EW",
+                "IN",
+                "IT",
+                "MA",
+                "UD",
+                "UT",
+                "WA",
+                "YA"
+              ],
+              "letters": [
+                "DEHMORSUW",
+                "ADFLPT",
+                "ADFLNPWY"
+              ],
+              "starts": {
+                "93": 0,
+                "94": 15,
+                "95": 17,
+                "96": 2,
+                "97": 4
+              }
+            },
+            "any": {
+              "phrases": 60,
+              "spellings": 58,
+              "last5": 50,
+              "last3": 29,
+              "pairs": [
+                "EN",
+                "EP",
+                "EW",
+                "IF",
+                "IN",
+                "IT",
+                "MA",
+                "UD",
+                "UN",
+                "UT",
+                "WA",
+                "YA"
+              ],
+              "letters": [
+                "BDEFHMORSUVWY",
+                "ADFKLPTUV",
+                "ADFLNPWY"
+              ],
+              "starts": {
+                "93": 25,
+                "94": 18,
+                "95": 32,
+                "96": 6,
+                "97": 5
+              }
+            }
+          },
+          "accepted": {
+            "ALICE WELL": [
+              3,
+              "DOMYPLANSTEW"
+            ],
+            "AM A SPY": [
+              1,
+              "IOFMILANSTMAY"
+            ],
+            "AM AWAY": [
+              1,
+              "IOFMILANSTMAY"
+            ],
+            "AUD MAN": [
+              1,
+              "IOFMILANSTUDY"
+            ],
+            "CUT HAD": [
+              1,
+              "GOMYPLANSTUT"
+            ],
+            "CUT OFF": [
+              16,
+              "DOMYPLANSTUT"
+            ],
+            "DAY A MAN": [
+              1,
+              "DOMYPLANSTYAND"
+            ],
+            "DINE WELL": [
+              1,
+              "GOMYPLANSTEW"
+            ],
+            "DONE WELL": [
+              1,
+              "GOMYPLANSTEW"
+            ],
+            "DOZEN HAD": [
+              1,
+              "GOMYPLANSTEN"
+            ],
+            "DOZEN OLD": [
+              1,
+              "GOMYPLANSTEN"
+            ],
+            "EVEN HAD": [
+              6,
+              "GOMYPLANSTEN"
+            ],
+            "EVEN SAW": [
+              2,
+              "DOMYPLANSTEN"
+            ],
+            "FEW OLD": [
+              1,
+              "GOMYPLANSTEW"
+            ],
+            "FEW SAD": [
+              1,
+              "GOMYPLANSTEW"
+            ],
+            "GAINED A": [
+              5,
+              "GOMYPLANSTIN"
+            ],
+            "GENEVA": [
+              36,
+              "DOMYPLANSTEN"
+            ],
+            "GIVEN MAN": [
+              1,
+              "DOMYPLANSTEN"
+            ],
+            "GONE WELL": [
+              1,
+              "DOMYPLANSTEW"
+            ],
+            "I FELL": [
+              10,
+              "DOMYPLANSTIFF"
+            ],
+            "IF OLD": [
+              1,
+              "GOMYPLANSTIFF"
+            ],
+            "IN BAD": [
+              2,
+              "GOMYPLANSTIN"
+            ],
+            "IN BUD": [
+              1,
+              "GOMYPLANSTIN"
+            ],
+            "IN HAD": [
+              1,
+              "GOMYPLANSTIN"
+            ],
+            "IN MAN": [
+              1,
+              "DOMYPLANSTIN"
+            ],
+            "INMAN": [
+              1,
+              "DOMYPLANSTIN"
+            ],
+            "IN OLD": [
+              10,
+              "GOMYPLANSTIN"
+            ],
+            "IN SAN": [
+              2,
+              "DOMYPLANSTIN"
+            ],
+            "IN VAN": [
+              1,
+              "DOMYPLANSTIN"
+            ],
+            "I TELL": [
+              38,
+              "DOMYPLANSTITLE"
+            ],
+            "IT HAD": [
+              186,
+              "GOMYPLANSTITLE"
+            ],
+            "IT OFF": [
+              10,
+              "DOMYPLANSTITLE"
+            ],
+            "I TOLD": [
+              61,
+              "GOMYPLANSTITLE"
+            ],
+            "IT OLD": [
+              1,
+              "GOMYPLANSTITLE"
+            ],
+            "IT RAN": [
+              4,
+              "DOMYPLANSTITLE"
+            ],
+            "IT SAD": [
+              1,
+              "GOMYPLANSTITLE"
+            ],
+            "ITS AN": [
+              2,
+              "DOMYPLANSTITLE"
+            ],
+            "IT SAW": [
+              2,
+              "DOMYPLANSTITLE"
+            ],
+            "IT VAN": [
+              1,
+              "DOMYPLANSTITLE"
+            ],
+            "LIFE WELL": [
+              1,
+              "DOMYPLANSTEW"
+            ],
+            "MADLY": [
+              10,
+              "IOFMILANSTMAY"
+            ],
+            "MASK A": [
+              1,
+              "IOFMILANSTMAY"
+            ],
+            "NEW DAY": [
+              1,
+              "IOFMILANSTEW"
+            ],
+            "NEW MAN": [
+              2,
+              "DOMYPLANSTEW"
+            ],
+            "NICE WELL": [
+              1,
+              "DOMYPLANSTEW"
+            ],
+            "PAINFUL": [
+              23,
+              "DOMYPLANSTIN"
+            ],
+            "PAIN OF A": [
+              1,
+              "DOMYPLANSTIN"
+            ],
+            "SAW A MAN": [
+              3,
+              "DOMYPLANSTWA"
+            ],
+            "TONE PRAY": [
+              1,
+              "IOFMILANSTEP"
+            ],
+            "UNE FA": [
+              2,
+              "DOMYPLANSTUNG"
+            ],
+            "WAITED A": [
+              3,
+              "GOMYPLANSTITLE"
+            ],
+            "WAS AN": [
+              69,
+              "DOMYPLANSTWA"
+            ],
+            "WAY A MAN": [
+              1,
+              "DOMYPLANSTYAND"
+            ],
+            "WAY AN": [
+              2,
+              "DOMYPLANSTWA"
+            ],
+            "WE PRAY": [
+              1,
+              "IOFMILANSTEP"
+            ],
+            "WE PUT A": [
+              1,
+              "IOFMILANSTEP"
+            ],
+            "WE WRAP": [
+              1,
+              "IOFMILANSTEW"
+            ],
+            "WIND AN": [
+              1,
+              "DOMYPLANSTIN"
+            ],
+            "WITHAL": [
+              2,
+              "DOMYPLANSTITLE"
+            ],
+            "WITH AN": [
+              112,
+              "DOMYPLANSTITLE"
+            ]
+          },
+          "resegment": {
+            "INMAN": {
+              "IN MAN": 1
+            },
+            "MADLY": {}
+          }
+        },
+        "nine": {
+          "tests": 2176,
+          "pending": [],
+          "capped": false,
+          "solver": {},
+          "stats": {
+            "single5": {
+              "phrases": 3,
+              "spellings": 3,
+              "last5": 3,
+              "last3": 2,
+              "pairs": [
+                "HU",
+                "IN",
+                "MA"
+              ],
+              "letters": [
+                "DM",
+                "AL",
+                "NY"
+              ],
+              "starts": {
+                "93": 3,
+                "94": 0,
+                "95": 0,
+                "96": 0,
+                "97": 0
+              }
+            },
+            "single_long": {
+              "phrases": 13,
+              "spellings": 13,
+              "last5": 11,
+              "last3": 10,
+              "pairs": [
+                "EN",
+                "HU",
+                "IN",
+                "IT",
+                "RU",
+                "RY"
+              ],
+              "letters": [
+                "DEFGHMS",
+                "ALTUV",
+                "ALNY"
+              ],
+              "starts": {
+                "93": 0,
+                "94": 0,
+                "95": 0,
+                "96": 0,
+                "97": 0
+              }
+            },
+            "multi5": {
+              "phrases": 31,
+              "spellings": 30,
+              "last5": 30,
+              "last3": 20,
+              "pairs": [
+                "HA",
+                "IF",
+                "IN",
+                "IT",
+                "MA",
+                "UN",
+                "WA"
+              ],
+              "letters": [
+                "BDEGHMORSVY",
+                "AFKLUY",
+                "ADFLNWY"
+              ],
+              "starts": {
+                "93": 31,
+                "94": 3,
+                "95": 21,
+                "96": 6,
+                "97": 3
+              }
+            },
+            "multi_long": {
+              "phrases": 58,
+              "spellings": 58,
+              "last5": 40,
+              "last3": 26,
+              "pairs": [
+                "EN",
+                "EP",
+                "EW",
+                "HA",
+                "IN",
+                "IT",
+                "MA",
+                "RA",
+                "RY",
+                "UD",
+                "UT",
+                "WA",
+                "YA"
+              ],
+              "letters": [
+                "BDEGHMORSUW",
+                "ADFLPTUY",
+                "ADFLNPWY"
+              ],
+              "starts": {
+                "93": 0,
+                "94": 20,
+                "95": 30,
+                "96": 9,
+                "97": 7
+              }
+            },
+            "any": {
+              "phrases": 105,
+              "spellings": 103,
+              "last5": 80,
+              "last3": 43,
+              "pairs": [
+                "EN",
+                "EP",
+                "EW",
+                "HA",
+                "HU",
+                "IF",
+                "IN",
+                "IT",
+                "MA",
+                "RA",
+                "RU",
+                "RY",
+                "UD",
+                "UN",
+                "UT",
+                "WA",
+                "YA"
+              ],
+              "letters": [
+                "BDEFGHMORSUVWY",
+                "ADFKLPTUVY",
+                "ADFLNPWY"
+              ],
+              "starts": {
+                "93": 34,
+                "94": 23,
+                "95": 51,
+                "96": 15,
+                "97": 10
+              }
+            }
+          },
+          "accepted": {
+            "AGAIN MAY": [
+              2,
+              "IOFMILANSTINT"
+            ],
+            "AH A SAD": [
+              1,
+              "GOMYPLANSTHA"
+            ],
+            "ALICE WELL": [
+              3,
+              "DOMYPLANSTEW"
+            ],
+            "AM A SPY": [
+              1,
+              "IOFMILANSTMAY"
+            ],
+            "AM AWAY": [
+              1,
+              "IOFMILANSTMAY"
+            ],
+            "AUD MAN": [
+              1,
+              "IOFMILANSTUDY"
+            ],
+            "BLINDLY": [
+              3,
+              "IOFMILANSTING"
+            ],
+            "CUT HAD": [
+              1,
+              "GOMYPLANSTUT"
+            ],
+            "CUT OFF": [
+              16,
+              "DOMYPLANSTUT"
+            ],
+            "DAY A MAN": [
+              1,
+              "DOMYPLANSTYAND"
+            ],
+            "DIARY HAD": [
+              1,
+              "IOFMILANSTRYVER"
+            ],
+            "DINE WELL": [
+              1,
+              "GOMYPLANSTEW"
+            ],
+            "DIVINELY": [
+              3,
+              "IOFMILANSTING"
+            ],
+            "DONE WELL": [
+              1,
+              "GOMYPLANSTEW"
+            ],
+            "DOZEN HAD": [
+              1,
+              "GOMYPLANSTEN"
+            ],
+            "DOZEN OLD": [
+              1,
+              "GOMYPLANSTEN"
+            ],
+            "DRAW UP": [
+              1,
+              "IOFMILANSTRAP"
+            ],
+            "EVEN BY A": [
+              1,
+              "IOFMILANSTENCH"
+            ],
+            "EVEN HAD": [
+              6,
+              "GOMYPLANSTEN"
+            ],
+            "EVEN SAW": [
+              2,
+              "DOMYPLANSTEN"
+            ],
+            "EVEN SAY": [
+              1,
+              "IOFMILANSTENCH"
+            ],
+            "FAR AWAY": [
+              15,
+              "IOFMILANSTRAND"
+            ],
+            "FAUDEL A": [
+              1,
+              "IOFMILANSTUDY"
+            ],
+            "FEW OLD": [
+              1,
+              "GOMYPLANSTEW"
+            ],
+            "FEW SAD": [
+              1,
+              "GOMYPLANSTEW"
+            ],
+            "FRUGAL": [
+              1,
+              "DOMYPLANSTRUCE"
+            ],
+            "FURY HAD": [
+              1,
+              "IOFMILANSTRYVER"
+            ],
+            "GAINED A": [
+              5,
+              "GOMYPLANSTIN"
+            ],
+            "GAINSAY": [
+              2,
+              "IOFMILANSTINT"
+            ],
+            "GARDEN HAD": [
+              1,
+              "IOFMILANSTENCH"
+            ],
+            "GENEVA": [
+              36,
+              "DOMYPLANSTEN"
+            ],
+            "GIVEN MAN": [
+              1,
+              "DOMYPLANSTEN"
+            ],
+            "GIVEN WAY": [
+              1,
+              "IOFMILANSTENCH"
+            ],
+            "GONE WELL": [
+              1,
+              "DOMYPLANSTEW"
+            ],
+            "HAD AN": [
+              18,
+              "DOMYPLANSTHA"
+            ],
+            "HAS AN": [
+              2,
+              "DOMYPLANSTHA"
+            ],
+            "HUMAN": [
+              111,
+              "GOMYPLANSTHUD"
+            ],
+            "IF BY A": [
+              2,
+              "SOMEPLANSTIFF"
+            ],
+            "IF DAY": [
+              1,
+              "SOMEPLANSTIFF"
+            ],
+            "I FELL": [
+              10,
+              "DOMYPLANSTIFF"
+            ],
+            "IF OLD": [
+              1,
+              "GOMYPLANSTIFF"
+            ],
+            "IN BAD": [
+              2,
+              "GOMYPLANSTIN"
+            ],
+            "IN BUD": [
+              1,
+              "GOMYPLANSTIN"
+            ],
+            "IN BY A": [
+              1,
+              "IOFMILANSTING"
+            ],
+            "IN DAY": [
+              1,
+              "IOFMILANSTING"
+            ],
+            "IN GAY": [
+              2,
+              "IOFMILANSTINT"
+            ],
+            "IN HAD": [
+              1,
+              "GOMYPLANSTIN"
+            ],
+            "INHUMAN": [
+              2,
+              "GOMYPLANSTHUD"
+            ],
+            "IN MAN": [
+              1,
+              "DOMYPLANSTIN"
+            ],
+            "INMAN": [
+              1,
+              "DOMYPLANSTIN"
+            ],
+            "IN MAY": [
+              3,
+              "IOFMILANSTING"
+            ],
+            "IN OLD": [
+              10,
+              "GOMYPLANSTIN"
+            ],
+            "IN SAN": [
+              2,
+              "DOMYPLANSTIN"
+            ],
+            "IN VAN": [
+              1,
+              "DOMYPLANSTIN"
+            ],
+            "I TELL": [
+              38,
+              "DOMYPLANSTITLE"
+            ],
+            "IT HAD": [
+              186,
+              "GOMYPLANSTITLE"
+            ],
+            "IT OFF": [
+              10,
+              "DOMYPLANSTITLE"
+            ],
+            "I TOLD": [
+              61,
+              "GOMYPLANSTITLE"
+            ],
+            "IT OLD": [
+              1,
+              "GOMYPLANSTITLE"
+            ],
+            "IT RAN": [
+              4,
+              "DOMYPLANSTITLE"
+            ],
+            "IT SAD": [
+              1,
+              "GOMYPLANSTITLE"
+            ],
+            "ITS AN": [
+              2,
+              "DOMYPLANSTITLE"
+            ],
+            "IT SAW": [
+              2,
+              "DOMYPLANSTITLE"
+            ],
+            "IT VAN": [
+              1,
+              "DOMYPLANSTITLE"
+            ],
+            "JUMPING UP": [
+              2,
+              "IOFMILANSTINT"
+            ],
+            "JURY HAD": [
+              1,
+              "IOFMILANSTRYVER"
+            ],
+            "JURYMAN": [
+              5,
+              "IOFMILANSTRYVER"
+            ],
+            "KINDLY": [
+              24,
+              "IOFMILANSTING"
+            ],
+            "LARGE WELL": [
+              1,
+              "DOMYPLANSTEW"
+            ],
+            "LIFE WELL": [
+              1,
+              "DOMYPLANSTEW"
+            ],
+            "LIVING UP": [
+              1,
+              "IOFMILANSTINT"
+            ],
+            "LOVINGLY": [
+              6,
+              "IOFMILANSTINT"
+            ],
+            "MADLY": [
+              10,
+              "IOFMILANSTMAY"
+            ],
+            "MASK A": [
+              1,
+              "IOFMILANSTMAY"
+            ],
+            "NEW DAY": [
+              1,
+              "IOFMILANSTEW"
+            ],
+            "NEW MAN": [
+              2,
+              "DOMYPLANSTEW"
+            ],
+            "NICE WELL": [
+              1,
+              "DOMYPLANSTEW"
+            ],
+            "NINETY": [
+              8,
+              "IOFMILANSTING"
+            ],
+            "OPEN DAY": [
+              1,
+              "IOFMILANSTENCH"
+            ],
+            "OPENED A": [
+              10,
+              "IOFMILANSTENCH"
+            ],
+            "OPEN HAD": [
+              1,
+              "IOFMILANSTENCH"
+            ],
+            "OPENS UP": [
+              1,
+              "IOFMILANSTENCH"
+            ],
+            "PAINFUL": [
+              23,
+              "DOMYPLANSTIN"
+            ],
+            "PAIN OF A": [
+              1,
+              "DOMYPLANSTIN"
+            ],
+            "QUITE WELL": [
+              6,
+              "SOMEPLANSTEW"
+            ],
+            "RAIN HAD": [
+              3,
+              "GOMYPLANSTIN"
+            ],
+            "SAW A MAN": [
+              3,
+              "DOMYPLANSTWA"
+            ],
+            "TONE PRAY": [
+              1,
+              "IOFMILANSTEP"
+            ],
+            "TRAIN HAD": [
+              8,
+              "GOMYPLANSTIN"
+            ],
+            "TRUE WELL": [
+              2,
+              "DOMYPLANSTEW"
+            ],
+            "TURNING AN": [
+              1,
+              "DOMYPLANSTIN"
+            ],
+            "TURNING UP": [
+              3,
+              "IOFMILANSTINT"
+            ],
+            "UNE FA": [
+              2,
+              "DOMYPLANSTUNG"
+            ],
+            "WAITED A": [
+              3,
+              "GOMYPLANSTITLE"
+            ],
+            "WARNINGLY": [
+              1,
+              "IOFMILANSTINT"
+            ],
+            "WAS AN": [
+              69,
+              "DOMYPLANSTWA"
+            ],
+            "WAY A MAN": [
+              1,
+              "DOMYPLANSTYAND"
+            ],
+            "WAY AN": [
+              2,
+              "DOMYPLANSTWA"
+            ],
+            "WE PRAY": [
+              1,
+              "IOFMILANSTEP"
+            ],
+            "WE PUT A": [
+              1,
+              "IOFMILANSTEP"
+            ],
+            "WE WRAP": [
+              1,
+              "IOFMILANSTEW"
+            ],
+            "WIND AN": [
+              1,
+              "DOMYPLANSTIN"
+            ],
+            "WIND UP": [
+              1,
+              "IOFMILANSTING"
+            ],
+            "WITHAL": [
+              2,
+              "DOMYPLANSTITLE"
+            ],
+            "WITH AN": [
+              112,
+              "DOMYPLANSTITLE"
+            ]
+          },
+          "resegment": {
+            "HUMAN": {
+              "HUM AN": 0
+            },
+            "INMAN": {
+              "IN MAN": 1
+            },
+            "MADLY": {}
+          }
+        }
+      }
+    },
+    {
+      "source": "actual_shuffle",
+      "conditions": {
+        "small": {
+          "tests": 904,
+          "pending": [],
+          "capped": false,
+          "solver": {},
+          "stats": {
+            "single5": {
+              "phrases": 10,
+              "spellings": 10,
+              "last5": 10,
+              "last3": 9,
+              "pairs": [
+                "ED",
+                "EN",
+                "MA",
+                "WA"
+              ],
+              "letters": [
+                "CDGLNTU",
+                "ACLTUV",
+                "EHIMORYZ"
+              ],
+              "starts": {
+                "93": 10,
+                "94": 0,
+                "95": 0,
+                "96": 0,
+                "97": 0
+              }
+            },
+            "single_long": {
+              "phrases": 14,
+              "spellings": 14,
+              "last5": 11,
+              "last3": 9,
+              "pairs": [
+                "ED",
+                "EN",
+                "IN",
+                "IT",
+                "UA",
+                "UD",
+                "UN"
+              ],
+              "letters": [
+                "DGLTU",
+                "ACLT",
+                "EHPY"
+              ],
+              "starts": {
+                "93": 0,
+                "94": 0,
+                "95": 0,
+                "96": 0,
+                "97": 0
+              }
+            },
+            "multi5": {
+              "phrases": 14,
+              "spellings": 14,
+              "last5": 14,
+              "last3": 12,
+              "pairs": [
+                "EN",
+                "IN",
+                "IT",
+                "MA",
+                "WA"
+              ],
+              "letters": [
+                "DFGLNT",
+                "ALTUW",
+                "EIORWY"
+              ],
+              "starts": {
+                "93": 14,
+                "94": 0,
+                "95": 9,
+                "96": 4,
+                "97": 1
+              }
+            },
+            "multi_long": {
+              "phrases": 30,
+              "spellings": 30,
+              "last5": 21,
+              "last3": 15,
+              "pairs": [
+                "ED",
+                "EN",
+                "EP",
+                "EW",
+                "IN",
+                "MA",
+                "UA"
+              ],
+              "letters": [
+                "DGKLTUW",
+                "ALTUW",
+                "HOPY"
+              ],
+              "starts": {
+                "93": 0,
+                "94": 4,
+                "95": 5,
+                "96": 21,
+                "97": 0
+              }
+            },
+            "any": {
+              "phrases": 68,
+              "spellings": 68,
+              "last5": 54,
+              "last3": 40,
+              "pairs": [
+                "ED",
+                "EN",
+                "EP",
+                "EW",
+                "IN",
+                "IT",
+                "MA",
+                "UA",
+                "UD",
+                "UN",
+                "WA"
+              ],
+              "letters": [
+                "CDFGKLNTUW",
+                "ACLTUVW",
+                "EHIMOPRWYZ"
+              ],
+              "starts": {
+                "93": 24,
+                "94": 4,
+                "95": 14,
+                "96": 25,
+                "97": 1
+              }
+            }
+          }
+        },
+        "nine": {
+          "tests": 2248,
+          "pending": [],
+          "capped": false,
+          "solver": {},
+          "stats": {
+            "single5": {
+              "phrases": 16,
+              "spellings": 16,
+              "last5": 16,
+              "last3": 15,
+              "pairs": [
+                "ED",
+                "EN",
+                "HA",
+                "HU",
+                "MA",
+                "RA",
+                "RU",
+                "WA"
+              ],
+              "letters": [
+                "CDGJLNTU",
+                "ACDLPTUV",
+                "EHIMORYZ"
+              ],
+              "starts": {
+                "93": 16,
+                "94": 0,
+                "95": 0,
+                "96": 0,
+                "97": 0
+              }
+            },
+            "single_long": {
+              "phrases": 28,
+              "spellings": 28,
+              "last5": 20,
+              "last3": 16,
+              "pairs": [
+                "ED",
+                "EN",
+                "HA",
+                "HT",
+                "IN",
+                "IT",
+                "RA",
+                "RU",
+                "UA",
+                "UD",
+                "UN"
+              ],
+              "letters": [
+                "CDGKLTU",
+                "ACGLT",
+                "EHPY"
+              ],
+              "starts": {
+                "93": 0,
+                "94": 0,
+                "95": 0,
+                "96": 0,
+                "97": 0
+              }
+            },
+            "multi5": {
+              "phrases": 22,
+              "spellings": 22,
+              "last5": 22,
+              "last3": 16,
+              "pairs": [
+                "EN",
+                "HA",
+                "ID",
+                "IN",
+                "IT",
+                "MA",
+                "RU",
+                "WA"
+              ],
+              "letters": [
+                "DFGLNTU",
+                "ALTUW",
+                "EIOPRWY"
+              ],
+              "starts": {
+                "93": 22,
+                "94": 1,
+                "95": 9,
+                "96": 10,
+                "97": 2
+              }
+            },
+            "multi_long": {
+              "phrases": 58,
+              "spellings": 58,
+              "last5": 38,
+              "last3": 28,
+              "pairs": [
+                "ED",
+                "EN",
+                "EP",
+                "EW",
+                "HA",
+                "ID",
+                "IN",
+                "MA",
+                "RA",
+                "RU",
+                "UA",
+                "UN"
+              ],
+              "letters": [
+                "DFGKLNTUWY",
+                "ADKLTUW",
+                "EHIMOPRY"
+              ],
+              "starts": {
+                "93": 0,
+                "94": 5,
+                "95": 6,
+                "96": 44,
+                "97": 3
+              }
+            },
+            "any": {
+              "phrases": 124,
+              "spellings": 124,
+              "last5": 93,
+              "last3": 62,
+              "pairs": [
+                "ED",
+                "EN",
+                "EP",
+                "EW",
+                "HA",
+                "HT",
+                "HU",
+                "ID",
+                "IN",
+                "IT",
+                "MA",
+                "RA",
+                "RU",
+                "UA",
+                "UD",
+                "UN",
+                "WA"
+              ],
+              "letters": [
+                "CDFGJKLNTUWY",
+                "ACDGKLPTUVW",
+                "EHIMOPRWYZ"
+              ],
+              "starts": {
+                "93": 38,
+                "94": 6,
+                "95": 15,
+                "96": 54,
+                "97": 5
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "source": "actual_shuffle",
+      "conditions": {
+        "small": {
+          "tests": 2006,
+          "pending": [],
+          "capped": false,
+          "solver": {},
+          "stats": {
+            "single5": {
+              "phrases": 26,
+              "spellings": 26,
+              "last5": 26,
+              "last3": 23,
+              "pairs": [
+                "EN",
+                "ID",
+                "IN",
+                "MA",
+                "UN",
+                "UP",
+                "UT",
+                "WA"
+              ],
+              "letters": [
+                "CDFGJKLNPTUVX",
+                "EGIORUV",
+                "DEGIMRWXY"
+              ],
+              "starts": {
+                "93": 26,
+                "94": 0,
+                "95": 0,
+                "96": 0,
+                "97": 0
+              }
+            },
+            "single_long": {
+              "phrases": 60,
+              "spellings": 60,
+              "last5": 38,
+              "last3": 19,
+              "pairs": [
+                "ED",
+                "EN",
+                "EP",
+                "ET",
+                "IG",
+                "IN",
+                "IT",
+                "MA",
+                "UA",
+                "UD",
+                "UN",
+                "UT",
+                "WA"
+              ],
+              "letters": [
+                "CDGKLNPTUVZ",
+                "EHOR",
+                "DEIRY"
+              ],
+              "starts": {
+                "93": 0,
+                "94": 0,
+                "95": 0,
+                "96": 0,
+                "97": 0
+              }
+            },
+            "multi5": {
+              "phrases": 66,
+              "spellings": 66,
+              "last5": 66,
+              "last3": 48,
+              "pairs": [
+                "EN",
+                "ET",
+                "IN",
+                "IT",
+                "MA",
+                "UP",
+                "WA"
+              ],
+              "letters": [
+                "CDFGJKLNPTWY",
+                "BDEGHIMOUWY",
+                "DEFGHIMORUWY"
+              ],
+              "starts": {
+                "93": 66,
+                "94": 0,
+                "95": 30,
+                "96": 33,
+                "97": 5
+              }
+            },
+            "multi_long": {
+              "phrases": 122,
+              "spellings": 122,
+              "last5": 83,
+              "last3": 47,
+              "pairs": [
+                "ED",
+                "EN",
+                "EP",
+                "ET",
+                "EW",
+                "ID",
+                "IG",
+                "IN",
+                "IT",
+                "MA",
+                "UA",
+                "UN",
+                "WA",
+                "YK"
+              ],
+              "letters": [
+                "CDFGJKLNTW",
+                "BEHIMORUW",
+                "DEFIMOPRWXY"
+              ],
+              "starts": {
+                "93": 0,
+                "94": 4,
+                "95": 61,
+                "96": 54,
+                "97": 8
+              }
+            },
+            "any": {
+              "phrases": 274,
+              "spellings": 274,
+              "last5": 196,
+              "last3": 106,
+              "pairs": [
+                "ED",
+                "EN",
+                "EP",
+                "ET",
+                "EW",
+                "ID",
+                "IG",
+                "IN",
+                "IT",
+                "MA",
+                "UA",
+                "UD",
+                "UN",
+                "UP",
+                "UT",
+                "WA",
+                "YK"
+              ],
+              "letters": [
+                "CDFGJKLNPTUVWXYZ",
+                "BDEGHIMORUVWY",
+                "DEFGHIMOPRUWXY"
+              ],
+              "starts": {
+                "93": 92,
+                "94": 4,
+                "95": 91,
+                "96": 87,
+                "97": 13
+              }
+            }
+          }
+        },
+        "nine": {
+          "tests": 3260,
+          "pending": [],
+          "capped": false,
+          "solver": {},
+          "stats": {
+            "single5": {
+              "phrases": 43,
+              "spellings": 43,
+              "last5": 43,
+              "last3": 35,
+              "pairs": [
+                "EN",
+                "HA",
+                "ID",
+                "IN",
+                "MA",
+                "RA",
+                "RU",
+                "UN",
+                "UP",
+                "UT",
+                "WA"
+              ],
+              "letters": [
+                "CDFGJKLNPTUVXYZ",
+                "BDEGIOPRUV",
+                "DEGHIMRWXY"
+              ],
+              "starts": {
+                "93": 43,
+                "94": 0,
+                "95": 0,
+                "96": 0,
+                "97": 0
+              }
+            },
+            "single_long": {
+              "phrases": 88,
+              "spellings": 88,
+              "last5": 57,
+              "last3": 32,
+              "pairs": [
+                "ED",
+                "EN",
+                "EP",
+                "ET",
+                "HA",
+                "IG",
+                "IN",
+                "IT",
+                "MA",
+                "RA",
+                "RU",
+                "UA",
+                "UD",
+                "UN",
+                "UT",
+                "WA"
+              ],
+              "letters": [
+                "CDFGKLNPTUVWYZ",
+                "DEGHOR",
+                "DEIPRXY"
+              ],
+              "starts": {
+                "93": 0,
+                "94": 0,
+                "95": 0,
+                "96": 0,
+                "97": 0
+              }
+            },
+            "multi5": {
+              "phrases": 94,
+              "spellings": 94,
+              "last5": 94,
+              "last3": 64,
+              "pairs": [
+                "EN",
+                "ET",
+                "HA",
+                "IN",
+                "IT",
+                "MA",
+                "RA",
+                "RU",
+                "UP",
+                "WA"
+              ],
+              "letters": [
+                "CDFGJKLNPTVWY",
+                "BDEGHIMOUWY",
+                "DEFGHIMOPRUWY"
+              ],
+              "starts": {
+                "93": 94,
+                "94": 0,
+                "95": 31,
+                "96": 54,
+                "97": 11
+              }
+            },
+            "multi_long": {
+              "phrases": 208,
+              "spellings": 208,
+              "last5": 128,
+              "last3": 71,
+              "pairs": [
+                "ED",
+                "EN",
+                "EP",
+                "ET",
+                "EW",
+                "HA",
+                "ID",
+                "IG",
+                "IN",
+                "IT",
+                "MA",
+                "RA",
+                "RY",
+                "UA",
+                "UN",
+                "WA",
+                "YK"
+              ],
+              "letters": [
+                "CDFGJKLNPTVWY",
+                "BDEHIMORUW",
+                "DEFHIMOPRUWXY"
+              ],
+              "starts": {
+                "93": 0,
+                "94": 8,
+                "95": 89,
+                "96": 105,
+                "97": 15
+              }
+            },
+            "any": {
+              "phrases": 433,
+              "spellings": 433,
+              "last5": 291,
+              "last3": 144,
+              "pairs": [
+                "ED",
+                "EN",
+                "EP",
+                "ET",
+                "EW",
+                "HA",
+                "ID",
+                "IG",
+                "IN",
+                "IT",
+                "MA",
+                "RA",
+                "RU",
+                "RY",
+                "UA",
+                "UD",
+                "UN",
+                "UP",
+                "UT",
+                "WA",
+                "YK"
+              ],
+              "letters": [
+                "CDFGJKLNPTUVWXYZ",
+                "BDEGHIMOPRUVWY",
+                "DEFGHIMOPRUWXY"
+              ],
+              "starts": {
+                "93": 137,
+                "94": 8,
+                "95": 120,
+                "96": 159,
+                "97": 26
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "source": "actual_shuffle",
+      "conditions": {
+        "small": {
+          "tests": 1912,
+          "pending": [],
+          "capped": false,
+          "solver": {},
+          "stats": {
+            "single5": {
+              "phrases": 0,
+              "spellings": 0,
+              "last5": 0,
+              "last3": 0,
+              "pairs": [],
+              "letters": [
+                "",
+                "",
+                ""
+              ],
+              "starts": {
+                "93": 0,
+                "94": 0,
+                "95": 0,
+                "96": 0,
+                "97": 0
+              }
+            },
+            "single_long": {
+              "phrases": 1,
+              "spellings": 1,
+              "last5": 1,
+              "last3": 1,
+              "pairs": [
+                "EP"
+              ],
+              "letters": [
+                "E",
+                "N",
+                "D"
+              ],
+              "starts": {
+                "93": 0,
+                "94": 0,
+                "95": 0,
+                "96": 0,
+                "97": 0
+              }
+            },
+            "multi5": {
+              "phrases": 4,
+              "spellings": 3,
+              "last5": 3,
+              "last3": 2,
+              "pairs": [
+                "EV",
+                "IT",
+                "UP"
+              ],
+              "letters": [
+                "EO",
+                "N",
+                "A"
+              ],
+              "starts": {
+                "93": 4,
+                "94": 0,
+                "95": 2,
+                "96": 0,
+                "97": 4
+              }
+            },
+            "multi_long": {
+              "phrases": 3,
+              "spellings": 3,
+              "last5": 3,
+              "last3": 2,
+              "pairs": [
+                "ED",
+                "EV",
+                "IT"
+              ],
+              "letters": [
+                "EO",
+                "N",
+                "A"
+              ],
+              "starts": {
+                "93": 0,
+                "94": 0,
+                "95": 2,
+                "96": 0,
+                "97": 3
+              }
+            },
+            "any": {
+              "phrases": 8,
+              "spellings": 7,
+              "last5": 5,
+              "last3": 3,
+              "pairs": [
+                "ED",
+                "EP",
+                "EV",
+                "IT",
+                "UP"
+              ],
+              "letters": [
+                "EO",
+                "N",
+                "AD"
+              ],
+              "starts": {
+                "93": 4,
+                "94": 0,
+                "95": 4,
+                "96": 0,
+                "97": 7
+              }
+            }
+          }
+        },
+        "nine": {
+          "tests": 3159,
+          "pending": [],
+          "capped": false,
+          "solver": {},
+          "stats": {
+            "single5": {
+              "phrases": 0,
+              "spellings": 0,
+              "last5": 0,
+              "last3": 0,
+              "pairs": [],
+              "letters": [
+                "",
+                "",
+                ""
+              ],
+              "starts": {
+                "93": 0,
+                "94": 0,
+                "95": 0,
+                "96": 0,
+                "97": 0
+              }
+            },
+            "single_long": {
+              "phrases": 1,
+              "spellings": 1,
+              "last5": 1,
+              "last3": 1,
+              "pairs": [
+                "EP"
+              ],
+              "letters": [
+                "E",
+                "N",
+                "D"
+              ],
+              "starts": {
+                "93": 0,
+                "94": 0,
+                "95": 0,
+                "96": 0,
+                "97": 0
+              }
+            },
+            "multi5": {
+              "phrases": 4,
+              "spellings": 3,
+              "last5": 3,
+              "last3": 2,
+              "pairs": [
+                "EV",
+                "IT",
+                "UP"
+              ],
+              "letters": [
+                "EO",
+                "N",
+                "A"
+              ],
+              "starts": {
+                "93": 4,
+                "94": 0,
+                "95": 2,
+                "96": 0,
+                "97": 4
+              }
+            },
+            "multi_long": {
+              "phrases": 4,
+              "spellings": 4,
+              "last5": 4,
+              "last3": 3,
+              "pairs": [
+                "ED",
+                "EV",
+                "IT",
+                "RA"
+              ],
+              "letters": [
+                "EOW",
+                "N",
+                "A"
+              ],
+              "starts": {
+                "93": 0,
+                "94": 0,
+                "95": 2,
+                "96": 0,
+                "97": 4
+              }
+            },
+            "any": {
+              "phrases": 9,
+              "spellings": 8,
+              "last5": 6,
+              "last3": 4,
+              "pairs": [
+                "ED",
+                "EP",
+                "EV",
+                "IT",
+                "RA",
+                "UP"
+              ],
+              "letters": [
+                "EOW",
+                "N",
+                "AD"
+              ],
+              "starts": {
+                "93": 4,
+                "94": 0,
+                "95": 4,
+                "96": 0,
+                "97": 8
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "source": "positive",
+      "conditions": {
+        "small": {
+          "tests": 1325,
+          "pending": [],
+          "capped": false,
+          "solver": {},
+          "stats": {
+            "single5": {
+              "phrases": 2,
+              "spellings": 2,
+              "last5": 2,
+              "last3": 1,
+              "pairs": [
+                "EX",
+                "WA"
+              ],
+              "letters": [
+                "I",
+                "S",
+                "T"
+              ],
+              "starts": {
+                "93": 2,
+                "94": 0,
+                "95": 0,
+                "96": 0,
+                "97": 0
+              }
+            },
+            "single_long": {
+              "phrases": 0,
+              "spellings": 0,
+              "last5": 0,
+              "last3": 0,
+              "pairs": [],
+              "letters": [
+                "",
+                "",
+                ""
+              ],
+              "starts": {
+                "93": 0,
+                "94": 0,
+                "95": 0,
+                "96": 0,
+                "97": 0
+              }
+            },
+            "multi5": {
+              "phrases": 0,
+              "spellings": 0,
+              "last5": 0,
+              "last3": 0,
+              "pairs": [],
+              "letters": [
+                "",
+                "",
+                ""
+              ],
+              "starts": {
+                "93": 0,
+                "94": 0,
+                "95": 0,
+                "96": 0,
+                "97": 0
+              }
+            },
+            "multi_long": {
+              "phrases": 0,
+              "spellings": 0,
+              "last5": 0,
+              "last3": 0,
+              "pairs": [],
+              "letters": [
+                "",
+                "",
+                ""
+              ],
+              "starts": {
+                "93": 0,
+                "94": 0,
+                "95": 0,
+                "96": 0,
+                "97": 0
+              }
+            },
+            "any": {
+              "phrases": 2,
+              "spellings": 2,
+              "last5": 2,
+              "last3": 1,
+              "pairs": [
+                "EX",
+                "WA"
+              ],
+              "letters": [
+                "I",
+                "S",
+                "T"
+              ],
+              "starts": {
+                "93": 2,
+                "94": 0,
+                "95": 0,
+                "96": 0,
+                "97": 0
+              }
+            }
+          },
+          "planted_tail": true,
+          "planted_full": true
+        },
+        "nine": {
+          "tests": 3699,
+          "pending": [],
+          "capped": false,
+          "solver": {},
+          "stats": {
+            "single5": {
+              "phrases": 2,
+              "spellings": 2,
+              "last5": 2,
+              "last3": 1,
+              "pairs": [
+                "EX",
+                "WA"
+              ],
+              "letters": [
+                "I",
+                "S",
+                "T"
+              ],
+              "starts": {
+                "93": 2,
+                "94": 0,
+                "95": 0,
+                "96": 0,
+                "97": 0
+              }
+            },
+            "single_long": {
+              "phrases": 0,
+              "spellings": 0,
+              "last5": 0,
+              "last3": 0,
+              "pairs": [],
+              "letters": [
+                "",
+                "",
+                ""
+              ],
+              "starts": {
+                "93": 0,
+                "94": 0,
+                "95": 0,
+                "96": 0,
+                "97": 0
+              }
+            },
+            "multi5": {
+              "phrases": 0,
+              "spellings": 0,
+              "last5": 0,
+              "last3": 0,
+              "pairs": [],
+              "letters": [
+                "",
+                "",
+                ""
+              ],
+              "starts": {
+                "93": 0,
+                "94": 0,
+                "95": 0,
+                "96": 0,
+                "97": 0
+              }
+            },
+            "multi_long": {
+              "phrases": 0,
+              "spellings": 0,
+              "last5": 0,
+              "last3": 0,
+              "pairs": [],
+              "letters": [
+                "",
+                "",
+                ""
+              ],
+              "starts": {
+                "93": 0,
+                "94": 0,
+                "95": 0,
+                "96": 0,
+                "97": 0
+              }
+            },
+            "any": {
+              "phrases": 2,
+              "spellings": 2,
+              "last5": 2,
+              "last3": 1,
+              "pairs": [
+                "EX",
+                "WA"
+              ],
+              "letters": [
+                "I",
+                "S",
+                "T"
+              ],
+              "starts": {
+                "93": 2,
+                "94": 0,
+                "95": 0,
+                "96": 0,
+                "97": 0
+              }
+            }
+          },
+          "planted_tail": true,
+          "planted_full": true
+        }
+      }
+    },
+    {
+      "source": "shuffle",
+      "conditions": {
+        "small": {
+          "tests": 2393,
+          "pending": [],
+          "capped": false,
+          "solver": {},
+          "stats": {
+            "single5": {
+              "phrases": 11,
+              "spellings": 11,
+              "last5": 11,
+              "last3": 11,
+              "pairs": [
+                "EN",
+                "IN",
+                "MA",
+                "WA"
+              ],
+              "letters": [
+                "BDGMRSVX",
+                "EIMO",
+                "ADLNWX"
+              ],
+              "starts": {
+                "93": 11,
+                "94": 0,
+                "95": 0,
+                "96": 0,
+                "97": 0
+              }
+            },
+            "single_long": {
+              "phrases": 14,
+              "spellings": 14,
+              "last5": 13,
+              "last3": 11,
+              "pairs": [
+                "EN",
+                "EP",
+                "IN",
+                "IT",
+                "MA",
+                "UD",
+                "UN",
+                "UT"
+              ],
+              "letters": [
+                "DEFGHMRUZ",
+                "EIMOUV",
+                "ADGLNW"
+              ],
+              "starts": {
+                "93": 0,
+                "94": 0,
+                "95": 0,
+                "96": 0,
+                "97": 0
+              }
+            },
+            "multi5": {
+              "phrases": 59,
+              "spellings": 59,
+              "last5": 59,
+              "last3": 47,
+              "pairs": [
+                "EN",
+                "EV",
+                "ID",
+                "IN",
+                "IT",
+                "MA",
+                "UN",
+                "UP",
+                "WA"
+              ],
+              "letters": [
+                "BDEFGHMOPRSUWY",
+                "EFIOPRUWY",
+                "ADFGKNUVWX"
+              ],
+              "starts": {
+                "93": 59,
+                "94": 8,
+                "95": 27,
+                "96": 24,
+                "97": 8
+              }
+            },
+            "multi_long": {
+              "phrases": 141,
+              "spellings": 141,
+              "last5": 78,
+              "last3": 42,
+              "pairs": [
+                "EN",
+                "EW",
+                "ID",
+                "IN",
+                "IT",
+                "UA",
+                "UN",
+                "UT",
+                "WA"
+              ],
+              "letters": [
+                "BDEFGHJMOPSY",
+                "BDEFIOY",
+                "ADFGKNPUWXY"
+              ],
+              "starts": {
+                "93": 0,
+                "94": 22,
+                "95": 41,
+                "96": 76,
+                "97": 12
+              }
+            },
+            "any": {
+              "phrases": 225,
+              "spellings": 224,
+              "last5": 150,
+              "last3": 88,
+              "pairs": [
+                "EN",
+                "EP",
+                "EV",
+                "EW",
+                "ID",
+                "IN",
+                "IT",
+                "MA",
+                "UA",
+                "UD",
+                "UN",
+                "UP",
+                "UT",
+                "WA"
+              ],
+              "letters": [
+                "BDEFGHJMOPRSUVWXYZ",
+                "BDEFIMOPRUVWY",
+                "ADFGKLNPUVWXY"
+              ],
+              "starts": {
+                "93": 70,
+                "94": 30,
+                "95": 68,
+                "96": 100,
+                "97": 20
+              }
+            }
+          }
+        },
+        "nine": {
+          "tests": 2692,
+          "pending": [],
+          "capped": false,
+          "solver": {},
+          "stats": {
+            "single5": {
+              "phrases": 20,
+              "spellings": 20,
+              "last5": 20,
+              "last3": 19,
+              "pairs": [
+                "EN",
+                "HA",
+                "HU",
+                "IN",
+                "MA",
+                "RA",
+                "UN",
+                "WA"
+              ],
+              "letters": [
+                "BDGMPRSVXYZ",
+                "EIMOU",
+                "ADGLNWX"
+              ],
+              "starts": {
+                "93": 20,
+                "94": 0,
+                "95": 0,
+                "96": 0,
+                "97": 0
+              }
+            },
+            "single_long": {
+              "phrases": 39,
+              "spellings": 39,
+              "last5": 30,
+              "last3": 26,
+              "pairs": [
+                "EN",
+                "EP",
+                "HA",
+                "IN",
+                "IT",
+                "MA",
+                "RA",
+                "UD",
+                "UN",
+                "UT"
+              ],
+              "letters": [
+                "BDEFGHMPRSUVYZ",
+                "EGIMOUV",
+                "ADGLNUWXY"
+              ],
+              "starts": {
+                "93": 0,
+                "94": 0,
+                "95": 0,
+                "96": 0,
+                "97": 0
+              }
+            },
+            "multi5": {
+              "phrases": 73,
+              "spellings": 73,
+              "last5": 73,
+              "last3": 53,
+              "pairs": [
+                "EN",
+                "EV",
+                "HA",
+                "HU",
+                "ID",
+                "IN",
+                "IT",
+                "MA",
+                "RA",
+                "UN",
+                "UP",
+                "WA"
+              ],
+              "letters": [
+                "BDEFGHJMOPRSUVWY",
+                "EFHIOPRUWY",
+                "ADFGKNUVWXY"
+              ],
+              "starts": {
+                "93": 73,
+                "94": 8,
+                "95": 29,
+                "96": 35,
+                "97": 9
+              }
+            },
+            "multi_long": {
+              "phrases": 227,
+              "spellings": 227,
+              "last5": 112,
+              "last3": 60,
+              "pairs": [
+                "EN",
+                "EP",
+                "EW",
+                "HT",
+                "ID",
+                "IN",
+                "IT",
+                "RA",
+                "RU",
+                "UA",
+                "UD",
+                "UN",
+                "UT",
+                "WA"
+              ],
+              "letters": [
+                "BDEFGHJMOPSUVWY",
+                "BDEFHIMOPRUY",
+                "ADFGKLNPUWXY"
+              ],
+              "starts": {
+                "93": 0,
+                "94": 30,
+                "95": 53,
+                "96": 139,
+                "97": 19
+              }
+            },
+            "any": {
+              "phrases": 359,
+              "spellings": 358,
+              "last5": 218,
+              "last3": 119,
+              "pairs": [
+                "EN",
+                "EP",
+                "EV",
+                "EW",
+                "HA",
+                "HT",
+                "HU",
+                "ID",
+                "IN",
+                "IT",
+                "MA",
+                "RA",
+                "RU",
+                "UA",
+                "UD",
+                "UN",
+                "UP",
+                "UT",
+                "WA"
+              ],
+              "letters": [
+                "BDEFGHJMOPRSUVWXYZ",
+                "BDEFGHIMOPRUVWY",
+                "ADFGKLNPUVWXY"
+              ],
+              "starts": {
+                "93": 93,
+                "94": 38,
+                "95": 82,
+                "96": 174,
+                "97": 28
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "source": "positive",
+      "conditions": {
+        "small": {
+          "tests": 2280,
+          "pending": [],
+          "capped": false,
+          "solver": {},
+          "stats": {
+            "single5": {
+              "phrases": 14,
+              "spellings": 14,
+              "last5": 14,
+              "last3": 14,
+              "pairs": [
+                "EN",
+                "EX",
+                "IN",
+                "MA",
+                "UN",
+                "WA"
+              ],
+              "letters": [
+                "BDGMPRSVX",
+                "EIMORU",
+                "ADGLNWXY"
+              ],
+              "starts": {
+                "93": 14,
+                "94": 0,
+                "95": 0,
+                "96": 0,
+                "97": 0
+              }
+            },
+            "single_long": {
+              "phrases": 13,
+              "spellings": 13,
+              "last5": 12,
+              "last3": 11,
+              "pairs": [
+                "EN",
+                "EP",
+                "IN",
+                "IT",
+                "MA",
+                "UD",
+                "UT"
+              ],
+              "letters": [
+                "DEFGHMRUZ",
+                "EIMOUV",
+                "ADGLNW"
+              ],
+              "starts": {
+                "93": 0,
+                "94": 0,
+                "95": 0,
+                "96": 0,
+                "97": 0
+              }
+            },
+            "multi5": {
+              "phrases": 55,
+              "spellings": 55,
+              "last5": 55,
+              "last3": 44,
+              "pairs": [
+                "EN",
+                "IF",
+                "IN",
+                "IT",
+                "MA",
+                "UN",
+                "WA"
+              ],
+              "letters": [
+                "BDEFGHMORSUWY",
+                "BEFIMOPRUY",
+                "ADFGKLNUWXY"
+              ],
+              "starts": {
+                "93": 55,
+                "94": 7,
+                "95": 28,
+                "96": 19,
+                "97": 8
+              }
+            },
+            "multi_long": {
+              "phrases": 128,
+              "spellings": 128,
+              "last5": 71,
+              "last3": 42,
+              "pairs": [
+                "EN",
+                "EW",
+                "IF",
+                "IN",
+                "IT",
+                "MA",
+                "UN",
+                "UT",
+                "WA",
+                "YA"
+              ],
+              "letters": [
+                "BDEFGHJMOSY",
+                "BDEFIOPY",
+                "ADFKNPUWXY"
+              ],
+              "starts": {
+                "93": 0,
+                "94": 28,
+                "95": 28,
+                "96": 76,
+                "97": 7
+              }
+            },
+            "any": {
+              "phrases": 210,
+              "spellings": 209,
+              "last5": 141,
+              "last3": 89,
+              "pairs": [
+                "EN",
+                "EP",
+                "EW",
+                "EX",
+                "IF",
+                "IN",
+                "IT",
+                "MA",
+                "UD",
+                "UN",
+                "UT",
+                "WA",
+                "YA"
+              ],
+              "letters": [
+                "BDEFGHJMOPRSUVWXYZ",
+                "BDEFIMOPRUVY",
+                "ADFGKLNPUWXY"
+              ],
+              "starts": {
+                "93": 69,
+                "94": 35,
+                "95": 56,
+                "96": 95,
+                "97": 15
+              }
+            }
+          },
+          "planted_tail": true,
+          "planted_full": true
+        },
+        "nine": {
+          "tests": 2890,
+          "pending": [],
+          "capped": false,
+          "solver": {},
+          "stats": {
+            "single5": {
+              "phrases": 26,
+              "spellings": 26,
+              "last5": 26,
+              "last3": 25,
+              "pairs": [
+                "EN",
+                "EX",
+                "HA",
+                "HU",
+                "IN",
+                "MA",
+                "RA",
+                "RU",
+                "UN",
+                "WA"
+              ],
+              "letters": [
+                "BDEGJMPRSVXYZ",
+                "BDEIMORU",
+                "ADGLNWXY"
+              ],
+              "starts": {
+                "93": 26,
+                "94": 0,
+                "95": 0,
+                "96": 0,
+                "97": 0
+              }
+            },
+            "single_long": {
+              "phrases": 38,
+              "spellings": 38,
+              "last5": 30,
+              "last3": 27,
+              "pairs": [
+                "EN",
+                "EP",
+                "HA",
+                "IN",
+                "IT",
+                "MA",
+                "RA",
+                "RY",
+                "UD",
+                "UT"
+              ],
+              "letters": [
+                "BDEFGHMPRSUVYZ",
+                "EGIMORUV",
+                "ADGLNWXY"
+              ],
+              "starts": {
+                "93": 0,
+                "94": 0,
+                "95": 0,
+                "96": 0,
+                "97": 0
+              }
+            },
+            "multi5": {
+              "phrases": 76,
+              "spellings": 76,
+              "last5": 76,
+              "last3": 54,
+              "pairs": [
+                "EN",
+                "HA",
+                "HU",
+                "IF",
+                "IN",
+                "IT",
+                "MA",
+                "RA",
+                "RU",
+                "UN",
+                "WA"
+              ],
+              "letters": [
+                "BDEFGHJMOPRSUVWY",
+                "BEFHIMOPRUY",
+                "ADFGKLNUWXY"
+              ],
+              "starts": {
+                "93": 76,
+                "94": 7,
+                "95": 30,
+                "96": 37,
+                "97": 9
+              }
+            },
+            "multi_long": {
+              "phrases": 209,
+              "spellings": 209,
+              "last5": 108,
+              "last3": 65,
+              "pairs": [
+                "EN",
+                "EP",
+                "EW",
+                "IF",
+                "IN",
+                "IT",
+                "MA",
+                "RA",
+                "RU",
+                "RY",
+                "UD",
+                "UN",
+                "UT",
+                "WA",
+                "YA"
+              ],
+              "letters": [
+                "BDEFGHJMOPSVWY",
+                "BDEFHIMOPRUY",
+                "ADFGKLNPUWXY"
+              ],
+              "starts": {
+                "93": 0,
+                "94": 37,
+                "95": 43,
+                "96": 132,
+                "97": 14
+              }
+            },
+            "any": {
+              "phrases": 349,
+              "spellings": 347,
+              "last5": 220,
+              "last3": 127,
+              "pairs": [
+                "EN",
+                "EP",
+                "EW",
+                "EX",
+                "HA",
+                "HU",
+                "IF",
+                "IN",
+                "IT",
+                "MA",
+                "RA",
+                "RU",
+                "RY",
+                "UD",
+                "UN",
+                "UT",
+                "WA",
+                "YA"
+              ],
+              "letters": [
+                "BDEFGHJMOPRSUVWXYZ",
+                "BDEFGHIMOPRUVY",
+                "ADFGKLNPUWXY"
+              ],
+              "starts": {
+                "93": 102,
+                "94": 44,
+                "95": 73,
+                "96": 169,
+                "97": 23
+              }
+            }
+          },
+          "planted_tail": true,
+          "planted_full": true
+        }
+      }
+    },
+    {
+      "source": "shuffle",
+      "conditions": {
+        "small": {
+          "tests": 0,
+          "pending": [],
+          "capped": false,
+          "solver": {},
+          "stats": {
+            "single5": {
+              "phrases": 0,
+              "spellings": 0,
+              "last5": 0,
+              "last3": 0,
+              "pairs": [],
+              "letters": [
+                "",
+                "",
+                ""
+              ],
+              "starts": {
+                "93": 0,
+                "94": 0,
+                "95": 0,
+                "96": 0,
+                "97": 0
+              }
+            },
+            "single_long": {
+              "phrases": 0,
+              "spellings": 0,
+              "last5": 0,
+              "last3": 0,
+              "pairs": [],
+              "letters": [
+                "",
+                "",
+                ""
+              ],
+              "starts": {
+                "93": 0,
+                "94": 0,
+                "95": 0,
+                "96": 0,
+                "97": 0
+              }
+            },
+            "multi5": {
+              "phrases": 0,
+              "spellings": 0,
+              "last5": 0,
+              "last3": 0,
+              "pairs": [],
+              "letters": [
+                "",
+                "",
+                ""
+              ],
+              "starts": {
+                "93": 0,
+                "94": 0,
+                "95": 0,
+                "96": 0,
+                "97": 0
+              }
+            },
+            "multi_long": {
+              "phrases": 0,
+              "spellings": 0,
+              "last5": 0,
+              "last3": 0,
+              "pairs": [],
+              "letters": [
+                "",
+                "",
+                ""
+              ],
+              "starts": {
+                "93": 0,
+                "94": 0,
+                "95": 0,
+                "96": 0,
+                "97": 0
+              }
+            },
+            "any": {
+              "phrases": 0,
+              "spellings": 0,
+              "last5": 0,
+              "last3": 0,
+              "pairs": [],
+              "letters": [
+                "",
+                "",
+                ""
+              ],
+              "starts": {
+                "93": 0,
+                "94": 0,
+                "95": 0,
+                "96": 0,
+                "97": 0
+              }
+            }
+          }
+        },
+        "nine": {
+          "tests": 0,
+          "pending": [],
+          "capped": false,
+          "solver": {},
+          "stats": {
+            "single5": {
+              "phrases": 0,
+              "spellings": 0,
+              "last5": 0,
+              "last3": 0,
+              "pairs": [],
+              "letters": [
+                "",
+                "",
+                ""
+              ],
+              "starts": {
+                "93": 0,
+                "94": 0,
+                "95": 0,
+                "96": 0,
+                "97": 0
+              }
+            },
+            "single_long": {
+              "phrases": 0,
+              "spellings": 0,
+              "last5": 0,
+              "last3": 0,
+              "pairs": [],
+              "letters": [
+                "",
+                "",
+                ""
+              ],
+              "starts": {
+                "93": 0,
+                "94": 0,
+                "95": 0,
+                "96": 0,
+                "97": 0
+              }
+            },
+            "multi5": {
+              "phrases": 0,
+              "spellings": 0,
+              "last5": 0,
+              "last3": 0,
+              "pairs": [],
+              "letters": [
+                "",
+                "",
+                ""
+              ],
+              "starts": {
+                "93": 0,
+                "94": 0,
+                "95": 0,
+                "96": 0,
+                "97": 0
+              }
+            },
+            "multi_long": {
+              "phrases": 0,
+              "spellings": 0,
+              "last5": 0,
+              "last3": 0,
+              "pairs": [],
+              "letters": [
+                "",
+                "",
+                ""
+              ],
+              "starts": {
+                "93": 0,
+                "94": 0,
+                "95": 0,
+                "96": 0,
+                "97": 0
+              }
+            },
+            "any": {
+              "phrases": 0,
+              "spellings": 0,
+              "last5": 0,
+              "last3": 0,
+              "pairs": [],
+              "letters": [
+                "",
+                "",
+                ""
+              ],
+              "starts": {
+                "93": 0,
+                "94": 0,
+                "95": 0,
+                "96": 0,
+                "97": 0
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "source": "positive",
+      "conditions": {
+        "small": {
+          "tests": 1710,
+          "pending": [],
+          "capped": false,
+          "solver": {},
+          "stats": {
+            "single5": {
+              "phrases": 6,
+              "spellings": 6,
+              "last5": 6,
+              "last3": 5,
+              "pairs": [
+                "EN",
+                "EP",
+                "MA"
+              ],
+              "letters": [
+                "DORU",
+                "ACV",
+                "EHMO"
+              ],
+              "starts": {
+                "93": 6,
+                "94": 0,
+                "95": 0,
+                "96": 0,
+                "97": 0
+              }
+            },
+            "single_long": {
+              "phrases": 9,
+              "spellings": 9,
+              "last5": 7,
+              "last3": 7,
+              "pairs": [
+                "EN",
+                "IN"
+              ],
+              "letters": [
+                "EGOS",
+                "ALT",
+                "EHY"
+              ],
+              "starts": {
+                "93": 0,
+                "94": 0,
+                "95": 0,
+                "96": 0,
+                "97": 0
+              }
+            },
+            "multi5": {
+              "phrases": 38,
+              "spellings": 37,
+              "last5": 37,
+              "last3": 30,
+              "pairs": [
+                "EN",
+                "IF",
+                "IN",
+                "IT",
+                "MA",
+                "WA"
+              ],
+              "letters": [
+                "BDFGHMORSY",
+                "ADGKLTUW",
+                "DEIOPRWY"
+              ],
+              "starts": {
+                "93": 38,
+                "94": 5,
+                "95": 21,
+                "96": 13,
+                "97": 2
+              }
+            },
+            "multi_long": {
+              "phrases": 52,
+              "spellings": 52,
+              "last5": 43,
+              "last3": 29,
+              "pairs": [
+                "EN",
+                "EP",
+                "EW",
+                "IF",
+                "IN",
+                "IT",
+                "MA",
+                "UN",
+                "UT",
+                "WA",
+                "YA"
+              ],
+              "letters": [
+                "BDEGHMORSWY",
+                "ADLTUWY",
+                "DEHIOPRWY"
+              ],
+              "starts": {
+                "93": 0,
+                "94": 7,
+                "95": 13,
+                "96": 32,
+                "97": 2
+              }
+            },
+            "any": {
+              "phrases": 105,
+              "spellings": 104,
+              "last5": 87,
+              "last3": 57,
+              "pairs": [
+                "EN",
+                "EP",
+                "EW",
+                "IF",
+                "IN",
+                "IT",
+                "MA",
+                "UN",
+                "UT",
+                "WA",
+                "YA"
+              ],
+              "letters": [
+                "BDEFGHMORSUWY",
+                "ACDGKLTUVWY",
+                "DEHIMOPRWY"
+              ],
+              "starts": {
+                "93": 44,
+                "94": 12,
+                "95": 34,
+                "96": 45,
+                "97": 4
+              }
+            }
+          },
+          "planted_tail": true,
+          "planted_full": true
+        },
+        "nine": {
+          "tests": 3806,
+          "pending": [],
+          "capped": false,
+          "solver": {},
+          "stats": {
+            "single5": {
+              "phrases": 10,
+              "spellings": 10,
+              "last5": 10,
+              "last3": 9,
+              "pairs": [
+                "EN",
+                "EP",
+                "HA",
+                "HU",
+                "MA",
+                "RA"
+              ],
+              "letters": [
+                "DGJORSU",
+                "ACDKLV",
+                "EHMOY"
+              ],
+              "starts": {
+                "93": 10,
+                "94": 0,
+                "95": 0,
+                "96": 0,
+                "97": 0
+              }
+            },
+            "single_long": {
+              "phrases": 19,
+              "spellings": 19,
+              "last5": 15,
+              "last3": 14,
+              "pairs": [
+                "EN",
+                "HA",
+                "HU",
+                "IN",
+                "RA",
+                "RU"
+              ],
+              "letters": [
+                "BDEGOPRS",
+                "ACGLT",
+                "EHY"
+              ],
+              "starts": {
+                "93": 0,
+                "94": 0,
+                "95": 0,
+                "96": 0,
+                "97": 0
+              }
+            },
+            "multi5": {
+              "phrases": 44,
+              "spellings": 43,
+              "last5": 43,
+              "last3": 34,
+              "pairs": [
+                "EN",
+                "HA",
+                "IF",
+                "IN",
+                "IT",
+                "MA",
+                "RU",
+                "WA"
+              ],
+              "letters": [
+                "BDEFGHMORSY",
+                "ADGKLTUW",
+                "DEIOPRWY"
+              ],
+              "starts": {
+                "93": 44,
+                "94": 5,
+                "95": 21,
+                "96": 18,
+                "97": 3
+              }
+            },
+            "multi_long": {
+              "phrases": 94,
+              "spellings": 94,
+              "last5": 67,
+              "last3": 38,
+              "pairs": [
+                "EN",
+                "EP",
+                "EW",
+                "HA",
+                "IF",
+                "IN",
+                "IT",
+                "MA",
+                "RA",
+                "RU",
+                "RY",
+                "UD",
+                "UN",
+                "UT",
+                "WA",
+                "YA"
+              ],
+              "letters": [
+                "BDEFGHMORSWY",
+                "ADLTUWY",
+                "DEHIMOPRWY"
+              ],
+              "starts": {
+                "93": 0,
+                "94": 11,
+                "95": 23,
+                "96": 59,
+                "97": 5
+              }
+            },
+            "any": {
+              "phrases": 167,
+              "spellings": 166,
+              "last5": 127,
+              "last3": 75,
+              "pairs": [
+                "EN",
+                "EP",
+                "EW",
+                "HA",
+                "HU",
+                "IF",
+                "IN",
+                "IT",
+                "MA",
+                "RA",
+                "RU",
+                "RY",
+                "UD",
+                "UN",
+                "UT",
+                "WA",
+                "YA"
+              ],
+              "letters": [
+                "BDEFGHJMOPRSUWY",
+                "ACDGKLTUVWY",
+                "DEHIMOPRWY"
+              ],
+              "starts": {
+                "93": 54,
+                "94": 16,
+                "95": 44,
+                "96": 77,
+                "97": 8
+              }
+            }
+          },
+          "planted_tail": true,
+          "planted_full": true
+        }
+      }
+    },
+    {
+      "source": "shuffle",
+      "conditions": {
+        "small": {
+          "tests": 1671,
+          "pending": [],
+          "capped": false,
+          "solver": {},
+          "stats": {
+            "single5": {
+              "phrases": 5,
+              "spellings": 5,
+              "last5": 5,
+              "last3": 5,
+              "pairs": [
+                "IN",
+                "MA",
+                "WA"
+              ],
+              "letters": [
+                "DFR",
+                "DKTU",
+                "S"
+              ],
+              "starts": {
+                "93": 5,
+                "94": 0,
+                "95": 0,
+                "96": 0,
+                "97": 0
+              }
+            },
+            "single_long": {
+              "phrases": 6,
+              "spellings": 6,
+              "last5": 5,
+              "last3": 4,
+              "pairs": [
+                "EN",
+                "IN",
+                "UA",
+                "WA"
+              ],
+              "letters": [
+                "ORS",
+                "DFU",
+                "S"
+              ],
+              "starts": {
+                "93": 0,
+                "94": 0,
+                "95": 0,
+                "96": 0,
+                "97": 0
+              }
+            },
+            "multi5": {
+              "phrases": 6,
+              "spellings": 6,
+              "last5": 6,
+              "last3": 5,
+              "pairs": [
+                "EN",
+                "IN",
+                "MA",
+                "WA"
+              ],
+              "letters": [
+                "DGSWY",
+                "A",
+                "S"
+              ],
+              "starts": {
+                "93": 6,
+                "94": 0,
+                "95": 1,
+                "96": 5,
+                "97": 0
+              }
+            },
+            "multi_long": {
+              "phrases": 10,
+              "spellings": 10,
+              "last5": 8,
+              "last3": 7,
+              "pairs": [
+                "EP",
+                "IN",
+                "UT",
+                "WA"
+              ],
+              "letters": [
+                "DGHUWY",
+                "ATU",
+                "S"
+              ],
+              "starts": {
+                "93": 0,
+                "94": 1,
+                "95": 3,
+                "96": 6,
+                "97": 0
+              }
+            },
+            "any": {
+              "phrases": 27,
+              "spellings": 27,
+              "last5": 20,
+              "last3": 15,
+              "pairs": [
+                "EN",
+                "EP",
+                "IN",
+                "MA",
+                "UA",
+                "UT",
+                "WA"
+              ],
+              "letters": [
+                "DFGHORSUWY",
+                "ADFKTU",
+                "S"
+              ],
+              "starts": {
+                "93": 11,
+                "94": 1,
+                "95": 4,
+                "96": 11,
+                "97": 0
+              }
+            }
+          }
+        },
+        "nine": {
+          "tests": 2967,
+          "pending": [],
+          "capped": false,
+          "solver": {},
+          "stats": {
+            "single5": {
+              "phrases": 6,
+              "spellings": 6,
+              "last5": 6,
+              "last3": 6,
+              "pairs": [
+                "HA",
+                "IN",
+                "MA",
+                "WA"
+              ],
+              "letters": [
+                "DFRW",
+                "DKTU",
+                "S"
+              ],
+              "starts": {
+                "93": 6,
+                "94": 0,
+                "95": 0,
+                "96": 0,
+                "97": 0
+              }
+            },
+            "single_long": {
+              "phrases": 10,
+              "spellings": 10,
+              "last5": 8,
+              "last3": 7,
+              "pairs": [
+                "EN",
+                "EW",
+                "HA",
+                "IN",
+                "UA",
+                "WA"
+              ],
+              "letters": [
+                "EFORSU",
+                "DFLTU",
+                "S"
+              ],
+              "starts": {
+                "93": 0,
+                "94": 0,
+                "95": 0,
+                "96": 0,
+                "97": 0
+              }
+            },
+            "multi5": {
+              "phrases": 8,
+              "spellings": 8,
+              "last5": 8,
+              "last3": 5,
+              "pairs": [
+                "EN",
+                "HA",
+                "IN",
+                "MA",
+                "RA",
+                "WA"
+              ],
+              "letters": [
+                "DGSWY",
+                "A",
+                "S"
+              ],
+              "starts": {
+                "93": 8,
+                "94": 0,
+                "95": 1,
+                "96": 7,
+                "97": 0
+              }
+            },
+            "multi_long": {
+              "phrases": 24,
+              "spellings": 24,
+              "last5": 12,
+              "last3": 10,
+              "pairs": [
+                "EP",
+                "HT",
+                "ID",
+                "IN",
+                "UT",
+                "WA"
+              ],
+              "letters": [
+                "DEGHSUWY",
+                "ATU",
+                "S"
+              ],
+              "starts": {
+                "93": 0,
+                "94": 1,
+                "95": 8,
+                "96": 15,
+                "97": 0
+              }
+            },
+            "any": {
+              "phrases": 48,
+              "spellings": 48,
+              "last5": 30,
+              "last3": 19,
+              "pairs": [
+                "EN",
+                "EP",
+                "EW",
+                "HA",
+                "HT",
+                "ID",
+                "IN",
+                "MA",
+                "RA",
+                "UA",
+                "UT",
+                "WA"
+              ],
+              "letters": [
+                "DEFGHORSUWY",
+                "ADFKLTU",
+                "S"
+              ],
+              "starts": {
+                "93": 14,
+                "94": 1,
+                "95": 9,
+                "96": 22,
+                "97": 0
+              }
+            }
+          }
+        }
+      }
+    }
+  ]
+}

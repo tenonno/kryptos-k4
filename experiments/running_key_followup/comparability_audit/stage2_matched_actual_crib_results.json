@@ -1,0 +1,98 @@
+{
+  "timestamp_jst": "2026-12-07T11:17:02.437089+09:00",
+  "elapsed_sec": 151.879,
+  "identical_budget": {
+    "Np": 96,
+    "K": 12,
+    "R": 2
+  },
+  "denominators": {
+    "N_POS": 12,
+    "N_SHUF": 12,
+    "N_PERIODIC": 8
+  },
+  "matched_regimes_vs_k4_shuffle": {
+    "oracle_M1": {
+      "bc_auc": 0.98611,
+      "ene_auc": 1.0,
+      "gate_q95": {
+        "n_pos": 12,
+        "n_cal": 6,
+        "n_eval": 6,
+        "thr_r": -513.9609,
+        "thr_h": -61.2915,
+        "single_rank_tpr": 1.0,
+        "single_rank_auc": 0.97222,
+        "single_hold_tpr": 1.0,
+        "single_hold_auc": 1.0,
+        "conj_tpr": 1.0,
+        "conj_hits": 12,
+        "eval_conj_fpr": 0.0,
+        "eval_conj_hits": 0,
+        "loo_rank_fpr": 0.16667,
+        "loo_hold_fpr": 0.16667,
+        "loo_conj_fpr": 0.16667
+      }
+    },
+    "search_M32": {
+      "bc_auc": 0.97917,
+      "ene_auc": 0.97917,
+      "recovery_acc": 0.8333,
+      "gate_q95": {
+        "n_pos": 12,
+        "n_cal": 6,
+        "n_eval": 6,
+        "thr_r": -493.9468,
+        "thr_h": -48.4772,
+        "single_rank_tpr": 0.83333,
+        "single_rank_auc": 1.0,
+        "single_hold_tpr": 0.91667,
+        "single_hold_auc": 0.98611,
+        "conj_tpr": 0.83333,
+        "conj_hits": 10,
+        "eval_conj_fpr": 0.0,
+        "eval_conj_hits": 0,
+        "loo_rank_fpr": 0.16667,
+        "loo_hold_fpr": 0.33333,
+        "loo_conj_fpr": 0.0
+      }
+    },
+    "bayesian_mixture_M32": {
+      "bc_auc": 0.97917
+    }
+  },
+  "vs_matched_periodic_control": {
+    "search_bc_auc": 0.66667,
+    "search_ene_auc": 0.47917,
+    "mixture_bc_auc": 0.63542
+  },
+  "ene_logloss_bpc_work_cis": {
+    "oracle": {
+      "mean": 2.4986,
+      "ci95_lo": 2.3446,
+      "ci95_hi": 2.6719,
+      "n_works": 10
+    },
+    "search": {
+      "mean": 2.7957,
+      "ci95_lo": 2.4478,
+      "ci95_hi": 3.293,
+      "n_works": 10
+    },
+    "k4_shuffle_mean": 5.4995
+  },
+  "k4_strictly_matched_eval": {
+    "top_model": "k3_plain_window/first97/fwd|trans_then_rk|fwd KRY/var",
+    "best_m": 6,
+    "search_bc": -500.90578,
+    "search_ene_cond": -55.24123,
+    "search_ene_logloss_bpc": 4.24933,
+    "mixture_bc": -505.37842,
+    "mean_mcse_bc": 0.7304,
+    "min_ess_bc": 2.8,
+    "top_mcse_jt": 0.3488,
+    "p_search_bc_rank": 0.69231,
+    "p_search_ene_holdout": 0.30769,
+    "p_mixture_bc": 0.69231
+  }
+}

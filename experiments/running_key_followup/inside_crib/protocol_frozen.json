@@ -1,0 +1,118 @@
+{
+  "frozen_at_utc": "2026-12-07T00:54:28.456872+00:00",
+  "seed": 20261207,
+  "passage_frac": 0.53,
+  "n_clusters": 24,
+  "n_total_trials": 168,
+  "groups": [
+    "uncond_eng_key",
+    "uncond_rand_key",
+    "inside_bc_1reset_eng",
+    "inside_bc_2reset_eng",
+    "per_1ct_sub_in_bc",
+    "external_rk",
+    "null_shuffle"
+  ],
+  "group_summary": {
+    "uncond_eng_key": {
+      "n_trials": 24,
+      "n_with_inside_bc_restart": 6,
+      "mean_total_restarts": 2.958,
+      "s_cov_counts": {
+        "5": 7,
+        "6": 6,
+        "7": 5,
+        "8": 6
+      }
+    },
+    "uncond_rand_key": {
+      "n_trials": 24,
+      "n_with_inside_bc_restart": 6,
+      "mean_total_restarts": 2.625,
+      "s_cov_counts": {
+        "5": 6,
+        "6": 7,
+        "7": 5,
+        "8": 6
+      }
+    },
+    "inside_bc_1reset_eng": {
+      "n_trials": 24,
+      "n_with_inside_bc_restart": 24,
+      "mean_total_restarts": 3.083,
+      "s_cov_counts": {
+        "5": 6,
+        "6": 7,
+        "7": 5,
+        "8": 6
+      }
+    },
+    "inside_bc_2reset_eng": {
+      "n_trials": 24,
+      "n_with_inside_bc_restart": 24,
+      "mean_total_restarts": 3.542,
+      "s_cov_counts": {
+        "5": 10,
+        "6": 8,
+        "7": 6
+      }
+    },
+    "per_1ct_sub_in_bc": {
+      "n_trials": 24,
+      "n_with_inside_bc_restart": 0,
+      "mean_total_restarts": 0.0,
+      "s_cov_counts": {
+        "5": 6,
+        "6": 6,
+        "7": 6,
+        "8": 6
+      }
+    },
+    "external_rk": {
+      "n_trials": 24,
+      "n_with_inside_bc_restart": 0,
+      "mean_total_restarts": 0.0,
+      "s_cov_counts": {}
+    },
+    "null_shuffle": {
+      "n_trials": 24,
+      "n_with_inside_bc_restart": 0,
+      "mean_total_restarts": 0.0,
+      "s_cov_counts": {}
+    }
+  },
+  "model_family_frozen": {
+    "periods": [
+      5,
+      6,
+      7,
+      8
+    ],
+    "modes_benchmark": [
+      "vigenere"
+    ],
+    "modes_k4_replay": [
+      "vigenere",
+      "variant",
+      "beaufort"
+    ],
+    "hazard_lam": 0.04,
+    "r_max": 4,
+    "r_in_max": 2,
+    "u_max_exact": 2,
+    "models_evaluated": [
+      "H_UNCOND_anch_eng",
+      "H_UNCOND_anch_uni",
+      "H_UNCOND_free_eng",
+      "H_CLEAN_BC_MRA",
+      "H_RK",
+      "H_NULL"
+    ],
+    "k4_matched_shuffles": 30,
+    "k4_shuffle_seed": 20262206
+  },
+  "artifacts_sha256": {
+    "public_bc_only.tsv": "b2c93f9f8f992895148e285000df202827e083195f8f9b9aa4090042afd87180",
+    "truth.json": "4abfce8ad2d9f686b072c786bc35909232cddc8c8334a7fd3a18a1e38d3d3a24"
+  }
+}

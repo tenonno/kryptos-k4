@@ -1,0 +1,634 @@
+{
+  "base10": {
+    "base": 10,
+    "total_nonzero_primers": 99999,
+    "pass_bean_pairwise_21ineq_1eq": 1040,
+    "bipartite_bijection_reasons": {
+      "CYCLE_CONTRADICTION": 429,
+      "INTRA_COMP_C_COLLISION": 361,
+      "INTRA_COMP_P_COLLISION": 211,
+      "SAT": 39
+    },
+    "exact_bijection_survivors_count": 39,
+    "survivors": [
+      {
+        "primer": "98800",
+        "base": 10,
+        "num_components": 5,
+        "component_sizes": [
+          9,
+          7,
+          4,
+          4,
+          3
+        ],
+        "blackman_avg_ioc": 0.06251,
+        "has_zero_digit": true
+      },
+      {
+        "primer": "20707",
+        "base": 10,
+        "num_components": 5,
+        "component_sizes": [
+          9,
+          7,
+          4,
+          4,
+          3
+        ],
+        "blackman_avg_ioc": 0.04804,
+        "has_zero_digit": true
+      },
+      {
+        "primer": "40909",
+        "base": 10,
+        "num_components": 5,
+        "component_sizes": [
+          9,
+          7,
+          4,
+          4,
+          3
+        ],
+        "blackman_avg_ioc": 0.04804,
+        "has_zero_digit": true
+      },
+      {
+        "primer": "60101",
+        "base": 10,
+        "num_components": 5,
+        "component_sizes": [
+          9,
+          7,
+          4,
+          4,
+          3
+        ],
+        "blackman_avg_ioc": 0.04804,
+        "has_zero_digit": true
+      },
+      {
+        "primer": "80303",
+        "base": 10,
+        "num_components": 5,
+        "component_sizes": [
+          9,
+          7,
+          4,
+          4,
+          3
+        ],
+        "blackman_avg_ioc": 0.04804,
+        "has_zero_digit": true
+      },
+      {
+        "primer": "10319",
+        "base": 10,
+        "num_components": 5,
+        "component_sizes": [
+          9,
+          7,
+          4,
+          4,
+          3
+        ],
+        "blackman_avg_ioc": 0.04573,
+        "has_zero_digit": true
+      },
+      {
+        "primer": "70173",
+        "base": 10,
+        "num_components": 5,
+        "component_sizes": [
+          9,
+          7,
+          4,
+          4,
+          3
+        ],
+        "blackman_avg_ioc": 0.04573,
+        "has_zero_digit": true
+      },
+      {
+        "primer": "84551",
+        "base": 10,
+        "num_components": 5,
+        "component_sizes": [
+          9,
+          7,
+          4,
+          4,
+          3
+        ],
+        "blackman_avg_ioc": 0.04468,
+        "has_zero_digit": true
+      },
+      {
+        "primer": "22856",
+        "base": 10,
+        "num_components": 5,
+        "component_sizes": [
+          9,
+          7,
+          4,
+          4,
+          3
+        ],
+        "blackman_avg_ioc": 0.04,
+        "has_zero_digit": true
+      },
+      {
+        "primer": "88254",
+        "base": 10,
+        "num_components": 5,
+        "component_sizes": [
+          9,
+          7,
+          4,
+          4,
+          3
+        ],
+        "blackman_avg_ioc": 0.04,
+        "has_zero_digit": true
+      },
+      {
+        "primer": "30987",
+        "base": 10,
+        "num_components": 5,
+        "component_sizes": [
+          9,
+          7,
+          4,
+          4,
+          3
+        ],
+        "blackman_avg_ioc": 0.03931,
+        "has_zero_digit": true
+      },
+      {
+        "primer": "62389",
+        "base": 10,
+        "num_components": 5,
+        "component_sizes": [
+          9,
+          7,
+          4,
+          4,
+          3
+        ],
+        "blackman_avg_ioc": 0.03924,
+        "has_zero_digit": true
+      },
+      {
+        "primer": "84501",
+        "base": 10,
+        "num_components": 5,
+        "component_sizes": [
+          9,
+          7,
+          4,
+          4,
+          3
+        ],
+        "blackman_avg_ioc": 0.03909,
+        "has_zero_digit": true
+      },
+      {
+        "primer": "36650",
+        "base": 10,
+        "num_components": 5,
+        "component_sizes": [
+          9,
+          7,
+          4,
+          4,
+          3
+        ],
+        "blackman_avg_ioc": 0.03891,
+        "has_zero_digit": true
+      },
+      {
+        "primer": "98850",
+        "base": 10,
+        "num_components": 5,
+        "component_sizes": [
+          9,
+          7,
+          4,
+          4,
+          3
+        ],
+        "blackman_avg_ioc": 0.03891,
+        "has_zero_digit": true
+      },
+      {
+        "primer": "12042",
+        "base": 10,
+        "num_components": 5,
+        "component_sizes": [
+          9,
+          7,
+          4,
+          4,
+          3
+        ],
+        "blackman_avg_ioc": 0.03744,
+        "has_zero_digit": true
+      },
+      {
+        "primer": "44157",
+        "base": 10,
+        "num_components": 5,
+        "component_sizes": [
+          9,
+          7,
+          4,
+          4,
+          3
+        ],
+        "blackman_avg_ioc": 0.03722,
+        "has_zero_digit": true
+      },
+      {
+        "primer": "66953",
+        "base": 10,
+        "num_components": 5,
+        "component_sizes": [
+          9,
+          7,
+          4,
+          4,
+          3
+        ],
+        "blackman_avg_ioc": 0.03722,
+        "has_zero_digit": true
+      },
+      {
+        "primer": "38888",
+        "base": 10,
+        "num_components": 5,
+        "component_sizes": [
+          9,
+          7,
+          4,
+          4,
+          3
+        ],
+        "blackman_avg_ioc": 0.03689,
+        "has_zero_digit": true
+      },
+      {
+        "primer": "26717",
+        "base": 10,
+        "num_components": 5,
+        "component_sizes": [
+          9,
+          7,
+          4,
+          4,
+          3
+        ],
+        "blackman_avg_ioc": 0.03664,
+        "has_zero_digit": false
+      },
+      {
+        "primer": "84393",
+        "base": 10,
+        "num_components": 5,
+        "component_sizes": [
+          9,
+          7,
+          4,
+          4,
+          3
+        ],
+        "blackman_avg_ioc": 0.03664,
+        "has_zero_digit": false
+      },
+      {
+        "primer": "30640",
+        "base": 10,
+        "num_components": 5,
+        "component_sizes": [
+          9,
+          7,
+          4,
+          4,
+          3
+        ],
+        "blackman_avg_ioc": 0.03362,
+        "has_zero_digit": true
+      },
+      {
+        "primer": "70460",
+        "base": 10,
+        "num_components": 5,
+        "component_sizes": [
+          9,
+          7,
+          4,
+          4,
+          3
+        ],
+        "blackman_avg_ioc": 0.03362,
+        "has_zero_digit": true
+      },
+      {
+        "primer": "20173",
+        "base": 10,
+        "num_components": 5,
+        "component_sizes": [
+          9,
+          7,
+          4,
+          4,
+          3
+        ],
+        "blackman_avg_ioc": 0.03259,
+        "has_zero_digit": true
+      },
+      {
+        "primer": "60319",
+        "base": 10,
+        "num_components": 5,
+        "component_sizes": [
+          9,
+          7,
+          4,
+          4,
+          3
+        ],
+        "blackman_avg_ioc": 0.03259,
+        "has_zero_digit": true
+      },
+      {
+        "primer": "38254",
+        "base": 10,
+        "num_components": 5,
+        "component_sizes": [
+          9,
+          7,
+          4,
+          4,
+          3
+        ],
+        "blackman_avg_ioc": 0.02768,
+        "has_zero_digit": true
+      },
+      {
+        "primer": "72856",
+        "base": 10,
+        "num_components": 5,
+        "component_sizes": [
+          9,
+          7,
+          4,
+          4,
+          3
+        ],
+        "blackman_avg_ioc": 0.02768,
+        "has_zero_digit": true
+      },
+      {
+        "primer": "16953",
+        "base": 10,
+        "num_components": 5,
+        "component_sizes": [
+          9,
+          7,
+          4,
+          4,
+          3
+        ],
+        "blackman_avg_ioc": 0.0273,
+        "has_zero_digit": true
+      },
+      {
+        "primer": "94157",
+        "base": 10,
+        "num_components": 5,
+        "component_sizes": [
+          9,
+          7,
+          4,
+          4,
+          3
+        ],
+        "blackman_avg_ioc": 0.0273,
+        "has_zero_digit": true
+      },
+      {
+        "primer": "30016",
+        "base": 10,
+        "num_components": 5,
+        "component_sizes": [
+          9,
+          7,
+          4,
+          4,
+          3
+        ],
+        "blackman_avg_ioc": 0.02483,
+        "has_zero_digit": true
+      },
+      {
+        "primer": "70094",
+        "base": 10,
+        "num_components": 5,
+        "component_sizes": [
+          9,
+          7,
+          4,
+          4,
+          3
+        ],
+        "blackman_avg_ioc": 0.02483,
+        "has_zero_digit": true
+      },
+      {
+        "primer": "16795",
+        "base": 10,
+        "num_components": 5,
+        "component_sizes": [
+          9,
+          7,
+          4,
+          4,
+          3
+        ],
+        "blackman_avg_ioc": 0.02293,
+        "has_zero_digit": true
+      },
+      {
+        "primer": "38175",
+        "base": 10,
+        "num_components": 5,
+        "component_sizes": [
+          9,
+          7,
+          4,
+          4,
+          3
+        ],
+        "blackman_avg_ioc": 0.02293,
+        "has_zero_digit": true
+      },
+      {
+        "primer": "52654",
+        "base": 10,
+        "num_components": 5,
+        "component_sizes": [
+          9,
+          7,
+          4,
+          4,
+          3
+        ],
+        "blackman_avg_ioc": 0.02094,
+        "has_zero_digit": true
+      },
+      {
+        "primer": "54258",
+        "base": 10,
+        "num_components": 5,
+        "component_sizes": [
+          9,
+          7,
+          4,
+          4,
+          3
+        ],
+        "blackman_avg_ioc": 0.02094,
+        "has_zero_digit": true
+      },
+      {
+        "primer": "56852",
+        "base": 10,
+        "num_components": 5,
+        "component_sizes": [
+          9,
+          7,
+          4,
+          4,
+          3
+        ],
+        "blackman_avg_ioc": 0.02094,
+        "has_zero_digit": true
+      },
+      {
+        "primer": "58456",
+        "base": 10,
+        "num_components": 5,
+        "component_sizes": [
+          9,
+          7,
+          4,
+          4,
+          3
+        ],
+        "blackman_avg_ioc": 0.02094,
+        "has_zero_digit": true
+      },
+      {
+        "primer": "30690",
+        "base": 10,
+        "num_components": 5,
+        "component_sizes": [
+          9,
+          7,
+          4,
+          4,
+          3
+        ],
+        "blackman_avg_ioc": 0.01501,
+        "has_zero_digit": true
+      },
+      {
+        "primer": "70410",
+        "base": 10,
+        "num_components": 5,
+        "component_sizes": [
+          9,
+          7,
+          4,
+          4,
+          3
+        ],
+        "blackman_avg_ioc": 0.01501,
+        "has_zero_digit": true
+      }
+    ],
+    "elapsed_sec": 0.565
+  },
+  "base8": {
+    "base": 8,
+    "total_nonzero_primers": 32767,
+    "pass_bean_pairwise_21ineq_1eq": 100,
+    "bipartite_bijection_reasons": {
+      "INTRA_COMP_C_COLLISION": 41,
+      "CYCLE_CONTRADICTION": 23,
+      "SAT": 4,
+      "INTRA_COMP_P_COLLISION": 32
+    },
+    "exact_bijection_survivors_count": 4,
+    "survivors": [
+      {
+        "primer": "00351",
+        "base": 8,
+        "num_components": 5,
+        "component_sizes": [
+          9,
+          7,
+          4,
+          4,
+          3
+        ],
+        "blackman_avg_ioc": 0.05977,
+        "has_zero_digit": true
+      },
+      {
+        "primer": "00537",
+        "base": 8,
+        "num_components": 5,
+        "component_sizes": [
+          9,
+          7,
+          4,
+          4,
+          3
+        ],
+        "blackman_avg_ioc": 0.05977,
+        "has_zero_digit": true
+      },
+      {
+        "primer": "40311",
+        "base": 8,
+        "num_components": 5,
+        "component_sizes": [
+          9,
+          7,
+          4,
+          4,
+          3
+        ],
+        "blackman_avg_ioc": 0.03927,
+        "has_zero_digit": true
+      },
+      {
+        "primer": "40577",
+        "base": 8,
+        "num_components": 5,
+        "component_sizes": [
+          9,
+          7,
+          4,
+          4,
+          3
+        ],
+        "blackman_avg_ioc": 0.03927,
+        "has_zero_digit": true
+      }
+    ],
+    "elapsed_sec": 0.173
+  }
+}

@@ -1,0 +1,103 @@
+{
+ "seed": 2026120851,
+ "book": "pg_sample.alpha",
+ "passed": 8,
+ "cases": [
+  {
+   "truth": {
+    "offset": 94977,
+    "map_id": 58,
+    "alphabet": "STD",
+    "mode": "beau",
+    "p": 9
+   },
+   "recovered": true,
+   "hits": 1,
+   "reference_failures": 0
+  },
+  {
+   "truth": {
+    "offset": 218827,
+    "map_id": 51,
+    "alphabet": "KRY",
+    "mode": "vig",
+    "p": 4
+   },
+   "recovered": true,
+   "hits": 1,
+   "reference_failures": 0
+  },
+  {
+   "truth": {
+    "offset": 196852,
+    "map_id": 72,
+    "alphabet": "KRY",
+    "mode": "vig",
+    "p": 10
+   },
+   "recovered": true,
+   "hits": 1,
+   "reference_failures": 0
+  },
+  {
+   "truth": {
+    "offset": 258946,
+    "map_id": 28,
+    "alphabet": "KRY",
+    "mode": "vig",
+    "p": 7
+   },
+   "recovered": true,
+   "hits": 1,
+   "reference_failures": 0
+  },
+  {
+   "truth": {
+    "offset": 206337,
+    "map_id": 26,
+    "alphabet": "STD",
+    "mode": "var",
+    "p": 6
+   },
+   "recovered": true,
+   "hits": 1,
+   "reference_failures": 0
+  },
+  {
+   "truth": {
+    "offset": 318815,
+    "map_id": 42,
+    "alphabet": "STD",
+    "mode": "beau",
+    "p": 12
+   },
+   "recovered": true,
+   "hits": 1,
+   "reference_failures": 0
+  },
+  {
+   "truth": {
+    "offset": 11660,
+    "map_id": 27,
+    "alphabet": "KRY",
+    "mode": "vig",
+    "p": 12
+   },
+   "recovered": true,
+   "hits": 1,
+   "reference_failures": 0
+  },
+  {
+   "truth": {
+    "offset": 87337,
+    "map_id": 84,
+    "alphabet": "STD",
+    "mode": "vig",
+    "p": 3
+   },
+   "recovered": true,
+   "hits": 1,
+   "reference_failures": 0
+  }
+ ]
+}

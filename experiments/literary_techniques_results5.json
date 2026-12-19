@@ -1,0 +1,70 @@
+[
+  {
+    "name": "Exp 21: Origami / Paper-Folding (Quadrant Swaps & Flips) x Sub",
+    "elapsed_sec": 1.47,
+    "unique_folds": 269,
+    "total_evals": 35508,
+    "best": {
+      "matches": 15,
+      "cv": 4,
+      "ioc": 0.0393,
+      "ll": -3.611,
+      "meta": "STD/beau/S->T/p=11",
+      "key": "ECUBLFQLABX",
+      "sample": "LTKQRSLKNDYZNKFSWOISBDASSNORKEPTSDBELWODSEIHMSVCPFNDAFPPHBIZZNBBERUINHLOCKQKDKRTJXJLAJGRUKCNCPYTW",
+      "evals": 132,
+      "fold": "10x10_Q2130"
+    }
+  },
+  {
+    "name": "Exp 22: Double Rail-Fence & Helical Scytale Cylinder x Sub",
+    "elapsed_sec": 1.76,
+    "unique_routes": 336,
+    "total_evals": 44352,
+    "best": {
+      "matches": 15,
+      "cv": 4,
+      "ioc": 0.03673,
+      "ll": -3.724,
+      "meta": "STD/beau/S->T/p=10",
+      "key": "XLIKFGNNBD",
+      "sample": "JAXSBDYHRADKHTRWFSBKNEYSKNORCHEMOTRQCXIHPZLKLMZFMNXYJRAXJQWMFSDBERLDNCKCCUVTDKZXWEMANVPRTDRUOFNOT",
+      "evals": 132,
+      "route": "scytale_C9_skew2_inv"
+    }
+  },
+  {
+    "name": "Exp 23: Polyrhythmic Two-Keyword Canon Keys (231 Pairs x 3 Ops x 26 Shifts)",
+    "elapsed_sec": 0.03,
+    "total_evals": 108108,
+    "best": {
+      "matches": 7,
+      "ioc": 0.03759,
+      "ll": -3.6459,
+      "meta": "STD/vbeau/ABSCISSA_plus_SHADOW/sh=6",
+      "sample": "MPICWINBMRGPHXMUCIRQKGXTTEOATHWXYCAXCYOBDTIHSLLBUORUMFKQOKIMTKZWSSLIHNLHNYURFEPKZTOHOLIDBXQJSLOCP"
+    }
+  },
+  {
+    "name": "Exp 24: Sliding Fractionation (2x13 / 13x2 / 3x3x3 Plane Slides)",
+    "elapsed_sec": 0.07,
+    "total_evals": 245336,
+    "best": {
+      "matches": 7,
+      "ioc": 0.03651,
+      "meta": "slide_13x2/KRY/lag=6/flip=0/beau/sh=1",
+      "sample": "SLRMQKWMKRSVPWHFSENUVEFHNNOHDKTAAZKCHRUUWWOWSUDSQQLRPYTUVDKDSLGQOFCINCXZTWVBPIXROIJRYYWDNJFHKAFSQ"
+    }
+  },
+  {
+    "name": "Exp 25: Wheatstone 27/26-Gear Paper Disk Cipher (140 Ring Pairs x 702 Starts)",
+    "elapsed_sec": 0.53,
+    "total_evals": 98280,
+    "best": {
+      "matches": 5,
+      "ioc": 0.03615,
+      "meta": "wheatstone/STD+/ABSCISSA/i0=0/o0=9",
+      "sample": "XISZAVCUMNYPDERNEHA+UEJPSNMKMHADUTFJMIFQYEPOSXKJFJBSTUBMKFAISKDQ+RWTSLXENHSD+FTQLBUWUYAJYIOHTYPLC"
+    }
+  }
+]

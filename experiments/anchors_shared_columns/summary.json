@@ -1,0 +1,704 @@
+{
+  "checks": {
+    "assignment_exclusions": 5284,
+    "original": 4324,
+    "domain_exclusions": 2154,
+    "renamed": 3256
+  },
+  "cases": {
+    "real": {
+      "small": {
+        "any": {
+          "single": false,
+          "splits": 82,
+          "alternating": false,
+          "cuts": [
+            6
+          ]
+        },
+        "IN": {
+          "single": false,
+          "splits": 26,
+          "alternating": false,
+          "cuts": []
+        },
+        "HA": {
+          "single": false,
+          "splits": 0,
+          "alternating": false,
+          "cuts": []
+        },
+        "min_tables": 2,
+        "common_in_examples": {
+          "36": "O",
+          "40": "L",
+          "41": "A",
+          "42": "N",
+          "43": "S",
+          "44": "T"
+        },
+        "pair_count": 274,
+        "at45": "BDEFGIJMPQSUVWXYZ",
+        "at46": "ADFGJKMNPQTUVWXYZ",
+        "at78": "ACDFGJKLMPQTUVWXYZ",
+        "equal": true,
+        "different": true
+      },
+      "all": {
+        "any": {
+          "single": false,
+          "splits": 120,
+          "alternating": true,
+          "cuts": [
+            6
+          ]
+        },
+        "IN": {
+          "single": false,
+          "splits": 40,
+          "alternating": false,
+          "cuts": []
+        },
+        "HA": {
+          "single": false,
+          "splits": 115,
+          "alternating": true,
+          "cuts": [
+            6
+          ]
+        },
+        "min_tables": 2,
+        "common_in_examples": {
+          "36": "O",
+          "40": "L",
+          "41": "A",
+          "42": "N",
+          "43": "S",
+          "44": "T"
+        },
+        "pair_count": 308,
+        "at45": "BDEFGHIJMPQRSUVWXYZ",
+        "at46": "ADFGJKMNPQTUVWXYZ",
+        "at78": "ACDFGJKLMPQTUVWXYZ",
+        "equal": true,
+        "different": true
+      }
+    },
+    "one": {
+      "small": {
+        "any": {
+          "single": true,
+          "splits": 255,
+          "alternating": true,
+          "cuts": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8
+          ]
+        },
+        "IN": {
+          "single": false,
+          "splits": 17,
+          "alternating": false,
+          "cuts": [
+            4
+          ]
+        },
+        "HA": {
+          "single": true,
+          "splits": 255,
+          "alternating": true,
+          "cuts": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8
+          ]
+        },
+        "min_tables": 1,
+        "common_in_examples": {
+          "1": "T",
+          "2": "I",
+          "3": "V",
+          "4": "I",
+          "5": "Q",
+          "6": "J",
+          "7": "E",
+          "8": "O",
+          "9": "X",
+          "10": "R",
+          "11": "D",
+          "12": "U",
+          "13": "Q",
+          "14": "L",
+          "15": "I",
+          "16": "B",
+          "17": "S",
+          "18": "U",
+          "19": "K",
+          "20": "D",
+          "21": "S",
+          "35": "L",
+          "36": "D",
+          "37": "I",
+          "38": "F",
+          "39": "C",
+          "40": "Z",
+          "41": "C",
+          "42": "Y",
+          "43": "S",
+          "44": "T",
+          "45": "H",
+          "46": "A",
+          "47": "N",
+          "48": "S",
+          "49": "W",
+          "50": "S",
+          "51": "N",
+          "52": "Q",
+          "53": "M",
+          "54": "I",
+          "55": "S",
+          "56": "B",
+          "57": "I",
+          "58": "Q",
+          "59": "K",
+          "60": "C",
+          "61": "I",
+          "62": "J",
+          "63": "U",
+          "75": "F",
+          "76": "A",
+          "77": "U",
+          "78": "M",
+          "79": "K",
+          "80": "R",
+          "81": "N",
+          "82": "Q",
+          "83": "Z",
+          "84": "Z",
+          "85": "S",
+          "86": "F",
+          "87": "W",
+          "88": "Q",
+          "89": "J",
+          "90": "F",
+          "91": "S",
+          "92": "C",
+          "93": "H",
+          "94": "A",
+          "95": "N",
+          "96": "U",
+          "97": "A"
+        },
+        "pair_count": 14,
+        "at45": "H",
+        "at46": "ADFGJMPQUVWXYZ",
+        "at78": "DFGIJMPQUVWXYZ",
+        "equal": false,
+        "different": true
+      },
+      "all": {
+        "any": {
+          "single": true,
+          "splits": 255,
+          "alternating": true,
+          "cuts": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8
+          ]
+        },
+        "IN": {
+          "single": false,
+          "splits": 100,
+          "alternating": false,
+          "cuts": [
+            4,
+            5,
+            6
+          ]
+        },
+        "HA": {
+          "single": true,
+          "splits": 255,
+          "alternating": true,
+          "cuts": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8
+          ]
+        },
+        "min_tables": 1,
+        "common_in_examples": {
+          "1": "T",
+          "2": "I",
+          "3": "V",
+          "4": "I",
+          "5": "Q",
+          "6": "J",
+          "7": "E",
+          "8": "O",
+          "9": "X",
+          "10": "R",
+          "11": "D",
+          "12": "U",
+          "13": "Q",
+          "14": "L",
+          "15": "I",
+          "16": "B",
+          "17": "S",
+          "18": "U",
+          "19": "K",
+          "20": "D",
+          "21": "S",
+          "35": "L",
+          "36": "D",
+          "37": "I",
+          "38": "F",
+          "39": "C",
+          "40": "Z",
+          "41": "C",
+          "42": "Y",
+          "43": "S",
+          "44": "T",
+          "45": "H",
+          "46": "A",
+          "47": "N",
+          "48": "S",
+          "49": "W",
+          "50": "S",
+          "51": "N",
+          "52": "Q",
+          "53": "M",
+          "54": "I",
+          "55": "S",
+          "56": "B",
+          "57": "I",
+          "58": "Q",
+          "59": "K",
+          "60": "C",
+          "61": "I",
+          "62": "J",
+          "63": "U",
+          "75": "F",
+          "76": "A",
+          "77": "U",
+          "78": "M",
+          "79": "K",
+          "80": "R",
+          "81": "N",
+          "82": "Q",
+          "83": "Z",
+          "84": "Z",
+          "85": "S",
+          "86": "F",
+          "87": "W",
+          "88": "Q",
+          "89": "J",
+          "90": "F",
+          "91": "S",
+          "92": "C",
+          "93": "H",
+          "94": "A",
+          "95": "N",
+          "96": "U",
+          "97": "A"
+        },
+        "pair_count": 14,
+        "at45": "H",
+        "at46": "ADFGJMPQUVWXYZ",
+        "at78": "DFGIJMPQUVWXYZ",
+        "equal": false,
+        "different": true
+      }
+    },
+    "two": {
+      "small": {
+        "any": {
+          "single": false,
+          "splits": 178,
+          "alternating": true,
+          "cuts": [
+            2,
+            3,
+            4,
+            5,
+            6
+          ]
+        },
+        "IN": {
+          "single": false,
+          "splits": 93,
+          "alternating": true,
+          "cuts": [
+            5,
+            6
+          ]
+        },
+        "HA": {
+          "single": false,
+          "splits": 49,
+          "alternating": false,
+          "cuts": [
+            4
+          ]
+        },
+        "min_tables": 2,
+        "common_in_examples": {
+          "16": "T",
+          "43": "S",
+          "44": "T",
+          "58": "E",
+          "63": "O"
+        },
+        "pair_count": 291,
+        "at45": "BDEFGHIJMPQSUVWXYZ",
+        "at46": "ADFGJKMNPQTUVWXYZ",
+        "at78": "ACDFGJKLMPQTUVWXYZ",
+        "equal": true,
+        "different": true
+      },
+      "all": {
+        "any": {
+          "single": false,
+          "splits": 216,
+          "alternating": true,
+          "cuts": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ]
+        },
+        "IN": {
+          "single": false,
+          "splits": 129,
+          "alternating": true,
+          "cuts": [
+            5,
+            6
+          ]
+        },
+        "HA": {
+          "single": false,
+          "splits": 78,
+          "alternating": false,
+          "cuts": [
+            4
+          ]
+        },
+        "min_tables": 2,
+        "common_in_examples": {
+          "16": "T",
+          "43": "S",
+          "44": "T",
+          "58": "E",
+          "63": "O"
+        },
+        "pair_count": 308,
+        "at45": "BDEFGHIJMPQRSUVWXYZ",
+        "at46": "ADFGJKMNPQTUVWXYZ",
+        "at78": "ACDFGJKLMPQTUVWXYZ",
+        "equal": true,
+        "different": true
+      }
+    },
+    "real_shuffle": {
+      "small": {
+        "any": {
+          "single": false,
+          "splits": 88,
+          "alternating": false,
+          "cuts": [
+            6
+          ]
+        },
+        "IN": {
+          "single": false,
+          "splits": 20,
+          "alternating": false,
+          "cuts": []
+        },
+        "HA": {
+          "single": false,
+          "splits": 0,
+          "alternating": false,
+          "cuts": []
+        },
+        "min_tables": 2,
+        "common_in_examples": {
+          "4": "E",
+          "43": "S",
+          "44": "T",
+          "86": "I",
+          "97": "C"
+        },
+        "pair_count": 274,
+        "at45": "BDEFGIJMPQSUVWXYZ",
+        "at46": "ADFGJKMNPQTUVWXYZ",
+        "at78": "BDEFGHIJMOPQRUVWXYZ",
+        "equal": false,
+        "different": true
+      },
+      "all": {
+        "any": {
+          "single": false,
+          "splits": 128,
+          "alternating": true,
+          "cuts": [
+            6
+          ]
+        },
+        "IN": {
+          "single": false,
+          "splits": 32,
+          "alternating": false,
+          "cuts": []
+        },
+        "HA": {
+          "single": false,
+          "splits": 124,
+          "alternating": true,
+          "cuts": [
+            6
+          ]
+        },
+        "min_tables": 2,
+        "common_in_examples": {
+          "4": "E",
+          "43": "S",
+          "44": "T",
+          "86": "I",
+          "97": "C"
+        },
+        "pair_count": 308,
+        "at45": "BDEFGHIJMPQRSUVWXYZ",
+        "at46": "ADFGJKMNPQTUVWXYZ",
+        "at78": "BDEFGHIJMOPQRUVWXYZ",
+        "equal": false,
+        "different": true
+      }
+    },
+    "one_shuffle": {
+      "small": {
+        "any": {
+          "single": false,
+          "splits": 182,
+          "alternating": false,
+          "cuts": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ]
+        },
+        "IN": {
+          "single": false,
+          "splits": 20,
+          "alternating": false,
+          "cuts": []
+        },
+        "HA": {
+          "single": false,
+          "splits": 156,
+          "alternating": false,
+          "cuts": [
+            2,
+            3,
+            4,
+            5,
+            6
+          ]
+        },
+        "min_tables": 2,
+        "common_in_examples": {
+          "9": "O",
+          "41": "I",
+          "43": "S",
+          "44": "T",
+          "51": "N",
+          "54": "O",
+          "81": "N",
+          "95": "I"
+        },
+        "pair_count": 325,
+        "at45": "BDEFGHIJMPQRSUVWXYZ",
+        "at46": "ACDFGJKMNPQTUVWXYZ",
+        "at78": "BDEFGHIJMOPQRUVWXYZ",
+        "equal": false,
+        "different": true
+      },
+      "all": {
+        "any": {
+          "single": false,
+          "splits": 224,
+          "alternating": true,
+          "cuts": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ]
+        },
+        "IN": {
+          "single": false,
+          "splits": 86,
+          "alternating": false,
+          "cuts": [
+            5,
+            6
+          ]
+        },
+        "HA": {
+          "single": false,
+          "splits": 222,
+          "alternating": true,
+          "cuts": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ]
+        },
+        "min_tables": 2,
+        "common_in_examples": {
+          "9": "O",
+          "41": "I",
+          "43": "S",
+          "44": "T",
+          "51": "N",
+          "54": "O",
+          "81": "N",
+          "95": "I"
+        },
+        "pair_count": 327,
+        "at45": "BDEFGHIJMPQRSUVWXYZ",
+        "at46": "ACDFGJKMNPQTUVWXYZ",
+        "at78": "BDEFGHIJMOPQRUVWXYZ",
+        "equal": false,
+        "different": true
+      }
+    },
+    "two_shuffle": {
+      "small": {
+        "any": {
+          "single": false,
+          "splits": 102,
+          "alternating": false,
+          "cuts": [
+            2,
+            3,
+            4,
+            5,
+            6
+          ]
+        },
+        "IN": {
+          "single": false,
+          "splits": 28,
+          "alternating": false,
+          "cuts": [
+            5
+          ]
+        },
+        "HA": {
+          "single": false,
+          "splits": 37,
+          "alternating": false,
+          "cuts": [
+            4
+          ]
+        },
+        "min_tables": 2,
+        "common_in_examples": {
+          "15": "S",
+          "37": "S",
+          "38": "T",
+          "43": "S",
+          "44": "T",
+          "85": "E"
+        },
+        "pair_count": 291,
+        "at45": "BDEFGHIJMPQSUVWXYZ",
+        "at46": "ADFGJKMNPQTUVWXYZ",
+        "at78": "BDEFGHIJMOPQRUVWXYZ",
+        "equal": false,
+        "different": true
+      },
+      "all": {
+        "any": {
+          "single": false,
+          "splits": 116,
+          "alternating": false,
+          "cuts": [
+            2,
+            3,
+            4,
+            5,
+            6
+          ]
+        },
+        "IN": {
+          "single": false,
+          "splits": 62,
+          "alternating": false,
+          "cuts": [
+            5,
+            6
+          ]
+        },
+        "HA": {
+          "single": false,
+          "splits": 38,
+          "alternating": false,
+          "cuts": [
+            4
+          ]
+        },
+        "min_tables": 2,
+        "common_in_examples": {
+          "15": "S",
+          "37": "S",
+          "38": "T",
+          "43": "S",
+          "44": "T",
+          "85": "E"
+        },
+        "pair_count": 308,
+        "at45": "BDEFGHIJMPQRSUVWXYZ",
+        "at46": "ADFGJKMNPQTUVWXYZ",
+        "at78": "BDEFGHIJMOPQRUVWXYZ",
+        "equal": false,
+        "different": true
+      }
+    }
+  }
+}

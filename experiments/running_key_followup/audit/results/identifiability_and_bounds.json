@@ -1,0 +1,372 @@
+{
+  "generated_at_utc": "2026-12-06T23:32:09.659729+00:00",
+  "script": "experiments/running_key_followup/audit/identifiability_and_bounds.py",
+  "identifiability": {
+    "k4_implied_keys_24": {
+      "STD/vigenere": {
+        "ene_key_13": "BLZCDCYYGCKAZ",
+        "bc_key_11": "MUYKLGKORNA",
+        "ioc_24": 0.047101,
+        "mono_ll_24": -3.89819
+      },
+      "STD/beaufort": {
+        "ene_key_13": "JLJODEGKUKKKL",
+        "bc_key_11": "OCGGBGOKTRU",
+        "ioc_24": 0.07971,
+        "mono_ll_24": -3.854285
+      },
+      "STD/variant": {
+        "ene_key_13": "ZPBYXYCCUYQAB",
+        "bc_key_11": "OGCQPUQMJNA",
+        "ioc_24": 0.047101,
+        "mono_ll_24": -4.375287
+      },
+      "KRYPTOS/vigenere": {
+        "ene_key_13": "RDUMRIYWOYNKY",
+        "bc_key_11": "ELYOIECBAQK",
+        "ioc_24": 0.039855,
+        "mono_ll_24": -3.461447
+      },
+      "KRYPTOS/beaufort": {
+        "ene_key_13": "WXAKGZTOAXAFD",
+        "bc_key_11": "RGTGNWRJLFK",
+        "ioc_24": 0.043478,
+        "mono_ll_24": -3.86849
+      },
+      "KRYPTOS/variant": {
+        "ene_key_13": "ZJOBZEXPUXAKX",
+        "bc_key_11": "ICXUEILMNSK",
+        "ioc_24": 0.039855,
+        "mono_ll_24": -4.270802
+      }
+    },
+    "algebraic_equivalences": [
+      {
+        "name": "STD: Vigenere <-> Variant Beaufort sign-swap",
+        "relation": "phi_A(K_var) = -phi_A(K_vig) mod 26 (fixed involutive relabeling)",
+        "preserves_ioc_and_repetitions": true,
+        "preserves_english_ngrams": false,
+        "verified_all_676_pairs": true,
+        "k4_ioc_vig": 0.047101,
+        "k4_ioc_var": 0.047101
+      },
+      {
+        "name": "STD: Plaintext <-> Ciphertext swap",
+        "relation": "Vig(C,P) = Var(P,C); Beau(C,P) = Beau(P,C) (Beaufort is self-inverse)",
+        "verified_all_676_pairs": true
+      },
+      {
+        "name": "STD: Free Quagmire III indicator offset d in Z_26",
+        "relation": "phi_A(K_d) = (phi_A(K_0) + d) mod 26 (26-fold equivalence class)",
+        "orbit_size_single_offset": 26,
+        "orbit_size_two_segment_offsets": 676,
+        "preserves_ioc_and_repetitions": true,
+        "preserves_english_ngrams": false,
+        "k4_vig_best_indicator_shift_mono_ll": {
+          "d": 20,
+          "indicator": "U",
+          "mono_ll_24": -3.1922,
+          "ene_key_13": "VFTWXWSSAWEUT",
+          "bc_key_11": "GOSEFAEILHU"
+        }
+      },
+      {
+        "name": "STD: Alphabet reversal A_rev",
+        "relation": "Vig(A_rev, 0) == Vig(A, -1); Beau(A_rev, 0) == Beau(A, +1) identically",
+        "verified_all_676_pairs": true
+      },
+      {
+        "name": "KRYPTOS: Vigenere <-> Variant Beaufort sign-swap",
+        "relation": "phi_A(K_var) = -phi_A(K_vig) mod 26 (fixed involutive relabeling)",
+        "preserves_ioc_and_repetitions": true,
+        "preserves_english_ngrams": false,
+        "verified_all_676_pairs": true,
+        "k4_ioc_vig": 0.039855,
+        "k4_ioc_var": 0.039855
+      },
+      {
+        "name": "KRYPTOS: Plaintext <-> Ciphertext swap",
+        "relation": "Vig(C,P) = Var(P,C); Beau(C,P) = Beau(P,C) (Beaufort is self-inverse)",
+        "verified_all_676_pairs": true
+      },
+      {
+        "name": "KRYPTOS: Free Quagmire III indicator offset d in Z_26",
+        "relation": "phi_A(K_d) = (phi_A(K_0) + d) mod 26 (26-fold equivalence class)",
+        "orbit_size_single_offset": 26,
+        "orbit_size_two_segment_offsets": 676,
+        "preserves_ioc_and_repetitions": true,
+        "preserves_english_ngrams": false,
+        "k4_vig_best_indicator_shift_mono_ll": {
+          "d": 4,
+          "indicator": "T",
+          "mono_ll_24": -3.332,
+          "ene_key_13": "OHZVONSRCSWTS",
+          "bc_key_11": "IUSCNIGFEXT"
+        }
+      },
+      {
+        "name": "KRYPTOS: Alphabet reversal A_rev",
+        "relation": "Vig(A_rev, 0) == Vig(A, -1); Beau(A_rev, 0) == Beau(A, +1) identically",
+        "verified_all_676_pairs": true
+      },
+      {
+        "name": "STD vs KRYPTOS tableau non-equivalence",
+        "relation": "phi_KRY o phi_STD^{-1} is non-affine on Z_26 => genuinely distinct shift streams",
+        "preserves_ioc_and_repetitions": false,
+        "k4_ioc_std_vig": 0.047101,
+        "k4_ioc_kry_vig": 0.039855
+      }
+    ]
+  },
+  "exact_small_toy_oracle": {
+    "alphabet_size": 4,
+    "length": 8,
+    "crib_positions": [
+      1,
+      2,
+      5,
+      6
+    ],
+    "hidden_positions": [
+      0,
+      3,
+      4,
+      7
+    ],
+    "unconstrained_hidden_solutions": 256,
+    "crib_implied_key_unique": true,
+    "regimes": {
+      "high_entropy_2h_gt_logM": {
+        "entropy_rate_h1_bits": 1.641603,
+        "crossover_half_logM_bits": 1.0,
+        "2h1_minus_logM_bits_per_char": 1.283206,
+        "H_P_hid_given_crib_bits": 6.266693,
+        "H_K_hid_given_crib_bits": 6.706262,
+        "H_C_hid_given_crib_bits": 7.772012,
+        "exact_equivocation_H_P_given_C_bits": 5.200943,
+        "identity_check_abs_error": 4.440892098500626e-15,
+        "interpretable_lower_bound_bits": 4.972955,
+        "effective_ambiguous_plaintexts_2_pow_H": 36.782,
+        "bayes_optimal_exact_4char_recovery_prob": 0.12025
+      },
+      "low_entropy_2h_lt_logM": {
+        "entropy_rate_h1_bits": 0.909969,
+        "crossover_half_logM_bits": 1.0,
+        "2h1_minus_logM_bits_per_char": -0.180063,
+        "H_P_hid_given_crib_bits": 3.727724,
+        "H_K_hid_given_crib_bits": 4.319995,
+        "H_C_hid_given_crib_bits": 5.972147,
+        "exact_equivocation_H_P_given_C_bits": 2.075572,
+        "identity_check_abs_error": 1.7763568394002505e-15,
+        "interpretable_lower_bound_bits": 0.047719,
+        "effective_ambiguous_plaintexts_2_pow_H": 4.215,
+        "bayes_optimal_exact_4char_recovery_prob": 0.454486
+      }
+    }
+  },
+  "relaxation_overfit_demos": {
+    "reference_english_expected_mono_ll": -2.8944,
+    "reference_uniform_expected_mono_ll": -3.8746,
+    "relaxation_1_free_per_segment_offset_676": {
+      "k4_fixed_ll": -3.4614,
+      "k4_relaxed_ll": -3.1652,
+      "shuffles_20_fixed_mean_ll": -4.0079,
+      "shuffles_20_relaxed_mean_ll": -3.1264,
+      "shuffles_20_relaxed_exceeding_eng_expected": 1
+    },
+    "relaxation_2_free_key_alphabet_S26": {
+      "k4_relaxed_ll": -2.7983,
+      "k4_relabeled_24": "TSHRTAEDOELIENCEOANUMWFI",
+      "shuffles_20_relaxed_mean_ll": -2.76,
+      "shuffles_20_relaxed_min_ll": -2.9263,
+      "shuffles_20_exceeding_eng_expected": 19
+    },
+    "relaxation_3_free_subsequence_in_k123_text": {
+      "haystack_name": "K1+K2+K3 combined plaintext",
+      "haystack_len": 768,
+      "k4_24char_implied_key_found_as_subsequence": false,
+      "k4_subsequence_end_index": -1,
+      "shuffles_20_found_as_subsequence": "0/20"
+    },
+    "relaxation_4_unconstrained_hidden_73_otp_demo": {
+      "tableau": "KRYPTOS/vigenere",
+      "plaintext_A": "THEHIDDENCHAMBERLIESXEASTNORTHEASTOFTHEANCIENTMONUMENTBURIEDFARBERLINCLOCKSHOWSTHEHOURSOFDARKNESS",
+      "plaintext_B": "EVERYSECRETAGENTKNOWSEASTNORTHEASTWASASIGNALUSEDNEARTHEDIVIDEDXBERLINCLOCKMARKINGTHEENDOFTHEWALLX",
+      "implied_key_A_cribs_equal_B": true,
+      "implied_key_A": "RQIGSUHQQOADJXQJXWWYZRDUMRIYWOYNKYKMNJCZWELUMVAQTFFOAGGIHMFOAOAELYOIECBAQKLZOPNQJOUOQFQJYEKQEAXRU",
+      "implied_key_B": "QFIKNZGVFPLDUUFGINPELRDUMRIYWOYNKYBWLWHLPRZIJQHITVWIVPDKKEBOBYDELYOIECBAQKOSCKDOLFUZTQJJYLNDHNMJP",
+      "hidden_73_hamming_distance_pt": 66
+    }
+  },
+  "ambiguity_lower_bounds": {
+    "log2_26_bits": 4.70044,
+    "crossover_entropy_rate_bits_per_char": 2.35022,
+    "hidden_73_equivocation_bounds": [
+      {
+        "model": "monogram_h0_exact",
+        "entropy_rate_h_bits": 4.1758,
+        "2h_minus_log2_26_bits_per_char": 3.6511,
+        "equivocation_lower_bound_73_bits": 266.53,
+        "log10_ambiguous_plaintexts_lb": 80.23,
+        "unique_identification_possible_in_principle": false
+      },
+      {
+        "model": "bigram_h1_typical",
+        "entropy_rate_h_bits": 3.56,
+        "2h_minus_log2_26_bits_per_char": 2.4196,
+        "equivocation_lower_bound_73_bits": 176.63,
+        "log10_ambiguous_plaintexts_lb": 53.17,
+        "unique_identification_possible_in_principle": false
+      },
+      {
+        "model": "trigram_h2_typical",
+        "entropy_rate_h_bits": 2.95,
+        "2h_minus_log2_26_bits_per_char": 1.1996,
+        "equivocation_lower_bound_73_bits": 87.57,
+        "log10_ambiguous_plaintexts_lb": 26.36,
+        "unique_identification_possible_in_principle": false
+      },
+      {
+        "model": "4gram_h3_typical",
+        "entropy_rate_h_bits": 2.45,
+        "2h_minus_log2_26_bits_per_char": 0.1996,
+        "equivocation_lower_bound_73_bits": 14.57,
+        "log10_ambiguous_plaintexts_lb": 4.39,
+        "unique_identification_possible_in_principle": false
+      },
+      {
+        "model": "full_english_shannon_1.5",
+        "entropy_rate_h_bits": 1.5,
+        "2h_minus_log2_26_bits_per_char": -1.7004,
+        "equivocation_lower_bound_73_bits": 0.0,
+        "log10_ambiguous_plaintexts_lb": 0.0,
+        "unique_identification_possible_in_principle": true
+      }
+    ],
+    "bookless_monogram_iid_error_lower_bounds": [
+      {
+        "m_chars": 11,
+        "kl_nats": 4.0001,
+        "bhattacharyya_coeff": 0.284045,
+        "bretagnolle_huber_min_fpr_plus_fnr": 0.009157,
+        "hellinger_min_fpr_plus_fnr": 0.041189
+      },
+      {
+        "m_chars": 13,
+        "kl_nats": 4.7274,
+        "bhattacharyya_coeff": 0.225946,
+        "bretagnolle_huber_min_fpr_plus_fnr": 0.004425,
+        "hellinger_min_fpr_plus_fnr": 0.02586
+      },
+      {
+        "m_chars": 24,
+        "kl_nats": 8.7275,
+        "bhattacharyya_coeff": 0.064179,
+        "bretagnolle_huber_min_fpr_plus_fnr": 8.1e-05,
+        "hellinger_min_fpr_plus_fnr": 0.002062
+      }
+    ],
+    "external_text_id_false_alarm_table": {
+      "p_unif": 0.038462,
+      "p_eng_coincidence": 0.065497,
+      "scales": [
+        {
+          "scale": "single_book_500k_x_1mode",
+          "n_eff": 500000,
+          "expected_false_hits_unif": {
+            "ge_8_of_24": 1.011,
+            "ge_10_of_24": 0.004225,
+            "ge_12_of_24": 9.187e-06,
+            "ge_14_of_24": 1.055e-08,
+            "ge_16_of_24": 6.279e-12,
+            "ge_18_of_24": 1.827e-15,
+            "ge_20_of_24": 2.296e-19,
+            "ge_24_of_24": 5.49e-29
+          },
+          "expected_false_hits_eng_match": {
+            "ge_8_of_24": 47.98,
+            "ge_10_of_24": 0.6051,
+            "ge_12_of_24": 0.003993,
+            "ge_14_of_24": 1.396e-05,
+            "ge_16_of_24": 2.536e-08,
+            "ge_18_of_24": 2.255e-11,
+            "ge_20_of_24": 8.667e-15,
+            "ge_24_of_24": 1.942e-23
+          }
+        },
+        {
+          "scale": "single_book_500k_x_12modes",
+          "n_eff": 6000000,
+          "expected_false_hits_unif": {
+            "ge_8_of_24": 12.14,
+            "ge_10_of_24": 0.0507,
+            "ge_12_of_24": 0.0001102,
+            "ge_14_of_24": 1.266e-07,
+            "ge_16_of_24": 7.535e-11,
+            "ge_18_of_24": 2.193e-14,
+            "ge_20_of_24": 2.756e-18,
+            "ge_24_of_24": 6.589e-28
+          },
+          "expected_false_hits_eng_match": {
+            "ge_8_of_24": 575.8,
+            "ge_10_of_24": 7.261,
+            "ge_12_of_24": 0.04792,
+            "ge_14_of_24": 0.0001676,
+            "ge_16_of_24": 3.043e-07,
+            "ge_18_of_24": 2.706e-10,
+            "ge_20_of_24": 1.04e-13,
+            "ge_24_of_24": 2.33e-22
+          }
+        },
+        {
+          "scale": "98books_52M_x_12modes",
+          "n_eff": 631232280,
+          "expected_false_hits_unif": {
+            "ge_8_of_24": 1277.0,
+            "ge_10_of_24": 5.334,
+            "ge_12_of_24": 0.0116,
+            "ge_14_of_24": 1.332e-05,
+            "ge_16_of_24": 7.928e-09,
+            "ge_18_of_24": 2.307e-12,
+            "ge_20_of_24": 2.899e-16,
+            "ge_24_of_24": 6.932e-26
+          },
+          "expected_false_hits_eng_match": {
+            "ge_8_of_24": 60580.0,
+            "ge_10_of_24": 763.9,
+            "ge_12_of_24": 5.042,
+            "ge_14_of_24": 0.01763,
+            "ge_16_of_24": 3.202e-05,
+            "ge_18_of_24": 2.847e-08,
+            "ge_20_of_24": 1.094e-11,
+            "ge_24_of_24": 2.452e-20
+          }
+        },
+        {
+          "scale": "60books_22M_x_552routes",
+          "n_eff": 12626380104,
+          "expected_false_hits_unif": {
+            "ge_8_of_24": 25540.0,
+            "ge_10_of_24": 106.7,
+            "ge_12_of_24": 0.232,
+            "ge_14_of_24": 0.0002664,
+            "ge_16_of_24": 1.586e-07,
+            "ge_18_of_24": 4.614e-11,
+            "ge_20_of_24": 5.799e-15,
+            "ge_24_of_24": 1.386e-24
+          },
+          "expected_false_hits_eng_match": {
+            "ge_8_of_24": 1212000.0,
+            "ge_10_of_24": 15280.0,
+            "ge_12_of_24": 100.8,
+            "ge_14_of_24": 0.3526,
+            "ge_16_of_24": 0.0006404,
+            "ge_18_of_24": 5.694e-07,
+            "ge_20_of_24": 2.189e-10,
+            "ge_24_of_24": 4.904e-19
+          }
+        }
+      ]
+    }
+  }
+}

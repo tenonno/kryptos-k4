@@ -1,0 +1,425 @@
+{
+  "suite1": {
+    "suite": "Suite 1: Tableau Trajectory & Geometry",
+    "elapsed_sec": 0.52,
+    "n_tableaux_tested": 64,
+    "n_total_tests": 384,
+    "bonferroni_z_threshold": 4.23,
+    "extra_l_note": {
+      "n_positions_in_cribs": [
+        25,
+        68
+      ],
+      "ct_at_n_positions": [
+        "Q",
+        "T"
+      ]
+    },
+    "top_findings": [
+      {
+        "tableau": "STD -> KW_BINNINGER",
+        "best_metric": "max_collinear",
+        "best_z": 4.052,
+        "best_p": 0.0052,
+        "raw_val": 7.0,
+        "best_slope": [
+          1,
+          3
+        ],
+        "all_z": {
+          "max_step_repeat": 1.35,
+          "max_dvig_repeat": -1.476,
+          "max_dbeau_repeat": -0.1,
+          "max_collinear": 4.052,
+          "neg_mean_cheb": 1.929,
+          "best_fuzzy_diag": 0.423
+        }
+      },
+      {
+        "tableau": "STD -> KW_ABSCISSA",
+        "best_metric": "neg_mean_cheb",
+        "best_z": 2.814,
+        "best_p": 0.002,
+        "raw_val": -6.727,
+        "best_slope": [
+          1,
+          1
+        ],
+        "all_z": {
+          "max_step_repeat": 1.35,
+          "max_dvig_repeat": -0.119,
+          "max_dbeau_repeat": -0.1,
+          "max_collinear": -0.522,
+          "neg_mean_cheb": 2.814,
+          "best_fuzzy_diag": 0.423
+        }
+      },
+      {
+        "tableau": "STD -> KW_EASTNORTHEAST",
+        "best_metric": "max_dbeau_repeat",
+        "best_z": 2.658,
+        "best_p": 0.03159,
+        "raw_val": 5.0,
+        "best_slope": [
+          1,
+          3
+        ],
+        "all_z": {
+          "max_step_repeat": 1.35,
+          "max_dvig_repeat": 1.239,
+          "max_dbeau_repeat": 2.658,
+          "max_collinear": 1.002,
+          "neg_mean_cheb": 0.48,
+          "best_fuzzy_diag": 0.423
+        }
+      },
+      {
+        "tableau": "KRYPTOS -> KW_BRANDENBURG",
+        "best_metric": "max_dbeau_repeat",
+        "best_z": 2.658,
+        "best_p": 0.03159,
+        "raw_val": 5.0,
+        "best_slope": [
+          2,
+          25
+        ],
+        "all_z": {
+          "max_step_repeat": -0.723,
+          "max_dvig_repeat": -0.119,
+          "max_dbeau_repeat": 2.658,
+          "max_collinear": 1.002,
+          "neg_mean_cheb": 1.124,
+          "best_fuzzy_diag": -0.586
+        }
+      },
+      {
+        "tableau": "STD -> STD",
+        "best_metric": "neg_mean_cheb",
+        "best_z": 2.653,
+        "best_p": 0.003,
+        "raw_val": -6.818,
+        "best_slope": [
+          1,
+          1
+        ],
+        "all_z": {
+          "max_step_repeat": 1.35,
+          "max_dvig_repeat": -0.119,
+          "max_dbeau_repeat": -0.1,
+          "max_collinear": 1.002,
+          "neg_mean_cheb": 2.653,
+          "best_fuzzy_diag": 2.442
+        }
+      },
+      {
+        "tableau": "STD -> KW_SHADOW",
+        "best_metric": "neg_mean_cheb",
+        "best_z": 2.653,
+        "best_p": 0.003,
+        "raw_val": -6.818,
+        "best_slope": [
+          1,
+          3
+        ],
+        "all_z": {
+          "max_step_repeat": 1.35,
+          "max_dvig_repeat": -1.476,
+          "max_dbeau_repeat": -0.1,
+          "max_collinear": 1.002,
+          "neg_mean_cheb": 2.653,
+          "best_fuzzy_diag": -0.586
+        }
+      },
+      {
+        "tableau": "STD -> KW_BRANDENBURG",
+        "best_metric": "max_collinear",
+        "best_z": 2.527,
+        "best_p": 0.04539,
+        "raw_val": 6.0,
+        "best_slope": [
+          1,
+          3
+        ],
+        "all_z": {
+          "max_step_repeat": 1.35,
+          "max_dvig_repeat": -0.119,
+          "max_dbeau_repeat": 1.279,
+          "max_collinear": 2.527,
+          "neg_mean_cheb": 2.009,
+          "best_fuzzy_diag": -0.586
+        }
+      },
+      {
+        "tableau": "KRYPTOS -> KW_CLOCK",
+        "best_metric": "max_collinear",
+        "best_z": 2.527,
+        "best_p": 0.04539,
+        "raw_val": 6.0,
+        "best_slope": [
+          2,
+          25
+        ],
+        "all_z": {
+          "max_step_repeat": -0.723,
+          "max_dvig_repeat": -1.476,
+          "max_dbeau_repeat": -1.479,
+          "max_collinear": 2.527,
+          "neg_mean_cheb": 0.721,
+          "best_fuzzy_diag": -0.586
+        }
+      },
+      {
+        "tableau": "KW_CLOCK -> KW_CLOCK",
+        "best_metric": "best_fuzzy_diag",
+        "best_z": 2.442,
+        "best_p": 0.03799,
+        "raw_val": 9.0,
+        "best_slope": [
+          1,
+          25
+        ],
+        "all_z": {
+          "max_step_repeat": -0.723,
+          "max_dvig_repeat": -0.119,
+          "max_dbeau_repeat": -0.1,
+          "max_collinear": -0.522,
+          "neg_mean_cheb": 0.158,
+          "best_fuzzy_diag": 2.442
+        }
+      },
+      {
+        "tableau": "STD -> KW_HILL",
+        "best_metric": "neg_mean_cheb",
+        "best_z": 2.412,
+        "best_p": 0.0066,
+        "raw_val": -6.955,
+        "best_slope": [
+          1,
+          1
+        ],
+        "all_z": {
+          "max_step_repeat": 1.35,
+          "max_dvig_repeat": -0.119,
+          "max_dbeau_repeat": -0.1,
+          "max_collinear": -0.522,
+          "neg_mean_cheb": 2.412,
+          "best_fuzzy_diag": -0.586
+        }
+      }
+    ]
+  },
+  "suite2": {
+    "suite": "Suite 2: Spatial / Clockface / 2D-FFT / Symmetry",
+    "elapsed_sec": 5.79,
+    "n_layouts_tested": 119,
+    "n_total_tests": 714,
+    "bonferroni_z_threshold": 4.37,
+    "top_findings": [
+      {
+        "layout": "Grid_w8_snake",
+        "metric": "fft_peak_ratio",
+        "detail": "-",
+        "raw_val": 8.3058,
+        "null_mean": 4.6515,
+        "z_score": 3.179,
+        "p_val": 0.00899
+      },
+      {
+        "layout": "Grid_w8_row",
+        "metric": "fft_peak_ratio",
+        "detail": "-",
+        "raw_val": 8.3058,
+        "null_mean": 4.6574,
+        "z_score": 3.028,
+        "p_val": 0.00999
+      },
+      {
+        "layout": "Grid_w6_row",
+        "metric": "max_dir_exact",
+        "detail": "diag",
+        "raw_val": 0.1067,
+        "null_mean": 0.0578,
+        "z_score": 2.962,
+        "p_val": 0.00899
+      },
+      {
+        "layout": "Grid_w16_snake",
+        "metric": "fft_peak_ratio",
+        "detail": "-",
+        "raw_val": 7.8214,
+        "null_mean": 4.7071,
+        "z_score": 2.676,
+        "p_val": 0.01698
+      },
+      {
+        "layout": "Polar_16sec_CW_off0",
+        "metric": "fft_peak_ratio",
+        "detail": "-",
+        "raw_val": 7.8214,
+        "null_mean": 4.7046,
+        "z_score": 2.665,
+        "p_val": 0.02198
+      },
+      {
+        "layout": "Grid_w16_row",
+        "metric": "fft_peak_ratio",
+        "detail": "-",
+        "raw_val": 7.8214,
+        "null_mean": 4.7221,
+        "z_score": 2.605,
+        "p_val": 0.02198
+      },
+      {
+        "layout": "Grid_w24_spiral",
+        "metric": "crib_shift_coh",
+        "detail": "STD_Beau",
+        "raw_val": 13.0,
+        "null_mean": 7.303,
+        "z_score": 2.505,
+        "p_val": 0.02997
+      },
+      {
+        "layout": "Grid_w14_col",
+        "metric": "max_dir_exact",
+        "detail": "horiz",
+        "raw_val": 0.1,
+        "null_mean": 0.0579,
+        "z_score": 2.486,
+        "p_val": 0.01798
+      },
+      {
+        "layout": "Grid_w16_col",
+        "metric": "max_dir_exact",
+        "detail": "horiz",
+        "raw_val": 0.1,
+        "null_mean": 0.0584,
+        "z_score": 2.437,
+        "p_val": 0.01998
+      },
+      {
+        "layout": "Grid_w7_row",
+        "metric": "max_dir_exact",
+        "detail": "vert",
+        "raw_val": 0.1,
+        "null_mean": 0.0578,
+        "z_score": 2.423,
+        "p_val": 0.02597
+      },
+      {
+        "layout": "Polar_24sec_CW_off1",
+        "metric": "sym_180",
+        "detail": "-",
+        "raw_val": 0.1053,
+        "null_mean": 0.0357,
+        "z_score": 2.249,
+        "p_val": 0.05495
+      },
+      {
+        "layout": "Grid_w8_row",
+        "metric": "max_dir_exact",
+        "detail": "adiag",
+        "raw_val": 0.0897,
+        "null_mean": 0.0593,
+        "z_score": 1.844,
+        "p_val": 0.06993
+      }
+    ]
+  },
+  "suite3": {
+    "suite": "Suite 3: Unexplored Berlin Clock & Analog Mechanical Models",
+    "elapsed_sec": 3.0,
+    "3A_red_marker_statemachine": {
+      "configs": 6480,
+      "best": {
+        "score": 18,
+        "cv": -1,
+        "desc": "phase=18 KRY progressive_seg p=15 vig"
+      }
+    },
+    "3B_ticking_clock": {
+      "configs": 1382400,
+      "best": {
+        "score": 13,
+        "cv": -1,
+        "desc": "total_on dt=15m start=09:45 KRY var p=7"
+      }
+    },
+    "3CD_weltzeituhr_polar": {
+      "n_perms": 224,
+      "configs": 32256,
+      "best_full": {
+        "score": 15,
+        "cv": 4,
+        "desc": "Polar_12s_CW_in KRY vig p=11 Tr->Sub"
+      },
+      "best_crossval": {
+        "score": 12,
+        "cv": 5,
+        "desc": "Weltzeituhr_start_sh21_CCW_inv KRY beau p=6 Tr->Sub"
+      }
+    }
+  },
+  "suite4": {
+    "suite": "Suite 4: Analog Slippage & Cross-Validation",
+    "elapsed_sec": 0.21,
+    "hits_24_with_slotB_slip": [],
+    "best_by_delta": {
+      "-5": {
+        "score": 17,
+        "cv": 3,
+        "desc": "STD beau p=17"
+      },
+      "-4": {
+        "score": 17,
+        "cv": 2,
+        "desc": "STD vig p=17"
+      },
+      "-3": {
+        "score": 17,
+        "cv": 3,
+        "desc": "STD beau p=18"
+      },
+      "-2": {
+        "score": 17,
+        "cv": 2,
+        "desc": "STD vig p=18"
+      },
+      "-1": {
+        "score": 18,
+        "cv": 1,
+        "desc": "STD vig p=17"
+      },
+      "0": {
+        "score": 17,
+        "cv": 2,
+        "desc": "STD vig p=19"
+      },
+      "1": {
+        "score": 19,
+        "cv": 1,
+        "desc": "STD vig p=18"
+      },
+      "2": {
+        "score": 18,
+        "cv": 1,
+        "desc": "KRY vig p=17"
+      },
+      "3": {
+        "score": 19,
+        "cv": 1,
+        "desc": "STD vig p=19"
+      },
+      "4": {
+        "score": 19,
+        "cv": 1,
+        "desc": "KRY vig p=18"
+      },
+      "5": {
+        "score": 19,
+        "cv": 1,
+        "desc": "STD vig p=20"
+      }
+    },
+    "single_char_drop_23_of_23_hits_p_le_15": []
+  }
+}

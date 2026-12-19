@@ -1,0 +1,506 @@
+{
+  "experiment": "Exp A: Folding & Mirror-Pair Cipher",
+  "runtime_seconds": {
+    "synthetic_tests": 0.654,
+    "k4_scan": 0.327,
+    "negative_control_200": 67.77,
+    "total": 68.752
+  },
+  "search_scale": {
+    "A1.1_valid_M_D_configs_K_ge_4": 93,
+    "A1.1_total_checks": 186,
+    "A1.2_feistel_configs": 1408,
+    "A1.3_tableau_configs": 1512,
+    "A2_mirror_mix_configs": 1728,
+    "A3.1_unique_accordion_perms": 348,
+    "A3.1_total_checks": 66816,
+    "A3.2_stackadd_specs": 280,
+    "A3.2_total_checks": 37056,
+    "grand_total_configs": 108706
+  },
+  "synthetic_positive_tests": {
+    "A1.1_M96_STD": "PASS (exact A,b + 97/97 PT recovered)",
+    "A1.1_D42_KRY": "PASS (exact A,b + 97/97 PT recovered)",
+    "A1.2_shared_p7": "PASS (22/22 exact + 97/97 PT recovered)",
+    "A1.2_indep_p5": "PASS (22/22 exact + 97/97 PT recovered)",
+    "A1.3_tableau_self_fold": "PASS (11/11 fold + 13/13 sub + 97/97 PT recovered)",
+    "A2_fold_then_key": "PASS (100% crib match + 97/97 PT recovered)",
+    "A2_key_then_fold": "PASS (100% crib match + 97/97 PT recovered)",
+    "A3.1_sub_then_trans": "PASS (24/24 exact + 97/97 PT recovered)",
+    "A3.1_trans_then_sub": "PASS (24/24 exact + 97/97 PT recovered)",
+    "A3.2_key_then_stackadd": "PASS (100% exact + 97/97 PT recovered)",
+    "A3.2_stackadd_then_key": "PASS (100% exact + 97/97 PT recovered)"
+  },
+  "k4_results": {
+    "A1.1": {
+      "configs_checked": 186,
+      "exact_hits": [],
+      "exact_hit_count": 0,
+      "best_m96_pair_matches": 4,
+      "best_m96_coord_matches": 8,
+      "best_m96_info": {
+        "alphabet": "STD",
+        "A": [
+          19,
+          18,
+          2,
+          5
+        ],
+        "b": [
+          20,
+          20
+        ],
+        "pair_matches": 4,
+        "coord_matches": 8
+      }
+    },
+    "A1.2": {
+      "configs_checked": 1408,
+      "best_shared_matches": 14,
+      "best_shared_info": {
+        "alphabet": "KRYPTOS",
+        "direction": "LR",
+        "signs": [
+          -1,
+          -1,
+          1,
+          1
+        ],
+        "period": 11,
+        "matches": 14,
+        "total": 22,
+        "key": [
+          18,
+          7,
+          9,
+          18,
+          16,
+          13,
+          24,
+          22,
+          15,
+          8,
+          23
+        ]
+      },
+      "exact_hits_shared": [],
+      "best_indep_matches": 21,
+      "best_indep_info": {
+        "alphabet": "KRYPTOS",
+        "direction": "RL",
+        "signs": [
+          1,
+          1,
+          1,
+          -1
+        ],
+        "period": 10,
+        "matches": 21,
+        "mL": 11,
+        "mR": 10,
+        "total": 22,
+        "kL": [
+          24,
+          22,
+          2,
+          21,
+          21,
+          13,
+          14,
+          20,
+          1,
+          9
+        ],
+        "kR": [
+          20,
+          21,
+          11,
+          20,
+          16,
+          14,
+          3,
+          8,
+          7,
+          1
+        ]
+      },
+      "exact_hits_indep": []
+    },
+    "A1.3": {
+      "configs_checked": 1512,
+      "best_m96_fold_0_matches": 2,
+      "best_m96_fold_0_info": {
+        "alphabet": "STD",
+        "direction": "second_keys_first",
+        "key_source": "PT",
+        "fold_mode": "var",
+        "fold_matches_off0": 2,
+        "total": 11
+      },
+      "best_m96_fold_any_off_matches": 3,
+      "best_m96_fold_any_off_info": {
+        "alphabet": "STD",
+        "direction": "first_keys_second",
+        "key_source": "CT",
+        "fold_mode": "beau",
+        "fold_offset": 22,
+        "fold_matches": 3,
+        "total": 11
+      },
+      "best_m96_combined_matches": 15,
+      "best_m96_combined_info": {
+        "alphabet": "STD",
+        "direction": "first_keys_second",
+        "key_source": "CT",
+        "fold_mode": "beau",
+        "fold_offset": 22,
+        "fold_matches": 3,
+        "combined_matches": 15,
+        "combined_total": 24,
+        "sub_mode": "vig",
+        "period": 12,
+        "key": [
+          2,
+          3,
+          2,
+          24,
+          24,
+          6,
+          2,
+          10,
+          0,
+          1,
+          11,
+          25
+        ],
+        "sub_matches": 12,
+        "sub_total": 13
+      },
+      "best_general_ratio": 0.5,
+      "best_general_info": {
+        "kind": "mirror",
+        "param": 4,
+        "alphabet": "KRYPTOS",
+        "dir": "PT_i->j",
+        "fold_mode": "var",
+        "offset": 11,
+        "matches": 3,
+        "total": 6
+      },
+      "exact_hits": []
+    },
+    "A2": {
+      "configs_checked": 1728,
+      "best_ktf_matches": 14,
+      "best_ktf_info": {
+        "alphabet": "STD",
+        "fold": "add_L",
+        "order": "key_then_fold",
+        "mode": "vig",
+        "period": 12,
+        "matches": 14,
+        "total": 24,
+        "key": [
+          13,
+          24,
+          3,
+          12,
+          5,
+          13,
+          7,
+          21,
+          2,
+          21,
+          15,
+          15
+        ]
+      },
+      "best_ftk_matches": 14,
+      "best_ftk_info": {
+        "alphabet": "STD",
+        "fold": "add_L",
+        "order": "fold_then_key",
+        "mode": "beau",
+        "period": 12,
+        "matches": 14,
+        "total": 22,
+        "key": [
+          16,
+          20,
+          15,
+          8,
+          23,
+          2,
+          21,
+          1,
+          6,
+          14,
+          10,
+          19
+        ]
+      },
+      "exact_hits": []
+    },
+    "A3.1": {
+      "unique_perms": 348,
+      "configs_checked": 66816,
+      "best_matches": 19,
+      "best_info": {
+        "alphabet": "STD",
+        "mode": "vig",
+        "order": "sub_then_trans",
+        "perm_label": "k4_bal_short_LR_BU_fwd",
+        "perm_idx": 126,
+        "period": 16,
+        "matches": 19,
+        "total": 24,
+        "key": [
+          23,
+          12,
+          4,
+          21,
+          6,
+          6,
+          0,
+          10,
+          24,
+          23,
+          6,
+          15,
+          16,
+          3,
+          6,
+          12
+        ]
+      },
+      "exact_hits": []
+    },
+    "A3.2": {
+      "specs_count": 280,
+      "stk_specs_count": 106,
+      "configs_checked": 37056,
+      "best_kts_matches": 20,
+      "best_kts_info": {
+        "alphabet": "KRYPTOS",
+        "mode": "vig",
+        "order": "key_then_stackadd",
+        "spec_label": "k8_bal_long_adj_sum_up_unfold",
+        "spec_idx": 266,
+        "period": 16,
+        "matches": 20,
+        "total": 24,
+        "key": [
+          10,
+          7,
+          8,
+          12,
+          23,
+          9,
+          6,
+          7,
+          24,
+          20,
+          15,
+          13,
+          0,
+          4,
+          22,
+          22
+        ]
+      },
+      "best_stk_matches": 14,
+      "best_stk_info": {
+        "alphabet": "KRYPTOS",
+        "mode": "vig",
+        "order": "stackadd_then_key",
+        "spec_label": "k3_bal_long_adj_diff_down_unfold",
+        "spec_idx": 68,
+        "period": 13,
+        "matches": 14,
+        "total": 15,
+        "key": [
+          15,
+          16,
+          23,
+          5,
+          2,
+          19,
+          0,
+          8,
+          1,
+          10,
+          21,
+          18,
+          1
+        ]
+      },
+      "exact_hits": []
+    }
+  },
+  "best_k4_candidate_metrics": {
+    "A1.1_best_m96": {
+      "plaintext": "WXCFESJSQNWLVUQHUPHBIDHFVGORTFGCSYAXMTSYXAGSSKVDWAHZWRIHECOQZTRPETDDNCLFBWIWJITFXVQZKYKARYIYQWGSB",
+      "full_ioc": 0.03479,
+      "non_crib_ioc": 0.03653,
+      "full_bigram": -8.4181,
+      "non_crib_bigram": -8.7789
+    },
+    "A1.2_best_shared": {
+      "plaintext": "SVXOUDKBNDOQHWVJRCTAUMDPTNAGPZEYPHUUFLBKHWDHAGPXWUAQKPMXMMEUCDAXHSLTQWIOCPLNJKDPWCLSEAWDCCKXKFEPA",
+      "full_ioc": 0.04038,
+      "non_crib_ioc": 0.04262,
+      "full_bigram": -8.2819,
+      "non_crib_bigram": -8.3942
+    },
+    "A1.3_best_combined": {
+      "plaintext": "MYITWIVEGGJMZPMNKZZRWEASTNORTHEASRDUUQOULKQIEJOAUVCXQDUJXOQHFKJBQRHQUZNHCDLVPNYELYILPBGJVQTQMDEXT",
+      "full_ioc": 0.03436,
+      "non_crib_ioc": 0.03577,
+      "full_bigram": -8.4837,
+      "non_crib_bigram": -8.9918
+    },
+    "A2_best_ktf": {
+      "plaintext": "KDFVLHQZXSVQGRJQKVVWREASTNORTHEASKYZWNRGWARMSGRKJCQXFYNIGFHTAHYBTCOYRRKQCMTUYXSCRONOVIHICHTZCPNLE",
+      "full_ioc": 0.03866,
+      "non_crib_ioc": 0.03539,
+      "full_bigram": -7.9294,
+      "non_crib_bigram": -8.3914
+    },
+    "A2_best_ftk": {
+      "plaintext": "DAXNBHDFKTLUHMTSCTYIQHGSUQORTHPEPBILRQLCQOCSPFPAUUWZNRBYYOOLDPOVZNAINCLOBKTCUSWENFIQIOFOQIVHCEITZ",
+      "full_ioc": 0.0393,
+      "non_crib_ioc": 0.03881,
+      "full_bigram": -7.7068,
+      "non_crib_bigram": -7.7957
+    },
+    "A3.1_best": {
+      "plaintext": "NLQTVFQWQTMKDRQPYNSEWEASTNORTHEASTWQUEQJUQKQPPBCEICGCQVHUZDPGHCBBHLINCHUCXOOHDZHQWZOTMSJMSLMVIIFR",
+      "full_ioc": 0.03887,
+      "non_crib_ioc": 0.04148,
+      "full_bigram": -8.2337,
+      "non_crib_bigram": -8.9873
+    },
+    "A3.2_best_kts": {
+      "plaintext": "BZOYTSGSHDXYAWSFKQDNNEASTNORTHEASTWWSVHHYRRDSWRNJKIXOJZYMORXKUWBWRLINCMZCSANRVMAGHGPMTQHJRMBEVGEL",
+      "full_ioc": 0.03866,
+      "non_crib_ioc": 0.03615,
+      "full_bigram": -7.8233,
+      "non_crib_bigram": -8.3802
+    },
+    "A3.2_best_stk": {
+      "plaintext": "JMPVNFXWFTKZALIQDDIBIEASTNOGTHEASTEOJJSVNRAEPIZGWVSTYBWOLKQOTUCTNTZEBEDLIZTWIAFFGATTHQYVKTZYRNQDN",
+      "full_ioc": 0.04274,
+      "non_crib_ioc": 0.03501,
+      "full_bigram": -7.8136,
+      "non_crib_bigram": -8.3791
+    }
+  },
+  "negative_control_200": {
+    "n_trials": 200,
+    "seed": 20261206,
+    "A1.1_exact_hits": {
+      "k4": 0,
+      "null_mean": 0.01,
+      "null_std": 0.0995,
+      "null_p95": 0.0,
+      "null_max": 1.0,
+      "p_value_ge_k4": 1.0
+    },
+    "A1.1_m96_pair_matches": {
+      "k4": 4,
+      "null_mean": 3.165,
+      "null_std": 0.3712,
+      "null_p95": 4.0,
+      "null_max": 4.0,
+      "p_value_ge_k4": 0.165
+    },
+    "A1.1_m96_coord_matches": {
+      "k4": 8,
+      "null_mean": 8.35,
+      "null_std": 0.6982,
+      "null_p95": 9.05,
+      "null_max": 10.0,
+      "p_value_ge_k4": 0.92
+    },
+    "A1.2_feistel_shared": {
+      "k4": 14,
+      "null_mean": 14.305,
+      "null_std": 0.6572,
+      "null_p95": 15.0,
+      "null_max": 16.0,
+      "p_value_ge_k4": 0.935
+    },
+    "A1.2_feistel_indep": {
+      "k4": 21,
+      "null_mean": 20.825,
+      "null_std": 0.62,
+      "null_p95": 22.0,
+      "null_max": 22.0,
+      "p_value_ge_k4": 0.705
+    },
+    "A1.3_fold_off0": {
+      "k4": 2,
+      "null_mean": 2.04,
+      "null_std": 0.6917,
+      "null_p95": 3.0,
+      "null_max": 5.0,
+      "p_value_ge_k4": 0.805
+    },
+    "A1.3_fold_any_off": {
+      "k4": 3,
+      "null_mean": 3.295,
+      "null_std": 0.5079,
+      "null_p95": 4.0,
+      "null_max": 5.0,
+      "p_value_ge_k4": 0.995
+    },
+    "A1.3_combined": {
+      "k4": 15,
+      "null_mean": 15.17,
+      "null_std": 0.6333,
+      "null_p95": 16.0,
+      "null_max": 17.0,
+      "p_value_ge_k4": 0.895
+    },
+    "A2_key_then_fold": {
+      "k4": 14,
+      "null_mean": 14.58,
+      "null_std": 0.6508,
+      "null_p95": 16.0,
+      "null_max": 17.0,
+      "p_value_ge_k4": 1.0
+    },
+    "A2_fold_then_key": {
+      "k4": 14,
+      "null_mean": 14.16,
+      "null_std": 0.5953,
+      "null_p95": 15.0,
+      "null_max": 16.0,
+      "p_value_ge_k4": 0.915
+    },
+    "A3.1_accordion_pierce": {
+      "k4": 19,
+      "null_mean": 19.22,
+      "null_std": 0.4915,
+      "null_p95": 20.0,
+      "null_max": 21.0,
+      "p_value_ge_k4": 0.985
+    },
+    "A3.2_key_then_stackadd": {
+      "k4": 20,
+      "null_mean": 19.065,
+      "null_std": 0.4368,
+      "null_p95": 20.0,
+      "null_max": 20.0,
+      "p_value_ge_k4": 0.13
+    },
+    "A3.2_stackadd_then_key_ratio": {
+      "k4": 0.9333,
+      "null_mean": 0.9691,
+      "null_std": 0.0329,
+      "null_p95": 1.0,
+      "null_max": 1.0,
+      "p_value_ge_k4": 0.99
+    }
+  }
+}

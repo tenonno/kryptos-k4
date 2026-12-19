@@ -1,0 +1,174 @@
+{
+  "verified_at_utc": "2026-12-07T00:46:41.433707+00:00",
+  "k1_plaintext_63": "BETWEENSUBTLESHADINGANDTHEABSENCEOFLIGHTLIESTHENUANCEOFIQLUSION",
+  "literal_Q_0based_index": 56,
+  "literal_Q_1based_index": 57,
+  "literal_Q_context": "EOFIQLUSION",
+  "restart_pos_semantics": "restart_pos_post[i] is the posterior probability that the transition (i-1 -> i) resets phase to phi[i] = 0 (attached to the character i AFTER the transition).",
+  "counterfactual_results": [
+    {
+      "case": "K1_real_IQLUSION",
+      "ln_bf_vs_null": 40.011,
+      "P_R_0to4": [
+        6e-05,
+        0.00759,
+        0.77952,
+        0.17123,
+        0.0416
+      ],
+      "rpos_at_q_idx": 0.00624,
+      "rpos_at_q_idx_minus1": 0.98985,
+      "rpos_at_q_idx_plus1": 2e-05,
+      "top5_restart_positions_0idx_char_prob": [
+        [
+          55,
+          "I",
+          0.98985
+        ],
+        [
+          62,
+          "N",
+          0.60716
+        ],
+        [
+          60,
+          "I",
+          0.34549
+        ],
+        [
+          58,
+          "U",
+          0.11691
+        ],
+        [
+          54,
+          "F",
+          0.04526
+        ]
+      ]
+    },
+    {
+      "case": "K1_counterfactual_ILLUSION",
+      "ln_bf_vs_null": 44.9595,
+      "P_R_0to4": [
+        0.94244,
+        0.01795,
+        0.03436,
+        0.00471,
+        0.00054
+      ],
+      "rpos_at_q_idx": 3e-05,
+      "rpos_at_q_idx_minus1": 1e-05,
+      "rpos_at_q_idx_plus1": 0.0,
+      "top5_restart_positions_0idx_char_prob": [
+        [
+          10,
+          "T",
+          0.02897
+        ],
+        [
+          9,
+          "B",
+          0.02552
+        ],
+        [
+          1,
+          "E",
+          0.01677
+        ],
+        [
+          7,
+          "S",
+          0.00748
+        ],
+        [
+          62,
+          "N",
+          0.00622
+        ]
+      ]
+    },
+    {
+      "case": "K1_control_Q_at_0idx15",
+      "ln_bf_vs_null": 30.2431,
+      "P_R_0to4": [
+        0.29408,
+        0.0056,
+        0.65027,
+        0.02565,
+        0.0244
+      ],
+      "rpos_at_q_idx": 2e-05,
+      "rpos_at_q_idx_minus1": 1e-05,
+      "rpos_at_q_idx_plus1": 0.0,
+      "top5_restart_positions_0idx_char_prob": [
+        [
+          9,
+          "B",
+          0.66432
+        ],
+        [
+          20,
+          "A",
+          0.65657
+        ],
+        [
+          16,
+          "D",
+          0.03254
+        ],
+        [
+          5,
+          "E",
+          0.02919
+        ],
+        [
+          3,
+          "W",
+          0.02647
+        ]
+      ]
+    },
+    {
+      "case": "K1_control_Z_at_0idx45",
+      "ln_bf_vs_null": 36.6032,
+      "P_R_0to4": [
+        0.94242,
+        0.01795,
+        0.03436,
+        0.00471,
+        0.00056
+      ],
+      "rpos_at_q_idx": 3e-05,
+      "rpos_at_q_idx_minus1": 1e-05,
+      "rpos_at_q_idx_plus1": 0.0,
+      "top5_restart_positions_0idx_char_prob": [
+        [
+          10,
+          "T",
+          0.02897
+        ],
+        [
+          9,
+          "B",
+          0.02552
+        ],
+        [
+          1,
+          "E",
+          0.0168
+        ],
+        [
+          7,
+          "S",
+          0.00748
+        ],
+        [
+          62,
+          "N",
+          0.00622
+        ]
+      ]
+    }
+  ]
+}

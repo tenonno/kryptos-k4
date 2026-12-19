@@ -1,0 +1,698 @@
+{
+  "modes": [
+    "L.z.shift",
+    "L.z.table",
+    "L.raw.shift",
+    "L.raw.table",
+    "L.norm.shift",
+    "L.norm.table",
+    "R.z.shift",
+    "R.z.table",
+    "R.raw.shift",
+    "R.raw.table",
+    "R.norm.shift",
+    "R.norm.table"
+  ],
+  "R": {
+    "L.z.shift": [
+      1.1736111111111112,
+      1.1522727272727273,
+      0.0
+    ],
+    "L.z.table": [
+      1.1736111111111112,
+      1.1736111111111112,
+      0.0
+    ],
+    "L.raw.shift": [
+      1.0833333333333333,
+      1.1522727272727273,
+      0.0
+    ],
+    "L.raw.table": [
+      1.0833333333333333,
+      1.1736111111111112,
+      0.0
+    ],
+    "L.norm.shift": [
+      1.0833333333333333,
+      1.0,
+      0.0
+    ],
+    "L.norm.table": [
+      1.0833333333333333,
+      1.0,
+      0.0
+    ],
+    "R.z.shift": [
+      1.1736111111111112,
+      1.1736111111111112,
+      0.0
+    ],
+    "R.z.table": [
+      1.0833333333333333,
+      1.1736111111111112,
+      0.0
+    ],
+    "R.raw.shift": [
+      1.1736111111111112,
+      1.0833333333333333,
+      0.0
+    ],
+    "R.raw.table": [
+      1.0833333333333333,
+      1.0833333333333333,
+      0.0
+    ],
+    "R.norm.shift": [
+      1.0,
+      1.0833333333333333,
+      1.2312031935516785
+    ],
+    "R.norm.table": [
+      1.0,
+      1.0833333333333333,
+      1.377363040123457
+    ]
+  },
+  "mixture": [
+    1.099537037037037,
+    1.111026936026936,
+    0.21738051947292794
+  ],
+  "predict": [
+    0.19770186192064182,
+    0.19565729004760846
+  ],
+  "score": 0.19565729004760846,
+  "parity": {
+    "n": 999,
+    "trials": 999,
+    "ties": 0,
+    "rank": 727,
+    "median": 0.42145932087604987,
+    "positive": 845,
+    "compatible": {
+      "L.z.shift": 3,
+      "L.z.table": 229,
+      "L.raw.shift": 268,
+      "L.raw.table": 534,
+      "L.norm.shift": 207,
+      "L.norm.table": 378,
+      "R.z.shift": 4,
+      "R.z.table": 202,
+      "R.raw.shift": 292,
+      "R.raw.table": 490,
+      "R.norm.shift": 280,
+      "R.norm.table": 469
+    },
+    "wins": 32,
+    "equal": 0,
+    "wins_by_form": {
+      "shift": 17,
+      "table": 15
+    }
+  },
+  "matched": {
+    "n": 199,
+    "trials": 2360,
+    "ties": 0,
+    "rank": 164,
+    "median": 0.46445814257493756,
+    "positive": 187,
+    "compatible": {
+      "L.z.shift": 3,
+      "L.z.table": 58,
+      "L.raw.shift": 64,
+      "L.raw.table": 127,
+      "L.norm.shift": 54,
+      "L.norm.table": 87,
+      "R.z.shift": 1,
+      "R.z.table": 45,
+      "R.raw.shift": 63,
+      "R.raw.table": 111,
+      "R.norm.shift": 71,
+      "R.norm.table": 108
+    },
+    "wins": 31,
+    "equal": 0,
+    "wins_by_form": {
+      "shift": 17,
+      "table": 14
+    }
+  },
+  "continue": false,
+  "details": {
+    "L.z.shift": {
+      "front": {
+        "37": "H",
+        "44": "T",
+        "52": "H",
+        "74": "A",
+        "82": "H"
+      },
+      "back": {
+        "41": "N"
+      },
+      "cases": {
+        "base": {
+          "conflict": [
+            31,
+            65
+          ]
+        }
+      }
+    },
+    "L.z.table": {
+      "front": {
+        "44": "T"
+      },
+      "back": {},
+      "cases": {
+        "base": {
+          "conflict": [
+            31,
+            65
+          ]
+        }
+      }
+    },
+    "L.raw.shift": {
+      "front": {
+        "44": "T"
+      },
+      "back": {},
+      "cases": {
+        "base": {
+          "conflict": [
+            31,
+            65
+          ]
+        }
+      }
+    },
+    "L.raw.table": {
+      "front": {
+        "44": "T"
+      },
+      "back": {},
+      "cases": {
+        "base": {
+          "conflict": [
+            31,
+            65
+          ]
+        }
+      }
+    },
+    "L.norm.shift": {
+      "front": {
+        "44": "T"
+      },
+      "back": {},
+      "cases": {
+        "base": {
+          "conflict": [
+            31,
+            65
+          ]
+        }
+      }
+    },
+    "L.norm.table": {
+      "front": {
+        "44": "T"
+      },
+      "back": {},
+      "cases": {
+        "base": {
+          "conflict": [
+            31,
+            65
+          ]
+        }
+      }
+    },
+    "R.z.shift": {
+      "front": {
+        "14": "T",
+        "43": "S"
+      },
+      "back": {
+        "47": "C"
+      },
+      "cases": {
+        "base": {
+          "conflict": [
+            27,
+            72
+          ]
+        }
+      }
+    },
+    "R.z.table": {
+      "front": {
+        "14": "T",
+        "43": "S"
+      },
+      "back": {
+        "47": "C"
+      },
+      "cases": {
+        "base": {
+          "conflict": [
+            27,
+            72
+          ]
+        }
+      }
+    },
+    "R.raw.shift": {
+      "front": {
+        "14": "T",
+        "43": "S"
+      },
+      "back": {
+        "47": "C"
+      },
+      "cases": {
+        "base": {
+          "conflict": [
+            27,
+            72
+          ]
+        }
+      }
+    },
+    "R.raw.table": {
+      "front": {
+        "14": "T",
+        "43": "S"
+      },
+      "back": {
+        "47": "C"
+      },
+      "cases": {
+        "base": {
+          "conflict": [
+            27,
+            72
+          ]
+        }
+      }
+    },
+    "R.norm.shift": {
+      "front": {
+        "14": "T",
+        "43": "S"
+      },
+      "back": {},
+      "cases": {
+        "base": {
+          "forced": {
+            "14": "T",
+            "39": "R",
+            "43": "S"
+          },
+          "ways": 2725632,
+          "total": 1201649863406512441741351102771200
+        },
+        "THE": {
+          "conflict": [
+            63,
+            65
+          ]
+        },
+        "A": {
+          "forced": {
+            "14": "T",
+            "39": "R",
+            "43": "S",
+            "61": "T"
+          },
+          "ways": 256256,
+          "total": 1201649863406512441741351102771200
+        },
+        "AND A": {
+          "conflict": [
+            29,
+            32,
+            61,
+            63
+          ]
+        },
+        "I FOUND A": {
+          "conflict": [
+            29,
+            32,
+            61,
+            63
+          ]
+        },
+        "NDA": {
+          "conflict": [
+            29,
+            32,
+            61,
+            63
+          ]
+        },
+        "X": {
+          "forced": {
+            "14": "T",
+            "39": "R",
+            "43": "S"
+          },
+          "ways": 1518608,
+          "total": 8411549043845587092189457719398400
+        },
+        "A NEW": {
+          "forced": {
+            "14": "T",
+            "18": "E",
+            "39": "R",
+            "43": "S",
+            "55": "H",
+            "57": "E",
+            "92": "C",
+            "95": "H"
+          },
+          "ways": 244608,
+          "total": 1421551788409904218580018354578329600
+        },
+        "MY": {
+          "forced": {
+            "14": "T",
+            "18": "M",
+            "39": "R",
+            "43": "S"
+          },
+          "ways": 9111648,
+          "total": 656100825419955793190777702113075200
+        }
+      },
+      "allowed": {
+        "1": "BDEFGHIJMPQRSUVWXYZ",
+        "2": "BDEFGHIJMOPQRSUVWXYZ",
+        "3": "BDFGIJMPQRSUVWXYZ",
+        "4": "BDEFGHIJMOPQRSUVWXYZ",
+        "5": "BDEFGHIJMOPQRSUVWXYZ",
+        "6": "ADFGJKMPQTUVWXYZ",
+        "7": "ACDFGJKLMNPQTUVWXYZ",
+        "8": "DFGJKMNPQTUVWXYZ",
+        "9": "BDEFGHIJMOPQRSUVWXYZ",
+        "10": "BDEFGHIJMOPQRSUVWXYZ",
+        "11": "DEFGHIJMOPQRSUVWXYZ",
+        "12": "BDEFGHIJMOPQRSUVWXYZ",
+        "13": "ADFGJKLMPQTUVWXYZ",
+        "14": "T",
+        "15": "DEFGHIJMOPQRSUVWXYZ",
+        "16": "BDEFGHIJMOPQRSUVWXYZ",
+        "17": "BDEFGIJMPQRSUVWXYZ",
+        "18": "BDEFGHIJMOPQRSUVWXYZ",
+        "19": "ACDFGJKLMNPQUVWXYZ",
+        "20": "BDFGHIJMOPQRSUVWXYZ",
+        "21": "BDFGIJMPQRSUVWXYZ",
+        "35": "BDEFGIJMOPQRSUVWXYZ",
+        "36": "BDEFGHIJMPQRSUVWXYZ",
+        "37": "BDEFGIJMOPQRSUVWXYZ",
+        "38": "BDFGHIJMPQRSUVWXYZ",
+        "39": "R",
+        "40": "ACDFGJKLMNPQTUVWXYZ",
+        "41": "ACDFGJKLMNPQUVWXYZ",
+        "42": "DFGJKMNPQTUVWXYZ",
+        "43": "S",
+        "44": "CDFGJKMPQTUVWXYZ",
+        "45": "BDFGHIJMPQSUVWXYZ",
+        "46": "DFGJKLMPQTUVWXYZ",
+        "47": "ACDFGJKLMNPQTUVWXYZ",
+        "48": "BDEFGHIJMPQRSUVWXYZ",
+        "49": "BDEFGHIJMOPQRSUVWXYZ",
+        "50": "ACDFGJKLMNPQTUVWXYZ",
+        "51": "ACDFGJLMNPQTUVWXYZ",
+        "52": "BDEFGHIJMOPQRSUVWXYZ",
+        "53": "DEFGHIJMOPQRSUVWXYZ",
+        "54": "BDEFGHIJMOPQRSUVWXYZ",
+        "55": "BDFGHIJMPQRUVWXYZ",
+        "56": "BDEFGHIJMOPQRSUVWXYZ",
+        "57": "BDEFGHIJMOPQRSUVWXYZ",
+        "58": "ACDFGJLMNPQTUVWXYZ",
+        "59": "BDEFGHIJMPQUVWXYZ",
+        "60": "ACDFGJKLMNPQTUVWXYZ",
+        "61": "DFGJKMNPQTUVWXYZ",
+        "62": "BDEFGHIJMOPQRSUVWXYZ",
+        "63": "ACDFGJKLMNPQUVWXYZ",
+        "75": "BDEFGHJMOPQRSUVWXYZ",
+        "76": "CDFGJKLMNPQUVWXYZ",
+        "77": "ADFGJKLMPQTUVWXYZ",
+        "78": "DFGJKLMPQTUVWXYZ",
+        "79": "ACDFGJKLMNPQTUVWXYZ",
+        "80": "BDEFGHJMOPQRSUVWXYZ",
+        "81": "ACDFGJLMNPQTUVWXYZ",
+        "82": "BDFGHIJMPQSUVWXYZ",
+        "83": "BDFGHIJMPQRUVWXYZ",
+        "84": "BDEFGHIJMOPQRSUVWXYZ",
+        "85": "BDEFGHJMOPQRUVWXYZ",
+        "86": "ACDFGJKLMNPQTUVWXYZ",
+        "87": "BDEFGHIJMOPQRSUVWXYZ",
+        "88": "ACDFGJKLMNPQTUVWXYZ",
+        "89": "ACDFGJKLMNPQTUVWXYZ",
+        "90": "ACDFGJKLMNPQUVWXYZ",
+        "91": "BDEFGHIJMOPQRSUVWXYZ",
+        "92": "CDFGJKMPQTUVWXYZ",
+        "93": "BDFGHIJMPQSUVWXYZ",
+        "94": "ADFGJKLMPQTUVWXYZ",
+        "95": "BDEFGHIJMOPQRSUVWXYZ",
+        "96": "ADFGJKLMPQTUVWXYZ",
+        "97": "ACDFGJKLMNPQTUVWXYZ"
+      },
+      "same_state": [
+        [
+          14,
+          34
+        ],
+        [
+          18,
+          62
+        ],
+        [
+          33,
+          43
+        ],
+        [
+          45,
+          93
+        ],
+        [
+          46,
+          78
+        ],
+        [
+          51,
+          81
+        ],
+        [
+          56,
+          84
+        ],
+        [
+          88,
+          89
+        ]
+      ]
+    },
+    "R.norm.table": {
+      "front": {
+        "14": "T",
+        "43": "S"
+      },
+      "back": {},
+      "cases": {
+        "base": {
+          "forced": {
+            "14": "T",
+            "43": "S"
+          },
+          "ways": 1,
+          "total": 394086928835928257162977536
+        },
+        "THE": {
+          "conflict": [
+            63,
+            65
+          ]
+        },
+        "A": {
+          "forced": {
+            "14": "T",
+            "43": "S"
+          },
+          "ways": 1,
+          "total": 4729043146031139085955730432
+        },
+        "AND A": {
+          "forced": {
+            "14": "T",
+            "18": "D",
+            "43": "S"
+          },
+          "ways": 1,
+          "total": 8791291208471887560791702873088
+        },
+        "I FOUND A": {
+          "forced": {
+            "14": "T",
+            "18": "D",
+            "43": "S"
+          },
+          "ways": 1,
+          "total": 15085855713737759054318562130219008
+        },
+        "NDA": {
+          "forced": {
+            "14": "T",
+            "18": "D",
+            "43": "S"
+          },
+          "ways": 1,
+          "total": 676253169882452889291669451776
+        },
+        "X": {
+          "forced": {
+            "14": "T",
+            "43": "S"
+          },
+          "ways": 1,
+          "total": 4729043146031139085955730432
+        },
+        "A NEW": {
+          "forced": {
+            "14": "T",
+            "18": "E",
+            "43": "S"
+          },
+          "ways": 1,
+          "total": 8791291208471887560791702873088
+        },
+        "MY": {
+          "forced": {
+            "14": "T",
+            "18": "M",
+            "43": "S"
+          },
+          "ways": 1,
+          "total": 61477560898404808117424495616
+        }
+      },
+      "allowed": {
+        "1": "BDEFGHIJMOPQRSUVWXYZ",
+        "2": "BDEFGHIJMOPQRSUVWXYZ",
+        "3": "BDEFGHIJMOPQRSUVWXYZ",
+        "4": "BDEFGHIJMOPQRSUVWXYZ",
+        "5": "BDEFGHIJMOPQRSUVWXYZ",
+        "6": "ADFGJKLMNPQTUVWXYZ",
+        "7": "ACDFGJKLMNPQTUVWXYZ",
+        "8": "ACDFGJKMNPQTUVWXYZ",
+        "9": "BDEFGHIJMOPQRSUVWXYZ",
+        "10": "BDEFGHIJMOPQRSUVWXYZ",
+        "11": "DEFGHIJMOPQRSUVWXYZ",
+        "12": "BDEFGHIJMOPQRSUVWXYZ",
+        "13": "ACDFGJKLMNPQTUVWXYZ",
+        "14": "T",
+        "15": "DEFGHIJMOPQRSUVWXYZ",
+        "16": "BDEFGHIJMOPQRSUVWXYZ",
+        "17": "BDEFGHIJMOPQRSUVWXYZ",
+        "18": "BDEFGHIJMOPQRSUVWXYZ",
+        "19": "ACDFGJKLMNPQUVWXYZ",
+        "20": "BDEFGHIJMOPQRSUVWXYZ",
+        "21": "BDEFGHIJMOPQRSUVWXYZ",
+        "35": "BDEFGIJMOPQRSUVWXYZ",
+        "36": "BDEFGHIJMOPQRSUVWXYZ",
+        "37": "BDEFGIJMOPQRSUVWXYZ",
+        "38": "BDEFGHIJMOPQRSUVWXYZ",
+        "39": "BDEFGHIJMOPQRUVWXYZ",
+        "40": "ACDFGJKLMNPQTUVWXYZ",
+        "41": "ACDFGJKLMNPQUVWXYZ",
+        "42": "CDFGJKMNPQTUVWXYZ",
+        "43": "S",
+        "44": "CDFGJKLMNPQTUVWXYZ",
+        "45": "BDFGHIJMOPQRSUVWXYZ",
+        "46": "ADFGJKLMPQTUVWXYZ",
+        "47": "ACDFGJKLMNPQTUVWXYZ",
+        "48": "BDEFGHIJMOPQRSUVWXYZ",
+        "49": "BDEFGHIJMOPQRSUVWXYZ",
+        "50": "ACDFGJKLMNPQTUVWXYZ",
+        "51": "ACDFGJLMNPQTUVWXYZ",
+        "52": "BDEFGHIJMOPQRSUVWXYZ",
+        "53": "DEFGHIJMOPQRSUVWXYZ",
+        "54": "BDEFGHIJMOPQRSUVWXYZ",
+        "55": "BDEFGHIJMOPQRSUVWXYZ",
+        "56": "BDEFGHIJMOPQRSUVWXYZ",
+        "57": "BDEFGHIJMOPQRSUVWXYZ",
+        "58": "ACDFGJLMNPQTUVWXYZ",
+        "59": "BDEFGHIJMOPQUVWXYZ",
+        "60": "ACDFGJKLMNPQTUVWXYZ",
+        "61": "CDFGJKMNPQTUVWXYZ",
+        "62": "BDEFGHIJMOPQRSUVWXYZ",
+        "63": "ACDFGJKLMNPQUVWXYZ",
+        "75": "BDEFGHJMOPQRSUVWXYZ",
+        "76": "ACDFGJKLMNPQUVWXYZ",
+        "77": "ADFGJKLMNPQTUVWXYZ",
+        "78": "ADFGJKLMPQTUVWXYZ",
+        "79": "ACDFGJKLMNPQTUVWXYZ",
+        "80": "BDEFGHJMOPQRSUVWXYZ",
+        "81": "ACDFGJLMNPQTUVWXYZ",
+        "82": "BDFGHIJMPQRSUVWXYZ",
+        "83": "BDEFGHIJMOPQRSUVWXYZ",
+        "84": "BDEFGHIJMOPQRSUVWXYZ",
+        "85": "BDEFGHJMOPQRSUVWXYZ",
+        "86": "ACDFGJKLMNPQTUVWXYZ",
+        "87": "BDEFGHIJMOPQRSUVWXYZ",
+        "88": "ACDFGJKLMNPQTUVWXYZ",
+        "89": "ACDFGJKLMNPQTUVWXYZ",
+        "90": "ACDFGJKLMNPQUVWXYZ",
+        "91": "BDEFGHIJMOPQRSUVWXYZ",
+        "92": "CDFGJKLMNPQTUVWXYZ",
+        "93": "BDFGHIJMOPQRSUVWXYZ",
+        "94": "ACDFGJKLMNPQTUVWXYZ",
+        "95": "BDEFGHIJMOPQRSUVWXYZ",
+        "96": "ACDFGJKLMNPQTUVWXYZ",
+        "97": "ACDFGJKLMNPQTUVWXYZ"
+      },
+      "same_state": [
+        [
+          14,
+          34
+        ],
+        [
+          18,
+          62
+        ],
+        [
+          33,
+          43
+        ],
+        [
+          45,
+          93
+        ],
+        [
+          46,
+          78
+        ],
+        [
+          51,
+          81
+        ],
+        [
+          56,
+          84
+        ],
+        [
+          88,
+          89
+        ]
+      ]
+    }
+  }
+}

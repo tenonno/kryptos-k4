@@ -1,0 +1,4425 @@
+{
+  "study_type": "pre_registered_simulation_not_examiner_blind",
+  "master_dataset_seed": 2026120701,
+  "num_pairs": 80,
+  "width_pairs": [
+    [
+      7,
+      8
+    ],
+    [
+      8,
+      9
+    ],
+    [
+      9,
+      10
+    ],
+    [
+      10,
+      11
+    ]
+  ],
+  "pairs": [
+    {
+      "pair_id": "pair_01",
+      "pair_index": 0,
+      "null_first": false,
+      "positive": {
+        "id": "pair_01_pos",
+        "label": "positive",
+        "plaintext": "TIDALCURRENTSFLOWTHROUGHNARROWCOASTALSTRAITSCARRYINGRICHUTRIENTSTHATSUSTAINDENSEKELPFORESTSANDBIR",
+        "ciphertext": "WSDYTXMQOBJWXKJQTAFBHPFPWZDGGWROCFTCOPQXAIHMOQMALOIVQYTFBAFNFMLUDRRRBXKODRTQDTMBCFSTVOLHICKFKHATT",
+        "crib": "UGHNARROWCOASSTHATSUSTAI",
+        "width_idx": 0,
+        "widths": [
+          7,
+          8
+        ],
+        "use_kry": true,
+        "alphabet": "KRYPTOSABCDEFGHIJLMNQUVWXZ",
+        "mode": 2,
+        "period": 8,
+        "key": "MDAPNIZW",
+        "sub_on_ct": false,
+        "invert": true,
+        "schedule_id": 173,
+        "order_a": [
+          6,
+          2,
+          5,
+          4,
+          3,
+          1,
+          0
+        ],
+        "order_b": [
+          1,
+          3,
+          4,
+          5,
+          7,
+          2,
+          6,
+          0
+        ]
+      },
+      "null": {
+        "id": "pair_01_null",
+        "label": "null_shuffle",
+        "source_id": "pair_01_pos",
+        "plaintext": null,
+        "ciphertext": "OBFAJCKODTHJANSUQBXRATFDOWITWOLRBWKQITSQFTPOXHLXAGRYMOHVMOFGHPDTRTVCBFTZBMQIYFTKMDRQFKPXCDMLWAQCF",
+        "crib": "UGHNARROWCOASSTHATSUSTAI"
+      }
+    },
+    {
+      "pair_id": "pair_02",
+      "pair_index": 1,
+      "null_first": true,
+      "positive": {
+        "id": "pair_02_pos",
+        "label": "positive",
+        "plaintext": "HONEYBEESDANCEONDARKWAXCOMBSTOSHAREEXACTDIRECTIONANDDISTANCEOFFRESHCLOVERBLOSSOMSINTHEVALLEYBELOW",
+        "ciphertext": "GDBICEBQWHESREBPGQDWTMCPXPMOMAYOEELPAHFPLQWYDQUCRHKDDFYYIRUUBNQZPEWTDMUOIFKPRUYQWBHFAFUCSGPBNZMDM",
+        "crib": "AXCOMBSTOSHARRESHCLOVERB",
+        "width_idx": 1,
+        "widths": [
+          8,
+          9
+        ],
+        "use_kry": false,
+        "alphabet": "ABCDEFGHIJKLMNOPQRSTUVWXYZ",
+        "mode": 2,
+        "period": 8,
+        "key": "WXHZLOGP",
+        "sub_on_ct": true,
+        "invert": false,
+        "schedule_id": 270,
+        "order_a": [
+          3,
+          0,
+          4,
+          1,
+          5,
+          7,
+          2,
+          6
+        ],
+        "order_b": [
+          0,
+          3,
+          5,
+          1,
+          6,
+          7,
+          8,
+          4,
+          2
+        ]
+      },
+      "null": {
+        "id": "pair_02_null",
+        "label": "null_shuffle",
+        "source_id": "pair_02_pos",
+        "plaintext": null,
+        "ciphertext": "WTQPEKSBIFUDQCFMDQRCNRUXBUCUSBBIEODOFHPUOYQQMLEMZDPHPKPZQNGECWWALREFYTPWABPPEDDWDHYYUBHMGMIMYGRAF",
+        "crib": "AXCOMBSTOSHARRESHCLOVERB"
+      }
+    },
+    {
+      "pair_id": "pair_03",
+      "pair_index": 2,
+      "null_first": true,
+      "positive": {
+        "id": "pair_03_pos",
+        "label": "positive",
+        "plaintext": "PRINTINGPRESSESROLLEDINKEDLEADTYPEACROSSDAMPENEDPAPERPRODUCINGHUNDREDSOFCRISPNEWSPAPERSBYMORNINGA",
+        "ciphertext": "JVYYVKWMWJVUQJABWWYLEOWRRVEHXAQDMLPXFFLWCIFLMHNKKNCNJPLSKCFBUGSKMGFIWRPINVVMHHSUXFWBIDRJZLMDYJNKV",
+        "crib": "INKEDLEADTYPEUNDREDSOFCR",
+        "width_idx": 0,
+        "widths": [
+          7,
+          8
+        ],
+        "use_kry": true,
+        "alphabet": "KRYPTOSABCDEFGHIJLMNQUVWXZ",
+        "mode": 1,
+        "period": 5,
+        "key": "VPRKA",
+        "sub_on_ct": false,
+        "invert": false,
+        "schedule_id": 128,
+        "order_a": [
+          4,
+          2,
+          0,
+          1,
+          3,
+          6,
+          5
+        ],
+        "order_b": [
+          6,
+          1,
+          3,
+          2,
+          5,
+          7,
+          4,
+          0
+        ]
+      },
+      "null": {
+        "id": "pair_03_null",
+        "label": "null_shuffle",
+        "source_id": "pair_03_pos",
+        "plaintext": null,
+        "ciphertext": "MXCHLLFUFKLFRJNFHNBJWALVGPKNYFJSVWKBWQSIULPWYAKMMNKJRQXCESXIVWWOWLVFVIBHKVVJYRCIPWDNHYEMDDUJMMRZG",
+        "crib": "INKEDLEADTYPEUNDREDSOFCR"
+      }
+    },
+    {
+      "pair_id": "pair_04",
+      "pair_index": 3,
+      "null_first": false,
+      "positive": {
+        "id": "pair_04_pos",
+        "label": "positive",
+        "plaintext": "SPRINGMELTWATERRUSHEDDOWNROCKYRAVINESSWELLINGTHEBROADVALLEYRIVERANDFLOODINGLOWMEADOWSFORMANYWEEKS",
+        "ciphertext": "SHAJXFRIEBBYKPGKSOLVOWBBYWEOAUWYSXJKHBVOCOTYCMZTLAENHDFICFGTREKHJYXGJWPOARHDFJLMJYBKDWFQFWPOMKLEU",
+        "crib": "DOWNROCKYRAVIRANDFLOODIN",
+        "width_idx": 2,
+        "widths": [
+          9,
+          10
+        ],
+        "use_kry": true,
+        "alphabet": "KRYPTOSABCDEFGHIJLMNQUVWXZ",
+        "mode": 0,
+        "period": 11,
+        "key": "RFWFEUKTTNR",
+        "sub_on_ct": true,
+        "invert": true,
+        "schedule_id": 507,
+        "order_a": [
+          6,
+          4,
+          7,
+          0,
+          8,
+          5,
+          3,
+          1,
+          2
+        ],
+        "order_b": [
+          7,
+          4,
+          8,
+          5,
+          9,
+          0,
+          6,
+          1,
+          3,
+          2
+        ]
+      },
+      "null": {
+        "id": "pair_04_null",
+        "label": "null_shuffle",
+        "source_id": "pair_04_pos",
+        "plaintext": null,
+        "ciphertext": "PLHEBMBFCFMSQGSBHADLITKEDTYLZWOOFJJWBKCWXYUUKWJKXPWIATVJVAFLWJSOYCEBKFKRRHXONJOHHDAEFEPGYGOYOMYBR",
+        "crib": "DOWNROCKYRAVIRANDFLOODIN"
+      }
+    },
+    {
+      "pair_id": "pair_05",
+      "pair_index": 4,
+      "null_first": false,
+      "positive": {
+        "id": "pair_05_pos",
+        "label": "positive",
+        "plaintext": "VOLCANICASHSETTLEDACROSSFERTILEVALLEYSENRICHINGTHESOILFORCENTURIESOFABUNDANTHARVESTSANDORCHARDSOK",
+        "ciphertext": "CPYBRYDYPSCXIDYLRRONLKURSYTUKFBANYGQGZIECHYOFCHUBXQROCILDODOJRNFECSGBAGGZYPRJKNTACXRASATSNGPZNNJW",
+        "crib": "OSSFERTILEVALIESOFABUNDA",
+        "width_idx": 0,
+        "widths": [
+          7,
+          8
+        ],
+        "use_kry": false,
+        "alphabet": "ABCDEFGHIJKLMNOPQRSTUVWXYZ",
+        "mode": 2,
+        "period": 5,
+        "key": "CLUQN",
+        "sub_on_ct": true,
+        "invert": true,
+        "schedule_id": 67,
+        "order_a": [
+          5,
+          1,
+          0,
+          2,
+          4,
+          3,
+          6
+        ],
+        "order_b": [
+          1,
+          2,
+          7,
+          3,
+          5,
+          4,
+          6,
+          0
+        ]
+      },
+      "null": {
+        "id": "pair_05_null",
+        "label": "null_shuffle",
+        "source_id": "pair_05_pos",
+        "plaintext": null,
+        "ciphertext": "PCRPBHOSQRYZYOGLNUZTXCTCBXPYBDFWRIARSKDCLJGYNCNFJBTSNJLSOQOPGAZNDYYIKXAANRYYDKUSOERHNCFCUEGGRRGAI",
+        "crib": "OSSFERTILEVALIESOFABUNDA"
+      }
+    },
+    {
+      "pair_id": "pair_06",
+      "pair_index": 5,
+      "null_first": false,
+      "positive": {
+        "id": "pair_06_pos",
+        "label": "positive",
+        "plaintext": "MONARCHBUTTERFLIESFOLLOWAUTUMNTHERMALSSOUTHWARDTHOUSANDSOFMILESTOROOSTINHIGHMOUNTAINFIRFORESTSNOW",
+        "ciphertext": "OFAJGVNMJROKNHKYBOLURHJHEAVMIWOCMHXOTCIYNHMTUANEFGMRCABJFSWWTGJKYARNJQFAODFYZHFCSYYBMVQEKQOCHAHSZ",
+        "crib": "LOWAUTUMNTHERTOROOSTINHI",
+        "width_idx": 0,
+        "widths": [
+          7,
+          8
+        ],
+        "use_kry": true,
+        "alphabet": "KRYPTOSABCDEFGHIJLMNQUVWXZ",
+        "mode": 2,
+        "period": 10,
+        "key": "KOZANZEKID",
+        "sub_on_ct": true,
+        "invert": false,
+        "schedule_id": 182,
+        "order_a": [
+          1,
+          4,
+          5,
+          2,
+          3,
+          6,
+          0
+        ],
+        "order_b": [
+          7,
+          2,
+          4,
+          0,
+          1,
+          6,
+          5,
+          3
+        ]
+      },
+      "null": {
+        "id": "pair_06_null",
+        "label": "null_shuffle",
+        "source_id": "pair_06_pos",
+        "plaintext": null,
+        "ciphertext": "AKJKGHGMZMSLJOHTOZAEYAFNWWHQHFYJJCRAEDAIFSJFNYBUYFQOUMBMWVIHCNGQKOEMTRNRCTFYNBASOKOHVHJVHCYXRCOAM",
+        "crib": "LOWAUTUMNTHERTOROOSTINHI"
+      }
+    },
+    {
+      "pair_id": "pair_07",
+      "pair_index": 6,
+      "null_first": false,
+      "positive": {
+        "id": "pair_07_pos",
+        "label": "positive",
+        "plaintext": "CALLIGRAPHERSGROUNDPINECHARCOALONSLATESTONESMIXINGSMOOTHBLACKINKFORBRUSHSTROKESONHANDMADERICEPAPE",
+        "ciphertext": "GTFQLACCUZTFXZSAGCICPUNCLVQSWLLONZVMUBSILIHJEKAAYGCMLKCRSIMGPRVASTQPIPYYZXGDWDHCWPANMWEAZFENPWHJA",
+        "crib": "NECHARCOALONSKFORBRUSHST",
+        "width_idx": 1,
+        "widths": [
+          8,
+          9
+        ],
+        "use_kry": true,
+        "alphabet": "KRYPTOSABCDEFGHIJLMNQUVWXZ",
+        "mode": 0,
+        "period": 11,
+        "key": "SUSHYVBEYVJ",
+        "sub_on_ct": true,
+        "invert": true,
+        "schedule_id": 315,
+        "order_a": [
+          1,
+          0,
+          3,
+          4,
+          2,
+          6,
+          5,
+          7
+        ],
+        "order_b": [
+          3,
+          4,
+          6,
+          2,
+          8,
+          5,
+          1,
+          0,
+          7
+        ]
+      },
+      "null": {
+        "id": "pair_07_null",
+        "label": "null_shuffle",
+        "source_id": "pair_07_pos",
+        "plaintext": null,
+        "ciphertext": "EASCDWGJUNWSVLKHAQQAPXPCRNLWRTHYFEONFXLSDVTVAMPSCEWMTNAIGZZWCMALUYKLYSLHZPFMIIIGJACBCZGZQUGAPPCIC",
+        "crib": "NECHARCOALONSKFORBRUSHST"
+      }
+    },
+    {
+      "pair_id": "pair_08",
+      "pair_index": 7,
+      "null_first": false,
+      "positive": {
+        "id": "pair_08_pos",
+        "label": "positive",
+        "plaintext": "TANNERSCUREDTHICKHIDESINOAKBARKVATSFORMONTHSPRODUCINGTOUGHWATERPROOFLEATHERFORBOOTSANDSADDLESHERE",
+        "ciphertext": "CSPYLOETQEHGHSDTOPNAXHKNQJPHWRBYKGKVBDNCJORKOQRSOOHHIOSWOQBSWFZBOTJXGNWHPOZNEPVEDWYXGAKPQGMGWPFJN",
+        "crib": "SINOAKBARKVATPROOFLEATHE",
+        "width_idx": 3,
+        "widths": [
+          10,
+          11
+        ],
+        "use_kry": true,
+        "alphabet": "KRYPTOSABCDEFGHIJLMNQUVWXZ",
+        "mode": 0,
+        "period": 7,
+        "key": "TZKCRNM",
+        "sub_on_ct": false,
+        "invert": false,
+        "schedule_id": 680,
+        "order_a": [
+          6,
+          7,
+          9,
+          2,
+          4,
+          1,
+          8,
+          0,
+          3,
+          5
+        ],
+        "order_b": [
+          3,
+          4,
+          6,
+          8,
+          10,
+          2,
+          5,
+          9,
+          7,
+          1,
+          0
+        ]
+      },
+      "null": {
+        "id": "pair_08_null",
+        "label": "null_shuffle",
+        "source_id": "pair_08_pos",
+        "plaintext": null,
+        "ciphertext": "WOEWANHYHVTKXDZPNDGKVQPBMQJGNQNOIXHSSTWPWNFYCOJNDOQBCRHHWGOQOSZKESJEBPRJOPAOHTBEGFOKWGPLGPRXOHSYK",
+        "crib": "SINOAKBARKVATPROOFLEATHE"
+      }
+    },
+    {
+      "pair_id": "pair_09",
+      "pair_index": 8,
+      "null_first": true,
+      "positive": {
+        "id": "pair_09_pos",
+        "label": "positive",
+        "plaintext": "GEOLOGISTSCOREDDEEPSEDIMENTLAYERSBENEATHANCIENTLAKEBEDSREADINGTHOUSANDSOFYEARSOFCLIMATECHANGEHERE",
+        "ciphertext": "LTONGOUMOWHXPQWIVOVRNMEWQOTGHERQZCGGFVQSGYASBCWASNUZUTPFNJURZJQHWNQVSVWELQRBKIVSDMPWUFZJVCKWPNWMA",
+        "crib": "DIMENTLAYERSBHOUSANDSOFY",
+        "width_idx": 2,
+        "widths": [
+          9,
+          10
+        ],
+        "use_kry": false,
+        "alphabet": "ABCDEFGHIJKLMNOPQRSTUVWXYZ",
+        "mode": 1,
+        "period": 7,
+        "key": "AWZUZTY",
+        "sub_on_ct": true,
+        "invert": true,
+        "schedule_id": 427,
+        "order_a": [
+          0,
+          6,
+          3,
+          4,
+          7,
+          2,
+          1,
+          5,
+          8
+        ],
+        "order_b": [
+          2,
+          5,
+          9,
+          1,
+          7,
+          0,
+          8,
+          4,
+          6,
+          3
+        ]
+      },
+      "null": {
+        "id": "pair_09_null",
+        "label": "null_shuffle",
+        "source_id": "pair_09_pos",
+        "plaintext": null,
+        "ciphertext": "VCUUNRGWWJWRQZCFNMKONQORLUMUOZOEHZVZVWHVJLQEHEWQQTJYSCWPAGFMWSWNGMBADBXNKFGSPTSVWPTGURNOVVQAIISPQ",
+        "crib": "DIMENTLAYERSBHOUSANDSOFY"
+      }
+    },
+    {
+      "pair_id": "pair_10",
+      "pair_index": 9,
+      "null_first": true,
+      "positive": {
+        "id": "pair_10_pos",
+        "label": "positive",
+        "plaintext": "MONSOONCLOUDSTOWEREDOVERCOASTALPLAINSEVERYJUNEBREAKINGTHELONGDRYSEASONWITHWARMTHUNDERINGRAINFALLS",
+        "ciphertext": "ICCMJGVKIPNWVGEWJYBJVYBRJNBUYLDDJZYTBBVEHAUQJPQZWNEJDHVXJZCVJTDEDIFFJFMJPAYISHDDZRYVHHVYPSTFRXTXR",
+        "crib": "VERCOASTALPLAYSEASONWITH",
+        "width_idx": 3,
+        "widths": [
+          10,
+          11
+        ],
+        "use_kry": true,
+        "alphabet": "KRYPTOSABCDEFGHIJLMNQUVWXZ",
+        "mode": 2,
+        "period": 8,
+        "key": "JFYIUNWL",
+        "sub_on_ct": true,
+        "invert": true,
+        "schedule_id": 751,
+        "order_a": [
+          1,
+          0,
+          2,
+          3,
+          8,
+          7,
+          6,
+          5,
+          4,
+          9
+        ],
+        "order_b": [
+          0,
+          7,
+          1,
+          6,
+          3,
+          2,
+          8,
+          4,
+          9,
+          5,
+          10
+        ]
+      },
+      "null": {
+        "id": "pair_10_null",
+        "label": "null_shuffle",
+        "source_id": "pair_10_pos",
+        "plaintext": null,
+        "ciphertext": "KVJBBDTWJCRJEWDHNVTJHVXDVZEPCYCHJFIZEFRBMYVIYARFPLPYYADFZBJIXTMYRJBQUSDJVWEITJDVYHHJGXGDNNQUJVSPZ",
+        "crib": "VERCOASTALPLAYSEASONWITH"
+      }
+    },
+    {
+      "pair_id": "pair_11",
+      "pair_index": 10,
+      "null_first": false,
+      "positive": {
+        "id": "pair_11_pos",
+        "label": "positive",
+        "plaintext": "SHIPWRIGHTSSTEAMEDLONGWHITEOAKPLANKSTOBENDTHEMSMOOTHLYAROUNDCURVEDRIBSFORMINGASTRONGWATERTIGHTHUL",
+        "ciphertext": "CIXRKEDBHGXTIKEEEHGIEIWIRHCXRQOBIWJHWJRRPHXWHTCHIYGBNSQXNELTFJXUYBMSUDARHJSONMTQXVVSSLNNBWZDHBEWC",
+        "crib": "GWHITEOAKPLANVEDRIBSFORM",
+        "width_idx": 0,
+        "widths": [
+          7,
+          8
+        ],
+        "use_kry": true,
+        "alphabet": "KRYPTOSABCDEFGHIJLMNQUVWXZ",
+        "mode": 0,
+        "period": 5,
+        "key": "ODCKT",
+        "sub_on_ct": false,
+        "invert": true,
+        "schedule_id": 97,
+        "order_a": [
+          4,
+          5,
+          3,
+          6,
+          2,
+          0,
+          1
+        ],
+        "order_b": [
+          3,
+          5,
+          0,
+          4,
+          7,
+          1,
+          6,
+          2
+        ]
+      },
+      "null": {
+        "id": "pair_11_null",
+        "label": "null_shuffle",
+        "source_id": "pair_11_pos",
+        "plaintext": null,
+        "ciphertext": "HCURITOCZSHGBWDWPXQWTGHXITMBYEHGKJTXVDJIHLBHNIYEXRJOUSWXHXSBHCEFWNLBEKRCEDRRRQIEBNSWSEXVAIHQNINMJ",
+        "crib": "GWHITEOAKPLANVEDRIBSFORM"
+      }
+    },
+    {
+      "pair_id": "pair_12",
+      "pair_index": 11,
+      "null_first": true,
+      "positive": {
+        "id": "pair_12_pos",
+        "label": "positive",
+        "plaintext": "GARDENERSPRUNEDAPPLEBRANCHESINLATEWINTEROPENINGTHECANOPYSOSUNLIGHTREACHEDEVERYBLOSSOMINSPRINGTIME",
+        "ciphertext": "WSVWJHXMKHDIHMMEWFOZZOVQGPRUCGXEHIPAWTAITQPMMXCXXXBXWQSOYMQQGGHNISAFQXAFACLATHQIDITVLKJDLBFCEXMFK",
+        "crib": "RANCHESINLATEGHTREACHEDE",
+        "width_idx": 1,
+        "widths": [
+          8,
+          9
+        ],
+        "use_kry": false,
+        "alphabet": "ABCDEFGHIJKLMNOPQRSTUVWXYZ",
+        "mode": 1,
+        "period": 9,
+        "key": "AGMOXUXES",
+        "sub_on_ct": true,
+        "invert": true,
+        "schedule_id": 243,
+        "order_a": [
+          3,
+          0,
+          2,
+          1,
+          4,
+          7,
+          6,
+          5
+        ],
+        "order_b": [
+          8,
+          0,
+          6,
+          5,
+          3,
+          4,
+          1,
+          2,
+          7
+        ]
+      },
+      "null": {
+        "id": "pair_12_null",
+        "label": "null_shuffle",
+        "source_id": "pair_12_pos",
+        "plaintext": null,
+        "ciphertext": "OELSTYFGHFDRQIFECAIQNLEOTLKIGDQMXXAAQXZMHHQXCBWMHPXDITMZMPXHMQTKWGUBWOIIAAXCVQXGVAKPFHVFCWWJXMJSS",
+        "crib": "RANCHESINLATEGHTREACHEDE"
+      }
+    },
+    {
+      "pair_id": "pair_13",
+      "pair_index": 12,
+      "null_first": false,
+      "positive": {
+        "id": "pair_13_pos",
+        "label": "positive",
+        "plaintext": "CHEMISTSDISTILLEDFRAGRANTESSENTIALOILSFROMCRUSHEDHERBSUSINGGLASSCOILSCOOLEDINCOLDMOUNTAINRUNWATER",
+        "ciphertext": "YPIBHLXXHDTDXYMDCJBTISBLPBILXFRPDLJVPEYFKYKTILTILFITCAMYWEUTYNFWAIOJJVCAOZTJVDHUZAQWMSTLFMUPJITZF",
+        "crib": "RANTESSENTIALSCOILSCOOLE",
+        "width_idx": 2,
+        "widths": [
+          9,
+          10
+        ],
+        "use_kry": true,
+        "alphabet": "KRYPTOSABCDEFGHIJLMNQUVWXZ",
+        "mode": 2,
+        "period": 7,
+        "key": "CPKYAII",
+        "sub_on_ct": true,
+        "invert": false,
+        "schedule_id": 554,
+        "order_a": [
+          6,
+          8,
+          7,
+          5,
+          4,
+          0,
+          2,
+          1,
+          3
+        ],
+        "order_b": [
+          6,
+          3,
+          0,
+          5,
+          2,
+          7,
+          1,
+          4,
+          8,
+          9
+        ]
+      },
+      "null": {
+        "id": "pair_13_null",
+        "label": "null_shuffle",
+        "source_id": "pair_13_pos",
+        "plaintext": null,
+        "ciphertext": "ILWDYCIIJFOIUVWHTFUCPELLBOTZFPPQMZWZJMYAITYLYTKKTYSXHARUFIFJLAXHSTABMPIJTYDXVTLFMDPBNVBDIDLCTJEJX",
+        "crib": "RANTESSENTIALSCOILSCOOLE"
+      }
+    },
+    {
+      "pair_id": "pair_14",
+      "pair_index": 13,
+      "null_first": false,
+      "positive": {
+        "id": "pair_14_pos",
+        "label": "positive",
+        "plaintext": "STORYTELLERSGATHEREDVILLAGERSAROUNDHEARTHFIRESINWINTERRECITINGOLDTALESOFVOYAGESANDCLEVERTRAVELERS",
+        "ciphertext": "VKHVITKFZEHZYHZLJUPUKPOHUARUKNXZQJUTNVEXDCAISEVBTSNFOHZSQLKVIQYQUTQKKSJZBCRITKJXKOMVHRKZBZWZHXEAJ",
+        "crib": "ILLAGERSAROUNLDTALESOFVO",
+        "width_idx": 1,
+        "widths": [
+          8,
+          9
+        ],
+        "use_kry": true,
+        "alphabet": "KRYPTOSABCDEFGHIJLMNQUVWXZ",
+        "mode": 2,
+        "period": 10,
+        "key": "LYZWJKEEEE",
+        "sub_on_ct": true,
+        "invert": true,
+        "schedule_id": 375,
+        "order_a": [
+          1,
+          4,
+          2,
+          7,
+          5,
+          0,
+          3,
+          6
+        ],
+        "order_b": [
+          3,
+          2,
+          8,
+          4,
+          5,
+          6,
+          0,
+          7,
+          1
+        ]
+      },
+      "null": {
+        "id": "pair_14_null",
+        "label": "null_shuffle",
+        "source_id": "pair_14_pos",
+        "plaintext": null,
+        "ciphertext": "XUQMTZSZNUHHOTRHVVBZNQKKIKZEVAXACZEROQNTIQTUHXJZJKLFJRUUJCHIHDTVEZKWBVOSVZXSAKKKZUPYKHBSQLYEJKFPI",
+        "crib": "ILLAGERSAROUNLDTALESOFVO"
+      }
+    },
+    {
+      "pair_id": "pair_15",
+      "pair_index": 14,
+      "null_first": true,
+      "positive": {
+        "id": "pair_15_pos",
+        "label": "positive",
+        "plaintext": "AUTUMNMAPLELEAVESTURNEDCRIMSONANDGOLDALONGTHEWINDINGRIVERGORGEDRAWINGHIKERSFROMFARAWAYCOASTALCITI",
+        "ciphertext": "CNWICARILBEFECQBBMIHPHRZWAWNSTWVUYNXHCYYHVHQZKXLQVBOUHUPRQWJGABEDFMULJIEKRNUXXHKIHOUERFZJQXETOCAX",
+        "crib": "EDCRIMSONANDGRAWINGHIKER",
+        "width_idx": 3,
+        "widths": [
+          10,
+          11
+        ],
+        "use_kry": false,
+        "alphabet": "ABCDEFGHIJKLMNOPQRSTUVWXYZ",
+        "mode": 0,
+        "period": 7,
+        "key": "EZORUUJ",
+        "sub_on_ct": true,
+        "invert": false,
+        "schedule_id": 586,
+        "order_a": [
+          4,
+          2,
+          7,
+          3,
+          9,
+          1,
+          6,
+          0,
+          5,
+          8
+        ],
+        "order_b": [
+          8,
+          9,
+          7,
+          1,
+          4,
+          6,
+          10,
+          3,
+          0,
+          2,
+          5
+        ]
+      },
+      "null": {
+        "id": "pair_15_null",
+        "label": "null_shuffle",
+        "source_id": "pair_15_pos",
+        "plaintext": null,
+        "ciphertext": "HRXNEHEAYHHRLWEBRQFKIBIEVCXBFPCWXEYHSNTGRIQCOJXTOQUOUXUVBCUCVPZIFEQYDULLMWKMJAWQJZHRWKNHAUBZINAHX",
+        "crib": "EDCRIMSONANDGRAWINGHIKER"
+      }
+    },
+    {
+      "pair_id": "pair_16",
+      "pair_index": 15,
+      "null_first": true,
+      "positive": {
+        "id": "pair_16_pos",
+        "label": "positive",
+        "plaintext": "OPTICIANSPOLISHEDCURVEDLENSESWITHFINEABRASIVEPOWDERUNTILTELESCOPESRESOLVEDFAINTMOONSAROUNDJUPITER",
+        "ciphertext": "ZFIQRYATDMZYBJUPIGFFEYTYXPIHHOCNGUAZADGRZYBUCBFCVLWRYQWNXBFSPTOXACPIJNSOJTLPLJFXCWMRLAYGKECROFJLY",
+        "crib": "EDLENSESWITHFPESRESOLVED",
+        "width_idx": 3,
+        "widths": [
+          10,
+          11
+        ],
+        "use_kry": true,
+        "alphabet": "KRYPTOSABCDEFGHIJLMNQUVWXZ",
+        "mode": 1,
+        "period": 5,
+        "key": "HBNOY",
+        "sub_on_ct": true,
+        "invert": true,
+        "schedule_id": 707,
+        "order_a": [
+          2,
+          0,
+          1,
+          9,
+          6,
+          4,
+          5,
+          3,
+          7,
+          8
+        ],
+        "order_b": [
+          1,
+          2,
+          8,
+          10,
+          4,
+          5,
+          7,
+          3,
+          9,
+          0,
+          6
+        ]
+      },
+      "null": {
+        "id": "pair_16_null",
+        "label": "null_shuffle",
+        "source_id": "pair_16_pos",
+        "plaintext": null,
+        "ciphertext": "YWWGXJRAZDIFJJPLNJCCKLSXHQYTWYZGFFAXJMRYCLADNPCHTEBYYBONIPYMOAFACQUUETLXYPCIZRFFOVZRIGFLBSRPUGTOB",
+        "crib": "EDLENSESWITHFPESRESOLVED"
+      }
+    },
+    {
+      "pair_id": "pair_17",
+      "pair_index": 16,
+      "null_first": true,
+      "positive": {
+        "id": "pair_17_pos",
+        "label": "positive",
+        "plaintext": "APOTHECARIESWEIGHEDDRIEDROOTSANDMINERALSALTSONBRASSBALANCESPREPARINGSOOTHINGTONICSFORWINTERCOUGHS",
+        "ciphertext": "FKMTTJDTCGNLEDTEJUVXQGNIDKPBWOEVYXMBANPVFDWEAQUJDAWEZMJALOUJLPBBAUQVFFURJQTXDZPHXVDTXPLVWPHCVJUJR",
+        "crib": "IEDROOTSANDMIARINGSOOTHI",
+        "width_idx": 3,
+        "widths": [
+          10,
+          11
+        ],
+        "use_kry": true,
+        "alphabet": "KRYPTOSABCDEFGHIJLMNQUVWXZ",
+        "mode": 2,
+        "period": 7,
+        "key": "SBJEIPW",
+        "sub_on_ct": true,
+        "invert": true,
+        "schedule_id": 747,
+        "order_a": [
+          2,
+          6,
+          1,
+          5,
+          4,
+          7,
+          3,
+          0,
+          9,
+          8
+        ],
+        "order_b": [
+          3,
+          6,
+          2,
+          9,
+          7,
+          1,
+          5,
+          0,
+          10,
+          4,
+          8
+        ]
+      },
+      "null": {
+        "id": "pair_17_null",
+        "label": "null_shuffle",
+        "source_id": "pair_17_pos",
+        "plaintext": null,
+        "ciphertext": "UTJEVVEBLCBDWWXXDNQPQDUEDLQFPXTATAJNVUMZPCDFOYTFKBJVAVUXJPAABJRIMGKDWVREMXDHFQJOTNZJGHPUJPUWTVLLE",
+        "crib": "IEDROOTSANDMIARINGSOOTHI"
+      }
+    },
+    {
+      "pair_id": "pair_18",
+      "pair_index": 17,
+      "null_first": true,
+      "positive": {
+        "id": "pair_18_pos",
+        "label": "positive",
+        "plaintext": "CARAVANMERCHANTSTRAVELEDBYNIGHTACROSSSTONYPLATEAUSGUIDINGCAMELSTRAINSBETWEENANCIENTOASISMARKETSON",
+        "ciphertext": "DMTZVHXAZPGJXIYKINAQYTBYTQHFKVPFBZXLQIQLLVWHMUUKBFYNFBIXZIIMMYDJVFQYHWEFLJFQUQLDWIVHOQIXYYXDUXJGF",
+        "crib": "LEDBYNIGHTACRTRAINSBETWE",
+        "width_idx": 3,
+        "widths": [
+          10,
+          11
+        ],
+        "use_kry": false,
+        "alphabet": "ABCDEFGHIJKLMNOPQRSTUVWXYZ",
+        "mode": 1,
+        "period": 9,
+        "key": "QAMJDNZJX",
+        "sub_on_ct": false,
+        "invert": true,
+        "schedule_id": 625,
+        "order_a": [
+          1,
+          6,
+          4,
+          8,
+          2,
+          9,
+          0,
+          3,
+          7,
+          5
+        ],
+        "order_b": [
+          8,
+          4,
+          0,
+          1,
+          9,
+          10,
+          5,
+          6,
+          7,
+          3,
+          2
+        ]
+      },
+      "null": {
+        "id": "pair_18_null",
+        "label": "null_shuffle",
+        "source_id": "pair_18_pos",
+        "plaintext": null,
+        "ciphertext": "FPMBIQZXMLFUYAWGIMFMOYIXZIDXQTTVUKJFTQXZQLWKHHBZYQJUHKVAVFNIFWLUJIIDQPJXBYYYYLYDEGDVIFXFXNBHVQQHL",
+        "crib": "LEDBYNIGHTACRTRAINSBETWE"
+      }
+    },
+    {
+      "pair_id": "pair_19",
+      "pair_index": 18,
+      "null_first": false,
+      "positive": {
+        "id": "pair_19_pos",
+        "label": "positive",
+        "plaintext": "WEAVERSDYEDFINEWOOLYARNWITHWALNUTHULLSANDMADDERROOTSBEFOREWORKINGINTRICATEPATTERNSINTOWARMCLOAKSS",
+        "ciphertext": "UHDGXZITJSENOJEVKEXVOSTNQHTQTOLDEQXLZJIJQSILUDZSYKEPCDPWZAJFFTKTHDNGFARDBPWOGTJGIZMWZVRQKQXVALIHH",
+        "crib": "RNWITHWALNUTHNGINTRICATE",
+        "width_idx": 1,
+        "widths": [
+          8,
+          9
+        ],
+        "use_kry": true,
+        "alphabet": "KRYPTOSABCDEFGHIJLMNQUVWXZ",
+        "mode": 2,
+        "period": 12,
+        "key": "LSKPLUASEKCY",
+        "sub_on_ct": false,
+        "invert": false,
+        "schedule_id": 380,
+        "order_a": [
+          7,
+          4,
+          2,
+          0,
+          1,
+          5,
+          3,
+          6
+        ],
+        "order_b": [
+          5,
+          3,
+          8,
+          2,
+          7,
+          4,
+          1,
+          0,
+          6
+        ]
+      },
+      "null": {
+        "id": "pair_19_null",
+        "label": "null_shuffle",
+        "source_id": "pair_19_pos",
+        "plaintext": null,
+        "ciphertext": "VITAQJWKJLIDRIMSFDVEZXOOEDZHUFEKOSHQLIEZDASETRGXQXJJLZAQPQNCTTYWGHHJJILOVSDTTZHZBXVKNDKWQNUTFGPPG",
+        "crib": "RNWITHWALNUTHNGINTRICATE"
+      }
+    },
+    {
+      "pair_id": "pair_20",
+      "pair_index": 19,
+      "null_first": false,
+      "positive": {
+        "id": "pair_20_pos",
+        "label": "positive",
+        "plaintext": "VIOLINMAKERSSEASONEDSPRUCEWOODFORDECADESCARVINGARCHEDPLATESUNTILTHETONERANGWARMANDCLEARINCONCERTS",
+        "ciphertext": "YBBTGBHOYOCHHKERFFQWPRBBLCTSQIFLMXHNRFJCNAIQYVXVNJQYBHYOXBDJMPRHBQMSVILJKQOHNHHSBSAHBYSWAHDWMVDHN",
+        "crib": "PRUCEWOODFORDLTHETONERAN",
+        "width_idx": 2,
+        "widths": [
+          9,
+          10
+        ],
+        "use_kry": true,
+        "alphabet": "KRYPTOSABCDEFGHIJLMNQUVWXZ",
+        "mode": 2,
+        "period": 5,
+        "key": "MZGPR",
+        "sub_on_ct": false,
+        "invert": true,
+        "schedule_id": 545,
+        "order_a": [
+          1,
+          6,
+          4,
+          0,
+          8,
+          2,
+          3,
+          5,
+          7
+        ],
+        "order_b": [
+          3,
+          2,
+          7,
+          6,
+          1,
+          0,
+          8,
+          9,
+          5,
+          4
+        ]
+      },
+      "null": {
+        "id": "pair_20_null",
+        "label": "null_shuffle",
+        "source_id": "pair_20_pos",
+        "plaintext": null,
+        "ciphertext": "HFKNMMYPHHRBPTWNFYSWFOLHEBBBHHTCCYIRHNRVBYHNOJSIHSIOSHQARQVHBJNCBXLVGXQYOHKDBQWDABQJAFVDLYSXQBMJM",
+        "crib": "PRUCEWOODFORDLTHETONERAN"
+      }
+    },
+    {
+      "pair_id": "pair_21",
+      "pair_index": 20,
+      "null_first": true,
+      "positive": {
+        "id": "pair_21_pos",
+        "label": "positive",
+        "plaintext": "COPPERSMITHSHAMMEREDFLATMETALDISKSINTODEEPKETTLESTINNINGTHEINSIDEWALLSTOPREVENTBITTERTASTESINFOOD",
+        "ciphertext": "VRNSJAUTENPKKOWCEVNANRYMQRLAMFEFLQCCXRESRMITOUCBDNDKTNPYYJUVVSETLYPUJNMQHTEXIYHDUEJDBEDWWPJOWCZEL",
+        "crib": "LATMETALDISKSDEWALLSTOPR",
+        "width_idx": 1,
+        "widths": [
+          8,
+          9
+        ],
+        "use_kry": true,
+        "alphabet": "KRYPTOSABCDEFGHIJLMNQUVWXZ",
+        "mode": 1,
+        "period": 11,
+        "key": "SSQFYKZIVZB",
+        "sub_on_ct": true,
+        "invert": true,
+        "schedule_id": 347,
+        "order_a": [
+          5,
+          1,
+          0,
+          4,
+          6,
+          3,
+          2,
+          7
+        ],
+        "order_b": [
+          3,
+          7,
+          1,
+          2,
+          5,
+          4,
+          8,
+          0,
+          6
+        ]
+      },
+      "null": {
+        "id": "pair_21_null",
+        "label": "null_shuffle",
+        "source_id": "pair_21_pos",
+        "plaintext": null,
+        "ciphertext": "RUBAVMNTQKEXTAFOWTEYSNECIPWEQCWPOVEPKVLPLYNCNCYJMNYJMJUKERRFUJXJZHNWHDDTDUSRCYBRDEIUQLLSATMENEOVD",
+        "crib": "LATMETALDISKSDEWALLSTOPR"
+      }
+    },
+    {
+      "pair_id": "pair_22",
+      "pair_index": 21,
+      "null_first": true,
+      "positive": {
+        "id": "pair_22_pos",
+        "label": "positive",
+        "plaintext": "BAKERSSHAPEDFERMENTEDRYEDOUGHINWILLOWBASKETSBEFOREBAKINGCRUSTYLOAVESONHOTHEARTHSTONESBEFOREDAWNIN",
+        "ciphertext": "ILDJAABOYCGBDFUTCGDMGDPYSODPKZJEFIFEGBKNIWTUIPDOGTJPGADNSDMBZLCQBLSPZMGKWXOPWLSDRSEKCRGGYEZRXLCOY",
+        "crib": "RYEDOUGHINWILOAVESONHOTH",
+        "width_idx": 3,
+        "widths": [
+          10,
+          11
+        ],
+        "use_kry": true,
+        "alphabet": "KRYPTOSABCDEFGHIJLMNQUVWXZ",
+        "mode": 0,
+        "period": 8,
+        "key": "XXYOPYLU",
+        "sub_on_ct": false,
+        "invert": false,
+        "schedule_id": 684,
+        "order_a": [
+          1,
+          8,
+          7,
+          3,
+          0,
+          2,
+          9,
+          6,
+          4,
+          5
+        ],
+        "order_b": [
+          8,
+          9,
+          6,
+          4,
+          2,
+          3,
+          0,
+          1,
+          7,
+          10,
+          5
+        ]
+      },
+      "null": {
+        "id": "pair_22_null",
+        "label": "null_shuffle",
+        "source_id": "pair_22_pos",
+        "plaintext": null,
+        "ciphertext": "GRSZYDDFKPDSBLJPGDQTMLZOFCXDROCIGAIPZDCCEGDYSGBPWOPAKJLTWIMXKFGRCSJBBODATGOLLGMYNUKBZPEIGEWSEYNUD",
+        "crib": "RYEDOUGHINWILOAVESONHOTH"
+      }
+    },
+    {
+      "pair_id": "pair_23",
+      "pair_index": 22,
+      "null_first": false,
+      "positive": {
+        "id": "pair_23_pos",
+        "label": "positive",
+        "plaintext": "WINTERCONSTELLATIONSRISEABOVESNOWYRIDGESASTHECLEARMOUNTAINAIRCOOLSUNDERTHEBRIGHTCRESCENTMOONLIGHT",
+        "ciphertext": "AMRPFCODZKHQYSXILVBPPMUSPVVZLDXDZBTHPXRUYBGWPFNNOUGNCJCXNTUSTVPJPHCZUKDWOFCXCATWIDSRTYOMTCKQPMSVC",
+        "crib": "ISEABOVESNOWYOLSUNDERTHE",
+        "width_idx": 0,
+        "widths": [
+          7,
+          8
+        ],
+        "use_kry": true,
+        "alphabet": "KRYPTOSABCDEFGHIJLMNQUVWXZ",
+        "mode": 0,
+        "period": 12,
+        "key": "XLMHXPQSHZGO",
+        "sub_on_ct": true,
+        "invert": true,
+        "schedule_id": 127,
+        "order_a": [
+          3,
+          5,
+          2,
+          1,
+          0,
+          4,
+          6
+        ],
+        "order_b": [
+          6,
+          0,
+          4,
+          3,
+          1,
+          2,
+          7,
+          5
+        ]
+      },
+      "null": {
+        "id": "pair_23_null",
+        "label": "null_shuffle",
+        "source_id": "pair_23_pos",
+        "plaintext": null,
+        "ciphertext": "DXTCFPMTDRXYVKLBNHBIJUSTGWCLNMOBUUOGPCDPHXZOPNSMXRUAZSCYTSTQZNVPOPADVWCZPCDCPFKFSVKITRPWQJXMYVCHU",
+        "crib": "ISEABOVESNOWYOLSUNDERTHE"
+      }
+    },
+    {
+      "pair_id": "pair_24",
+      "pair_index": 23,
+      "null_first": false,
+      "positive": {
+        "id": "pair_24_pos",
+        "label": "positive",
+        "plaintext": "COINMINTSSTRUCKSILVERPIECESWITHENGRAVEDSTEELDIESCHECKINGWEIGHTANDPURITYBEFORERELEASINGTHEMTOWARDS",
+        "ciphertext": "TGQRIKULVLSIGISTGJMKUZDLBIKIWYEJARAAWZUYWWLLKYAZNINPLCAUNQVYKZFOWTPXRATWZGWTJLGNLJFKEVUNWMIJPWEQU",
+        "crib": "PIECESWITHENGNDPURITYBEF",
+        "width_idx": 1,
+        "widths": [
+          8,
+          9
+        ],
+        "use_kry": true,
+        "alphabet": "KRYPTOSABCDEFGHIJLMNQUVWXZ",
+        "mode": 2,
+        "period": 5,
+        "key": "EHQHT",
+        "sub_on_ct": true,
+        "invert": true,
+        "schedule_id": 355,
+        "order_a": [
+          5,
+          1,
+          4,
+          6,
+          0,
+          7,
+          2,
+          3
+        ],
+        "order_b": [
+          0,
+          2,
+          3,
+          6,
+          7,
+          4,
+          5,
+          8,
+          1
+        ]
+      },
+      "null": {
+        "id": "pair_24_null",
+        "label": "null_shuffle",
+        "source_id": "pair_24_pos",
+        "plaintext": null,
+        "ciphertext": "YYEOULYZUWNKICGLAEWRKYSUUVEITILWAKIAJSUZRILDNGWVTGKIFLJQKLLWGLTZAPWQBWANNJJMJANMTXUIKZRQZPWPFVGWT",
+        "crib": "PIECESWITHENGNDPURITYBEF"
+      }
+    },
+    {
+      "pair_id": "pair_25",
+      "pair_index": 24,
+      "null_first": false,
+      "positive": {
+        "id": "pair_25_pos",
+        "label": "positive",
+        "plaintext": "AURORALCURTAINSSHIMMEREDGREENANDVIOLETABOVETHEFROZENTUNDRAWHILESOLARWINDCHARGEDTHEUPPERATMOSPHERE",
+        "ciphertext": "SZTRFCDNBZXBDXTYLUEQTETHPIJETADIFTNXQAZIKMKFERHCLNQJOVWUANOIVHOHEFKOROWOVSTFHJKQSVCHYOQONITLTTWSA",
+        "crib": "REDGREENANDVISOLARWINDCH",
+        "width_idx": 1,
+        "widths": [
+          8,
+          9
+        ],
+        "use_kry": true,
+        "alphabet": "KRYPTOSABCDEFGHIJLMNQUVWXZ",
+        "mode": 1,
+        "period": 10,
+        "key": "EKIIBJUFMK",
+        "sub_on_ct": true,
+        "invert": true,
+        "schedule_id": 343,
+        "order_a": [
+          2,
+          1,
+          3,
+          0,
+          5,
+          6,
+          7,
+          4
+        ],
+        "order_b": [
+          4,
+          2,
+          6,
+          5,
+          7,
+          3,
+          1,
+          8,
+          0
+        ]
+      },
+      "null": {
+        "id": "pair_25_null",
+        "label": "null_shuffle",
+        "source_id": "pair_25_pos",
+        "plaintext": null,
+        "ciphertext": "DTSUQQNFRCIXVFXOTWVWHIDTNKTROWAIJAVTOLOHKQTXHETNJFZQNFOTCVFTYCOBEIAPSHYEBSLMKIANLDEHTZEHOSOKJQRUZ",
+        "crib": "REDGREENANDVISOLARWINDCH"
+      }
+    },
+    {
+      "pair_id": "pair_26",
+      "pair_index": 25,
+      "null_first": true,
+      "positive": {
+        "id": "pair_26_pos",
+        "label": "positive",
+        "plaintext": "WATERCOLORPAINTERSLAYEREDTRANSPARENTBLUEWASHESONROUGHCOTTONPAPERTOSHOWMORNINGMISTOVERQUIETRIVERSA",
+        "ciphertext": "HFRRSQWGFCLARHWPFCVEIIFECCFETFTJYYVAFHOBSYYIAGODEARLTJKAAAFGNUUJPOVIYOKNNWIJYBUWGRAWIDUAARORAEVZZ",
+        "crib": "EREDTRANSPARERTOSHOWMORN",
+        "width_idx": 0,
+        "widths": [
+          7,
+          8
+        ],
+        "use_kry": false,
+        "alphabet": "ABCDEFGHIJKLMNOPQRSTUVWXYZ",
+        "mode": 2,
+        "period": 10,
+        "key": "RARITLAUJJ",
+        "sub_on_ct": false,
+        "invert": false,
+        "schedule_id": 84,
+        "order_a": [
+          1,
+          3,
+          5,
+          4,
+          2,
+          6,
+          0
+        ],
+        "order_b": [
+          0,
+          5,
+          6,
+          7,
+          4,
+          2,
+          1,
+          3
+        ]
+      },
+      "null": {
+        "id": "pair_26_null",
+        "label": "null_shuffle",
+        "source_id": "pair_26_pos",
+        "plaintext": null,
+        "ciphertext": "VNQVAYFCRATEEYWZJEWGAACGOGHPAWUEWUIIHSAIOEGRVYFYSHKFJFFLAURAYAOJONRJFBVIDLUWDPIFTAYRRCZABCKIRFONT",
+        "crib": "EREDTRANSPARERTOSHOWMORN"
+      }
+    },
+    {
+      "pair_id": "pair_27",
+      "pair_index": 26,
+      "null_first": false,
+      "positive": {
+        "id": "pair_27_pos",
+        "label": "positive",
+        "plaintext": "PRAIRIEGRASSESSENDDEEPFIBROUSROOTSDOWNTHROUGHDARKLOAMHOLDINGMOISTUREDURINGHOTWINDYSUMMERAFTERNOON",
+        "ciphertext": "RPOZICFGBSXROJBMMUOTAPIWFSTMIMUGTBRTKJXVBWYLWLYPGIGWGYHUAPMWLTHRZXBBVQLUZLIEAMCFCDQHDVKJLKQDOPATA",
+        "crib": "PFIBROUSROOTSSTUREDURING",
+        "width_idx": 1,
+        "widths": [
+          8,
+          9
+        ],
+        "use_kry": true,
+        "alphabet": "KRYPTOSABCDEFGHIJLMNQUVWXZ",
+        "mode": 2,
+        "period": 9,
+        "key": "WFKRIBPDW",
+        "sub_on_ct": false,
+        "invert": false,
+        "schedule_id": 368,
+        "order_a": [
+          1,
+          4,
+          6,
+          0,
+          2,
+          7,
+          3,
+          5
+        ],
+        "order_b": [
+          3,
+          1,
+          5,
+          7,
+          0,
+          4,
+          2,
+          6,
+          8
+        ]
+      },
+      "null": {
+        "id": "pair_27_null",
+        "label": "null_shuffle",
+        "source_id": "pair_27_pos",
+        "plaintext": null,
+        "ciphertext": "YGSPTLIICLXVRJMAGDWOJACLSCRRUHMGZUIBOGALPJFYDAXPPLGBQETKMDOIUXWTMOHILTTRTPQWVMFFKQMBZBBKUHAYBWZVW",
+        "crib": "PFIBROUSROOTSSTUREDURING"
+      }
+    },
+    {
+      "pair_id": "pair_28",
+      "pair_index": 27,
+      "null_first": false,
+      "positive": {
+        "id": "pair_28_pos",
+        "label": "positive",
+        "plaintext": "FOUNDRYWORKERSPOUREDGLOWINGIRONINTOSANDMOLDSTOCASTORNATERAILINGSANDSTRONGGEARSFORFACTORIESAROUNDT",
+        "ciphertext": "OTLELGHGEDPQACQXWQLWHKWUWFAMTXASIFMNHVNKMBWRNEEXUHDRXKLJESSQUGDFARFQOPHBKTEGZABDDZQWUUPCVYBUEYJDP",
+        "crib": "LOWINGIRONINTSANDSTRONGG",
+        "width_idx": 0,
+        "widths": [
+          7,
+          8
+        ],
+        "use_kry": true,
+        "alphabet": "KRYPTOSABCDEFGHIJLMNQUVWXZ",
+        "mode": 1,
+        "period": 9,
+        "key": "XTLUKXIPH",
+        "sub_on_ct": false,
+        "invert": false,
+        "schedule_id": 144,
+        "order_a": [
+          4,
+          2,
+          6,
+          5,
+          3,
+          0,
+          1
+        ],
+        "order_b": [
+          3,
+          1,
+          5,
+          2,
+          4,
+          7,
+          6,
+          0
+        ]
+      },
+      "null": {
+        "id": "pair_28_null",
+        "label": "null_shuffle",
+        "source_id": "pair_28_pos",
+        "plaintext": null,
+        "ciphertext": "ZODLQJWMHGAYDDFABNUHSLFVUONMWHRGWESNLTJBKDHFQESBRDWXUETPECWPFTLXAUGKRIBXXQPUKEEPAMYQCQVEAUQDGHKWZ",
+        "crib": "LOWINGIRONINTSANDSTRONGG"
+      }
+    },
+    {
+      "pair_id": "pair_29",
+      "pair_index": 28,
+      "null_first": false,
+      "positive": {
+        "id": "pair_29_pos",
+        "label": "positive",
+        "plaintext": "SHEPHERDSGUIDEDWOOLLYFLOCKSUPHIGHMOUNTAINPASSESINJUNERETURNINGTOPROTECTEDLOWLANDPASTURESINOCTOBER",
+        "ciphertext": "YTRWQIOLAZLMFDVHVFWPKBEVGTTVTBKTOBSTUCCAAFGRPVVBWLAMTYTOHWMXOVFUVTEMQHCXAEIFHTVDJPEMPSDGOSPJTPXER",
+        "crib": "FLOCKSUPHIGHMOPROTECTEDL",
+        "width_idx": 0,
+        "widths": [
+          7,
+          8
+        ],
+        "use_kry": false,
+        "alphabet": "ABCDEFGHIJKLMNOPQRSTUVWXYZ",
+        "mode": 0,
+        "period": 10,
+        "key": "NPTHBXBMGB",
+        "sub_on_ct": false,
+        "invert": false,
+        "schedule_id": 20,
+        "order_a": [
+          6,
+          3,
+          4,
+          5,
+          2,
+          0,
+          1
+        ],
+        "order_b": [
+          5,
+          6,
+          1,
+          0,
+          2,
+          3,
+          4,
+          7
+        ]
+      },
+      "null": {
+        "id": "pair_29_null",
+        "label": "null_shuffle",
+        "source_id": "pair_29_pos",
+        "plaintext": null,
+        "ciphertext": "MUVHDWSTEHTXVVEBOPTBLYPWKLTACOTAOWEFHPFOULTAMBGGVRBSRVDFEWOPQYQFTPIFVXMEDTTMIVCVVHZJKASGCXTMJTAPR",
+        "crib": "FLOCKSUPHIGHMOPROTECTEDL"
+      }
+    },
+    {
+      "pair_id": "pair_30",
+      "pair_index": 29,
+      "null_first": true,
+      "positive": {
+        "id": "pair_30_pos",
+        "label": "positive",
+        "plaintext": "CHAMBERMUSICIANSREHEARSEDSLOWMOVEMENTSINACANDLELITROOMLISTENINGCLOSELYFOREVERYHARMONICOVERLAPHERE",
+        "ciphertext": "KAKFLMBQMQOJEBRYPZSAFHZOWGXQBSYBBYVHTSYXOOWZBGXBLBFPALHLSZBBEQUWJYHURXLXDWPEKIVJKHGVPUWYCCKBNYUBU",
+        "crib": "RSEDSLOWMOVEMCLOSELYFORE",
+        "width_idx": 2,
+        "widths": [
+          9,
+          10
+        ],
+        "use_kry": false,
+        "alphabet": "ABCDEFGHIJKLMNOPQRSTUVWXYZ",
+        "mode": 2,
+        "period": 9,
+        "key": "NIRHDXWDT",
+        "sub_on_ct": false,
+        "invert": false,
+        "schedule_id": 464,
+        "order_a": [
+          7,
+          8,
+          2,
+          3,
+          0,
+          6,
+          1,
+          4,
+          5
+        ],
+        "order_b": [
+          1,
+          5,
+          8,
+          3,
+          2,
+          6,
+          0,
+          9,
+          7,
+          4
+        ]
+      },
+      "null": {
+        "id": "pair_30_null",
+        "label": "null_shuffle",
+        "source_id": "pair_30_pos",
+        "plaintext": null,
+        "ciphertext": "EGCBLBSYBHNURQMUVWXUYBZJEXAZRFXPSOKKWLLQDALHBKGYEBKLPBSUAPOHXQFSVJXYCYZZYHKTWPBBHBWWBQIBYOJOFMGUV",
+        "crib": "RSEDSLOWMOVEMCLOSELYFORE"
+      }
+    },
+    {
+      "pair_id": "pair_31",
+      "pair_index": 30,
+      "null_first": true,
+      "positive": {
+        "id": "pair_31_pos",
+        "label": "positive",
+        "plaintext": "SNOWFALLBLANKETEDTHEQUIETHARBORVILLAGEOVERNIGHTMUFFLINGFOOTSTEPSANDPAINTINGEVERYROOFTOPINBRIGHTSN",
+        "ciphertext": "TFRUJYYPTRVSFYVUIDKNUUQSFBRGKVXPBIOSVJWSHZJHWHVZZYOXDWBMFEIKHBQUREBULOVMZAENJAUWSFZYPFRIGJMNGXDNM",
+        "crib": "UIETHARBORVILSANDPAINTIN",
+        "width_idx": 3,
+        "widths": [
+          10,
+          11
+        ],
+        "use_kry": false,
+        "alphabet": "ABCDEFGHIJKLMNOPQRSTUVWXYZ",
+        "mode": 2,
+        "period": 11,
+        "key": "VZJSJIQYORK",
+        "sub_on_ct": true,
+        "invert": true,
+        "schedule_id": 667,
+        "order_a": [
+          8,
+          2,
+          9,
+          5,
+          7,
+          3,
+          4,
+          1,
+          6,
+          0
+        ],
+        "order_b": [
+          9,
+          1,
+          5,
+          6,
+          2,
+          7,
+          8,
+          3,
+          4,
+          10,
+          0
+        ]
+      },
+      "null": {
+        "id": "pair_31_null",
+        "label": "null_shuffle",
+        "source_id": "pair_31_pos",
+        "plaintext": null,
+        "ciphertext": "QKWJWEDMYIGOBAUIVNVJLEFBHZPOYOHKUFMUFGIFZZNNRUJVVYXPTRHUBJAMXPSKFSRBSWZWYRYDEHVVUJIBFTQGXNDSRUSZM",
+        "crib": "UIETHARBORVILSANDPAINTIN"
+      }
+    },
+    {
+      "pair_id": "pair_32",
+      "pair_index": 31,
+      "null_first": false,
+      "positive": {
+        "id": "pair_32_pos",
+        "label": "positive",
+        "plaintext": "CANDLEMAKERSDIPPEDBRAIDEDCOTTONWICKSINWARMBEESWAXDOZENSOFTIMESBUILDINGSTRAIGHTTAPERSFORWINTERNIGH",
+        "ciphertext": "BKWBFBKSNUMSCVRQFWUZGUXGNGKLGCYIQYEKAQKQFOURXLJWBZNBYZQFVKWTPOPLJQYZXSLALRGLZBVOXJTMXYUQAZKFWRRKI",
+        "crib": "IDEDCOTTONWICUILDINGSTRA",
+        "width_idx": 1,
+        "widths": [
+          8,
+          9
+        ],
+        "use_kry": true,
+        "alphabet": "KRYPTOSABCDEFGHIJLMNQUVWXZ",
+        "mode": 1,
+        "period": 11,
+        "key": "LSBFWMXGSVO",
+        "sub_on_ct": true,
+        "invert": false,
+        "schedule_id": 346,
+        "order_a": [
+          0,
+          4,
+          5,
+          7,
+          6,
+          3,
+          1,
+          2
+        ],
+        "order_b": [
+          0,
+          2,
+          7,
+          6,
+          4,
+          8,
+          3,
+          1,
+          5
+        ]
+      },
+      "null": {
+        "id": "pair_32_null",
+        "label": "null_shuffle",
+        "source_id": "pair_32_pos",
+        "plaintext": null,
+        "ciphertext": "OXFZLQVBLQWOMGFGVWQNXXOZUUTKKZERBBKQLPZLJAFSKZXYSJWGLGBQZMPYRKVRQIBRKNBRNYWFIFWJCQAUTXUKYUKAYGLCS",
+        "crib": "IDEDCOTTONWICUILDINGSTRA"
+      }
+    },
+    {
+      "pair_id": "pair_33",
+      "pair_index": 32,
+      "null_first": false,
+      "positive": {
+        "id": "pair_33_pos",
+        "label": "positive",
+        "plaintext": "STEADYTRADEWINDSPUSHEDWOODENCLIPPERSHIPSACROSSTHEWIDEATLANTICOCEANTOWARDDISTANTISLANDTRADINGPORTS",
+        "ciphertext": "LSTBUPLXJLXHSMKYTBXOYUZUTXRPLSKQJNGQFPSHOPLNOBDSIQWVCMRLDYTJQBTLNSMUYGXWKXHNZQWPYJRCWZLYNWVFZCZQC",
+        "crib": "DWOODENCLIPPEEANTOWARDDI",
+        "width_idx": 2,
+        "widths": [
+          9,
+          10
+        ],
+        "use_kry": true,
+        "alphabet": "KRYPTOSABCDEFGHIJLMNQUVWXZ",
+        "mode": 1,
+        "period": 7,
+        "key": "RPDGZFS",
+        "sub_on_ct": true,
+        "invert": false,
+        "schedule_id": 522,
+        "order_a": [
+          2,
+          1,
+          5,
+          0,
+          8,
+          7,
+          3,
+          4,
+          6
+        ],
+        "order_b": [
+          0,
+          1,
+          8,
+          6,
+          5,
+          9,
+          2,
+          3,
+          7,
+          4
+        ]
+      },
+      "null": {
+        "id": "pair_33_null",
+        "label": "null_shuffle",
+        "source_id": "pair_33_pos",
+        "plaintext": null,
+        "ciphertext": "ZXHLLYLQWSLYKPWRVOHWUSSXRFJSDYZBRMWCGOTZLXCIFMQTTUKYGBHJSNNPPQLXCMOCNDLYTUBTZKPBUYSQNNWJXXPQQZJVL",
+        "crib": "DWOODENCLIPPEEANTOWARDDI"
+      }
+    },
+    {
+      "pair_id": "pair_34",
+      "pair_index": 33,
+      "null_first": true,
+      "positive": {
+        "id": "pair_34_pos",
+        "label": "positive",
+        "plaintext": "DEEPSEAEXPLORERSMAPPEDHYDROTHERMALVENTSALONGOCEANRIDGESWHEREHEATLOVINGBACTERIATHRIVEINTHEDARKNESS",
+        "ciphertext": "QVZWPUXXZWYOZNVDXIETLHNKOBFQXPJFNDVQXQVBYSNDYYYQXCBHVWADJDKIRFYUFIHJIPAZJHHUBBKTYSYVPUGNBGISVQWHV",
+        "crib": "DHYDROTHERMALTLOVINGBACT",
+        "width_idx": 1,
+        "widths": [
+          8,
+          9
+        ],
+        "use_kry": false,
+        "alphabet": "ABCDEFGHIJKLMNOPQRSTUVWXYZ",
+        "mode": 0,
+        "period": 10,
+        "key": "UOVDHQUVTP",
+        "sub_on_ct": true,
+        "invert": true,
+        "schedule_id": 215,
+        "order_a": [
+          7,
+          4,
+          1,
+          2,
+          5,
+          0,
+          3,
+          6
+        ],
+        "order_b": [
+          6,
+          5,
+          1,
+          8,
+          4,
+          7,
+          2,
+          0,
+          3
+        ]
+      },
+      "null": {
+        "id": "pair_34_null",
+        "label": "null_shuffle",
+        "source_id": "pair_34_pos",
+        "plaintext": null,
+        "ciphertext": "KFJZBSHFRADCZIBVYUNPQWQGEUXDQVNZVUIPYNTOYHIYINAXJBTFKWPJOHXVVJPQYZBDHGBIXVWXFQKXWYDQHNHYLBSVYVDUS",
+        "crib": "DHYDROTHERMALTLOVINGBACT"
+      }
+    },
+    {
+      "pair_id": "pair_35",
+      "pair_index": 34,
+      "null_first": true,
+      "positive": {
+        "id": "pair_35_pos",
+        "label": "positive",
+        "plaintext": "MASONSLAIDBRICKCHIMNEYSWITHPLUMBLINESANDLEVELSSOSMOKECLEAREDEVERYHEARTHCLEANLYEVENINSTORMYWEATHER",
+        "ciphertext": "XDGFYKRKQQSFWXSJFEESQOXVRTJKBGUGNWYPHKKLOZLFVFUVZPTFYVGWQQULBSGVWIJVSQLOLVHIYXZTAKTFTQRWPZRNLXCDW",
+        "crib": "YSWITHPLUMBLIRYHEARTHCLE",
+        "width_idx": 2,
+        "widths": [
+          9,
+          10
+        ],
+        "use_kry": true,
+        "alphabet": "KRYPTOSABCDEFGHIJLMNQUVWXZ",
+        "mode": 2,
+        "period": 8,
+        "key": "OEQHEBQA",
+        "sub_on_ct": false,
+        "invert": false,
+        "schedule_id": 556,
+        "order_a": [
+          0,
+          2,
+          7,
+          6,
+          1,
+          4,
+          3,
+          5,
+          8
+        ],
+        "order_b": [
+          6,
+          4,
+          3,
+          0,
+          5,
+          2,
+          9,
+          7,
+          8,
+          1
+        ]
+      },
+      "null": {
+        "id": "pair_35_null",
+        "label": "null_shuffle",
+        "source_id": "pair_35_pos",
+        "plaintext": null,
+        "ciphertext": "KTHKVZCQVSGELNZBVXPOOTQJTKYVLRTWLPFFKBFEAUWFVZRQUQWYSPFLTYFWVWFDGQQNYSKULSWXLHXGXSGIQKVJORJDXGRZI",
+        "crib": "YSWITHPLUMBLIRYHEARTHCLE"
+      }
+    },
+    {
+      "pair_id": "pair_36",
+      "pair_index": 35,
+      "null_first": false,
+      "positive": {
+        "id": "pair_36_pos",
+        "label": "positive",
+        "plaintext": "ORCHESTRACONDUCTORSSIGNALEDSOFTWOODWINDENTRIESWITHGENTLEHANDMOTIONSHOLDINGTHEAUDIENCEINQUIETWONDE",
+        "ciphertext": "BGHHPQJCGXTPEYQOFGZWHPZGKUDACPYRAOFKQFOZGZAZZXLAFYGDFCEGNDEZHHMXWNFQOTVWNZFFSURLVWMEGKDIQHSEABVPX",
+        "crib": "GNALEDSOFTWOOIONSHOLDING",
+        "width_idx": 2,
+        "widths": [
+          9,
+          10
+        ],
+        "use_kry": false,
+        "alphabet": "ABCDEFGHIJKLMNOPQRSTUVWXYZ",
+        "mode": 1,
+        "period": 8,
+        "key": "THSCKKAH",
+        "sub_on_ct": false,
+        "invert": true,
+        "schedule_id": 429,
+        "order_a": [
+          6,
+          8,
+          3,
+          5,
+          2,
+          1,
+          4,
+          0,
+          7
+        ],
+        "order_b": [
+          4,
+          3,
+          0,
+          6,
+          8,
+          5,
+          7,
+          1,
+          9,
+          2
+        ]
+      },
+      "null": {
+        "id": "pair_36_null",
+        "label": "null_shuffle",
+        "source_id": "pair_36_pos",
+        "plaintext": null,
+        "ciphertext": "WXZHLQMKOFZGQOLEIFPAEPEWHFZRAETMGAAKYDPYDPNHFGZEHOHHQFPGSVGVKFNSDJXWBZCQDRUWQFNGCOZAFYZXCTVBZXGUG",
+        "crib": "GNALEDSOFTWOOIONSHOLDING"
+      }
+    },
+    {
+      "pair_id": "pair_37",
+      "pair_index": 36,
+      "null_first": true,
+      "positive": {
+        "id": "pair_37_pos",
+        "label": "positive",
+        "plaintext": "OWLSGLIDESILENTLYBETWEENDARKPINETRUNKSUSINGSOFTFEATHEREDGESANDKEENHEARINGTOLOCATEPREYUNDERTHESNOW",
+        "ciphertext": "UXKNTLIUSAMTSQUMTVUZQHBDADETPPPDZTZYYGTDFQKZUATWRKOYXHNFOTMLULLUHAYECRQEESKRFWNAAKZOTOOAMJMAJTDOS",
+        "crib": "EENDARKPINETREENHEARINGT",
+        "width_idx": 1,
+        "widths": [
+          8,
+          9
+        ],
+        "use_kry": false,
+        "alphabet": "ABCDEFGHIJKLMNOPQRSTUVWXYZ",
+        "mode": 2,
+        "period": 11,
+        "key": "OMATTUBOKSU",
+        "sub_on_ct": false,
+        "invert": false,
+        "schedule_id": 280,
+        "order_a": [
+          1,
+          6,
+          0,
+          3,
+          5,
+          4,
+          7,
+          2
+        ],
+        "order_b": [
+          1,
+          0,
+          5,
+          3,
+          8,
+          6,
+          7,
+          4,
+          2
+        ]
+      },
+      "null": {
+        "id": "pair_37_null",
+        "label": "null_shuffle",
+        "source_id": "pair_37_pos",
+        "plaintext": null,
+        "ciphertext": "YLHQCYAJJUUDDTMTRTFETZUTSLBLZAGTPTNRKTAAAPHUWDUKNMOSEODKFSTEOLWMAFOUHOAZYIAXSZDVXQMQMPKOYENZTKRUQ",
+        "crib": "EENDARKPINETREENHEARINGT"
+      }
+    },
+    {
+      "pair_id": "pair_38",
+      "pair_index": 37,
+      "null_first": false,
+      "positive": {
+        "id": "pair_38_pos",
+        "label": "positive",
+        "plaintext": "COOPERSFITTEDOAKSTAVESINTOIRONHOOPSTIGHTENINGTHEMUNTILHEAVYBARRELSHELDAPPLECIDERWITHOUTASINGLEDRP",
+        "ciphertext": "KLGTOTFOEYTSJGPEUKJPPKZAUNKDJQWRWSQRVNDLQKMYAIBKMGBKGCFPCDBQQUVHSKURKAYIVYDGSWWLDHMOGLRCTMTGBEQEK",
+        "crib": "SINTOIRONHOOPELSHELDAPPL",
+        "width_idx": 2,
+        "widths": [
+          9,
+          10
+        ],
+        "use_kry": true,
+        "alphabet": "KRYPTOSABCDEFGHIJLMNQUVWXZ",
+        "mode": 1,
+        "period": 6,
+        "key": "RSHUCE",
+        "sub_on_ct": true,
+        "invert": false,
+        "schedule_id": 518,
+        "order_a": [
+          3,
+          0,
+          4,
+          1,
+          5,
+          2,
+          6,
+          7,
+          8
+        ],
+        "order_b": [
+          5,
+          4,
+          6,
+          9,
+          3,
+          2,
+          8,
+          0,
+          1,
+          7
+        ]
+      },
+      "null": {
+        "id": "pair_38_null",
+        "label": "null_shuffle",
+        "source_id": "pair_38_pos",
+        "plaintext": null,
+        "ciphertext": "YPGQQUDKZTSNYTLSKRSGEHTQUCODLACQLEDTGMFKYGGMOVKJDBLNKIUIWUTRRGWJKKDWJVVPKKGEPFOWBCYMQABHQMSPBKEAR",
+        "crib": "SINTOIRONHOOPELSHELDAPPL"
+      }
+    },
+    {
+      "pair_id": "pair_39",
+      "pair_index": 38,
+      "null_first": false,
+      "positive": {
+        "id": "pair_39_pos",
+        "label": "positive",
+        "plaintext": "BOOKBINDERSSEWEDFOLDEDSIGNATURESWITHWAXEDLINENTHREADANDCOVEREDBOARDSWITHSUPPLELEATHERFORLIBRARIES",
+        "ciphertext": "EVMOTRBKKCOGLNAMTQHRJYYRHRJEUMUWLHKNEWUWGEHUXBKMOLVEKKQDKZRDTGVLWVGNCXYNZIHTYYGJKGUKENAYHBEPYGBHH",
+        "crib": "DSIGNATURESWIOARDSWITHSU",
+        "width_idx": 0,
+        "widths": [
+          7,
+          8
+        ],
+        "use_kry": false,
+        "alphabet": "ABCDEFGHIJKLMNOPQRSTUVWXYZ",
+        "mode": 2,
+        "period": 5,
+        "key": "UHUKN",
+        "sub_on_ct": false,
+        "invert": false,
+        "schedule_id": 64,
+        "order_a": [
+          4,
+          2,
+          6,
+          3,
+          5,
+          1,
+          0
+        ],
+        "order_b": [
+          2,
+          6,
+          0,
+          1,
+          3,
+          5,
+          7,
+          4
+        ]
+      },
+      "null": {
+        "id": "pair_39_null",
+        "label": "null_shuffle",
+        "source_id": "pair_39_pos",
+        "plaintext": null,
+        "ciphertext": "WEYEGEOVLQUHIKKGXUMGTZJYYNTHBEDJBYKTHCYGVVKPLWWMYRQHMNAUOWUTRGKARGXBYRJKMEHKCEVNDGLNOHKKHZRBEUNHL",
+        "crib": "DSIGNATURESWIOARDSWITHSU"
+      }
+    },
+    {
+      "pair_id": "pair_40",
+      "pair_index": 39,
+      "null_first": true,
+      "positive": {
+        "id": "pair_40_pos",
+        "label": "positive",
+        "plaintext": "FISHERMENMENDEDHEMPNETSONSUNWARMEDPIERSWHILESEAGULLSCIRCLEDABOVETHERETURNINGWOODENTRAWLERSATNOONI",
+        "ciphertext": "JUKFUPIDUHISSJSDZUSDLDSBESQCUEIGUVGVTVUACTZIEEMGJQHUEXKGMEENNVYFNLLYCWMKOZJPGQYXKQHLQYIWLHDKTNIPX",
+        "crib": "TSONSUNWARMEDETHERETURNI",
+        "width_idx": 3,
+        "widths": [
+          10,
+          11
+        ],
+        "use_kry": false,
+        "alphabet": "ABCDEFGHIJKLMNOPQRSTUVWXYZ",
+        "mode": 2,
+        "period": 8,
+        "key": "VAAXYUKJ",
+        "sub_on_ct": false,
+        "invert": true,
+        "schedule_id": 653,
+        "order_a": [
+          5,
+          3,
+          9,
+          0,
+          2,
+          6,
+          4,
+          1,
+          8,
+          7
+        ],
+        "order_b": [
+          7,
+          6,
+          2,
+          8,
+          5,
+          9,
+          0,
+          1,
+          4,
+          10,
+          3
+        ]
+      },
+      "null": {
+        "id": "pair_40_null",
+        "label": "null_shuffle",
+        "source_id": "pair_40_pos",
+        "plaintext": null,
+        "ciphertext": "QSKYCQKXQESZEYMPLUSWYJEHDVGTKTEGENSULBMZCLDXSVGDAONKJXIDJCPUVLHVQGMUUTHEIJUNGKYNDLQUIIWFEHSZPFIUI",
+        "crib": "TSONSUNWARMEDETHERETURNI"
+      }
+    },
+    {
+      "pair_id": "pair_41",
+      "pair_index": 40,
+      "null_first": true,
+      "positive": {
+        "id": "pair_41_pos",
+        "label": "positive",
+        "plaintext": "GLACIALSTREAMSGRINDGRANITEBOULDERSINTOFINESILTTURNINGHIGHALPINELAKESABRIGHTTURQUOISECOLORINSUMMER",
+        "ciphertext": "ZQDKGVUPVBMSOLKZCNQWRLDDOLWNTTUQOHJKVENKNIWUOVOCPTOLZKOFKPVBGCZXLFAGZTJCBXTYPUJBMNFYZXCZUYAVTQPKQ",
+        "crib": "ANITEBOULDERSLAKESABRIGH",
+        "width_idx": 2,
+        "widths": [
+          9,
+          10
+        ],
+        "use_kry": true,
+        "alphabet": "KRYPTOSABCDEFGHIJLMNQUVWXZ",
+        "mode": 2,
+        "period": 10,
+        "key": "HXVLHIDMEA",
+        "sub_on_ct": true,
+        "invert": true,
+        "schedule_id": 567,
+        "order_a": [
+          1,
+          3,
+          7,
+          6,
+          2,
+          8,
+          4,
+          5,
+          0
+        ],
+        "order_b": [
+          2,
+          9,
+          5,
+          1,
+          7,
+          8,
+          3,
+          4,
+          6,
+          0
+        ]
+      },
+      "null": {
+        "id": "pair_41_null",
+        "label": "null_shuffle",
+        "source_id": "pair_41_pos",
+        "plaintext": null,
+        "ciphertext": "BYVZOKOVRULKYUPZTGDDNCVCAEKQLLFOLTPABCWTVPZZOMNUFZZWTDXNGVOZMQBNXHJJKCGWOQQPCOXYITPUNTVUJSBKFKKQL",
+        "crib": "ANITEBOULDERSLAKESABRIGH"
+      }
+    },
+    {
+      "pair_id": "pair_42",
+      "pair_index": 41,
+      "null_first": false,
+      "positive": {
+        "id": "pair_42_pos",
+        "label": "positive",
+        "plaintext": "ARCHIVISTSCATALOGUEDCENTURYOLDLANDDEEDSANDHANDDRAWNMAPSSTORINGTHEMINACIDFREEBOXESAWAYFROMSUNLIGHT",
+        "ciphertext": "DNWDEHBSCFLBKHJIHRGTIVKJRGNWWKBYJQOMKXZLMVUIKJRCDMLGMITJQKJLZSAAESCWTVWMDGEJYVAGFNYLKVWJYWSXSLSXJ",
+        "crib": "ENTURYOLDLANDHEMINACIDFR",
+        "width_idx": 0,
+        "widths": [
+          7,
+          8
+        ],
+        "use_kry": false,
+        "alphabet": "ABCDEFGHIJKLMNOPQRSTUVWXYZ",
+        "mode": 2,
+        "period": 7,
+        "key": "BVLWEIR",
+        "sub_on_ct": false,
+        "invert": true,
+        "schedule_id": 73,
+        "order_a": [
+          0,
+          4,
+          3,
+          2,
+          1,
+          5,
+          6
+        ],
+        "order_b": [
+          3,
+          2,
+          1,
+          4,
+          5,
+          0,
+          6,
+          7
+        ]
+      },
+      "null": {
+        "id": "pair_42_null",
+        "label": "null_shuffle",
+        "source_id": "pair_42_pos",
+        "plaintext": null,
+        "ciphertext": "SKIADVNWJLVMZLKUJKOJCGZDVJWGLCMXDKWGSHRSAMTEDGXKIMBKNFTJSMBLSWXJRIKJCJVNHWWHAIYYTWEGBQVJQLFREYYLS",
+        "crib": "ENTURYOLDLANDHEMINACIDFR"
+      }
+    },
+    {
+      "pair_id": "pair_43",
+      "pair_index": 42,
+      "null_first": true,
+      "positive": {
+        "id": "pair_43_pos",
+        "label": "positive",
+        "plaintext": "STONEBRIDGESARCHEDOVERMILLPONDSWHEREWOODENWATERWHEELSTURNEDHEAVYGRANITESTONESTOMILLFRESHFLOURDAYS",
+        "ciphertext": "KWUBZDOOSXFKBIDOWHLKYGDOETBJMBBDIHUQSDVROOSVVKCHDNWVFOHUOODFAMBJYBZNDHSAXIKDDTROCKEFRHNLDFOVOGHIM",
+        "crib": "RMILLPONDSWHEYGRANITESTO",
+        "width_idx": 3,
+        "widths": [
+          10,
+          11
+        ],
+        "use_kry": false,
+        "alphabet": "ABCDEFGHIJKLMNOPQRSTUVWXYZ",
+        "mode": 0,
+        "period": 10,
+        "key": "ZOAXBXSAAR",
+        "sub_on_ct": false,
+        "invert": true,
+        "schedule_id": 597,
+        "order_a": [
+          4,
+          3,
+          6,
+          9,
+          5,
+          1,
+          0,
+          8,
+          7,
+          2
+        ],
+        "order_b": [
+          10,
+          3,
+          6,
+          9,
+          4,
+          5,
+          0,
+          2,
+          8,
+          7,
+          1
+        ]
+      },
+      "null": {
+        "id": "pair_43_null",
+        "label": "null_shuffle",
+        "source_id": "pair_43_pos",
+        "plaintext": null,
+        "ciphertext": "DOCJMRUHBDIOUDXHTDSBLDMOMHFDWINSGFKOVBBWCKOAHDOHYSOBNZVKZTIDLFRIKBUSDKDFGNHHORBEJXODOOWAKVFVQVOEY",
+        "crib": "RMILLPONDSWHEYGRANITESTO"
+      }
+    },
+    {
+      "pair_id": "pair_44",
+      "pair_index": 43,
+      "null_first": true,
+      "positive": {
+        "id": "pair_44_pos",
+        "label": "positive",
+        "plaintext": "METEOROLOGISTSTRACKEDBAROMETERREADINGSFROMDOZENSOFCOASTALSTATIONSPLOTTINGSTORMFRONTSONLARGEMAPSIN",
+        "ciphertext": "CXKOOTSUDVBVIGPWKHFCVIFVKDZZQIEBTVBUYCPGZGDRERKQAIRCSRFWHCCGREWRKFFUDUAUKLZIKFAKHGDVIQFBBFEWBRHZT",
+        "crib": "BAROMETERREADNSPLOTTINGS",
+        "width_idx": 0,
+        "widths": [
+          7,
+          8
+        ],
+        "use_kry": true,
+        "alphabet": "KRYPTOSABCDEFGHIJLMNQUVWXZ",
+        "mode": 1,
+        "period": 12,
+        "key": "NYTHENLRIYNK",
+        "sub_on_ct": true,
+        "invert": true,
+        "schedule_id": 159,
+        "order_a": [
+          0,
+          2,
+          3,
+          6,
+          4,
+          1,
+          5
+        ],
+        "order_b": [
+          6,
+          2,
+          5,
+          1,
+          7,
+          0,
+          4,
+          3
+        ]
+      },
+      "null": {
+        "id": "pair_44_null",
+        "label": "null_shuffle",
+        "source_id": "pair_44_pos",
+        "plaintext": null,
+        "ciphertext": "OCUEACCBIIAKEDFCZKIFRCZZCURLHIGHZIPGXRHUHZTSVEVQKSBFKRGTKDFTDBVFRFUVYVQFIAFEBGWWKBVRBGWDWQRUPKKDO",
+        "crib": "BAROMETERREADNSPLOTTINGS"
+      }
+    },
+    {
+      "pair_id": "pair_45",
+      "pair_index": 44,
+      "null_first": true,
+      "positive": {
+        "id": "pair_45_pos",
+        "label": "positive",
+        "plaintext": "SOLARECLIPSESCASTSHARPSHADOWSACROSSCONTINENTSALLOWINGOBSERVERSTOSTUDYCORONALSTREAMERSWITHCLARITYY",
+        "ciphertext": "LQXIBBJPGNASPPGTHMRATMQOJDPIGOQYRXFOBMJMISYNGMXKLKPIBJSRFPBPTFXRAJJZBPHKXNRPEBIRRSNYCSJKEUTNBBIVE",
+        "crib": "PSHADOWSACROSOSTUDYCORON",
+        "width_idx": 0,
+        "widths": [
+          7,
+          8
+        ],
+        "use_kry": true,
+        "alphabet": "KRYPTOSABCDEFGHIJLMNQUVWXZ",
+        "mode": 0,
+        "period": 8,
+        "key": "DIWHYZCU",
+        "sub_on_ct": true,
+        "invert": true,
+        "schedule_id": 111,
+        "order_a": [
+          3,
+          1,
+          6,
+          0,
+          5,
+          2,
+          4
+        ],
+        "order_b": [
+          6,
+          4,
+          1,
+          2,
+          0,
+          7,
+          5,
+          3
+        ]
+      },
+      "null": {
+        "id": "pair_45_null",
+        "label": "null_shuffle",
+        "source_id": "pair_45_pos",
+        "plaintext": null,
+        "ciphertext": "BRVIJPBIXCRMPARXMTQBTLSLNPXPBBKPEQHNKSJTEBISMGPXMPYSHIKYPBETARORJMRIQYZDGFJJPOFBOGNJFAXRSIBKUNNJG",
+        "crib": "PSHADOWSACROSOSTUDYCORON"
+      }
+    },
+    {
+      "pair_id": "pair_46",
+      "pair_index": 45,
+      "null_first": false,
+      "positive": {
+        "id": "pair_46_pos",
+        "label": "positive",
+        "plaintext": "CLOCKTOWERMECHANICSGREASEDBRASSGEARSANDADJUSTEDHEAVYPENDULUMSSOTHEBELLSTRUCKEVERYHOURWITHACCURACY",
+        "ciphertext": "IGALVBFYHLSMZSNQPSCYHAEFUXVKBMYCCTJFZUPXAMIJRHHCCVDADTMKQQLQNWUCYXLUQLMIPBKIUOUWBCULFDBCAHKFBCCLF",
+        "crib": "EASEDBRASSGEATHEBELLSTRU",
+        "width_idx": 3,
+        "widths": [
+          10,
+          11
+        ],
+        "use_kry": false,
+        "alphabet": "ABCDEFGHIJKLMNOPQRSTUVWXYZ",
+        "mode": 2,
+        "period": 11,
+        "key": "VCRZCYGRRKC",
+        "sub_on_ct": false,
+        "invert": true,
+        "schedule_id": 665,
+        "order_a": [
+          7,
+          6,
+          9,
+          0,
+          2,
+          5,
+          8,
+          3,
+          4,
+          1
+        ],
+        "order_b": [
+          4,
+          3,
+          6,
+          10,
+          0,
+          8,
+          2,
+          5,
+          9,
+          1,
+          7
+        ]
+      },
+      "null": {
+        "id": "pair_46_null",
+        "label": "null_shuffle",
+        "source_id": "pair_46_pos",
+        "plaintext": null,
+        "ciphertext": "VQTZHWQSXFLYLJMIPGBIFHCNZYVCIUQWCLCBTMUUYEMCOPVBBFACAQFUALAYSAXMDBCKCUBDDNPHRFXCSJHLHKMUKLLUQIKCF",
+        "crib": "EASEDBRASSGEATHEBELLSTRU"
+      }
+    },
+    {
+      "pair_id": "pair_47",
+      "pair_index": 46,
+      "null_first": true,
+      "positive": {
+        "id": "pair_47_pos",
+        "label": "positive",
+        "plaintext": "POSTALRIDERSCHANGEDFRESHMOUNTSATROADSIDEINNSEVERYTENMILESCARRYINGSEALEDLETTERSACROSSWINTERPASSESA",
+        "ciphertext": "RESJYTQPUIVAQEPHSMQFUALGGXWKVPNGFNNVTPSNUTEGRHBRBVVTHXBAVWBJMLVPVROBXPNVYARWOBENIIFPZCWARLTOPVAHX",
+        "crib": "ESHMOUNTSATRONGSEALEDLET",
+        "width_idx": 3,
+        "widths": [
+          10,
+          11
+        ],
+        "use_kry": false,
+        "alphabet": "ABCDEFGHIJKLMNOPQRSTUVWXYZ",
+        "mode": 2,
+        "period": 8,
+        "key": "RXZFWHLY",
+        "sub_on_ct": false,
+        "invert": true,
+        "schedule_id": 653,
+        "order_a": [
+          1,
+          7,
+          4,
+          0,
+          3,
+          5,
+          6,
+          2,
+          8,
+          9
+        ],
+        "order_b": [
+          8,
+          5,
+          4,
+          10,
+          3,
+          0,
+          2,
+          9,
+          7,
+          1,
+          6
+        ]
+      },
+      "null": {
+        "id": "pair_47_null",
+        "label": "null_shuffle",
+        "source_id": "pair_47_pos",
+        "plaintext": null,
+        "ciphertext": "XFLOXVNPAPNGGHRARMUPIHXNRNNPOVIVSQNJBTCAPTWQHWWFYEUXHUITVVPGZVRQLJAVBWMRYSSKGPVBRTPAFBAEBVOEBETLV",
+        "crib": "ESHMOUNTSATRONGSEALEDLET"
+      }
+    },
+    {
+      "pair_id": "pair_48",
+      "pair_index": 47,
+      "null_first": false,
+      "positive": {
+        "id": "pair_48_pos",
+        "label": "positive",
+        "plaintext": "CANALWORKERSOPERATEDHEAVYTIMBERLOCKGATESLIFTINGCOALBARGESSTEADILYOVERHILLSINTOTHEINDUSTRIALVALLEY",
+        "ciphertext": "DGBLYATWLCNYJODJVMHCKYHYCXDOLGEKGPPJGPFJIOOKCEZZUJGOGWYPZWORQVZRLIMFWYMZUWUQZGULCJCWYGNROIQPGUYUM",
+        "crib": "EAVYTIMBERLOCLYOVERHILLS",
+        "width_idx": 1,
+        "widths": [
+          8,
+          9
+        ],
+        "use_kry": false,
+        "alphabet": "ABCDEFGHIJKLMNOPQRSTUVWXYZ",
+        "mode": 2,
+        "period": 5,
+        "key": "YFMXC",
+        "sub_on_ct": true,
+        "invert": true,
+        "schedule_id": 259,
+        "order_a": [
+          3,
+          7,
+          2,
+          4,
+          0,
+          6,
+          1,
+          5
+        ],
+        "order_b": [
+          6,
+          2,
+          5,
+          3,
+          8,
+          0,
+          4,
+          7,
+          1
+        ]
+      },
+      "null": {
+        "id": "pair_48_null",
+        "label": "null_shuffle",
+        "source_id": "pair_48_pos",
+        "plaintext": null,
+        "ciphertext": "COPLDGCOTZWZPLWPCGAIMZLBWMOQKDCJNYJUPGLUWNRHPIFRMZJGYMUOOVFEOIJQRYYOEKGCVXGQYUGZWZCYWYGYLJHUJGDKU",
+        "crib": "EAVYTIMBERLOCLYOVERHILLS"
+      }
+    },
+    {
+      "pair_id": "pair_49",
+      "pair_index": 48,
+      "null_first": true,
+      "positive": {
+        "id": "pair_49_pos",
+        "label": "positive",
+        "plaintext": "DESERTDUNESSHIFTSLOWLYUNDERSTEADYNORTHWINDSBURYINGOLDSTONEWELLSANDEXPOSINGWEATHEREDCLAYFRAGMENTSS",
+        "ciphertext": "BJKMFHWPBIKZQUFVBCUCUGYOHYCADUQJBMTYLSBFKOBZLHBUVMTDDXUOOGTDFZLSLSAUYOFTFNGAAFQVTKXZLNUWOATZSHYTI",
+        "crib": "YUNDERSTEADYNANDEXPOSING",
+        "width_idx": 0,
+        "widths": [
+          7,
+          8
+        ],
+        "use_kry": true,
+        "alphabet": "KRYPTOSABCDEFGHIJLMNQUVWXZ",
+        "mode": 1,
+        "period": 11,
+        "key": "KNDZGDBRIWH",
+        "sub_on_ct": false,
+        "invert": true,
+        "schedule_id": 153,
+        "order_a": [
+          4,
+          0,
+          5,
+          6,
+          1,
+          3,
+          2
+        ],
+        "order_b": [
+          6,
+          1,
+          3,
+          7,
+          2,
+          4,
+          0,
+          5
+        ]
+      },
+      "null": {
+        "id": "pair_49_null",
+        "label": "null_shuffle",
+        "source_id": "pair_49_pos",
+        "plaintext": null,
+        "ciphertext": "AIGXSOUNLUBUAAFSAHDGZFVFBKFCHTITUPTTLDUCKFTKOYZVFZDBBLSHBYOOMYCLHXTUONMBDYWOQGUKFZWBLMJAZVTJQUQYS",
+        "crib": "YUNDERSTEADYNANDEXPOSING"
+      }
+    },
+    {
+      "pair_id": "pair_50",
+      "pair_index": 49,
+      "null_first": true,
+      "positive": {
+        "id": "pair_50_pos",
+        "label": "positive",
+        "plaintext": "ASTRONOMYOBSERVATORIESRECORDEDPLANETTRANSITSACROSSSOLARDISKSMEASURINGTHEVASTSCALEOFTHESOLARSYSTEM",
+        "ciphertext": "YFGGSPNCVRXRYEFKXWZFLKSIZFXNBWGZPZFMEJUGJSXVXWFLIKVSZZHEKJJPKXWWDSGEWVXYYSEMSVURIYYJOFXZZVHKXGFYY",
+        "crib": "SRECORDEDPLANSURINGTHEVA",
+        "width_idx": 2,
+        "widths": [
+          9,
+          10
+        ],
+        "use_kry": true,
+        "alphabet": "KRYPTOSABCDEFGHIJLMNQUVWXZ",
+        "mode": 1,
+        "period": 9,
+        "key": "PLYNLASOP",
+        "sub_on_ct": true,
+        "invert": false,
+        "schedule_id": 530,
+        "order_a": [
+          1,
+          6,
+          3,
+          4,
+          2,
+          7,
+          8,
+          5,
+          0
+        ],
+        "order_b": [
+          7,
+          5,
+          9,
+          8,
+          4,
+          2,
+          6,
+          1,
+          3,
+          0
+        ]
+      },
+      "null": {
+        "id": "pair_50_null",
+        "label": "null_shuffle",
+        "source_id": "pair_50_pos",
+        "plaintext": null,
+        "ciphertext": "GCKFFDPZFJBEZWKGRPVZZKYNFRJSKSWKXXSMVJEYWIYJYXGUFKFVXGYJXYPFGFEHIXSXZVWYSWZUNZGIXESVHZMRYOXWELVLS",
+        "crib": "SRECORDEDPLANSURINGTHEVA"
+      }
+    },
+    {
+      "pair_id": "pair_51",
+      "pair_index": 50,
+      "null_first": true,
+      "positive": {
+        "id": "pair_51_pos",
+        "label": "positive",
+        "plaintext": "MARKETBELLSRANGATSUNRISEOPENINGSTALLSOFFRESHBREADAPPLESCHEESEANDSPICESALONGTHECOBBLESTONESQUARESS",
+        "ciphertext": "FVKILQZMAXPLTKPBJIMTKMEQPYICEINBAUPDSBBSTZKQXEKWWTEBHLMLFAZCMXQGCXOZFCRIMFLFQKEMRKXCDIBTMJBKCNJQF",
+        "crib": "ISEOPENINGSTADSPICESALON",
+        "width_idx": 3,
+        "widths": [
+          10,
+          11
+        ],
+        "use_kry": false,
+        "alphabet": "ABCDEFGHIJKLMNOPQRSTUVWXYZ",
+        "mode": 1,
+        "period": 7,
+        "key": "XIBTDXD",
+        "sub_on_ct": true,
+        "invert": true,
+        "schedule_id": 619,
+        "order_a": [
+          0,
+          7,
+          5,
+          2,
+          4,
+          6,
+          8,
+          3,
+          9,
+          1
+        ],
+        "order_b": [
+          1,
+          6,
+          4,
+          8,
+          9,
+          10,
+          0,
+          7,
+          3,
+          5,
+          2
+        ]
+      },
+      "null": {
+        "id": "pair_51_null",
+        "label": "null_shuffle",
+        "source_id": "pair_51_pos",
+        "plaintext": null,
+        "ciphertext": "PJITZFCKYQBESFRCLQNXZMDXQMIQQEKUCOLLXMKPPQCFAIKBEHBSTIFMDKITJACEPRFMNBGIMLXLZWZFMCMWTKBTKEBBKJVXA",
+        "crib": "ISEOPENINGSTADSPICESALON"
+      }
+    },
+    {
+      "pair_id": "pair_52",
+      "pair_index": 51,
+      "null_first": true,
+      "positive": {
+        "id": "pair_52_pos",
+        "label": "positive",
+        "plaintext": "CHESSPLAYERSSTUDIEDENDGAMESTUDIESFORHOURSLEARNINGHOWASINGLEPAWNMOVECOULDDECIDETHEENTIRETOURNAMENT",
+        "ciphertext": "BNANHLBQAWEYAUMDCSUMNOWVOQTFQETNLDQXJLQYANOALZZYVWLARPZHZISDVLUOGUFXHXNYHEUDMBBAMSECHSPJTDMELABNK",
+        "crib": "DGAMESTUDIESFMOVECOULDDE",
+        "width_idx": 1,
+        "widths": [
+          8,
+          9
+        ],
+        "use_kry": false,
+        "alphabet": "ABCDEFGHIJKLMNOPQRSTUVWXYZ",
+        "mode": 0,
+        "period": 11,
+        "key": "WTIHMLJASDV",
+        "sub_on_ct": false,
+        "invert": false,
+        "schedule_id": 216,
+        "order_a": [
+          7,
+          0,
+          6,
+          5,
+          2,
+          3,
+          1,
+          4
+        ],
+        "order_b": [
+          4,
+          7,
+          5,
+          3,
+          2,
+          1,
+          0,
+          8,
+          6
+        ]
+      },
+      "null": {
+        "id": "pair_52_null",
+        "label": "null_shuffle",
+        "source_id": "pair_52_pos",
+        "plaintext": null,
+        "ciphertext": "YAXMNEDZCUVUPNGTJUNHLEQOVJNMYKWSSPVAQTDQAFBZZWOSLHOLDQTNLMQHABBDEASALBAZCXHMNXULBDEUAMREYYIWLFNOH",
+        "crib": "DGAMESTUDIESFMOVECOULDDE"
+      }
+    },
+    {
+      "pair_id": "pair_53",
+      "pair_index": 52,
+      "null_first": false,
+      "positive": {
+        "id": "pair_53_pos",
+        "label": "positive",
+        "plaintext": "SALMONSWIMUPSTREAMAGAINSTSWIFTWATERFALLSRETURNINGTOTHEEXACTGRAVELBEDSWHERTHEIRLIFEBEGANYEARSAGOIN",
+        "ciphertext": "EUCHRROZBZTILRWTGCRRRLCZVNJWBABCAJLFDBSWMLLSWFYZZNSZUDOEIIZQAZZKUASQBMHCICQRIBRCEZBYQEGLSAACPCKVV",
+        "crib": "INSTSWIFTWATEELBEDSWHERT",
+        "width_idx": 2,
+        "widths": [
+          9,
+          10
+        ],
+        "use_kry": true,
+        "alphabet": "KRYPTOSABCDEFGHIJLMNQUVWXZ",
+        "mode": 0,
+        "period": 5,
+        "key": "KXYUJ",
+        "sub_on_ct": true,
+        "invert": true,
+        "schedule_id": 483,
+        "order_a": [
+          3,
+          6,
+          2,
+          0,
+          5,
+          7,
+          4,
+          8,
+          1
+        ],
+        "order_b": [
+          8,
+          6,
+          7,
+          9,
+          4,
+          3,
+          5,
+          0,
+          1,
+          2
+        ]
+      },
+      "null": {
+        "id": "pair_53_null",
+        "label": "null_shuffle",
+        "source_id": "pair_53_pos",
+        "plaintext": null,
+        "ciphertext": "ZCPQBEJSZBFZKRRCHSRBRWZRSOELLGZTCQADZBCMNZFACIZEUZLQZILTVCSCADAOVKSRREBIILNUBGCWIVJRWBYUMCQYHAALW",
+        "crib": "INSTSWIFTWATEELBEDSWHERT"
+      }
+    },
+    {
+      "pair_id": "pair_54",
+      "pair_index": 53,
+      "null_first": true,
+      "positive": {
+        "id": "pair_54_pos",
+        "label": "positive",
+        "plaintext": "MATHEMATICIANSDISCOVEREDSIMPLEPATTERNSINPRIMENUMBERSUSINGCAREFULPROOFSANDENDLESSPATIENCEWITHPAPER",
+        "ciphertext": "UZNCTLVDIIJOUHBFYGMXCYROOCRHKGLYCDTONCPWPTBAHXDKQHRAEKIWSDOPVUCUCKABQZZYOKRDNHSXPCYRKUQJULVMCGLXB",
+        "crib": "REDSIMPLEPATTLPROOFSANDE",
+        "width_idx": 2,
+        "widths": [
+          9,
+          10
+        ],
+        "use_kry": false,
+        "alphabet": "ABCDEFGHIJKLMNOPQRSTUVWXYZ",
+        "mode": 1,
+        "period": 9,
+        "key": "KBLEGFCHC",
+        "sub_on_ct": false,
+        "invert": false,
+        "schedule_id": 432,
+        "order_a": [
+          8,
+          4,
+          2,
+          0,
+          1,
+          7,
+          5,
+          6,
+          3
+        ],
+        "order_b": [
+          7,
+          0,
+          1,
+          4,
+          2,
+          6,
+          3,
+          5,
+          8,
+          9
+        ]
+      },
+      "null": {
+        "id": "pair_54_null",
+        "label": "null_shuffle",
+        "source_id": "pair_54_pos",
+        "plaintext": null,
+        "ciphertext": "OYGHQPOFUCAICTHQXKVGKWCOKHVXSCBHCDKQJCNYZBRZYPUNDRAKEBJRGKPASXNVUTLLIPDMCUOCZRUBYMOLCDORLIYDHUWTX",
+        "crib": "REDSIMPLEPATTLPROOFSANDE"
+      }
+    },
+    {
+      "pair_id": "pair_55",
+      "pair_index": 54,
+      "null_first": true,
+      "positive": {
+        "id": "pair_55_pos",
+        "label": "positive",
+        "plaintext": "PAPERMAKERSLIFTEDTHINLINENPULPSCREENSOUTOFWOODENVATSPRESSINGEACHDAMPFELTINTOSMOOTHWRITINGSHEETSIN",
+        "ciphertext": "QDQCPYXTHIIDUAXIXYLTSJKASBDGVUXBFLAGVPVODYLTFTWPIZIZMFXWEBMVXFXAAXZLWNHYYAYDEEDVZEEIKHCKVXLTWLCCP",
+        "crib": "LINENPULPSCREHDAMPFELTIN",
+        "width_idx": 3,
+        "widths": [
+          10,
+          11
+        ],
+        "use_kry": false,
+        "alphabet": "ABCDEFGHIJKLMNOPQRSTUVWXYZ",
+        "mode": 1,
+        "period": 7,
+        "key": "OTLPMMC",
+        "sub_on_ct": false,
+        "invert": true,
+        "schedule_id": 617,
+        "order_a": [
+          4,
+          0,
+          2,
+          9,
+          6,
+          5,
+          3,
+          7,
+          1,
+          8
+        ],
+        "order_b": [
+          6,
+          5,
+          2,
+          8,
+          1,
+          7,
+          9,
+          4,
+          3,
+          10,
+          0
+        ]
+      },
+      "null": {
+        "id": "pair_55_null",
+        "label": "null_shuffle",
+        "source_id": "pair_55_pos",
+        "plaintext": null,
+        "ciphertext": "EZPOYTZLDIXAKKETXIDAWVXVBFLXCYYJKGYLWCPYVUMUFHTWZEVABCLVESXQSLGAQXZVPTXCDNADLFEHIFPBHIMIIXWTYXDDA",
+        "crib": "LINENPULPSCREHDAMPFELTIN"
+      }
+    },
+    {
+      "pair_id": "pair_56",
+      "pair_index": 55,
+      "null_first": true,
+      "positive": {
+        "id": "pair_56_pos",
+        "label": "positive",
+        "plaintext": "BOTANISTSCOLLECTEDPRESSEDSPECIMENSONALPINEEXPEDITIONSLABELINGEACHFLOWERWITHELEVATIONDATEANDHABITA",
+        "ciphertext": "YMKJDMKJDLXMBFUBYLAPHOSOJEUSVVZNGKGZDTVOHLRNVCOXVUVRMHJUTVWKJYVKYTZMULIUVXEZHURHLYCKVPZCGULERVYBZ",
+        "crib": "SSEDSPECIMENSCHFLOWERWIT",
+        "width_idx": 2,
+        "widths": [
+          9,
+          10
+        ],
+        "use_kry": true,
+        "alphabet": "KRYPTOSABCDEFGHIJLMNQUVWXZ",
+        "mode": 0,
+        "period": 5,
+        "key": "LEQDA",
+        "sub_on_ct": false,
+        "invert": false,
+        "schedule_id": 480,
+        "order_a": [
+          3,
+          0,
+          2,
+          5,
+          6,
+          4,
+          8,
+          1,
+          7
+        ],
+        "order_b": [
+          7,
+          0,
+          1,
+          6,
+          5,
+          9,
+          8,
+          3,
+          4,
+          2
+        ]
+      },
+      "null": {
+        "id": "pair_56_null",
+        "label": "null_shuffle",
+        "source_id": "pair_56_pos",
+        "plaintext": null,
+        "ciphertext": "RZEHUNCCHVVPVLUYZMLTKTUYZPJYUWVAVBKXUFROJYBRGXOLUXVJVKDVMKMOSVVNUJHHKZLIZCVGBGYYKRMTDHOLEEDZULSJM",
+        "crib": "SSEDSPECIMENSCHFLOWERWIT"
+      }
+    },
+    {
+      "pair_id": "pair_57",
+      "pair_index": 56,
+      "null_first": false,
+      "positive": {
+        "id": "pair_57_pos",
+        "label": "positive",
+        "plaintext": "HIKERSFOLLOWEDCAIRNSOFSTACKEDSLATEACROSSWINDYMOORSSTOPPINGBYCLEARSTREAMSFORBREADANDCHEDDARATNOONT",
+        "ciphertext": "AASPODRTGFXKENSMYCLDGNDLEDOGOIZAUOBQRBMBLAYMTFNAMTLWPGDUYGUQWPARMXPYRABSLLEJRSVSGBNGBMSPZCZPFMYFW",
+        "crib": "FSTACKEDSLATEARSTREAMSFO",
+        "width_idx": 3,
+        "widths": [
+          10,
+          11
+        ],
+        "use_kry": true,
+        "alphabet": "KRYPTOSABCDEFGHIJLMNQUVWXZ",
+        "mode": 0,
+        "period": 5,
+        "key": "SVYFR",
+        "sub_on_ct": true,
+        "invert": true,
+        "schedule_id": 675,
+        "order_a": [
+          7,
+          5,
+          1,
+          0,
+          8,
+          3,
+          2,
+          6,
+          9,
+          4
+        ],
+        "order_b": [
+          6,
+          2,
+          0,
+          7,
+          4,
+          9,
+          1,
+          3,
+          8,
+          10,
+          5
+        ]
+      },
+      "null": {
+        "id": "pair_57_null",
+        "label": "null_shuffle",
+        "source_id": "pair_57_pos",
+        "plaintext": null,
+        "ciphertext": "GMMMPWNNOPFARGZXUSNAMRWSRYOADPGLQBCEOGDBIWJPUYLPUZZDFYNMASRBMSBCOMDBFPVYSBAKFYLLADLAGSLETGRGXETQT",
+        "crib": "FSTACKEDSLATEARSTREAMSFO"
+      }
+    },
+    {
+      "pair_id": "pair_58",
+      "pair_index": 57,
+      "null_first": false,
+      "positive": {
+        "id": "pair_58_pos",
+        "label": "positive",
+        "plaintext": "LIGHTHOUSEKEEPERSCLIMBEDSPIRALIRONSTAIRSATEVENINGTOTRIMWICKSOILANDKEEPTHETURNINGFRESNELLENSBRIGHT",
+        "ciphertext": "UOLXHHRPGXWZWNKSMNPTUPDNIIUNBTXZWSLLGYDTHLKZNNQQEDEZNWAFUZYUFIUGIZLVDEHHGRBPKQGDFBPTUUGCHASLPSPUQ",
+        "crib": "BEDSPIRALIRONANDKEEPTHET",
+        "width_idx": 1,
+        "widths": [
+          8,
+          9
+        ],
+        "use_kry": true,
+        "alphabet": "KRYPTOSABCDEFGHIJLMNQUVWXZ",
+        "mode": 2,
+        "period": 7,
+        "key": "QAVSMJK",
+        "sub_on_ct": false,
+        "invert": false,
+        "schedule_id": 360,
+        "order_a": [
+          5,
+          4,
+          2,
+          7,
+          6,
+          1,
+          3,
+          0
+        ],
+        "order_b": [
+          6,
+          5,
+          3,
+          2,
+          7,
+          4,
+          0,
+          1,
+          8
+        ]
+      },
+      "null": {
+        "id": "pair_58_null",
+        "label": "null_shuffle",
+        "source_id": "pair_58_pos",
+        "plaintext": null,
+        "ciphertext": "UGLYXGXHWUAGIHEGSZFYNNVTLZHPSZUEUUZQQSUMWWQOQPUKABNKNIBTIGLSPNHXPPRDDKUHIRLDGTTUHFDELFPNDZCLZBWPN",
+        "crib": "BEDSPIRALIRONANDKEEPTHET"
+      }
+    },
+    {
+      "pair_id": "pair_59",
+      "pair_index": 58,
+      "null_first": false,
+      "positive": {
+        "id": "pair_59_pos",
+        "label": "positive",
+        "plaintext": "TRAINPASSENGERSWATCHEDROLLINGWHEATFIELDSTURNINTOSTEEPPINEVALLEYSATTHELOCOMOTIVECLIMBEDTHEHIGHSADD",
+        "ciphertext": "PNOSNOGBLWWETQAXRSPCWSXXJVBJNVJNRVPBSBUPEVTKINQOOQWCZYSGTUCMVTADXZFISEFJNEKYKEBUDMHSENIKDKCXMWZXZ",
+        "crib": "DROLLINGWHEATSATTHELOCOM",
+        "width_idx": 1,
+        "widths": [
+          8,
+          9
+        ],
+        "use_kry": false,
+        "alphabet": "ABCDEFGHIJKLMNOPQRSTUVWXYZ",
+        "mode": 1,
+        "period": 11,
+        "key": "IBFVFCAIRAK",
+        "sub_on_ct": true,
+        "invert": true,
+        "schedule_id": 251,
+        "order_a": [
+          0,
+          2,
+          5,
+          6,
+          1,
+          3,
+          4,
+          7
+        ],
+        "order_b": [
+          0,
+          7,
+          1,
+          5,
+          4,
+          6,
+          3,
+          2,
+          8
+        ]
+      },
+      "null": {
+        "id": "pair_59_null",
+        "label": "null_shuffle",
+        "source_id": "pair_59_pos",
+        "plaintext": null,
+        "ciphertext": "YKOQGVNEAVIZOTKPSXJXFRJBDJQSSUPBPDENVNWNUXMAMOEZMFEEQISTZWLPDHTEWCOYNWKNSVRCUWBKXBSSNJGIBKCVXZTCX",
+        "crib": "DROLLINGWHEATSATTHELOCOM"
+      }
+    },
+    {
+      "pair_id": "pair_60",
+      "pair_index": 59,
+      "null_first": true,
+      "positive": {
+        "id": "pair_60_pos",
+        "label": "positive",
+        "plaintext": "THEATERCARPENTERSBUILTPAINTEDCANVASFLATSONWOODENFRAMESCHANGINGCASTLEWALLSINTODARKFORESTSINSECONDS",
+        "ciphertext": "BEVTWPAULMQMBAXKTZPQUEJSXTUXUPDOEBSDKZTBZXPJQTXCFPXOBSNTGQHJLFRXMXHHGKPRGOGCNXZMQAZHNOWQGRTOKTCHK",
+        "crib": "TPAINTEDCANVAASTLEWALLSI",
+        "width_idx": 1,
+        "widths": [
+          8,
+          9
+        ],
+        "use_kry": false,
+        "alphabet": "ABCDEFGHIJKLMNOPQRSTUVWXYZ",
+        "mode": 0,
+        "period": 9,
+        "key": "TMCBWEXBD",
+        "sub_on_ct": true,
+        "invert": false,
+        "schedule_id": 210,
+        "order_a": [
+          1,
+          7,
+          0,
+          2,
+          3,
+          6,
+          4,
+          5
+        ],
+        "order_b": [
+          1,
+          4,
+          7,
+          8,
+          2,
+          0,
+          3,
+          5,
+          6
+        ]
+      },
+      "null": {
+        "id": "pair_60_null",
+        "label": "null_shuffle",
+        "source_id": "pair_60_pos",
+        "plaintext": null,
+        "ciphertext": "PXSTGMMOSDJLORPACNZNGZPUTVXQCTXSGHUKQQAAWFXETQUQMUOXTHRLJPBDEHKTXEOWTOZKQXHGRFBHZTKXPBJCPMBZGXBNK",
+        "crib": "TPAINTEDCANVAASTLEWALLSI"
+      }
+    },
+    {
+      "pair_id": "pair_61",
+      "pair_index": 60,
+      "null_first": true,
+      "positive": {
+        "id": "pair_61_pos",
+        "label": "positive",
+        "plaintext": "BELLFOUNDERSPOUREDMOLTENBRONZEINTOCLAYMOLDSBURIEDINDEEPPITSWAITINGDAYSFORTHESLOWCOOLINGTOCOMPLETE",
+        "ciphertext": "QBHVHJMTJERSOWXSRFPXBUXKZBUSPRYUUHABEJEHCSFLXCUBIEBHOKGLRTHIBKZOHRYCBFQJMNBJVPEIMESEHLCELBMEDNMSD",
+        "crib": "TENBRONZEINTOINGDAYSFORT",
+        "width_idx": 3,
+        "widths": [
+          10,
+          11
+        ],
+        "use_kry": false,
+        "alphabet": "ABCDEFGHIJKLMNOPQRSTUVWXYZ",
+        "mode": 2,
+        "period": 5,
+        "key": "CKZEH",
+        "sub_on_ct": true,
+        "invert": false,
+        "schedule_id": 642,
+        "order_a": [
+          6,
+          1,
+          3,
+          9,
+          8,
+          4,
+          5,
+          7,
+          2,
+          0
+        ],
+        "order_b": [
+          1,
+          4,
+          8,
+          9,
+          10,
+          5,
+          2,
+          6,
+          7,
+          0,
+          3
+        ]
+      },
+      "null": {
+        "id": "pair_61_null",
+        "label": "null_shuffle",
+        "source_id": "pair_61_pos",
+        "plaintext": null,
+        "ciphertext": "GSCIKTFDBMAHSEOLSJYFFNBZZHNMESJWECCYOUSJTIRBHEHXBPIKRMPBKMUDSLBVXEEEQUBQBLXURXMERPLCEOVUJBJBRHHHH",
+        "crib": "TENBRONZEINTOINGDAYSFORT"
+      }
+    },
+    {
+      "pair_id": "pair_62",
+      "pair_index": 61,
+      "null_first": true,
+      "positive": {
+        "id": "pair_62_pos",
+        "label": "positive",
+        "plaintext": "QUILTERSPIECEDBRIGHTCALICOSCRAPSINTOSTARPATTERNSSTITCHINGWARMLAYERSFORLONGFROSTYNORTHERNWINTERSIT",
+        "ciphertext": "IZLDAADEPDFAUICZOLGQONQEETCEWRPMLVINVYQAPCXCGYFLHPGCSUJQYDLGERMDKONPUXTAIQTFMJCRIHKRBXLJTLKVYQWQJ",
+        "crib": "ALICOSCRAPSINYERSFORLONG",
+        "width_idx": 0,
+        "widths": [
+          7,
+          8
+        ],
+        "use_kry": true,
+        "alphabet": "KRYPTOSABCDEFGHIJLMNQUVWXZ",
+        "mode": 0,
+        "period": 9,
+        "key": "CNJSHYOKF",
+        "sub_on_ct": true,
+        "invert": false,
+        "schedule_id": 114,
+        "order_a": [
+          1,
+          6,
+          2,
+          0,
+          3,
+          5,
+          4
+        ],
+        "order_b": [
+          2,
+          4,
+          6,
+          3,
+          0,
+          1,
+          5,
+          7
+        ]
+      },
+      "null": {
+        "id": "pair_62_null",
+        "label": "null_shuffle",
+        "source_id": "pair_62_pos",
+        "plaintext": null,
+        "ciphertext": "CGKRFDVUZQYEPOCUCMGCITPGQRMWAENEZFBQXJVIIRXRLJNPPDHALYLDYAQOOJEVQKCWMFKXAUJQALTHEPGDSQCLNTLIDYLIT",
+        "crib": "ALICOSCRAPSINYERSFORLONG"
+      }
+    },
+    {
+      "pair_id": "pair_63",
+      "pair_index": 62,
+      "null_first": false,
+      "positive": {
+        "id": "pair_63_pos",
+        "label": "positive",
+        "plaintext": "GLASSBLOWERSTURNEDMOLTENSANDONIRONPIPESUNTILCLEARVESSELSTHINSHEETSOFLIGHTEMERGEDFROMHOTBRICKOVENS",
+        "ciphertext": "VTRDEIQCYFTSFAKIWXHRCADSCVGMQCUUNXDHUOZQWSAPILNQYDHIPYSDFBOPPWMILAWDHVFUSBGFVRQPMIGMHMOMYCUKEASYS",
+        "crib": "TENSANDONIRONETSOFLIGHTE",
+        "width_idx": 3,
+        "widths": [
+          10,
+          11
+        ],
+        "use_kry": false,
+        "alphabet": "ABCDEFGHIJKLMNOPQRSTUVWXYZ",
+        "mode": 2,
+        "period": 10,
+        "key": "KZOPBGBBWG",
+        "sub_on_ct": false,
+        "invert": true,
+        "schedule_id": 661,
+        "order_a": [
+          3,
+          5,
+          1,
+          4,
+          7,
+          2,
+          0,
+          6,
+          9,
+          8
+        ],
+        "order_b": [
+          10,
+          3,
+          8,
+          9,
+          0,
+          7,
+          6,
+          4,
+          1,
+          5,
+          2
+        ]
+      },
+      "null": {
+        "id": "pair_63_null",
+        "label": "null_shuffle",
+        "source_id": "pair_63_pos",
+        "plaintext": null,
+        "ciphertext": "FZSBHPNTVPUDFWUWYIIMXPCUKISGQAIHAFYOVMKDUSGRHPSDWDPDOTQBCCSYHIEQUSCRXYGMAHCMVNRMDEAOWYQFLILQAFVMS",
+        "crib": "TENSANDONIRONETSOFLIGHTE"
+      }
+    },
+    {
+      "pair_id": "pair_64",
+      "pair_index": 63,
+      "null_first": true,
+      "positive": {
+        "id": "pair_64_pos",
+        "label": "positive",
+        "plaintext": "SAILBOATSLINEDTHEPROTECTEDCOVEATEVENINGTHEIRWHITEHULLSREFLECTEDSTILLINTHEGLASSYBLUEWATERATDUSKNOW",
+        "ciphertext": "OXRSOKXCABVVYDXPXRCEOMDGQNZAUOHYXDNDLRYUJUWPKBRANJJHZKYZJNSXNWTFGHPODCVXSPKWUVGZLYHPGQRVCLUWTDXTX",
+        "crib": "ECTEDCOVEATEVSTILLINTHEG",
+        "width_idx": 1,
+        "widths": [
+          8,
+          9
+        ],
+        "use_kry": true,
+        "alphabet": "KRYPTOSABCDEFGHIJLMNQUVWXZ",
+        "mode": 0,
+        "period": 10,
+        "key": "FLNZCNDJXQ",
+        "sub_on_ct": true,
+        "invert": false,
+        "schedule_id": 310,
+        "order_a": [
+          5,
+          4,
+          6,
+          2,
+          0,
+          1,
+          7,
+          3
+        ],
+        "order_b": [
+          7,
+          5,
+          4,
+          3,
+          6,
+          2,
+          8,
+          0,
+          1
+        ]
+      },
+      "null": {
+        "id": "pair_64_null",
+        "label": "null_shuffle",
+        "source_id": "pair_64_pos",
+        "plaintext": null,
+        "ciphertext": "VONXZHPFMSZJUYLXCRKJKUYPGNGOQEGLLKCNVWXWBTOWGDAJYRVOARCSHSUZCRDXDOPVWBXYXPUNQJZVAXHPTYDKNTUHDXXDR",
+        "crib": "ECTEDCOVEATEVSTILLINTHEG"
+      }
+    },
+    {
+      "pair_id": "pair_65",
+      "pair_index": 64,
+      "null_first": false,
+      "positive": {
+        "id": "pair_65_pos",
+        "label": "positive",
+        "plaintext": "OLDGROWTHREDWOODSCATCHCOASTALFOGINTHEIRHIGHNEEDLESDRIPPINGGALLONSOFFRESHWATERONTOTHEFERNFLOORBELO",
+        "ciphertext": "CMXSPOWGMLTEXTTZIWJPKMWYPWOJMMYYRUMLCSSAVLRVACPMGXDJGDWRNNDNMCJMYKKKSRZNDWULUMWOGGZGDVWUYPRUNIQNR",
+        "crib": "HCOASTALFOGINNSOFFRESHWA",
+        "width_idx": 1,
+        "widths": [
+          8,
+          9
+        ],
+        "use_kry": true,
+        "alphabet": "KRYPTOSABCDEFGHIJLMNQUVWXZ",
+        "mode": 1,
+        "period": 12,
+        "key": "DBYPACHVXHST",
+        "sub_on_ct": false,
+        "invert": true,
+        "schedule_id": 349,
+        "order_a": [
+          6,
+          2,
+          5,
+          0,
+          4,
+          7,
+          3,
+          1
+        ],
+        "order_b": [
+          3,
+          6,
+          7,
+          4,
+          5,
+          1,
+          8,
+          0,
+          2
+        ]
+      },
+      "null": {
+        "id": "pair_65_null",
+        "label": "null_shuffle",
+        "source_id": "pair_65_pos",
+        "plaintext": null,
+        "ciphertext": "OLMYWXGKTWMNWJKXRTREPGZSDPWOMJUULRVMNWPMMADVVDYNYKWUOLIZYWINMDSXDCUMRJNQUTSARGNCYGCMWGPLJMZPGRKSC",
+        "crib": "HCOASTALFOGINNSOFFRESHWA"
+      }
+    },
+    {
+      "pair_id": "pair_66",
+      "pair_index": 65,
+      "null_first": false,
+      "positive": {
+        "id": "pair_66_pos",
+        "label": "positive",
+        "plaintext": "LICHENSCOLONIZEBAREBASALTROCKSONWINDYMOUNTAINPEAKSSLOWLYBREAKINGMINERALSINTOTHEFIRSTLAYEROFSOILIN",
+        "ciphertext": "XFLWQZCJABVPRNDPWJOOXJIAXMWMCCQPTNOIICILNGIGYFECMFYIHSFSYJHEPCOUYTJBWHHPDGJUWZBSYMPWQUITMUADZYRPY",
+        "crib": "SALTROCKSONWIGMINERALSIN",
+        "width_idx": 3,
+        "widths": [
+          10,
+          11
+        ],
+        "use_kry": true,
+        "alphabet": "KRYPTOSABCDEFGHIJLMNQUVWXZ",
+        "mode": 1,
+        "period": 6,
+        "key": "HUQXCC",
+        "sub_on_ct": false,
+        "invert": true,
+        "schedule_id": 709,
+        "order_a": [
+          6,
+          3,
+          9,
+          4,
+          5,
+          7,
+          2,
+          8,
+          0,
+          1
+        ],
+        "order_b": [
+          4,
+          0,
+          7,
+          8,
+          2,
+          5,
+          3,
+          6,
+          10,
+          1,
+          9
+        ]
+      },
+      "null": {
+        "id": "pair_66_null",
+        "label": "null_shuffle",
+        "source_id": "pair_66_pos",
+        "plaintext": null,
+        "ciphertext": "YOSTQMUCFAWMCPRCXYCOFYJJHBZQUPTITMOWDIWVXIGPNZADIHEJYPUQWAJSENYBPXULJILWGCFONSPRMJFHIZMGCHWPYDBIY",
+        "crib": "SALTROCKSONWIGMINERALSIN"
+      }
+    },
+    {
+      "pair_id": "pair_67",
+      "pair_index": 66,
+      "null_first": true,
+      "positive": {
+        "id": "pair_67_pos",
+        "label": "positive",
+        "plaintext": "CORALREEFSBUILDMASSIVELIMESTONESTRUCTURESOVERMILLENNIAPROVIDINGSHELTERFORCOUNTLESSCOLORFULSPECIES",
+        "ciphertext": "VISRRWJQLCEFZJXOUDRNISMJJFXDUFCPVKXOPJQMTJLBZHONDDJQSIXMYPZVVRQARSCKMHDDDCOREYNZWOYGEKUXLNPMWQCCQ",
+        "crib": "ELIMESTONESTRSHELTERFORC",
+        "width_idx": 0,
+        "widths": [
+          7,
+          8
+        ],
+        "use_kry": false,
+        "alphabet": "ABCDEFGHIJKLMNOPQRSTUVWXYZ",
+        "mode": 0,
+        "period": 8,
+        "key": "LYHUBEGZ",
+        "sub_on_ct": false,
+        "invert": true,
+        "schedule_id": 13,
+        "order_a": [
+          5,
+          3,
+          1,
+          0,
+          6,
+          2,
+          4
+        ],
+        "order_b": [
+          7,
+          3,
+          1,
+          4,
+          5,
+          0,
+          2,
+          6
+        ]
+      },
+      "null": {
+        "id": "pair_67_null",
+        "label": "null_shuffle",
+        "source_id": "pair_67_pos",
+        "plaintext": null,
+        "ciphertext": "DLBKOFMNRPOVNIMYSIDCZYZZCJFGXWUNQXRQOESRRFCDJCXQXMREESJUJMCHDOYAIPDRQODCHLJQUZSJLKVPNVXMVKQTWPWDJ",
+        "crib": "ELIMESTONESTRSHELTERFORC"
+      }
+    },
+    {
+      "pair_id": "pair_68",
+      "pair_index": 67,
+      "null_first": true,
+      "positive": {
+        "id": "pair_68_pos",
+        "label": "positive",
+        "plaintext": "ORCHARDWORKERSFILLEDWOVENBASKETSWITHRIPEPEARSANDPLUMSSTORINGTHEBESTFRUITINCOOLSTONECELLARSFORWINT",
+        "ciphertext": "CHLDZYUQHDHCZUQBMSFXIZYHPBQJLBDDGTNRGPOAQBGEIZZXWSDTTUUYBPRJQAYILJLIHLZEOJEHZRCXXIGZQBEEPQJVXYJXU",
+        "crib": "OVENBASKETSWIBESTFRUITIN",
+        "width_idx": 2,
+        "widths": [
+          9,
+          10
+        ],
+        "use_kry": true,
+        "alphabet": "KRYPTOSABCDEFGHIJLMNQUVWXZ",
+        "mode": 0,
+        "period": 11,
+        "key": "XBDGNRYNPTD",
+        "sub_on_ct": true,
+        "invert": true,
+        "schedule_id": 507,
+        "order_a": [
+          3,
+          0,
+          8,
+          2,
+          4,
+          5,
+          7,
+          1,
+          6
+        ],
+        "order_b": [
+          4,
+          3,
+          9,
+          6,
+          2,
+          8,
+          0,
+          7,
+          5,
+          1
+        ]
+      },
+      "null": {
+        "id": "pair_68_null",
+        "label": "null_shuffle",
+        "source_id": "pair_68_pos",
+        "plaintext": null,
+        "ciphertext": "ZZQDZAZCGEQLUQXZPXNIXJJEYLBSLAYLEPTGGHQQDZSOUPVHZHRWJHZXJJUEBFJXYEBMRRDQQUTTDGPHYDIOHBCUBCIIIXBLY",
+        "crib": "OVENBASKETSWIBESTFRUITIN"
+      }
+    },
+    {
+      "pair_id": "pair_69",
+      "pair_index": 68,
+      "null_first": true,
+      "positive": {
+        "id": "pair_69_pos",
+        "label": "positive",
+        "plaintext": "FERRYBOATSCROSSEDFOGGYCHANNELSATDAWNRINGINGBRASSBELLSSOSMALLROWBOATSKNEWTHEIRCOURSEINLOWVISIBILIT",
+        "ciphertext": "KLEBRKEVUYLFQPQXRYYYRVMIYSQRUVIUTXVNQWNQTSCUHBTQAEXPYIKFVVFYSDAWPRSWKCVRLNVJAZGLZGEHLBMGFHLJKRMFF",
+        "crib": "YCHANNELSATDABOATSKNEWTH",
+        "width_idx": 1,
+        "widths": [
+          8,
+          9
+        ],
+        "use_kry": false,
+        "alphabet": "ABCDEFGHIJKLMNOPQRSTUVWXYZ",
+        "mode": 2,
+        "period": 9,
+        "key": "URWINSJTB",
+        "sub_on_ct": false,
+        "invert": true,
+        "schedule_id": 273,
+        "order_a": [
+          3,
+          4,
+          7,
+          0,
+          5,
+          1,
+          2,
+          6
+        ],
+        "order_b": [
+          3,
+          8,
+          1,
+          7,
+          6,
+          5,
+          2,
+          0,
+          4
+        ]
+      },
+      "null": {
+        "id": "pair_69_null",
+        "label": "null_shuffle",
+        "source_id": "pair_69_pos",
+        "plaintext": null,
+        "ciphertext": "ZLTXEVCLFNWFPKWQILVKFYJVUAHHQRVBKDNLMIVEVMIYGZQFYNWFJLBRMXYFSRRBGQRSSRUQQVAYLETUVURTPGKKEYXCAPYHS",
+        "crib": "YCHANNELSATDABOATSKNEWTH"
+      }
+    },
+    {
+      "pair_id": "pair_70",
+      "pair_index": 69,
+      "null_first": false,
+      "positive": {
+        "id": "pair_70_pos",
+        "label": "positive",
+        "plaintext": "RAILWAYSURVEYORSCHAINEDGRADIENTSTHROUGHSTEEPCANYONSTOLAYIRONTRACKSCONNECTINGCOASTALPORTSANDMINESW",
+        "ciphertext": "TTOPSNDYBXZJZYJWJPRCBSOKWFBLEOTSNXABQZXWDHOXXUHLBUXHGREAPAPNZBTPABFZJQQAOSMFOKYEWFZBNKQYTYDQATQPW",
+        "crib": "EDGRADIENTSTHCKSCONNECTI",
+        "width_idx": 3,
+        "widths": [
+          10,
+          11
+        ],
+        "use_kry": true,
+        "alphabet": "KRYPTOSABCDEFGHIJLMNQUVWXZ",
+        "mode": 0,
+        "period": 5,
+        "key": "NRXWH",
+        "sub_on_ct": true,
+        "invert": false,
+        "schedule_id": 674,
+        "order_a": [
+          2,
+          6,
+          5,
+          0,
+          4,
+          1,
+          7,
+          8,
+          3,
+          9
+        ],
+        "order_b": [
+          1,
+          8,
+          0,
+          5,
+          3,
+          2,
+          4,
+          9,
+          10,
+          6,
+          7
+        ]
+      },
+      "null": {
+        "id": "pair_70_null",
+        "label": "null_shuffle",
+        "source_id": "pair_70_pos",
+        "plaintext": null,
+        "ciphertext": "QYOBQPOPMYZBQBEASWYHRKXNJXJOJXOAPRHTTAHUPSPZTJFPCSQKXFDQTDXBWAAABNQFKWSNZYZLEUZEYGTWLFDZOBBONXBWT",
+        "crib": "EDGRADIENTSTHCKSCONNECTI"
+      }
+    },
+    {
+      "pair_id": "pair_71",
+      "pair_index": 70,
+      "null_first": false,
+      "positive": {
+        "id": "pair_71_pos",
+        "label": "positive",
+        "plaintext": "STONEBUILDERSCUTGRANITEBLOCKSBYHANDANDFITTEDTHEMTOGETHERWITHOUTMORTARSOHIGHWALLSSURVIVEDQUAKESNOW",
+        "ciphertext": "LDENXDGAPXKILKZMLXEXJXHZHATPBZHCQIDIUZFXZJPDMEWLIXAZBCPTDSDYNJQRWTBMJCYYLMELRFICYAPCPRZWMZCNFPDPE",
+        "crib": "TEBLOCKSBYHANMORTARSOHIG",
+        "width_idx": 2,
+        "widths": [
+          9,
+          10
+        ],
+        "use_kry": true,
+        "alphabet": "KRYPTOSABCDEFGHIJLMNQUVWXZ",
+        "mode": 0,
+        "period": 11,
+        "key": "TSOYWWPHWYN",
+        "sub_on_ct": true,
+        "invert": true,
+        "schedule_id": 507,
+        "order_a": [
+          5,
+          4,
+          1,
+          6,
+          8,
+          7,
+          0,
+          3,
+          2
+        ],
+        "order_b": [
+          5,
+          3,
+          6,
+          8,
+          1,
+          7,
+          0,
+          9,
+          2,
+          4
+        ]
+      },
+      "null": {
+        "id": "pair_71_null",
+        "label": "null_shuffle",
+        "source_id": "pair_71_pos",
+        "plaintext": null,
+        "ciphertext": "HXIJNBFLIYLMRQZEXPTHCDCLELXLJMDPAMPHXXUCWNDQPDYYZXRZECTYDSZWZBLMIIZFBZMRACKDJTAECZGJPNIPEPAFWXPDK",
+        "crib": "TEBLOCKSBYHANMORTARSOHIG"
+      }
+    },
+    {
+      "pair_id": "pair_72",
+      "pair_index": 71,
+      "null_first": true,
+      "positive": {
+        "id": "pair_72_pos",
+        "label": "positive",
+        "plaintext": "SCRIBEWORKSHOPSCOPIEDMEDICALTREATISESONVELLUMSCROLLSPRESERVINGOBSERVATIONSOFHERBSANDFEVERSFORAGES",
+        "ciphertext": "ZZYDWCWWRBMAHKAEWIYHNWZSWIFSAKQRRRNYRYBJFJXFYHIIOZYHDVFAYHSDCTBHSWGKTOHGUZWDSFGXUGTOFZFUJNURFEGJD",
+        "crib": "MEDICALTREATIBSERVATIONS",
+        "width_idx": 0,
+        "widths": [
+          7,
+          8
+        ],
+        "use_kry": false,
+        "alphabet": "ABCDEFGHIJKLMNOPQRSTUVWXYZ",
+        "mode": 1,
+        "period": 10,
+        "key": "LGLZOJFNUJ",
+        "sub_on_ct": false,
+        "invert": true,
+        "schedule_id": 53,
+        "order_a": [
+          2,
+          0,
+          1,
+          6,
+          5,
+          3,
+          4
+        ],
+        "order_b": [
+          5,
+          4,
+          3,
+          2,
+          7,
+          6,
+          0,
+          1
+        ]
+      },
+      "null": {
+        "id": "pair_72_null",
+        "label": "null_shuffle",
+        "source_id": "pair_72_pos",
+        "plaintext": null,
+        "ciphertext": "UYJWWFFFFFEHDTDDWWHYIDFHKKZYWBZNXAUZCRSHYRZOYTGWARDKGAZFORNWSMCHRWBJFIQHYAVJGIUXOTGJYSSSZUGIHNREB",
+        "crib": "MEDICALTREATIBSERVATIONS"
+      }
+    },
+    {
+      "pair_id": "pair_73",
+      "pair_index": 72,
+      "null_first": true,
+      "positive": {
+        "id": "pair_73_pos",
+        "label": "positive",
+        "plaintext": "WHEELWRIGHTSSHRUNKHEATEDIRONTIRESONTOWOODENSPOKEWHEELSCOOLINGTHEMQUICKLYWITHWATERTOLOCKTHEJOINTSI",
+        "ciphertext": "SZDSPWYRQVYSPZLXFZSMRDUCDYIODQUZLVSOZPBEGVMOQIWTSOUBTIGOHNWYJAXASOHNZBSHWZUVCKQQXYYTFNZBDNNDRFTZN",
+        "crib": "TEDIRONTIRESOEMQUICKLYWI",
+        "width_idx": 2,
+        "widths": [
+          9,
+          10
+        ],
+        "use_kry": true,
+        "alphabet": "KRYPTOSABCDEFGHIJLMNQUVWXZ",
+        "mode": 2,
+        "period": 10,
+        "key": "VOCAZZSOEM",
+        "sub_on_ct": false,
+        "invert": true,
+        "schedule_id": 565,
+        "order_a": [
+          2,
+          7,
+          6,
+          4,
+          5,
+          3,
+          8,
+          0,
+          1
+        ],
+        "order_b": [
+          5,
+          0,
+          1,
+          7,
+          2,
+          8,
+          3,
+          6,
+          4,
+          9
+        ]
+      },
+      "null": {
+        "id": "pair_73_null",
+        "label": "null_shuffle",
+        "source_id": "pair_73_pos",
+        "plaintext": null,
+        "ciphertext": "LYQSTSOAAQFDYQDQJKPYXUBUSCWODZNZIBIFZZVPMYSROUCENDZWUNTPOQHWDYVVYMZNHZVOTLRXGHISDSOSNRXBFGZZNBTSW",
+        "crib": "TEDIRONTIRESOEMQUICKLYWI"
+      }
+    },
+    {
+      "pair_id": "pair_74",
+      "pair_index": 73,
+      "null_first": true,
+      "positive": {
+        "id": "pair_74_pos",
+        "label": "positive",
+        "plaintext": "TELEGRAPHOPERATORSTAPPEDRHYTHMICMORSECODEPULSESALONGCOPPERWIRESSENDINGURGENTWEATHERWARNINGSFASTTO",
+        "ciphertext": "QDCIZABWKKRNLLCUQXZCVLZXRVZLKQCZBBYYHGPOAZCPVFOEDGARZLGXXKPYMWWVDTDLMFLAPHTZKJJGDHLPFGPORGOAUFAKB",
+        "crib": "PEDRHYTHMICMOSENDINGURGE",
+        "width_idx": 2,
+        "widths": [
+          9,
+          10
+        ],
+        "use_kry": true,
+        "alphabet": "KRYPTOSABCDEFGHIJLMNQUVWXZ",
+        "mode": 2,
+        "period": 8,
+        "key": "POYYIQXS",
+        "sub_on_ct": true,
+        "invert": false,
+        "schedule_id": 558,
+        "order_a": [
+          1,
+          8,
+          2,
+          3,
+          6,
+          0,
+          5,
+          7,
+          4
+        ],
+        "order_b": [
+          6,
+          5,
+          1,
+          0,
+          2,
+          8,
+          3,
+          7,
+          4,
+          9
+        ]
+      },
+      "null": {
+        "id": "pair_74_null",
+        "label": "null_shuffle",
+        "source_id": "pair_74_pos",
+        "plaintext": null,
+        "ciphertext": "AGZLLNXGPPLZKZXKTQLHUXEFQZGJBZYRADWKGLZFAOUDBLWVFMYPPVMAGOCZCDQBXTYRHDPKICRWOLZPKHFCACRVAJVGDOLBK",
+        "crib": "PEDRHYTHMICMOSENDINGURGE"
+      }
+    },
+    {
+      "pair_id": "pair_75",
+      "pair_index": 74,
+      "null_first": false,
+      "positive": {
+        "id": "pair_75_pos",
+        "label": "positive",
+        "plaintext": "PHOTOGRAPHERSCOATEDGLASSPLATESWITHLIGHTSENSITIVESILVERSALTSCAPTURINGSHARPPORTRAITSOFMOUNTAINTOWNS",
+        "ciphertext": "ZUPHFSMHXTLYOUBECXINUKRXCMAPZMFXTTXLMCWPQLNPKOWDSONBOOSIPXZMIBTSROKOPPMWXGAXFHJTAKWPEZJKKUXXUZWPC",
+        "crib": "ASSPLATESWITHURINGSHARPP",
+        "width_idx": 2,
+        "widths": [
+          9,
+          10
+        ],
+        "use_kry": false,
+        "alphabet": "ABCDEFGHIJKLMNOPQRSTUVWXYZ",
+        "mode": 2,
+        "period": 12,
+        "key": "VPMHFDYWWSDV",
+        "sub_on_ct": false,
+        "invert": true,
+        "schedule_id": 477,
+        "order_a": [
+          4,
+          0,
+          3,
+          8,
+          6,
+          1,
+          7,
+          2,
+          5
+        ],
+        "order_b": [
+          9,
+          5,
+          1,
+          3,
+          6,
+          8,
+          4,
+          2,
+          0,
+          7
+        ]
+      },
+      "null": {
+        "id": "pair_75_null",
+        "label": "null_shuffle",
+        "source_id": "pair_75_pos",
+        "plaintext": null,
+        "ciphertext": "ZMXMWPESPAZBOPOZCLPATKNOKTXHKMHAFKMXZPIEPUIOPFXOKXWOKNNLMZGQTLPBSBTCPDXTXJMWSUUXWHOFUICRCYUWRJXSX",
+        "crib": "ASSPLATESWITHURINGSHARPP"
+      }
+    },
+    {
+      "pair_id": "pair_76",
+      "pair_index": 75,
+      "null_first": false,
+      "positive": {
+        "id": "pair_76_pos",
+        "label": "positive",
+        "plaintext": "HARBORPILOTSREADCHANGINGWATERCOLORANDWAVEANGLESTONAVIGATEHEAVYCARGOSHIPSSAFELYOVERHIDDENSANDBARSS",
+        "ciphertext": "TZQGFLXCQYJKOZYMCOPTBQRDBYYRYBSZJQAZYVOJEYQZDMHCKGXSUVYEYDZXXSVFAHWOZCKTTYFGWPQABWSTBTDIPVZZLFZYA",
+        "crib": "INGWATERCOLORARGOSHIPSSA",
+        "width_idx": 0,
+        "widths": [
+          7,
+          8
+        ],
+        "use_kry": true,
+        "alphabet": "KRYPTOSABCDEFGHIJLMNQUVWXZ",
+        "mode": 1,
+        "period": 5,
+        "key": "DJGCC",
+        "sub_on_ct": false,
+        "invert": false,
+        "schedule_id": 128,
+        "order_a": [
+          4,
+          0,
+          6,
+          5,
+          3,
+          1,
+          2
+        ],
+        "order_b": [
+          7,
+          0,
+          2,
+          5,
+          4,
+          6,
+          3,
+          1
+        ]
+      },
+      "null": {
+        "id": "pair_76_null",
+        "label": "null_shuffle",
+        "source_id": "pair_76_pos",
+        "plaintext": null,
+        "ciphertext": "TYQLWBPPCQYTQRGZFGDLKXSRBAYXJEUKXYPYAZQQYZXWYZBYTOKAZCASTFYJZIOZCVHHZSEDGMQVBZBTTCVDVFYOJSWDYOFZM",
+        "crib": "INGWATERCOLORARGOSHIPSSA"
+      }
+    },
+    {
+      "pair_id": "pair_77",
+      "pair_index": 76,
+      "null_first": true,
+      "positive": {
+        "id": "pair_77_pos",
+        "label": "positive",
+        "plaintext": "BEAVERFAMILIESPACKEDMUDANDWILLOWBRANCHESACROSSSHALLOWBROOKSCREATINGQUIETPONDSTHATSHELTEREDMINNOWS",
+        "ciphertext": "XMSEKKHVXLRFDQWOWOWCNOVCSJAZUZQBWYCZTKRYAARKZOOHMNLDBPWNXACUVFWLVWMDJZQJACUDEKVFJVIAVROQJPYZGWUJR",
+        "crib": "UDANDWILLOWBRTINGQUIETPO",
+        "width_idx": 0,
+        "widths": [
+          7,
+          8
+        ],
+        "use_kry": false,
+        "alphabet": "ABCDEFGHIJKLMNOPQRSTUVWXYZ",
+        "mode": 1,
+        "period": 7,
+        "key": "NJDNNRW",
+        "sub_on_ct": false,
+        "invert": false,
+        "schedule_id": 40,
+        "order_a": [
+          6,
+          4,
+          3,
+          5,
+          0,
+          1,
+          2
+        ],
+        "order_b": [
+          6,
+          2,
+          5,
+          0,
+          4,
+          7,
+          3,
+          1
+        ]
+      },
+      "null": {
+        "id": "pair_77_null",
+        "label": "null_shuffle",
+        "source_id": "pair_77_pos",
+        "plaintext": null,
+        "ciphertext": "XDCJVZQFSQWUKDHREAKJCUOORXMDZROVLFKNVUHJYICJBZRWJAAZLJBWNAWLUEKCZTOVGKOWDPFQNARWSMPWMYVVAXYZVCQOW",
+        "crib": "UDANDWILLOWBRTINGQUIETPO"
+      }
+    },
+    {
+      "pair_id": "pair_78",
+      "pair_index": 77,
+      "null_first": false,
+      "positive": {
+        "id": "pair_78_pos",
+        "label": "positive",
+        "plaintext": "BALLOONPILOTSHEATEDAIRWITHSTRAWFIRESRISINGGENTLYABOVEGREENFIELDSASQUIETWINDSCARRIEDTHEMTOWARDHILL",
+        "ciphertext": "ELZDNROINYGWDJWOYSJAQYMWMWSZRXLJZIDUVKZJFGDMCULZFYPYVEKYEFYUGJUCQFSMNDHUQHVGFVSXQWWJVFQONUVTTDQFB",
+        "crib": "RWITHSTRAWFIRSASQUIETWIN",
+        "width_idx": 2,
+        "widths": [
+          9,
+          10
+        ],
+        "use_kry": false,
+        "alphabet": "ABCDEFGHIJKLMNOPQRSTUVWXYZ",
+        "mode": 0,
+        "period": 9,
+        "key": "VQCYQRSFA",
+        "sub_on_ct": false,
+        "invert": false,
+        "schedule_id": 400,
+        "order_a": [
+          1,
+          0,
+          5,
+          7,
+          2,
+          3,
+          4,
+          8,
+          6
+        ],
+        "order_b": [
+          9,
+          1,
+          7,
+          8,
+          6,
+          2,
+          5,
+          4,
+          3,
+          0
+        ]
+      },
+      "null": {
+        "id": "pair_78_null",
+        "label": "null_shuffle",
+        "source_id": "pair_78_pos",
+        "plaintext": null,
+        "ciphertext": "TZEMIUYQWFFLYDXWANVFVHWORGMZQJJULMGQWDEBSQSVJPTWONKNZDZYGYSXSFJVVVDKZFEQOFRYUQNJYCYUMUJHUCGDWFDLI",
+        "crib": "RWITHSTRAWFIRSASQUIETWIN"
+      }
+    },
+    {
+      "pair_id": "pair_79",
+      "pair_index": 78,
+      "null_first": true,
+      "positive": {
+        "id": "pair_79_pos",
+        "label": "positive",
+        "plaintext": "MANGROVEROOTSTANGLEALONGBRACKISHSHORELINESTRAPPINGRIVERSILTANDPROTECTINGINLANDVILLAGESFROMSTORMSW",
+        "ciphertext": "EGJSMXTOINPIRPAIOUYIASIULNIRJUAAKHIFOWXZLRRUUPNVPKPRPZQSLWEDALOJMNSZJVNANISIGMLIUKMEZUATUPOTZREUA",
+        "crib": "ONGBRACKISHSHROTECTINGIN",
+        "width_idx": 3,
+        "widths": [
+          10,
+          11
+        ],
+        "use_kry": true,
+        "alphabet": "KRYPTOSABCDEFGHIJLMNQUVWXZ",
+        "mode": 2,
+        "period": 5,
+        "key": "XKHJF",
+        "sub_on_ct": true,
+        "invert": true,
+        "schedule_id": 739,
+        "order_a": [
+          7,
+          9,
+          5,
+          8,
+          1,
+          0,
+          6,
+          3,
+          2,
+          4
+        ],
+        "order_b": [
+          2,
+          9,
+          6,
+          4,
+          7,
+          10,
+          5,
+          1,
+          3,
+          8,
+          0
+        ]
+      },
+      "null": {
+        "id": "pair_79_null",
+        "label": "null_shuffle",
+        "source_id": "pair_79_pos",
+        "plaintext": null,
+        "ciphertext": "PSORKIXAZOFUUPIJUURNIEEPZPUIMUPJTOZVVHWNOUOAEAPWQNMUSSUAIZLNZAELLIGTXMSIRIGKJIKSRAIPNTRRADLLNJAYM",
+        "crib": "ONGBRACKISHSHROTECTINGIN"
+      }
+    },
+    {
+      "pair_id": "pair_80",
+      "pair_index": 79,
+      "null_first": false,
+      "positive": {
+        "id": "pair_80_pos",
+        "label": "positive",
+        "plaintext": "BRIDGEENGINEERSANCHOREDSTEELCABLESINBEDROCKTOWERSHOLDINGTHEWIDEHIGHWAYSTEADYAGAINSTGALEFORCEWINDS",
+        "ciphertext": "GKXJYJQTWUUATYGURBBZCXKWXAGFZZKXJKYHFTHAKNGEPBACYZRLWYGUERZYGKXKDWDKOAXVLIOXMGKWQAOCUWHOEIXZLLYNJ",
+        "crib": "EDSTEELCABLESHIGHWAYSTEA",
+        "width_idx": 0,
+        "widths": [
+          7,
+          8
+        ],
+        "use_kry": false,
+        "alphabet": "ABCDEFGHIJKLMNOPQRSTUVWXYZ",
+        "mode": 2,
+        "period": 7,
+        "key": "HXHKEUG",
+        "sub_on_ct": true,
+        "invert": true,
+        "schedule_id": 75,
+        "order_a": [
+          0,
+          5,
+          6,
+          3,
+          1,
+          2,
+          4
+        ],
+        "order_b": [
+          1,
+          5,
+          7,
+          4,
+          3,
+          6,
+          2,
+          0
+        ]
+      },
+      "null": {
+        "id": "pair_80_null",
+        "label": "null_shuffle",
+        "source_id": "pair_80_pos",
+        "plaintext": null,
+        "ciphertext": "ALXEWFVOZYDIKJJOBKQUGDGYJWGRIMHWXCNBRHUCRWGZXABYXZKGWOUKEKZZATUUKKYKYLXOCTJYTYGPNQLXGAEHXXAKFWLZA",
+        "crib": "EDSTEELCABLESHIGHWAYSTEA"
+      }
+    }
+  ]
+}

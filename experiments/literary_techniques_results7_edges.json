@@ -1,0 +1,108 @@
+[
+  {
+    "name": "Exp 31 (Strategy 1 edge): Single Adjacent-Swap Typo (all 96 swaps) x Sub/Rot",
+    "elapsed_sec": 0.83,
+    "total_evals": 25344,
+    "best": {
+      "matches": -1,
+      "cv": -1,
+      "ioc": 0.0,
+      "meta": ""
+    }
+  },
+  {
+    "name": "Exp 32 (Strategy 2 edge): Heterogeneous Hybrid (K3 Rotation x Weltzeituhr)",
+    "elapsed_sec": 0.12,
+    "total_evals": 748800,
+    "best": {
+      "matches": 8,
+      "ioc": 0.03415,
+      "meta": "KRY/vbeau/rotCW_4x25+w_full_CW_s23/sh=24",
+      "sample": "YAEGGAKLZIJLWVHKREVZYISEUGNVHSEAHTMKMOCFNXUSXIUMTSLZZUWTBODOIQZLEROQNCWACNUUKPGEXTRDSXYPSHDIJSHHB"
+    }
+  },
+  {
+    "name": "Exp 33 (Strategy 3 edge): 96+1 Anchor-Isolation x Exact 96 K3 Double Rotations",
+    "elapsed_sec": 0.41,
+    "unique_96_perms": 25,
+    "total_evals": 12000,
+    "best": {
+      "matches": -1,
+      "cv": -1,
+      "ioc": 0.0,
+      "meta": ""
+    }
+  },
+  {
+    "name": "Exp 34 (Strategy 4 edge): Pre-1990 Manual-Style Variants (RTL/Bottom-Up/Rev-Mysz)",
+    "elapsed_sec": 0.44,
+    "unique_variants": 168,
+    "total_evals": 11088,
+    "best": {
+      "matches": 17,
+      "cv": 5,
+      "ioc": 0.03608,
+      "meta": "STD/vig/ANTIPODES_rtl0_bu1_rm0_inv/p=12",
+      "key": "IAPQADILNFKJ",
+      "sample": "MLCCGVXZTCARIWYGGFYYPEASTNOYTHKESWHTPAPAFKXEWJMLLZTSQQMONRCNDQIBZRLINJLQCKSYTFKGXWULKVOLLAGHXNFLD"
+    }
+  },
+  {
+    "name": "Exp 35 (Strategy 5 edge): Exact Structural Fingerprint of 15 Same-PT Pairs",
+    "elapsed_sec": 0.0001,
+    "total_evals": 676,
+    "num_same_pt_pairs": 13,
+    "zero_diff_pairs": [
+      {
+        "pt": "R",
+        "pos": [
+          27,
+          65
+        ],
+        "dist": 38,
+        "ct": [
+          "P",
+          "P"
+        ],
+        "diff_std": 0,
+        "diff_kry": 0
+      }
+    ],
+    "east_dist9_std_diffs": [
+      1,
+      25,
+      1,
+      23
+    ],
+    "east_dist9_kry_diffs": [
+      1,
+      9,
+      5,
+      10
+    ],
+    "std_diff_counts": {
+      "1": 3,
+      "3": 2,
+      "25": 1,
+      "19": 1,
+      "18": 1
+    },
+    "kry_diff_counts": {
+      "5": 3,
+      "10": 2,
+      "9": 1,
+      "11": 1,
+      "1": 1
+    },
+    "best_linear_slope_std": {
+      "hits": 2,
+      "slope": 25,
+      "out_of": 13
+    },
+    "best_linear_slope_kry": {
+      "hits": 2,
+      "slope": 4,
+      "out_of": 13
+    }
+  }
+]

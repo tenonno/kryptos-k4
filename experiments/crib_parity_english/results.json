@@ -1,0 +1,53 @@
+{
+  "reference": "https://www.kryptosbot.com/crib-parity",
+  "groups": {
+    "E": 1,
+    "A": 0,
+    "S": 1,
+    "T": 0,
+    "N": 0,
+    "O": 1,
+    "R": 1,
+    "H": 1,
+    "B": 1,
+    "L": 0,
+    "I": 1,
+    "C": 0,
+    "K": 0
+  },
+  "partitions": 1716,
+  "train_sha256": "c298b4ddf63a94adad2d81af277613e2e743b07adf66aeba39efcce537bc5e71",
+  "bit_odd_cipher_count": 30,
+  "same_letter_pairs": 13,
+  "independent_equalities": 11,
+  "score_real": -50.034621023294534,
+  "null": {
+    "0": -56.76195786538322,
+    "0.01": -54.18915672970879,
+    "0.05": -53.384061853151884,
+    "0.5": -51.33302512463546,
+    "0.95": -49.2341011295785,
+    "0.99": -48.37197212671502,
+    "1": -45.69144081632933
+  },
+  "null_n": 19999,
+  "p_upper": 0.1529,
+  "positive": {
+    "0": -54.11769566609341,
+    "0.01": -53.00953206545286,
+    "0.05": -51.91592876555822,
+    "0.5": -49.86038180728683,
+    "0.95": -47.65293940846187,
+    "0.99": -47.085257878963674,
+    "1": -46.817564620636205
+  },
+  "positive_n": 500,
+  "positive_draws": 14950,
+  "power_at_1_percent": 67,
+  "power_at_5_percent": 151,
+  "conditional_allowed": {
+    "14": "ACDFGJKLMNPQTUVWXYZ",
+    "40": "ACDFGJKLMNPQTUVWXYZ",
+    "62": "BDEFGHIJMOPQRSUVWXYZ"
+  }
+}

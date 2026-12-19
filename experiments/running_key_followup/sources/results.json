@@ -1,0 +1,1403 @@
+{
+  "protocol": {
+    "max_threads": 2,
+    "modes_12": [
+      "KRYPTOS/vigenere/fwd",
+      "KRYPTOS/vigenere/rev",
+      "KRYPTOS/beaufort/fwd",
+      "KRYPTOS/beaufort/rev",
+      "KRYPTOS/variant/fwd",
+      "KRYPTOS/variant/rev",
+      "STD/vigenere/fwd",
+      "STD/vigenere/rev",
+      "STD/beaufort/fwd",
+      "STD/beaufort/rev",
+      "STD/variant/fwd",
+      "STD/variant/rev"
+    ],
+    "fit_crib": "BERLINCLOCK (0-based 63..73, len 11)",
+    "heldout_crib": "EASTNORTHEAST (0-based 21..33, len 13)",
+    "predesignated_diagnostics": "EAST_1 (21..24), EAST_2 (30..33), EAST_both (8 chars) \u2014 NEVER trained on",
+    "tie_break": "(-bc_matches, mode_idx asc, offset asc)",
+    "null_seed": "0x534f555243455331",
+    "n_shuffles_exact": 500,
+    "n_shuffles_1indel": 200
+  },
+  "part_a_exact_scans": {
+    "cia_ike_1959_alpha": {
+      "label": "Candidate 1 (NEW \u2014 CIA Langley 1959 Cornerstone, A-Z)",
+      "status_tag": "new_establishment_doc",
+      "chars": 1791,
+      "observed": {
+        "n_windows": 1695,
+        "total_evals": 20340,
+        "max_bc": 5,
+        "n_top_ties": 1,
+        "top1": {
+          "mode_idx": 9,
+          "mode": "STD/beaufort/rev",
+          "offset": 714,
+          "bc": 5,
+          "ene": 0,
+          "east1_diag": 0,
+          "east2_diag": 0,
+          "east_both_diag": 0
+        },
+        "max_ene_among_ties": 0,
+        "mean_ene_among_ties": 0.0,
+        "max_east_both_among_ties": 0,
+        "ties_sample": [
+          {
+            "mode_idx": 9,
+            "mode": "STD/beaufort/rev",
+            "offset": 714,
+            "bc": 5,
+            "ene": 0,
+            "east1_diag": 0,
+            "east2_diag": 0,
+            "east_both_diag": 0
+          }
+        ],
+        "bc_hist": [
+          12437,
+          6330,
+          1386,
+          168,
+          18,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "bc_exact_11_count": 0
+      },
+      "positive_recovery_disjoint": {
+        "tested": 12,
+        "passed_in_bc11_ties": 12,
+        "passed_strict_top1": 12,
+        "pass_rate": 1.0
+      },
+      "matched_null_500": {
+        "n_shuffles": 500,
+        "p_max_bc": 0.41118,
+        "p_lex_bc_top1_ene": 0.41118,
+        "p_lex_bc_max_ene_ties": 0.41118,
+        "p_top1_ene_marginal": 1.0,
+        "p_max_east_both_marginal": 1.0,
+        "null_max_bc_mean": 4.426,
+        "null_max_bc_dist": {
+          "3": 5,
+          "4": 290,
+          "5": 192,
+          "6": 13
+        }
+      },
+      "elapsed_sec": 0.42
+    },
+    "cia_ike_1959_sanborn_x": {
+      "label": "Candidate 1 (NEW \u2014 CIA Langley 1959 Cornerstone, Sanborn X-period)",
+      "status_tag": "new_establishment_doc_x_repr",
+      "chars": 1811,
+      "observed": {
+        "n_windows": 1715,
+        "total_evals": 20580,
+        "max_bc": 4,
+        "n_top_ties": 18,
+        "top1": {
+          "mode_idx": 1,
+          "mode": "KRYPTOS/vigenere/rev",
+          "offset": 947,
+          "bc": 4,
+          "ene": 1,
+          "east1_diag": 0,
+          "east2_diag": 1,
+          "east_both_diag": 1
+        },
+        "max_ene_among_ties": 1,
+        "mean_ene_among_ties": 0.3889,
+        "max_east_both_among_ties": 1,
+        "ties_sample": [
+          {
+            "mode_idx": 1,
+            "mode": "KRYPTOS/vigenere/rev",
+            "offset": 947,
+            "bc": 4,
+            "ene": 1,
+            "east1_diag": 0,
+            "east2_diag": 1,
+            "east_both_diag": 1
+          },
+          {
+            "mode_idx": 1,
+            "mode": "KRYPTOS/vigenere/rev",
+            "offset": 1219,
+            "bc": 4,
+            "ene": 0,
+            "east1_diag": 0,
+            "east2_diag": 0,
+            "east_both_diag": 0
+          },
+          {
+            "mode_idx": 1,
+            "mode": "KRYPTOS/vigenere/rev",
+            "offset": 1565,
+            "bc": 4,
+            "ene": 0,
+            "east1_diag": 0,
+            "east2_diag": 0,
+            "east_both_diag": 0
+          },
+          {
+            "mode_idx": 3,
+            "mode": "KRYPTOS/beaufort/rev",
+            "offset": 315,
+            "bc": 4,
+            "ene": 0,
+            "east1_diag": 0,
+            "east2_diag": 0,
+            "east_both_diag": 0
+          },
+          {
+            "mode_idx": 3,
+            "mode": "KRYPTOS/beaufort/rev",
+            "offset": 605,
+            "bc": 4,
+            "ene": 0,
+            "east1_diag": 0,
+            "east2_diag": 0,
+            "east_both_diag": 0
+          },
+          {
+            "mode_idx": 3,
+            "mode": "KRYPTOS/beaufort/rev",
+            "offset": 872,
+            "bc": 4,
+            "ene": 0,
+            "east1_diag": 0,
+            "east2_diag": 0,
+            "east_both_diag": 0
+          },
+          {
+            "mode_idx": 3,
+            "mode": "KRYPTOS/beaufort/rev",
+            "offset": 1616,
+            "bc": 4,
+            "ene": 1,
+            "east1_diag": 0,
+            "east2_diag": 0,
+            "east_both_diag": 0
+          },
+          {
+            "mode_idx": 4,
+            "mode": "KRYPTOS/variant/fwd",
+            "offset": 1130,
+            "bc": 4,
+            "ene": 1,
+            "east1_diag": 0,
+            "east2_diag": 0,
+            "east_both_diag": 0
+          },
+          {
+            "mode_idx": 4,
+            "mode": "KRYPTOS/variant/fwd",
+            "offset": 1403,
+            "bc": 4,
+            "ene": 0,
+            "east1_diag": 0,
+            "east2_diag": 0,
+            "east_both_diag": 0
+          },
+          {
+            "mode_idx": 5,
+            "mode": "KRYPTOS/variant/rev",
+            "offset": 620,
+            "bc": 4,
+            "ene": 1,
+            "east1_diag": 1,
+            "east2_diag": 0,
+            "east_both_diag": 1
+          },
+          {
+            "mode_idx": 6,
+            "mode": "STD/vigenere/fwd",
+            "offset": 227,
+            "bc": 4,
+            "ene": 1,
+            "east1_diag": 0,
+            "east2_diag": 0,
+            "east_both_diag": 0
+          },
+          {
+            "mode_idx": 6,
+            "mode": "STD/vigenere/fwd",
+            "offset": 698,
+            "bc": 4,
+            "ene": 0,
+            "east1_diag": 0,
+            "east2_diag": 0,
+            "east_both_diag": 0
+          },
+          {
+            "mode_idx": 6,
+            "mode": "STD/vigenere/fwd",
+            "offset": 1561,
+            "bc": 4,
+            "ene": 0,
+            "east1_diag": 0,
+            "east2_diag": 0,
+            "east_both_diag": 0
+          },
+          {
+            "mode_idx": 6,
+            "mode": "STD/vigenere/fwd",
+            "offset": 1578,
+            "bc": 4,
+            "ene": 1,
+            "east1_diag": 0,
+            "east2_diag": 1,
+            "east_both_diag": 1
+          },
+          {
+            "mode_idx": 8,
+            "mode": "STD/beaufort/fwd",
+            "offset": 952,
+            "bc": 4,
+            "ene": 1,
+            "east1_diag": 0,
+            "east2_diag": 0,
+            "east_both_diag": 0
+          }
+        ],
+        "bc_hist": [
+          12634,
+          6359,
+          1401,
+          168,
+          18,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "bc_exact_11_count": 0
+      },
+      "positive_recovery_disjoint": {
+        "tested": 12,
+        "passed_in_bc11_ties": 12,
+        "passed_strict_top1": 12,
+        "pass_rate": 1.0
+      },
+      "matched_null_500": {
+        "n_shuffles": 500,
+        "p_max_bc": 0.99202,
+        "p_lex_bc_top1_ene": 0.62475,
+        "p_lex_bc_max_ene_ties": 0.93812,
+        "p_top1_ene_marginal": 0.37924,
+        "p_max_east_both_marginal": 0.64471,
+        "null_max_bc_mean": 4.436,
+        "null_max_bc_dist": {
+          "3": 4,
+          "4": 288,
+          "5": 194,
+          "6": 14
+        }
+      },
+      "elapsed_sec": 0.42
+    },
+    "cia_jfk_1961_alpha": {
+      "label": "Candidate 1 (NEW \u2014 CIA Langley 1961 Dulles/HQ, A-Z)",
+      "status_tag": "new_establishment_doc",
+      "chars": 2326,
+      "observed": {
+        "n_windows": 2230,
+        "total_evals": 26760,
+        "max_bc": 5,
+        "n_top_ties": 1,
+        "top1": {
+          "mode_idx": 1,
+          "mode": "KRYPTOS/vigenere/rev",
+          "offset": 793,
+          "bc": 5,
+          "ene": 0,
+          "east1_diag": 0,
+          "east2_diag": 0,
+          "east_both_diag": 0
+        },
+        "max_ene_among_ties": 0,
+        "mean_ene_among_ties": 0.0,
+        "max_east_both_among_ties": 0,
+        "ties_sample": [
+          {
+            "mode_idx": 1,
+            "mode": "KRYPTOS/vigenere/rev",
+            "offset": 793,
+            "bc": 5,
+            "ene": 0,
+            "east1_diag": 0,
+            "east2_diag": 0,
+            "east_both_diag": 0
+          }
+        ],
+        "bc_hist": [
+          16629,
+          8093,
+          1784,
+          240,
+          13,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "bc_exact_11_count": 0
+      },
+      "positive_recovery_disjoint": {
+        "tested": 12,
+        "passed_in_bc11_ties": 12,
+        "passed_strict_top1": 11,
+        "pass_rate": 1.0
+      },
+      "matched_null_500": {
+        "n_shuffles": 500,
+        "p_max_bc": 0.44511,
+        "p_lex_bc_top1_ene": 0.44511,
+        "p_lex_bc_max_ene_ties": 0.44511,
+        "p_top1_ene_marginal": 1.0,
+        "p_max_east_both_marginal": 1.0,
+        "null_max_bc_mean": 4.454,
+        "null_max_bc_dist": {
+          "4": 278,
+          "5": 217,
+          "6": 5
+        }
+      },
+      "elapsed_sec": 0.46
+    },
+    "cia_jfk_1961_sanborn_x": {
+      "label": "Candidate 1 (NEW \u2014 CIA Langley 1961 Dulles/HQ, Sanborn X-period)",
+      "status_tag": "new_establishment_doc_x_repr",
+      "chars": 2346,
+      "observed": {
+        "n_windows": 2250,
+        "total_evals": 27000,
+        "max_bc": 5,
+        "n_top_ties": 1,
+        "top1": {
+          "mode_idx": 1,
+          "mode": "KRYPTOS/vigenere/rev",
+          "offset": 800,
+          "bc": 5,
+          "ene": 0,
+          "east1_diag": 0,
+          "east2_diag": 0,
+          "east_both_diag": 0
+        },
+        "max_ene_among_ties": 0,
+        "mean_ene_among_ties": 0.0,
+        "max_east_both_among_ties": 0,
+        "ties_sample": [
+          {
+            "mode_idx": 1,
+            "mode": "KRYPTOS/vigenere/rev",
+            "offset": 800,
+            "bc": 5,
+            "ene": 0,
+            "east1_diag": 0,
+            "east2_diag": 0,
+            "east_both_diag": 0
+          }
+        ],
+        "bc_hist": [
+          16826,
+          8129,
+          1798,
+          233,
+          13,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "bc_exact_11_count": 0
+      },
+      "positive_recovery_disjoint": {
+        "tested": 12,
+        "passed_in_bc11_ties": 12,
+        "passed_strict_top1": 11,
+        "pass_rate": 1.0
+      },
+      "matched_null_500": {
+        "n_shuffles": 500,
+        "p_max_bc": 0.45908,
+        "p_lex_bc_top1_ene": 0.45908,
+        "p_lex_bc_max_ene_ties": 0.45908,
+        "p_top1_ene_marginal": 1.0,
+        "p_max_east_both_marginal": 1.0,
+        "null_max_bc_mean": 4.468,
+        "null_max_bc_dist": {
+          "4": 271,
+          "5": 224,
+          "6": 5
+        }
+      },
+      "elapsed_sec": 0.46
+    },
+    "carter_toronto_1923_alpha": {
+      "label": "Candidate 2 (Existing Book \u2014 NEW 3rd Scan Cassell Toronto 1923, A-Z)",
+      "status_tag": "existing_book_new_scan",
+      "chars": 273429,
+      "observed": {
+        "n_windows": 273333,
+        "total_evals": 3279996,
+        "max_bc": 6,
+        "n_top_ties": 4,
+        "top1": {
+          "mode_idx": 0,
+          "mode": "KRYPTOS/vigenere/fwd",
+          "offset": 126310,
+          "bc": 6,
+          "ene": 0,
+          "east1_diag": 0,
+          "east2_diag": 0,
+          "east_both_diag": 0
+        },
+        "max_ene_among_ties": 0,
+        "mean_ene_among_ties": 0.0,
+        "max_east_both_among_ties": 0,
+        "ties_sample": [
+          {
+            "mode_idx": 0,
+            "mode": "KRYPTOS/vigenere/fwd",
+            "offset": 126310,
+            "bc": 6,
+            "ene": 0,
+            "east1_diag": 0,
+            "east2_diag": 0,
+            "east_both_diag": 0
+          },
+          {
+            "mode_idx": 0,
+            "mode": "KRYPTOS/vigenere/fwd",
+            "offset": 207702,
+            "bc": 6,
+            "ene": 0,
+            "east1_diag": 0,
+            "east2_diag": 0,
+            "east_both_diag": 0
+          },
+          {
+            "mode_idx": 6,
+            "mode": "STD/vigenere/fwd",
+            "offset": 135560,
+            "bc": 6,
+            "ene": 0,
+            "east1_diag": 0,
+            "east2_diag": 0,
+            "east_both_diag": 0
+          },
+          {
+            "mode_idx": 9,
+            "mode": "STD/beaufort/rev",
+            "offset": 76241,
+            "bc": 6,
+            "ene": 0,
+            "east1_diag": 0,
+            "east2_diag": 0,
+            "east_both_diag": 0
+          }
+        ],
+        "bc_hist": [
+          2045054,
+          994058,
+          212358,
+          26338,
+          2069,
+          115,
+          4,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "bc_exact_11_count": 0
+      },
+      "positive_recovery_disjoint": {
+        "tested": 12,
+        "passed_in_bc11_ties": 12,
+        "passed_strict_top1": 10,
+        "pass_rate": 1.0
+      },
+      "matched_null_500": {
+        "n_shuffles": 500,
+        "p_max_bc": 0.76647,
+        "p_lex_bc_top1_ene": 0.76647,
+        "p_lex_bc_max_ene_ties": 0.76647,
+        "p_top1_ene_marginal": 1.0,
+        "p_max_east_both_marginal": 1.0,
+        "null_max_bc_mean": 5.858,
+        "null_max_bc_dist": {
+          "5": 117,
+          "6": 339,
+          "7": 42,
+          "8": 2
+        }
+      },
+      "elapsed_sec": 7.06
+    },
+    "carter_toronto_1923_sanborn_x": {
+      "label": "Candidate 2 (Existing Book \u2014 NEW 3rd Scan Cassell Toronto 1923, Sanborn X-period)",
+      "status_tag": "existing_book_new_scan_x_repr",
+      "chars": 275570,
+      "observed": {
+        "n_windows": 275474,
+        "total_evals": 3305688,
+        "max_bc": 6,
+        "n_top_ties": 3,
+        "top1": {
+          "mode_idx": 0,
+          "mode": "KRYPTOS/vigenere/fwd",
+          "offset": 209388,
+          "bc": 6,
+          "ene": 0,
+          "east1_diag": 0,
+          "east2_diag": 0,
+          "east_both_diag": 0
+        },
+        "max_ene_among_ties": 0,
+        "mean_ene_among_ties": 0.0,
+        "max_east_both_among_ties": 0,
+        "ties_sample": [
+          {
+            "mode_idx": 0,
+            "mode": "KRYPTOS/vigenere/fwd",
+            "offset": 209388,
+            "bc": 6,
+            "ene": 0,
+            "east1_diag": 0,
+            "east2_diag": 0,
+            "east_both_diag": 0
+          },
+          {
+            "mode_idx": 6,
+            "mode": "STD/vigenere/fwd",
+            "offset": 136700,
+            "bc": 6,
+            "ene": 0,
+            "east1_diag": 0,
+            "east2_diag": 0,
+            "east_both_diag": 0
+          },
+          {
+            "mode_idx": 9,
+            "mode": "STD/beaufort/rev",
+            "offset": 76920,
+            "bc": 6,
+            "ene": 0,
+            "east1_diag": 0,
+            "east2_diag": 0,
+            "east_both_diag": 0
+          }
+        ],
+        "bc_hist": [
+          2066564,
+          998098,
+          212542,
+          26294,
+          2068,
+          119,
+          3,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "bc_exact_11_count": 0
+      },
+      "positive_recovery_disjoint": {
+        "tested": 12,
+        "passed_in_bc11_ties": 12,
+        "passed_strict_top1": 11,
+        "pass_rate": 1.0
+      },
+      "matched_null_500": {
+        "n_shuffles": 500,
+        "p_max_bc": 0.78244,
+        "p_lex_bc_top1_ene": 0.78244,
+        "p_lex_bc_max_ene_ties": 0.78244,
+        "p_top1_ene_marginal": 1.0,
+        "p_max_east_both_marginal": 1.0,
+        "null_max_bc_mean": 5.874,
+        "null_max_bc_dist": {
+          "5": 109,
+          "6": 347,
+          "7": 42,
+          "8": 2
+        }
+      },
+      "elapsed_sec": 6.94
+    },
+    "carter_toronto_1923_raw": {
+      "label": "Candidate 2 (Sensitivity \u2014 Cassell Toronto 1923 raw djvu.txt A-Z)",
+      "status_tag": "existing_book_new_scan_raw_sensitivity",
+      "chars": 287513,
+      "observed": {
+        "n_windows": 287417,
+        "total_evals": 3449004,
+        "max_bc": 6,
+        "n_top_ties": 5,
+        "top1": {
+          "mode_idx": 0,
+          "mode": "KRYPTOS/vigenere/fwd",
+          "offset": 129510,
+          "bc": 6,
+          "ene": 0,
+          "east1_diag": 0,
+          "east2_diag": 0,
+          "east_both_diag": 0
+        },
+        "max_ene_among_ties": 1,
+        "mean_ene_among_ties": 0.2,
+        "max_east_both_among_ties": 0,
+        "ties_sample": [
+          {
+            "mode_idx": 0,
+            "mode": "KRYPTOS/vigenere/fwd",
+            "offset": 129510,
+            "bc": 6,
+            "ene": 0,
+            "east1_diag": 0,
+            "east2_diag": 0,
+            "east_both_diag": 0
+          },
+          {
+            "mode_idx": 0,
+            "mode": "KRYPTOS/vigenere/fwd",
+            "offset": 213169,
+            "bc": 6,
+            "ene": 0,
+            "east1_diag": 0,
+            "east2_diag": 0,
+            "east_both_diag": 0
+          },
+          {
+            "mode_idx": 0,
+            "mode": "KRYPTOS/vigenere/fwd",
+            "offset": 261188,
+            "bc": 6,
+            "ene": 1,
+            "east1_diag": 0,
+            "east2_diag": 0,
+            "east_both_diag": 0
+          },
+          {
+            "mode_idx": 6,
+            "mode": "STD/vigenere/fwd",
+            "offset": 139048,
+            "bc": 6,
+            "ene": 0,
+            "east1_diag": 0,
+            "east2_diag": 0,
+            "east_both_diag": 0
+          },
+          {
+            "mode_idx": 9,
+            "mode": "STD/beaufort/rev",
+            "offset": 78268,
+            "bc": 6,
+            "ene": 0,
+            "east1_diag": 0,
+            "east2_diag": 0,
+            "east_both_diag": 0
+          }
+        ],
+        "bc_hist": [
+          2149408,
+          1046078,
+          223395,
+          27810,
+          2188,
+          120,
+          5,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "bc_exact_11_count": 0
+      },
+      "positive_recovery_disjoint": {
+        "tested": 12,
+        "passed_in_bc11_ties": 12,
+        "passed_strict_top1": 12,
+        "pass_rate": 1.0
+      },
+      "matched_null_500": {
+        "n_shuffles": 500,
+        "p_max_bc": 0.77844,
+        "p_lex_bc_top1_ene": 0.77844,
+        "p_lex_bc_max_ene_ties": 0.56687,
+        "p_top1_ene_marginal": 1.0,
+        "p_max_east_both_marginal": 1.0,
+        "null_max_bc_mean": 5.874,
+        "null_max_bc_dist": {
+          "5": 111,
+          "6": 343,
+          "7": 44,
+          "8": 2
+        }
+      },
+      "elapsed_sec": 7.23
+    },
+    "carter_doran_1923_sanborn_x": {
+      "label": "Candidate 3 (Existing Book \u2014 NEW Sanborn X-period Repr, Doran 1923)",
+      "status_tag": "existing_book_new_repr",
+      "chars": 263811,
+      "observed": {
+        "n_windows": 263715,
+        "total_evals": 3164580,
+        "max_bc": 6,
+        "n_top_ties": 3,
+        "top1": {
+          "mode_idx": 0,
+          "mode": "KRYPTOS/vigenere/fwd",
+          "offset": 201793,
+          "bc": 6,
+          "ene": 0,
+          "east1_diag": 0,
+          "east2_diag": 0,
+          "east_both_diag": 0
+        },
+        "max_ene_among_ties": 1,
+        "mean_ene_among_ties": 0.3333,
+        "max_east_both_among_ties": 0,
+        "ties_sample": [
+          {
+            "mode_idx": 0,
+            "mode": "KRYPTOS/vigenere/fwd",
+            "offset": 201793,
+            "bc": 6,
+            "ene": 0,
+            "east1_diag": 0,
+            "east2_diag": 0,
+            "east_both_diag": 0
+          },
+          {
+            "mode_idx": 0,
+            "mode": "KRYPTOS/vigenere/fwd",
+            "offset": 248781,
+            "bc": 6,
+            "ene": 1,
+            "east1_diag": 0,
+            "east2_diag": 0,
+            "east_both_diag": 0
+          },
+          {
+            "mode_idx": 9,
+            "mode": "STD/beaufort/rev",
+            "offset": 69481,
+            "bc": 6,
+            "ene": 0,
+            "east1_diag": 0,
+            "east2_diag": 0,
+            "east_both_diag": 0
+          }
+        ],
+        "bc_hist": [
+          1980598,
+          954433,
+          202504,
+          24997,
+          1944,
+          101,
+          3,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "bc_exact_11_count": 0
+      },
+      "positive_recovery_disjoint": {
+        "tested": 12,
+        "passed_in_bc11_ties": 12,
+        "passed_strict_top1": 11,
+        "pass_rate": 1.0
+      },
+      "matched_null_500": {
+        "n_shuffles": 500,
+        "p_max_bc": 0.77246,
+        "p_lex_bc_top1_ene": 0.77246,
+        "p_lex_bc_max_ene_ties": 0.57285,
+        "p_top1_ene_marginal": 1.0,
+        "p_max_east_both_marginal": 1.0,
+        "null_max_bc_mean": 5.856,
+        "null_max_bc_dist": {
+          "5": 114,
+          "6": 346,
+          "7": 38,
+          "8": 2
+        }
+      },
+      "elapsed_sec": 6.67
+    },
+    "carter_doran_1923_sanborn_num": {
+      "label": "Candidate 3 (Existing Book \u2014 NEW Sanborn Spelled-Numerals Repr, Doran 1923)",
+      "status_tag": "existing_book_new_repr",
+      "chars": 264217,
+      "observed": {
+        "n_windows": 264121,
+        "total_evals": 3169452,
+        "max_bc": 6,
+        "n_top_ties": 4,
+        "top1": {
+          "mode_idx": 0,
+          "mode": "KRYPTOS/vigenere/fwd",
+          "offset": 120526,
+          "bc": 6,
+          "ene": 0,
+          "east1_diag": 0,
+          "east2_diag": 0,
+          "east_both_diag": 0
+        },
+        "max_ene_among_ties": 1,
+        "mean_ene_among_ties": 0.25,
+        "max_east_both_among_ties": 0,
+        "ties_sample": [
+          {
+            "mode_idx": 0,
+            "mode": "KRYPTOS/vigenere/fwd",
+            "offset": 120526,
+            "bc": 6,
+            "ene": 0,
+            "east1_diag": 0,
+            "east2_diag": 0,
+            "east_both_diag": 0
+          },
+          {
+            "mode_idx": 0,
+            "mode": "KRYPTOS/vigenere/fwd",
+            "offset": 202066,
+            "bc": 6,
+            "ene": 0,
+            "east1_diag": 0,
+            "east2_diag": 0,
+            "east_both_diag": 0
+          },
+          {
+            "mode_idx": 0,
+            "mode": "KRYPTOS/vigenere/fwd",
+            "offset": 248816,
+            "bc": 6,
+            "ene": 1,
+            "east1_diag": 0,
+            "east2_diag": 0,
+            "east_both_diag": 0
+          },
+          {
+            "mode_idx": 9,
+            "mode": "STD/beaufort/rev",
+            "offset": 69747,
+            "bc": 6,
+            "ene": 0,
+            "east1_diag": 0,
+            "east2_diag": 0,
+            "east_both_diag": 0
+          }
+        ],
+        "bc_hist": [
+          1978061,
+          959928,
+          204182,
+          25215,
+          1961,
+          101,
+          4,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "bc_exact_11_count": 0
+      },
+      "positive_recovery_disjoint": {
+        "tested": 12,
+        "passed_in_bc11_ties": 12,
+        "passed_strict_top1": 12,
+        "pass_rate": 1.0
+      },
+      "matched_null_500": {
+        "n_shuffles": 500,
+        "p_max_bc": 0.75449,
+        "p_lex_bc_top1_ene": 0.75449,
+        "p_lex_bc_max_ene_ties": 0.5509,
+        "p_top1_ene_marginal": 1.0,
+        "p_max_east_both_marginal": 1.0,
+        "null_max_bc_mean": 5.838,
+        "null_max_bc_dist": {
+          "5": 123,
+          "6": 337,
+          "7": 38,
+          "8": 2
+        }
+      },
+      "elapsed_sec": 6.69
+    },
+    "carter_doran_1923_sanborn_xnum": {
+      "label": "Candidate 3 (Existing Book \u2014 NEW Sanborn X+Numerals Repr, Doran 1923)",
+      "status_tag": "existing_book_new_repr",
+      "chars": 266358,
+      "observed": {
+        "n_windows": 266262,
+        "total_evals": 3195144,
+        "max_bc": 6,
+        "n_top_ties": 3,
+        "top1": {
+          "mode_idx": 0,
+          "mode": "KRYPTOS/vigenere/fwd",
+          "offset": 203672,
+          "bc": 6,
+          "ene": 0,
+          "east1_diag": 0,
+          "east2_diag": 0,
+          "east_both_diag": 0
+        },
+        "max_ene_among_ties": 1,
+        "mean_ene_among_ties": 0.3333,
+        "max_east_both_among_ties": 0,
+        "ties_sample": [
+          {
+            "mode_idx": 0,
+            "mode": "KRYPTOS/vigenere/fwd",
+            "offset": 203672,
+            "bc": 6,
+            "ene": 0,
+            "east1_diag": 0,
+            "east2_diag": 0,
+            "east_both_diag": 0
+          },
+          {
+            "mode_idx": 0,
+            "mode": "KRYPTOS/vigenere/fwd",
+            "offset": 250789,
+            "bc": 6,
+            "ene": 1,
+            "east1_diag": 0,
+            "east2_diag": 0,
+            "east_both_diag": 0
+          },
+          {
+            "mode_idx": 9,
+            "mode": "STD/beaufort/rev",
+            "offset": 70323,
+            "bc": 6,
+            "ene": 0,
+            "east1_diag": 0,
+            "east2_diag": 0,
+            "east_both_diag": 0
+          }
+        ],
+        "bc_hist": [
+          1999543,
+          964025,
+          204338,
+          25171,
+          1960,
+          104,
+          3,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "bc_exact_11_count": 0
+      },
+      "positive_recovery_disjoint": {
+        "tested": 12,
+        "passed_in_bc11_ties": 12,
+        "passed_strict_top1": 12,
+        "pass_rate": 1.0
+      },
+      "matched_null_500": {
+        "n_shuffles": 500,
+        "p_max_bc": 0.77046,
+        "p_lex_bc_top1_ene": 0.77046,
+        "p_lex_bc_max_ene_ties": 0.57086,
+        "p_top1_ene_marginal": 1.0,
+        "p_max_east_both_marginal": 1.0,
+        "null_max_bc_mean": 5.854,
+        "null_max_bc_dist": {
+          "5": 115,
+          "6": 345,
+          "7": 38,
+          "8": 2
+        }
+      },
+      "elapsed_sec": 6.65
+    },
+    "carter_doran_1923_alpha_ref": {
+      "label": "Reference Baseline (Existing Book & Repr from carter_volume_rk, Doran 1923 A-Z)",
+      "status_tag": "reference_baseline_only",
+      "chars": 261680,
+      "observed": {
+        "n_windows": 261584,
+        "total_evals": 3139008,
+        "max_bc": 6,
+        "n_top_ties": 4,
+        "top1": {
+          "mode_idx": 0,
+          "mode": "KRYPTOS/vigenere/fwd",
+          "offset": 118852,
+          "bc": 6,
+          "ene": 0,
+          "east1_diag": 0,
+          "east2_diag": 0,
+          "east_both_diag": 0
+        },
+        "max_ene_among_ties": 1,
+        "mean_ene_among_ties": 0.25,
+        "max_east_both_among_ties": 0,
+        "ties_sample": [
+          {
+            "mode_idx": 0,
+            "mode": "KRYPTOS/vigenere/fwd",
+            "offset": 118852,
+            "bc": 6,
+            "ene": 0,
+            "east1_diag": 0,
+            "east2_diag": 0,
+            "east_both_diag": 0
+          },
+          {
+            "mode_idx": 0,
+            "mode": "KRYPTOS/vigenere/fwd",
+            "offset": 200195,
+            "bc": 6,
+            "ene": 0,
+            "east1_diag": 0,
+            "east2_diag": 0,
+            "east_both_diag": 0
+          },
+          {
+            "mode_idx": 0,
+            "mode": "KRYPTOS/vigenere/fwd",
+            "offset": 246816,
+            "bc": 6,
+            "ene": 1,
+            "east1_diag": 0,
+            "east2_diag": 0,
+            "east_both_diag": 0
+          },
+          {
+            "mode_idx": 9,
+            "mode": "STD/beaufort/rev",
+            "offset": 68908,
+            "bc": 6,
+            "ene": 0,
+            "east1_diag": 0,
+            "east2_diag": 0,
+            "east_both_diag": 0
+          }
+        ],
+        "bc_hist": [
+          1959191,
+          950401,
+          202334,
+          25035,
+          1944,
+          99,
+          4,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "bc_exact_11_count": 0
+      },
+      "positive_recovery_disjoint": {
+        "tested": 12,
+        "passed_in_bc11_ties": 12,
+        "passed_strict_top1": 12,
+        "pass_rate": 1.0
+      },
+      "matched_null_500": {
+        "n_shuffles": 500,
+        "p_max_bc": 0.75848,
+        "p_lex_bc_top1_ene": 0.75848,
+        "p_lex_bc_max_ene_ties": 0.5489,
+        "p_top1_ene_marginal": 1.0,
+        "p_max_east_both_marginal": 1.0,
+        "null_max_bc_mean": 5.842,
+        "null_max_bc_dist": {
+          "5": 121,
+          "6": 339,
+          "7": 38,
+          "8": 2
+        }
+      },
+      "elapsed_sec": 6.57
+    }
+  },
+  "part_b_1indel_scans": {
+    "cia_ike_1959_alpha": {
+      "observed": {
+        "max_bc_1indel": 5,
+        "bc_1indel_exact_11_count": 0,
+        "n_top_ties": 8,
+        "top1": {
+          "mode_idx": 0,
+          "mode": "KRYPTOS/vigenere/fwd",
+          "offset": 157,
+          "bc_1indel": 5,
+          "ene_exact_gap": 0,
+          "ene_gap_pm3": 1,
+          "best_delta": 1,
+          "east_both_exact_diag": 0,
+          "east_both_gap_pm3_diag": 0
+        },
+        "max_ene_gap_pm3_among_ties": 2,
+        "max_east_both_gap_pm3_among_ties": 1
+      },
+      "matched_null_200": {
+        "n_shuffles": 200,
+        "p_max_bc_1indel": 0.87562,
+        "p_lex_bc1indel_top1_ene_pm3": 0.84577,
+        "p_lex_bc1indel_ties_ene_pm3": 0.68159,
+        "null_max_bc_1indel_mean": 5.035
+      },
+      "elapsed_sec": 0.72
+    },
+    "cia_jfk_1961_alpha": {
+      "observed": {
+        "max_bc_1indel": 5,
+        "bc_1indel_exact_11_count": 0,
+        "n_top_ties": 9,
+        "top1": {
+          "mode_idx": 0,
+          "mode": "KRYPTOS/vigenere/fwd",
+          "offset": 1016,
+          "bc_1indel": 5,
+          "ene_exact_gap": 0,
+          "ene_gap_pm3": 2,
+          "best_delta": -3,
+          "east_both_exact_diag": 0,
+          "east_both_gap_pm3_diag": 0
+        },
+        "max_ene_gap_pm3_among_ties": 2,
+        "max_east_both_gap_pm3_among_ties": 2
+      },
+      "matched_null_200": {
+        "n_shuffles": 200,
+        "p_max_bc_1indel": 0.9403,
+        "p_lex_bc1indel_top1_ene_pm3": 0.61692,
+        "p_lex_bc1indel_ties_ene_pm3": 0.82587,
+        "null_max_bc_1indel_mean": 5.115
+      },
+      "elapsed_sec": 0.78
+    },
+    "carter_toronto_1923_alpha": {
+      "observed": {
+        "max_bc_1indel": 6,
+        "bc_1indel_exact_11_count": 0,
+        "n_top_ties": 30,
+        "top1": {
+          "mode_idx": 0,
+          "mode": "KRYPTOS/vigenere/fwd",
+          "offset": 65762,
+          "bc_1indel": 6,
+          "ene_exact_gap": 0,
+          "ene_gap_pm3": 1,
+          "best_delta": -1,
+          "east_both_exact_diag": 0,
+          "east_both_gap_pm3_diag": 1
+        },
+        "max_ene_gap_pm3_among_ties": 3,
+        "max_east_both_gap_pm3_among_ties": 2
+      },
+      "matched_null_200": {
+        "n_shuffles": 200,
+        "p_max_bc_1indel": 0.99005,
+        "p_lex_bc1indel_top1_ene_pm3": 0.95025,
+        "p_lex_bc1indel_ties_ene_pm3": 0.76617,
+        "null_max_bc_1indel_mean": 6.425
+      },
+      "elapsed_sec": 14.95
+    },
+    "carter_doran_1923_alpha_ref": {
+      "observed": {
+        "max_bc_1indel": 6,
+        "bc_1indel_exact_11_count": 0,
+        "n_top_ties": 27,
+        "top1": {
+          "mode_idx": 0,
+          "mode": "KRYPTOS/vigenere/fwd",
+          "offset": 58444,
+          "bc_1indel": 6,
+          "ene_exact_gap": 0,
+          "ene_gap_pm3": 1,
+          "best_delta": -1,
+          "east_both_exact_diag": 0,
+          "east_both_gap_pm3_diag": 1
+        },
+        "max_ene_gap_pm3_among_ties": 3,
+        "max_east_both_gap_pm3_among_ties": 2
+      },
+      "matched_null_200": {
+        "n_shuffles": 200,
+        "p_max_bc_1indel": 0.99005,
+        "p_lex_bc1indel_top1_ene_pm3": 0.9602,
+        "p_lex_bc1indel_ties_ene_pm3": 0.76617,
+        "null_max_bc_1indel_mean": 6.43
+      },
+      "elapsed_sec": 14.31
+    },
+    "carter_doran_1923_sanborn_x": {
+      "observed": {
+        "max_bc_1indel": 6,
+        "bc_1indel_exact_11_count": 0,
+        "n_top_ties": 27,
+        "top1": {
+          "mode_idx": 0,
+          "mode": "KRYPTOS/vigenere/fwd",
+          "offset": 58922,
+          "bc_1indel": 6,
+          "ene_exact_gap": 0,
+          "ene_gap_pm3": 1,
+          "best_delta": -1,
+          "east_both_exact_diag": 0,
+          "east_both_gap_pm3_diag": 1
+        },
+        "max_ene_gap_pm3_among_ties": 3,
+        "max_east_both_gap_pm3_among_ties": 2
+      },
+      "matched_null_200": {
+        "n_shuffles": 200,
+        "p_max_bc_1indel": 0.99005,
+        "p_lex_bc1indel_top1_ene_pm3": 0.96517,
+        "p_lex_bc1indel_ties_ene_pm3": 0.76617,
+        "null_max_bc_1indel_mean": 6.43
+      },
+      "elapsed_sec": 14.55
+    },
+    "carter_doran_1923_sanborn_xnum": {
+      "observed": {
+        "max_bc_1indel": 6,
+        "bc_1indel_exact_11_count": 0,
+        "n_top_ties": 27,
+        "top1": {
+          "mode_idx": 0,
+          "mode": "KRYPTOS/vigenere/fwd",
+          "offset": 59655,
+          "bc_1indel": 6,
+          "ene_exact_gap": 0,
+          "ene_gap_pm3": 1,
+          "best_delta": -1,
+          "east_both_exact_diag": 0,
+          "east_both_gap_pm3_diag": 1
+        },
+        "max_ene_gap_pm3_among_ties": 3,
+        "max_east_both_gap_pm3_among_ties": 2
+      },
+      "matched_null_200": {
+        "n_shuffles": 200,
+        "p_max_bc_1indel": 0.99005,
+        "p_lex_bc1indel_top1_ene_pm3": 0.96517,
+        "p_lex_bc1indel_ties_ene_pm3": 0.77114,
+        "null_max_bc_1indel_mean": 6.43
+      },
+      "elapsed_sec": 14.95
+    }
+  },
+  "part_b_cross_edition_sensitivity": {
+    "n_disjoint_passages": 120,
+    "targets": {
+      "toronto_1923_alpha_clean": {
+        "total": 120,
+        "exact_bc_11": 117,
+        "exact_bc_ge9": 118,
+        "exact_ene_13_given_bc_ge9": 104,
+        "indel1_bc_11": 117,
+        "indel1_bc_ge10": 118,
+        "indel1_ene_gap_pm3_ge12": 105,
+        "rate_exact_bc_11": 0.975,
+        "rate_exact_bc_ge9": 0.9833,
+        "rate_exact_full_24_approx": 0.8667,
+        "rate_indel1_bc_11": 0.975,
+        "rate_indel1_bc_ge10": 0.9833,
+        "rate_indel1_ene_gap_pm3_ge12": 0.875
+      },
+      "ignca_1923_raw_alpha": {
+        "total": 120,
+        "exact_bc_11": 92,
+        "exact_bc_ge9": 109,
+        "exact_ene_13_given_bc_ge9": 46,
+        "indel1_bc_11": 92,
+        "indel1_bc_ge10": 109,
+        "indel1_ene_gap_pm3_ge12": 76,
+        "rate_exact_bc_11": 0.7667,
+        "rate_exact_bc_ge9": 0.9083,
+        "rate_exact_full_24_approx": 0.3833,
+        "rate_indel1_bc_11": 0.7667,
+        "rate_indel1_bc_ge10": 0.9083,
+        "rate_indel1_ene_gap_pm3_ge12": 0.6333
+      },
+      "doran_1923_sanborn_x_period": {
+        "total": 120,
+        "exact_bc_11": 109,
+        "exact_bc_ge9": 115,
+        "exact_ene_13_given_bc_ge9": 65,
+        "indel1_bc_11": 120,
+        "indel1_bc_ge10": 120,
+        "indel1_ene_gap_pm3_ge12": 97,
+        "rate_exact_bc_11": 0.9083,
+        "rate_exact_bc_ge9": 0.9583,
+        "rate_exact_full_24_approx": 0.5417,
+        "rate_indel1_bc_11": 1.0,
+        "rate_indel1_bc_ge10": 1.0,
+        "rate_indel1_ene_gap_pm3_ge12": 0.8083
+      },
+      "doran_1923_sanborn_spelled_nums": {
+        "total": 120,
+        "exact_bc_11": 120,
+        "exact_bc_ge9": 120,
+        "exact_ene_13_given_bc_ge9": 109,
+        "indel1_bc_11": 120,
+        "indel1_bc_ge10": 120,
+        "indel1_ene_gap_pm3_ge12": 108,
+        "rate_exact_bc_11": 1.0,
+        "rate_exact_bc_ge9": 1.0,
+        "rate_exact_full_24_approx": 0.9083,
+        "rate_indel1_bc_11": 1.0,
+        "rate_indel1_bc_ge10": 1.0,
+        "rate_indel1_ene_gap_pm3_ge12": 0.9
+      }
+    },
+    "elapsed_sec": 6.38
+  },
+  "part_b_1indel_positive_check": {
+    "exact_scan_max_bc": 8,
+    "indel1_scan_max_bc": 11,
+    "indel1_ene_gap_pm3": 13,
+    "indel1_best_delta": -2,
+    "passed": true
+  },
+  "total_wall_sec": 116.36
+}

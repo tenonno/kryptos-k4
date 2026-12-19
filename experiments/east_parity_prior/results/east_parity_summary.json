@@ -1,0 +1,446 @@
+{
+  "completed_at_utc": "2026-12-07T01:32:14.823508+00:00",
+  "total_compute_sec": 5.08,
+  "toy_oracle": {
+    "d_circ_parity_identity_verified_Z6_and_Z26": true,
+    "relabel_A6_exact_matches_bruteforce": true,
+    "relabel_A6_count": 4,
+    "relabel_A6_rank": 3,
+    "relabel_A6_tautologies": 1,
+    "fixed_comp_N8_exact_prob": 0.114286,
+    "fixed_comp_N8_mc_prob": 0.1151,
+    "fixed_comp_N8_z_diff": 0.572,
+    "all_oracle_checks_passed": true
+  },
+  "k4_parity_composition": {
+    "n_total": 97,
+    "n_even": 52,
+    "n_odd": 45
+  },
+  "k4_observed_crib_parity": {
+    "n_pairs": 13,
+    "n_agree": 13,
+    "n_independent_fair_iid": 11,
+    "exact_iid_prob": 0.00048828125,
+    "exact_iid_one_in": 2048,
+    "kryptos_keyed_alpha_agree_of_13": 6,
+    "s_east_obs": 6,
+    "s_all13_obs": 47,
+    "s_non_east_9pairs_obs": 41,
+    "pairs_table": [
+      {
+        "pair_idx": 0,
+        "pt_char": "A",
+        "pos_i_0based": 22,
+        "pos_j_0based": 31,
+        "lag": 9,
+        "lag_parity": 1,
+        "ct_i": "L",
+        "ct_j": "K",
+        "d_circ": 1,
+        "d_circ_parity": 1,
+        "q_i_mod2": 1,
+        "q_j_mod2": 1,
+        "parity_agree": true,
+        "is_east_pair": true,
+        "region": "EAST"
+      },
+      {
+        "pair_idx": 1,
+        "pt_char": "C",
+        "pos_i_0based": 69,
+        "pos_j_0based": 72,
+        "lag": 3,
+        "lag_parity": 1,
+        "ct_i": "M",
+        "ct_j": "P",
+        "d_circ": 3,
+        "d_circ_parity": 1,
+        "q_i_mod2": 1,
+        "q_j_mod2": 1,
+        "parity_agree": true,
+        "is_east_pair": false,
+        "region": "BC"
+      },
+      {
+        "pair_idx": 2,
+        "pt_char": "E",
+        "pos_i_0based": 21,
+        "pos_j_0based": 30,
+        "lag": 9,
+        "lag_parity": 1,
+        "ct_i": "F",
+        "ct_j": "G",
+        "d_circ": 1,
+        "d_circ_parity": 1,
+        "q_i_mod2": 0,
+        "q_j_mod2": 0,
+        "parity_agree": true,
+        "is_east_pair": true,
+        "region": "EAST"
+      },
+      {
+        "pair_idx": 3,
+        "pt_char": "E",
+        "pos_i_0based": 21,
+        "pos_j_0based": 64,
+        "lag": 43,
+        "lag_parity": 1,
+        "ct_i": "F",
+        "ct_j": "Y",
+        "d_circ": 7,
+        "d_circ_parity": 1,
+        "q_i_mod2": 0,
+        "q_j_mod2": 0,
+        "parity_agree": true,
+        "is_east_pair": false,
+        "region": "CROSS"
+      },
+      {
+        "pair_idx": 4,
+        "pt_char": "E",
+        "pos_i_0based": 30,
+        "pos_j_0based": 64,
+        "lag": 34,
+        "lag_parity": 0,
+        "ct_i": "G",
+        "ct_j": "Y",
+        "d_circ": 8,
+        "d_circ_parity": 0,
+        "q_i_mod2": 0,
+        "q_j_mod2": 0,
+        "parity_agree": true,
+        "is_east_pair": false,
+        "region": "CROSS"
+      },
+      {
+        "pair_idx": 5,
+        "pt_char": "L",
+        "pos_i_0based": 66,
+        "pos_j_0based": 70,
+        "lag": 4,
+        "lag_parity": 0,
+        "ct_i": "V",
+        "ct_j": "Z",
+        "d_circ": 4,
+        "d_circ_parity": 0,
+        "q_i_mod2": 1,
+        "q_j_mod2": 1,
+        "parity_agree": true,
+        "is_east_pair": false,
+        "region": "BC"
+      },
+      {
+        "pair_idx": 6,
+        "pt_char": "N",
+        "pos_i_0based": 25,
+        "pos_j_0based": 68,
+        "lag": 43,
+        "lag_parity": 1,
+        "ct_i": "Q",
+        "ct_j": "T",
+        "d_circ": 3,
+        "d_circ_parity": 1,
+        "q_i_mod2": 1,
+        "q_j_mod2": 1,
+        "parity_agree": true,
+        "is_east_pair": false,
+        "region": "CROSS"
+      },
+      {
+        "pair_idx": 7,
+        "pt_char": "O",
+        "pos_i_0based": 26,
+        "pos_j_0based": 71,
+        "lag": 45,
+        "lag_parity": 1,
+        "ct_i": "Q",
+        "ct_j": "F",
+        "d_circ": 11,
+        "d_circ_parity": 1,
+        "q_i_mod2": 0,
+        "q_j_mod2": 0,
+        "parity_agree": true,
+        "is_east_pair": false,
+        "region": "CROSS"
+      },
+      {
+        "pair_idx": 8,
+        "pt_char": "R",
+        "pos_i_0based": 27,
+        "pos_j_0based": 65,
+        "lag": 38,
+        "lag_parity": 0,
+        "ct_i": "P",
+        "ct_j": "P",
+        "d_circ": 0,
+        "d_circ_parity": 0,
+        "q_i_mod2": 0,
+        "q_j_mod2": 0,
+        "parity_agree": true,
+        "is_east_pair": false,
+        "region": "CROSS"
+      },
+      {
+        "pair_idx": 9,
+        "pt_char": "S",
+        "pos_i_0based": 23,
+        "pos_j_0based": 32,
+        "lag": 9,
+        "lag_parity": 1,
+        "ct_i": "R",
+        "ct_j": "S",
+        "d_circ": 1,
+        "d_circ_parity": 1,
+        "q_i_mod2": 0,
+        "q_j_mod2": 0,
+        "parity_agree": true,
+        "is_east_pair": true,
+        "region": "EAST"
+      },
+      {
+        "pair_idx": 10,
+        "pt_char": "T",
+        "pos_i_0based": 24,
+        "pos_j_0based": 28,
+        "lag": 4,
+        "lag_parity": 0,
+        "ct_i": "V",
+        "ct_j": "R",
+        "d_circ": 4,
+        "d_circ_parity": 0,
+        "q_i_mod2": 1,
+        "q_j_mod2": 1,
+        "parity_agree": true,
+        "is_east_pair": false,
+        "region": "ENE_other"
+      },
+      {
+        "pair_idx": 11,
+        "pt_char": "T",
+        "pos_i_0based": 24,
+        "pos_j_0based": 33,
+        "lag": 9,
+        "lag_parity": 1,
+        "ct_i": "V",
+        "ct_j": "S",
+        "d_circ": 3,
+        "d_circ_parity": 1,
+        "q_i_mod2": 1,
+        "q_j_mod2": 1,
+        "parity_agree": true,
+        "is_east_pair": true,
+        "region": "EAST"
+      },
+      {
+        "pair_idx": 12,
+        "pt_char": "T",
+        "pos_i_0based": 28,
+        "pos_j_0based": 33,
+        "lag": 5,
+        "lag_parity": 1,
+        "ct_i": "R",
+        "ct_j": "S",
+        "d_circ": 1,
+        "d_circ_parity": 1,
+        "q_i_mod2": 1,
+        "q_j_mod2": 1,
+        "parity_agree": true,
+        "is_east_pair": false,
+        "region": "ENE_other"
+      }
+    ]
+  },
+  "alphabet_relabeling_13_13_exact": {
+    "consistent": true,
+    "rank": 9,
+    "tautologies": 1,
+    "k_isolated_letters": 13,
+    "d_active_nullity": 4,
+    "balanced_count": 24024,
+    "total_balanced_labelings": 10400600,
+    "exact_prob": 0.0023098667384573966,
+    "exact_1_in": 432.9254079254079
+  },
+  "east_4pair_exact_analytical_iid": {
+    "exact_P_S_EAST_le_6": 0.0028207170617275306,
+    "exact_P_S_EAST_le_6_1_in": 354.52,
+    "exact_P_4of4_odd": 0.0625,
+    "exact_P_4of4_odd_1_in": 16.0,
+    "exact_P_both_S_le_6_and_4of4_odd": 0.00017506389832288785,
+    "exact_P_both_1_in": 5712.2,
+    "exact_P_4of4_odd_given_S_le_6": 0.062063615205585725,
+    "exact_P_4of4_odd_given_S_le_6_1_in": 16.11,
+    "exact_P_S_le_6_given_4of4_odd": 0.0028010223731662056,
+    "naive_invalid_product_P_S_times_P_odd": 0.00017629481635797066,
+    "ratio_true_joint_over_naive_product": 0.993,
+    "numerators_out_of_26_pow_4": {
+      "denom": 456976,
+      "num_sum_le6": 1289,
+      "num_all_odd": 28561,
+      "num_both": 80
+    }
+  },
+  "mc_500k_fixed_composition_k4": {
+    "n_draws": 5000000,
+    "P_all13_parity": {
+      "count": 2495,
+      "denom": 5000000,
+      "prob": 0.000499,
+      "se": 1e-05,
+      "one_in": 2004.01
+    },
+    "P_east4_parity": {
+      "count": 319681,
+      "denom": 5000000,
+      "prob": 0.0639362,
+      "se": 0.0001094,
+      "one_in": 15.64
+    },
+    "P_S_EAST_le_6": {
+      "count": 13319,
+      "denom": 5000000,
+      "prob": 0.0026638,
+      "se": 2.31e-05,
+      "one_in": 375.4
+    },
+    "P_S_ALL13_le_obs": {
+      "count": 21104,
+      "denom": 5000000,
+      "prob": 0.0042208,
+      "se": 2.9e-05,
+      "one_in": 236.92
+    },
+    "P_S_EAST_le_6_AND_east4_parity": {
+      "count": 950,
+      "denom": 5000000,
+      "prob": 0.00019,
+      "se": 6.2e-06,
+      "one_in": 5263.16
+    },
+    "P_east4_parity_GIVEN_S_EAST_le_6": {
+      "count": 950,
+      "denom": 13319,
+      "prob": 0.0713267,
+      "se": 0.0022301,
+      "one_in": 14.02
+    },
+    "P_S_ALL13_le_obs_AND_all13_parity": {
+      "count": 15,
+      "denom": 5000000,
+      "prob": 3e-06,
+      "se": 8e-07,
+      "one_in": 333333.33
+    },
+    "P_all13_parity_GIVEN_S_ALL13_le_obs": {
+      "count": 15,
+      "denom": 21104,
+      "prob": 0.0007108,
+      "se": 0.0001835,
+      "one_in": 1406.93
+    },
+    "P_all13_parity_GIVEN_S_EAST_le_6": {
+      "count": 5,
+      "denom": 13319,
+      "prob": 0.0003754,
+      "se": 0.0001679,
+      "one_in": 2663.8
+    },
+    "ratio_joint13_over_naive_product": 1.424,
+    "withheld_clue_P_all13_GIVEN_ENE_7pairs": {
+      "count": 2495,
+      "denom": 160111,
+      "prob": 0.0155829,
+      "se": 0.0003095,
+      "one_in": 64.17
+    },
+    "withheld_clue_P_all13_GIVEN_BC_2pairs": {
+      "count": 2495,
+      "denom": 1250479,
+      "prob": 0.0019952,
+      "se": 3.99e-05,
+      "one_in": 501.19
+    }
+  },
+  "mc_500k_iid_uniform": {
+    "n_draws": 5000000,
+    "P_all13_parity": {
+      "count": 2433,
+      "denom": 5000000,
+      "prob": 0.0004866,
+      "se": 9.9e-06,
+      "one_in": 2055.08
+    },
+    "P_east4_parity": {
+      "count": 312189,
+      "denom": 5000000,
+      "prob": 0.0624378,
+      "se": 0.0001082,
+      "one_in": 16.02
+    },
+    "P_S_EAST_le_6": {
+      "count": 14115,
+      "denom": 5000000,
+      "prob": 0.002823,
+      "se": 2.37e-05,
+      "one_in": 354.23
+    },
+    "P_S_ALL13_le_obs": {
+      "count": 23243,
+      "denom": 5000000,
+      "prob": 0.0046486,
+      "se": 3.04e-05,
+      "one_in": 215.12
+    },
+    "P_S_EAST_le_6_AND_east4_parity": {
+      "count": 904,
+      "denom": 5000000,
+      "prob": 0.0001808,
+      "se": 6e-06,
+      "one_in": 5530.97
+    },
+    "P_east4_parity_GIVEN_S_EAST_le_6": {
+      "count": 904,
+      "denom": 14115,
+      "prob": 0.0640453,
+      "se": 0.0020608,
+      "one_in": 15.61
+    },
+    "P_S_ALL13_le_obs_AND_all13_parity": {
+      "count": 7,
+      "denom": 5000000,
+      "prob": 1.4e-06,
+      "se": 5e-07,
+      "one_in": 714285.71
+    },
+    "P_all13_parity_GIVEN_S_ALL13_le_obs": {
+      "count": 7,
+      "denom": 23243,
+      "prob": 0.0003012,
+      "se": 0.0001138,
+      "one_in": 3320.43
+    },
+    "P_all13_parity_GIVEN_S_EAST_le_6": {
+      "count": 5,
+      "denom": 14115,
+      "prob": 0.0003542,
+      "se": 0.0001584,
+      "one_in": 2823.0
+    },
+    "ratio_joint13_over_naive_product": 0.619,
+    "withheld_clue_P_all13_GIVEN_ENE_7pairs": {
+      "count": 2433,
+      "denom": 156187,
+      "prob": 0.0155775,
+      "se": 0.0003133,
+      "one_in": 64.2
+    },
+    "withheld_clue_P_all13_GIVEN_BC_2pairs": {
+      "count": 2433,
+      "denom": 1253030,
+      "prob": 0.0019417,
+      "se": 3.93e-05,
+      "one_in": 515.01
+    }
+  }
+}

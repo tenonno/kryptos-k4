@@ -1,0 +1,129 @@
+{
+  "part_a": {
+    "part": "A: Exhaustive Gromark (100k primers x 6 modes, direct + unknown-T IoC)",
+    "elapsed_sec": 1.48,
+    "total_outer_ioc_scanned": 600000,
+    "alt_tap_direct_scanned": 1800000,
+    "best_direct_54": {
+      "score": 7,
+      "desc": "Gromark(5,4) KRY/vig primer=08861"
+    },
+    "best_direct_alt_taps": {
+      "score": 8,
+      "desc": "Gromark(5,3) KRY/vig primer=60667"
+    },
+    "ioc_hits_above_threshold": 7,
+    "top_ioc_hits": [
+      {
+        "layer": "Gromark(5,4)/STD/vig/41667",
+        "ioc": 0.05584,
+        "ll": 113.49,
+        "has_crib_multiset": true
+      },
+      {
+        "layer": "Gromark(5,4)/KRY/var/10371",
+        "ioc": 0.06271,
+        "ll": 65.81,
+        "has_crib_multiset": false
+      },
+      {
+        "layer": "Gromark(5,4)/KRY/var/15826",
+        "ioc": 0.06014,
+        "ll": 81.45,
+        "has_crib_multiset": false
+      },
+      {
+        "layer": "Gromark(5,4)/KRY/var/60371",
+        "ioc": 0.05971,
+        "ll": 91.12,
+        "has_crib_multiset": false
+      },
+      {
+        "layer": "Gromark(5,4)/KRY/var/65871",
+        "ioc": 0.05863,
+        "ll": 75.36,
+        "has_crib_multiset": false
+      },
+      {
+        "layer": "Gromark(5,4)/KRY/var/15321",
+        "ioc": 0.05863,
+        "ll": 44.45,
+        "has_crib_multiset": false
+      },
+      {
+        "layer": "Gromark(5,4)/KRY/var/15371",
+        "ioc": 0.0582,
+        "ll": 88.5,
+        "has_crib_multiset": false
+      }
+    ]
+  },
+  "part_b": {
+    "part": "B: Physical Sculpture Overlay & Self-Referential K1-K3 Running Keys",
+    "elapsed_sec": 1.02,
+    "total_evals": 197604,
+    "best_direct_crib": {
+      "score": 7,
+      "desc": "K2_PT_Fwd[13] Q3_ABSCISSA/vig"
+    },
+    "best_intermediate_ioc": {
+      "ioc": 1.0,
+      "desc": "Panel_All_Fwd[768] STD/vig",
+      "has_crib": false
+    }
+  },
+  "part_c": {
+    "part": "C: Multi-Channel Interleave Sub-stream IoC Audit (m=2..14)",
+    "elapsed_sec": 0.18,
+    "top_channels": [
+      {
+        "m_channels": 11,
+        "best_channel": 10,
+        "channel_len": 8,
+        "max_ioc": 0.14286,
+        "null_mean_max_ioc": 0.09286,
+        "z_score": 1.607
+      },
+      {
+        "m_channels": 7,
+        "best_channel": 3,
+        "channel_len": 14,
+        "max_ioc": 0.08791,
+        "null_mean_max_ioc": 0.06481,
+        "z_score": 1.303
+      },
+      {
+        "m_channels": 10,
+        "best_channel": 3,
+        "channel_len": 10,
+        "max_ioc": 0.11111,
+        "null_mean_max_ioc": 0.08447,
+        "z_score": 0.938
+      },
+      {
+        "m_channels": 14,
+        "best_channel": 3,
+        "channel_len": 7,
+        "max_ioc": 0.14286,
+        "null_mean_max_ioc": 0.11796,
+        "z_score": 0.553
+      },
+      {
+        "m_channels": 6,
+        "best_channel": 2,
+        "channel_len": 16,
+        "max_ioc": 0.05833,
+        "null_mean_max_ioc": 0.0589,
+        "z_score": -0.037
+      },
+      {
+        "m_channels": 2,
+        "best_channel": 1,
+        "channel_len": 48,
+        "max_ioc": 0.03812,
+        "null_mean_max_ioc": 0.03891,
+        "z_score": -0.207
+      }
+    ]
+  }
+}

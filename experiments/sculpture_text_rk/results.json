@@ -1,0 +1,256 @@
+{
+ "seed": 2026120821,
+ "streams": {
+  "left_rows": 865,
+  "left_cols": 865,
+  "right_rows": 867,
+  "right_cols": 867,
+  "screen_rows": 1732,
+  "k123_pt_carved": 768,
+  "k123_pt_intended": 769
+ },
+ "positive_controls": [
+  {
+   "stream": "left_rows",
+   "truth": {
+    "start": 118,
+    "map_id": 27,
+    "mode": "beau"
+   },
+   "recovered": true,
+   "total_sat": 1
+  },
+  {
+   "stream": "left_rows",
+   "truth": {
+    "start": 203,
+    "map_id": 63,
+    "mode": "beau"
+   },
+   "recovered": true,
+   "total_sat": 1
+  },
+  {
+   "stream": "left_cols",
+   "truth": {
+    "start": 325,
+    "map_id": 81,
+    "mode": "vig"
+   },
+   "recovered": true,
+   "total_sat": 1
+  },
+  {
+   "stream": "left_cols",
+   "truth": {
+    "start": 31,
+    "map_id": 68,
+    "mode": "vig"
+   },
+   "recovered": true,
+   "total_sat": 1
+  },
+  {
+   "stream": "right_rows",
+   "truth": {
+    "start": 603,
+    "map_id": 45,
+    "mode": "vig"
+   },
+   "recovered": true,
+   "total_sat": 6
+  },
+  {
+   "stream": "right_rows",
+   "truth": {
+    "start": 371,
+    "map_id": 5,
+    "mode": "beau"
+   },
+   "recovered": true,
+   "total_sat": 11
+  },
+  {
+   "stream": "right_cols",
+   "truth": {
+    "start": 745,
+    "map_id": 1,
+    "mode": "var"
+   },
+   "recovered": true,
+   "total_sat": 2
+  },
+  {
+   "stream": "right_cols",
+   "truth": {
+    "start": 555,
+    "map_id": 77,
+    "mode": "var"
+   },
+   "recovered": true,
+   "total_sat": 1
+  },
+  {
+   "stream": "screen_rows",
+   "truth": {
+    "start": 850,
+    "map_id": 19,
+    "mode": "var"
+   },
+   "recovered": true,
+   "total_sat": 1
+  },
+  {
+   "stream": "screen_rows",
+   "truth": {
+    "start": 205,
+    "map_id": 44,
+    "mode": "vig"
+   },
+   "recovered": true,
+   "total_sat": 1
+  },
+  {
+   "stream": "k123_pt_carved",
+   "truth": {
+    "start": 487,
+    "map_id": 36,
+    "mode": "beau"
+   },
+   "recovered": true,
+   "total_sat": 1
+  },
+  {
+   "stream": "k123_pt_carved",
+   "truth": {
+    "start": 421,
+    "map_id": 28,
+    "mode": "beau"
+   },
+   "recovered": true,
+   "total_sat": 1
+  },
+  {
+   "stream": "k123_pt_intended",
+   "truth": {
+    "start": 106,
+    "map_id": 83,
+    "mode": "beau"
+   },
+   "recovered": true,
+   "total_sat": 1
+  },
+  {
+   "stream": "k123_pt_intended",
+   "truth": {
+    "start": 336,
+    "map_id": 56,
+    "mode": "beau"
+   },
+   "recovered": true,
+   "total_sat": 1
+  }
+ ],
+ "k4": {
+  "left_rows": {
+   "windows_per_map": 769,
+   "total_elapsed_sec": 0.0275,
+   "total_sat": 0,
+   "total_unsat": 212244,
+   "total_unknown": 0,
+   "total_nodes": 819,
+   "sat_jobs": []
+  },
+  "left_cols": {
+   "windows_per_map": 769,
+   "total_elapsed_sec": 0.0274,
+   "total_sat": 0,
+   "total_unsat": 212244,
+   "total_unknown": 0,
+   "total_nodes": 45,
+   "sat_jobs": []
+  },
+  "right_rows": {
+   "windows_per_map": 771,
+   "total_elapsed_sec": 0.0433,
+   "total_sat": 0,
+   "total_unsat": 212796,
+   "total_unknown": 0,
+   "total_nodes": 2541,
+   "sat_jobs": []
+  },
+  "right_cols": {
+   "windows_per_map": 771,
+   "total_elapsed_sec": 0.0647,
+   "total_sat": 0,
+   "total_unsat": 212796,
+   "total_unknown": 0,
+   "total_nodes": 4411,
+   "sat_jobs": []
+  },
+  "screen_rows": {
+   "windows_per_map": 1636,
+   "total_elapsed_sec": 0.0784,
+   "total_sat": 0,
+   "total_unsat": 451536,
+   "total_unknown": 0,
+   "total_nodes": 2240,
+   "sat_jobs": []
+  },
+  "k123_pt_carved": {
+   "windows_per_map": 672,
+   "total_elapsed_sec": 0.0146,
+   "total_sat": 0,
+   "total_unsat": 185472,
+   "total_unknown": 0,
+   "total_nodes": 0,
+   "sat_jobs": []
+  },
+  "k123_pt_intended": {
+   "windows_per_map": 673,
+   "total_elapsed_sec": 0.0217,
+   "total_sat": 0,
+   "total_unsat": 185748,
+   "total_unknown": 0,
+   "total_nodes": 0,
+   "sat_jobs": []
+  }
+ },
+ "shuffles": {
+  "left_rows": {
+   "n": 200,
+   "shuffles_with_sat": 0,
+   "total_sat": 0
+  },
+  "left_cols": {
+   "n": 200,
+   "shuffles_with_sat": 0,
+   "total_sat": 0
+  },
+  "right_rows": {
+   "n": 200,
+   "shuffles_with_sat": 0,
+   "total_sat": 0
+  },
+  "right_cols": {
+   "n": 200,
+   "shuffles_with_sat": 0,
+   "total_sat": 0
+  },
+  "screen_rows": {
+   "n": 200,
+   "shuffles_with_sat": 1,
+   "total_sat": 1
+  },
+  "k123_pt_carved": {
+   "n": 200,
+   "shuffles_with_sat": 0,
+   "total_sat": 0
+  },
+  "k123_pt_intended": {
+   "n": 200,
+   "shuffles_with_sat": 0,
+   "total_sat": 0
+  }
+ }
+}

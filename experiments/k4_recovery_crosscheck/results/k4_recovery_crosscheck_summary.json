@@ -1,0 +1,690 @@
+{
+  "completed_at_utc": "2026-12-07T02:09:28.513436+00:00",
+  "audit_fixes_applied": [
+    "Strict comma-separated and multi-digit Base-12 primer parser (zero silent fallback)",
+    "Cross-verified every Gromark candidate against source num_packings, forced_noncrib, and 97-char re-encryption",
+    "Deduplicated identical (primer, best_pt) entries between stage2_tier1_b10l4 and stage3_full_79_alternate",
+    "Labeled non-Gromark forced masks explicitly as UNCOMPUTED_PERMISSIVE_UPPER_BOUND",
+    "Removed independent-pairs wording; stratified by shared-mechanism vs distinct-mechanism pairs",
+    "Labeled 1/66 shuffle figure as single-pipeline descriptive reference only"
+  ],
+  "n_candidates_collected": 21,
+  "candidates_inventory": [
+    {
+      "id": "A_plain_top1_b10l5_88254",
+      "group": "GroupA_Classical_Gromark_L5",
+      "superfamily": "Gromark",
+      "submethod": "gromark_plaintext_recovery_stage3",
+      "source_file": "experiments/gromark_plaintext_recovery/recovery_results.json",
+      "primer_digits": [
+        8,
+        8,
+        2,
+        5,
+        4
+      ],
+      "base": 10,
+      "primer_len": 5,
+      "forced_mask_status": "EXACT_COMPUTED_AND_VERIFIED",
+      "verification": {
+        "n_valid_shift_tuples": 1088,
+        "n_forced_verified": 8,
+        "source_num_packings_matched": false,
+        "source_forced_noncrib_matched": false,
+        "reenc_97_verified": true
+      },
+      "forced_hidden_pos_1based": [
+        3,
+        36,
+        42,
+        53,
+        62,
+        76,
+        86,
+        94
+      ],
+      "n_forced_masked": 8
+    },
+    {
+      "id": "A_plain_top2_b10l5_98800",
+      "group": "GroupA_Classical_Gromark_L5",
+      "superfamily": "Gromark",
+      "submethod": "gromark_plaintext_recovery_stage3",
+      "source_file": "experiments/gromark_plaintext_recovery/recovery_results.json",
+      "primer_digits": [
+        9,
+        8,
+        8,
+        0,
+        0
+      ],
+      "base": 10,
+      "primer_len": 5,
+      "forced_mask_status": "EXACT_COMPUTED_AND_VERIFIED",
+      "verification": {
+        "n_valid_shift_tuples": 1322,
+        "n_forced_verified": 10,
+        "source_num_packings_matched": false,
+        "source_forced_noncrib_matched": false,
+        "reenc_97_verified": true
+      },
+      "forced_hidden_pos_1based": [
+        4,
+        36,
+        38,
+        39,
+        42,
+        44,
+        47,
+        54,
+        94,
+        97
+      ],
+      "n_forced_masked": 10
+    },
+    {
+      "id": "A_plain_top3_b10l5_40909",
+      "group": "GroupA_Classical_Gromark_L5",
+      "superfamily": "Gromark",
+      "submethod": "gromark_plaintext_recovery_stage3",
+      "source_file": "experiments/gromark_plaintext_recovery/recovery_results.json",
+      "primer_digits": [
+        4,
+        0,
+        9,
+        0,
+        9
+      ],
+      "base": 10,
+      "primer_len": 5,
+      "forced_mask_status": "EXACT_COMPUTED_AND_VERIFIED",
+      "verification": {
+        "n_valid_shift_tuples": 3422,
+        "n_forced_verified": 8,
+        "source_num_packings_matched": false,
+        "source_forced_noncrib_matched": false,
+        "reenc_97_verified": true
+      },
+      "forced_hidden_pos_1based": [
+        3,
+        12,
+        14,
+        18,
+        38,
+        47,
+        62,
+        81
+      ],
+      "n_forced_masked": 8
+    },
+    {
+      "id": "A_plain_top4_b10l5_60319",
+      "group": "GroupA_Classical_Gromark_L5",
+      "superfamily": "Gromark",
+      "submethod": "gromark_plaintext_recovery_stage3",
+      "source_file": "experiments/gromark_plaintext_recovery/recovery_results.json",
+      "primer_digits": [
+        6,
+        0,
+        3,
+        1,
+        9
+      ],
+      "base": 10,
+      "primer_len": 5,
+      "forced_mask_status": "EXACT_COMPUTED_AND_VERIFIED",
+      "verification": {
+        "n_valid_shift_tuples": 1731,
+        "n_forced_verified": 5,
+        "source_num_packings_matched": false,
+        "source_forced_noncrib_matched": false,
+        "reenc_97_verified": true
+      },
+      "forced_hidden_pos_1based": [
+        38,
+        43,
+        53,
+        62,
+        81
+      ],
+      "n_forced_masked": 5
+    },
+    {
+      "id": "A_plain_top5_b10l5_20173",
+      "group": "GroupA_Classical_Gromark_L5",
+      "superfamily": "Gromark",
+      "submethod": "gromark_plaintext_recovery_stage3",
+      "source_file": "experiments/gromark_plaintext_recovery/recovery_results.json",
+      "primer_digits": [
+        2,
+        0,
+        1,
+        7,
+        3
+      ],
+      "base": 10,
+      "primer_len": 5,
+      "forced_mask_status": "EXACT_COMPUTED_AND_VERIFIED",
+      "verification": {
+        "n_valid_shift_tuples": 936,
+        "n_forced_verified": 4,
+        "source_num_packings_matched": false,
+        "source_forced_noncrib_matched": false,
+        "reenc_97_verified": true
+      },
+      "forced_hidden_pos_1based": [
+        38,
+        53,
+        62,
+        81
+      ],
+      "n_forced_masked": 4
+    },
+    {
+      "id": "A_refined_top1_b10l5_70460",
+      "group": "GroupA_Classical_Gromark_L5",
+      "superfamily": "Gromark",
+      "submethod": "gromark_refined_recovery_stageB",
+      "source_file": "experiments/gromark_refined_recovery/refined_results.json",
+      "primer_digits": [
+        7,
+        0,
+        4,
+        6,
+        0
+      ],
+      "base": 10,
+      "primer_len": 5,
+      "forced_mask_status": "EXACT_COMPUTED_AND_VERIFIED",
+      "verification": {
+        "n_valid_shift_tuples": 696,
+        "n_forced_verified": 7,
+        "source_num_packings_matched": true,
+        "source_forced_noncrib_matched": true,
+        "reenc_97_verified": true
+      },
+      "forced_hidden_pos_1based": [
+        12,
+        18,
+        36,
+        39,
+        42,
+        94,
+        97
+      ],
+      "n_forced_masked": 7
+    },
+    {
+      "id": "A_refined_top2_b10l5_88254",
+      "group": "GroupA_Classical_Gromark_L5",
+      "superfamily": "Gromark",
+      "submethod": "gromark_refined_recovery_stageB",
+      "source_file": "experiments/gromark_refined_recovery/refined_results.json",
+      "primer_digits": [
+        8,
+        8,
+        2,
+        5,
+        4
+      ],
+      "base": 10,
+      "primer_len": 5,
+      "forced_mask_status": "EXACT_COMPUTED_AND_VERIFIED",
+      "verification": {
+        "n_valid_shift_tuples": 1088,
+        "n_forced_verified": 8,
+        "source_num_packings_matched": true,
+        "source_forced_noncrib_matched": true,
+        "reenc_97_verified": true
+      },
+      "forced_hidden_pos_1based": [
+        3,
+        36,
+        42,
+        53,
+        62,
+        76,
+        86,
+        94
+      ],
+      "n_forced_masked": 8
+    },
+    {
+      "id": "A_refined_top3_b10l5_22856",
+      "group": "GroupA_Classical_Gromark_L5",
+      "superfamily": "Gromark",
+      "submethod": "gromark_refined_recovery_stageB",
+      "source_file": "experiments/gromark_refined_recovery/refined_results.json",
+      "primer_digits": [
+        2,
+        2,
+        8,
+        5,
+        6
+      ],
+      "base": 10,
+      "primer_len": 5,
+      "forced_mask_status": "EXACT_COMPUTED_AND_VERIFIED",
+      "verification": {
+        "n_valid_shift_tuples": 548,
+        "n_forced_verified": 9,
+        "source_num_packings_matched": true,
+        "source_forced_noncrib_matched": true,
+        "reenc_97_verified": true
+      },
+      "forced_hidden_pos_1based": [
+        3,
+        36,
+        42,
+        43,
+        53,
+        62,
+        76,
+        86,
+        94
+      ],
+      "n_forced_masked": 9
+    },
+    {
+      "id": "A_refined_top4_b10l5_40909",
+      "group": "GroupA_Classical_Gromark_L5",
+      "superfamily": "Gromark",
+      "submethod": "gromark_refined_recovery_stageB",
+      "source_file": "experiments/gromark_refined_recovery/refined_results.json",
+      "primer_digits": [
+        4,
+        0,
+        9,
+        0,
+        9
+      ],
+      "base": 10,
+      "primer_len": 5,
+      "forced_mask_status": "EXACT_COMPUTED_AND_VERIFIED",
+      "verification": {
+        "n_valid_shift_tuples": 3422,
+        "n_forced_verified": 8,
+        "source_num_packings_matched": true,
+        "source_forced_noncrib_matched": true,
+        "reenc_97_verified": true
+      },
+      "forced_hidden_pos_1based": [
+        3,
+        12,
+        14,
+        18,
+        38,
+        47,
+        62,
+        81
+      ],
+      "n_forced_masked": 8
+    },
+    {
+      "id": "A_refined_top5_b10l5_30690",
+      "group": "GroupA_Classical_Gromark_L5",
+      "superfamily": "Gromark",
+      "submethod": "gromark_refined_recovery_stageB",
+      "source_file": "experiments/gromark_refined_recovery/refined_results.json",
+      "primer_digits": [
+        3,
+        0,
+        6,
+        9,
+        0
+      ],
+      "base": 10,
+      "primer_len": 5,
+      "forced_mask_status": "EXACT_COMPUTED_AND_VERIFIED",
+      "verification": {
+        "n_valid_shift_tuples": 831,
+        "n_forced_verified": 9,
+        "source_num_packings_matched": true,
+        "source_forced_noncrib_matched": true,
+        "reenc_97_verified": true
+      },
+      "forced_hidden_pos_1based": [
+        9,
+        14,
+        16,
+        36,
+        39,
+        42,
+        81,
+        94,
+        97
+      ],
+      "n_forced_masked": 9
+    },
+    {
+      "id": "B_alt_b12l5_10-8-3-2-9_deep",
+      "group": "GroupB_Alternate_Gromark",
+      "superfamily": "Gromark",
+      "submethod": "gromark_alternate_stage3_deep",
+      "source_file": "experiments/gromark_alternate_recovery/alternate_results.json",
+      "primer_digits": [
+        10,
+        8,
+        3,
+        2,
+        9
+      ],
+      "base": 12,
+      "primer_len": 5,
+      "forced_mask_status": "EXACT_COMPUTED_AND_VERIFIED",
+      "verification": {
+        "n_valid_shift_tuples": 1102,
+        "n_forced_verified": 13,
+        "source_num_packings_matched": true,
+        "source_forced_noncrib_matched": true,
+        "reenc_97_verified": true
+      },
+      "forced_hidden_pos_1based": [
+        12,
+        14,
+        18,
+        36,
+        38,
+        40,
+        43,
+        44,
+        47,
+        51,
+        53,
+        79,
+        86
+      ],
+      "n_forced_masked": 13
+    },
+    {
+      "id": "B_alt_b10l4_6740_deep",
+      "group": "GroupB_Alternate_Gromark",
+      "superfamily": "Gromark",
+      "submethod": "gromark_alternate_stage3_deep",
+      "source_file": "experiments/gromark_alternate_recovery/alternate_results.json",
+      "primer_digits": [
+        6,
+        7,
+        4,
+        0
+      ],
+      "base": 10,
+      "primer_len": 4,
+      "forced_mask_status": "EXACT_COMPUTED_AND_VERIFIED",
+      "verification": {
+        "n_valid_shift_tuples": 527,
+        "n_forced_verified": 8,
+        "source_num_packings_matched": true,
+        "source_forced_noncrib_matched": true,
+        "reenc_97_verified": true
+      },
+      "forced_hidden_pos_1based": [
+        12,
+        14,
+        18,
+        39,
+        44,
+        47,
+        53,
+        87
+      ],
+      "n_forced_masked": 8
+    },
+    {
+      "id": "B_alt_b10l4_3301_deep",
+      "group": "GroupB_Alternate_Gromark",
+      "superfamily": "Gromark",
+      "submethod": "gromark_alternate_stage3_deep",
+      "source_file": "experiments/gromark_alternate_recovery/alternate_results.json",
+      "primer_digits": [
+        3,
+        3,
+        0,
+        1
+      ],
+      "base": 10,
+      "primer_len": 4,
+      "forced_mask_status": "EXACT_COMPUTED_AND_VERIFIED",
+      "verification": {
+        "n_valid_shift_tuples": 364,
+        "n_forced_verified": 8,
+        "source_num_packings_matched": true,
+        "source_forced_noncrib_matched": true,
+        "reenc_97_verified": true
+      },
+      "forced_hidden_pos_1based": [
+        36,
+        40,
+        42,
+        48,
+        62,
+        76,
+        79,
+        81
+      ],
+      "n_forced_masked": 8
+    },
+    {
+      "id": "B_alt_b12l5_6-0-0-1-8_deep",
+      "group": "GroupB_Alternate_Gromark",
+      "superfamily": "Gromark",
+      "submethod": "gromark_alternate_stage3_deep",
+      "source_file": "experiments/gromark_alternate_recovery/alternate_results.json",
+      "primer_digits": [
+        6,
+        0,
+        0,
+        1,
+        8
+      ],
+      "base": 12,
+      "primer_len": 5,
+      "forced_mask_status": "EXACT_COMPUTED_AND_VERIFIED",
+      "verification": {
+        "n_valid_shift_tuples": 1048,
+        "n_forced_verified": 7,
+        "source_num_packings_matched": true,
+        "source_forced_noncrib_matched": true,
+        "reenc_97_verified": true
+      },
+      "forced_hidden_pos_1based": [
+        18,
+        36,
+        38,
+        42,
+        62,
+        81,
+        94
+      ],
+      "n_forced_masked": 7
+    },
+    {
+      "id": "B_alt_b10l4_9903_deep",
+      "group": "GroupB_Alternate_Gromark",
+      "superfamily": "Gromark",
+      "submethod": "gromark_alternate_stage3_deep",
+      "source_file": "experiments/gromark_alternate_recovery/alternate_results.json",
+      "primer_digits": [
+        9,
+        9,
+        0,
+        3
+      ],
+      "base": 10,
+      "primer_len": 4,
+      "forced_mask_status": "EXACT_COMPUTED_AND_VERIFIED",
+      "verification": {
+        "n_valid_shift_tuples": 444,
+        "n_forced_verified": 7,
+        "source_num_packings_matched": true,
+        "source_forced_noncrib_matched": true,
+        "reenc_97_verified": true
+      },
+      "forced_hidden_pos_1based": [
+        36,
+        40,
+        42,
+        48,
+        62,
+        76,
+        81
+      ],
+      "n_forced_masked": 7
+    },
+    {
+      "id": "B_alt_b10l4_3301_tier1",
+      "group": "GroupB_Alternate_Gromark",
+      "superfamily": "Gromark",
+      "submethod": "gromark_alternate_b10l4",
+      "source_file": "experiments/gromark_alternate_recovery/alternate_results.json",
+      "primer_digits": [
+        3,
+        3,
+        0,
+        1
+      ],
+      "base": 10,
+      "primer_len": 4,
+      "forced_mask_status": "EXACT_COMPUTED_AND_VERIFIED",
+      "verification": {
+        "n_valid_shift_tuples": 364,
+        "n_forced_verified": 8,
+        "source_num_packings_matched": true,
+        "source_forced_noncrib_matched": true,
+        "reenc_97_verified": true
+      },
+      "forced_hidden_pos_1based": [
+        36,
+        40,
+        42,
+        48,
+        62,
+        76,
+        79,
+        81
+      ],
+      "n_forced_masked": 8
+    },
+    {
+      "id": "B_alt_b10l4_6740_tier1",
+      "group": "GroupB_Alternate_Gromark",
+      "superfamily": "Gromark",
+      "submethod": "gromark_alternate_b10l4",
+      "source_file": "experiments/gromark_alternate_recovery/alternate_results.json",
+      "primer_digits": [
+        6,
+        7,
+        4,
+        0
+      ],
+      "base": 10,
+      "primer_len": 4,
+      "forced_mask_status": "EXACT_COMPUTED_AND_VERIFIED",
+      "verification": {
+        "n_valid_shift_tuples": 527,
+        "n_forced_verified": 8,
+        "source_num_packings_matched": true,
+        "source_forced_noncrib_matched": true,
+        "reenc_97_verified": true
+      },
+      "forced_hidden_pos_1based": [
+        12,
+        14,
+        18,
+        39,
+        44,
+        47,
+        53,
+        87
+      ],
+      "n_forced_masked": 8
+    },
+    {
+      "id": "C_h70_graph_long_period",
+      "group": "GroupC_Column_LongPeriod",
+      "superfamily": "NonGromark_Column",
+      "submethod": "h70_graph_exact",
+      "source_file": "experiments/h70_graph_exact/long_period_survivors.json",
+      "forced_mask_status": "UNCOMPUTED_PERMISSIVE_UPPER_BOUND",
+      "forced_hidden_pos_1based": [],
+      "n_forced_masked": 0
+    },
+    {
+      "id": "D_h70_route_sandwich_p12",
+      "group": "GroupD_Route_Sandwich",
+      "superfamily": "NonGromark_Route",
+      "submethod": "h70_route_sandwich",
+      "source_file": "experiments/h70_route_sandwich/python_exact_results.json",
+      "forced_mask_status": "UNCOMPUTED_PERMISSIVE_UPPER_BOUND",
+      "forced_hidden_pos_1based": [],
+      "n_forced_masked": 0
+    },
+    {
+      "id": "E_feedback_dial_cipher_+1",
+      "group": "GroupE_Feedback_Dial",
+      "superfamily": "NonGromark_Feedback",
+      "submethod": "feedback_dial_cipher/+1",
+      "source_file": "experiments/feedback_dial_results.json",
+      "forced_mask_status": "UNCOMPUTED_PERMISSIVE_UPPER_BOUND",
+      "forced_hidden_pos_1based": [],
+      "n_forced_masked": 0
+    },
+    {
+      "id": "E_feedback_dial_cipher_-1",
+      "group": "GroupE_Feedback_Dial",
+      "superfamily": "NonGromark_Feedback",
+      "submethod": "feedback_dial_cipher/-1",
+      "source_file": "experiments/feedback_dial_results.json",
+      "forced_mask_status": "UNCOMPUTED_PERMISSIVE_UPPER_BOUND",
+      "forced_hidden_pos_1based": [],
+      "n_forced_masked": 0
+    }
+  ],
+  "cross_group_summary": {
+    "total_cross_group_pairs_non_independent": 143,
+    "total_pairs_with_3plus_overlap": 1,
+    "by_mechanism_stratum": {
+      "GromarkA_vs_GromarkB_shared_mechanism": {
+        "pairs": 70,
+        "with_3plus": 1,
+        "overlaps": [
+          {
+            "cand1": "A_refined_top2_b10l5_88254",
+            "cand2": "B_alt_b10l4_9903_deep",
+            "overlaps": [
+              {
+                "pos_1based_start": 50,
+                "pos_1based_end": 52,
+                "length": 3,
+                "substring": "ETH"
+              }
+            ]
+          }
+        ]
+      },
+      "Gromark_vs_NonGromark_distinct_mechanisms": {
+        "pairs": 68,
+        "with_3plus": 0,
+        "overlaps": []
+      },
+      "NonGromark_vs_NonGromark_distinct_mechanisms": {
+        "pairs": 5,
+        "with_3plus": 0,
+        "overlaps": []
+      }
+    }
+  },
+  "single_pipeline_descriptive_shuffle_reference": {
+    "note": "Descriptive reference from gromark_plaintext_recovery stage1_null_shuffles_12 ONLY; NOT a matched full cross-family null.",
+    "shuffle_pairs_tested": 66,
+    "shuffle_pairs_with_3plus_overlap": 1,
+    "shuffle_rate_per_pair": 0.0152,
+    "shuffle_max_overlap_len": 3,
+    "unavailable_shuffle_controls": [
+      "GroupC_Column_LongPeriod",
+      "GroupD_Route_Sandwich",
+      "GroupE_Feedback_Dial"
+    ]
+  },
+  "verdict": "ABSTAIN_NO_INDEPENDENTLY_VERIFIED_PLAINTEXT_SIGNAL"
+}

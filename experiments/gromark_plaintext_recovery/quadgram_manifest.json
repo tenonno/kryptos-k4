@@ -1,0 +1,69 @@
+{
+  "train_books": [
+    {
+      "name": "pg1228.alpha",
+      "chars": 750036
+    },
+    {
+      "name": "pg1260.alpha",
+      "chars": 788347
+    },
+    {
+      "name": "pg1342.alpha",
+      "chars": 563941
+    },
+    {
+      "name": "pg1400.alpha",
+      "chars": 762678
+    },
+    {
+      "name": "pg1404.alpha",
+      "chars": 929823
+    },
+    {
+      "name": "pg1661.alpha",
+      "chars": 431493
+    },
+    {
+      "name": "pg205.alpha",
+      "chars": 496807
+    },
+    {
+      "name": "pg219.alpha",
+      "chars": 163579
+    },
+    {
+      "name": "pg2701.alpha",
+      "chars": 955234
+    },
+    {
+      "name": "pg2940.alpha",
+      "chars": 449950
+    },
+    {
+      "name": "pg3300.alpha",
+      "chars": 1769316
+    },
+    {
+      "name": "pg34901.alpha",
+      "chars": 246596
+    },
+    {
+      "name": "pg76.alpha",
+      "chars": 427815
+    },
+    {
+      "name": "pg84.alpha",
+      "chars": 332444
+    }
+  ],
+  "heldout_books": [
+    "pg120.alpha",
+    "pg36.alpha"
+  ],
+  "total_train_chars": 9068059,
+  "total_quadgrams": 9068017,
+  "bin_path": "%TEMP%\\k4_gromark_tmp\\quadgrams_train14.f32",
+  "sha256": "aa7f29826a3d707ec3100b0857e7bbc169906932a929fc5909801d5171915c5a",
+  "elapsed_sec": 0.141
+}

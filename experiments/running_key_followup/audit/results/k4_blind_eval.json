@@ -1,0 +1,256 @@
+{
+  "evaluated_at_utc": "2026-12-06T23:40:11.766033+00:00",
+  "predictions_jsonl_sha256": "6eb9ddd83cd3ee9a83db411b20e2f0f14d3cf140e90fbc0e7a4837932c361eee",
+  "num_trials_scored": 240,
+  "real_k4": {
+    "trial_id": "REAL_K4",
+    "per_config": {
+      "STD/vigenere": {
+        "s11": {
+          "mono": -0.237448,
+          "bi": -1.039832,
+          "tri": -3.28092,
+          "quad": -0.774392
+        },
+        "s13": {
+          "mono": -1.094661,
+          "bi": -1.727456,
+          "tri": -3.726032,
+          "quad": -1.84974
+        },
+        "s24": {
+          "mono": -0.701772,
+          "bi": -1.412295,
+          "tri": -3.522022,
+          "quad": -1.356872
+        },
+        "periodicity": {
+          "max_period_match_rate": 0.111111,
+          "best_period": 15,
+          "checked_pairs": 9
+        },
+        "autokey": {
+          "max_autokey_match_rate_L1_10": 0.25,
+          "best_primer_L": 10,
+          "checked_positions": 4,
+          "exact_match_L11_2pos": false
+        }
+      },
+      "STD/beaufort": {
+        "s11": {
+          "mono": -0.236741,
+          "bi": -1.114779,
+          "tri": -2.431163,
+          "quad": -1.955652
+        },
+        "s13": {
+          "mono": -0.902647,
+          "bi": -2.346731,
+          "tri": -2.839996,
+          "quad": -1.674455
+        },
+        "s24": {
+          "mono": -0.59744,
+          "bi": -1.782086,
+          "tri": -2.652614,
+          "quad": -1.803337
+        },
+        "periodicity": {
+          "max_period_match_rate": 0.272727,
+          "best_period": 13,
+          "checked_pairs": 11
+        },
+        "autokey": {
+          "max_autokey_match_rate_L1_10": 0.1,
+          "best_primer_L": 7,
+          "checked_positions": 10,
+          "exact_match_L11_2pos": false
+        }
+      },
+      "STD/variant": {
+        "s11": {
+          "mono": -1.010377,
+          "bi": -3.343285,
+          "tri": -2.929935,
+          "quad": -0.652038
+        },
+        "s13": {
+          "mono": -1.281714,
+          "bi": -2.737824,
+          "tri": -3.301813,
+          "quad": -1.830197
+        },
+        "s24": {
+          "mono": -1.157351,
+          "bi": -3.015327,
+          "tri": -3.131369,
+          "quad": -1.290208
+        },
+        "periodicity": {
+          "max_period_match_rate": 0.111111,
+          "best_period": 15,
+          "checked_pairs": 9
+        },
+        "autokey": {
+          "max_autokey_match_rate_L1_10": 0.25,
+          "best_primer_L": 10,
+          "checked_positions": 4,
+          "exact_match_L11_2pos": false
+        }
+      },
+      "KRYPTOS/vigenere": {
+        "s11": {
+          "mono": -0.252406,
+          "bi": -1.18945,
+          "tri": -2.596255,
+          "quad": -1.561148
+        },
+        "s13": {
+          "mono": -0.132436,
+          "bi": -0.70428,
+          "tri": -1.988544,
+          "quad": -2.743157
+        },
+        "s24": {
+          "mono": -0.187422,
+          "bi": -0.926649,
+          "tri": -2.267078,
+          "quad": -2.201403
+        },
+        "periodicity": {
+          "max_period_match_rate": 0.042553,
+          "best_period": 5,
+          "checked_pairs": 47
+        },
+        "autokey": {
+          "max_autokey_match_rate_L1_10": 0.1,
+          "best_primer_L": 7,
+          "checked_positions": 10,
+          "exact_match_L11_2pos": false
+        }
+      },
+      "KRYPTOS/beaufort": {
+        "s11": {
+          "mono": -0.442861,
+          "bi": -1.873616,
+          "tri": -3.781293,
+          "quad": -1.495623
+        },
+        "s13": {
+          "mono": -0.814309,
+          "bi": -1.921164,
+          "tri": -2.563316,
+          "quad": -2.004037
+        },
+        "s24": {
+          "mono": -0.644062,
+          "bi": -1.899371,
+          "tri": -3.121555,
+          "quad": -1.771014
+        },
+        "periodicity": {
+          "max_period_match_rate": 0.111111,
+          "best_period": 8,
+          "checked_pairs": 27
+        },
+        "autokey": {
+          "max_autokey_match_rate_L1_10": 0.166667,
+          "best_primer_L": 9,
+          "checked_positions": 6,
+          "exact_match_L11_2pos": false
+        }
+      },
+      "KRYPTOS/variant": {
+        "s11": {
+          "mono": -0.231712,
+          "bi": -1.442398,
+          "tri": -2.020241,
+          "quad": -2.916623
+        },
+        "s13": {
+          "mono": -1.813657,
+          "bi": -1.978659,
+          "tri": -3.360814,
+          "quad": -1.842718
+        },
+        "s24": {
+          "mono": -1.088599,
+          "bi": -1.732872,
+          "tri": -2.746385,
+          "quad": -2.334925
+        },
+        "periodicity": {
+          "max_period_match_rate": 0.042553,
+          "best_period": 5,
+          "checked_pairs": 47
+        },
+        "autokey": {
+          "max_autokey_match_rate_L1_10": 0.166667,
+          "best_primer_L": 3,
+          "checked_positions": 18,
+          "exact_match_L11_2pos": false
+        }
+      }
+    },
+    "best_of_6": {
+      "s11": {
+        "mono": {
+          "score": -0.231712,
+          "best_config": "KRYPTOS/variant"
+        },
+        "bi": {
+          "score": -1.039832,
+          "best_config": "STD/vigenere"
+        },
+        "tri": {
+          "score": -2.020241,
+          "best_config": "KRYPTOS/variant"
+        },
+        "quad": {
+          "score": -0.652038,
+          "best_config": "STD/variant"
+        }
+      },
+      "s13": {
+        "mono": {
+          "score": -0.132436,
+          "best_config": "KRYPTOS/vigenere"
+        },
+        "bi": {
+          "score": -0.70428,
+          "best_config": "KRYPTOS/vigenere"
+        },
+        "tri": {
+          "score": -1.988544,
+          "best_config": "KRYPTOS/vigenere"
+        },
+        "quad": {
+          "score": -1.674455,
+          "best_config": "STD/beaufort"
+        }
+      },
+      "s24": {
+        "mono": {
+          "score": -0.187422,
+          "best_config": "KRYPTOS/vigenere"
+        },
+        "bi": {
+          "score": -0.926649,
+          "best_config": "KRYPTOS/vigenere"
+        },
+        "tri": {
+          "score": -2.267078,
+          "best_config": "KRYPTOS/vigenere"
+        },
+        "quad": {
+          "score": -1.290208,
+          "best_config": "STD/variant"
+        }
+      }
+    },
+    "best_of_6_tri24_filtered": {
+      "score": -2.267078,
+      "best_config": "KRYPTOS/vigenere"
+    }
+  }
+}

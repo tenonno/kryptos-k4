@@ -1,0 +1,55 @@
+{
+  "1_h70_independent": {
+    "part_ab_canonical_checked": 1032,
+    "part_ab_sat_count": 0,
+    "survivor_std_vig_kry_vig_10_13_exact_sols": 1
+  },
+  "2_single_column_union": {
+    "g0_tuples": 1056,
+    "ga_tuples": 1056,
+    "gb_tuples": 512,
+    "union_canonical_tuples": 2624,
+    "union_with_variant_tuples": 3936,
+    "w9_15_p2_15_subset_of_union": true
+  },
+  "3_feedback_digraph": {
+    "st_1based_24_25": "ST->RV",
+    "st_1based_33_34": "ST->SS",
+    "preceding_2grams": [
+      "EA",
+      "EA"
+    ],
+    "identical_cross_crib_pc_pairs": [
+      [
+        27,
+        65,
+        "R",
+        "P"
+      ]
+    ]
+  },
+  "4_word_boundary": {
+    "bounded_split_reset_bc_ok_any_p_of_6": 0,
+    "bounded_split_rpw_bc_ok_any_p_of_6": 0,
+    "json_skip1_boundary_models_count": 4,
+    "json_wcaesar_boundary_models_count": 4,
+    "json_reset_boundary_models_count": 12,
+    "json_rpw_boundary_models_count": 12
+  },
+  "5_duplicates_and_carter": {
+    "sta_winner_equals_h15_full97": true,
+    "carter_rk_routes_total_evals": 144394368,
+    "matches_review_144394368": true
+  },
+  "6_antipodes_and_ioc": {
+    "antipodes_zero_shared_breaks": true,
+    "ioc_p26_missed_any_z18": 347,
+    "ioc_p26_missed_true_period_z18": 1118,
+    "ioc_p26_missed_global_95_cut": 1693,
+    "ioc_null_hits_of_4000": 2736
+  },
+  "7_block_shifts_slice": {
+    "slice_configs_checked": 2052,
+    "slice_sat_count": 0
+  }
+}

@@ -1,0 +1,6831 @@
+{
+  "seed": 15441,
+  "width": 9,
+  "real": {
+    "first": "A",
+    "held": 0,
+    "hits": 0,
+    "fits": true,
+    "forced": "A",
+    "same_step": false,
+    "widths": {
+      "standard": 22,
+      "kryptos": 21
+    },
+    "shared": {
+      "3": "feasible",
+      "13": "feasible"
+    },
+    "test": {
+      "positions": 29,
+      "pairs": 91,
+      "hits": 6,
+      "median": 3.0,
+      "ge": 1203,
+      "p": 0.1204
+    },
+    "early_predictions": {
+      "41": "A"
+    },
+    "held_predictions": {},
+    "all_forced": {
+      "36": "O",
+      "40": "L",
+      "41": "A",
+      "42": "N"
+    },
+    "all_domains": {
+      "1": "ABDEFGHIJKLMNOPQRSTUVWXYZ",
+      "2": "ABCDEFGHIJLMNOPQRSTUVWXYZ",
+      "3": "ABCDEFGHIJKLMNOPQRSTUVWXYZ",
+      "4": "ABCDFGHIJKMNOPQRSTUVWXYZ",
+      "5": "BCDEFGHJKLMNOPQRSTUVWXYZ",
+      "6": "ABCDEFGHIJKLMOPQRTUVWXYZ",
+      "7": "ABDEFGHIJKLMNOPQRSUVWXYZ",
+      "8": "ABCDEFGHIJKLMNOPQRSTUVWXYZ",
+      "9": "ABCDEFGHIJKLMNPQRSTUVWXYZ",
+      "10": "ABCDEFGHIJKLMNOPQRSTUVWXYZ",
+      "11": "ABCDEFGHIJKLMNOPQRSUVWXYZ",
+      "12": "ABCDEFGHIJKLMNOPQRSTUVWXYZ",
+      "13": "ABCDFGHIJKMNOPQRSTUVWXYZ",
+      "14": "BCDEFGHJKLMNOPQRSTUVWXYZ",
+      "15": "ABCDEFGHIJKLMOPQRTUVWXYZ",
+      "16": "ABDEFGHIJKLMNOPQRSUVWXYZ",
+      "17": "ABCDEFGHIJKMNOPQRSTUVWXYZ",
+      "18": "ABCDEFGHIJKLMNPQRSTUVWXYZ",
+      "19": "ABCDEFGHIJKLMNOPQRSTUVWXYZ",
+      "20": "ABCDEFGHIJLMNOPQRSTUVWXYZ",
+      "21": "ABCDEFGHIJKLMNOPQRSTUVWXYZ",
+      "35": "ABCDEFGHIJKMNOPQRSTUVWXYZ",
+      "36": "O",
+      "37": "ABDEFGHIJKLMNOPQRSTUVWXYZ",
+      "38": "ABCDEFGHIJLMNOPQRSTUVWXYZ",
+      "39": "ABCDEFGHIJKLMNOPQRSTUVWXYZ",
+      "40": "L",
+      "41": "A",
+      "42": "N",
+      "43": "ABDEFGHIJKLMNOPQRSUVWXYZ",
+      "44": "ABCDEFGHIJKLMNOPQRSTUVWXYZ",
+      "45": "ABCDEFGHIJKLMNPQRSTUVWXYZ",
+      "46": "ADEFGHIJKLMNOPQSTUVWXYZ",
+      "47": "ABCDFGHIJKLMNOPQRSTUVWXYZ",
+      "48": "ABCDEFGHIJKLMNOPQRSTUVWXYZ",
+      "49": "ABCDFGHIJKMNOPQRSTUVWXYZ",
+      "50": "BCDEFGHJKLMNOPQRSTUVWXYZ",
+      "51": "ABCDEFGHIJKLMOPQRTUVWXYZ",
+      "52": "ABDEFGHIJKLMNOPQRSUVWXYZ",
+      "53": "ABCDEFGHIJKMNOPQRSTUVWXYZ",
+      "54": "ABCDEFGHIJKLMNPQRSTUVWXYZ",
+      "55": "ADEFGHIJKLMNOPQSTUVWXYZ",
+      "56": "ABCDEFGHIJLMNOPQRSTUVWXYZ",
+      "57": "ABCDEFGIJKLMNOPQSTUVWXYZ",
+      "58": "ABCDFGHIJKMNOPQRSTUVWXYZ",
+      "59": "BCDEFGHJKLMNOPQRSTUVWXYZ",
+      "60": "ABCDEFGHIJKLMOPQRTUVWXYZ",
+      "61": "ABDEFGHIJKLMNOPQRSUVWXYZ",
+      "62": "ABCDEFGHIJKLMOPQRSTUVWXYZ",
+      "63": "ABCDEFGHIJKLMNPQRSTUVWXYZ",
+      "75": "ABCDEFGIJKLMNOPQSTUVWXYZ",
+      "76": "ABCDFGHIJKMNOPQRSTUVWXYZ",
+      "77": "BCDEFGHJKLMNOPQRSTUVWXYZ",
+      "78": "ABCDEFGHIJKLMOPQRTUVWXYZ",
+      "79": "ABDEFGHIJKLMNOPQRSUVWXYZ",
+      "80": "ABCDEFGHIJKLMOPQRSTUVWXYZ",
+      "81": "ABCDEFGHIJKLMNPQRSTUVWXYZ",
+      "82": "ABCDEFGHIJKLMNOPQRSTUVWXYZ",
+      "83": "ABCDEFGHIJKLMNOPQRSUVWXYZ",
+      "84": "ABCDEFGIJKLMNOPQSTUVWXYZ",
+      "85": "ABCDFGHIJKMNOPQRSTUVWXYZ",
+      "86": "BCDEFGHJKLMNOPQRSTUVWXYZ",
+      "87": "ABCDEFGHIJKLMOPQRTUVWXYZ",
+      "88": "ABDEFGHIJKLMNOPQRSUVWXYZ",
+      "89": "ABCDEFGHIJKLMNOPQRSTUVWXYZ",
+      "90": "ABCDEFGHIJKLMNPQRSTUVWXYZ",
+      "91": "ABDEFGHIJKLMNOPQRSTUVWXYZ",
+      "92": "ABCDEFGHIJKLMNOPQRSTUVWXYZ",
+      "93": "ABCDEFGHIJKLMNOPQRSTUVWXYZ",
+      "94": "ABCDFGHIJKMNOPQRSTUVWXYZ",
+      "95": "BCDEFGHJKLMNOPQRSTUVWXYZ",
+      "96": "ABCDEFGHIJKLMOPQRTUVWXYZ",
+      "97": "ABDEFGHIJKLMNOPQRSUVWXYZ"
+    },
+    "by_width": {
+      "standard": {
+        "5": "ABCDFGHIJKLMNOPQRSTUVWXYZ",
+        "6": "ABCDFGHIJKLMNOPQRSTUVWXYZ",
+        "7": "ABCDEFGHIJKLMNPQRSTUVWXYZ",
+        "8": "ABDEFGHIJKLMNOPQRTUVWXYZ",
+        "9": "A",
+        "10": "ABCDEFGHIJKLMNOPQRSTUVWXYZ",
+        "11": "ABCDEFGHIJKLMNOPQRSTUVWXYZ",
+        "12": "ABCDFGHIJKLMNOPQRSTUVWXYZ",
+        "13": "ABCDEFGHIJKLMNOPQRSTUVWXYZ",
+        "14": "ABCDEFGHIJKLMNOPQRSTUVWXYZ",
+        "15": "ABCDEFGHIJKLMNOPQRSTUVWXYZ",
+        "16": "ABCDEFGHIJKLMNOPQRSTUVWXYZ",
+        "17": "ABCDEFGHIJKLMNOPQRSTUVWXYZ",
+        "18": "ABCDEFGHIJKLMNOPQRSTUVWXYZ",
+        "19": "ABCDEFGHIJKLMNOPQRSTUVWXYZ",
+        "20": "ABCDEFGHIJKLMNOPQRSTUVWXYZ",
+        "21": "ABCDEFGHIJKLMNOPQRSTUVWXYZ",
+        "22": "ABCDEFGHIJKLMNOPQRSTUVWXYZ",
+        "23": "ABCDEFGHIJKLMNOPQRSTUVWXYZ",
+        "24": "ABCDEFGHIJKLMNOPQRSTUVWXYZ",
+        "25": "ABCDEFGHIJKLMNOPQRSTUVWXYZ",
+        "26": "ABCDEFGHIJKLMNOPQRSTUVWXYZ"
+      },
+      "kryptos": {
+        "5": "ABCDFGHIJKMNOPQRSTUVWXYZ",
+        "6": "ABCDEFGHIJKLMNOPQRSUVWXYZ",
+        "7": "ABCDEFGHIJKLMNOPQRSUVWXYZ",
+        "8": "ABDEFGHIJKLMNOPQRTUVWXYZ",
+        "9": "BCDEFGHJKLMNOPQRSTUVWXYZ",
+        "10": "ABCDFGHIJKMNOPQRSTUVWXYZ",
+        "11": "ABCDEFGHIJKLMNOPQRSTUVWXYZ",
+        "12": "ABCDEFGHIJKLMNOPQRSTUVWXYZ",
+        "13": "ABCDEFGHIJKLMNOPQRSTUVWXYZ",
+        "14": "ABCDEFGHIJKLMNOPQRSTUVWXYZ",
+        "15": "ABCDEFGHIJKMNOPQRSTUVWXYZ",
+        "16": "ABDEFGHIJKLMNOPQRSTUVWXYZ",
+        "18": "ABCDEFGHIJKLMNOPQRSTUVWXYZ",
+        "19": "ABCDEFGHIJKLMNOPQRSTUVWXYZ",
+        "20": "ABCDEFGHIJKLMNOPQRSTUVWXYZ",
+        "21": "ABCDEFGHIJKLMNOPQRSTUVWXYZ",
+        "22": "ABCDEFGHIJKLMNOPQRSTUVWXYZ",
+        "23": "ABCDEFGHIJKLMNOPQRSTUVWXYZ",
+        "24": "ABCDEFGHIJKLMNOPQRSTUVWXYZ",
+        "25": "ABCDEFGHIJKLMNOPQRSTUVWXYZ",
+        "26": "ABCDEFGHIJKLMNOPQRSTUVWXYZ"
+      }
+    },
+    "steps": [
+      [
+        1,
+        3,
+        4,
+        5,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25
+      ],
+      [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        10,
+        11,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25
+      ],
+      [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        21,
+        22,
+        23,
+        24,
+        25
+      ],
+      [
+        1
+      ],
+      [
+        25
+      ],
+      [
+        1
+      ],
+      [
+        23
+      ],
+      [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25
+      ],
+      [
+        3
+      ]
+    ],
+    "step_vectors": 316800,
+    "shared_examples": {
+      "3": {
+        "status": "feasible",
+        "input": "ACOHKLDFGJMPNIQSURVWETXBYZ",
+        "starts": [
+          4,
+          16,
+          19,
+          9,
+          13,
+          0,
+          6,
+          8,
+          8
+        ],
+        "plaintext": "MPRGFQRDYLOTRDIGOECFJEASTNORTHEASTNOATJLANYVMUZTGVQVNQOCFPSOZJCBERLINCLOCKCSYORLIBEPUOCSRPUMSRZUS",
+        "columns": "ABCDEFGHIJKLMNOPQRSTUVWXYZ",
+        "output": "ABCDEFGHIJKLMNOPQRSTUVWXYZ",
+        "tables": [
+          "EBFKYLMHRNIJOQGPSVTZUWXACD",
+          "QNRWKXYTDZUVACSBEHFLGIJMOP",
+          "TQUZNABWGCXYDFVEHKIOJLMPRS",
+          "JGKPDQRMWSNOTVLUXAYEZBCFHI",
+          "NKOTHUVQAWRSXZPYBECIDFGJLM",
+          "AXBGUHIDNJEFKMCLORPVQSTWYZ",
+          "GDHMANOJTPKLQSIRUXVBWYZCEF",
+          "IFJOCPQLVRMNSUKTWZXDYABEGH",
+          "IFJOCPQLVRMNSUKTWZXDYABEGH"
+        ],
+        "steps": [
+          -2,
+          2,
+          -3,
+          1,
+          -1,
+          1,
+          -3,
+          -2,
+          3
+        ],
+        "first_column": 1,
+        "first_row_shift": 0,
+        "direction": "forward"
+      },
+      "13": {
+        "status": "feasible",
+        "input": "ACSORDEFGJBMHIPQULVKWTXYZN",
+        "starts": [
+          4,
+          25,
+          0,
+          23,
+          13,
+          13,
+          6,
+          5,
+          7
+        ],
+        "plaintext": "BSBWFCLJNVXSOEAGBTCRREASTNORTHEASTROAZELANZQMODEWVCVPQSBEYQQNUSBERLINCLOCKSCZQLXPBHASSPQIHUDVONOQ",
+        "columns": "ABCDEFGHIJKLMNOPQRSTUVWXYZ",
+        "output": "ABCDEFGHIJKLMNOPQRSTUVWXYZ",
+        "tables": [
+          "EOFJKLMQRNXVPDHSTIGZUWYABC",
+          "ZJAEFGHLMISQKYCNODBUPRTVWX",
+          "AKBFGHIMNJTRLZDOPECVQSUWXY",
+          "XHYCDEFJKGQOIWALMBZSNPRTUV",
+          "NXOSTUVZAWGEYMQBCRPIDFHJKL",
+          "NXOSTUVZAWGEYMQBCRPIDFHJKL",
+          "GQHLMNOSTPZXRFJUVKIBWYACDE",
+          "FPGKLMNRSOYWQEITUJHAVXZBCD",
+          "HRIMNOPTUQAYSGKVWLJCXZBDEF"
+        ],
+        "steps": [
+          11,
+          -1,
+          9,
+          1,
+          -1,
+          1,
+          -3,
+          -7,
+          3
+        ],
+        "first_column": 1,
+        "first_row_shift": 0,
+        "direction": "forward"
+      }
+    }
+  },
+  "summary": {
+    "independent": {
+      "samples": 64,
+      "fits": 64,
+      "first": 4,
+      "hits": 0,
+      "held": 0,
+      "forced": 12,
+      "significant": 8,
+      "shared": {
+        "3": {
+          "infeasible": 64
+        },
+        "13": {
+          "feasible": 64
+        }
+      }
+    },
+    "common": {
+      "samples": 64,
+      "fits": 64,
+      "first": 8,
+      "hits": 0,
+      "held": 0,
+      "forced": 12,
+      "significant": 9,
+      "shared": {
+        "3": {
+          "infeasible": 64
+        },
+        "13": {
+          "feasible": 64
+        }
+      }
+    },
+    "negative": {
+      "samples": 128,
+      "fits": 104,
+      "first": 7,
+      "hits": 0,
+      "held": 26,
+      "forced": 9,
+      "significant": 2,
+      "shared": {
+        "3": {
+          "infeasible": 128
+        },
+        "13": {
+          "feasible": 104,
+          "infeasible": 24
+        }
+      }
+    }
+  },
+  "independent": [
+    {
+      "start": 656,
+      "first": null,
+      "held": 0,
+      "hits": 0,
+      "fits": true,
+      "forced": null,
+      "same_step": false,
+      "widths": {
+        "standard": 22,
+        "kryptos": 21
+      },
+      "shared": {
+        "3": "infeasible",
+        "13": "feasible"
+      },
+      "test": {
+        "positions": 29,
+        "pairs": 91,
+        "hits": 5,
+        "median": 3.0,
+        "ge": 2605,
+        "p": 0.2606
+      },
+      "correct": false
+    },
+    {
+      "start": 223,
+      "first": null,
+      "held": 0,
+      "hits": 0,
+      "fits": true,
+      "forced": null,
+      "same_step": false,
+      "widths": {
+        "standard": 21,
+        "kryptos": 19
+      },
+      "shared": {
+        "3": "infeasible",
+        "13": "feasible"
+      },
+      "test": {
+        "positions": 29,
+        "pairs": 91,
+        "hits": 6,
+        "median": 3.0,
+        "ge": 1387,
+        "p": 0.1388
+      },
+      "correct": false
+    },
+    {
+      "start": 366,
+      "first": null,
+      "held": 0,
+      "hits": 0,
+      "fits": true,
+      "forced": null,
+      "same_step": false,
+      "widths": {
+        "standard": 20,
+        "kryptos": 21
+      },
+      "shared": {
+        "3": "infeasible",
+        "13": "feasible"
+      },
+      "test": {
+        "positions": 29,
+        "pairs": 91,
+        "hits": 7,
+        "median": 3.0,
+        "ge": 668,
+        "p": 0.0669
+      },
+      "correct": false
+    },
+    {
+      "start": 454,
+      "first": null,
+      "held": 0,
+      "hits": 0,
+      "fits": true,
+      "forced": null,
+      "same_step": false,
+      "widths": {
+        "standard": 23,
+        "kryptos": 19
+      },
+      "shared": {
+        "3": "infeasible",
+        "13": "feasible"
+      },
+      "test": {
+        "positions": 29,
+        "pairs": 91,
+        "hits": 3,
+        "median": 3.0,
+        "ge": 6848,
+        "p": 0.6849
+      },
+      "correct": false
+    },
+    {
+      "start": 243,
+      "first": null,
+      "held": 0,
+      "hits": 0,
+      "fits": true,
+      "forced": null,
+      "same_step": false,
+      "widths": {
+        "standard": 21,
+        "kryptos": 20
+      },
+      "shared": {
+        "3": "infeasible",
+        "13": "feasible"
+      },
+      "test": {
+        "positions": 29,
+        "pairs": 91,
+        "hits": 9,
+        "median": 3.0,
+        "ge": 132,
+        "p": 0.0133
+      },
+      "correct": false
+    },
+    {
+      "start": 546,
+      "first": null,
+      "held": 0,
+      "hits": 0,
+      "fits": true,
+      "forced": null,
+      "same_step": false,
+      "widths": {
+        "standard": 22,
+        "kryptos": 20
+      },
+      "shared": {
+        "3": "infeasible",
+        "13": "feasible"
+      },
+      "test": {
+        "positions": 29,
+        "pairs": 91,
+        "hits": 9,
+        "median": 3.0,
+        "ge": 118,
+        "p": 0.0119
+      },
+      "correct": false
+    },
+    {
+      "start": 556,
+      "first": null,
+      "held": 0,
+      "hits": 0,
+      "fits": true,
+      "forced": null,
+      "same_step": false,
+      "widths": {
+        "standard": 19,
+        "kryptos": 20
+      },
+      "shared": {
+        "3": "infeasible",
+        "13": "feasible"
+      },
+      "test": {
+        "positions": 29,
+        "pairs": 91,
+        "hits": 6,
+        "median": 3.0,
+        "ge": 1308,
+        "p": 0.1309
+      },
+      "correct": false
+    },
+    {
+      "start": 50,
+      "first": null,
+      "held": 0,
+      "hits": 0,
+      "fits": true,
+      "forced": null,
+      "same_step": false,
+      "widths": {
+        "standard": 22,
+        "kryptos": 20
+      },
+      "shared": {
+        "3": "infeasible",
+        "13": "feasible"
+      },
+      "test": {
+        "positions": 29,
+        "pairs": 91,
+        "hits": 7,
+        "median": 3.0,
+        "ge": 632,
+        "p": 0.0633
+      },
+      "correct": false
+    },
+    {
+      "start": 202,
+      "first": null,
+      "held": 0,
+      "hits": 0,
+      "fits": true,
+      "forced": "I",
+      "same_step": false,
+      "widths": {
+        "standard": 21,
+        "kryptos": 21
+      },
+      "shared": {
+        "3": "infeasible",
+        "13": "feasible"
+      },
+      "test": {
+        "positions": 29,
+        "pairs": 91,
+        "hits": 7,
+        "median": 3.0,
+        "ge": 615,
+        "p": 0.0616
+      },
+      "correct": false
+    },
+    {
+      "start": 563,
+      "first": null,
+      "held": 0,
+      "hits": 0,
+      "fits": true,
+      "forced": null,
+      "same_step": false,
+      "widths": {
+        "standard": 20,
+        "kryptos": 21
+      },
+      "shared": {
+        "3": "infeasible",
+        "13": "feasible"
+      },
+      "test": {
+        "positions": 29,
+        "pairs": 91,
+        "hits": 7,
+        "median": 3.0,
+        "ge": 567,
+        "p": 0.0568
+      },
+      "correct": false
+    },
+    {
+      "start": 385,
+      "first": null,
+      "held": 0,
+      "hits": 0,
+      "fits": true,
+      "forced": null,
+      "same_step": false,
+      "widths": {
+        "standard": 21,
+        "kryptos": 19
+      },
+      "shared": {
+        "3": "infeasible",
+        "13": "feasible"
+      },
+      "test": {
+        "positions": 29,
+        "pairs": 91,
+        "hits": 5,
+        "median": 3.0,
+        "ge": 2499,
+        "p": 0.25
+      },
+      "correct": false
+    },
+    {
+      "start": 445,
+      "first": null,
+      "held": 0,
+      "hits": 0,
+      "fits": true,
+      "forced": null,
+      "same_step": false,
+      "widths": {
+        "standard": 21,
+        "kryptos": 20
+      },
+      "shared": {
+        "3": "infeasible",
+        "13": "feasible"
+      },
+      "test": {
+        "positions": 29,
+        "pairs": 91,
+        "hits": 6,
+        "median": 3.0,
+        "ge": 1306,
+        "p": 0.1307
+      },
+      "correct": false
+    },
+    {
+      "start": 300,
+      "first": null,
+      "held": 0,
+      "hits": 0,
+      "fits": true,
+      "forced": null,
+      "same_step": false,
+      "widths": {
+        "standard": 21,
+        "kryptos": 20
+      },
+      "shared": {
+        "3": "infeasible",
+        "13": "feasible"
+      },
+      "test": {
+        "positions": 29,
+        "pairs": 91,
+        "hits": 12,
+        "median": 3.0,
+        "ge": 5,
+        "p": 0.0006
+      },
+      "correct": false
+    },
+    {
+      "start": 530,
+      "first": null,
+      "held": 0,
+      "hits": 0,
+      "fits": true,
+      "forced": null,
+      "same_step": false,
+      "widths": {
+        "standard": 22,
+        "kryptos": 20
+      },
+      "shared": {
+        "3": "infeasible",
+        "13": "feasible"
+      },
+      "test": {
+        "positions": 29,
+        "pairs": 91,
+        "hits": 4,
+        "median": 3.0,
+        "ge": 4383,
+        "p": 0.4384
+      },
+      "correct": false
+    },
+    {
+      "start": 66,
+      "first": null,
+      "held": 0,
+      "hits": 0,
+      "fits": true,
+      "forced": null,
+      "same_step": false,
+      "widths": {
+        "standard": 22,
+        "kryptos": 23
+      },
+      "shared": {
+        "3": "infeasible",
+        "13": "feasible"
+      },
+      "test": {
+        "positions": 29,
+        "pairs": 91,
+        "hits": 11,
+        "median": 3.0,
+        "ge": 26,
+        "p": 0.0027
+      },
+      "correct": false
+    },
+    {
+      "start": 672,
+      "first": null,
+      "held": 0,
+      "hits": 0,
+      "fits": true,
+      "forced": null,
+      "same_step": false,
+      "widths": {
+        "standard": 21,
+        "kryptos": 22
+      },
+      "shared": {
+        "3": "infeasible",
+        "13": "feasible"
+      },
+      "test": {
+        "positions": 29,
+        "pairs": 91,
+        "hits": 4,
+        "median": 3.0,
+        "ge": 4535,
+        "p": 0.4536
+      },
+      "correct": false
+    },
+    {
+      "start": 251,
+      "first": null,
+      "held": 0,
+      "hits": 0,
+      "fits": true,
+      "forced": null,
+      "same_step": false,
+      "widths": {
+        "standard": 20,
+        "kryptos": 21
+      },
+      "shared": {
+        "3": "infeasible",
+        "13": "feasible"
+      },
+      "test": {
+        "positions": 29,
+        "pairs": 91,
+        "hits": 2,
+        "median": 3.0,
+        "ge": 8848,
+        "p": 0.8849
+      },
+      "correct": false
+    },
+    {
+      "start": 277,
+      "first": null,
+      "held": 0,
+      "hits": 0,
+      "fits": true,
+      "forced": "I",
+      "same_step": false,
+      "widths": {
+        "standard": 20,
+        "kryptos": 21
+      },
+      "shared": {
+        "3": "infeasible",
+        "13": "feasible"
+      },
+      "test": {
+        "positions": 29,
+        "pairs": 91,
+        "hits": 3,
+        "median": 3.0,
+        "ge": 6870,
+        "p": 0.6871
+      },
+      "correct": false
+    },
+    {
+      "start": 348,
+      "first": null,
+      "held": 0,
+      "hits": 0,
+      "fits": true,
+      "forced": null,
+      "same_step": false,
+      "widths": {
+        "standard": 22,
+        "kryptos": 22
+      },
+      "shared": {
+        "3": "infeasible",
+        "13": "feasible"
+      },
+      "test": {
+        "positions": 29,
+        "pairs": 91,
+        "hits": 6,
+        "median": 3.0,
+        "ge": 1450,
+        "p": 0.1451
+      },
+      "correct": false
+    },
+    {
+      "start": 299,
+      "first": null,
+      "held": 0,
+      "hits": 0,
+      "fits": true,
+      "forced": null,
+      "same_step": false,
+      "widths": {
+        "standard": 22,
+        "kryptos": 20
+      },
+      "shared": {
+        "3": "infeasible",
+        "13": "feasible"
+      },
+      "test": {
+        "positions": 29,
+        "pairs": 91,
+        "hits": 13,
+        "median": 3.0,
+        "ge": 6,
+        "p": 0.0007
+      },
+      "correct": false
+    },
+    {
+      "start": 10,
+      "first": "A",
+      "held": 0,
+      "hits": 0,
+      "fits": true,
+      "forced": "A",
+      "same_step": false,
+      "widths": {
+        "standard": 21,
+        "kryptos": 21
+      },
+      "shared": {
+        "3": "infeasible",
+        "13": "feasible"
+      },
+      "test": {
+        "positions": 29,
+        "pairs": 91,
+        "hits": 8,
+        "median": 3.0,
+        "ge": 252,
+        "p": 0.0253
+      },
+      "correct": true
+    },
+    {
+      "start": 47,
+      "first": null,
+      "held": 0,
+      "hits": 0,
+      "fits": true,
+      "forced": null,
+      "same_step": false,
+      "widths": {
+        "standard": 19,
+        "kryptos": 18
+      },
+      "shared": {
+        "3": "infeasible",
+        "13": "feasible"
+      },
+      "test": {
+        "positions": 29,
+        "pairs": 91,
+        "hits": 8,
+        "median": 3.0,
+        "ge": 249,
+        "p": 0.025
+      },
+      "correct": false
+    },
+    {
+      "start": 42,
+      "first": null,
+      "held": 0,
+      "hits": 0,
+      "fits": true,
+      "forced": null,
+      "same_step": false,
+      "widths": {
+        "standard": 21,
+        "kryptos": 21
+      },
+      "shared": {
+        "3": "infeasible",
+        "13": "feasible"
+      },
+      "test": {
+        "positions": 29,
+        "pairs": 91,
+        "hits": 3,
+        "median": 3.0,
+        "ge": 6783,
+        "p": 0.6784
+      },
+      "correct": false
+    },
+    {
+      "start": 324,
+      "first": null,
+      "held": 0,
+      "hits": 0,
+      "fits": true,
+      "forced": null,
+      "same_step": false,
+      "widths": {
+        "standard": 21,
+        "kryptos": 20
+      },
+      "shared": {
+        "3": "infeasible",
+        "13": "feasible"
+      },
+      "test": {
+        "positions": 29,
+        "pairs": 91,
+        "hits": 13,
+        "median": 3.0,
+        "ge": 5,
+        "p": 0.0006
+      },
+      "correct": false
+    },
+    {
+      "start": 659,
+      "first": null,
+      "held": 0,
+      "hits": 0,
+      "fits": true,
+      "forced": null,
+      "same_step": false,
+      "widths": {
+        "standard": 21,
+        "kryptos": 20
+      },
+      "shared": {
+        "3": "infeasible",
+        "13": "feasible"
+      },
+      "test": {
+        "positions": 29,
+        "pairs": 91,
+        "hits": 5,
+        "median": 3.0,
+        "ge": 2715,
+        "p": 0.2716
+      },
+      "correct": false
+    },
+    {
+      "start": 6,
+      "first": null,
+      "held": 0,
+      "hits": 0,
+      "fits": true,
+      "forced": null,
+      "same_step": false,
+      "widths": {
+        "standard": 20,
+        "kryptos": 20
+      },
+      "shared": {
+        "3": "infeasible",
+        "13": "feasible"
+      },
+      "test": {
+        "positions": 29,
+        "pairs": 91,
+        "hits": 8,
+        "median": 3.0,
+        "ge": 324,
+        "p": 0.0325
+      },
+      "correct": false
+    },
+    {
+      "start": 333,
+      "first": null,
+      "held": 0,
+      "hits": 0,
+      "fits": true,
+      "forced": null,
+      "same_step": false,
+      "widths": {
+        "standard": 21,
+        "kryptos": 21
+      },
+      "shared": {
+        "3": "infeasible",
+        "13": "feasible"
+      },
+      "test": {
+        "positions": 29,
+        "pairs": 91,
+        "hits": 16,
+        "median": 3.0,
+        "ge": 0,
+        "p": 0.0001
+      },
+      "correct": false
+    },
+    {
+      "start": 542,
+      "first": null,
+      "held": 0,
+      "hits": 0,
+      "fits": true,
+      "forced": null,
+      "same_step": false,
+      "widths": {
+        "standard": 22,
+        "kryptos": 21
+      },
+      "shared": {
+        "3": "infeasible",
+        "13": "feasible"
+      },
+      "test": {
+        "positions": 29,
+        "pairs": 91,
+        "hits": 7,
+        "median": 3.0,
+        "ge": 583,
+        "p": 0.0584
+      },
+      "correct": false
+    },
+    {
+      "start": 394,
+      "first": null,
+      "held": 0,
+      "hits": 0,
+      "fits": true,
+      "forced": null,
+      "same_step": false,
+      "widths": {
+        "standard": 21,
+        "kryptos": 20
+      },
+      "shared": {
+        "3": "infeasible",
+        "13": "feasible"
+      },
+      "test": {
+        "positions": 29,
+        "pairs": 91,
+        "hits": 2,
+        "median": 3.0,
+        "ge": 8783,
+        "p": 0.8784
+      },
+      "correct": false
+    },
+    {
+      "start": 619,
+      "first": null,
+      "held": 0,
+      "hits": 0,
+      "fits": true,
+      "forced": "I",
+      "same_step": false,
+      "widths": {
+        "standard": 22,
+        "kryptos": 21
+      },
+      "shared": {
+        "3": "infeasible",
+        "13": "feasible"
+      },
+      "test": {
+        "positions": 29,
+        "pairs": 91,
+        "hits": 4,
+        "median": 3.0,
+        "ge": 4612,
+        "p": 0.4613
+      },
+      "correct": false
+    },
+    {
+      "start": 468,
+      "first": null,
+      "held": 0,
+      "hits": 0,
+      "fits": true,
+      "forced": null,
+      "same_step": false,
+      "widths": {
+        "standard": 20,
+        "kryptos": 19
+      },
+      "shared": {
+        "3": "infeasible",
+        "13": "feasible"
+      },
+      "test": {
+        "positions": 29,
+        "pairs": 91,
+        "hits": 7,
+        "median": 3.0,
+        "ge": 650,
+        "p": 0.0651
+      },
+      "correct": false
+    },
+    {
+      "start": 27,
+      "first": "A",
+      "held": 0,
+      "hits": 0,
+      "fits": true,
+      "forced": "A",
+      "same_step": false,
+      "widths": {
+        "standard": 21,
+        "kryptos": 21
+      },
+      "shared": {
+        "3": "infeasible",
+        "13": "feasible"
+      },
+      "test": {
+        "positions": 29,
+        "pairs": 91,
+        "hits": 6,
+        "median": 3.0,
+        "ge": 1386,
+        "p": 0.1387
+      },
+      "correct": true
+    },
+    {
+      "start": 383,
+      "first": null,
+      "held": 0,
+      "hits": 0,
+      "fits": true,
+      "forced": null,
+      "same_step": false,
+      "widths": {
+        "standard": 20,
+        "kryptos": 21
+      },
+      "shared": {
+        "3": "infeasible",
+        "13": "feasible"
+      },
+      "test": {
+        "positions": 29,
+        "pairs": 91,
+        "hits": 7,
+        "median": 3.0,
+        "ge": 589,
+        "p": 0.059
+      },
+      "correct": false
+    },
+    {
+      "start": 423,
+      "first": null,
+      "held": 0,
+      "hits": 0,
+      "fits": true,
+      "forced": "I",
+      "same_step": false,
+      "widths": {
+        "standard": 20,
+        "kryptos": 21
+      },
+      "shared": {
+        "3": "infeasible",
+        "13": "feasible"
+      },
+      "test": {
+        "positions": 29,
+        "pairs": 91,
+        "hits": 13,
+        "median": 3.0,
+        "ge": 2,
+        "p": 0.0003
+      },
+      "correct": false
+    },
+    {
+      "start": 490,
+      "first": null,
+      "held": 0,
+      "hits": 0,
+      "fits": true,
+      "forced": "I",
+      "same_step": false,
+      "widths": {
+        "standard": 20,
+        "kryptos": 22
+      },
+      "shared": {
+        "3": "infeasible",
+        "13": "feasible"
+      },
+      "test": {
+        "positions": 29,
+        "pairs": 91,
+        "hits": 7,
+        "median": 3.0,
+        "ge": 636,
+        "p": 0.0637
+      },
+      "correct": false
+    },
+    {
+      "start": 338,
+      "first": null,
+      "held": 0,
+      "hits": 0,
+      "fits": true,
+      "forced": null,
+      "same_step": false,
+      "widths": {
+        "standard": 20,
+        "kryptos": 20
+      },
+      "shared": {
+        "3": "infeasible",
+        "13": "feasible"
+      },
+      "test": {
+        "positions": 29,
+        "pairs": 91,
+        "hits": 5,
+        "median": 3.0,
+        "ge": 2487,
+        "p": 0.2488
+      },
+      "correct": false
+    },
+    {
+      "start": 316,
+      "first": null,
+      "held": 0,
+      "hits": 0,
+      "fits": true,
+      "forced": null,
+      "same_step": false,
+      "widths": {
+        "standard": 20,
+        "kryptos": 23
+      },
+      "shared": {
+        "3": "infeasible",
+        "13": "feasible"
+      },
+      "test": {
+        "positions": 29,
+        "pairs": 91,
+        "hits": 9,
+        "median": 3.0,
+        "ge": 114,
+        "p": 0.0115
+      },
+      "correct": false
+    },
+    {
+      "start": 605,
+      "first": null,
+      "held": 0,
+      "hits": 0,
+      "fits": true,
+      "forced": null,
+      "same_step": false,
+      "widths": {
+        "standard": 21,
+        "kryptos": 21
+      },
+      "shared": {
+        "3": "infeasible",
+        "13": "feasible"
+      },
+      "test": {
+        "positions": 29,
+        "pairs": 91,
+        "hits": 6,
+        "median": 3.0,
+        "ge": 1242,
+        "p": 0.1243
+      },
+      "correct": false
+    },
+    {
+      "start": 227,
+      "first": null,
+      "held": 0,
+      "hits": 0,
+      "fits": true,
+      "forced": null,
+      "same_step": false,
+      "widths": {
+        "standard": 21,
+        "kryptos": 19
+      },
+      "shared": {
+        "3": "infeasible",
+        "13": "feasible"
+      },
+      "test": {
+        "positions": 29,
+        "pairs": 91,
+        "hits": 1,
+        "median": 3.0,
+        "ge": 9802,
+        "p": 0.9803
+      },
+      "correct": false
+    },
+    {
+      "start": 21,
+      "first": null,
+      "held": 0,
+      "hits": 0,
+      "fits": true,
+      "forced": "I",
+      "same_step": false,
+      "widths": {
+        "standard": 19,
+        "kryptos": 21
+      },
+      "shared": {
+        "3": "infeasible",
+        "13": "feasible"
+      },
+      "test": {
+        "positions": 29,
+        "pairs": 91,
+        "hits": 7,
+        "median": 3.0,
+        "ge": 583,
+        "p": 0.0584
+      },
+      "correct": false
+    },
+    {
+      "start": 389,
+      "first": null,
+      "held": 0,
+      "hits": 0,
+      "fits": true,
+      "forced": null,
+      "same_step": false,
+      "widths": {
+        "standard": 21,
+        "kryptos": 22
+      },
+      "shared": {
+        "3": "infeasible",
+        "13": "feasible"
+      },
+      "test": {
+        "positions": 29,
+        "pairs": 91,
+        "hits": 3,
+        "median": 3.0,
+        "ge": 6790,
+        "p": 0.6791
+      },
+      "correct": false
+    },
+    {
+      "start": 600,
+      "first": null,
+      "held": 0,
+      "hits": 0,
+      "fits": true,
+      "forced": null,
+      "same_step": false,
+      "widths": {
+        "standard": 23,
+        "kryptos": 23
+      },
+      "shared": {
+        "3": "infeasible",
+        "13": "feasible"
+      },
+      "test": {
+        "positions": 29,
+        "pairs": 91,
+        "hits": 4,
+        "median": 3.0,
+        "ge": 4537,
+        "p": 0.4538
+      },
+      "correct": false
+    },
+    {
+      "start": 532,
+      "first": null,
+      "held": 0,
+      "hits": 0,
+      "fits": true,
+      "forced": null,
+      "same_step": false,
+      "widths": {
+        "standard": 21,
+        "kryptos": 22
+      },
+      "shared": {
+        "3": "infeasible",
+        "13": "feasible"
+      },
+      "test": {
+        "positions": 29,
+        "pairs": 91,
+        "hits": 3,
+        "median": 3.0,
+        "ge": 6704,
+        "p": 0.6705
+      },
+      "correct": false
+    },
+    {
+      "start": 488,
+      "first": null,
+      "held": 0,
+      "hits": 0,
+      "fits": true,
+      "forced": null,
+      "same_step": false,
+      "widths": {
+        "standard": 23,
+        "kryptos": 20
+      },
+      "shared": {
+        "3": "infeasible",
+        "13": "feasible"
+      },
+      "test": {
+        "positions": 29,
+        "pairs": 91,
+        "hits": 3,
+        "median": 3.0,
+        "ge": 6692,
+        "p": 0.6693
+      },
+      "correct": false
+    },
+    {
+      "start": 76,
+      "first": null,
+      "held": 0,
+      "hits": 0,
+      "fits": true,
+      "forced": null,
+      "same_step": false,
+      "widths": {
+        "standard": 22,
+        "kryptos": 19
+      },
+      "shared": {
+        "3": "infeasible",
+        "13": "feasible"
+      },
+      "test": {
+        "positions": 29,
+        "pairs": 91,
+        "hits": 8,
+        "median": 3.0,
+        "ge": 319,
+        "p": 0.032
+      },
+      "correct": false
+    },
+    {
+      "start": 343,
+      "first": null,
+      "held": 0,
+      "hits": 0,
+      "fits": true,
+      "forced": null,
+      "same_step": false,
+      "widths": {
+        "standard": 22,
+        "kryptos": 21
+      },
+      "shared": {
+        "3": "infeasible",
+        "13": "feasible"
+      },
+      "test": {
+        "positions": 29,
+        "pairs": 91,
+        "hits": 6,
+        "median": 3.0,
+        "ge": 1287,
+        "p": 0.1288
+      },
+      "correct": false
+    },
+    {
+      "start": 113,
+      "first": null,
+      "held": 0,
+      "hits": 0,
+      "fits": true,
+      "forced": null,
+      "same_step": false,
+      "widths": {
+        "standard": 22,
+        "kryptos": 21
+      },
+      "shared": {
+        "3": "infeasible",
+        "13": "feasible"
+      },
+      "test": {
+        "positions": 29,
+        "pairs": 91,
+        "hits": 6,
+        "median": 3.0,
+        "ge": 1426,
+        "p": 0.1427
+      },
+      "correct": false
+    },
+    {
+      "start": 234,
+      "first": null,
+      "held": 0,
+      "hits": 0,
+      "fits": true,
+      "forced": null,
+      "same_step": false,
+      "widths": {
+        "standard": 21,
+        "kryptos": 22
+      },
+      "shared": {
+        "3": "infeasible",
+        "13": "feasible"
+      },
+      "test": {
+        "positions": 29,
+        "pairs": 91,
+        "hits": 8,
+        "median": 3.0,
+        "ge": 301,
+        "p": 0.0302
+      },
+      "correct": false
+    },
+    {
+      "start": 62,
+      "first": null,
+      "held": 0,
+      "hits": 0,
+      "fits": true,
+      "forced": null,
+      "same_step": false,
+      "widths": {
+        "standard": 23,
+        "kryptos": 21
+      },
+      "shared": {
+        "3": "infeasible",
+        "13": "feasible"
+      },
+      "test": {
+        "positions": 29,
+        "pairs": 91,
+        "hits": 3,
+        "median": 3.0,
+        "ge": 6670,
+        "p": 0.6671
+      },
+      "correct": false
+    },
+    {
+      "start": 194,
+      "first": null,
+      "held": 0,
+      "hits": 0,
+      "fits": true,
+      "forced": null,
+      "same_step": false,
+      "widths": {
+        "standard": 20,
+        "kryptos": 22
+      },
+      "shared": {
+        "3": "infeasible",
+        "13": "feasible"
+      },
+      "test": {
+        "positions": 29,
+        "pairs": 91,
+        "hits": 4,
+        "median": 3.0,
+        "ge": 4614,
+        "p": 0.4615
+      },
+      "correct": false
+    },
+    {
+      "start": 521,
+      "first": null,
+      "held": 0,
+      "hits": 0,
+      "fits": true,
+      "forced": null,
+      "same_step": false,
+      "widths": {
+        "standard": 20,
+        "kryptos": 21
+      },
+      "shared": {
+        "3": "infeasible",
+        "13": "feasible"
+      },
+      "test": {
+        "positions": 29,
+        "pairs": 91,
+        "hits": 6,
+        "median": 3.0,
+        "ge": 1317,
+        "p": 0.1318
+      },
+      "correct": false
+    },
+    {
+      "start": 182,
+      "first": null,
+      "held": 0,
+      "hits": 0,
+      "fits": true,
+      "forced": null,
+      "same_step": false,
+      "widths": {
+        "standard": 23,
+        "kryptos": 22
+      },
+      "shared": {
+        "3": "infeasible",
+        "13": "feasible"
+      },
+      "test": {
+        "positions": 29,
+        "pairs": 91,
+        "hits": 4,
+        "median": 3.0,
+        "ge": 4357,
+        "p": 0.4358
+      },
+      "correct": false
+    },
+    {
+      "start": 432,
+      "first": "A",
+      "held": 0,
+      "hits": 0,
+      "fits": true,
+      "forced": "A",
+      "same_step": false,
+      "widths": {
+        "standard": 21,
+        "kryptos": 19
+      },
+      "shared": {
+        "3": "infeasible",
+        "13": "feasible"
+      },
+      "test": {
+        "positions": 29,
+        "pairs": 91,
+        "hits": 3,
+        "median": 3.0,
+        "ge": 6744,
+        "p": 0.6745
+      },
+      "correct": true
+    },
+    {
+      "start": 395,
+      "first": null,
+      "held": 0,
+      "hits": 0,
+      "fits": true,
+      "forced": null,
+      "same_step": false,
+      "widths": {
+        "standard": 20,
+        "kryptos": 21
+      },
+      "shared": {
+        "3": "infeasible",
+        "13": "feasible"
+      },
+      "test": {
+        "positions": 29,
+        "pairs": 91,
+        "hits": 2,
+        "median": 3.0,
+        "ge": 8973,
+        "p": 0.8974
+      },
+      "correct": false
+    },
+    {
+      "start": 492,
+      "first": null,
+      "held": 0,
+      "hits": 0,
+      "fits": true,
+      "forced": null,
+      "same_step": false,
+      "widths": {
+        "standard": 19,
+        "kryptos": 18
+      },
+      "shared": {
+        "3": "infeasible",
+        "13": "feasible"
+      },
+      "test": {
+        "positions": 29,
+        "pairs": 91,
+        "hits": 11,
+        "median": 3.0,
+        "ge": 16,
+        "p": 0.0017
+      },
+      "correct": false
+    },
+    {
+      "start": 226,
+      "first": null,
+      "held": 0,
+      "hits": 0,
+      "fits": true,
+      "forced": null,
+      "same_step": false,
+      "widths": {
+        "standard": 21,
+        "kryptos": 22
+      },
+      "shared": {
+        "3": "infeasible",
+        "13": "feasible"
+      },
+      "test": {
+        "positions": 29,
+        "pairs": 91,
+        "hits": 3,
+        "median": 3.0,
+        "ge": 6778,
+        "p": 0.6779
+      },
+      "correct": false
+    },
+    {
+      "start": 555,
+      "first": null,
+      "held": 0,
+      "hits": 0,
+      "fits": true,
+      "forced": "I",
+      "same_step": false,
+      "widths": {
+        "standard": 21,
+        "kryptos": 22
+      },
+      "shared": {
+        "3": "infeasible",
+        "13": "feasible"
+      },
+      "test": {
+        "positions": 29,
+        "pairs": 91,
+        "hits": 5,
+        "median": 3.0,
+        "ge": 2541,
+        "p": 0.2542
+      },
+      "correct": false
+    },
+    {
+      "start": 505,
+      "first": null,
+      "held": 0,
+      "hits": 0,
+      "fits": true,
+      "forced": null,
+      "same_step": false,
+      "widths": {
+        "standard": 20,
+        "kryptos": 21
+      },
+      "shared": {
+        "3": "infeasible",
+        "13": "feasible"
+      },
+      "test": {
+        "positions": 29,
+        "pairs": 91,
+        "hits": 11,
+        "median": 3.0,
+        "ge": 22,
+        "p": 0.0023
+      },
+      "correct": false
+    },
+    {
+      "start": 142,
+      "first": null,
+      "held": 0,
+      "hits": 0,
+      "fits": true,
+      "forced": null,
+      "same_step": false,
+      "widths": {
+        "standard": 22,
+        "kryptos": 22
+      },
+      "shared": {
+        "3": "infeasible",
+        "13": "feasible"
+      },
+      "test": {
+        "positions": 29,
+        "pairs": 91,
+        "hits": 4,
+        "median": 3.0,
+        "ge": 4419,
+        "p": 0.442
+      },
+      "correct": false
+    },
+    {
+      "start": 218,
+      "first": null,
+      "held": 0,
+      "hits": 0,
+      "fits": true,
+      "forced": null,
+      "same_step": false,
+      "widths": {
+        "standard": 22,
+        "kryptos": 23
+      },
+      "shared": {
+        "3": "infeasible",
+        "13": "feasible"
+      },
+      "test": {
+        "positions": 29,
+        "pairs": 91,
+        "hits": 5,
+        "median": 3.0,
+        "ge": 2747,
+        "p": 0.2748
+      },
+      "correct": false
+    },
+    {
+      "start": 520,
+      "first": "A",
+      "held": 0,
+      "hits": 0,
+      "fits": true,
+      "forced": "A",
+      "same_step": false,
+      "widths": {
+        "standard": 21,
+        "kryptos": 21
+      },
+      "shared": {
+        "3": "infeasible",
+        "13": "feasible"
+      },
+      "test": {
+        "positions": 29,
+        "pairs": 91,
+        "hits": 7,
+        "median": 3.0,
+        "ge": 622,
+        "p": 0.0623
+      },
+      "correct": true
+    },
+    {
+      "start": 118,
+      "first": null,
+      "held": 0,
+      "hits": 0,
+      "fits": true,
+      "forced": null,
+      "same_step": false,
+      "widths": {
+        "standard": 22,
+        "kryptos": 22
+      },
+      "shared": {
+        "3": "infeasible",
+        "13": "feasible"
+      },
+      "test": {
+        "positions": 29,
+        "pairs": 91,
+        "hits": 5,
+        "median": 3.0,
+        "ge": 2546,
+        "p": 0.2547
+      },
+      "correct": false
+    },
+    {
+      "start": 57,
+      "first": null,
+      "held": 0,
+      "hits": 0,
+      "fits": true,
+      "forced": "I",
+      "same_step": false,
+      "widths": {
+        "standard": 22,
+        "kryptos": 20
+      },
+      "shared": {
+        "3": "infeasible",
+        "13": "feasible"
+      },
+      "test": {
+        "positions": 29,
+        "pairs": 91,
+        "hits": 8,
+        "median": 3.0,
+        "ge": 204,
+        "p": 0.0205
+      },
+      "correct": false
+    },
+    {
+      "start": 241,
+      "first": null,
+      "held": 0,
+      "hits": 0,
+      "fits": true,
+      "forced": null,
+      "same_step": false,
+      "widths": {
+        "standard": 19,
+        "kryptos": 22
+      },
+      "shared": {
+        "3": "infeasible",
+        "13": "feasible"
+      },
+      "test": {
+        "positions": 29,
+        "pairs": 91,
+        "hits": 2,
+        "median": 3.0,
+        "ge": 8870,
+        "p": 0.8871
+      },
+      "correct": false
+    }
+  ],
+  "common": [
+    {
+      "start": 127,
+      "first": null,
+      "held": 0,
+      "hits": 0,
+      "fits": true,
+      "forced": null,
+      "same_step": false,
+      "widths": {
+        "standard": 21,
+        "kryptos": 22
+      },
+      "shared": {
+        "3": "infeasible",
+        "13": "feasible"
+      },
+      "test": {
+        "positions": 29,
+        "pairs": 91,
+        "hits": 5,
+        "median": 3.0,
+        "ge": 1985,
+        "p": 0.1986
+      },
+      "correct": false
+    },
+    {
+      "start": 164,
+      "first": null,
+      "held": 0,
+      "hits": 0,
+      "fits": true,
+      "forced": null,
+      "same_step": false,
+      "widths": {
+        "standard": 21,
+        "kryptos": 22
+      },
+      "shared": {
+        "3": "infeasible",
+        "13": "feasible"
+      },
+      "test": {
+        "positions": 29,
+        "pairs": 91,
+        "hits": 10,
+        "median": 3.0,
+        "ge": 53,
+        "p": 0.0054
+      },
+      "correct": false
+    },
+    {
+      "start": 413,
+      "first": null,
+      "held": 0,
+      "hits": 0,
+      "fits": true,
+      "forced": null,
+      "same_step": false,
+      "widths": {
+        "standard": 22,
+        "kryptos": 20
+      },
+      "shared": {
+        "3": "infeasible",
+        "13": "feasible"
+      },
+      "test": {
+        "positions": 29,
+        "pairs": 91,
+        "hits": 3,
+        "median": 3.0,
+        "ge": 6794,
+        "p": 0.6795
+      },
+      "correct": false
+    },
+    {
+      "start": 209,
+      "first": null,
+      "held": 0,
+      "hits": 0,
+      "fits": true,
+      "forced": null,
+      "same_step": false,
+      "widths": {
+        "standard": 21,
+        "kryptos": 21
+      },
+      "shared": {
+        "3": "infeasible",
+        "13": "feasible"
+      },
+      "test": {
+        "positions": 29,
+        "pairs": 91,
+        "hits": 7,
+        "median": 3.0,
+        "ge": 599,
+        "p": 0.06
+      },
+      "correct": false
+    },
+    {
+      "start": 436,
+      "first": null,
+      "held": 0,
+      "hits": 0,
+      "fits": true,
+      "forced": null,
+      "same_step": false,
+      "widths": {
+        "standard": 20,
+        "kryptos": 22
+      },
+      "shared": {
+        "3": "infeasible",
+        "13": "feasible"
+      },
+      "test": {
+        "positions": 29,
+        "pairs": 91,
+        "hits": 6,
+        "median": 3.0,
+        "ge": 1375,
+        "p": 0.1376
+      },
+      "correct": false
+    },
+    {
+      "start": 269,
+      "first": null,
+      "held": 0,
+      "hits": 0,
+      "fits": true,
+      "forced": null,
+      "same_step": false,
+      "widths": {
+        "standard": 22,
+        "kryptos": 22
+      },
+      "shared": {
+        "3": "infeasible",
+        "13": "feasible"
+      },
+      "test": {
+        "positions": 29,
+        "pairs": 91,
+        "hits": 5,
+        "median": 3.0,
+        "ge": 2711,
+        "p": 0.2712
+      },
+      "correct": false
+    },
+    {
+      "start": 109,
+      "first": null,
+      "held": 0,
+      "hits": 0,
+      "fits": true,
+      "forced": null,
+      "same_step": false,
+      "widths": {
+        "standard": 21,
+        "kryptos": 22
+      },
+      "shared": {
+        "3": "infeasible",
+        "13": "feasible"
+      },
+      "test": {
+        "positions": 29,
+        "pairs": 91,
+        "hits": 5,
+        "median": 3.0,
+        "ge": 2604,
+        "p": 0.2605
+      },
+      "correct": false
+    },
+    {
+      "start": 616,
+      "first": null,
+      "held": 0,
+      "hits": 0,
+      "fits": true,
+      "forced": null,
+      "same_step": false,
+      "widths": {
+        "standard": 22,
+        "kryptos": 20
+      },
+      "shared": {
+        "3": "infeasible",
+        "13": "feasible"
+      },
+      "test": {
+        "positions": 29,
+        "pairs": 91,
+        "hits": 4,
+        "median": 3.0,
+        "ge": 4346,
+        "p": 0.4347
+      },
+      "correct": false
+    },
+    {
+      "start": 647,
+      "first": "A",
+      "held": 0,
+      "hits": 0,
+      "fits": true,
+      "forced": "A",
+      "same_step": false,
+      "widths": {
+        "standard": 19,
+        "kryptos": 22
+      },
+      "shared": {
+        "3": "infeasible",
+        "13": "feasible"
+      },
+      "test": {
+        "positions": 29,
+        "pairs": 91,
+        "hits": 10,
+        "median": 3.0,
+        "ge": 40,
+        "p": 0.0041
+      },
+      "correct": true
+    },
+    {
+      "start": 559,
+      "first": null,
+      "held": 0,
+      "hits": 0,
+      "fits": true,
+      "forced": "I",
+      "same_step": false,
+      "widths": {
+        "standard": 22,
+        "kryptos": 21
+      },
+      "shared": {
+        "3": "infeasible",
+        "13": "feasible"
+      },
+      "test": {
+        "positions": 29,
+        "pairs": 91,
+        "hits": 8,
+        "median": 3.0,
+        "ge": 320,
+        "p": 0.0321
+      },
+      "correct": false
+    },
+    {
+      "start": 153,
+      "first": null,
+      "held": 0,
+      "hits": 0,
+      "fits": true,
+      "forced": null,
+      "same_step": false,
+      "widths": {
+        "standard": 21,
+        "kryptos": 20
+      },
+      "shared": {
+        "3": "infeasible",
+        "13": "feasible"
+      },
+      "test": {
+        "positions": 29,
+        "pairs": 91,
+        "hits": 2,
+        "median": 3.0,
+        "ge": 8775,
+        "p": 0.8776
+      },
+      "correct": false
+    },
+    {
+      "start": 117,
+      "first": "A",
+      "held": 0,
+      "hits": 0,
+      "fits": true,
+      "forced": "A",
+      "same_step": false,
+      "widths": {
+        "standard": 19,
+        "kryptos": 20
+      },
+      "shared": {
+        "3": "infeasible",
+        "13": "feasible"
+      },
+      "test": {
+        "positions": 29,
+        "pairs": 91,
+        "hits": 6,
+        "median": 3.0,
+        "ge": 1310,
+        "p": 0.1311
+      },
+      "correct": true
+    },
+    {
+      "start": 101,
+      "first": "A",
+      "held": 0,
+      "hits": 0,
+      "fits": true,
+      "forced": "A",
+      "same_step": false,
+      "widths": {
+        "standard": 21,
+        "kryptos": 19
+      },
+      "shared": {
+        "3": "infeasible",
+        "13": "feasible"
+      },
+      "test": {
+        "positions": 29,
+        "pairs": 91,
+        "hits": 8,
+        "median": 3.0,
+        "ge": 263,
+        "p": 0.0264
+      },
+      "correct": true
+    },
+    {
+      "start": 388,
+      "first": null,
+      "held": 0,
+      "hits": 0,
+      "fits": true,
+      "forced": null,
+      "same_step": false,
+      "widths": {
+        "standard": 20,
+        "kryptos": 19
+      },
+      "shared": {
+        "3": "infeasible",
+        "13": "feasible"
+      },
+      "test": {
+        "positions": 29,
+        "pairs": 91,
+        "hits": 3,
+        "median": 3.0,
+        "ge": 6749,
+        "p": 0.675
+      },
+      "correct": false
+    },
+    {
+      "start": 11,
+      "first": null,
+      "held": 0,
+      "hits": 0,
+      "fits": true,
+      "forced": null,
+      "same_step": false,
+      "widths": {
+        "standard": 19,
+        "kryptos": 20
+      },
+      "shared": {
+        "3": "infeasible",
+        "13": "feasible"
+      },
+      "test": {
+        "positions": 29,
+        "pairs": 91,
+        "hits": 9,
+        "median": 3.0,
+        "ge": 122,
+        "p": 0.0123
+      },
+      "correct": false
+    },
+    {
+      "start": 184,
+      "first": null,
+      "held": 0,
+      "hits": 0,
+      "fits": true,
+      "forced": "I",
+      "same_step": false,
+      "widths": {
+        "standard": 21,
+        "kryptos": 20
+      },
+      "shared": {
+        "3": "infeasible",
+        "13": "feasible"
+      },
+      "test": {
+        "positions": 29,
+        "pairs": 91,
+        "hits": 8,
+        "median": 3.0,
+        "ge": 274,
+        "p": 0.0275
+      },
+      "correct": false
+    },
+    {
+      "start": 229,
+      "first": null,
+      "held": 0,
+      "hits": 0,
+      "fits": true,
+      "forced": null,
+      "same_step": false,
+      "widths": {
+        "standard": 21,
+        "kryptos": 21
+      },
+      "shared": {
+        "3": "infeasible",
+        "13": "feasible"
+      },
+      "test": {
+        "positions": 29,
+        "pairs": 91,
+        "hits": 4,
+        "median": 3.0,
+        "ge": 4361,
+        "p": 0.4362
+      },
+      "correct": false
+    },
+    {
+      "start": 568,
+      "first": null,
+      "held": 0,
+      "hits": 0,
+      "fits": true,
+      "forced": null,
+      "same_step": false,
+      "widths": {
+        "standard": 22,
+        "kryptos": 21
+      },
+      "shared": {
+        "3": "infeasible",
+        "13": "feasible"
+      },
+      "test": {
+        "positions": 29,
+        "pairs": 91,
+        "hits": 6,
+        "median": 3.0,
+        "ge": 1303,
+        "p": 0.1304
+      },
+      "correct": false
+    },
+    {
+      "start": 37,
+      "first": null,
+      "held": 0,
+      "hits": 0,
+      "fits": true,
+      "forced": null,
+      "same_step": false,
+      "widths": {
+        "standard": 20,
+        "kryptos": 20
+      },
+      "shared": {
+        "3": "infeasible",
+        "13": "feasible"
+      },
+      "test": {
+        "positions": 29,
+        "pairs": 91,
+        "hits": 3,
+        "median": 3.0,
+        "ge": 6924,
+        "p": 0.6925
+      },
+      "correct": false
+    },
+    {
+      "start": 566,
+      "first": null,
+      "held": 0,
+      "hits": 0,
+      "fits": true,
+      "forced": null,
+      "same_step": false,
+      "widths": {
+        "standard": 21,
+        "kryptos": 20
+      },
+      "shared": {
+        "3": "infeasible",
+        "13": "feasible"
+      },
+      "test": {
+        "positions": 29,
+        "pairs": 91,
+        "hits": 7,
+        "median": 3.0,
+        "ge": 639,
+        "p": 0.064
+      },
+      "correct": false
+    },
+    {
+      "start": 260,
+      "first": null,
+      "held": 0,
+      "hits": 0,
+      "fits": true,
+      "forced": null,
+      "same_step": false,
+      "widths": {
+        "standard": 21,
+        "kryptos": 21
+      },
+      "shared": {
+        "3": "infeasible",
+        "13": "feasible"
+      },
+      "test": {
+        "positions": 29,
+        "pairs": 91,
+        "hits": 1,
+        "median": 3.0,
+        "ge": 9787,
+        "p": 0.9788
+      },
+      "correct": false
+    },
+    {
+      "start": 463,
+      "first": null,
+      "held": 0,
+      "hits": 0,
+      "fits": true,
+      "forced": null,
+      "same_step": false,
+      "widths": {
+        "standard": 20,
+        "kryptos": 20
+      },
+      "shared": {
+        "3": "infeasible",
+        "13": "feasible"
+      },
+      "test": {
+        "positions": 29,
+        "pairs": 91,
+        "hits": 2,
+        "median": 3.0,
+        "ge": 8820,
+        "p": 0.8821
+      },
+      "correct": false
+    },
+    {
+      "start": 459,
+      "first": null,
+      "held": 0,
+      "hits": 0,
+      "fits": true,
+      "forced": null,
+      "same_step": false,
+      "widths": {
+        "standard": 21,
+        "kryptos": 23
+      },
+      "shared": {
+        "3": "infeasible",
+        "13": "feasible"
+      },
+      "test": {
+        "positions": 29,
+        "pairs": 91,
+        "hits": 5,
+        "median": 3.0,
+        "ge": 2548,
+        "p": 0.2549
+      },
+      "correct": false
+    },
+    {
+      "start": 493,
+      "first": null,
+      "held": 0,
+      "hits": 0,
+      "fits": true,
+      "forced": null,
+      "same_step": false,
+      "widths": {
+        "standard": 21,
+        "kryptos": 20
+      },
+      "shared": {
+        "3": "infeasible",
+        "13": "feasible"
+      },
+      "test": {
+        "positions": 29,
+        "pairs": 91,
+        "hits": 9,
+        "median": 3.0,
+        "ge": 119,
+        "p": 0.012
+      },
+      "correct": false
+    },
+    {
+      "start": 217,
+      "first": null,
+      "held": 0,
+      "hits": 0,
+      "fits": true,
+      "forced": null,
+      "same_step": false,
+      "widths": {
+        "standard": 21,
+        "kryptos": 21
+      },
+      "shared": {
+        "3": "infeasible",
+        "13": "feasible"
+      },
+      "test": {
+        "positions": 29,
+        "pairs": 91,
+        "hits": 5,
+        "median": 3.0,
+        "ge": 2914,
+        "p": 0.2915
+      },
+      "correct": false
+    },
+    {
+      "start": 162,
+      "first": null,
+      "held": 0,
+      "hits": 0,
+      "fits": true,
+      "forced": null,
+      "same_step": false,
+      "widths": {
+        "standard": 21,
+        "kryptos": 23
+      },
+      "shared": {
+        "3": "infeasible",
+        "13": "feasible"
+      },
+      "test": {
+        "positions": 29,
+        "pairs": 91,
+        "hits": 7,
+        "median": 3.0,
+        "ge": 582,
+        "p": 0.0583
+      },
+      "correct": false
+    },
+    {
+      "start": 538,
+      "first": "A",
+      "held": 0,
+      "hits": 0,
+      "fits": true,
+      "forced": "A",
+      "same_step": false,
+      "widths": {
+        "standard": 23,
+        "kryptos": 21
+      },
+      "shared": {
+        "3": "infeasible",
+        "13": "feasible"
+      },
+      "test": {
+        "positions": 29,
+        "pairs": 91,
+        "hits": 10,
+        "median": 3.0,
+        "ge": 56,
+        "p": 0.0057
+      },
+      "correct": true
+    },
+    {
+      "start": 651,
+      "first": null,
+      "held": 0,
+      "hits": 0,
+      "fits": true,
+      "forced": null,
+      "same_step": false,
+      "widths": {
+        "standard": 23,
+        "kryptos": 21
+      },
+      "shared": {
+        "3": "infeasible",
+        "13": "feasible"
+      },
+      "test": {
+        "positions": 29,
+        "pairs": 91,
+        "hits": 5,
+        "median": 3.0,
+        "ge": 2551,
+        "p": 0.2552
+      },
+      "correct": false
+    },
+    {
+      "start": 621,
+      "first": null,
+      "held": 0,
+      "hits": 0,
+      "fits": true,
+      "forced": null,
+      "same_step": false,
+      "widths": {
+        "standard": 20,
+        "kryptos": 19
+      },
+      "shared": {
+        "3": "infeasible",
+        "13": "feasible"
+      },
+      "test": {
+        "positions": 29,
+        "pairs": 91,
+        "hits": 3,
+        "median": 3.0,
+        "ge": 6729,
+        "p": 0.673
+      },
+      "correct": false
+    },
+    {
+      "start": 484,
+      "first": null,
+      "held": 0,
+      "hits": 0,
+      "fits": true,
+      "forced": null,
+      "same_step": false,
+      "widths": {
+        "standard": 22,
+        "kryptos": 20
+      },
+      "shared": {
+        "3": "infeasible",
+        "13": "feasible"
+      },
+      "test": {
+        "positions": 29,
+        "pairs": 91,
+        "hits": 6,
+        "median": 3.0,
+        "ge": 1330,
+        "p": 0.1331
+      },
+      "correct": false
+    },
+    {
+      "start": 613,
+      "first": null,
+      "held": 0,
+      "hits": 0,
+      "fits": true,
+      "forced": null,
+      "same_step": false,
+      "widths": {
+        "standard": 22,
+        "kryptos": 20
+      },
+      "shared": {
+        "3": "infeasible",
+        "13": "feasible"
+      },
+      "test": {
+        "positions": 29,
+        "pairs": 91,
+        "hits": 4,
+        "median": 3.0,
+        "ge": 4487,
+        "p": 0.4488
+      },
+      "correct": false
+    },
+    {
+      "start": 380,
+      "first": null,
+      "held": 0,
+      "hits": 0,
+      "fits": true,
+      "forced": null,
+      "same_step": false,
+      "widths": {
+        "standard": 21,
+        "kryptos": 22
+      },
+      "shared": {
+        "3": "infeasible",
+        "13": "feasible"
+      },
+      "test": {
+        "positions": 29,
+        "pairs": 91,
+        "hits": 9,
+        "median": 3.0,
+        "ge": 146,
+        "p": 0.0147
+      },
+      "correct": false
+    },
+    {
+      "start": 136,
+      "first": null,
+      "held": 0,
+      "hits": 0,
+      "fits": true,
+      "forced": null,
+      "same_step": false,
+      "widths": {
+        "standard": 19,
+        "kryptos": 22
+      },
+      "shared": {
+        "3": "infeasible",
+        "13": "feasible"
+      },
+      "test": {
+        "positions": 29,
+        "pairs": 91,
+        "hits": 4,
+        "median": 3.0,
+        "ge": 4507,
+        "p": 0.4508
+      },
+      "correct": false
+    },
+    {
+      "start": 221,
+      "first": null,
+      "held": 0,
+      "hits": 0,
+      "fits": true,
+      "forced": null,
+      "same_step": false,
+      "widths": {
+        "standard": 21,
+        "kryptos": 23
+      },
+      "shared": {
+        "3": "infeasible",
+        "13": "feasible"
+      },
+      "test": {
+        "positions": 29,
+        "pairs": 91,
+        "hits": 7,
+        "median": 3.0,
+        "ge": 733,
+        "p": 0.0734
+      },
+      "correct": false
+    },
+    {
+      "start": 7,
+      "first": null,
+      "held": 0,
+      "hits": 0,
+      "fits": true,
+      "forced": null,
+      "same_step": false,
+      "widths": {
+        "standard": 22,
+        "kryptos": 20
+      },
+      "shared": {
+        "3": "infeasible",
+        "13": "feasible"
+      },
+      "test": {
+        "positions": 29,
+        "pairs": 91,
+        "hits": 8,
+        "median": 3.0,
+        "ge": 267,
+        "p": 0.0268
+      },
+      "correct": false
+    },
+    {
+      "start": 427,
+      "first": null,
+      "held": 0,
+      "hits": 0,
+      "fits": true,
+      "forced": null,
+      "same_step": false,
+      "widths": {
+        "standard": 21,
+        "kryptos": 22
+      },
+      "shared": {
+        "3": "infeasible",
+        "13": "feasible"
+      },
+      "test": {
+        "positions": 29,
+        "pairs": 91,
+        "hits": 5,
+        "median": 3.0,
+        "ge": 2528,
+        "p": 0.2529
+      },
+      "correct": false
+    },
+    {
+      "start": 14,
+      "first": null,
+      "held": 0,
+      "hits": 0,
+      "fits": true,
+      "forced": null,
+      "same_step": false,
+      "widths": {
+        "standard": 20,
+        "kryptos": 21
+      },
+      "shared": {
+        "3": "infeasible",
+        "13": "feasible"
+      },
+      "test": {
+        "positions": 29,
+        "pairs": 91,
+        "hits": 8,
+        "median": 3.0,
+        "ge": 303,
+        "p": 0.0304
+      },
+      "correct": false
+    },
+    {
+      "start": 52,
+      "first": null,
+      "held": 0,
+      "hits": 0,
+      "fits": true,
+      "forced": null,
+      "same_step": false,
+      "widths": {
+        "standard": 22,
+        "kryptos": 22
+      },
+      "shared": {
+        "3": "infeasible",
+        "13": "feasible"
+      },
+      "test": {
+        "positions": 29,
+        "pairs": 91,
+        "hits": 4,
+        "median": 3.0,
+        "ge": 4398,
+        "p": 0.4399
+      },
+      "correct": false
+    },
+    {
+      "start": 17,
+      "first": null,
+      "held": 0,
+      "hits": 0,
+      "fits": true,
+      "forced": null,
+      "same_step": false,
+      "widths": {
+        "standard": 20,
+        "kryptos": 21
+      },
+      "shared": {
+        "3": "infeasible",
+        "13": "feasible"
+      },
+      "test": {
+        "positions": 29,
+        "pairs": 91,
+        "hits": 7,
+        "median": 3.0,
+        "ge": 577,
+        "p": 0.0578
+      },
+      "correct": false
+    },
+    {
+      "start": 371,
+      "first": null,
+      "held": 0,
+      "hits": 0,
+      "fits": true,
+      "forced": null,
+      "same_step": false,
+      "widths": {
+        "standard": 20,
+        "kryptos": 19
+      },
+      "shared": {
+        "3": "infeasible",
+        "13": "feasible"
+      },
+      "test": {
+        "positions": 29,
+        "pairs": 91,
+        "hits": 9,
+        "median": 3.0,
+        "ge": 124,
+        "p": 0.0125
+      },
+      "correct": false
+    },
+    {
+      "start": 609,
+      "first": null,
+      "held": 0,
+      "hits": 0,
+      "fits": true,
+      "forced": null,
+      "same_step": false,
+      "widths": {
+        "standard": 21,
+        "kryptos": 20
+      },
+      "shared": {
+        "3": "infeasible",
+        "13": "feasible"
+      },
+      "test": {
+        "positions": 29,
+        "pairs": 91,
+        "hits": 6,
+        "median": 3.0,
+        "ge": 1334,
+        "p": 0.1335
+      },
+      "correct": false
+    },
+    {
+      "start": 640,
+      "first": null,
+      "held": 0,
+      "hits": 0,
+      "fits": true,
+      "forced": null,
+      "same_step": false,
+      "widths": {
+        "standard": 22,
+        "kryptos": 22
+      },
+      "shared": {
+        "3": "infeasible",
+        "13": "feasible"
+      },
+      "test": {
+        "positions": 29,
+        "pairs": 91,
+        "hits": 8,
+        "median": 3.0,
+        "ge": 257,
+        "p": 0.0258
+      },
+      "correct": false
+    },
+    {
+      "start": 503,
+      "first": "A",
+      "held": 0,
+      "hits": 0,
+      "fits": true,
+      "forced": "A",
+      "same_step": false,
+      "widths": {
+        "standard": 20,
+        "kryptos": 19
+      },
+      "shared": {
+        "3": "infeasible",
+        "13": "feasible"
+      },
+      "test": {
+        "positions": 29,
+        "pairs": 91,
+        "hits": 9,
+        "median": 3.0,
+        "ge": 95,
+        "p": 0.0096
+      },
+      "correct": true
+    },
+    {
+      "start": 464,
+      "first": "A",
+      "held": 0,
+      "hits": 0,
+      "fits": true,
+      "forced": "A",
+      "same_step": false,
+      "widths": {
+        "standard": 20,
+        "kryptos": 20
+      },
+      "shared": {
+        "3": "infeasible",
+        "13": "feasible"
+      },
+      "test": {
+        "positions": 29,
+        "pairs": 91,
+        "hits": 2,
+        "median": 3.0,
+        "ge": 8887,
+        "p": 0.8888
+      },
+      "correct": true
+    },
+    {
+      "start": 458,
+      "first": null,
+      "held": 0,
+      "hits": 0,
+      "fits": true,
+      "forced": null,
+      "same_step": false,
+      "widths": {
+        "standard": 21,
+        "kryptos": 22
+      },
+      "shared": {
+        "3": "infeasible",
+        "13": "feasible"
+      },
+      "test": {
+        "positions": 29,
+        "pairs": 91,
+        "hits": 6,
+        "median": 3.0,
+        "ge": 1333,
+        "p": 0.1334
+      },
+      "correct": false
+    },
+    {
+      "start": 461,
+      "first": null,
+      "held": 0,
+      "hits": 0,
+      "fits": true,
+      "forced": null,
+      "same_step": false,
+      "widths": {
+        "standard": 20,
+        "kryptos": 21
+      },
+      "shared": {
+        "3": "infeasible",
+        "13": "feasible"
+      },
+      "test": {
+        "positions": 29,
+        "pairs": 91,
+        "hits": 1,
+        "median": 3.0,
+        "ge": 9788,
+        "p": 0.9789
+      },
+      "correct": false
+    },
+    {
+      "start": 286,
+      "first": null,
+      "held": 0,
+      "hits": 0,
+      "fits": true,
+      "forced": null,
+      "same_step": false,
+      "widths": {
+        "standard": 23,
+        "kryptos": 23
+      },
+      "shared": {
+        "3": "infeasible",
+        "13": "feasible"
+      },
+      "test": {
+        "positions": 29,
+        "pairs": 91,
+        "hits": 4,
+        "median": 3.0,
+        "ge": 4512,
+        "p": 0.4513
+      },
+      "correct": false
+    },
+    {
+      "start": 315,
+      "first": null,
+      "held": 0,
+      "hits": 0,
+      "fits": true,
+      "forced": "I",
+      "same_step": false,
+      "widths": {
+        "standard": 21,
+        "kryptos": 20
+      },
+      "shared": {
+        "3": "infeasible",
+        "13": "feasible"
+      },
+      "test": {
+        "positions": 29,
+        "pairs": 91,
+        "hits": 11,
+        "median": 3.0,
+        "ge": 28,
+        "p": 0.0029
+      },
+      "correct": false
+    },
+    {
+      "start": 368,
+      "first": null,
+      "held": 0,
+      "hits": 0,
+      "fits": true,
+      "forced": null,
+      "same_step": false,
+      "widths": {
+        "standard": 22,
+        "kryptos": 20
+      },
+      "shared": {
+        "3": "infeasible",
+        "13": "feasible"
+      },
+      "test": {
+        "positions": 29,
+        "pairs": 91,
+        "hits": 3,
+        "median": 3.0,
+        "ge": 6943,
+        "p": 0.6944
+      },
+      "correct": false
+    },
+    {
+      "start": 558,
+      "first": null,
+      "held": 0,
+      "hits": 0,
+      "fits": true,
+      "forced": null,
+      "same_step": false,
+      "widths": {
+        "standard": 21,
+        "kryptos": 20
+      },
+      "shared": {
+        "3": "infeasible",
+        "13": "feasible"
+      },
+      "test": {
+        "positions": 29,
+        "pairs": 91,
+        "hits": 10,
+        "median": 3.0,
+        "ge": 55,
+        "p": 0.0056
+      },
+      "correct": false
+    },
+    {
+      "start": 433,
+      "first": null,
+      "held": 0,
+      "hits": 0,
+      "fits": true,
+      "forced": null,
+      "same_step": false,
+      "widths": {
+        "standard": 20,
+        "kryptos": 21
+      },
+      "shared": {
+        "3": "infeasible",
+        "13": "feasible"
+      },
+      "test": {
+        "positions": 29,
+        "pairs": 91,
+        "hits": 3,
+        "median": 3.0,
+        "ge": 6791,
+        "p": 0.6792
+      },
+      "correct": false
+    },
+    {
+      "start": 73,
+      "first": "A",
+      "held": 0,
+      "hits": 0,
+      "fits": true,
+      "forced": "A",
+      "same_step": false,
+      "widths": {
+        "standard": 21,
+        "kryptos": 20
+      },
+      "shared": {
+        "3": "infeasible",
+        "13": "feasible"
+      },
+      "test": {
+        "positions": 29,
+        "pairs": 91,
+        "hits": 7,
+        "median": 3.0,
+        "ge": 711,
+        "p": 0.0712
+      },
+      "correct": true
+    },
+    {
+      "start": 149,
+      "first": null,
+      "held": 0,
+      "hits": 0,
+      "fits": true,
+      "forced": null,
+      "same_step": false,
+      "widths": {
+        "standard": 20,
+        "kryptos": 20
+      },
+      "shared": {
+        "3": "infeasible",
+        "13": "feasible"
+      },
+      "test": {
+        "positions": 29,
+        "pairs": 91,
+        "hits": 5,
+        "median": 3.0,
+        "ge": 2664,
+        "p": 0.2665
+      },
+      "correct": false
+    },
+    {
+      "start": 335,
+      "first": null,
+      "held": 0,
+      "hits": 0,
+      "fits": true,
+      "forced": null,
+      "same_step": false,
+      "widths": {
+        "standard": 19,
+        "kryptos": 21
+      },
+      "shared": {
+        "3": "infeasible",
+        "13": "feasible"
+      },
+      "test": {
+        "positions": 29,
+        "pairs": 91,
+        "hits": 14,
+        "median": 3.0,
+        "ge": 3,
+        "p": 0.0004
+      },
+      "correct": false
+    },
+    {
+      "start": 565,
+      "first": null,
+      "held": 0,
+      "hits": 0,
+      "fits": true,
+      "forced": null,
+      "same_step": false,
+      "widths": {
+        "standard": 22,
+        "kryptos": 21
+      },
+      "shared": {
+        "3": "infeasible",
+        "13": "feasible"
+      },
+      "test": {
+        "positions": 29,
+        "pairs": 91,
+        "hits": 7,
+        "median": 3.0,
+        "ge": 617,
+        "p": 0.0618
+      },
+      "correct": false
+    },
+    {
+      "start": 365,
+      "first": null,
+      "held": 0,
+      "hits": 0,
+      "fits": true,
+      "forced": null,
+      "same_step": false,
+      "widths": {
+        "standard": 19,
+        "kryptos": 23
+      },
+      "shared": {
+        "3": "infeasible",
+        "13": "feasible"
+      },
+      "test": {
+        "positions": 29,
+        "pairs": 91,
+        "hits": 10,
+        "median": 3.0,
+        "ge": 54,
+        "p": 0.0055
+      },
+      "correct": false
+    },
+    {
+      "start": 359,
+      "first": null,
+      "held": 0,
+      "hits": 0,
+      "fits": true,
+      "forced": "I",
+      "same_step": false,
+      "widths": {
+        "standard": 21,
+        "kryptos": 20
+      },
+      "shared": {
+        "3": "infeasible",
+        "13": "feasible"
+      },
+      "test": {
+        "positions": 29,
+        "pairs": 91,
+        "hits": 3,
+        "median": 3.0,
+        "ge": 6910,
+        "p": 0.6911
+      },
+      "correct": false
+    },
+    {
+      "start": 443,
+      "first": "A",
+      "held": 0,
+      "hits": 0,
+      "fits": true,
+      "forced": "A",
+      "same_step": false,
+      "widths": {
+        "standard": 21,
+        "kryptos": 21
+      },
+      "shared": {
+        "3": "infeasible",
+        "13": "feasible"
+      },
+      "test": {
+        "positions": 29,
+        "pairs": 91,
+        "hits": 5,
+        "median": 3.0,
+        "ge": 2580,
+        "p": 0.2581
+      },
+      "correct": true
+    },
+    {
+      "start": 629,
+      "first": null,
+      "held": 0,
+      "hits": 0,
+      "fits": true,
+      "forced": null,
+      "same_step": false,
+      "widths": {
+        "standard": 22,
+        "kryptos": 21
+      },
+      "shared": {
+        "3": "infeasible",
+        "13": "feasible"
+      },
+      "test": {
+        "positions": 29,
+        "pairs": 91,
+        "hits": 13,
+        "median": 3.0,
+        "ge": 4,
+        "p": 0.0005
+      },
+      "correct": false
+    },
+    {
+      "start": 453,
+      "first": null,
+      "held": 0,
+      "hits": 0,
+      "fits": true,
+      "forced": null,
+      "same_step": false,
+      "widths": {
+        "standard": 21,
+        "kryptos": 20
+      },
+      "shared": {
+        "3": "infeasible",
+        "13": "feasible"
+      },
+      "test": {
+        "positions": 29,
+        "pairs": 91,
+        "hits": 3,
+        "median": 3.0,
+        "ge": 6783,
+        "p": 0.6784
+      },
+      "correct": false
+    },
+    {
+      "start": 554,
+      "first": null,
+      "held": 0,
+      "hits": 0,
+      "fits": true,
+      "forced": null,
+      "same_step": false,
+      "widths": {
+        "standard": 21,
+        "kryptos": 23
+      },
+      "shared": {
+        "3": "infeasible",
+        "13": "feasible"
+      },
+      "test": {
+        "positions": 29,
+        "pairs": 91,
+        "hits": 5,
+        "median": 3.0,
+        "ge": 2654,
+        "p": 0.2655
+      },
+      "correct": false
+    },
+    {
+      "start": 131,
+      "first": null,
+      "held": 0,
+      "hits": 0,
+      "fits": true,
+      "forced": null,
+      "same_step": false,
+      "widths": {
+        "standard": 20,
+        "kryptos": 20
+      },
+      "shared": {
+        "3": "infeasible",
+        "13": "feasible"
+      },
+      "test": {
+        "positions": 29,
+        "pairs": 91,
+        "hits": 6,
+        "median": 3.0,
+        "ge": 1336,
+        "p": 0.1337
+      },
+      "correct": false
+    },
+    {
+      "start": 112,
+      "first": null,
+      "held": 0,
+      "hits": 0,
+      "fits": true,
+      "forced": null,
+      "same_step": false,
+      "widths": {
+        "standard": 22,
+        "kryptos": 21
+      },
+      "shared": {
+        "3": "infeasible",
+        "13": "feasible"
+      },
+      "test": {
+        "positions": 29,
+        "pairs": 91,
+        "hits": 8,
+        "median": 3.0,
+        "ge": 285,
+        "p": 0.0286
+      },
+      "correct": false
+    },
+    {
+      "start": 82,
+      "first": null,
+      "held": 0,
+      "hits": 0,
+      "fits": true,
+      "forced": null,
+      "same_step": false,
+      "widths": {
+        "standard": 21,
+        "kryptos": 23
+      },
+      "shared": {
+        "3": "infeasible",
+        "13": "feasible"
+      },
+      "test": {
+        "positions": 29,
+        "pairs": 91,
+        "hits": 3,
+        "median": 3.0,
+        "ge": 6758,
+        "p": 0.6759
+      },
+      "correct": false
+    }
+  ],
+  "negative": [
+    {
+      "first": null,
+      "held": 0,
+      "hits": 0,
+      "fits": true,
+      "forced": null,
+      "same_step": false,
+      "widths": {
+        "standard": 23,
+        "kryptos": 21
+      },
+      "shared": {
+        "3": "infeasible",
+        "13": "feasible"
+      },
+      "test": {
+        "positions": 29,
+        "pairs": 91,
+        "hits": 3,
+        "median": 3.0,
+        "ge": 6853,
+        "p": 0.6854
+      }
+    },
+    {
+      "first": null,
+      "held": 1,
+      "hits": 0,
+      "fits": false,
+      "forced": null,
+      "same_step": false,
+      "widths": {
+        "standard": 20,
+        "kryptos": 22
+      },
+      "shared": {
+        "3": "infeasible",
+        "13": "infeasible"
+      },
+      "test": {
+        "positions": 29,
+        "pairs": 91,
+        "hits": 3,
+        "median": 3.0,
+        "ge": 6888,
+        "p": 0.6889
+      }
+    },
+    {
+      "first": "A",
+      "held": 0,
+      "hits": 0,
+      "fits": true,
+      "forced": "A",
+      "same_step": false,
+      "widths": {
+        "standard": 21,
+        "kryptos": 21
+      },
+      "shared": {
+        "3": "infeasible",
+        "13": "feasible"
+      },
+      "test": {
+        "positions": 29,
+        "pairs": 91,
+        "hits": 2,
+        "median": 3.0,
+        "ge": 8872,
+        "p": 0.8873
+      }
+    },
+    {
+      "first": null,
+      "held": 0,
+      "hits": 0,
+      "fits": true,
+      "forced": null,
+      "same_step": false,
+      "widths": {
+        "standard": 22,
+        "kryptos": 19
+      },
+      "shared": {
+        "3": "infeasible",
+        "13": "feasible"
+      },
+      "test": {
+        "positions": 29,
+        "pairs": 91,
+        "hits": 1,
+        "median": 3.0,
+        "ge": 9803,
+        "p": 0.9804
+      }
+    },
+    {
+      "first": null,
+      "held": 0,
+      "hits": 0,
+      "fits": true,
+      "forced": null,
+      "same_step": false,
+      "widths": {
+        "standard": 23,
+        "kryptos": 20
+      },
+      "shared": {
+        "3": "infeasible",
+        "13": "feasible"
+      },
+      "test": {
+        "positions": 29,
+        "pairs": 91,
+        "hits": 2,
+        "median": 3.0,
+        "ge": 8803,
+        "p": 0.8804
+      }
+    },
+    {
+      "first": null,
+      "held": 0,
+      "hits": 0,
+      "fits": true,
+      "forced": null,
+      "same_step": false,
+      "widths": {
+        "standard": 20,
+        "kryptos": 20
+      },
+      "shared": {
+        "3": "infeasible",
+        "13": "feasible"
+      },
+      "test": {
+        "positions": 29,
+        "pairs": 91,
+        "hits": 3,
+        "median": 3.0,
+        "ge": 6654,
+        "p": 0.6655
+      }
+    },
+    {
+      "first": null,
+      "held": 0,
+      "hits": 0,
+      "fits": true,
+      "forced": null,
+      "same_step": false,
+      "widths": {
+        "standard": 21,
+        "kryptos": 21
+      },
+      "shared": {
+        "3": "infeasible",
+        "13": "feasible"
+      },
+      "test": {
+        "positions": 29,
+        "pairs": 91,
+        "hits": 2,
+        "median": 3.0,
+        "ge": 8565,
+        "p": 0.8566
+      }
+    },
+    {
+      "first": "A",
+      "held": 0,
+      "hits": 0,
+      "fits": true,
+      "forced": "A",
+      "same_step": false,
+      "widths": {
+        "standard": 20,
+        "kryptos": 22
+      },
+      "shared": {
+        "3": "infeasible",
+        "13": "feasible"
+      },
+      "test": {
+        "positions": 29,
+        "pairs": 91,
+        "hits": 6,
+        "median": 3.0,
+        "ge": 1384,
+        "p": 0.1385
+      }
+    },
+    {
+      "first": null,
+      "held": 0,
+      "hits": 0,
+      "fits": true,
+      "forced": null,
+      "same_step": false,
+      "widths": {
+        "standard": 21,
+        "kryptos": 22
+      },
+      "shared": {
+        "3": "infeasible",
+        "13": "feasible"
+      },
+      "test": {
+        "positions": 29,
+        "pairs": 91,
+        "hits": 9,
+        "median": 3.0,
+        "ge": 118,
+        "p": 0.0119
+      }
+    },
+    {
+      "first": null,
+      "held": 0,
+      "hits": 0,
+      "fits": true,
+      "forced": null,
+      "same_step": false,
+      "widths": {
+        "standard": 22,
+        "kryptos": 22
+      },
+      "shared": {
+        "3": "infeasible",
+        "13": "feasible"
+      },
+      "test": {
+        "positions": 29,
+        "pairs": 91,
+        "hits": 4,
+        "median": 3.0,
+        "ge": 4386,
+        "p": 0.4387
+      }
+    },
+    {
+      "first": null,
+      "held": 0,
+      "hits": 0,
+      "fits": true,
+      "forced": null,
+      "same_step": false,
+      "widths": {
+        "standard": 21,
+        "kryptos": 22
+      },
+      "shared": {
+        "3": "infeasible",
+        "13": "feasible"
+      },
+      "test": {
+        "positions": 29,
+        "pairs": 91,
+        "hits": 5,
+        "median": 3.0,
+        "ge": 2651,
+        "p": 0.2652
+      }
+    },
+    {
+      "first": null,
+      "held": 0,
+      "hits": 0,
+      "fits": true,
+      "forced": null,
+      "same_step": false,
+      "widths": {
+        "standard": 22,
+        "kryptos": 21
+      },
+      "shared": {
+        "3": "infeasible",
+        "13": "feasible"
+      },
+      "test": {
+        "positions": 29,
+        "pairs": 91,
+        "hits": 7,
+        "median": 3.0,
+        "ge": 645,
+        "p": 0.0646
+      }
+    },
+    {
+      "first": null,
+      "held": 1,
+      "hits": 0,
+      "fits": false,
+      "forced": null,
+      "same_step": false,
+      "widths": {
+        "standard": 21,
+        "kryptos": 20
+      },
+      "shared": {
+        "3": "infeasible",
+        "13": "infeasible"
+      },
+      "test": {
+        "positions": 29,
+        "pairs": 91,
+        "hits": 1,
+        "median": 3.0,
+        "ge": 9766,
+        "p": 0.9767
+      }
+    },
+    {
+      "first": null,
+      "held": 0,
+      "hits": 0,
+      "fits": true,
+      "forced": null,
+      "same_step": false,
+      "widths": {
+        "standard": 21,
+        "kryptos": 22
+      },
+      "shared": {
+        "3": "infeasible",
+        "13": "feasible"
+      },
+      "test": {
+        "positions": 29,
+        "pairs": 91,
+        "hits": 2,
+        "median": 3.0,
+        "ge": 8735,
+        "p": 0.8736
+      }
+    },
+    {
+      "first": null,
+      "held": 0,
+      "hits": 0,
+      "fits": true,
+      "forced": null,
+      "same_step": false,
+      "widths": {
+        "standard": 20,
+        "kryptos": 20
+      },
+      "shared": {
+        "3": "infeasible",
+        "13": "feasible"
+      },
+      "test": {
+        "positions": 29,
+        "pairs": 91,
+        "hits": 1,
+        "median": 3.0,
+        "ge": 9792,
+        "p": 0.9793
+      }
+    },
+    {
+      "first": null,
+      "held": 0,
+      "hits": 0,
+      "fits": true,
+      "forced": null,
+      "same_step": false,
+      "widths": {
+        "standard": 22,
+        "kryptos": 22
+      },
+      "shared": {
+        "3": "infeasible",
+        "13": "feasible"
+      },
+      "test": {
+        "positions": 29,
+        "pairs": 91,
+        "hits": 5,
+        "median": 3.0,
+        "ge": 2578,
+        "p": 0.2579
+      }
+    },
+    {
+      "first": null,
+      "held": 1,
+      "hits": 0,
+      "fits": false,
+      "forced": null,
+      "same_step": false,
+      "widths": {
+        "standard": 20,
+        "kryptos": 22
+      },
+      "shared": {
+        "3": "infeasible",
+        "13": "infeasible"
+      },
+      "test": {
+        "positions": 29,
+        "pairs": 91,
+        "hits": 7,
+        "median": 3.0,
+        "ge": 570,
+        "p": 0.0571
+      }
+    },
+    {
+      "first": null,
+      "held": 0,
+      "hits": 0,
+      "fits": true,
+      "forced": null,
+      "same_step": false,
+      "widths": {
+        "standard": 21,
+        "kryptos": 20
+      },
+      "shared": {
+        "3": "infeasible",
+        "13": "feasible"
+      },
+      "test": {
+        "positions": 29,
+        "pairs": 91,
+        "hits": 2,
+        "median": 3.0,
+        "ge": 8552,
+        "p": 0.8553
+      }
+    },
+    {
+      "first": null,
+      "held": 0,
+      "hits": 0,
+      "fits": true,
+      "forced": null,
+      "same_step": false,
+      "widths": {
+        "standard": 21,
+        "kryptos": 21
+      },
+      "shared": {
+        "3": "infeasible",
+        "13": "feasible"
+      },
+      "test": {
+        "positions": 29,
+        "pairs": 91,
+        "hits": 4,
+        "median": 3.0,
+        "ge": 4600,
+        "p": 0.4601
+      }
+    },
+    {
+      "first": null,
+      "held": 0,
+      "hits": 0,
+      "fits": true,
+      "forced": null,
+      "same_step": false,
+      "widths": {
+        "standard": 20,
+        "kryptos": 21
+      },
+      "shared": {
+        "3": "infeasible",
+        "13": "feasible"
+      },
+      "test": {
+        "positions": 29,
+        "pairs": 91,
+        "hits": 4,
+        "median": 3.0,
+        "ge": 4627,
+        "p": 0.4628
+      }
+    },
+    {
+      "first": null,
+      "held": 1,
+      "hits": 0,
+      "fits": false,
+      "forced": null,
+      "same_step": false,
+      "widths": {
+        "standard": 20,
+        "kryptos": 20
+      },
+      "shared": {
+        "3": "infeasible",
+        "13": "infeasible"
+      },
+      "test": {
+        "positions": 29,
+        "pairs": 91,
+        "hits": 2,
+        "median": 3.0,
+        "ge": 8735,
+        "p": 0.8736
+      }
+    },
+    {
+      "first": null,
+      "held": 1,
+      "hits": 0,
+      "fits": false,
+      "forced": null,
+      "same_step": false,
+      "widths": {
+        "standard": 19,
+        "kryptos": 21
+      },
+      "shared": {
+        "3": "infeasible",
+        "13": "infeasible"
+      },
+      "test": {
+        "positions": 29,
+        "pairs": 91,
+        "hits": 3,
+        "median": 3.0,
+        "ge": 6861,
+        "p": 0.6862
+      }
+    },
+    {
+      "first": null,
+      "held": 0,
+      "hits": 0,
+      "fits": true,
+      "forced": null,
+      "same_step": false,
+      "widths": {
+        "standard": 22,
+        "kryptos": 23
+      },
+      "shared": {
+        "3": "infeasible",
+        "13": "feasible"
+      },
+      "test": {
+        "positions": 29,
+        "pairs": 91,
+        "hits": 4,
+        "median": 3.0,
+        "ge": 4623,
+        "p": 0.4624
+      }
+    },
+    {
+      "first": null,
+      "held": 0,
+      "hits": 0,
+      "fits": true,
+      "forced": null,
+      "same_step": false,
+      "widths": {
+        "standard": 22,
+        "kryptos": 20
+      },
+      "shared": {
+        "3": "infeasible",
+        "13": "feasible"
+      },
+      "test": {
+        "positions": 29,
+        "pairs": 91,
+        "hits": 4,
+        "median": 3.0,
+        "ge": 4356,
+        "p": 0.4357
+      }
+    },
+    {
+      "first": null,
+      "held": 0,
+      "hits": 0,
+      "fits": true,
+      "forced": null,
+      "same_step": false,
+      "widths": {
+        "standard": 20,
+        "kryptos": 20
+      },
+      "shared": {
+        "3": "infeasible",
+        "13": "feasible"
+      },
+      "test": {
+        "positions": 29,
+        "pairs": 91,
+        "hits": 3,
+        "median": 3.0,
+        "ge": 6846,
+        "p": 0.6847
+      }
+    },
+    {
+      "first": "A",
+      "held": 0,
+      "hits": 0,
+      "fits": true,
+      "forced": "A",
+      "same_step": false,
+      "widths": {
+        "standard": 22,
+        "kryptos": 22
+      },
+      "shared": {
+        "3": "infeasible",
+        "13": "feasible"
+      },
+      "test": {
+        "positions": 29,
+        "pairs": 91,
+        "hits": 5,
+        "median": 3.0,
+        "ge": 2546,
+        "p": 0.2547
+      }
+    },
+    {
+      "first": null,
+      "held": 0,
+      "hits": 0,
+      "fits": true,
+      "forced": null,
+      "same_step": false,
+      "widths": {
+        "standard": 22,
+        "kryptos": 21
+      },
+      "shared": {
+        "3": "infeasible",
+        "13": "feasible"
+      },
+      "test": {
+        "positions": 29,
+        "pairs": 91,
+        "hits": 5,
+        "median": 3.0,
+        "ge": 2719,
+        "p": 0.272
+      }
+    },
+    {
+      "first": null,
+      "held": 0,
+      "hits": 0,
+      "fits": true,
+      "forced": null,
+      "same_step": false,
+      "widths": {
+        "standard": 21,
+        "kryptos": 21
+      },
+      "shared": {
+        "3": "infeasible",
+        "13": "feasible"
+      },
+      "test": {
+        "positions": 29,
+        "pairs": 91,
+        "hits": 2,
+        "median": 3.0,
+        "ge": 8889,
+        "p": 0.889
+      }
+    },
+    {
+      "first": null,
+      "held": 0,
+      "hits": 0,
+      "fits": true,
+      "forced": null,
+      "same_step": false,
+      "widths": {
+        "standard": 22,
+        "kryptos": 21
+      },
+      "shared": {
+        "3": "infeasible",
+        "13": "feasible"
+      },
+      "test": {
+        "positions": 29,
+        "pairs": 91,
+        "hits": 6,
+        "median": 3.0,
+        "ge": 1293,
+        "p": 0.1294
+      }
+    },
+    {
+      "first": null,
+      "held": 0,
+      "hits": 0,
+      "fits": true,
+      "forced": null,
+      "same_step": false,
+      "widths": {
+        "standard": 22,
+        "kryptos": 21
+      },
+      "shared": {
+        "3": "infeasible",
+        "13": "feasible"
+      },
+      "test": {
+        "positions": 29,
+        "pairs": 91,
+        "hits": 2,
+        "median": 3.0,
+        "ge": 8731,
+        "p": 0.8732
+      }
+    },
+    {
+      "first": null,
+      "held": 0,
+      "hits": 0,
+      "fits": true,
+      "forced": null,
+      "same_step": false,
+      "widths": {
+        "standard": 22,
+        "kryptos": 22
+      },
+      "shared": {
+        "3": "infeasible",
+        "13": "feasible"
+      },
+      "test": {
+        "positions": 29,
+        "pairs": 91,
+        "hits": 2,
+        "median": 3.0,
+        "ge": 8944,
+        "p": 0.8945
+      }
+    },
+    {
+      "first": null,
+      "held": 0,
+      "hits": 0,
+      "fits": true,
+      "forced": null,
+      "same_step": false,
+      "widths": {
+        "standard": 22,
+        "kryptos": 22
+      },
+      "shared": {
+        "3": "infeasible",
+        "13": "feasible"
+      },
+      "test": {
+        "positions": 29,
+        "pairs": 91,
+        "hits": 4,
+        "median": 3.0,
+        "ge": 4609,
+        "p": 0.461
+      }
+    },
+    {
+      "first": null,
+      "held": 0,
+      "hits": 0,
+      "fits": true,
+      "forced": null,
+      "same_step": false,
+      "widths": {
+        "standard": 21,
+        "kryptos": 22
+      },
+      "shared": {
+        "3": "infeasible",
+        "13": "feasible"
+      },
+      "test": {
+        "positions": 29,
+        "pairs": 91,
+        "hits": 0,
+        "median": 3.0,
+        "ge": 9999,
+        "p": 1.0
+      }
+    },
+    {
+      "first": null,
+      "held": 0,
+      "hits": 0,
+      "fits": true,
+      "forced": null,
+      "same_step": false,
+      "widths": {
+        "standard": 22,
+        "kryptos": 20
+      },
+      "shared": {
+        "3": "infeasible",
+        "13": "feasible"
+      },
+      "test": {
+        "positions": 29,
+        "pairs": 91,
+        "hits": 5,
+        "median": 3.0,
+        "ge": 2471,
+        "p": 0.2472
+      }
+    },
+    {
+      "first": null,
+      "held": 1,
+      "hits": 0,
+      "fits": false,
+      "forced": null,
+      "same_step": false,
+      "widths": {
+        "standard": 20,
+        "kryptos": 21
+      },
+      "shared": {
+        "3": "infeasible",
+        "13": "infeasible"
+      },
+      "test": {
+        "positions": 29,
+        "pairs": 91,
+        "hits": 5,
+        "median": 3.0,
+        "ge": 2566,
+        "p": 0.2567
+      }
+    },
+    {
+      "first": null,
+      "held": 1,
+      "hits": 0,
+      "fits": false,
+      "forced": null,
+      "same_step": false,
+      "widths": {
+        "standard": 22,
+        "kryptos": 18
+      },
+      "shared": {
+        "3": "infeasible",
+        "13": "infeasible"
+      },
+      "test": {
+        "positions": 29,
+        "pairs": 91,
+        "hits": 7,
+        "median": 3.0,
+        "ge": 536,
+        "p": 0.0537
+      }
+    },
+    {
+      "first": null,
+      "held": 0,
+      "hits": 0,
+      "fits": true,
+      "forced": null,
+      "same_step": false,
+      "widths": {
+        "standard": 23,
+        "kryptos": 23
+      },
+      "shared": {
+        "3": "infeasible",
+        "13": "feasible"
+      },
+      "test": {
+        "positions": 29,
+        "pairs": 91,
+        "hits": 1,
+        "median": 3.0,
+        "ge": 9755,
+        "p": 0.9756
+      }
+    },
+    {
+      "first": null,
+      "held": 0,
+      "hits": 0,
+      "fits": true,
+      "forced": null,
+      "same_step": false,
+      "widths": {
+        "standard": 21,
+        "kryptos": 20
+      },
+      "shared": {
+        "3": "infeasible",
+        "13": "feasible"
+      },
+      "test": {
+        "positions": 29,
+        "pairs": 91,
+        "hits": 9,
+        "median": 3.0,
+        "ge": 124,
+        "p": 0.0125
+      }
+    },
+    {
+      "first": "A",
+      "held": 0,
+      "hits": 0,
+      "fits": true,
+      "forced": "A",
+      "same_step": false,
+      "widths": {
+        "standard": 22,
+        "kryptos": 19
+      },
+      "shared": {
+        "3": "infeasible",
+        "13": "feasible"
+      },
+      "test": {
+        "positions": 29,
+        "pairs": 91,
+        "hits": 2,
+        "median": 3.0,
+        "ge": 8745,
+        "p": 0.8746
+      }
+    },
+    {
+      "first": null,
+      "held": 0,
+      "hits": 0,
+      "fits": true,
+      "forced": null,
+      "same_step": false,
+      "widths": {
+        "standard": 23,
+        "kryptos": 20
+      },
+      "shared": {
+        "3": "infeasible",
+        "13": "feasible"
+      },
+      "test": {
+        "positions": 29,
+        "pairs": 91,
+        "hits": 9,
+        "median": 3.0,
+        "ge": 112,
+        "p": 0.0113
+      }
+    },
+    {
+      "first": null,
+      "held": 0,
+      "hits": 0,
+      "fits": true,
+      "forced": null,
+      "same_step": false,
+      "widths": {
+        "standard": 21,
+        "kryptos": 21
+      },
+      "shared": {
+        "3": "infeasible",
+        "13": "feasible"
+      },
+      "test": {
+        "positions": 29,
+        "pairs": 91,
+        "hits": 6,
+        "median": 3.0,
+        "ge": 1290,
+        "p": 0.1291
+      }
+    },
+    {
+      "first": null,
+      "held": 0,
+      "hits": 0,
+      "fits": true,
+      "forced": null,
+      "same_step": false,
+      "widths": {
+        "standard": 19,
+        "kryptos": 21
+      },
+      "shared": {
+        "3": "infeasible",
+        "13": "feasible"
+      },
+      "test": {
+        "positions": 29,
+        "pairs": 91,
+        "hits": 5,
+        "median": 3.0,
+        "ge": 2502,
+        "p": 0.2503
+      }
+    },
+    {
+      "first": null,
+      "held": 0,
+      "hits": 0,
+      "fits": true,
+      "forced": null,
+      "same_step": false,
+      "widths": {
+        "standard": 20,
+        "kryptos": 23
+      },
+      "shared": {
+        "3": "infeasible",
+        "13": "feasible"
+      },
+      "test": {
+        "positions": 29,
+        "pairs": 91,
+        "hits": 7,
+        "median": 3.0,
+        "ge": 597,
+        "p": 0.0598
+      }
+    },
+    {
+      "first": null,
+      "held": 1,
+      "hits": 0,
+      "fits": false,
+      "forced": null,
+      "same_step": false,
+      "widths": {
+        "standard": 21,
+        "kryptos": 21
+      },
+      "shared": {
+        "3": "infeasible",
+        "13": "infeasible"
+      },
+      "test": {
+        "positions": 29,
+        "pairs": 91,
+        "hits": 4,
+        "median": 3.0,
+        "ge": 4472,
+        "p": 0.4473
+      }
+    },
+    {
+      "first": null,
+      "held": 1,
+      "hits": 0,
+      "fits": false,
+      "forced": null,
+      "same_step": false,
+      "widths": {
+        "standard": 18,
+        "kryptos": 20
+      },
+      "shared": {
+        "3": "infeasible",
+        "13": "infeasible"
+      },
+      "test": {
+        "positions": 29,
+        "pairs": 91,
+        "hits": 3,
+        "median": 3.0,
+        "ge": 6766,
+        "p": 0.6767
+      }
+    },
+    {
+      "first": null,
+      "held": 0,
+      "hits": 0,
+      "fits": true,
+      "forced": null,
+      "same_step": false,
+      "widths": {
+        "standard": 20,
+        "kryptos": 20
+      },
+      "shared": {
+        "3": "infeasible",
+        "13": "feasible"
+      },
+      "test": {
+        "positions": 29,
+        "pairs": 91,
+        "hits": 5,
+        "median": 3.0,
+        "ge": 2631,
+        "p": 0.2632
+      }
+    },
+    {
+      "first": null,
+      "held": 1,
+      "hits": 0,
+      "fits": false,
+      "forced": null,
+      "same_step": false,
+      "widths": {
+        "standard": 20,
+        "kryptos": 20
+      },
+      "shared": {
+        "3": "infeasible",
+        "13": "infeasible"
+      },
+      "test": {
+        "positions": 29,
+        "pairs": 91,
+        "hits": 5,
+        "median": 3.0,
+        "ge": 2486,
+        "p": 0.2487
+      }
+    },
+    {
+      "first": null,
+      "held": 0,
+      "hits": 0,
+      "fits": true,
+      "forced": null,
+      "same_step": false,
+      "widths": {
+        "standard": 20,
+        "kryptos": 21
+      },
+      "shared": {
+        "3": "infeasible",
+        "13": "feasible"
+      },
+      "test": {
+        "positions": 29,
+        "pairs": 91,
+        "hits": 3,
+        "median": 3.0,
+        "ge": 6936,
+        "p": 0.6937
+      }
+    },
+    {
+      "first": null,
+      "held": 0,
+      "hits": 0,
+      "fits": true,
+      "forced": null,
+      "same_step": false,
+      "widths": {
+        "standard": 22,
+        "kryptos": 22
+      },
+      "shared": {
+        "3": "infeasible",
+        "13": "feasible"
+      },
+      "test": {
+        "positions": 29,
+        "pairs": 91,
+        "hits": 4,
+        "median": 3.0,
+        "ge": 4449,
+        "p": 0.445
+      }
+    },
+    {
+      "first": null,
+      "held": 1,
+      "hits": 0,
+      "fits": false,
+      "forced": null,
+      "same_step": false,
+      "widths": {
+        "standard": 20,
+        "kryptos": 22
+      },
+      "shared": {
+        "3": "infeasible",
+        "13": "infeasible"
+      },
+      "test": {
+        "positions": 29,
+        "pairs": 91,
+        "hits": 5,
+        "median": 3.0,
+        "ge": 2359,
+        "p": 0.236
+      }
+    },
+    {
+      "first": null,
+      "held": 0,
+      "hits": 0,
+      "fits": true,
+      "forced": "I",
+      "same_step": false,
+      "widths": {
+        "standard": 19,
+        "kryptos": 20
+      },
+      "shared": {
+        "3": "infeasible",
+        "13": "feasible"
+      },
+      "test": {
+        "positions": 29,
+        "pairs": 91,
+        "hits": 6,
+        "median": 3.0,
+        "ge": 1328,
+        "p": 0.1329
+      }
+    },
+    {
+      "first": null,
+      "held": 0,
+      "hits": 0,
+      "fits": true,
+      "forced": null,
+      "same_step": false,
+      "widths": {
+        "standard": 20,
+        "kryptos": 20
+      },
+      "shared": {
+        "3": "infeasible",
+        "13": "feasible"
+      },
+      "test": {
+        "positions": 29,
+        "pairs": 91,
+        "hits": 2,
+        "median": 3.0,
+        "ge": 8733,
+        "p": 0.8734
+      }
+    },
+    {
+      "first": "A",
+      "held": 1,
+      "hits": 0,
+      "fits": false,
+      "forced": null,
+      "same_step": false,
+      "widths": {
+        "standard": 21,
+        "kryptos": 20
+      },
+      "shared": {
+        "3": "infeasible",
+        "13": "infeasible"
+      },
+      "test": {
+        "positions": 29,
+        "pairs": 91,
+        "hits": 2,
+        "median": 3.0,
+        "ge": 8832,
+        "p": 0.8833
+      }
+    },
+    {
+      "first": null,
+      "held": 3,
+      "hits": 0,
+      "fits": false,
+      "forced": null,
+      "same_step": false,
+      "widths": {
+        "standard": 19,
+        "kryptos": 19
+      },
+      "shared": {
+        "3": "infeasible",
+        "13": "infeasible"
+      },
+      "test": {
+        "positions": 29,
+        "pairs": 91,
+        "hits": 6,
+        "median": 3.0,
+        "ge": 1403,
+        "p": 0.1404
+      }
+    },
+    {
+      "first": null,
+      "held": 0,
+      "hits": 0,
+      "fits": true,
+      "forced": null,
+      "same_step": false,
+      "widths": {
+        "standard": 20,
+        "kryptos": 20
+      },
+      "shared": {
+        "3": "infeasible",
+        "13": "feasible"
+      },
+      "test": {
+        "positions": 29,
+        "pairs": 91,
+        "hits": 5,
+        "median": 3.0,
+        "ge": 2504,
+        "p": 0.2505
+      }
+    },
+    {
+      "first": null,
+      "held": 0,
+      "hits": 0,
+      "fits": true,
+      "forced": null,
+      "same_step": false,
+      "widths": {
+        "standard": 19,
+        "kryptos": 22
+      },
+      "shared": {
+        "3": "infeasible",
+        "13": "feasible"
+      },
+      "test": {
+        "positions": 29,
+        "pairs": 91,
+        "hits": 4,
+        "median": 3.0,
+        "ge": 4473,
+        "p": 0.4474
+      }
+    },
+    {
+      "first": null,
+      "held": 0,
+      "hits": 0,
+      "fits": true,
+      "forced": null,
+      "same_step": false,
+      "widths": {
+        "standard": 20,
+        "kryptos": 21
+      },
+      "shared": {
+        "3": "infeasible",
+        "13": "feasible"
+      },
+      "test": {
+        "positions": 29,
+        "pairs": 91,
+        "hits": 3,
+        "median": 3.0,
+        "ge": 6737,
+        "p": 0.6738
+      }
+    },
+    {
+      "first": null,
+      "held": 0,
+      "hits": 0,
+      "fits": true,
+      "forced": null,
+      "same_step": false,
+      "widths": {
+        "standard": 22,
+        "kryptos": 21
+      },
+      "shared": {
+        "3": "infeasible",
+        "13": "feasible"
+      },
+      "test": {
+        "positions": 29,
+        "pairs": 91,
+        "hits": 5,
+        "median": 3.0,
+        "ge": 2440,
+        "p": 0.2441
+      }
+    },
+    {
+      "first": null,
+      "held": 0,
+      "hits": 0,
+      "fits": true,
+      "forced": null,
+      "same_step": false,
+      "widths": {
+        "standard": 21,
+        "kryptos": 20
+      },
+      "shared": {
+        "3": "infeasible",
+        "13": "feasible"
+      },
+      "test": {
+        "positions": 29,
+        "pairs": 91,
+        "hits": 3,
+        "median": 3.0,
+        "ge": 6926,
+        "p": 0.6927
+      }
+    },
+    {
+      "first": null,
+      "held": 0,
+      "hits": 0,
+      "fits": true,
+      "forced": null,
+      "same_step": false,
+      "widths": {
+        "standard": 21,
+        "kryptos": 20
+      },
+      "shared": {
+        "3": "infeasible",
+        "13": "feasible"
+      },
+      "test": {
+        "positions": 29,
+        "pairs": 91,
+        "hits": 7,
+        "median": 3.0,
+        "ge": 613,
+        "p": 0.0614
+      }
+    },
+    {
+      "first": null,
+      "held": 0,
+      "hits": 0,
+      "fits": true,
+      "forced": null,
+      "same_step": false,
+      "widths": {
+        "standard": 21,
+        "kryptos": 21
+      },
+      "shared": {
+        "3": "infeasible",
+        "13": "feasible"
+      },
+      "test": {
+        "positions": 29,
+        "pairs": 91,
+        "hits": 3,
+        "median": 3.0,
+        "ge": 6942,
+        "p": 0.6943
+      }
+    },
+    {
+      "first": null,
+      "held": 0,
+      "hits": 0,
+      "fits": true,
+      "forced": "I",
+      "same_step": false,
+      "widths": {
+        "standard": 19,
+        "kryptos": 22
+      },
+      "shared": {
+        "3": "infeasible",
+        "13": "feasible"
+      },
+      "test": {
+        "positions": 29,
+        "pairs": 91,
+        "hits": 1,
+        "median": 3.0,
+        "ge": 9789,
+        "p": 0.979
+      }
+    },
+    {
+      "first": null,
+      "held": 0,
+      "hits": 0,
+      "fits": true,
+      "forced": null,
+      "same_step": false,
+      "widths": {
+        "standard": 21,
+        "kryptos": 22
+      },
+      "shared": {
+        "3": "infeasible",
+        "13": "feasible"
+      },
+      "test": {
+        "positions": 29,
+        "pairs": 91,
+        "hits": 2,
+        "median": 3.0,
+        "ge": 8872,
+        "p": 0.8873
+      }
+    },
+    {
+      "first": null,
+      "held": 0,
+      "hits": 0,
+      "fits": true,
+      "forced": null,
+      "same_step": false,
+      "widths": {
+        "standard": 21,
+        "kryptos": 22
+      },
+      "shared": {
+        "3": "infeasible",
+        "13": "feasible"
+      },
+      "test": {
+        "positions": 29,
+        "pairs": 91,
+        "hits": 7,
+        "median": 3.0,
+        "ge": 645,
+        "p": 0.0646
+      }
+    },
+    {
+      "first": null,
+      "held": 0,
+      "hits": 0,
+      "fits": true,
+      "forced": null,
+      "same_step": false,
+      "widths": {
+        "standard": 21,
+        "kryptos": 21
+      },
+      "shared": {
+        "3": "infeasible",
+        "13": "feasible"
+      },
+      "test": {
+        "positions": 29,
+        "pairs": 91,
+        "hits": 7,
+        "median": 3.0,
+        "ge": 563,
+        "p": 0.0564
+      }
+    },
+    {
+      "first": null,
+      "held": 0,
+      "hits": 0,
+      "fits": true,
+      "forced": "I",
+      "same_step": false,
+      "widths": {
+        "standard": 22,
+        "kryptos": 20
+      },
+      "shared": {
+        "3": "infeasible",
+        "13": "feasible"
+      },
+      "test": {
+        "positions": 29,
+        "pairs": 91,
+        "hits": 3,
+        "median": 3.0,
+        "ge": 6879,
+        "p": 0.688
+      }
+    },
+    {
+      "first": null,
+      "held": 0,
+      "hits": 0,
+      "fits": true,
+      "forced": null,
+      "same_step": false,
+      "widths": {
+        "standard": 21,
+        "kryptos": 20
+      },
+      "shared": {
+        "3": "infeasible",
+        "13": "feasible"
+      },
+      "test": {
+        "positions": 29,
+        "pairs": 91,
+        "hits": 3,
+        "median": 3.0,
+        "ge": 6862,
+        "p": 0.6863
+      }
+    },
+    {
+      "first": null,
+      "held": 0,
+      "hits": 0,
+      "fits": true,
+      "forced": null,
+      "same_step": false,
+      "widths": {
+        "standard": 22,
+        "kryptos": 21
+      },
+      "shared": {
+        "3": "infeasible",
+        "13": "feasible"
+      },
+      "test": {
+        "positions": 29,
+        "pairs": 91,
+        "hits": 4,
+        "median": 3.0,
+        "ge": 4522,
+        "p": 0.4523
+      }
+    },
+    {
+      "first": null,
+      "held": 1,
+      "hits": 0,
+      "fits": false,
+      "forced": null,
+      "same_step": false,
+      "widths": {
+        "standard": 21,
+        "kryptos": 20
+      },
+      "shared": {
+        "3": "infeasible",
+        "13": "infeasible"
+      },
+      "test": {
+        "positions": 29,
+        "pairs": 91,
+        "hits": 3,
+        "median": 3.0,
+        "ge": 6739,
+        "p": 0.674
+      }
+    },
+    {
+      "first": null,
+      "held": 0,
+      "hits": 0,
+      "fits": true,
+      "forced": null,
+      "same_step": false,
+      "widths": {
+        "standard": 20,
+        "kryptos": 23
+      },
+      "shared": {
+        "3": "infeasible",
+        "13": "feasible"
+      },
+      "test": {
+        "positions": 29,
+        "pairs": 91,
+        "hits": 5,
+        "median": 3.0,
+        "ge": 2600,
+        "p": 0.2601
+      }
+    },
+    {
+      "first": null,
+      "held": 0,
+      "hits": 0,
+      "fits": true,
+      "forced": "I",
+      "same_step": false,
+      "widths": {
+        "standard": 23,
+        "kryptos": 23
+      },
+      "shared": {
+        "3": "infeasible",
+        "13": "feasible"
+      },
+      "test": {
+        "positions": 29,
+        "pairs": 91,
+        "hits": 4,
+        "median": 3.0,
+        "ge": 4528,
+        "p": 0.4529
+      }
+    },
+    {
+      "first": null,
+      "held": 0,
+      "hits": 0,
+      "fits": true,
+      "forced": null,
+      "same_step": false,
+      "widths": {
+        "standard": 21,
+        "kryptos": 21
+      },
+      "shared": {
+        "3": "infeasible",
+        "13": "feasible"
+      },
+      "test": {
+        "positions": 29,
+        "pairs": 91,
+        "hits": 2,
+        "median": 3.0,
+        "ge": 8677,
+        "p": 0.8678
+      }
+    },
+    {
+      "first": "A",
+      "held": 0,
+      "hits": 0,
+      "fits": true,
+      "forced": "A",
+      "same_step": false,
+      "widths": {
+        "standard": 21,
+        "kryptos": 21
+      },
+      "shared": {
+        "3": "infeasible",
+        "13": "feasible"
+      },
+      "test": {
+        "positions": 29,
+        "pairs": 91,
+        "hits": 6,
+        "median": 3.0,
+        "ge": 1358,
+        "p": 0.1359
+      }
+    },
+    {
+      "first": null,
+      "held": 0,
+      "hits": 0,
+      "fits": true,
+      "forced": null,
+      "same_step": false,
+      "widths": {
+        "standard": 21,
+        "kryptos": 21
+      },
+      "shared": {
+        "3": "infeasible",
+        "13": "feasible"
+      },
+      "test": {
+        "positions": 29,
+        "pairs": 91,
+        "hits": 3,
+        "median": 3.0,
+        "ge": 6839,
+        "p": 0.684
+      }
+    },
+    {
+      "first": null,
+      "held": 0,
+      "hits": 0,
+      "fits": true,
+      "forced": null,
+      "same_step": false,
+      "widths": {
+        "standard": 21,
+        "kryptos": 21
+      },
+      "shared": {
+        "3": "infeasible",
+        "13": "feasible"
+      },
+      "test": {
+        "positions": 29,
+        "pairs": 91,
+        "hits": 5,
+        "median": 3.0,
+        "ge": 2621,
+        "p": 0.2622
+      }
+    },
+    {
+      "first": null,
+      "held": 1,
+      "hits": 0,
+      "fits": false,
+      "forced": null,
+      "same_step": false,
+      "widths": {
+        "standard": 21,
+        "kryptos": 22
+      },
+      "shared": {
+        "3": "infeasible",
+        "13": "infeasible"
+      },
+      "test": {
+        "positions": 29,
+        "pairs": 91,
+        "hits": 2,
+        "median": 3.0,
+        "ge": 8803,
+        "p": 0.8804
+      }
+    },
+    {
+      "first": null,
+      "held": 1,
+      "hits": 0,
+      "fits": false,
+      "forced": null,
+      "same_step": false,
+      "widths": {
+        "standard": 19,
+        "kryptos": 21
+      },
+      "shared": {
+        "3": "infeasible",
+        "13": "infeasible"
+      },
+      "test": {
+        "positions": 29,
+        "pairs": 91,
+        "hits": 5,
+        "median": 3.0,
+        "ge": 2567,
+        "p": 0.2568
+      }
+    },
+    {
+      "first": null,
+      "held": 0,
+      "hits": 0,
+      "fits": true,
+      "forced": null,
+      "same_step": false,
+      "widths": {
+        "standard": 21,
+        "kryptos": 22
+      },
+      "shared": {
+        "3": "infeasible",
+        "13": "feasible"
+      },
+      "test": {
+        "positions": 29,
+        "pairs": 91,
+        "hits": 2,
+        "median": 3.0,
+        "ge": 8778,
+        "p": 0.8779
+      }
+    },
+    {
+      "first": null,
+      "held": 0,
+      "hits": 0,
+      "fits": true,
+      "forced": null,
+      "same_step": false,
+      "widths": {
+        "standard": 20,
+        "kryptos": 22
+      },
+      "shared": {
+        "3": "infeasible",
+        "13": "feasible"
+      },
+      "test": {
+        "positions": 29,
+        "pairs": 91,
+        "hits": 6,
+        "median": 3.0,
+        "ge": 1340,
+        "p": 0.1341
+      }
+    },
+    {
+      "first": null,
+      "held": 0,
+      "hits": 0,
+      "fits": true,
+      "forced": null,
+      "same_step": false,
+      "widths": {
+        "standard": 21,
+        "kryptos": 22
+      },
+      "shared": {
+        "3": "infeasible",
+        "13": "feasible"
+      },
+      "test": {
+        "positions": 29,
+        "pairs": 91,
+        "hits": 11,
+        "median": 3.0,
+        "ge": 20,
+        "p": 0.0021
+      }
+    },
+    {
+      "first": null,
+      "held": 0,
+      "hits": 0,
+      "fits": true,
+      "forced": null,
+      "same_step": false,
+      "widths": {
+        "standard": 21,
+        "kryptos": 21
+      },
+      "shared": {
+        "3": "infeasible",
+        "13": "feasible"
+      },
+      "test": {
+        "positions": 29,
+        "pairs": 91,
+        "hits": 4,
+        "median": 3.0,
+        "ge": 4554,
+        "p": 0.4555
+      }
+    },
+    {
+      "first": null,
+      "held": 1,
+      "hits": 0,
+      "fits": false,
+      "forced": null,
+      "same_step": false,
+      "widths": {
+        "standard": 22,
+        "kryptos": 20
+      },
+      "shared": {
+        "3": "infeasible",
+        "13": "infeasible"
+      },
+      "test": {
+        "positions": 29,
+        "pairs": 91,
+        "hits": 1,
+        "median": 3.0,
+        "ge": 9802,
+        "p": 0.9803
+      }
+    },
+    {
+      "first": null,
+      "held": 0,
+      "hits": 0,
+      "fits": true,
+      "forced": null,
+      "same_step": false,
+      "widths": {
+        "standard": 20,
+        "kryptos": 20
+      },
+      "shared": {
+        "3": "infeasible",
+        "13": "feasible"
+      },
+      "test": {
+        "positions": 29,
+        "pairs": 91,
+        "hits": 2,
+        "median": 3.0,
+        "ge": 8847,
+        "p": 0.8848
+      }
+    },
+    {
+      "first": null,
+      "held": 0,
+      "hits": 0,
+      "fits": true,
+      "forced": null,
+      "same_step": false,
+      "widths": {
+        "standard": 21,
+        "kryptos": 20
+      },
+      "shared": {
+        "3": "infeasible",
+        "13": "feasible"
+      },
+      "test": {
+        "positions": 29,
+        "pairs": 91,
+        "hits": 2,
+        "median": 3.0,
+        "ge": 8874,
+        "p": 0.8875
+      }
+    },
+    {
+      "first": null,
+      "held": 0,
+      "hits": 0,
+      "fits": true,
+      "forced": null,
+      "same_step": false,
+      "widths": {
+        "standard": 22,
+        "kryptos": 20
+      },
+      "shared": {
+        "3": "infeasible",
+        "13": "feasible"
+      },
+      "test": {
+        "positions": 29,
+        "pairs": 91,
+        "hits": 3,
+        "median": 3.0,
+        "ge": 6916,
+        "p": 0.6917
+      }
+    },
+    {
+      "first": null,
+      "held": 0,
+      "hits": 0,
+      "fits": true,
+      "forced": null,
+      "same_step": false,
+      "widths": {
+        "standard": 20,
+        "kryptos": 22
+      },
+      "shared": {
+        "3": "infeasible",
+        "13": "feasible"
+      },
+      "test": {
+        "positions": 29,
+        "pairs": 91,
+        "hits": 2,
+        "median": 3.0,
+        "ge": 8845,
+        "p": 0.8846
+      }
+    },
+    {
+      "first": null,
+      "held": 1,
+      "hits": 0,
+      "fits": false,
+      "forced": null,
+      "same_step": false,
+      "widths": {
+        "standard": 18,
+        "kryptos": 22
+      },
+      "shared": {
+        "3": "infeasible",
+        "13": "infeasible"
+      },
+      "test": {
+        "positions": 29,
+        "pairs": 91,
+        "hits": 5,
+        "median": 3.0,
+        "ge": 2453,
+        "p": 0.2454
+      }
+    },
+    {
+      "first": null,
+      "held": 0,
+      "hits": 0,
+      "fits": true,
+      "forced": null,
+      "same_step": false,
+      "widths": {
+        "standard": 21,
+        "kryptos": 19
+      },
+      "shared": {
+        "3": "infeasible",
+        "13": "feasible"
+      },
+      "test": {
+        "positions": 29,
+        "pairs": 91,
+        "hits": 4,
+        "median": 3.0,
+        "ge": 4524,
+        "p": 0.4525
+      }
+    },
+    {
+      "first": null,
+      "held": 0,
+      "hits": 0,
+      "fits": true,
+      "forced": null,
+      "same_step": false,
+      "widths": {
+        "standard": 22,
+        "kryptos": 22
+      },
+      "shared": {
+        "3": "infeasible",
+        "13": "feasible"
+      },
+      "test": {
+        "positions": 29,
+        "pairs": 91,
+        "hits": 2,
+        "median": 3.0,
+        "ge": 8780,
+        "p": 0.8781
+      }
+    },
+    {
+      "first": null,
+      "held": 0,
+      "hits": 0,
+      "fits": true,
+      "forced": null,
+      "same_step": false,
+      "widths": {
+        "standard": 21,
+        "kryptos": 21
+      },
+      "shared": {
+        "3": "infeasible",
+        "13": "feasible"
+      },
+      "test": {
+        "positions": 29,
+        "pairs": 91,
+        "hits": 3,
+        "median": 3.0,
+        "ge": 6964,
+        "p": 0.6965
+      }
+    },
+    {
+      "first": null,
+      "held": 0,
+      "hits": 0,
+      "fits": true,
+      "forced": null,
+      "same_step": false,
+      "widths": {
+        "standard": 20,
+        "kryptos": 21
+      },
+      "shared": {
+        "3": "infeasible",
+        "13": "feasible"
+      },
+      "test": {
+        "positions": 29,
+        "pairs": 91,
+        "hits": 6,
+        "median": 3.0,
+        "ge": 1293,
+        "p": 0.1294
+      }
+    },
+    {
+      "first": null,
+      "held": 0,
+      "hits": 0,
+      "fits": true,
+      "forced": null,
+      "same_step": false,
+      "widths": {
+        "standard": 22,
+        "kryptos": 23
+      },
+      "shared": {
+        "3": "infeasible",
+        "13": "feasible"
+      },
+      "test": {
+        "positions": 29,
+        "pairs": 91,
+        "hits": 3,
+        "median": 3.0,
+        "ge": 6710,
+        "p": 0.6711
+      }
+    },
+    {
+      "first": null,
+      "held": 0,
+      "hits": 0,
+      "fits": true,
+      "forced": null,
+      "same_step": false,
+      "widths": {
+        "standard": 22,
+        "kryptos": 21
+      },
+      "shared": {
+        "3": "infeasible",
+        "13": "feasible"
+      },
+      "test": {
+        "positions": 29,
+        "pairs": 91,
+        "hits": 4,
+        "median": 3.0,
+        "ge": 4503,
+        "p": 0.4504
+      }
+    },
+    {
+      "first": null,
+      "held": 0,
+      "hits": 0,
+      "fits": true,
+      "forced": null,
+      "same_step": false,
+      "widths": {
+        "standard": 22,
+        "kryptos": 23
+      },
+      "shared": {
+        "3": "infeasible",
+        "13": "feasible"
+      },
+      "test": {
+        "positions": 29,
+        "pairs": 91,
+        "hits": 11,
+        "median": 3.0,
+        "ge": 20,
+        "p": 0.0021
+      }
+    },
+    {
+      "first": null,
+      "held": 0,
+      "hits": 0,
+      "fits": true,
+      "forced": null,
+      "same_step": false,
+      "widths": {
+        "standard": 21,
+        "kryptos": 22
+      },
+      "shared": {
+        "3": "infeasible",
+        "13": "feasible"
+      },
+      "test": {
+        "positions": 29,
+        "pairs": 91,
+        "hits": 1,
+        "median": 3.0,
+        "ge": 9813,
+        "p": 0.9814
+      }
+    },
+    {
+      "first": null,
+      "held": 1,
+      "hits": 0,
+      "fits": false,
+      "forced": null,
+      "same_step": false,
+      "widths": {
+        "standard": 19,
+        "kryptos": 21
+      },
+      "shared": {
+        "3": "infeasible",
+        "13": "infeasible"
+      },
+      "test": {
+        "positions": 29,
+        "pairs": 91,
+        "hits": 3,
+        "median": 3.0,
+        "ge": 6861,
+        "p": 0.6862
+      }
+    },
+    {
+      "first": null,
+      "held": 0,
+      "hits": 0,
+      "fits": true,
+      "forced": null,
+      "same_step": false,
+      "widths": {
+        "standard": 20,
+        "kryptos": 22
+      },
+      "shared": {
+        "3": "infeasible",
+        "13": "feasible"
+      },
+      "test": {
+        "positions": 29,
+        "pairs": 91,
+        "hits": 2,
+        "median": 3.0,
+        "ge": 8843,
+        "p": 0.8844
+      }
+    },
+    {
+      "first": null,
+      "held": 1,
+      "hits": 0,
+      "fits": false,
+      "forced": null,
+      "same_step": false,
+      "widths": {
+        "standard": 20,
+        "kryptos": 20
+      },
+      "shared": {
+        "3": "infeasible",
+        "13": "infeasible"
+      },
+      "test": {
+        "positions": 29,
+        "pairs": 91,
+        "hits": 5,
+        "median": 3.0,
+        "ge": 2732,
+        "p": 0.2733
+      }
+    },
+    {
+      "first": null,
+      "held": 0,
+      "hits": 0,
+      "fits": true,
+      "forced": null,
+      "same_step": false,
+      "widths": {
+        "standard": 21,
+        "kryptos": 22
+      },
+      "shared": {
+        "3": "infeasible",
+        "13": "feasible"
+      },
+      "test": {
+        "positions": 29,
+        "pairs": 91,
+        "hits": 5,
+        "median": 3.0,
+        "ge": 2610,
+        "p": 0.2611
+      }
+    },
+    {
+      "first": null,
+      "held": 0,
+      "hits": 0,
+      "fits": true,
+      "forced": null,
+      "same_step": false,
+      "widths": {
+        "standard": 21,
+        "kryptos": 20
+      },
+      "shared": {
+        "3": "infeasible",
+        "13": "feasible"
+      },
+      "test": {
+        "positions": 29,
+        "pairs": 91,
+        "hits": 2,
+        "median": 3.0,
+        "ge": 8750,
+        "p": 0.8751
+      }
+    },
+    {
+      "first": null,
+      "held": 0,
+      "hits": 0,
+      "fits": true,
+      "forced": null,
+      "same_step": false,
+      "widths": {
+        "standard": 22,
+        "kryptos": 22
+      },
+      "shared": {
+        "3": "infeasible",
+        "13": "feasible"
+      },
+      "test": {
+        "positions": 29,
+        "pairs": 91,
+        "hits": 2,
+        "median": 3.0,
+        "ge": 8824,
+        "p": 0.8825
+      }
+    },
+    {
+      "first": null,
+      "held": 1,
+      "hits": 0,
+      "fits": false,
+      "forced": null,
+      "same_step": false,
+      "widths": {
+        "standard": 21,
+        "kryptos": 20
+      },
+      "shared": {
+        "3": "infeasible",
+        "13": "infeasible"
+      },
+      "test": {
+        "positions": 29,
+        "pairs": 91,
+        "hits": 6,
+        "median": 3.0,
+        "ge": 1364,
+        "p": 0.1365
+      }
+    },
+    {
+      "first": null,
+      "held": 0,
+      "hits": 0,
+      "fits": true,
+      "forced": null,
+      "same_step": false,
+      "widths": {
+        "standard": 22,
+        "kryptos": 21
+      },
+      "shared": {
+        "3": "infeasible",
+        "13": "feasible"
+      },
+      "test": {
+        "positions": 29,
+        "pairs": 91,
+        "hits": 5,
+        "median": 3.0,
+        "ge": 2573,
+        "p": 0.2574
+      }
+    },
+    {
+      "first": null,
+      "held": 0,
+      "hits": 0,
+      "fits": true,
+      "forced": null,
+      "same_step": false,
+      "widths": {
+        "standard": 21,
+        "kryptos": 20
+      },
+      "shared": {
+        "3": "infeasible",
+        "13": "feasible"
+      },
+      "test": {
+        "positions": 29,
+        "pairs": 91,
+        "hits": 1,
+        "median": 3.0,
+        "ge": 9824,
+        "p": 0.9825
+      }
+    },
+    {
+      "first": null,
+      "held": 0,
+      "hits": 0,
+      "fits": true,
+      "forced": null,
+      "same_step": false,
+      "widths": {
+        "standard": 22,
+        "kryptos": 21
+      },
+      "shared": {
+        "3": "infeasible",
+        "13": "feasible"
+      },
+      "test": {
+        "positions": 29,
+        "pairs": 91,
+        "hits": 6,
+        "median": 3.0,
+        "ge": 1310,
+        "p": 0.1311
+      }
+    },
+    {
+      "first": null,
+      "held": 0,
+      "hits": 0,
+      "fits": true,
+      "forced": null,
+      "same_step": false,
+      "widths": {
+        "standard": 22,
+        "kryptos": 22
+      },
+      "shared": {
+        "3": "infeasible",
+        "13": "feasible"
+      },
+      "test": {
+        "positions": 29,
+        "pairs": 91,
+        "hits": 4,
+        "median": 3.0,
+        "ge": 4285,
+        "p": 0.4286
+      }
+    },
+    {
+      "first": null,
+      "held": 0,
+      "hits": 0,
+      "fits": true,
+      "forced": null,
+      "same_step": false,
+      "widths": {
+        "standard": 20,
+        "kryptos": 22
+      },
+      "shared": {
+        "3": "infeasible",
+        "13": "feasible"
+      },
+      "test": {
+        "positions": 29,
+        "pairs": 91,
+        "hits": 3,
+        "median": 3.0,
+        "ge": 6982,
+        "p": 0.6983
+      }
+    },
+    {
+      "first": null,
+      "held": 0,
+      "hits": 0,
+      "fits": true,
+      "forced": null,
+      "same_step": false,
+      "widths": {
+        "standard": 22,
+        "kryptos": 20
+      },
+      "shared": {
+        "3": "infeasible",
+        "13": "feasible"
+      },
+      "test": {
+        "positions": 29,
+        "pairs": 91,
+        "hits": 2,
+        "median": 3.0,
+        "ge": 8886,
+        "p": 0.8887
+      }
+    },
+    {
+      "first": null,
+      "held": 0,
+      "hits": 0,
+      "fits": true,
+      "forced": null,
+      "same_step": false,
+      "widths": {
+        "standard": 22,
+        "kryptos": 21
+      },
+      "shared": {
+        "3": "infeasible",
+        "13": "feasible"
+      },
+      "test": {
+        "positions": 29,
+        "pairs": 91,
+        "hits": 3,
+        "median": 3.0,
+        "ge": 6754,
+        "p": 0.6755
+      }
+    },
+    {
+      "first": null,
+      "held": 0,
+      "hits": 0,
+      "fits": true,
+      "forced": null,
+      "same_step": false,
+      "widths": {
+        "standard": 20,
+        "kryptos": 20
+      },
+      "shared": {
+        "3": "infeasible",
+        "13": "feasible"
+      },
+      "test": {
+        "positions": 29,
+        "pairs": 91,
+        "hits": 3,
+        "median": 3.0,
+        "ge": 6897,
+        "p": 0.6898
+      }
+    },
+    {
+      "first": null,
+      "held": 0,
+      "hits": 0,
+      "fits": true,
+      "forced": null,
+      "same_step": false,
+      "widths": {
+        "standard": 22,
+        "kryptos": 19
+      },
+      "shared": {
+        "3": "infeasible",
+        "13": "feasible"
+      },
+      "test": {
+        "positions": 29,
+        "pairs": 91,
+        "hits": 4,
+        "median": 3.0,
+        "ge": 4479,
+        "p": 0.448
+      }
+    },
+    {
+      "first": "A",
+      "held": 1,
+      "hits": 0,
+      "fits": false,
+      "forced": null,
+      "same_step": false,
+      "widths": {
+        "standard": 20,
+        "kryptos": 20
+      },
+      "shared": {
+        "3": "infeasible",
+        "13": "infeasible"
+      },
+      "test": {
+        "positions": 29,
+        "pairs": 91,
+        "hits": 4,
+        "median": 3.0,
+        "ge": 4464,
+        "p": 0.4465
+      }
+    },
+    {
+      "first": null,
+      "held": 0,
+      "hits": 0,
+      "fits": true,
+      "forced": null,
+      "same_step": false,
+      "widths": {
+        "standard": 21,
+        "kryptos": 19
+      },
+      "shared": {
+        "3": "infeasible",
+        "13": "feasible"
+      },
+      "test": {
+        "positions": 29,
+        "pairs": 91,
+        "hits": 0,
+        "median": 3.0,
+        "ge": 9999,
+        "p": 1.0
+      }
+    },
+    {
+      "first": null,
+      "held": 0,
+      "hits": 0,
+      "fits": true,
+      "forced": null,
+      "same_step": false,
+      "widths": {
+        "standard": 22,
+        "kryptos": 22
+      },
+      "shared": {
+        "3": "infeasible",
+        "13": "feasible"
+      },
+      "test": {
+        "positions": 29,
+        "pairs": 91,
+        "hits": 3,
+        "median": 3.0,
+        "ge": 6767,
+        "p": 0.6768
+      }
+    },
+    {
+      "first": null,
+      "held": 0,
+      "hits": 0,
+      "fits": true,
+      "forced": null,
+      "same_step": false,
+      "widths": {
+        "standard": 21,
+        "kryptos": 20
+      },
+      "shared": {
+        "3": "infeasible",
+        "13": "feasible"
+      },
+      "test": {
+        "positions": 29,
+        "pairs": 91,
+        "hits": 2,
+        "median": 3.0,
+        "ge": 8873,
+        "p": 0.8874
+      }
+    },
+    {
+      "first": null,
+      "held": 0,
+      "hits": 0,
+      "fits": true,
+      "forced": null,
+      "same_step": false,
+      "widths": {
+        "standard": 21,
+        "kryptos": 22
+      },
+      "shared": {
+        "3": "infeasible",
+        "13": "feasible"
+      },
+      "test": {
+        "positions": 29,
+        "pairs": 91,
+        "hits": 4,
+        "median": 3.0,
+        "ge": 4566,
+        "p": 0.4567
+      }
+    },
+    {
+      "first": null,
+      "held": 1,
+      "hits": 0,
+      "fits": false,
+      "forced": null,
+      "same_step": false,
+      "widths": {
+        "standard": 21,
+        "kryptos": 21
+      },
+      "shared": {
+        "3": "infeasible",
+        "13": "infeasible"
+      },
+      "test": {
+        "positions": 29,
+        "pairs": 91,
+        "hits": 1,
+        "median": 3.0,
+        "ge": 9770,
+        "p": 0.9771
+      }
+    },
+    {
+      "first": null,
+      "held": 0,
+      "hits": 0,
+      "fits": true,
+      "forced": null,
+      "same_step": false,
+      "widths": {
+        "standard": 22,
+        "kryptos": 22
+      },
+      "shared": {
+        "3": "infeasible",
+        "13": "feasible"
+      },
+      "test": {
+        "positions": 29,
+        "pairs": 91,
+        "hits": 3,
+        "median": 3.0,
+        "ge": 6900,
+        "p": 0.6901
+      }
+    },
+    {
+      "first": null,
+      "held": 0,
+      "hits": 0,
+      "fits": true,
+      "forced": null,
+      "same_step": false,
+      "widths": {
+        "standard": 22,
+        "kryptos": 21
+      },
+      "shared": {
+        "3": "infeasible",
+        "13": "feasible"
+      },
+      "test": {
+        "positions": 29,
+        "pairs": 91,
+        "hits": 5,
+        "median": 3.0,
+        "ge": 2560,
+        "p": 0.2561
+      }
+    },
+    {
+      "first": null,
+      "held": 0,
+      "hits": 0,
+      "fits": true,
+      "forced": null,
+      "same_step": false,
+      "widths": {
+        "standard": 19,
+        "kryptos": 20
+      },
+      "shared": {
+        "3": "infeasible",
+        "13": "feasible"
+      },
+      "test": {
+        "positions": 29,
+        "pairs": 91,
+        "hits": 3,
+        "median": 3.0,
+        "ge": 6732,
+        "p": 0.6733
+      }
+    },
+    {
+      "first": null,
+      "held": 0,
+      "hits": 0,
+      "fits": true,
+      "forced": null,
+      "same_step": false,
+      "widths": {
+        "standard": 21,
+        "kryptos": 19
+      },
+      "shared": {
+        "3": "infeasible",
+        "13": "feasible"
+      },
+      "test": {
+        "positions": 29,
+        "pairs": 91,
+        "hits": 3,
+        "median": 3.0,
+        "ge": 6646,
+        "p": 0.6647
+      }
+    },
+    {
+      "first": null,
+      "held": 0,
+      "hits": 0,
+      "fits": true,
+      "forced": null,
+      "same_step": false,
+      "widths": {
+        "standard": 22,
+        "kryptos": 21
+      },
+      "shared": {
+        "3": "infeasible",
+        "13": "feasible"
+      },
+      "test": {
+        "positions": 29,
+        "pairs": 91,
+        "hits": 3,
+        "median": 3.0,
+        "ge": 6784,
+        "p": 0.6785
+      }
+    },
+    {
+      "first": null,
+      "held": 1,
+      "hits": 0,
+      "fits": false,
+      "forced": null,
+      "same_step": false,
+      "widths": {
+        "standard": 19,
+        "kryptos": 22
+      },
+      "shared": {
+        "3": "infeasible",
+        "13": "infeasible"
+      },
+      "test": {
+        "positions": 29,
+        "pairs": 91,
+        "hits": 4,
+        "median": 3.0,
+        "ge": 4305,
+        "p": 0.4306
+      }
+    },
+    {
+      "first": null,
+      "held": 0,
+      "hits": 0,
+      "fits": true,
+      "forced": null,
+      "same_step": false,
+      "widths": {
+        "standard": 21,
+        "kryptos": 21
+      },
+      "shared": {
+        "3": "infeasible",
+        "13": "feasible"
+      },
+      "test": {
+        "positions": 29,
+        "pairs": 91,
+        "hits": 4,
+        "median": 3.0,
+        "ge": 4419,
+        "p": 0.442
+      }
+    },
+    {
+      "first": null,
+      "held": 0,
+      "hits": 0,
+      "fits": true,
+      "forced": null,
+      "same_step": false,
+      "widths": {
+        "standard": 22,
+        "kryptos": 22
+      },
+      "shared": {
+        "3": "infeasible",
+        "13": "feasible"
+      },
+      "test": {
+        "positions": 29,
+        "pairs": 91,
+        "hits": 2,
+        "median": 3.0,
+        "ge": 8668,
+        "p": 0.8669
+      }
+    },
+    {
+      "first": null,
+      "held": 0,
+      "hits": 0,
+      "fits": true,
+      "forced": null,
+      "same_step": false,
+      "widths": {
+        "standard": 20,
+        "kryptos": 20
+      },
+      "shared": {
+        "3": "infeasible",
+        "13": "feasible"
+      },
+      "test": {
+        "positions": 29,
+        "pairs": 91,
+        "hits": 4,
+        "median": 3.0,
+        "ge": 4560,
+        "p": 0.4561
+      }
+    },
+    {
+      "first": null,
+      "held": 0,
+      "hits": 0,
+      "fits": true,
+      "forced": null,
+      "same_step": false,
+      "widths": {
+        "standard": 21,
+        "kryptos": 21
+      },
+      "shared": {
+        "3": "infeasible",
+        "13": "feasible"
+      },
+      "test": {
+        "positions": 29,
+        "pairs": 91,
+        "hits": 2,
+        "median": 3.0,
+        "ge": 8808,
+        "p": 0.8809
+      }
+    },
+    {
+      "first": null,
+      "held": 0,
+      "hits": 0,
+      "fits": true,
+      "forced": null,
+      "same_step": false,
+      "widths": {
+        "standard": 20,
+        "kryptos": 21
+      },
+      "shared": {
+        "3": "infeasible",
+        "13": "feasible"
+      },
+      "test": {
+        "positions": 29,
+        "pairs": 91,
+        "hits": 6,
+        "median": 3.0,
+        "ge": 1316,
+        "p": 0.1317
+      }
+    }
+  ]
+}

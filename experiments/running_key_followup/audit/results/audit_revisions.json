@@ -1,0 +1,558 @@
+{
+  "generated_at_utc": "2026-12-06T23:49:04.075020+00:00",
+  "original_score_files_preserved": true,
+  "correction_1_hidden73_entropy": {
+    "log2_26_bits": 4.70044,
+    "models": [
+      {
+        "order_k": 0,
+        "internal_stationary_entropy_H_int_bits": 4.1718,
+        "heldout_LOAO_cross_entropy_bits": 4.1692,
+        "cross_entropy_minus_internal_bits": -0.0026,
+        "expected_equivocation_lb_IF_true_law_is_Mk_bits": 265.95
+      },
+      {
+        "order_k": 1,
+        "internal_stationary_entropy_H_int_bits": 3.6114,
+        "heldout_LOAO_cross_entropy_bits": 3.6112,
+        "cross_entropy_minus_internal_bits": -0.0002,
+        "expected_equivocation_lb_IF_true_law_is_Mk_bits": 184.13
+      },
+      {
+        "order_k": 2,
+        "internal_stationary_entropy_H_int_bits": 3.1709,
+        "heldout_LOAO_cross_entropy_bits": 3.1974,
+        "cross_entropy_minus_internal_bits": 0.0265,
+        "expected_equivocation_lb_IF_true_law_is_Mk_bits": 119.82
+      }
+    ],
+    "retraction_and_qualification": "Held-out LOAO cross-entropy H(P_true, M_k) is an UPPER bound on true English entropy H(P_true), NOT a lower bound. Plugging H_LOAO (2.817 bits/char for 4-gram) into 73*(2h - log2(26)) = 68.18 bits therefore does NOT establish a lower bound on true English hidden-plaintext equivocation (for real English with h_true ~ 1.3-1.5 < 2.3502, the bound yields 0 bits). The inequality E_C[H(P_hid|C,crib)] >= H(P_hid|crib) + H(K_hid|crib) - 73*log2(26) is rigorous ONLY for the expected posterior entropy when the true generative law IS M_k itself, using M_k's internal entropy rate H_int(M_k)."
+  },
+  "correction_1_exact_oracle_single_obs": {
+    "high_entropy_2h_gt_logM": {
+      "expected_posterior_entropy_bits": 5.2009,
+      "single_obs_H_min_bits": 4.1196,
+      "single_obs_H_q05_bits": 4.2553,
+      "single_obs_H_median_bits": 5.155,
+      "single_obs_H_q95_bits": 6.2111,
+      "single_obs_H_max_bits": 7.4107,
+      "support_size_all_c": 256
+    },
+    "low_entropy_2h_lt_logM": {
+      "expected_posterior_entropy_bits": 2.0756,
+      "single_obs_H_min_bits": 0.8511,
+      "single_obs_H_q05_bits": 0.8542,
+      "single_obs_H_median_bits": 1.9822,
+      "single_obs_H_q95_bits": 3.6931,
+      "single_obs_H_max_bits": 5.8414,
+      "support_size_all_c": 256
+    }
+  },
+  "correction_2_rigorous_M142170_tails": {
+    "M_hypotheses": 142170,
+    "n_is_samples": 50000,
+    "segments": {
+      "11_chars_BC": {
+        "fwer_0.05": {
+          "target_per_test_p": 3.608e-07,
+          "old_exp_extrap_threshold": 2.5333,
+          "old_exp_extrap_actual_p_via_IS": 0.0,
+          "old_exp_extrap_power": "0/48",
+          "exact_chernoff_conservative_threshold": 1.2835,
+          "exact_chernoff_achievable_power_lb": {
+            "rate": 0.1042,
+            "hits": "5/48",
+            "cluster_95ci": [
+              0.0208,
+              0.1875
+            ]
+          },
+          "exact_IS_threshold": 1.1301,
+          "exact_IS_verified_p": 3.657e-07,
+          "exact_IS_rel_se": 0.0087,
+          "exact_IS_power": {
+            "rate": 0.3125,
+            "hits": "15/48",
+            "cluster_95ci": [
+              0.1875,
+              0.4375
+            ]
+          }
+        },
+        "fwer_0.01": {
+          "target_per_test_p": 7.069e-08,
+          "old_exp_extrap_threshold": 3.0124,
+          "old_exp_extrap_actual_p_via_IS": 0.0,
+          "old_exp_extrap_power": "0/48",
+          "exact_chernoff_conservative_threshold": 1.3814,
+          "exact_chernoff_achievable_power_lb": {
+            "rate": 0.0833,
+            "hits": "4/48",
+            "cluster_95ci": [
+              0.0208,
+              0.1667
+            ]
+          },
+          "exact_IS_threshold": 1.2396,
+          "exact_IS_verified_p": 7.259e-08,
+          "exact_IS_rel_se": 0.009,
+          "exact_IS_power": {
+            "rate": 0.1667,
+            "hits": "8/48",
+            "cluster_95ci": [
+              0.0625,
+              0.2917
+            ]
+          }
+        }
+      },
+      "13_chars_ENE": {
+        "fwer_0.05": {
+          "target_per_test_p": 3.608e-07,
+          "old_exp_extrap_threshold": 2.142,
+          "old_exp_extrap_actual_p_via_IS": 0.0,
+          "old_exp_extrap_power": "0/48",
+          "exact_chernoff_conservative_threshold": 1.1281,
+          "exact_chernoff_achievable_power_lb": {
+            "rate": 0.3333,
+            "hits": "16/48",
+            "cluster_95ci": [
+              0.1875,
+              0.4792
+            ]
+          },
+          "exact_IS_threshold": 0.9742,
+          "exact_IS_verified_p": 3.69e-07,
+          "exact_IS_rel_se": 0.0083,
+          "exact_IS_power": {
+            "rate": 0.4375,
+            "hits": "21/48",
+            "cluster_95ci": [
+              0.2917,
+              0.5833
+            ]
+          }
+        },
+        "fwer_0.01": {
+          "target_per_test_p": 7.069e-08,
+          "old_exp_extrap_threshold": 2.5878,
+          "old_exp_extrap_actual_p_via_IS": 0.0,
+          "old_exp_extrap_power": "0/48",
+          "exact_chernoff_conservative_threshold": 1.2281,
+          "exact_chernoff_achievable_power_lb": {
+            "rate": 0.25,
+            "hits": "12/48",
+            "cluster_95ci": [
+              0.1245,
+              0.3958
+            ]
+          },
+          "exact_IS_threshold": 1.0866,
+          "exact_IS_verified_p": 7.232e-08,
+          "exact_IS_rel_se": 0.0088,
+          "exact_IS_power": {
+            "rate": 0.3958,
+            "hits": "19/48",
+            "cluster_95ci": [
+              0.25,
+              0.5417
+            ]
+          }
+        }
+      },
+      "24_chars_13_plus_11": {
+        "fwer_0.05": {
+          "target_per_test_p": 3.608e-07,
+          "old_exp_extrap_threshold": 0.9979,
+          "old_exp_extrap_actual_p_via_IS": 3.29e-12,
+          "old_exp_extrap_power": "23/48",
+          "exact_chernoff_conservative_threshold": 0.5008,
+          "exact_chernoff_achievable_power_lb": {
+            "rate": 0.9375,
+            "hits": "45/48",
+            "cluster_95ci": [
+              0.8542,
+              1.0
+            ]
+          },
+          "exact_IS_threshold": 0.3248,
+          "exact_IS_verified_p": 3.65e-07,
+          "exact_IS_rel_se": 0.0081,
+          "exact_IS_power": {
+            "rate": 1.0,
+            "hits": "48/48",
+            "cluster_95ci": [
+              1.0,
+              1.0
+            ]
+          }
+        },
+        "fwer_0.01": {
+          "target_per_test_p": 7.069e-08,
+          "old_exp_extrap_threshold": 1.3427,
+          "old_exp_extrap_actual_p_via_IS": 8.102e-17,
+          "old_exp_extrap_power": "3/48",
+          "exact_chernoff_conservative_threshold": 0.6153,
+          "exact_chernoff_achievable_power_lb": {
+            "rate": 0.9167,
+            "hits": "44/48",
+            "cluster_95ci": [
+              0.8125,
+              1.0
+            ]
+          },
+          "exact_IS_threshold": 0.4614,
+          "exact_IS_verified_p": 7.1e-08,
+          "exact_IS_rel_se": 0.0082,
+          "exact_IS_power": {
+            "rate": 0.9375,
+            "hits": "45/48",
+            "cluster_95ci": [
+              0.8542,
+              1.0
+            ]
+          }
+        }
+      }
+    }
+  },
+  "correction_3_L11_and_lag_geometry": {
+    "root_cause_L11_bug": "In audit/run_benchmark.py, blind_autokey_diagnostic gated the L=1..12 loop on `if total >= 3:`, excluding L=11 (2 exact overlaps: K[32]==P[21], K[33]==P[22]) and L=12 (1 overlap: K[33]==P[21]). Although `exact_match_L11_2pos` was computed and saved in predictions.jsonl, it was omitted from `non_decoy_cfgs` when computing `best_of_6_tri24_filtered`.",
+    "reeval_from_saved_predictions_jsonl": {
+      "positive_rk": {
+        "total": 48,
+        "old_filter_pass_fwer05": "48/48",
+        "new_filter_with_L11_pass_fwer05": "48/48",
+        "by_primer_len": null
+      },
+      "decoy_autokey": {
+        "total": 48,
+        "old_filter_pass_fwer05": "24/48",
+        "new_filter_with_L11_pass_fwer05": "12/48",
+        "by_primer_len": {
+          "L=8": {
+            "n": 12,
+            "old_pass": 0,
+            "new_with_L11_pass": 0
+          },
+          "L=10": {
+            "n": 12,
+            "old_pass": 0,
+            "new_with_L11_pass": 0
+          },
+          "L=11": {
+            "n": 12,
+            "old_pass": 12,
+            "new_with_L11_pass": 0
+          },
+          "L=13": {
+            "n": 12,
+            "old_pass": 12,
+            "new_with_L11_pass": 12
+          }
+        }
+      }
+    },
+    "lag_geometry_summary": {
+      "within_crib_overlaps_L1_12": "L=1..10 have 4..22 overlaps; L=11 has 2 (pos 21->32, 22->33); L=12 has 1 (pos 21->33).",
+      "zero_direct_overlap_band_short": [
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29
+      ],
+      "cross_block_overlap_band_L30_52": {
+        "min_L": 30,
+        "max_L": 52,
+        "peak_overlaps": 11,
+        "peak_lags": [
+          40,
+          41,
+          42
+        ]
+      },
+      "zero_direct_overlap_band_long": "L >= 53 (44 lags)"
+    },
+    "lag_table_sample": [
+      {
+        "L": 1,
+        "within_ene": 12,
+        "within_bc": 10,
+        "cross_ene_to_bc": 0,
+        "total_direct": 22
+      },
+      {
+        "L": 2,
+        "within_ene": 11,
+        "within_bc": 9,
+        "cross_ene_to_bc": 0,
+        "total_direct": 20
+      },
+      {
+        "L": 3,
+        "within_ene": 10,
+        "within_bc": 8,
+        "cross_ene_to_bc": 0,
+        "total_direct": 18
+      },
+      {
+        "L": 4,
+        "within_ene": 9,
+        "within_bc": 7,
+        "cross_ene_to_bc": 0,
+        "total_direct": 16
+      },
+      {
+        "L": 5,
+        "within_ene": 8,
+        "within_bc": 6,
+        "cross_ene_to_bc": 0,
+        "total_direct": 14
+      },
+      {
+        "L": 6,
+        "within_ene": 7,
+        "within_bc": 5,
+        "cross_ene_to_bc": 0,
+        "total_direct": 12
+      },
+      {
+        "L": 7,
+        "within_ene": 6,
+        "within_bc": 4,
+        "cross_ene_to_bc": 0,
+        "total_direct": 10
+      },
+      {
+        "L": 8,
+        "within_ene": 5,
+        "within_bc": 3,
+        "cross_ene_to_bc": 0,
+        "total_direct": 8
+      },
+      {
+        "L": 9,
+        "within_ene": 4,
+        "within_bc": 2,
+        "cross_ene_to_bc": 0,
+        "total_direct": 6
+      },
+      {
+        "L": 10,
+        "within_ene": 3,
+        "within_bc": 1,
+        "cross_ene_to_bc": 0,
+        "total_direct": 4
+      },
+      {
+        "L": 11,
+        "within_ene": 2,
+        "within_bc": 0,
+        "cross_ene_to_bc": 0,
+        "total_direct": 2
+      },
+      {
+        "L": 12,
+        "within_ene": 1,
+        "within_bc": 0,
+        "cross_ene_to_bc": 0,
+        "total_direct": 1
+      },
+      {
+        "L": 13,
+        "within_ene": 0,
+        "within_bc": 0,
+        "cross_ene_to_bc": 0,
+        "total_direct": 0
+      },
+      {
+        "L": 14,
+        "within_ene": 0,
+        "within_bc": 0,
+        "cross_ene_to_bc": 0,
+        "total_direct": 0
+      },
+      {
+        "L": 15,
+        "within_ene": 0,
+        "within_bc": 0,
+        "cross_ene_to_bc": 0,
+        "total_direct": 0
+      },
+      {
+        "L": 30,
+        "within_ene": 0,
+        "within_bc": 0,
+        "cross_ene_to_bc": 1,
+        "total_direct": 1
+      },
+      {
+        "L": 31,
+        "within_ene": 0,
+        "within_bc": 0,
+        "cross_ene_to_bc": 2,
+        "total_direct": 2
+      },
+      {
+        "L": 32,
+        "within_ene": 0,
+        "within_bc": 0,
+        "cross_ene_to_bc": 3,
+        "total_direct": 3
+      },
+      {
+        "L": 33,
+        "within_ene": 0,
+        "within_bc": 0,
+        "cross_ene_to_bc": 4,
+        "total_direct": 4
+      },
+      {
+        "L": 34,
+        "within_ene": 0,
+        "within_bc": 0,
+        "cross_ene_to_bc": 5,
+        "total_direct": 5
+      },
+      {
+        "L": 35,
+        "within_ene": 0,
+        "within_bc": 0,
+        "cross_ene_to_bc": 6,
+        "total_direct": 6
+      },
+      {
+        "L": 36,
+        "within_ene": 0,
+        "within_bc": 0,
+        "cross_ene_to_bc": 7,
+        "total_direct": 7
+      },
+      {
+        "L": 37,
+        "within_ene": 0,
+        "within_bc": 0,
+        "cross_ene_to_bc": 8,
+        "total_direct": 8
+      },
+      {
+        "L": 38,
+        "within_ene": 0,
+        "within_bc": 0,
+        "cross_ene_to_bc": 9,
+        "total_direct": 9
+      },
+      {
+        "L": 39,
+        "within_ene": 0,
+        "within_bc": 0,
+        "cross_ene_to_bc": 10,
+        "total_direct": 10
+      },
+      {
+        "L": 40,
+        "within_ene": 0,
+        "within_bc": 0,
+        "cross_ene_to_bc": 11,
+        "total_direct": 11
+      },
+      {
+        "L": 41,
+        "within_ene": 0,
+        "within_bc": 0,
+        "cross_ene_to_bc": 11,
+        "total_direct": 11
+      },
+      {
+        "L": 42,
+        "within_ene": 0,
+        "within_bc": 0,
+        "cross_ene_to_bc": 11,
+        "total_direct": 11
+      },
+      {
+        "L": 43,
+        "within_ene": 0,
+        "within_bc": 0,
+        "cross_ene_to_bc": 10,
+        "total_direct": 10
+      },
+      {
+        "L": 44,
+        "within_ene": 0,
+        "within_bc": 0,
+        "cross_ene_to_bc": 9,
+        "total_direct": 9
+      },
+      {
+        "L": 45,
+        "within_ene": 0,
+        "within_bc": 0,
+        "cross_ene_to_bc": 8,
+        "total_direct": 8
+      },
+      {
+        "L": 46,
+        "within_ene": 0,
+        "within_bc": 0,
+        "cross_ene_to_bc": 7,
+        "total_direct": 7
+      },
+      {
+        "L": 47,
+        "within_ene": 0,
+        "within_bc": 0,
+        "cross_ene_to_bc": 6,
+        "total_direct": 6
+      },
+      {
+        "L": 48,
+        "within_ene": 0,
+        "within_bc": 0,
+        "cross_ene_to_bc": 5,
+        "total_direct": 5
+      },
+      {
+        "L": 49,
+        "within_ene": 0,
+        "within_bc": 0,
+        "cross_ene_to_bc": 4,
+        "total_direct": 4
+      },
+      {
+        "L": 50,
+        "within_ene": 0,
+        "within_bc": 0,
+        "cross_ene_to_bc": 3,
+        "total_direct": 3
+      },
+      {
+        "L": 51,
+        "within_ene": 0,
+        "within_bc": 0,
+        "cross_ene_to_bc": 2,
+        "total_direct": 2
+      },
+      {
+        "L": 52,
+        "within_ene": 0,
+        "within_bc": 0,
+        "cross_ene_to_bc": 1,
+        "total_direct": 1
+      }
+    ]
+  }
+}

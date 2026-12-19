@@ -1,0 +1,15 @@
+{
+  "frozen_at_utc": "2026-12-07T01:32:09.895836+00:00",
+  "omp_num_threads": 1,
+  "n_mc_shuffles": 5000000,
+  "n_mc_iid": 5000000,
+  "seed": 20262520,
+  "primary_statistics": [
+    "all_13_same_pt_parity_agreement",
+    "east_4_pair_parity_flip",
+    "east_4_pair_circular_distance_sum_le_6",
+    "all_13_same_pt_circular_distance_sum_le_observed",
+    "joint_and_conditional_overlap_never_multiplying_pvalues"
+  ],
+  "toy_oracle_passed": true
+}

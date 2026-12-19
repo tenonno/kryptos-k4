@@ -1,0 +1,376 @@
+{
+  "experiment": "H83",
+  "title": "Pre-Encryption Vowel Extraction / Separation Masking",
+  "elapsed_sec": 12.29,
+  "total_tested": 31569466,
+  "crib_best": 12,
+  "selftest": {
+    "passed": true,
+    "true_vowel_count": 32,
+    "test1_global_split_vig7": {
+      "vowel_zone_periodic_ioc": 0.2759,
+      "keyword_v_purity": 1.0,
+      "keyword_c_purity": 1.0,
+      "keyword_crib_score": 24,
+      "opt_shift_balanced_purity": 1.0
+    },
+    "test2_global_split_vig5_col5": {
+      "detected_ioc": 0.2759,
+      "detected_perm": "col_dec_w5_20413"
+    },
+    "test3_block15_vig7": {
+      "core_vowel_periodic_ioc": 0.4048
+    },
+    "test4_interleave_cvc_vig6": {
+      "max_residue_ioc": 0.2167,
+      "best_residue": 1
+    }
+  },
+  "part_a_global_split": {
+    "tested": 29945878,
+    "A1_direct_ioc": {
+      "best": {
+        "ioc": 0.1515,
+        "period": 7,
+        "k": 25,
+        "side": "prefix"
+      },
+      "null_mean": 0.1617,
+      "null_std": 0.0402,
+      "z_score": -0.25
+    },
+    "A2_kryptos_keywords": {
+      "best_AEIOU": {
+        "bal_purity": 0.6673,
+        "v_purity": 0.4167,
+        "c_purity": 0.918,
+        "k": 36,
+        "side": "prefix_V",
+        "keyword": "BERLIN",
+        "mode": "beaufort",
+        "alphabet": "STD",
+        "crib": 8
+      },
+      "best_AEIOUY": {
+        "bal_purity": 0.6752,
+        "v_purity": 0.4828,
+        "c_purity": 0.8676,
+        "k": 68,
+        "side": "suffix_V",
+        "keyword": "BEAUFORT",
+        "mode": "variant",
+        "alphabet": "STD",
+        "crib": 7
+      },
+      "best_split_crib": {
+        "crib": 10,
+        "k": 35,
+        "v_first": true,
+        "keyword": "BERLIN",
+        "mode": "vigenere",
+        "alphabet": "STD"
+      }
+    },
+    "A3_arbitrary_periodic_opt_shift": {
+      "1": {
+        "bal_purity": 0.6914,
+        "v_purity": 0.48,
+        "c_purity": 0.9028,
+        "k": 25,
+        "side": "prefix_V",
+        "mode": "vigenere",
+        "alphabet": "STD",
+        "crib": 8,
+        "null_mean_k35": 0.5839,
+        "null_max_k35": 0.6274
+      },
+      "2": {
+        "bal_purity": 0.7106,
+        "v_purity": 0.56,
+        "c_purity": 0.8611,
+        "k": 25,
+        "side": "prefix_V",
+        "mode": "vigenere",
+        "alphabet": "STD",
+        "crib": 8,
+        "null_mean_k35": 0.617,
+        "null_max_k35": 0.6703
+      },
+      "3": {
+        "bal_purity": 0.7453,
+        "v_purity": 0.56,
+        "c_purity": 0.9306,
+        "k": 25,
+        "side": "prefix_V",
+        "mode": "beaufort",
+        "alphabet": "KRYPTOS",
+        "crib": 8,
+        "null_mean_k35": 0.6407,
+        "null_max_k35": 0.6758
+      },
+      "4": {
+        "bal_purity": 0.7506,
+        "v_purity": 0.64,
+        "c_purity": 0.8611,
+        "k": 72,
+        "side": "suffix_V",
+        "mode": "vigenere",
+        "alphabet": "STD",
+        "crib": 8,
+        "null_mean_k35": 0.6661,
+        "null_max_k35": 0.723
+      },
+      "5": {
+        "bal_purity": 0.7783,
+        "v_purity": 0.64,
+        "c_purity": 0.9167,
+        "k": 25,
+        "side": "prefix_V",
+        "mode": "variant",
+        "alphabet": "STD",
+        "crib": 9,
+        "null_mean_k35": 0.6945,
+        "null_max_k35": 0.7329
+      },
+      "6": {
+        "bal_purity": 0.8053,
+        "v_purity": 0.68,
+        "c_purity": 0.9306,
+        "k": 25,
+        "side": "prefix_V",
+        "mode": "vigenere",
+        "alphabet": "STD",
+        "crib": 8,
+        "null_mean_k35": 0.6986,
+        "null_max_k35": 0.7454
+      },
+      "7": {
+        "bal_purity": 0.7983,
+        "v_purity": 0.68,
+        "c_purity": 0.9167,
+        "k": 25,
+        "side": "prefix_V",
+        "mode": "variant",
+        "alphabet": "STD",
+        "crib": 9,
+        "null_mean_k35": 0.7148,
+        "null_max_k35": 0.7516
+      },
+      "8": {
+        "bal_purity": 0.8383,
+        "v_purity": 0.76,
+        "c_purity": 0.9167,
+        "k": 25,
+        "side": "prefix_V",
+        "mode": "beaufort",
+        "alphabet": "KRYPTOS",
+        "crib": 10,
+        "null_mean_k35": 0.7327,
+        "null_max_k35": 0.782
+      },
+      "9": {
+        "bal_purity": 0.8392,
+        "v_purity": 0.72,
+        "c_purity": 0.9583,
+        "k": 25,
+        "side": "prefix_V",
+        "mode": "beaufort",
+        "alphabet": "KRYPTOS",
+        "crib": 7,
+        "null_mean_k35": 0.749,
+        "null_max_k35": 0.7963
+      },
+      "10": {
+        "bal_purity": 0.8531,
+        "v_purity": 0.72,
+        "c_purity": 0.9861,
+        "k": 72,
+        "side": "suffix_V",
+        "mode": "beaufort",
+        "alphabet": "KRYPTOS",
+        "crib": 12,
+        "null_mean_k35": 0.7618,
+        "null_max_k35": 0.815
+      }
+    },
+    "A4a_trans_outer_ioc": {
+      "ioc": 0.2333,
+      "period": 10,
+      "k": 30,
+      "side": "prefix",
+      "perm": "col_enc_w5_24013",
+      "null_mean_max": 0.2169
+    },
+    "A4b_sub_outer_trans_keywords": {
+      "bal_purity": 0.7259,
+      "v_purity": 0.5455,
+      "c_purity": 0.9062,
+      "k": 33,
+      "side": "prefix_V",
+      "keyword": "VIRGINIA",
+      "mode": "beaufort",
+      "alphabet": "KRYPTOS",
+      "perm": "col_enc_w5_12034",
+      "crib": 8
+    }
+  },
+  "part_b_block_separation": {
+    "tested": 21300,
+    "B1_core_vowel_ioc": {
+      "best": {
+        "ioc": 0.1667,
+        "B": 14,
+        "front": false,
+        "period": 12
+      },
+      "null_mean": 0.189,
+      "null_std": 0.0411,
+      "z_score": -0.54
+    },
+    "B2_kryptos_keywords": {
+      "contrast": 0.4024,
+      "v_core_purity": 0.5,
+      "c_core_purity": 0.9024,
+      "B": 12,
+      "front": false,
+      "keyword": "LANGLEY",
+      "mode": "vigenere",
+      "alphabet": "STD"
+    },
+    "B3_arbitrary_periodic_opt_shift": {
+      "1": {
+        "bal_purity": 0.6584,
+        "v_purity": 0.3438,
+        "c_purity": 0.973,
+        "B": 27,
+        "front": true,
+        "mode": "vigenere",
+        "null_mean_B15": 0.5911
+      },
+      "2": {
+        "bal_purity": 0.683,
+        "v_purity": 0.4286,
+        "c_purity": 0.9375,
+        "B": 26,
+        "front": false,
+        "mode": "variant",
+        "null_mean_B15": 0.6405
+      },
+      "3": {
+        "bal_purity": 0.7333,
+        "v_purity": 0.5556,
+        "c_purity": 0.9111,
+        "B": 19,
+        "front": true,
+        "mode": "variant",
+        "null_mean_B15": 0.6551
+      },
+      "4": {
+        "bal_purity": 0.8021,
+        "v_purity": 0.6667,
+        "c_purity": 0.9375,
+        "B": 26,
+        "front": false,
+        "mode": "vigenere",
+        "null_mean_B15": 0.6911
+      },
+      "5": {
+        "bal_purity": 0.7859,
+        "v_purity": 0.64,
+        "c_purity": 0.9318,
+        "B": 25,
+        "front": false,
+        "mode": "variant",
+        "null_mean_B15": 0.7012
+      },
+      "6": {
+        "bal_purity": 0.8027,
+        "v_purity": 0.6786,
+        "c_purity": 0.9268,
+        "B": 7,
+        "front": true,
+        "mode": "variant",
+        "null_mean_B15": 0.731
+      },
+      "7": {
+        "bal_purity": 0.8333,
+        "v_purity": 0.6667,
+        "c_purity": 1.0,
+        "B": 28,
+        "front": false,
+        "mode": "variant",
+        "null_mean_B15": 0.7533
+      },
+      "8": {
+        "bal_purity": 0.8773,
+        "v_purity": 0.7778,
+        "c_purity": 0.9767,
+        "B": 11,
+        "front": true,
+        "mode": "vigenere",
+        "null_mean_B15": 0.7711
+      },
+      "9": {
+        "bal_purity": 0.8309,
+        "v_purity": 0.7083,
+        "c_purity": 0.9535,
+        "B": 16,
+        "front": false,
+        "mode": "variant",
+        "null_mean_B15": 0.7756
+      },
+      "10": {
+        "bal_purity": 0.8573,
+        "v_purity": 0.76,
+        "c_purity": 0.9545,
+        "B": 25,
+        "front": false,
+        "mode": "vigenere",
+        "null_mean_B15": 0.7786
+      }
+    }
+  },
+  "part_c_interleaving": {
+    "tested": 1602288,
+    "C1_direct_residue_ioc": {
+      "best": {
+        "ioc": 0.1905,
+        "period": 10,
+        "residue": 3,
+        "length": 72
+      },
+      "null_mean": 0.1338,
+      "null_std": 0.0308,
+      "z_score": 1.84
+    },
+    "C2_kryptos_keywords": {
+      "contrast": 0.6,
+      "max_v_rate": 0.65,
+      "min_v_rate": 0.05,
+      "q": 5,
+      "length": 97,
+      "keyword": "VIRGINIA",
+      "mode": "beaufort",
+      "alphabet": "KRYPTOS"
+    },
+    "C3a_trans_outer_residue_ioc": {
+      "ioc": 0.3333,
+      "period": 10,
+      "residue": 8,
+      "length": 72,
+      "perm": "col_enc_w5_30421",
+      "null_mean_max": 0.3262
+    },
+    "C3b_sub_outer_trans_interleave": {
+      "contrast": 0.4848,
+      "max_v_rate": 0.4848,
+      "min_v_rate": 0.0,
+      "q": 3,
+      "length": 97,
+      "keyword": "MEDUSA",
+      "mode": "vigenere",
+      "alphabet": "KRYPTOS",
+      "perm": "col_dec_w4_2310"
+    }
+  }
+}

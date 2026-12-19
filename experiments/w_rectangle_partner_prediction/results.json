@@ -1,0 +1,1591 @@
+{
+  "experiment": "w_rectangle_partner_prediction",
+  "source_reference": "Guillaume Lethuillier, The W-Rectangle (https://glthr.com/kryptos-k4-the-w-rectangle.pdf, pp. 2-3)",
+  "new_inference_disclaimer": "Taking opposite engraved ciphertext C_{96-p} as the running-key letter is a NEW inference tested here, NOT claimed by Guillaume Lethuillier.",
+  "geometry_and_tl_counterexample": {
+    "n_total": 97,
+    "grid_shape": "5x19 (positions 1..95)",
+    "mirror_rule": "p -> 96 - p (1-based, p in 1..95); 0-based i -> 94 - i (i in 0..94)",
+    "center_self_paired": {
+      "pos_1b": 48,
+      "partner_1b": 48,
+      "ct_char": "Z"
+    },
+    "uncovered_tail": [
+      {
+        "pos_1b": 96,
+        "ct_char": "A"
+      },
+      {
+        "pos_1b": 97,
+        "ct_char": "R"
+      }
+    ],
+    "w_positions": [
+      {
+        "pos_1b": 21,
+        "row_1b": 2,
+        "col_1b": 2,
+        "partner_1b": 75,
+        "partner_char": "W"
+      },
+      {
+        "pos_1b": 37,
+        "row_1b": 2,
+        "col_1b": 18,
+        "partner_1b": 59,
+        "partner_char": "W"
+      },
+      {
+        "pos_1b": 49,
+        "row_1b": 3,
+        "col_1b": 11,
+        "partner_1b": 47,
+        "partner_char": "Z"
+      },
+      {
+        "pos_1b": 59,
+        "row_1b": 4,
+        "col_1b": 2,
+        "partner_1b": 37,
+        "partner_char": "W"
+      },
+      {
+        "pos_1b": 75,
+        "row_1b": 4,
+        "col_1b": 18,
+        "partner_1b": 21,
+        "partner_char": "W"
+      }
+    ],
+    "opposite_crib_pairs": [
+      {
+        "p_1b": 22,
+        "q_1b": 74,
+        "pt_pair": "EK",
+        "ct_pair": "FK"
+      },
+      {
+        "p_1b": 23,
+        "q_1b": 73,
+        "pt_pair": "AC",
+        "ct_pair": "LP"
+      },
+      {
+        "p_1b": 24,
+        "q_1b": 72,
+        "pt_pair": "SO",
+        "ct_pair": "RF"
+      },
+      {
+        "p_1b": 25,
+        "q_1b": 71,
+        "pt_pair": "TL",
+        "ct_pair": "VZ"
+      },
+      {
+        "p_1b": 26,
+        "q_1b": 70,
+        "pt_pair": "NC",
+        "ct_pair": "QM"
+      },
+      {
+        "p_1b": 27,
+        "q_1b": 69,
+        "pt_pair": "ON",
+        "ct_pair": "QT"
+      },
+      {
+        "p_1b": 28,
+        "q_1b": 68,
+        "pt_pair": "RI",
+        "ct_pair": "PT"
+      },
+      {
+        "p_1b": 29,
+        "q_1b": 67,
+        "pt_pair": "TL",
+        "ct_pair": "RV"
+      },
+      {
+        "p_1b": 30,
+        "q_1b": 66,
+        "pt_pair": "HR",
+        "ct_pair": "NP"
+      },
+      {
+        "p_1b": 31,
+        "q_1b": 65,
+        "pt_pair": "EE",
+        "ct_pair": "GY"
+      },
+      {
+        "p_1b": 32,
+        "q_1b": 64,
+        "pt_pair": "AB",
+        "ct_pair": "KN"
+      }
+    ],
+    "unpaired_ene_positions": [
+      {
+        "pos_1b": 33,
+        "pt_char": "S",
+        "partner_1b": 63,
+        "partner_in_bc": false
+      },
+      {
+        "pos_1b": 34,
+        "pt_char": "T",
+        "partner_1b": 62,
+        "partner_in_bc": false
+      }
+    ],
+    "tl_counterexample": {
+      "pair_1": {
+        "p_1b": 25,
+        "q_1b": 71,
+        "pt_pair": "TL",
+        "ct_pair": "VZ"
+      },
+      "pair_2": {
+        "p_1b": 29,
+        "q_1b": 67,
+        "pt_pair": "TL",
+        "ct_pair": "RV"
+      },
+      "conclusion": "Same opposite plaintext pair TL maps to distinct opposite ciphertext pairs VZ and RV; rules out any fixed position-independent 2-to-2 pair cipher."
+    }
+  },
+  "prior_overlap_audit": {
+    "fully_covered": false,
+    "partially_covered_count": 6,
+    "uncovered_count": 2,
+    "total_formulas": 8,
+    "mapping": [
+      {
+        "experiment": "experiments/wave_next_4/exp_a_folding_mirror.py (Part A1.3, M=94 CT_i->j & CT_j->i)",
+        "report": "experiments/wave_next_4/REPORT.md",
+        "pointwise_equivalence": "Exact pointwise equivalence on 1-based 64..74 (0-based 63..73, M=94 => j=94-i) for 6 of 8 formulas: STD/KRY x {vig: (a=+1,b=-1), beau: (a=-1,b=+1), var: (a=+1,b=+1)} with free constant shift off (d = -off for vig, d = +off for beau/var). Saved exp_a_results.json recorded 0 exact hits and best_general_ratio=0.50 across all M,D.",
+        "covered_formulas": [
+          "STD|a=+1|b=-1",
+          "STD|a=-1|b=+1",
+          "STD|a=+1|b=+1",
+          "KRY|a=+1|b=-1",
+          "KRY|a=-1|b=+1",
+          "KRY|a=+1|b=+1"
+        ]
+      },
+      {
+        "experiment": "Uncovered in prior workspace",
+        "report": null,
+        "pointwise_equivalence": "2 of 8 formulas with (a,b)=(-1,-1) (P_p = -C_p - C_{96-p} + d mod 26 in STD and KRY) were NOT in {vig, beau, var} of exp_a_folding_mirror.py Part A1.3. Part A1.1 only solved invertible 2x2 affine maps (det coprime to 26), whereas det=a^2-b^2=0 here.",
+        "uncovered_formulas": [
+          "STD|a=-1|b=-1",
+          "KRY|a=-1|b=-1"
+        ]
+      },
+      {
+        "experiment": "Linear routes & neighbor-feedback (panel_berlin_prediction.py, panel_neighbor_holdout.py, panel_two_neighbors_results.json, sculpture_tableau_alignment/)",
+        "report": "experiments/k4_holdout_triage/REPORT.md",
+        "pointwise_equivalence": "Zero pointwise equivalence: constant-lag neighbor feedback has q - p = const (slope +1), not p + q = 96 (slope -1); tableau alignment uses the fixed right-hand tableau, not C_{96-p}."
+      }
+    ]
+  },
+  "synthetic_fixture_verification": {
+    "singular_pair_matrix_note": "det([[a,b],[b,a]]) = a^2 - b^2 = 0 for all a,b in {+1,-1}; fixtures are CT-generated planted PT.",
+    "all_8_positive_passed": true,
+    "all_8_negative_passed": true,
+    "positive_checks": [
+      {
+        "formula_id": "STD|a=+1|b=+1",
+        "fixture_type": "CT-generated planted PT (accounts for det=a^2-b^2=0)",
+        "d_true": 7,
+        "d_recovered": 7,
+        "bc_agree": "11/11",
+        "ene_match_planted_pt": "13/13",
+        "center_p48_verified": true,
+        "tail_96_97_uncovered": true,
+        "passed": true
+      },
+      {
+        "formula_id": "STD|a=+1|b=-1",
+        "fixture_type": "CT-generated planted PT (accounts for det=a^2-b^2=0)",
+        "d_true": 10,
+        "d_recovered": 10,
+        "bc_agree": "11/11",
+        "ene_match_planted_pt": "13/13",
+        "center_p48_verified": true,
+        "tail_96_97_uncovered": true,
+        "passed": true
+      },
+      {
+        "formula_id": "STD|a=-1|b=+1",
+        "fixture_type": "CT-generated planted PT (accounts for det=a^2-b^2=0)",
+        "d_true": 13,
+        "d_recovered": 13,
+        "bc_agree": "11/11",
+        "ene_match_planted_pt": "13/13",
+        "center_p48_verified": true,
+        "tail_96_97_uncovered": true,
+        "passed": true
+      },
+      {
+        "formula_id": "STD|a=-1|b=-1",
+        "fixture_type": "CT-generated planted PT (accounts for det=a^2-b^2=0)",
+        "d_true": 16,
+        "d_recovered": 16,
+        "bc_agree": "11/11",
+        "ene_match_planted_pt": "13/13",
+        "center_p48_verified": true,
+        "tail_96_97_uncovered": true,
+        "passed": true
+      },
+      {
+        "formula_id": "KRY|a=+1|b=+1",
+        "fixture_type": "CT-generated planted PT (accounts for det=a^2-b^2=0)",
+        "d_true": 19,
+        "d_recovered": 19,
+        "bc_agree": "11/11",
+        "ene_match_planted_pt": "13/13",
+        "center_p48_verified": true,
+        "tail_96_97_uncovered": true,
+        "passed": true
+      },
+      {
+        "formula_id": "KRY|a=+1|b=-1",
+        "fixture_type": "CT-generated planted PT (accounts for det=a^2-b^2=0)",
+        "d_true": 22,
+        "d_recovered": 22,
+        "bc_agree": "11/11",
+        "ene_match_planted_pt": "13/13",
+        "center_p48_verified": true,
+        "tail_96_97_uncovered": true,
+        "passed": true
+      },
+      {
+        "formula_id": "KRY|a=-1|b=+1",
+        "fixture_type": "CT-generated planted PT (accounts for det=a^2-b^2=0)",
+        "d_true": 25,
+        "d_recovered": 25,
+        "bc_agree": "11/11",
+        "ene_match_planted_pt": "13/13",
+        "center_p48_verified": true,
+        "tail_96_97_uncovered": true,
+        "passed": true
+      },
+      {
+        "formula_id": "KRY|a=-1|b=-1",
+        "fixture_type": "CT-generated planted PT (accounts for det=a^2-b^2=0)",
+        "d_true": 2,
+        "d_recovered": 2,
+        "bc_agree": "11/11",
+        "ene_match_planted_pt": "13/13",
+        "center_p48_verified": true,
+        "tail_96_97_uncovered": true,
+        "passed": true
+      }
+    ],
+    "negative_checks": [
+      {
+        "formula_id": "STD|a=+1|b=+1",
+        "max_bc_agree": 10,
+        "n_distinct_d": 2,
+        "prediction_emitted": false,
+        "passed": true
+      },
+      {
+        "formula_id": "STD|a=+1|b=-1",
+        "max_bc_agree": 10,
+        "n_distinct_d": 2,
+        "prediction_emitted": false,
+        "passed": true
+      },
+      {
+        "formula_id": "STD|a=-1|b=+1",
+        "max_bc_agree": 10,
+        "n_distinct_d": 2,
+        "prediction_emitted": false,
+        "passed": true
+      },
+      {
+        "formula_id": "STD|a=-1|b=-1",
+        "max_bc_agree": 10,
+        "n_distinct_d": 2,
+        "prediction_emitted": false,
+        "passed": true
+      },
+      {
+        "formula_id": "KRY|a=+1|b=+1",
+        "max_bc_agree": 10,
+        "n_distinct_d": 2,
+        "prediction_emitted": false,
+        "passed": true
+      },
+      {
+        "formula_id": "KRY|a=+1|b=-1",
+        "max_bc_agree": 10,
+        "n_distinct_d": 2,
+        "prediction_emitted": false,
+        "passed": true
+      },
+      {
+        "formula_id": "KRY|a=-1|b=+1",
+        "max_bc_agree": 10,
+        "n_distinct_d": 2,
+        "prediction_emitted": false,
+        "passed": true
+      },
+      {
+        "formula_id": "KRY|a=-1|b=-1",
+        "max_bc_agree": 10,
+        "n_distinct_d": 2,
+        "prediction_emitted": false,
+        "passed": true
+      }
+    ]
+  },
+  "k4_bc_only_results": {
+    "total_formulas_tested": 8,
+    "bc_unanimous_fits": 0,
+    "ene_predictions_emitted": 0,
+    "recovered_letters": 0,
+    "w_conditional_shuffles_needed": false,
+    "formulas": [
+      {
+        "formula_id": "STD|a=+1|b=+1",
+        "alphabet": "STD",
+        "a": 1,
+        "b": 1,
+        "bc_unanimous_fit": false,
+        "unique_d": null,
+        "n_distinct_d": 8,
+        "max_bc_agree": 3,
+        "modal_d": 0,
+        "d_histogram": {
+          "0": 3,
+          "2": 1,
+          "4": 2,
+          "15": 1,
+          "17": 1,
+          "18": 1,
+          "21": 1,
+          "25": 1
+        },
+        "contradiction": {
+          "pos_a_1b": 64,
+          "partner_a_1b": 32,
+          "expr_a": "P_64=B(1), C_64=N(13), C_32=K(10) => d=4",
+          "pos_b_1b": 65,
+          "partner_b_1b": 31,
+          "expr_b": "P_65=E(4), C_65=Y(24), C_31=G(6) => d=0"
+        },
+        "frozen_ene_prediction": null,
+        "bc_rows": [
+          {
+            "p_1b": 64,
+            "partner_1b": 32,
+            "P_p": "B",
+            "C_p": "N",
+            "C_partner": "K",
+            "P_idx": 1,
+            "C_p_idx": 13,
+            "C_partner_idx": 10,
+            "implied_d": 4
+          },
+          {
+            "p_1b": 65,
+            "partner_1b": 31,
+            "P_p": "E",
+            "C_p": "Y",
+            "C_partner": "G",
+            "P_idx": 4,
+            "C_p_idx": 24,
+            "C_partner_idx": 6,
+            "implied_d": 0
+          },
+          {
+            "p_1b": 66,
+            "partner_1b": 30,
+            "P_p": "R",
+            "C_p": "P",
+            "C_partner": "N",
+            "P_idx": 17,
+            "C_p_idx": 15,
+            "C_partner_idx": 13,
+            "implied_d": 15
+          },
+          {
+            "p_1b": 67,
+            "partner_1b": 29,
+            "P_p": "L",
+            "C_p": "V",
+            "C_partner": "R",
+            "P_idx": 11,
+            "C_p_idx": 21,
+            "C_partner_idx": 17,
+            "implied_d": 25
+          },
+          {
+            "p_1b": 68,
+            "partner_1b": 28,
+            "P_p": "I",
+            "C_p": "T",
+            "C_partner": "P",
+            "P_idx": 8,
+            "C_p_idx": 19,
+            "C_partner_idx": 15,
+            "implied_d": 0
+          },
+          {
+            "p_1b": 69,
+            "partner_1b": 27,
+            "P_p": "N",
+            "C_p": "T",
+            "C_partner": "Q",
+            "P_idx": 13,
+            "C_p_idx": 19,
+            "C_partner_idx": 16,
+            "implied_d": 4
+          },
+          {
+            "p_1b": 70,
+            "partner_1b": 26,
+            "P_p": "C",
+            "C_p": "M",
+            "C_partner": "Q",
+            "P_idx": 2,
+            "C_p_idx": 12,
+            "C_partner_idx": 16,
+            "implied_d": 0
+          },
+          {
+            "p_1b": 71,
+            "partner_1b": 25,
+            "P_p": "L",
+            "C_p": "Z",
+            "C_partner": "V",
+            "P_idx": 11,
+            "C_p_idx": 25,
+            "C_partner_idx": 21,
+            "implied_d": 17
+          },
+          {
+            "p_1b": 72,
+            "partner_1b": 24,
+            "P_p": "O",
+            "C_p": "F",
+            "C_partner": "R",
+            "P_idx": 14,
+            "C_p_idx": 5,
+            "C_partner_idx": 17,
+            "implied_d": 18
+          },
+          {
+            "p_1b": 73,
+            "partner_1b": 23,
+            "P_p": "C",
+            "C_p": "P",
+            "C_partner": "L",
+            "P_idx": 2,
+            "C_p_idx": 15,
+            "C_partner_idx": 11,
+            "implied_d": 2
+          },
+          {
+            "p_1b": 74,
+            "partner_1b": 22,
+            "P_p": "K",
+            "C_p": "K",
+            "C_partner": "F",
+            "P_idx": 10,
+            "C_p_idx": 10,
+            "C_partner_idx": 5,
+            "implied_d": 21
+          }
+        ]
+      },
+      {
+        "formula_id": "STD|a=+1|b=-1",
+        "alphabet": "STD",
+        "a": 1,
+        "b": -1,
+        "bc_unanimous_fit": false,
+        "unique_d": null,
+        "n_distinct_d": 9,
+        "max_bc_agree": 2,
+        "modal_d": 24,
+        "d_histogram": {
+          "0": 1,
+          "4": 1,
+          "5": 1,
+          "6": 1,
+          "7": 2,
+          "10": 1,
+          "12": 1,
+          "15": 1,
+          "24": 2
+        },
+        "contradiction": {
+          "pos_a_1b": 64,
+          "partner_a_1b": 32,
+          "expr_a": "P_64=B(1), C_64=N(13), C_32=K(10) => d=24",
+          "pos_b_1b": 65,
+          "partner_b_1b": 31,
+          "expr_b": "P_65=E(4), C_65=Y(24), C_31=G(6) => d=12"
+        },
+        "frozen_ene_prediction": null,
+        "bc_rows": [
+          {
+            "p_1b": 64,
+            "partner_1b": 32,
+            "P_p": "B",
+            "C_p": "N",
+            "C_partner": "K",
+            "P_idx": 1,
+            "C_p_idx": 13,
+            "C_partner_idx": 10,
+            "implied_d": 24
+          },
+          {
+            "p_1b": 65,
+            "partner_1b": 31,
+            "P_p": "E",
+            "C_p": "Y",
+            "C_partner": "G",
+            "P_idx": 4,
+            "C_p_idx": 24,
+            "C_partner_idx": 6,
+            "implied_d": 12
+          },
+          {
+            "p_1b": 66,
+            "partner_1b": 30,
+            "P_p": "R",
+            "C_p": "P",
+            "C_partner": "N",
+            "P_idx": 17,
+            "C_p_idx": 15,
+            "C_partner_idx": 13,
+            "implied_d": 15
+          },
+          {
+            "p_1b": 67,
+            "partner_1b": 29,
+            "P_p": "L",
+            "C_p": "V",
+            "C_partner": "R",
+            "P_idx": 11,
+            "C_p_idx": 21,
+            "C_partner_idx": 17,
+            "implied_d": 7
+          },
+          {
+            "p_1b": 68,
+            "partner_1b": 28,
+            "P_p": "I",
+            "C_p": "T",
+            "C_partner": "P",
+            "P_idx": 8,
+            "C_p_idx": 19,
+            "C_partner_idx": 15,
+            "implied_d": 4
+          },
+          {
+            "p_1b": 69,
+            "partner_1b": 27,
+            "P_p": "N",
+            "C_p": "T",
+            "C_partner": "Q",
+            "P_idx": 13,
+            "C_p_idx": 19,
+            "C_partner_idx": 16,
+            "implied_d": 10
+          },
+          {
+            "p_1b": 70,
+            "partner_1b": 26,
+            "P_p": "C",
+            "C_p": "M",
+            "C_partner": "Q",
+            "P_idx": 2,
+            "C_p_idx": 12,
+            "C_partner_idx": 16,
+            "implied_d": 6
+          },
+          {
+            "p_1b": 71,
+            "partner_1b": 25,
+            "P_p": "L",
+            "C_p": "Z",
+            "C_partner": "V",
+            "P_idx": 11,
+            "C_p_idx": 25,
+            "C_partner_idx": 21,
+            "implied_d": 7
+          },
+          {
+            "p_1b": 72,
+            "partner_1b": 24,
+            "P_p": "O",
+            "C_p": "F",
+            "C_partner": "R",
+            "P_idx": 14,
+            "C_p_idx": 5,
+            "C_partner_idx": 17,
+            "implied_d": 0
+          },
+          {
+            "p_1b": 73,
+            "partner_1b": 23,
+            "P_p": "C",
+            "C_p": "P",
+            "C_partner": "L",
+            "P_idx": 2,
+            "C_p_idx": 15,
+            "C_partner_idx": 11,
+            "implied_d": 24
+          },
+          {
+            "p_1b": 74,
+            "partner_1b": 22,
+            "P_p": "K",
+            "C_p": "K",
+            "C_partner": "F",
+            "P_idx": 10,
+            "C_p_idx": 10,
+            "C_partner_idx": 5,
+            "implied_d": 5
+          }
+        ]
+      },
+      {
+        "formula_id": "STD|a=-1|b=+1",
+        "alphabet": "STD",
+        "a": -1,
+        "b": 1,
+        "bc_unanimous_fit": false,
+        "unique_d": null,
+        "n_distinct_d": 9,
+        "max_bc_agree": 3,
+        "modal_d": 15,
+        "d_histogram": {
+          "2": 1,
+          "4": 1,
+          "6": 1,
+          "12": 1,
+          "15": 3,
+          "16": 1,
+          "19": 1,
+          "22": 1,
+          "24": 1
+        },
+        "contradiction": {
+          "pos_a_1b": 64,
+          "partner_a_1b": 32,
+          "expr_a": "P_64=B(1), C_64=N(13), C_32=K(10) => d=4",
+          "pos_b_1b": 65,
+          "partner_b_1b": 31,
+          "expr_b": "P_65=E(4), C_65=Y(24), C_31=G(6) => d=22"
+        },
+        "frozen_ene_prediction": null,
+        "bc_rows": [
+          {
+            "p_1b": 64,
+            "partner_1b": 32,
+            "P_p": "B",
+            "C_p": "N",
+            "C_partner": "K",
+            "P_idx": 1,
+            "C_p_idx": 13,
+            "C_partner_idx": 10,
+            "implied_d": 4
+          },
+          {
+            "p_1b": 65,
+            "partner_1b": 31,
+            "P_p": "E",
+            "C_p": "Y",
+            "C_partner": "G",
+            "P_idx": 4,
+            "C_p_idx": 24,
+            "C_partner_idx": 6,
+            "implied_d": 22
+          },
+          {
+            "p_1b": 66,
+            "partner_1b": 30,
+            "P_p": "R",
+            "C_p": "P",
+            "C_partner": "N",
+            "P_idx": 17,
+            "C_p_idx": 15,
+            "C_partner_idx": 13,
+            "implied_d": 19
+          },
+          {
+            "p_1b": 67,
+            "partner_1b": 29,
+            "P_p": "L",
+            "C_p": "V",
+            "C_partner": "R",
+            "P_idx": 11,
+            "C_p_idx": 21,
+            "C_partner_idx": 17,
+            "implied_d": 15
+          },
+          {
+            "p_1b": 68,
+            "partner_1b": 28,
+            "P_p": "I",
+            "C_p": "T",
+            "C_partner": "P",
+            "P_idx": 8,
+            "C_p_idx": 19,
+            "C_partner_idx": 15,
+            "implied_d": 12
+          },
+          {
+            "p_1b": 69,
+            "partner_1b": 27,
+            "P_p": "N",
+            "C_p": "T",
+            "C_partner": "Q",
+            "P_idx": 13,
+            "C_p_idx": 19,
+            "C_partner_idx": 16,
+            "implied_d": 16
+          },
+          {
+            "p_1b": 70,
+            "partner_1b": 26,
+            "P_p": "C",
+            "C_p": "M",
+            "C_partner": "Q",
+            "P_idx": 2,
+            "C_p_idx": 12,
+            "C_partner_idx": 16,
+            "implied_d": 24
+          },
+          {
+            "p_1b": 71,
+            "partner_1b": 25,
+            "P_p": "L",
+            "C_p": "Z",
+            "C_partner": "V",
+            "P_idx": 11,
+            "C_p_idx": 25,
+            "C_partner_idx": 21,
+            "implied_d": 15
+          },
+          {
+            "p_1b": 72,
+            "partner_1b": 24,
+            "P_p": "O",
+            "C_p": "F",
+            "C_partner": "R",
+            "P_idx": 14,
+            "C_p_idx": 5,
+            "C_partner_idx": 17,
+            "implied_d": 2
+          },
+          {
+            "p_1b": 73,
+            "partner_1b": 23,
+            "P_p": "C",
+            "C_p": "P",
+            "C_partner": "L",
+            "P_idx": 2,
+            "C_p_idx": 15,
+            "C_partner_idx": 11,
+            "implied_d": 6
+          },
+          {
+            "p_1b": 74,
+            "partner_1b": 22,
+            "P_p": "K",
+            "C_p": "K",
+            "C_partner": "F",
+            "P_idx": 10,
+            "C_p_idx": 10,
+            "C_partner_idx": 5,
+            "implied_d": 15
+          }
+        ]
+      },
+      {
+        "formula_id": "STD|a=-1|b=-1",
+        "alphabet": "STD",
+        "a": -1,
+        "b": -1,
+        "bc_unanimous_fit": false,
+        "unique_d": null,
+        "n_distinct_d": 11,
+        "max_bc_agree": 1,
+        "modal_d": 24,
+        "d_histogram": {
+          "2": 1,
+          "4": 1,
+          "5": 1,
+          "8": 1,
+          "10": 1,
+          "16": 1,
+          "19": 1,
+          "22": 1,
+          "23": 1,
+          "24": 1,
+          "25": 1
+        },
+        "contradiction": {
+          "pos_a_1b": 64,
+          "partner_a_1b": 32,
+          "expr_a": "P_64=B(1), C_64=N(13), C_32=K(10) => d=24",
+          "pos_b_1b": 65,
+          "partner_b_1b": 31,
+          "expr_b": "P_65=E(4), C_65=Y(24), C_31=G(6) => d=8"
+        },
+        "frozen_ene_prediction": null,
+        "bc_rows": [
+          {
+            "p_1b": 64,
+            "partner_1b": 32,
+            "P_p": "B",
+            "C_p": "N",
+            "C_partner": "K",
+            "P_idx": 1,
+            "C_p_idx": 13,
+            "C_partner_idx": 10,
+            "implied_d": 24
+          },
+          {
+            "p_1b": 65,
+            "partner_1b": 31,
+            "P_p": "E",
+            "C_p": "Y",
+            "C_partner": "G",
+            "P_idx": 4,
+            "C_p_idx": 24,
+            "C_partner_idx": 6,
+            "implied_d": 8
+          },
+          {
+            "p_1b": 66,
+            "partner_1b": 30,
+            "P_p": "R",
+            "C_p": "P",
+            "C_partner": "N",
+            "P_idx": 17,
+            "C_p_idx": 15,
+            "C_partner_idx": 13,
+            "implied_d": 19
+          },
+          {
+            "p_1b": 67,
+            "partner_1b": 29,
+            "P_p": "L",
+            "C_p": "V",
+            "C_partner": "R",
+            "P_idx": 11,
+            "C_p_idx": 21,
+            "C_partner_idx": 17,
+            "implied_d": 23
+          },
+          {
+            "p_1b": 68,
+            "partner_1b": 28,
+            "P_p": "I",
+            "C_p": "T",
+            "C_partner": "P",
+            "P_idx": 8,
+            "C_p_idx": 19,
+            "C_partner_idx": 15,
+            "implied_d": 16
+          },
+          {
+            "p_1b": 69,
+            "partner_1b": 27,
+            "P_p": "N",
+            "C_p": "T",
+            "C_partner": "Q",
+            "P_idx": 13,
+            "C_p_idx": 19,
+            "C_partner_idx": 16,
+            "implied_d": 22
+          },
+          {
+            "p_1b": 70,
+            "partner_1b": 26,
+            "P_p": "C",
+            "C_p": "M",
+            "C_partner": "Q",
+            "P_idx": 2,
+            "C_p_idx": 12,
+            "C_partner_idx": 16,
+            "implied_d": 4
+          },
+          {
+            "p_1b": 71,
+            "partner_1b": 25,
+            "P_p": "L",
+            "C_p": "Z",
+            "C_partner": "V",
+            "P_idx": 11,
+            "C_p_idx": 25,
+            "C_partner_idx": 21,
+            "implied_d": 5
+          },
+          {
+            "p_1b": 72,
+            "partner_1b": 24,
+            "P_p": "O",
+            "C_p": "F",
+            "C_partner": "R",
+            "P_idx": 14,
+            "C_p_idx": 5,
+            "C_partner_idx": 17,
+            "implied_d": 10
+          },
+          {
+            "p_1b": 73,
+            "partner_1b": 23,
+            "P_p": "C",
+            "C_p": "P",
+            "C_partner": "L",
+            "P_idx": 2,
+            "C_p_idx": 15,
+            "C_partner_idx": 11,
+            "implied_d": 2
+          },
+          {
+            "p_1b": 74,
+            "partner_1b": 22,
+            "P_p": "K",
+            "C_p": "K",
+            "C_partner": "F",
+            "P_idx": 10,
+            "C_p_idx": 10,
+            "C_partner_idx": 5,
+            "implied_d": 25
+          }
+        ]
+      },
+      {
+        "formula_id": "KRY|a=+1|b=+1",
+        "alphabet": "KRY",
+        "a": 1,
+        "b": 1,
+        "bc_unanimous_fit": false,
+        "unique_d": null,
+        "n_distinct_d": 9,
+        "max_bc_agree": 2,
+        "modal_d": 15,
+        "d_histogram": {
+          "5": 1,
+          "8": 1,
+          "14": 1,
+          "15": 2,
+          "18": 1,
+          "20": 1,
+          "21": 1,
+          "22": 2,
+          "23": 1
+        },
+        "contradiction": {
+          "pos_a_1b": 64,
+          "partner_a_1b": 32,
+          "expr_a": "P_64=B(8), C_64=N(19), C_32=K(0) => d=15",
+          "pos_b_1b": 65,
+          "partner_b_1b": 31,
+          "expr_b": "P_65=E(11), C_65=Y(2), C_31=G(13) => d=22"
+        },
+        "frozen_ene_prediction": null,
+        "bc_rows": [
+          {
+            "p_1b": 64,
+            "partner_1b": 32,
+            "P_p": "B",
+            "C_p": "N",
+            "C_partner": "K",
+            "P_idx": 8,
+            "C_p_idx": 19,
+            "C_partner_idx": 0,
+            "implied_d": 15
+          },
+          {
+            "p_1b": 65,
+            "partner_1b": 31,
+            "P_p": "E",
+            "C_p": "Y",
+            "C_partner": "G",
+            "P_idx": 11,
+            "C_p_idx": 2,
+            "C_partner_idx": 13,
+            "implied_d": 22
+          },
+          {
+            "p_1b": 66,
+            "partner_1b": 30,
+            "P_p": "R",
+            "C_p": "P",
+            "C_partner": "N",
+            "P_idx": 1,
+            "C_p_idx": 3,
+            "C_partner_idx": 19,
+            "implied_d": 5
+          },
+          {
+            "p_1b": 67,
+            "partner_1b": 29,
+            "P_p": "L",
+            "C_p": "V",
+            "C_partner": "R",
+            "P_idx": 17,
+            "C_p_idx": 22,
+            "C_partner_idx": 1,
+            "implied_d": 20
+          },
+          {
+            "p_1b": 68,
+            "partner_1b": 28,
+            "P_p": "I",
+            "C_p": "T",
+            "C_partner": "P",
+            "P_idx": 15,
+            "C_p_idx": 4,
+            "C_partner_idx": 3,
+            "implied_d": 8
+          },
+          {
+            "p_1b": 69,
+            "partner_1b": 27,
+            "P_p": "N",
+            "C_p": "T",
+            "C_partner": "Q",
+            "P_idx": 19,
+            "C_p_idx": 4,
+            "C_partner_idx": 20,
+            "implied_d": 21
+          },
+          {
+            "p_1b": 70,
+            "partner_1b": 26,
+            "P_p": "C",
+            "C_p": "M",
+            "C_partner": "Q",
+            "P_idx": 9,
+            "C_p_idx": 18,
+            "C_partner_idx": 20,
+            "implied_d": 23
+          },
+          {
+            "p_1b": 71,
+            "partner_1b": 25,
+            "P_p": "L",
+            "C_p": "Z",
+            "C_partner": "V",
+            "P_idx": 17,
+            "C_p_idx": 25,
+            "C_partner_idx": 22,
+            "implied_d": 22
+          },
+          {
+            "p_1b": 72,
+            "partner_1b": 24,
+            "P_p": "O",
+            "C_p": "F",
+            "C_partner": "R",
+            "P_idx": 5,
+            "C_p_idx": 12,
+            "C_partner_idx": 1,
+            "implied_d": 18
+          },
+          {
+            "p_1b": 73,
+            "partner_1b": 23,
+            "P_p": "C",
+            "C_p": "P",
+            "C_partner": "L",
+            "P_idx": 9,
+            "C_p_idx": 3,
+            "C_partner_idx": 17,
+            "implied_d": 15
+          },
+          {
+            "p_1b": 74,
+            "partner_1b": 22,
+            "P_p": "K",
+            "C_p": "K",
+            "C_partner": "F",
+            "P_idx": 0,
+            "C_p_idx": 0,
+            "C_partner_idx": 12,
+            "implied_d": 14
+          }
+        ]
+      },
+      {
+        "formula_id": "KRY|a=+1|b=-1",
+        "alphabet": "KRY",
+        "a": 1,
+        "b": -1,
+        "bc_unanimous_fit": false,
+        "unique_d": null,
+        "n_distinct_d": 9,
+        "max_bc_agree": 2,
+        "modal_d": 22,
+        "d_histogram": {
+          "9": 1,
+          "11": 1,
+          "12": 1,
+          "14": 2,
+          "15": 1,
+          "17": 1,
+          "20": 1,
+          "22": 2,
+          "23": 1
+        },
+        "contradiction": {
+          "pos_a_1b": 64,
+          "partner_a_1b": 32,
+          "expr_a": "P_64=B(8), C_64=N(19), C_32=K(0) => d=15",
+          "pos_b_1b": 65,
+          "partner_b_1b": 31,
+          "expr_b": "P_65=E(11), C_65=Y(2), C_31=G(13) => d=22"
+        },
+        "frozen_ene_prediction": null,
+        "bc_rows": [
+          {
+            "p_1b": 64,
+            "partner_1b": 32,
+            "P_p": "B",
+            "C_p": "N",
+            "C_partner": "K",
+            "P_idx": 8,
+            "C_p_idx": 19,
+            "C_partner_idx": 0,
+            "implied_d": 15
+          },
+          {
+            "p_1b": 65,
+            "partner_1b": 31,
+            "P_p": "E",
+            "C_p": "Y",
+            "C_partner": "G",
+            "P_idx": 11,
+            "C_p_idx": 2,
+            "C_partner_idx": 13,
+            "implied_d": 22
+          },
+          {
+            "p_1b": 66,
+            "partner_1b": 30,
+            "P_p": "R",
+            "C_p": "P",
+            "C_partner": "N",
+            "P_idx": 1,
+            "C_p_idx": 3,
+            "C_partner_idx": 19,
+            "implied_d": 17
+          },
+          {
+            "p_1b": 67,
+            "partner_1b": 29,
+            "P_p": "L",
+            "C_p": "V",
+            "C_partner": "R",
+            "P_idx": 17,
+            "C_p_idx": 22,
+            "C_partner_idx": 1,
+            "implied_d": 22
+          },
+          {
+            "p_1b": 68,
+            "partner_1b": 28,
+            "P_p": "I",
+            "C_p": "T",
+            "C_partner": "P",
+            "P_idx": 15,
+            "C_p_idx": 4,
+            "C_partner_idx": 3,
+            "implied_d": 14
+          },
+          {
+            "p_1b": 69,
+            "partner_1b": 27,
+            "P_p": "N",
+            "C_p": "T",
+            "C_partner": "Q",
+            "P_idx": 19,
+            "C_p_idx": 4,
+            "C_partner_idx": 20,
+            "implied_d": 9
+          },
+          {
+            "p_1b": 70,
+            "partner_1b": 26,
+            "P_p": "C",
+            "C_p": "M",
+            "C_partner": "Q",
+            "P_idx": 9,
+            "C_p_idx": 18,
+            "C_partner_idx": 20,
+            "implied_d": 11
+          },
+          {
+            "p_1b": 71,
+            "partner_1b": 25,
+            "P_p": "L",
+            "C_p": "Z",
+            "C_partner": "V",
+            "P_idx": 17,
+            "C_p_idx": 25,
+            "C_partner_idx": 22,
+            "implied_d": 14
+          },
+          {
+            "p_1b": 72,
+            "partner_1b": 24,
+            "P_p": "O",
+            "C_p": "F",
+            "C_partner": "R",
+            "P_idx": 5,
+            "C_p_idx": 12,
+            "C_partner_idx": 1,
+            "implied_d": 20
+          },
+          {
+            "p_1b": 73,
+            "partner_1b": 23,
+            "P_p": "C",
+            "C_p": "P",
+            "C_partner": "L",
+            "P_idx": 9,
+            "C_p_idx": 3,
+            "C_partner_idx": 17,
+            "implied_d": 23
+          },
+          {
+            "p_1b": 74,
+            "partner_1b": 22,
+            "P_p": "K",
+            "C_p": "K",
+            "C_partner": "F",
+            "P_idx": 0,
+            "C_p_idx": 0,
+            "C_partner_idx": 12,
+            "implied_d": 12
+          }
+        ]
+      },
+      {
+        "formula_id": "KRY|a=-1|b=+1",
+        "alphabet": "KRY",
+        "a": -1,
+        "b": 1,
+        "bc_unanimous_fit": false,
+        "unique_d": null,
+        "n_distinct_d": 10,
+        "max_bc_agree": 2,
+        "modal_d": 16,
+        "d_histogram": {
+          "0": 1,
+          "1": 1,
+          "3": 1,
+          "7": 1,
+          "11": 1,
+          "12": 1,
+          "14": 1,
+          "16": 2,
+          "20": 1,
+          "21": 1
+        },
+        "contradiction": {
+          "pos_a_1b": 64,
+          "partner_a_1b": 32,
+          "expr_a": "P_64=B(8), C_64=N(19), C_32=K(0) => d=1",
+          "pos_b_1b": 65,
+          "partner_b_1b": 31,
+          "expr_b": "P_65=E(11), C_65=Y(2), C_31=G(13) => d=0"
+        },
+        "frozen_ene_prediction": null,
+        "bc_rows": [
+          {
+            "p_1b": 64,
+            "partner_1b": 32,
+            "P_p": "B",
+            "C_p": "N",
+            "C_partner": "K",
+            "P_idx": 8,
+            "C_p_idx": 19,
+            "C_partner_idx": 0,
+            "implied_d": 1
+          },
+          {
+            "p_1b": 65,
+            "partner_1b": 31,
+            "P_p": "E",
+            "C_p": "Y",
+            "C_partner": "G",
+            "P_idx": 11,
+            "C_p_idx": 2,
+            "C_partner_idx": 13,
+            "implied_d": 0
+          },
+          {
+            "p_1b": 66,
+            "partner_1b": 30,
+            "P_p": "R",
+            "C_p": "P",
+            "C_partner": "N",
+            "P_idx": 1,
+            "C_p_idx": 3,
+            "C_partner_idx": 19,
+            "implied_d": 11
+          },
+          {
+            "p_1b": 67,
+            "partner_1b": 29,
+            "P_p": "L",
+            "C_p": "V",
+            "C_partner": "R",
+            "P_idx": 17,
+            "C_p_idx": 22,
+            "C_partner_idx": 1,
+            "implied_d": 12
+          },
+          {
+            "p_1b": 68,
+            "partner_1b": 28,
+            "P_p": "I",
+            "C_p": "T",
+            "C_partner": "P",
+            "P_idx": 15,
+            "C_p_idx": 4,
+            "C_partner_idx": 3,
+            "implied_d": 16
+          },
+          {
+            "p_1b": 69,
+            "partner_1b": 27,
+            "P_p": "N",
+            "C_p": "T",
+            "C_partner": "Q",
+            "P_idx": 19,
+            "C_p_idx": 4,
+            "C_partner_idx": 20,
+            "implied_d": 3
+          },
+          {
+            "p_1b": 70,
+            "partner_1b": 26,
+            "P_p": "C",
+            "C_p": "M",
+            "C_partner": "Q",
+            "P_idx": 9,
+            "C_p_idx": 18,
+            "C_partner_idx": 20,
+            "implied_d": 7
+          },
+          {
+            "p_1b": 71,
+            "partner_1b": 25,
+            "P_p": "L",
+            "C_p": "Z",
+            "C_partner": "V",
+            "P_idx": 17,
+            "C_p_idx": 25,
+            "C_partner_idx": 22,
+            "implied_d": 20
+          },
+          {
+            "p_1b": 72,
+            "partner_1b": 24,
+            "P_p": "O",
+            "C_p": "F",
+            "C_partner": "R",
+            "P_idx": 5,
+            "C_p_idx": 12,
+            "C_partner_idx": 1,
+            "implied_d": 16
+          },
+          {
+            "p_1b": 73,
+            "partner_1b": 23,
+            "P_p": "C",
+            "C_p": "P",
+            "C_partner": "L",
+            "P_idx": 9,
+            "C_p_idx": 3,
+            "C_partner_idx": 17,
+            "implied_d": 21
+          },
+          {
+            "p_1b": 74,
+            "partner_1b": 22,
+            "P_p": "K",
+            "C_p": "K",
+            "C_partner": "F",
+            "P_idx": 0,
+            "C_p_idx": 0,
+            "C_partner_idx": 12,
+            "implied_d": 14
+          }
+        ]
+      },
+      {
+        "formula_id": "KRY|a=-1|b=-1",
+        "alphabet": "KRY",
+        "a": -1,
+        "b": -1,
+        "bc_unanimous_fit": false,
+        "unique_d": null,
+        "n_distinct_d": 10,
+        "max_bc_agree": 2,
+        "modal_d": 12,
+        "d_histogram": {
+          "0": 1,
+          "1": 1,
+          "3": 1,
+          "12": 2,
+          "14": 1,
+          "17": 1,
+          "18": 1,
+          "21": 1,
+          "22": 1,
+          "23": 1
+        },
+        "contradiction": {
+          "pos_a_1b": 64,
+          "partner_a_1b": 32,
+          "expr_a": "P_64=B(8), C_64=N(19), C_32=K(0) => d=1",
+          "pos_b_1b": 65,
+          "partner_b_1b": 31,
+          "expr_b": "P_65=E(11), C_65=Y(2), C_31=G(13) => d=0"
+        },
+        "frozen_ene_prediction": null,
+        "bc_rows": [
+          {
+            "p_1b": 64,
+            "partner_1b": 32,
+            "P_p": "B",
+            "C_p": "N",
+            "C_partner": "K",
+            "P_idx": 8,
+            "C_p_idx": 19,
+            "C_partner_idx": 0,
+            "implied_d": 1
+          },
+          {
+            "p_1b": 65,
+            "partner_1b": 31,
+            "P_p": "E",
+            "C_p": "Y",
+            "C_partner": "G",
+            "P_idx": 11,
+            "C_p_idx": 2,
+            "C_partner_idx": 13,
+            "implied_d": 0
+          },
+          {
+            "p_1b": 66,
+            "partner_1b": 30,
+            "P_p": "R",
+            "C_p": "P",
+            "C_partner": "N",
+            "P_idx": 1,
+            "C_p_idx": 3,
+            "C_partner_idx": 19,
+            "implied_d": 23
+          },
+          {
+            "p_1b": 67,
+            "partner_1b": 29,
+            "P_p": "L",
+            "C_p": "V",
+            "C_partner": "R",
+            "P_idx": 17,
+            "C_p_idx": 22,
+            "C_partner_idx": 1,
+            "implied_d": 14
+          },
+          {
+            "p_1b": 68,
+            "partner_1b": 28,
+            "P_p": "I",
+            "C_p": "T",
+            "C_partner": "P",
+            "P_idx": 15,
+            "C_p_idx": 4,
+            "C_partner_idx": 3,
+            "implied_d": 22
+          },
+          {
+            "p_1b": 69,
+            "partner_1b": 27,
+            "P_p": "N",
+            "C_p": "T",
+            "C_partner": "Q",
+            "P_idx": 19,
+            "C_p_idx": 4,
+            "C_partner_idx": 20,
+            "implied_d": 17
+          },
+          {
+            "p_1b": 70,
+            "partner_1b": 26,
+            "P_p": "C",
+            "C_p": "M",
+            "C_partner": "Q",
+            "P_idx": 9,
+            "C_p_idx": 18,
+            "C_partner_idx": 20,
+            "implied_d": 21
+          },
+          {
+            "p_1b": 71,
+            "partner_1b": 25,
+            "P_p": "L",
+            "C_p": "Z",
+            "C_partner": "V",
+            "P_idx": 17,
+            "C_p_idx": 25,
+            "C_partner_idx": 22,
+            "implied_d": 12
+          },
+          {
+            "p_1b": 72,
+            "partner_1b": 24,
+            "P_p": "O",
+            "C_p": "F",
+            "C_partner": "R",
+            "P_idx": 5,
+            "C_p_idx": 12,
+            "C_partner_idx": 1,
+            "implied_d": 18
+          },
+          {
+            "p_1b": 73,
+            "partner_1b": 23,
+            "P_p": "C",
+            "C_p": "P",
+            "C_partner": "L",
+            "P_idx": 9,
+            "C_p_idx": 3,
+            "C_partner_idx": 17,
+            "implied_d": 3
+          },
+          {
+            "p_1b": 74,
+            "partner_1b": 22,
+            "P_p": "K",
+            "C_p": "K",
+            "C_partner": "F",
+            "P_idx": 0,
+            "C_p_idx": 0,
+            "C_partner_idx": 12,
+            "implied_d": 12
+          }
+        ]
+      }
+    ]
+  }
+}

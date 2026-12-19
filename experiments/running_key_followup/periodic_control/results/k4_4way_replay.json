@@ -1,0 +1,1210 @@
+{
+  "evaluated_at_utc": "2026-12-07T00:36:10.339154+00:00",
+  "label": "FROZEN_SINGLE_REPLAY_AGAINST_PUBLIC_POSITIONS_NOT_PROSPECTIVE",
+  "wall_elapsed_sec": 20.98,
+  "main_predictions_sha256": "8c1a09e028ee8fb1fead574f2e85d26773153eaca7cd19dd453ba95efaa9d178",
+  "k4_replay": {
+    "trial_id": "REAL_K4_REPLAY",
+    "ln_bf_rk_vs_null": -11.565061,
+    "ln_bf_per_eng_vs_null": -85.87966,
+    "ln_bf_per_uni_vs_null": -68.987468,
+    "ln_bf_ak_vs_null": -99.412159,
+    "ln_bf_per_reset_vs_null": -112.916866,
+    "best_per_eng": [
+      "KRYPTOS/vigenere",
+      18
+    ],
+    "best_per_uni": [
+      "KRYPTOS/vigenere",
+      18
+    ],
+    "best_ak": [
+      "KRYPTOS/variant",
+      18
+    ],
+    "posterior_4way_rk_per_ak_null": [
+      9e-06,
+      0.0,
+      0.0,
+      0.999991
+    ],
+    "ene_pred_bma4": [
+      [
+        0.038461,
+        0.038462,
+        0.038461,
+        0.038461,
+        0.038462,
+        0.038461,
+        0.038461,
+        0.038461,
+        0.038461,
+        0.038461,
+        0.038461,
+        0.038461,
+        0.038463,
+        0.038462,
+        0.038462,
+        0.038461,
+        0.038461,
+        0.038462,
+        0.038462,
+        0.038463,
+        0.038461,
+        0.038461,
+        0.038461,
+        0.038461,
+        0.038461,
+        0.038461
+      ],
+      [
+        0.038462,
+        0.038461,
+        0.038461,
+        0.038462,
+        0.038464,
+        0.038461,
+        0.038461,
+        0.038464,
+        0.038462,
+        0.038461,
+        0.038461,
+        0.038462,
+        0.038461,
+        0.038461,
+        0.038461,
+        0.038461,
+        0.038461,
+        0.038462,
+        0.038461,
+        0.038462,
+        0.038462,
+        0.038461,
+        0.038461,
+        0.038461,
+        0.038461,
+        0.038461
+      ],
+      [
+        0.038463,
+        0.038461,
+        0.038461,
+        0.038462,
+        0.038463,
+        0.038461,
+        0.038461,
+        0.038461,
+        0.038461,
+        0.038461,
+        0.038461,
+        0.038461,
+        0.038461,
+        0.038463,
+        0.038462,
+        0.038461,
+        0.038461,
+        0.038463,
+        0.038461,
+        0.038462,
+        0.038461,
+        0.038461,
+        0.038461,
+        0.038461,
+        0.038462,
+        0.038461
+      ],
+      [
+        0.038461,
+        0.038461,
+        0.038461,
+        0.038462,
+        0.038462,
+        0.038461,
+        0.038461,
+        0.038462,
+        0.038463,
+        0.038461,
+        0.038461,
+        0.038461,
+        0.038461,
+        0.038463,
+        0.038462,
+        0.038461,
+        0.038461,
+        0.038462,
+        0.038462,
+        0.038461,
+        0.038461,
+        0.038461,
+        0.038461,
+        0.038461,
+        0.038461,
+        0.038461
+      ],
+      [
+        0.038461,
+        0.038461,
+        0.038462,
+        0.038462,
+        0.038463,
+        0.038461,
+        0.038461,
+        0.038461,
+        0.038462,
+        0.038461,
+        0.038461,
+        0.038461,
+        0.038463,
+        0.038462,
+        0.038462,
+        0.038461,
+        0.038461,
+        0.038461,
+        0.038462,
+        0.038461,
+        0.038461,
+        0.038461,
+        0.038461,
+        0.038461,
+        0.038462,
+        0.038461
+      ],
+      [
+        0.038461,
+        0.038461,
+        0.038462,
+        0.038462,
+        0.038462,
+        0.038461,
+        0.038461,
+        0.038461,
+        0.038463,
+        0.038461,
+        0.038461,
+        0.038461,
+        0.038462,
+        0.038462,
+        0.038462,
+        0.038461,
+        0.038461,
+        0.038461,
+        0.038462,
+        0.038461,
+        0.038461,
+        0.038461,
+        0.038461,
+        0.038461,
+        0.038462,
+        0.038461
+      ],
+      [
+        0.038462,
+        0.038462,
+        0.038462,
+        0.038461,
+        0.038462,
+        0.038461,
+        0.038461,
+        0.038462,
+        0.038462,
+        0.038461,
+        0.038461,
+        0.038462,
+        0.038461,
+        0.038462,
+        0.038462,
+        0.038462,
+        0.038461,
+        0.038461,
+        0.038461,
+        0.038461,
+        0.038461,
+        0.038461,
+        0.038461,
+        0.038461,
+        0.038461,
+        0.038461
+      ],
+      [
+        0.038462,
+        0.038461,
+        0.038461,
+        0.038463,
+        0.038463,
+        0.038461,
+        0.038461,
+        0.038461,
+        0.038461,
+        0.038461,
+        0.038461,
+        0.038461,
+        0.038461,
+        0.038463,
+        0.038463,
+        0.038461,
+        0.038461,
+        0.038462,
+        0.038461,
+        0.038461,
+        0.038461,
+        0.038461,
+        0.038461,
+        0.038461,
+        0.038461,
+        0.038461
+      ],
+      [
+        0.038463,
+        0.038461,
+        0.038461,
+        0.038461,
+        0.038461,
+        0.038462,
+        0.038461,
+        0.038461,
+        0.038462,
+        0.038461,
+        0.038461,
+        0.038461,
+        0.038461,
+        0.038463,
+        0.038461,
+        0.038461,
+        0.038461,
+        0.038461,
+        0.038461,
+        0.038462,
+        0.038462,
+        0.038461,
+        0.038461,
+        0.038461,
+        0.038461,
+        0.038461
+      ],
+      [
+        0.038461,
+        0.038461,
+        0.038462,
+        0.038462,
+        0.038462,
+        0.038461,
+        0.038461,
+        0.038461,
+        0.038461,
+        0.038461,
+        0.038461,
+        0.038461,
+        0.038461,
+        0.038464,
+        0.038462,
+        0.038461,
+        0.038461,
+        0.038461,
+        0.038462,
+        0.038464,
+        0.038461,
+        0.038461,
+        0.038461,
+        0.038461,
+        0.038461,
+        0.038461
+      ],
+      [
+        0.038461,
+        0.038461,
+        0.038461,
+        0.038464,
+        0.038462,
+        0.038461,
+        0.038462,
+        0.038464,
+        0.038461,
+        0.038461,
+        0.038461,
+        0.038461,
+        0.038461,
+        0.038461,
+        0.038461,
+        0.038461,
+        0.038461,
+        0.038462,
+        0.038462,
+        0.038462,
+        0.038461,
+        0.038461,
+        0.038461,
+        0.038461,
+        0.038461,
+        0.038461
+      ],
+      [
+        0.038462,
+        0.038461,
+        0.038461,
+        0.038461,
+        0.038464,
+        0.038461,
+        0.038461,
+        0.038462,
+        0.038461,
+        0.038461,
+        0.038461,
+        0.038462,
+        0.038461,
+        0.038461,
+        0.038464,
+        0.038461,
+        0.038461,
+        0.038461,
+        0.038462,
+        0.038461,
+        0.038461,
+        0.038461,
+        0.038461,
+        0.038461,
+        0.038461,
+        0.038461
+      ],
+      [
+        0.038462,
+        0.038461,
+        0.038461,
+        0.038461,
+        0.038462,
+        0.038463,
+        0.038461,
+        0.038461,
+        0.038461,
+        0.038461,
+        0.038461,
+        0.038461,
+        0.038461,
+        0.038463,
+        0.038462,
+        0.038461,
+        0.038461,
+        0.038461,
+        0.038462,
+        0.038461,
+        0.038461,
+        0.038461,
+        0.038462,
+        0.038461,
+        0.038461,
+        0.038461
+      ]
+    ]
+  },
+  "k4_matched_shuffles_30": [
+    {
+      "trial_id": "k4_shuf_00",
+      "ln_bf_rk_vs_null": -23.4577,
+      "ln_bf_per_eng_vs_null": -101.52953,
+      "ln_bf_per_uni_vs_null": -71.272232,
+      "ln_bf_ak_vs_null": -73.14852,
+      "ln_bf_per_reset_vs_null": -118.563692,
+      "best_per_eng": [
+        "STD/variant",
+        18
+      ],
+      "best_per_uni": [
+        "STD/vigenere",
+        18
+      ],
+      "best_ak": [
+        "STD/variant",
+        19
+      ],
+      "posterior_4way_rk_per_ak_null": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "ene_pred_bma4": null
+    },
+    {
+      "trial_id": "k4_shuf_01",
+      "ln_bf_rk_vs_null": -10.368371,
+      "ln_bf_per_eng_vs_null": -102.376591,
+      "ln_bf_per_uni_vs_null": -71.484189,
+      "ln_bf_ak_vs_null": -68.601337,
+      "ln_bf_per_reset_vs_null": -120.130914,
+      "best_per_eng": [
+        "STD/vigenere",
+        18
+      ],
+      "best_per_uni": [
+        "KRYPTOS/beaufort",
+        19
+      ],
+      "best_ak": [
+        "STD/vigenere",
+        18
+      ],
+      "posterior_4way_rk_per_ak_null": [
+        3.1e-05,
+        0.0,
+        0.0,
+        0.999969
+      ],
+      "ene_pred_bma4": null
+    },
+    {
+      "trial_id": "k4_shuf_02",
+      "ln_bf_rk_vs_null": -2.842267,
+      "ln_bf_per_eng_vs_null": -78.586377,
+      "ln_bf_per_uni_vs_null": -70.81256,
+      "ln_bf_ak_vs_null": -74.089055,
+      "ln_bf_per_reset_vs_null": -111.233822,
+      "best_per_eng": [
+        "KRYPTOS/variant",
+        18
+      ],
+      "best_per_uni": [
+        "KRYPTOS/beaufort",
+        19
+      ],
+      "best_ak": [
+        "KRYPTOS/vigenere",
+        16
+      ],
+      "posterior_4way_rk_per_ak_null": [
+        0.055082,
+        0.0,
+        0.0,
+        0.944918
+      ],
+      "ene_pred_bma4": null
+    },
+    {
+      "trial_id": "k4_shuf_03",
+      "ln_bf_rk_vs_null": -10.004164,
+      "ln_bf_per_eng_vs_null": -82.900668,
+      "ln_bf_per_uni_vs_null": -52.895132,
+      "ln_bf_ak_vs_null": -93.740325,
+      "ln_bf_per_reset_vs_null": -101.285008,
+      "best_per_eng": [
+        "STD/vigenere",
+        20
+      ],
+      "best_per_uni": [
+        "STD/vigenere",
+        20
+      ],
+      "best_ak": [
+        "STD/beaufort",
+        19
+      ],
+      "posterior_4way_rk_per_ak_null": [
+        4.5e-05,
+        0.0,
+        0.0,
+        0.999955
+      ],
+      "ene_pred_bma4": null
+    },
+    {
+      "trial_id": "k4_shuf_04",
+      "ln_bf_rk_vs_null": -5.232973,
+      "ln_bf_per_eng_vs_null": -81.778012,
+      "ln_bf_per_uni_vs_null": -67.118804,
+      "ln_bf_ak_vs_null": -77.052069,
+      "ln_bf_per_reset_vs_null": -129.475128,
+      "best_per_eng": [
+        "STD/vigenere",
+        19
+      ],
+      "best_per_uni": [
+        "KRYPTOS/vigenere",
+        20
+      ],
+      "best_ak": [
+        "KRYPTOS/variant",
+        19
+      ],
+      "posterior_4way_rk_per_ak_null": [
+        0.005309,
+        0.0,
+        0.0,
+        0.994691
+      ],
+      "ene_pred_bma4": null
+    },
+    {
+      "trial_id": "k4_shuf_05",
+      "ln_bf_rk_vs_null": -17.422558,
+      "ln_bf_per_eng_vs_null": -106.893795,
+      "ln_bf_per_uni_vs_null": -80.866615,
+      "ln_bf_ak_vs_null": -84.379441,
+      "ln_bf_per_reset_vs_null": -133.685937,
+      "best_per_eng": [
+        "KRYPTOS/variant",
+        18
+      ],
+      "best_per_uni": [
+        "KRYPTOS/beaufort",
+        15
+      ],
+      "best_ak": [
+        "KRYPTOS/variant",
+        16
+      ],
+      "posterior_4way_rk_per_ak_null": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "ene_pred_bma4": null
+    },
+    {
+      "trial_id": "k4_shuf_06",
+      "ln_bf_rk_vs_null": -6.404792,
+      "ln_bf_per_eng_vs_null": -63.56802,
+      "ln_bf_per_uni_vs_null": -43.970849,
+      "ln_bf_ak_vs_null": -59.75805,
+      "ln_bf_per_reset_vs_null": -121.445427,
+      "best_per_eng": [
+        "STD/variant",
+        19
+      ],
+      "best_per_uni": [
+        "STD/beaufort",
+        18
+      ],
+      "best_ak": [
+        "STD/variant",
+        19
+      ],
+      "posterior_4way_rk_per_ak_null": [
+        0.001651,
+        0.0,
+        0.0,
+        0.998349
+      ],
+      "ene_pred_bma4": null
+    },
+    {
+      "trial_id": "k4_shuf_07",
+      "ln_bf_rk_vs_null": -7.586067,
+      "ln_bf_per_eng_vs_null": -75.084137,
+      "ln_bf_per_uni_vs_null": -56.266208,
+      "ln_bf_ak_vs_null": -78.462895,
+      "ln_bf_per_reset_vs_null": -104.19609,
+      "best_per_eng": [
+        "STD/vigenere",
+        16
+      ],
+      "best_per_uni": [
+        "STD/vigenere",
+        16
+      ],
+      "best_ak": [
+        "KRYPTOS/beaufort",
+        20
+      ],
+      "posterior_4way_rk_per_ak_null": [
+        0.000507,
+        0.0,
+        0.0,
+        0.999493
+      ],
+      "ene_pred_bma4": null
+    },
+    {
+      "trial_id": "k4_shuf_08",
+      "ln_bf_rk_vs_null": -13.477927,
+      "ln_bf_per_eng_vs_null": -73.588008,
+      "ln_bf_per_uni_vs_null": -62.12234,
+      "ln_bf_ak_vs_null": -70.721056,
+      "ln_bf_per_reset_vs_null": -118.774397,
+      "best_per_eng": [
+        "STD/variant",
+        20
+      ],
+      "best_per_uni": [
+        "STD/vigenere",
+        20
+      ],
+      "best_ak": [
+        "STD/variant",
+        17
+      ],
+      "posterior_4way_rk_per_ak_null": [
+        1e-06,
+        0.0,
+        0.0,
+        0.999999
+      ],
+      "ene_pred_bma4": null
+    },
+    {
+      "trial_id": "k4_shuf_09",
+      "ln_bf_rk_vs_null": -9.514925,
+      "ln_bf_per_eng_vs_null": -81.192095,
+      "ln_bf_per_uni_vs_null": -55.756069,
+      "ln_bf_ak_vs_null": -78.777225,
+      "ln_bf_per_reset_vs_null": -90.270075,
+      "best_per_eng": [
+        "KRYPTOS/beaufort",
+        20
+      ],
+      "best_per_uni": [
+        "KRYPTOS/beaufort",
+        20
+      ],
+      "best_ak": [
+        "STD/vigenere",
+        19
+      ],
+      "posterior_4way_rk_per_ak_null": [
+        7.4e-05,
+        0.0,
+        0.0,
+        0.999926
+      ],
+      "ene_pred_bma4": null
+    },
+    {
+      "trial_id": "k4_shuf_10",
+      "ln_bf_rk_vs_null": 0.62203,
+      "ln_bf_per_eng_vs_null": -62.987289,
+      "ln_bf_per_uni_vs_null": -57.555144,
+      "ln_bf_ak_vs_null": -68.129044,
+      "ln_bf_per_reset_vs_null": -120.637125,
+      "best_per_eng": [
+        "KRYPTOS/beaufort",
+        18
+      ],
+      "best_per_uni": [
+        "KRYPTOS/beaufort",
+        18
+      ],
+      "best_ak": [
+        "KRYPTOS/beaufort",
+        18
+      ],
+      "posterior_4way_rk_per_ak_null": [
+        0.65068,
+        0.0,
+        0.0,
+        0.34932
+      ],
+      "ene_pred_bma4": null
+    },
+    {
+      "trial_id": "k4_shuf_11",
+      "ln_bf_rk_vs_null": -9.901652,
+      "ln_bf_per_eng_vs_null": -70.771488,
+      "ln_bf_per_uni_vs_null": -54.14466,
+      "ln_bf_ak_vs_null": -74.756978,
+      "ln_bf_per_reset_vs_null": -155.358024,
+      "best_per_eng": [
+        "KRYPTOS/variant",
+        17
+      ],
+      "best_per_uni": [
+        "KRYPTOS/vigenere",
+        17
+      ],
+      "best_ak": [
+        "STD/variant",
+        18
+      ],
+      "posterior_4way_rk_per_ak_null": [
+        5e-05,
+        0.0,
+        0.0,
+        0.99995
+      ],
+      "ene_pred_bma4": null
+    },
+    {
+      "trial_id": "k4_shuf_12",
+      "ln_bf_rk_vs_null": -9.287033,
+      "ln_bf_per_eng_vs_null": -39.898772,
+      "ln_bf_per_uni_vs_null": -30.597225,
+      "ln_bf_ak_vs_null": -82.583165,
+      "ln_bf_per_reset_vs_null": -148.454234,
+      "best_per_eng": [
+        "KRYPTOS/beaufort",
+        17
+      ],
+      "best_per_uni": [
+        "KRYPTOS/beaufort",
+        17
+      ],
+      "best_ak": [
+        "STD/beaufort",
+        18
+      ],
+      "posterior_4way_rk_per_ak_null": [
+        9.3e-05,
+        0.0,
+        0.0,
+        0.999907
+      ],
+      "ene_pred_bma4": null
+    },
+    {
+      "trial_id": "k4_shuf_13",
+      "ln_bf_rk_vs_null": -5.331152,
+      "ln_bf_per_eng_vs_null": -88.900177,
+      "ln_bf_per_uni_vs_null": -75.473509,
+      "ln_bf_ak_vs_null": -81.03332,
+      "ln_bf_per_reset_vs_null": -126.371566,
+      "best_per_eng": [
+        "KRYPTOS/variant",
+        19
+      ],
+      "best_per_uni": [
+        "KRYPTOS/vigenere",
+        19
+      ],
+      "best_ak": [
+        "STD/vigenere",
+        16
+      ],
+      "posterior_4way_rk_per_ak_null": [
+        0.004815,
+        0.0,
+        0.0,
+        0.995185
+      ],
+      "ene_pred_bma4": null
+    },
+    {
+      "trial_id": "k4_shuf_14",
+      "ln_bf_rk_vs_null": -9.451749,
+      "ln_bf_per_eng_vs_null": -85.039977,
+      "ln_bf_per_uni_vs_null": -75.27152,
+      "ln_bf_ak_vs_null": -71.682532,
+      "ln_bf_per_reset_vs_null": -121.539589,
+      "best_per_eng": [
+        "STD/beaufort",
+        18
+      ],
+      "best_per_uni": [
+        "KRYPTOS/beaufort",
+        17
+      ],
+      "best_ak": [
+        "STD/beaufort",
+        20
+      ],
+      "posterior_4way_rk_per_ak_null": [
+        7.9e-05,
+        0.0,
+        0.0,
+        0.999921
+      ],
+      "ene_pred_bma4": null
+    },
+    {
+      "trial_id": "k4_shuf_15",
+      "ln_bf_rk_vs_null": -19.404085,
+      "ln_bf_per_eng_vs_null": -100.005193,
+      "ln_bf_per_uni_vs_null": -67.71444,
+      "ln_bf_ak_vs_null": -93.806549,
+      "ln_bf_per_reset_vs_null": -131.603306,
+      "best_per_eng": [
+        "KRYPTOS/variant",
+        19
+      ],
+      "best_per_uni": [
+        "STD/vigenere",
+        20
+      ],
+      "best_ak": [
+        "KRYPTOS/beaufort",
+        19
+      ],
+      "posterior_4way_rk_per_ak_null": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "ene_pred_bma4": null
+    },
+    {
+      "trial_id": "k4_shuf_16",
+      "ln_bf_rk_vs_null": -19.336835,
+      "ln_bf_per_eng_vs_null": -103.519304,
+      "ln_bf_per_uni_vs_null": -80.484696,
+      "ln_bf_ak_vs_null": -94.094335,
+      "ln_bf_per_reset_vs_null": -131.031112,
+      "best_per_eng": [
+        "KRYPTOS/variant",
+        20
+      ],
+      "best_per_uni": [
+        "KRYPTOS/vigenere",
+        20
+      ],
+      "best_ak": [
+        "STD/beaufort",
+        17
+      ],
+      "posterior_4way_rk_per_ak_null": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "ene_pred_bma4": null
+    },
+    {
+      "trial_id": "k4_shuf_17",
+      "ln_bf_rk_vs_null": -5.691961,
+      "ln_bf_per_eng_vs_null": -79.417168,
+      "ln_bf_per_uni_vs_null": -66.237538,
+      "ln_bf_ak_vs_null": -71.185063,
+      "ln_bf_per_reset_vs_null": -136.718984,
+      "best_per_eng": [
+        "STD/beaufort",
+        20
+      ],
+      "best_per_uni": [
+        "KRYPTOS/vigenere",
+        19
+      ],
+      "best_ak": [
+        "STD/beaufort",
+        20
+      ],
+      "posterior_4way_rk_per_ak_null": [
+        0.003362,
+        0.0,
+        0.0,
+        0.996638
+      ],
+      "ene_pred_bma4": null
+    },
+    {
+      "trial_id": "k4_shuf_18",
+      "ln_bf_rk_vs_null": -8.928334,
+      "ln_bf_per_eng_vs_null": -73.664904,
+      "ln_bf_per_uni_vs_null": -66.593053,
+      "ln_bf_ak_vs_null": -82.014813,
+      "ln_bf_per_reset_vs_null": -87.694778,
+      "best_per_eng": [
+        "STD/beaufort",
+        20
+      ],
+      "best_per_uni": [
+        "STD/beaufort",
+        20
+      ],
+      "best_ak": [
+        "KRYPTOS/variant",
+        18
+      ],
+      "posterior_4way_rk_per_ak_null": [
+        0.000133,
+        0.0,
+        0.0,
+        0.999867
+      ],
+      "ene_pred_bma4": null
+    },
+    {
+      "trial_id": "k4_shuf_19",
+      "ln_bf_rk_vs_null": -14.478295,
+      "ln_bf_per_eng_vs_null": -72.890081,
+      "ln_bf_per_uni_vs_null": -51.525587,
+      "ln_bf_ak_vs_null": -66.536839,
+      "ln_bf_per_reset_vs_null": -114.798755,
+      "best_per_eng": [
+        "STD/beaufort",
+        18
+      ],
+      "best_per_uni": [
+        "STD/beaufort",
+        18
+      ],
+      "best_ak": [
+        "STD/vigenere",
+        18
+      ],
+      "posterior_4way_rk_per_ak_null": [
+        1e-06,
+        0.0,
+        0.0,
+        0.999999
+      ],
+      "ene_pred_bma4": null
+    },
+    {
+      "trial_id": "k4_shuf_20",
+      "ln_bf_rk_vs_null": -18.357588,
+      "ln_bf_per_eng_vs_null": -76.658991,
+      "ln_bf_per_uni_vs_null": -55.076654,
+      "ln_bf_ak_vs_null": -97.541579,
+      "ln_bf_per_reset_vs_null": -131.037346,
+      "best_per_eng": [
+        "KRYPTOS/beaufort",
+        18
+      ],
+      "best_per_uni": [
+        "KRYPTOS/beaufort",
+        18
+      ],
+      "best_ak": [
+        "KRYPTOS/vigenere",
+        20
+      ],
+      "posterior_4way_rk_per_ak_null": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "ene_pred_bma4": null
+    },
+    {
+      "trial_id": "k4_shuf_21",
+      "ln_bf_rk_vs_null": -16.595696,
+      "ln_bf_per_eng_vs_null": -75.345321,
+      "ln_bf_per_uni_vs_null": -58.221309,
+      "ln_bf_ak_vs_null": -85.189821,
+      "ln_bf_per_reset_vs_null": -123.768176,
+      "best_per_eng": [
+        "KRYPTOS/beaufort",
+        19
+      ],
+      "best_per_uni": [
+        "KRYPTOS/beaufort",
+        19
+      ],
+      "best_ak": [
+        "STD/vigenere",
+        17
+      ],
+      "posterior_4way_rk_per_ak_null": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "ene_pred_bma4": null
+    },
+    {
+      "trial_id": "k4_shuf_22",
+      "ln_bf_rk_vs_null": -20.762177,
+      "ln_bf_per_eng_vs_null": -89.748627,
+      "ln_bf_per_uni_vs_null": -64.115647,
+      "ln_bf_ak_vs_null": -89.766538,
+      "ln_bf_per_reset_vs_null": -134.006458,
+      "best_per_eng": [
+        "STD/beaufort",
+        16
+      ],
+      "best_per_uni": [
+        "KRYPTOS/beaufort",
+        18
+      ],
+      "best_ak": [
+        "STD/beaufort",
+        17
+      ],
+      "posterior_4way_rk_per_ak_null": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "ene_pred_bma4": null
+    },
+    {
+      "trial_id": "k4_shuf_23",
+      "ln_bf_rk_vs_null": -10.212951,
+      "ln_bf_per_eng_vs_null": -76.410255,
+      "ln_bf_per_uni_vs_null": -67.852228,
+      "ln_bf_ak_vs_null": -80.115972,
+      "ln_bf_per_reset_vs_null": -124.803738,
+      "best_per_eng": [
+        "STD/vigenere",
+        18
+      ],
+      "best_per_uni": [
+        "STD/vigenere",
+        18
+      ],
+      "best_ak": [
+        "STD/vigenere",
+        18
+      ],
+      "posterior_4way_rk_per_ak_null": [
+        3.7e-05,
+        0.0,
+        0.0,
+        0.999963
+      ],
+      "ene_pred_bma4": null
+    },
+    {
+      "trial_id": "k4_shuf_24",
+      "ln_bf_rk_vs_null": -9.613029,
+      "ln_bf_per_eng_vs_null": -79.006342,
+      "ln_bf_per_uni_vs_null": -64.916886,
+      "ln_bf_ak_vs_null": -87.098274,
+      "ln_bf_per_reset_vs_null": -132.351811,
+      "best_per_eng": [
+        "STD/variant",
+        18
+      ],
+      "best_per_uni": [
+        "STD/vigenere",
+        19
+      ],
+      "best_ak": [
+        "STD/vigenere",
+        19
+      ],
+      "posterior_4way_rk_per_ak_null": [
+        6.7e-05,
+        0.0,
+        0.0,
+        0.999933
+      ],
+      "ene_pred_bma4": null
+    },
+    {
+      "trial_id": "k4_shuf_25",
+      "ln_bf_rk_vs_null": -7.505077,
+      "ln_bf_per_eng_vs_null": -70.363312,
+      "ln_bf_per_uni_vs_null": -50.883338,
+      "ln_bf_ak_vs_null": -83.26613,
+      "ln_bf_per_reset_vs_null": -91.01411,
+      "best_per_eng": [
+        "KRYPTOS/beaufort",
+        19
+      ],
+      "best_per_uni": [
+        "KRYPTOS/beaufort",
+        19
+      ],
+      "best_ak": [
+        "STD/variant",
+        19
+      ],
+      "posterior_4way_rk_per_ak_null": [
+        0.00055,
+        0.0,
+        0.0,
+        0.99945
+      ],
+      "ene_pred_bma4": null
+    },
+    {
+      "trial_id": "k4_shuf_26",
+      "ln_bf_rk_vs_null": -26.739456,
+      "ln_bf_per_eng_vs_null": -90.396033,
+      "ln_bf_per_uni_vs_null": -59.019069,
+      "ln_bf_ak_vs_null": -79.243942,
+      "ln_bf_per_reset_vs_null": -131.66277,
+      "best_per_eng": [
+        "KRYPTOS/vigenere",
+        19
+      ],
+      "best_per_uni": [
+        "KRYPTOS/vigenere",
+        19
+      ],
+      "best_ak": [
+        "KRYPTOS/variant",
+        19
+      ],
+      "posterior_4way_rk_per_ak_null": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "ene_pred_bma4": null
+    },
+    {
+      "trial_id": "k4_shuf_27",
+      "ln_bf_rk_vs_null": -16.247373,
+      "ln_bf_per_eng_vs_null": -91.808951,
+      "ln_bf_per_uni_vs_null": -67.134306,
+      "ln_bf_ak_vs_null": -92.422471,
+      "ln_bf_per_reset_vs_null": -156.213116,
+      "best_per_eng": [
+        "STD/vigenere",
+        16
+      ],
+      "best_per_uni": [
+        "STD/beaufort",
+        17
+      ],
+      "best_ak": [
+        "KRYPTOS/vigenere",
+        17
+      ],
+      "posterior_4way_rk_per_ak_null": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "ene_pred_bma4": null
+    },
+    {
+      "trial_id": "k4_shuf_28",
+      "ln_bf_rk_vs_null": -19.880974,
+      "ln_bf_per_eng_vs_null": -100.323508,
+      "ln_bf_per_uni_vs_null": -54.996318,
+      "ln_bf_ak_vs_null": -89.639634,
+      "ln_bf_per_reset_vs_null": -135.029743,
+      "best_per_eng": [
+        "STD/beaufort",
+        18
+      ],
+      "best_per_uni": [
+        "STD/beaufort",
+        18
+      ],
+      "best_ak": [
+        "KRYPTOS/beaufort",
+        19
+      ],
+      "posterior_4way_rk_per_ak_null": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "ene_pred_bma4": null
+    },
+    {
+      "trial_id": "k4_shuf_29",
+      "ln_bf_rk_vs_null": -7.566992,
+      "ln_bf_per_eng_vs_null": -60.970301,
+      "ln_bf_per_uni_vs_null": -53.996444,
+      "ln_bf_ak_vs_null": -87.061536,
+      "ln_bf_per_reset_vs_null": -129.568214,
+      "best_per_eng": [
+        "STD/variant",
+        18
+      ],
+      "best_per_uni": [
+        "STD/vigenere",
+        18
+      ],
+      "best_ak": [
+        "STD/variant",
+        18
+      ],
+      "posterior_4way_rk_per_ak_null": [
+        0.000517,
+        0.0,
+        0.0,
+        0.999483
+      ],
+      "ene_pred_bma4": null
+    }
+  ]
+}

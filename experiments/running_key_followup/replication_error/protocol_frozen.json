@@ -1,0 +1,64 @@
+{
+  "protocol_version": "1.0",
+  "frozen_at_utc": "2026-12-07T00:03:56.339807+00:00",
+  "motivation_note": "Error-tolerance budget is independently motivated by documented K2 transcription omission ('ID BY ROWS' vs 'LAYER TWO'); this does NOT imply or assume K4 contains an error.",
+  "primary_family_E1_ct_sub": {
+    "error_channel": "1 unknown CT substitution anywhere e in 0..96, c_gen[e] != c_obs[e], uniform prior 1/(97*25); BC fixed.",
+    "tableaux_6": [
+      "STD/vigenere",
+      "STD/beaufort",
+      "STD/variant",
+      "KRYPTOS/vigenere",
+      "KRYPTOS/beaufort",
+      "KRYPTOS/variant"
+    ],
+    "autokey_L_range": [
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20
+    ],
+    "trials": 144,
+    "work_clusters": 24,
+    "k4_matched_whole_pipeline_shuffles": 20
+  },
+  "secondary_family_E1_ct_del_98to97": {
+    "error_channel": "1 unknown CT deletion from generated 98-char CT at d in {0..63} U {74..97} (88 valid positions outside BC interior), marginalizing omitted c_del in 0..25; BC intact at observed 63..73.",
+    "tableaux_6": [
+      "STD/vigenere",
+      "STD/beaufort",
+      "STD/variant",
+      "KRYPTOS/vigenere",
+      "KRYPTOS/beaufort",
+      "KRYPTOS/variant"
+    ],
+    "autokey_L_subset": [
+      8,
+      11,
+      13
+    ],
+    "trials": 72,
+    "work_clusters": 24
+  },
+  "frozen_hashes_sha256": {
+    "error_models_py": "e55de5dfa6335e1f16833c596535f4a3576eb2eefb8b7d9b3f9568542cbda4fe",
+    "generate_and_freeze_py": "94c40ab10d4959cc83ce7b163bc456ad4296358bd6c91373e6732165e6c8d106",
+    "lm_bigram_npz": "1712a22c7d2fb58d9a8fe45bdd9203e246ceeff25ecbba56486a644220ab2c50",
+    "public_sub_bc_only_tsv": "cf38cc99050e715fcf5507c6f390986c2e1a89a8170c287728ff9043ae362020",
+    "truth_sub_json": "d452c00365d4df50eb0a17b39f2d48580014a49662f5c83aeb1f93c1581d0c13",
+    "public_del_bc_only_tsv": "9c8b778ae98a122fb11ad64206e56f5c5b825833b7943c334f62cfde1da27064",
+    "truth_del_json": "cdf19d5749ea2a7cbbf4790bbe26481156005f9046b55c6be18c9127dc1e66ca"
+  }
+}

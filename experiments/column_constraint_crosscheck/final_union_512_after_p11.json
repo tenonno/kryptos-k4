@@ -1,0 +1,133 @@
+{
+  "counts": {
+    "total_canonical": 512,
+    "total_full_768": 768,
+    "ecr_ckpt_files_read": 62,
+    "overlap_certified": 208,
+    "disagreements": 0
+  },
+  "merged_final": {
+    "canonical": {
+      "SAT": 0,
+      "UNSAT": 504,
+      "UNKNOWN": 8
+    },
+    "full": {
+      "SAT": 0,
+      "UNSAT": 756,
+      "UNKNOWN": 12
+    }
+  },
+  "remaining_unresolved_canonical": 8,
+  "remaining_unresolved_full768": 12,
+  "remaining_unresolved": [
+    {
+      "cal_w1": 10,
+      "cal_w2": 11,
+      "invert": true,
+      "sub_on_ct": false,
+      "alphabet": "STD",
+      "mode": "Vig",
+      "period": 12,
+      "covered_schedule_ids": [
+        605,
+        669
+      ],
+      "cc_shards": "0/90"
+    },
+    {
+      "cal_w1": 10,
+      "cal_w2": 11,
+      "invert": true,
+      "sub_on_ct": true,
+      "alphabet": "STD",
+      "mode": "Vig",
+      "period": 12,
+      "covered_schedule_ids": [
+        607,
+        671
+      ],
+      "cc_shards": "0/90"
+    },
+    {
+      "cal_w1": 10,
+      "cal_w2": 11,
+      "invert": true,
+      "sub_on_ct": false,
+      "alphabet": "STD",
+      "mode": "Beau",
+      "period": 12,
+      "covered_schedule_ids": [
+        637
+      ],
+      "cc_shards": "0/90"
+    },
+    {
+      "cal_w1": 10,
+      "cal_w2": 11,
+      "invert": true,
+      "sub_on_ct": true,
+      "alphabet": "STD",
+      "mode": "Beau",
+      "period": 12,
+      "covered_schedule_ids": [
+        639
+      ],
+      "cc_shards": "0/90"
+    },
+    {
+      "cal_w1": 10,
+      "cal_w2": 11,
+      "invert": true,
+      "sub_on_ct": false,
+      "alphabet": "KRYPTOS",
+      "mode": "Vig",
+      "period": 12,
+      "covered_schedule_ids": [
+        701,
+        765
+      ],
+      "cc_shards": "0/90"
+    },
+    {
+      "cal_w1": 10,
+      "cal_w2": 11,
+      "invert": true,
+      "sub_on_ct": true,
+      "alphabet": "KRYPTOS",
+      "mode": "Vig",
+      "period": 12,
+      "covered_schedule_ids": [
+        703,
+        767
+      ],
+      "cc_shards": "0/90"
+    },
+    {
+      "cal_w1": 10,
+      "cal_w2": 11,
+      "invert": true,
+      "sub_on_ct": false,
+      "alphabet": "KRYPTOS",
+      "mode": "Beau",
+      "period": 12,
+      "covered_schedule_ids": [
+        733
+      ],
+      "cc_shards": "0/90"
+    },
+    {
+      "cal_w1": 10,
+      "cal_w2": 11,
+      "invert": true,
+      "sub_on_ct": true,
+      "alphabet": "KRYPTOS",
+      "mode": "Beau",
+      "period": 12,
+      "covered_schedule_ids": [
+        735
+      ],
+      "cc_shards": "0/90"
+    }
+  ]
+}

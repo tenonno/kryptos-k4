@@ -1,0 +1,69 @@
+{
+  "part_a": {
+    "part": "A: Split-Cipher Independent Analysis (ENE 13 alone vs BC 11 alone)",
+    "elapsed_sec": 0.0,
+    "ene_exact_periodic_p_le_10": [],
+    "bc_exact_periodic_p_le_9": [],
+    "single_segment_autokey_exact": [],
+    "half_iocs": {
+      "first_48": 0.0461,
+      "last_49": 0.03741
+    }
+  },
+  "part_b": {
+    "part": "B: Exhaustive Mod-26 Lag-2 & Lag-3 Fibonacci (Direct + Unknown-T IoC)",
+    "elapsed_sec": 0.48,
+    "models": {
+      "Lag2_add": {
+        "best_direct": {
+          "score": 5,
+          "desc": "Lag2_add/STD/vig/idx=178"
+        },
+        "ioc_hits": 0,
+        "top_ioc": []
+      },
+      "Lag2_sub1": {
+        "best_direct": {
+          "score": 6,
+          "desc": "Lag2_sub1/STD/vig/idx=124"
+        },
+        "ioc_hits": 0,
+        "top_ioc": []
+      },
+      "Lag2_sub2": {
+        "best_direct": {
+          "score": 5,
+          "desc": "Lag2_sub2/STD/vig/idx=54"
+        },
+        "ioc_hits": 0,
+        "top_ioc": []
+      },
+      "Lag3_3_2": {
+        "best_direct": {
+          "score": 8,
+          "desc": "Lag3_3_2/STD/vig/idx=2824"
+        },
+        "ioc_hits": 0,
+        "top_ioc": []
+      },
+      "Lag3_3_1": {
+        "best_direct": {
+          "score": 7,
+          "desc": "Lag3_3_1/STD/vig/idx=11336"
+        },
+        "ioc_hits": 0,
+        "top_ioc": []
+      }
+    }
+  },
+  "part_c": {
+    "part": "C: 2x13 Folded-Alphabet 2D Vector Shift (p=1..12)",
+    "elapsed_sec": 0.02,
+    "total_configs": 240,
+    "best": {
+      "score": 14,
+      "cv": 1,
+      "desc": "2x13/KRY/beau/p=12"
+    }
+  }
+}

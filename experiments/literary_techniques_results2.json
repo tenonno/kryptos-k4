@@ -1,0 +1,92 @@
+[
+  {
+    "name": "Exp 6: Palimpsest Self-Reference & K0 Morse Binary Switch",
+    "elapsed_sec": 0.81,
+    "total_evals": 463920,
+    "best_overlay": {
+      "matches": 7,
+      "ioc": 0.03522,
+      "ll": -3.7892,
+      "source": "panel_ct@571",
+      "meta": "STD/vig/shift=10",
+      "sample": "QTHDMOGASKIIRKCKUNMYLEJSLUZYDHSNIPEXMQCCBCERJZWLILVZIWCFFWIFJVNPVRLSXCLROHZFASOVFWPGQWADERESBWWBZ"
+    },
+    "best_morse": {
+      "matches": 16,
+      "cv": 3,
+      "ioc": 0.03845,
+      "meta": "morse_adv10@29/STD/beau/p=11",
+      "key": "EGBOKLJLJOD",
+      "sample": "QDWKUWNXDEPDCMQVTJJJPEASTNORKBEASTVQNQVTCTWWZTEEIENXRQUHDJPBWJCRIRLIICLGWZPFIZKMQAHLGXTKXKEMXEILU"
+    }
+  },
+  {
+    "name": "Exp 7: Vowel / Consonant Dual-Channel Linguistic Masking",
+    "elapsed_sec": 0.29,
+    "total_evals": 3240,
+    "best": {
+      "matches": 13,
+      "cv": 1,
+      "ioc": 0.0,
+      "meta": "AEIOU/PT_drv/global/STD/beau+vig/p=3+6",
+      "keys": "OKG | CKCBLR",
+      "sample": ""
+    }
+  },
+  {
+    "name": "Exp 8: Antipodes (Mirror / Zipper-Fold / Self-Reverse Key)",
+    "elapsed_sec": 3.3,
+    "total_evals": 112368,
+    "best_perm": {
+      "matches": 16,
+      "cv": 4,
+      "ioc": 0.0363,
+      "ll": -3.9527,
+      "meta": "KRY/vig/S->T/p=11",
+      "key": "CROASQPKYDQ",
+      "sample": "WIIJZFDRMFWHADXYRDXNJEMSTNORTUFESTHOYDDUZXKNHZXONXRTQNBDAAFCPTIBEWLIZKLOVKCVKWPZZQZKQZYHPJRDBEYRS",
+      "evals": 132,
+      "transform": "fold_22_LR_RR_inv"
+    },
+    "best_selfkey": {
+      "matches": 6,
+      "ioc": 0.0451,
+      "meta": "self_fwd_rot39/STD/beau/sh=0",
+      "sample": "IHDOHZBBPMZBYNBZOBCJDSISHNSRTHBKICQRGHBWSUZCKNPHLUSSIDRFXBFOSGQISBUYUULNDEXQQGTMXJQBCTPCTZJQHKBIJ"
+    }
+  },
+  {
+    "name": "Exp 9: Ancient Greek Boustrophedon & Physical 4-Row Layout x Sub",
+    "elapsed_sec": 1.4,
+    "unique_routes": 221,
+    "total_evals": 31824,
+    "best": {
+      "matches": 16,
+      "cv": 4,
+      "ioc": 0.03887,
+      "ll": -3.7081,
+      "meta": "STD/vig/S->T/p=12",
+      "key": "HHQRJTNFEAFC",
+      "sample": "OMDVQMCFSGYISQDSTKVBGUCSTNOTTHEOSTLQCJCBVRMUSAOHDEEMZHJDJFWLRIYBJRTINPLOOKVONIOAELJQUEEQXVKJQOWIK",
+      "evals": 144,
+      "route": "phys4_bot2top_m0010"
+    }
+  },
+  {
+    "name": "Exp 10: Alternating Mode/Alphabet Hybrid & 2x13 Coordinate Mixing",
+    "elapsed_sec": 0.06,
+    "total_evals": 1934,
+    "best_alt": {
+      "matches": -1,
+      "cv": -1,
+      "ioc": 0.0,
+      "meta": ""
+    },
+    "best_coord": {
+      "matches": 14,
+      "ioc": 0.03522,
+      "meta": "2x13_KRY_add/p=12",
+      "sample": "AOZPMFIYZVUGTAQGXOOFIEZPJNORFXGASTEKICOEWWARRDLMISUHKGMDWPNINRLXERLPBMLOCKYLPTHVBQAAWGZVZVSZRDADE"
+    }
+  }
+]

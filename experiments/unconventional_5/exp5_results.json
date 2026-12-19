@@ -1,0 +1,270 @@
+{
+  "experiment": "unconventional_5_nonlinear_rotating_disk",
+  "rng_seed": 20261206,
+  "total_elapsed_sec": 122.21,
+  "part_a": {
+    "n_step_rules": 5049,
+    "n_cum_rules": 4862,
+    "n_dir_rules": 187,
+    "n_configs": 30294,
+    "s0_states_covered": 26,
+    "bijections_per_config": "26! (~4.03e26)",
+    "synthetic_tests": {
+      "passed": 8,
+      "total": 8,
+      "s0_invariance_verified": true,
+      "cases": [
+        {
+          "rule": "cum:rank:STD:+r+1",
+          "readout": "conj",
+          "alphabet": "STD",
+          "s0": 7,
+          "conflicts": 0,
+          "confirmations": 13,
+          "bc_to_ene_correct": 7,
+          "total_survivors_on_syn": 1
+        },
+        {
+          "rule": "cum:rank:KRY:-r+5",
+          "readout": "fwd",
+          "alphabet": "KRY",
+          "s0": 19,
+          "conflicts": 0,
+          "confirmations": 13,
+          "bc_to_ene_correct": 5,
+          "total_survivors_on_syn": 1
+        },
+        {
+          "rule": "cum:vc:AEIOU:sv=3,sc=1",
+          "readout": "conj",
+          "alphabet": "STD",
+          "s0": 13,
+          "conflicts": 0,
+          "confirmations": 10,
+          "bc_to_ene_correct": 6,
+          "total_survivors_on_syn": 1
+        },
+        {
+          "rule": "cum:parity:STD:e=2,o=5",
+          "readout": "inv",
+          "alphabet": "STD",
+          "s0": 22,
+          "conflicts": 0,
+          "confirmations": 13,
+          "bc_to_ene_correct": 5,
+          "total_survivors_on_syn": 1
+        },
+        {
+          "rule": "cum:morse_dash:2*m+1",
+          "readout": "conj",
+          "alphabet": "KRY",
+          "s0": 4,
+          "conflicts": 0,
+          "confirmations": 8,
+          "bc_to_ene_correct": 3,
+          "total_survivors_on_syn": 1
+        },
+        {
+          "rule": "cum:diff2:STD:+d+3",
+          "readout": "fwd",
+          "alphabet": "STD",
+          "s0": 11,
+          "conflicts": 0,
+          "confirmations": 14,
+          "bc_to_ene_correct": 6,
+          "total_survivors_on_syn": 1
+        },
+        {
+          "rule": "dir:rank:STD:+r",
+          "readout": "conj",
+          "alphabet": "STD",
+          "s0": 9,
+          "conflicts": 0,
+          "confirmations": 10,
+          "bc_to_ene_correct": 6,
+          "total_survivors_on_syn": 2
+        },
+        {
+          "rule": "dir:morse_len:3*m",
+          "readout": "inv",
+          "alphabet": "KRY",
+          "s0": 15,
+          "conflicts": 0,
+          "confirmations": 13,
+          "bc_to_ene_correct": 5,
+          "total_survivors_on_syn": 1
+        }
+      ]
+    },
+    "k4": {
+      "total_survivors": 0,
+      "global_min_conflicts": 8,
+      "per_mode_min_conflicts": {
+        "STD:conj": 8,
+        "STD:fwd": 10,
+        "STD:inv": 12,
+        "KRY:conj": 8,
+        "KRY:fwd": 13,
+        "KRY:inv": 14
+      },
+      "per_mode_survivors": {
+        "STD:conj": 0,
+        "STD:fwd": 0,
+        "STD:inv": 0,
+        "KRY:conj": 0,
+        "KRY:fwd": 0,
+        "KRY:inv": 0
+      },
+      "best_rule": {
+        "rule": "cum:morse_len:24*m+15",
+        "alphabet": "STD",
+        "readout": "conj",
+        "conflicts": 8,
+        "confirmations": 0,
+        "unique_x": 22,
+        "unique_y": 18,
+        "repeat_hits": 2,
+        "free_slots": 4,
+        "bc_to_ene_predicted": 0,
+        "bc_to_ene_correct": 0
+      },
+      "survivors_detail": []
+    },
+    "controls": {
+      "n_shuffles": 250,
+      "min_conflicts_mean": 7.512,
+      "min_conflicts_median": 8.0,
+      "min_conflicts_min": 5,
+      "min_conflicts_max": 9,
+      "total_survivors_across_controls": 0,
+      "controls_with_any_survivor": 0,
+      "p_value_min_conflicts": 0.8884462151394422,
+      "per_mode_p_value": {
+        "STD:conj": 0.6334661354581673,
+        "STD:fwd": 0.5338645418326693,
+        "STD:inv": 0.2350597609561753,
+        "KRY:conj": 0.6215139442231076,
+        "KRY:fwd": 0.8884462151394422,
+        "KRY:inv": 0.9800796812749004
+      }
+    },
+    "elapsed_sec": 14.6
+  },
+  "part_b": {
+    "n_readouts": 56,
+    "synthetic_tests": {
+      "passed": 8,
+      "total": 8
+    },
+    "k4": {
+      "single_notch": {
+        "trajectories_per_readout": 50700,
+        "total_configs": 2839200,
+        "shift_best_matches": 7,
+        "shift_best_readout": "shift:STD:Vig",
+        "shift_survivors": 0,
+        "rotor1_best_matches": 8,
+        "rotor1_best_readout": "rotor1:TUTANKHAMUN",
+        "rotor1_survivors": 0,
+        "overall_best_matches": 8,
+        "overall_survivors": 0
+      },
+      "double_notch": {
+        "trajectories_per_readout": 177450,
+        "total_configs": 9937200,
+        "shift_best_matches": 7,
+        "shift_best_readout": "shift:STD:Var",
+        "shift_survivors": 0,
+        "rotor1_best_matches": 8,
+        "rotor1_best_readout": "rotor1:TUTANKHAMUN",
+        "rotor1_survivors": 0,
+        "overall_best_matches": 8,
+        "overall_survivors": 0
+      },
+      "ct_trigger": {
+        "trajectories_per_readout": 50700,
+        "total_configs": 2839200,
+        "shift_best_matches": 8,
+        "shift_best_readout": "shift:KRY:Var",
+        "shift_survivors": 0,
+        "rotor1_best_matches": 8,
+        "rotor1_best_readout": "rotor1:MESSAGE",
+        "rotor1_survivors": 0,
+        "overall_best_matches": 8,
+        "overall_survivors": 0
+      },
+      "pt_trigger": {
+        "trajectories_per_readout": 1318200,
+        "total_configs": 73819200,
+        "shift_best_matches": 8,
+        "shift_best_readout": "shift:STD:Vig",
+        "shift_survivors": 0,
+        "rotor1_best_matches": 8,
+        "rotor1_best_readout": "rotor1:TUTANKHAMUN",
+        "rotor1_survivors": 0,
+        "overall_best_matches": 8,
+        "overall_survivors": 0
+      }
+    },
+    "controls": {
+      "single_notch": {
+        "n_shuffles": 50,
+        "mean_best": 7.1,
+        "median_best": 7.0,
+        "max_best": 9,
+        "total_survivors": 0,
+        "p_value": 0.2549019607843137
+      },
+      "double_notch": {
+        "n_shuffles": 50,
+        "mean_best": 7.22,
+        "median_best": 7.0,
+        "max_best": 9,
+        "total_survivors": 0,
+        "p_value": 0.29411764705882354
+      },
+      "ct_trigger": {
+        "n_shuffles": 50,
+        "mean_best": 7.5,
+        "median_best": 7.0,
+        "max_best": 9,
+        "total_survivors": 0,
+        "p_value": 0.45098039215686275
+      },
+      "pt_trigger": {
+        "n_shuffles": 50,
+        "mean_best": 8.44,
+        "median_best": 8.0,
+        "max_best": 10,
+        "total_survivors": 0,
+        "p_value": 1.0
+      }
+    },
+    "elapsed_sec": 36.78
+  },
+  "part_c": {
+    "n_wirings": 100,
+    "n_pt_rules": 4966,
+    "phase_pairs_per_rule": 676,
+    "total_configs": 335701600,
+    "synthetic_tests": {
+      "passed": 5,
+      "total": 5
+    },
+    "k4": {
+      "best_matches": 10,
+      "best_wiring": "CHARLIE:fwd",
+      "best_rule": "pt:morse_len:2*m+9",
+      "survivors": 0
+    },
+    "controls": {
+      "n_shuffles": 100,
+      "mean_best": 9.3,
+      "median_best": 9.0,
+      "max_best": 11,
+      "total_survivors": 0,
+      "p_value": 0.3564356435643564
+    },
+    "elapsed_sec": 70.81
+  }
+}

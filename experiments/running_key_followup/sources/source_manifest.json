@@ -1,0 +1,540 @@
+{
+  "cache_dir": "%TEMP%\\k4_sources_rk_cache",
+  "raw_files": {
+    "ike_1959.html": {
+      "url": "https://www.presidency.ucsb.edu/documents/remarks-the-cornerstone-laying-ceremony-for-the-central-intelligence-agency-building",
+      "bytes": 64701,
+      "sha256": "01957a9e49a671fe0ce32083599e737e5de0aab9541a1902dde34c3882a40c99"
+    },
+    "jfk_1961.html": {
+      "url": "https://www.presidency.ucsb.edu/documents/remarks-upon-presenting-award-allen-w-dulles",
+      "bytes": 65337,
+      "sha256": "a4b56d14f919e1f9da6e017e78f5f7c19ce98cf65f2239ff0b0c4d44d3d7c5ac"
+    },
+    "tomboftutankhame00cart_1_djvu.xml": {
+      "url": "https://archive.org/download/tomboftutankhame00cart_1/tomboftutankhame00cart_1_djvu.xml",
+      "bytes": 5333993,
+      "sha256": "3d1cbf74f800dbef67bfa3873f6f912783b80ecf06c4b1e7db54a9868807f09c"
+    },
+    "tomboftutankhame01cart_djvu.xml": {
+      "url": "https://archive.org/download/tomboftutankhame01cart/tomboftutankhame01cart_djvu.xml",
+      "bytes": 5326479,
+      "sha256": "884d270bc99a4ebe12a58e4a3f937332a10210afef6740c1dc2861782facf90c"
+    },
+    "tomboftutankhame01cart_djvu.txt": {
+      "url": "https://archive.org/download/tomboftutankhame01cart/tomboftutankhame01cart_djvu.txt",
+      "bytes": 437028,
+      "sha256": "f2bfdb3fc4098344f01338b2b1bee3c4626c3feb14f70e02384fc9b3b155d477"
+    },
+    "17094_djvu.txt": {
+      "url": "https://archive.org/download/in.gov.ignca.17094/17094_djvu.txt",
+      "bytes": 431150,
+      "sha256": "e7904dde8d1316f8bd71612135ad85cf71c8f442a80604bd5c4245d40ffe1eff"
+    }
+  },
+  "sources": {
+    "cia_ike_1959_cornerstone": {
+      "candidate_group": "Candidate 1 (NEW \u2014 CIA Establishment-Era Langley Remarks)",
+      "provenance_tier": "Institutional / site-specific pre-1990 public domain (NOT direct artist testimony)",
+      "title": "Dwight D. Eisenhower, Remarks at the Cornerstone-Laying Ceremony for the CIA Building, Langley, VA",
+      "date": "1959-11-03",
+      "raw_file": "ike_1959.html",
+      "available_by_1990": true,
+      "overlap_prior": "None (not in H14/H28/carter/german_and_books/pd_corpus/wave_next_4)",
+      "representations": {
+        "alpha_clean": {
+          "file": "%TEMP%\\k4_sources_rk_cache\\normalized\\cia_ike_1959_cornerstone_alpha.txt",
+          "chars": 1791,
+          "sha256": "9a77cbcc4658679c796943b3cacea13359d3638b9811fe1c526cc71034482f03"
+        },
+        "sanborn_x_period": {
+          "file": "%TEMP%\\k4_sources_rk_cache\\normalized\\cia_ike_1959_cornerstone_sanborn_x.txt",
+          "chars": 1811,
+          "sha256": "1a7f195e0d0261f8f1f6a5f81bc84eb9d1f56db24d30eb99fb6fc87e855a0060",
+          "x_period_insertions": 20,
+          "numeral_expansions": 0
+        }
+      }
+    },
+    "cia_jfk_1961_hq_dulles": {
+      "candidate_group": "Candidate 1 (NEW \u2014 CIA Establishment-Era Langley Remarks)",
+      "provenance_tier": "Institutional / site-specific pre-1990 public domain (NOT direct artist testimony)",
+      "title": "John F. Kennedy, Remarks Upon Presenting an Award to Allen W. Dulles, CIA HQ, Langley, VA",
+      "date": "1961-11-28",
+      "raw_file": "jfk_1961.html",
+      "available_by_1990": true,
+      "overlap_prior": "None (not in H14/H28/carter/german_and_books/pd_corpus/wave_next_4)",
+      "representations": {
+        "alpha_clean": {
+          "file": "%TEMP%\\k4_sources_rk_cache\\normalized\\cia_jfk_1961_hq_dulles_alpha.txt",
+          "chars": 2326,
+          "sha256": "237a623d82502a42fe9f95967aae1953ef98fc3373ca9bb1b7c47a3b2e148b06"
+        },
+        "sanborn_x_period": {
+          "file": "%TEMP%\\k4_sources_rk_cache\\normalized\\cia_jfk_1961_hq_dulles_sanborn_x.txt",
+          "chars": 2346,
+          "sha256": "f62c2899b2021a1de1d64d036d8f27a981de96aab74bb343d7d8fe7ccd0dfba2",
+          "x_period_insertions": 20,
+          "numeral_expansions": 0
+        }
+      }
+    },
+    "carter_toronto_1923": {
+      "candidate_group": "Candidate 2 (Existing Book \u2014 NEW 3rd Independent 1923 Scan & Cross-Edition Audit)",
+      "provenance_tier": "Direct artist / K3 textual source (Tier 1 verified in K3); NOT claimed as a new book",
+      "title": "Howard Carter & A. C. Mace, The Tomb of Tut-Ankh-Amen, Vol. I (Cassell & Co., London/NY, 1923; Univ. of Toronto Robarts scan)",
+      "date": "1923",
+      "raw_file": "tomboftutankhame01cart_djvu.xml",
+      "available_by_1990": true,
+      "overlap_prior": "Book Vol. I scanned in carter_volume_rk (Doran MIT & IGNCA raw); this 3rd independent scan (tomboftutankhame01cart) and cross-edition OCR audit are new",
+      "xml_cleaning": {
+        "total_xml_leaves": 390,
+        "body_leaf_range": [
+          1,
+          390
+        ],
+        "included_leaves": 220,
+        "skipped_leaves": 170
+      },
+      "representations": {
+        "alpha_clean": {
+          "file": "%TEMP%\\k4_sources_rk_cache\\normalized\\carter_toronto_1923_alpha.txt",
+          "chars": 273429,
+          "sha256": "a63fca46a365d55d2b352f13988df2227b7f47fd14f66eef447368ea56b62240"
+        },
+        "sanborn_x_period": {
+          "file": "%TEMP%\\k4_sources_rk_cache\\normalized\\carter_toronto_1923_sanborn_x.txt",
+          "chars": 275570,
+          "sha256": "5cbdeb477bcedbbe9e7d69e3ef9d8567c743af474d866cdf6e20fdc9c1ea76a7",
+          "x_period_insertions": 2141,
+          "numeral_expansions": 0
+        },
+        "raw_djvu_alpha": {
+          "file": "%TEMP%\\k4_sources_rk_cache\\normalized\\carter_toronto_1923_raw_alpha.txt",
+          "chars": 287513,
+          "sha256": "19594183a1822fa9bf526f15b39246698aab867a8d4e734719434404b5d5d7d9"
+        }
+      }
+    },
+    "carter_doran_1923_sanborn_repr": {
+      "candidate_group": "Candidate 3 (Existing Book \u2014 NEW Sanborn-Convention Hand-Transcription Representations)",
+      "provenance_tier": "Direct artist / K3 textual source + direct artist K2/K3 transcription conventions (Tier 1); NOT claimed as a new book",
+      "title": "Howard Carter & A. C. Mace, The Tomb of Tut-Ankh-Amen, Vol. I (Doran 1923 MIT XML, Sanborn X-period & spelled-numeral representations)",
+      "date": "1923",
+      "raw_file": "tomboftutankhame00cart_1_djvu.xml",
+      "available_by_1990": true,
+      "overlap_prior": "Plain A-Z baseline tested in carter_volume_rk; Sanborn X-period, spelled-numeral, and combined representations are new",
+      "doran_sections_count": 15,
+      "representations": {
+        "alpha_clean_baseline": {
+          "file": "%TEMP%\\k4_sources_rk_cache\\normalized\\carter_doran_1923_alpha.txt",
+          "chars": 261680,
+          "sha256": "3c3500e2359f26e3b68e137063d103f0be700497297f58a23226a28aa1f6fe42"
+        },
+        "sanborn_x_period": {
+          "file": "%TEMP%\\k4_sources_rk_cache\\normalized\\carter_doran_1923_sanborn_x.txt",
+          "chars": 263811,
+          "sha256": "0b965d6b4a033c0939d4d7d45e5c2002cee832fc042e0669728a1cbaefc3977b",
+          "x_period_insertions": 2131,
+          "numeral_expansions": 0
+        },
+        "sanborn_spelled_nums": {
+          "file": "%TEMP%\\k4_sources_rk_cache\\normalized\\carter_doran_1923_sanborn_num.txt",
+          "chars": 264217,
+          "sha256": "c578ffb0b6a042bd0c3d1374a256ceb8942df876efb083ec2a5d6739039365ed",
+          "x_period_insertions": 0,
+          "numeral_expansions": 233
+        },
+        "sanborn_x_and_nums": {
+          "file": "%TEMP%\\k4_sources_rk_cache\\normalized\\carter_doran_1923_sanborn_xnum.txt",
+          "chars": 266358,
+          "sha256": "1e783090bee2ee7c14c6933aba315c0b5eab89848d49d78087bebbb96ba8a304",
+          "x_period_insertions": 2141,
+          "numeral_expansions": 233
+        }
+      }
+    },
+    "carter_ignca_1923_reference": {
+      "candidate_group": "Reference Scan for Cross-Edition Audit (Cassell 1923 IGNCA)",
+      "raw_file": "17094_djvu.txt",
+      "representations": {
+        "raw_djvu_alpha": {
+          "file": "%TEMP%\\k4_sources_rk_cache\\normalized\\carter_ignca_1923_raw_alpha.txt",
+          "chars": 283107,
+          "sha256": "6c06ff26138a2c9e89ca72249e09a8739b5057bbff740cfd4e4bb29320b1dc1c"
+        }
+      }
+    }
+  },
+  "cross_edition_ocr_audit": {
+    "summary": {
+      "toronto": {
+        "total_aligned_chars": 22000,
+        "substitution_per_1k": 1.273,
+        "insertion_per_1k": 12.682,
+        "deletion_per_1k": 14.364,
+        "indel_per_1k": 27.045,
+        "total_edit_per_1k": 28.318,
+        "exact_match_rate": 0.984364
+      },
+      "ignca": {
+        "total_aligned_chars": 18000,
+        "substitution_per_1k": 31.444,
+        "insertion_per_1k": 58.222,
+        "deletion_per_1k": 38.333,
+        "indel_per_1k": 96.556,
+        "total_edit_per_1k": 128.0,
+        "exact_match_rate": 0.930222
+      }
+    },
+    "windows": [
+      {
+        "label": "Ch_V_breach",
+        "doran_offset": 131135,
+        "ref_len": 2000,
+        "toronto": {
+          "aligned": true,
+          "offset": 138633,
+          "cand_len": 1999,
+          "equal": 1998,
+          "replace": 1,
+          "insert": 0,
+          "delete": 1,
+          "edit_rate_per_1k": 1.0,
+          "examples": [
+            "-NDWTASE",
+            "DBOWDOFMO->DBOWLOFMO"
+          ]
+        },
+        "ignca": {
+          "aligned": true,
+          "offset": 137027,
+          "cand_len": 2095,
+          "equal": 1940,
+          "replace": 51,
+          "insert": 104,
+          "delete": 9,
+          "edit_rate_per_1k": 82.0,
+          "examples": [
+            "-SLOW",
+            "SLOWLYDE->LOIVLYDE",
+            "HEDTHEREM->HEDTIIEREM"
+          ]
+        }
+      },
+      {
+        "label": "Preface",
+        "doran_offset": 2000,
+        "ref_len": 2000,
+        "toronto": {
+          "aligned": true,
+          "offset": 5344,
+          "cand_len": 2000,
+          "equal": 1757,
+          "replace": 18,
+          "insert": 225,
+          "delete": 225,
+          "edit_rate_per_1k": 234.0,
+          "examples": [
+            "-ESTVOAPPTOXVANNEXEOOAIDDOORWAYATOANTECHAMBERHHZTOPOFCOR",
+            "-FCORNICEONDDOORWAYSEPULCHRALLIALLSHRINEWITHINTHESEPULCHREIPIOOASSAGEDVNROTOIAAPPROXDOORWAYSTAINASEENTRANCESIXTEENSTEPSPARTITIONWALLSEALEDDOORSSCALEIOOOAINMET",
+            "-INMETRESKETCHPLANOFTHETOMBKNPAR"
+          ]
+        },
+        "ignca": {
+          "aligned": true,
+          "offset": 2584,
+          "cand_len": 2000,
+          "equal": 1620,
+          "replace": 81,
+          "insert": 299,
+          "delete": 299,
+          "edit_rate_per_1k": 339.5,
+          "examples": [
+            "+ANEXT",
+            "NARYINFLUENC->NARYMDUENC",
+            "UCHMISTAK->UCHMLSTAK"
+          ]
+        }
+      },
+      {
+        "label": "Intro_Burghclere",
+        "doran_offset": 25000,
+        "ref_len": 2000,
+        "toronto": {
+          "aligned": true,
+          "offset": 32319,
+          "cand_len": 2000,
+          "equal": 1998,
+          "replace": 2,
+          "insert": 0,
+          "delete": 0,
+          "edit_rate_per_1k": 1.0,
+          "examples": [
+            "YTHEBOPSD->YTHEROPSD",
+            "LIANHIVIE->LIANRIVIE"
+          ]
+        },
+        "ignca": {
+          "aligned": true,
+          "offset": 28420,
+          "cand_len": 2019,
+          "equal": 1937,
+          "replace": 45,
+          "insert": 37,
+          "delete": 18,
+          "edit_rate_per_1k": 50.0,
+          "examples": [
+            "OFLONDOND->OFLOUDOND",
+            "KWITHCRAM->KWITLICRAM",
+            "+DINSLOR"
+          ]
+        }
+      },
+      {
+        "label": "Ch_I",
+        "doran_offset": 65000,
+        "ref_len": 2000,
+        "toronto": {
+          "aligned": true,
+          "offset": 72335,
+          "cand_len": 1999,
+          "equal": 1995,
+          "replace": 3,
+          "insert": 1,
+          "delete": 2,
+          "edit_rate_per_1k": 3.0,
+          "examples": [
+            "+HEWH",
+            "EWDIOLEC->HEWHOLEC",
+            "GALISEHIS->GALIZEHIS"
+          ]
+        },
+        "ignca": {
+          "aligned": true,
+          "offset": 69064,
+          "cand_len": 2000,
+          "equal": 1750,
+          "replace": 91,
+          "insert": 159,
+          "delete": 159,
+          "edit_rate_per_1k": 204.5,
+          "examples": [
+            "+IEWH",
+            "EWDIOLEC->IEWHOLEC",
+            "ANDWEMAYB->ANDWCMAYB"
+          ]
+        }
+      },
+      {
+        "label": "Ch_II",
+        "doran_offset": 78000,
+        "ref_len": 2000,
+        "toronto": {
+          "aligned": true,
+          "offset": 85333,
+          "cand_len": 2003,
+          "equal": 1998,
+          "replace": 2,
+          "insert": 3,
+          "delete": 0,
+          "edit_rate_per_1k": 2.5,
+          "examples": [
+            "HOREMHEBIN->HORERNFFIEBIN"
+          ]
+        },
+        "ignca": {
+          "aligned": true,
+          "offset": 82540,
+          "cand_len": 2000,
+          "equal": 1860,
+          "replace": 83,
+          "insert": 57,
+          "delete": 57,
+          "edit_rate_per_1k": 98.5,
+          "examples": [
+            "THEWOR->LIEWOR",
+            "ERBEALLOW->ERBEOLLTI",
+            "EALLOWEDA->EOLLTIWCDA"
+          ]
+        }
+      },
+      {
+        "label": "Ch_III",
+        "doran_offset": 95000,
+        "ref_len": 2000,
+        "toronto": {
+          "aligned": true,
+          "offset": 102342,
+          "cand_len": 2002,
+          "equal": 1955,
+          "replace": 0,
+          "insert": 47,
+          "delete": 45,
+          "edit_rate_per_1k": 46.0,
+          "examples": [
+            "-TEDBRUCETRAVELSTODISCOVERTHESOURCEOFTHENILEVOLIPTHE",
+            "+EACIBRUCETRAVELSTODISCOVERTHESOURCEOFTHENILEVOLIPQUA",
+            "+EMNIONB"
+          ]
+        },
+        "ignca": {
+          "aligned": true,
+          "offset": 100046,
+          "cand_len": 2000,
+          "equal": 1790,
+          "replace": 90,
+          "insert": 120,
+          "delete": 120,
+          "edit_rate_per_1k": 165.0,
+          "examples": [
+            "DEOFTHECLI->DEOFUIECLI",
+            "NARRIVINGA->NARRHINGA",
+            "BOATHETHO->BOATLIETLI"
+          ]
+        }
+      },
+      {
+        "label": "Ch_IV",
+        "doran_offset": 110000,
+        "ref_len": 2000,
+        "toronto": {
+          "aligned": true,
+          "offset": 117468,
+          "cand_len": 2000,
+          "equal": 1998,
+          "replace": 2,
+          "insert": 0,
+          "delete": 0,
+          "edit_rate_per_1k": 1.0,
+          "examples": [
+            "RALISATIO->RALIZATIO",
+            "ONELVANDU->ONELYANDU"
+          ]
+        },
+        "ignca": {
+          "aligned": true,
+          "offset": 115219,
+          "cand_len": 2048,
+          "equal": 1948,
+          "replace": 41,
+          "insert": 59,
+          "delete": 11,
+          "edit_rate_per_1k": 55.5,
+          "examples": [
+            "+HOFOTTRPREFATORYWORKATTHEBESTHE",
+            "NNERVALLE->NNERTALLE",
+            "BLECHANCE->BLECLIANCE"
+          ]
+        }
+      },
+      {
+        "label": "Ch_VI",
+        "doran_offset": 136000,
+        "ref_len": 2000,
+        "toronto": {
+          "aligned": true,
+          "offset": 143496,
+          "cand_len": 2003,
+          "equal": 2000,
+          "replace": 0,
+          "insert": 3,
+          "delete": 0,
+          "edit_rate_per_1k": 1.5,
+          "examples": [
+            "+SUCIOOCEE"
+          ]
+        },
+        "ignca": {
+          "aligned": false
+        }
+      },
+      {
+        "label": "Ch_VIII",
+        "doran_offset": 172000,
+        "ref_len": 2000,
+        "toronto": {
+          "aligned": true,
+          "offset": 179506,
+          "cand_len": 2000,
+          "equal": 2000,
+          "replace": 0,
+          "insert": 0,
+          "delete": 0,
+          "edit_rate_per_1k": 0.0,
+          "examples": []
+        },
+        "ignca": {
+          "aligned": true,
+          "offset": 179416,
+          "cand_len": 2061,
+          "equal": 1936,
+          "replace": 53,
+          "insert": 72,
+          "delete": 11,
+          "edit_rate_per_1k": 68.0,
+          "examples": [
+            "THECROWDO->THECTOIVD",
+            "ECROWDOFC->ECTOIVDOFC",
+            "DOFCURIOUS->DOFCMIOUS"
+          ]
+        }
+      },
+      {
+        "label": "Ch_X",
+        "doran_offset": 215000,
+        "ref_len": 2000,
+        "toronto": {
+          "aligned": true,
+          "offset": 222513,
+          "cand_len": 1999,
+          "equal": 1999,
+          "replace": 0,
+          "insert": 0,
+          "delete": 1,
+          "edit_rate_per_1k": 0.5,
+          "examples": [
+            "-OMEITIM"
+          ]
+        },
+        "ignca": {
+          "aligned": false
+        }
+      },
+      {
+        "label": "Ch_XI",
+        "doran_offset": 242000,
+        "ref_len": 2000,
+        "toronto": {
+          "aligned": true,
+          "offset": 249516,
+          "cand_len": 1958,
+          "equal": 1958,
+          "replace": 0,
+          "insert": 0,
+          "delete": 42,
+          "edit_rate_per_1k": 21.0,
+          "examples": [
+            "-TITSFAL",
+            "-OWNANDTHENTAKINGONEOFTHEPORTABLELIGHTSIEDGEDCAU"
+          ]
+        },
+        "ignca": {
+          "aligned": true,
+          "offset": 251512,
+          "cand_len": 2135,
+          "equal": 1963,
+          "replace": 31,
+          "insert": 141,
+          "delete": 6,
+          "edit_rate_per_1k": 89.0,
+          "examples": [
+            "-TITSFAL",
+            "-ANDILIF",
+            "RWHOTRANS->RWHOIRANS"
+          ]
+        }
+      }
+    ]
+  }
+}

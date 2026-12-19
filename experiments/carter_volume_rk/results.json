@@ -1,0 +1,927 @@
+{
+  "experiment": "carter_volume_rk",
+  "k4_constants": {
+    "ciphertext_len": 97,
+    "berlincock_0idx": [
+      63,
+      74
+    ],
+    "eastnortheast_0idx": [
+      21,
+      34
+    ],
+    "ranking_rule": "Rank strictly by BERLINCLOCK (0-based 63..73, len 11); report all top ties' EASTNORTHEAST (0-based 21..33, len 13) scores; both blocks treated as exploratory, not newly blind."
+  },
+  "corpus_manifest": {
+    "source_files": {
+      "tomboftutankhame00cart_1_djvu.xml": {
+        "url": "https://archive.org/download/tomboftutankhame00cart_1/tomboftutankhame00cart_1_djvu.xml",
+        "bytes": 5333993,
+        "sha256": "3d1cbf74f800dbef67bfa3873f6f912783b80ecf06c4b1e7db54a9868807f09c"
+      },
+      "tomboftutankhame00cart_1_djvu.txt": {
+        "url": "https://archive.org/download/tomboftutankhame00cart_1/tomboftutankhame00cart_1_djvu.txt",
+        "bytes": 436201,
+        "sha256": "05e90d80a0e4469f523156381764c219b571c656d83360fed2dfabbbdaf12f46"
+      },
+      "tomboftutankhame00cart_1_page_numbers.json": {
+        "url": "https://archive.org/download/tomboftutankhame00cart_1/tomboftutankhame00cart_1_page_numbers.json",
+        "bytes": 66992,
+        "sha256": "f2e26b646941796437ed54228f8e63bd0ea329f5fdffe775c3d90505f3f061b4"
+      },
+      "17094_djvu.txt": {
+        "url": "https://archive.org/download/in.gov.ignca.17094/17094_djvu.txt",
+        "bytes": 431150,
+        "sha256": "e7904dde8d1316f8bd71612135ad85cf71c8f442a80604bd5c4245d40ffe1eff"
+      },
+      "pg59783.txt": {
+        "url": "https://www.gutenberg.org/cache/epub/59783/pg59783.txt",
+        "bytes": 154822,
+        "sha256": "ebb4eb13b2a71641ef1e933b22e0ba6f7d823d35b1690cd545de50df9813f1ce"
+      }
+    },
+    "whole_volume_clean": {
+      "total_chars": 261680,
+      "cleaned_sha256": "c92f284252490b67dac39e16fba6e769da249e4ed683f9126869491cd1726073",
+      "leaves_kept": 247,
+      "leaves_skipped_in_span": 85,
+      "headers_stripped": 274,
+      "running_header_y_max": 280,
+      "sections": [
+        {
+          "section": "Dedication",
+          "start": 0,
+          "end": 456,
+          "chars": 456,
+          "leaves_kept": 1
+        },
+        {
+          "section": "Preface",
+          "start": 456,
+          "end": 11777,
+          "chars": 11321,
+          "leaves_kept": 11
+        },
+        {
+          "section": "Introduction (Lady Burghclere)",
+          "start": 11777,
+          "end": 63188,
+          "chars": 51411,
+          "leaves_kept": 42
+        },
+        {
+          "section": "Chapter I: The King and the Queen",
+          "start": 63188,
+          "end": 73655,
+          "chars": 10467,
+          "leaves_kept": 9
+        },
+        {
+          "section": "Chapter II: The Valley and the Tomb",
+          "start": 73655,
+          "end": 90310,
+          "chars": 16655,
+          "leaves_kept": 14
+        },
+        {
+          "section": "Chapter III: The Valley in Modern Times",
+          "start": 90310,
+          "end": 105062,
+          "chars": 14752,
+          "leaves_kept": 12
+        },
+        {
+          "section": "Chapter IV: Our Prefatory Work at Thebes",
+          "start": 105062,
+          "end": 118921,
+          "chars": 13859,
+          "leaves_kept": 12
+        },
+        {
+          "section": "Chapter V: The Finding of the Tomb",
+          "start": 118921,
+          "end": 132233,
+          "chars": 13312,
+          "leaves_kept": 12
+        },
+        {
+          "section": "Chapter VI: A Preliminary Investigation",
+          "start": 132233,
+          "end": 149313,
+          "chars": 17080,
+          "leaves_kept": 14
+        },
+        {
+          "section": "Chapter VII: A Survey of the Antechamber",
+          "start": 149313,
+          "end": 166040,
+          "chars": 16727,
+          "leaves_kept": 14
+        },
+        {
+          "section": "Chapter VIII: Clearing the Antechamber",
+          "start": 166040,
+          "end": 190134,
+          "chars": 24094,
+          "leaves_kept": 20
+        },
+        {
+          "section": "Chapter IX: Visitors and the Press",
+          "start": 190134,
+          "end": 203020,
+          "chars": 12886,
+          "leaves_kept": 11
+        },
+        {
+          "section": "Chapter X: Work in the Laboratory",
+          "start": 203020,
+          "end": 238824,
+          "chars": 35804,
+          "leaves_kept": 29
+        },
+        {
+          "section": "Chapter XI: The Opening of the Sealed Door",
+          "start": 238824,
+          "end": 252061,
+          "chars": 13237,
+          "leaves_kept": 11
+        },
+        {
+          "section": "Appendix: Description of the Objects",
+          "start": 252061,
+          "end": 261680,
+          "chars": 9619,
+          "leaves_kept": 35
+        }
+      ]
+    },
+    "raw_djvu_alpha": {
+      "total_chars": 284914,
+      "cleaned_sha256": "2e398a0b57f6ce5f0d16710e968fd4da7fa5662981474212a345376b7d996865"
+    },
+    "smith_1923_control": {
+      "title": "G. Elliot Smith, Tutankhamen and the Discovery of His Tomb (1923, PG #59783)",
+      "url": "https://www.gutenberg.org/cache/epub/59783/pg59783.txt",
+      "total_chars": 102002,
+      "cleaned_sha256": "314e581babfe3be17521f922dab4ef8c7435cc01170355a7be23f13071199629"
+    },
+    "sanity_checks": {
+      "breach_passage_intact_across_p141_p142_break": true,
+      "breach_passage_offset": 132071
+    }
+  },
+  "primary_doran_1923_clean": {
+    "text_len": 261680,
+    "num_unique_windows": 261584,
+    "num_oriented_windows": 523168,
+    "num_total_evaluations": 3139008,
+    "scan_ms": 29,
+    "max_bc": 6,
+    "num_top_ties": 4,
+    "num_unique_top_tie_windows": 4,
+    "best_ene_among_top_ties": 1,
+    "max_total_24": 8,
+    "unique_windows_by_best_bc": [
+      1030,
+      105853,
+      128875,
+      23786,
+      1937,
+      99,
+      4,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "per_variant_orientation": [
+      {
+        "variant": "STD/vigenere",
+        "orientation": "fwd",
+        "max_bc": 5,
+        "max_total_24": 7,
+        "bc_hist": [
+          169152,
+          75811,
+          14670,
+          1782,
+          162,
+          7,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "variant": "STD/vigenere",
+        "orientation": "rev",
+        "max_bc": 5,
+        "max_total_24": 7,
+        "bc_hist": [
+          170851,
+          72459,
+          16233,
+          1906,
+          133,
+          2,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "variant": "STD/beaufort",
+        "orientation": "fwd",
+        "max_bc": 5,
+        "max_total_24": 7,
+        "bc_hist": [
+          164698,
+          79591,
+          15571,
+          1600,
+          119,
+          5,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "variant": "STD/beaufort",
+        "orientation": "rev",
+        "max_bc": 6,
+        "max_total_24": 8,
+        "bc_hist": [
+          166766,
+          76010,
+          16557,
+          2099,
+          145,
+          6,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "variant": "STD/variant",
+        "orientation": "fwd",
+        "max_bc": 5,
+        "max_total_24": 6,
+        "bc_hist": [
+          183113,
+          67449,
+          10101,
+          883,
+          37,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "variant": "STD/variant",
+        "orientation": "rev",
+        "max_bc": 5,
+        "max_total_24": 6,
+        "bc_hist": [
+          185649,
+          62991,
+          11494,
+          1329,
+          117,
+          4,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "variant": "KRYPTOS/vigenere",
+        "orientation": "fwd",
+        "max_bc": 6,
+        "max_total_24": 8,
+        "bc_hist": [
+          139636,
+          92560,
+          25046,
+          3951,
+          357,
+          31,
+          3,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "variant": "KRYPTOS/vigenere",
+        "orientation": "rev",
+        "max_bc": 5,
+        "max_total_24": 7,
+        "bc_hist": [
+          139860,
+          92066,
+          25374,
+          3870,
+          382,
+          32,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "variant": "KRYPTOS/beaufort",
+        "orientation": "fwd",
+        "max_bc": 4,
+        "max_total_24": 7,
+        "bc_hist": [
+          168213,
+          78666,
+          13479,
+          1171,
+          55,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "variant": "KRYPTOS/beaufort",
+        "orientation": "rev",
+        "max_bc": 5,
+        "max_total_24": 8,
+        "bc_hist": [
+          170325,
+          75272,
+          14057,
+          1758,
+          167,
+          5,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "variant": "KRYPTOS/variant",
+        "orientation": "fwd",
+        "max_bc": 5,
+        "max_total_24": 6,
+        "bc_hist": [
+          150918,
+          88115,
+          19839,
+          2547,
+          160,
+          5,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "variant": "KRYPTOS/variant",
+        "orientation": "rev",
+        "max_bc": 5,
+        "max_total_24": 7,
+        "bc_hist": [
+          150021,
+          89397,
+          19906,
+          2151,
+          108,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    ],
+    "top_ties": [
+      {
+        "start": 246816,
+        "orientation": "fwd",
+        "variant": "KRYPTOS/vigenere",
+        "bc_score": 6,
+        "ene_score": 1,
+        "total_24": 7,
+        "key_97": "NTHECENTRALPORTIONOFITCONSISTEDOFALARGESHRINESHAPEDCHESTCOMPLETELYOVERLAIDWITHGOLDANDSURMOUNTEDBY",
+        "pt_97": "FTFJFQORFATHPORYDNPVBBBVPHOWWBPUQZHWVLCKYNLGKQEMQVQAFSISSYOFYRTBERLBNLBOHJKXSFFNGSYLOAOQVJFYAIZZZ",
+        "pt_bc_slice": "BERLBNLBOHJ",
+        "pt_ene_slice": "BBVPHOWWBPUQZ",
+        "python_verified": true,
+        "location": {
+          "sections": [
+            "Chapter XI: The Opening of the Sealed Door"
+          ],
+          "leaves": [
+            303
+          ],
+          "printed_pages": [
+            "251"
+          ],
+          "ia_page_urls": [
+            "https://archive.org/details/tomboftutankhame00cart_1/page/n302/mode/1up"
+          ],
+          "raw_ocr_lines": [
+            {
+              "leaf": 303,
+              "page": "251",
+              "start": 246801,
+              "end": 246841,
+              "text": "der  and  admiration.  The  central  portion  of  it  con\u00ac"
+            },
+            {
+              "leaf": 303,
+              "page": "251",
+              "start": 246841,
+              "end": 246886,
+              "text": "sisted  of  a  large  shrine-shaped  chest,  completely  over\u00ac"
+            },
+            {
+              "leaf": 303,
+              "page": "251",
+              "start": 246886,
+              "end": 246929,
+              "text": "laid  with  gold,  and  surmounted  by  a  cornice  of  sacred"
+            }
+          ]
+        }
+      },
+      {
+        "start": 68908,
+        "orientation": "rev",
+        "variant": "STD/beaufort",
+        "bc_score": 6,
+        "ene_score": 0,
+        "total_24": 6,
+        "key_97": "NASELPMETEHTDEWODNEERISEIRAUTCNASRIEHTDETCURTSNOCERISDEEWHTIWNWORGREVOSTRUOCRIEHTDNANWORHTREVOSEC",
+        "pt_97": "ZZINRBPQNXNICMIDVIDDVDHNNBKFCPHQAZULLANMKMCZPIOPGEYZISKBOHXAJIVBTRWLCCTOCKSWOYFKAULXFQEXAZRKREQEL",
+        "pt_bc_slice": "BTRWLCCTOCK",
+        "pt_ene_slice": "DHNNBKFCPHQAZ",
+        "python_verified": true,
+        "location": {
+          "sections": [
+            "Chapter I: The King and the Queen"
+          ],
+          "leaves": [
+            87
+          ],
+          "printed_pages": [
+            "79"
+          ],
+          "ia_page_urls": [
+            "https://archive.org/details/tomboftutankhame00cart_1/page/n86/mode/1up"
+          ],
+          "raw_ocr_lines": [
+            {
+              "leaf": 87,
+              "page": "79",
+              "start": 68896,
+              "end": 68939,
+              "text": "their  holy  places  overthrown,  and  their  courts  over\u00ac"
+            },
+            {
+              "leaf": 87,
+              "page": "79",
+              "start": 68939,
+              "end": 68983,
+              "text": "grown  with  weeds.  I  reconstructed  their  sanctuaries,"
+            },
+            {
+              "leaf": 87,
+              "page": "79",
+              "start": 68983,
+              "end": 69024,
+              "text": "I  re-endowed  the  temples,  and  made  them  gifts  of  all"
+            }
+          ]
+        }
+      },
+      {
+        "start": 118852,
+        "orientation": "fwd",
+        "variant": "KRYPTOS/vigenere",
+        "bc_score": 6,
+        "ene_score": 0,
+        "total_24": 6,
+        "key_97": "TORSTHATBRINGSUSTOTHEPRESENTSEASONANDTHERESULTSTHATAREKNOWNTOEVERYONECHAPTERVTHEFINDINGOFTHETOMBH",
+        "pt_97": "RPZULLLROGSXUKDEEATQFCJJJCRZUBSQRGXEGKSUICKEQVNUCKKCZSULDDTEHRFBRRLENCEOKVFFHVEGMRJKKQGJYLNDAULZG",
+        "pt_bc_slice": "BRRLENCEOKV",
+        "pt_ene_slice": "CJJJCRZUBSQRG",
+        "python_verified": true,
+        "location": {
+          "sections": [
+            "Chapter IV: Our Prefatory Work at Thebes",
+            "Chapter V: The Finding of the Tomb"
+          ],
+          "leaves": [
+            146,
+            149
+          ],
+          "printed_pages": [
+            "128"
+          ],
+          "ia_page_urls": [
+            "https://archive.org/details/tomboftutankhame00cart_1/page/n145/mode/1up",
+            "https://archive.org/details/tomboftutankhame00cart_1/page/n148/mode/1up"
+          ],
+          "raw_ocr_lines": [
+            {
+              "leaf": 146,
+              "page": "128",
+              "start": 118828,
+              "end": 118873,
+              "text": "least  inconvenience  to  visitors.  That  brings  us  to  the"
+            },
+            {
+              "leaf": 146,
+              "page": "128",
+              "start": 118873,
+              "end": 118918,
+              "text": "present  season  and  the  results  that  are  known  to  every\u00ac"
+            },
+            {
+              "leaf": 146,
+              "page": "128",
+              "start": 118918,
+              "end": 118921,
+              "text": "one."
+            },
+            {
+              "leaf": 149,
+              "page": "",
+              "start": 118921,
+              "end": 118929,
+              "text": "Chapter  V"
+            },
+            {
+              "leaf": 149,
+              "page": "",
+              "start": 118929,
+              "end": 118948,
+              "text": "THE  FINDING  OF  THE  TOMB"
+            },
+            {
+              "leaf": 149,
+              "page": "",
+              "start": 118948,
+              "end": 118981,
+              "text": "HE  history  of  The  Valley,  as  I  have  endeav\u00ac"
+            }
+          ]
+        }
+      },
+      {
+        "start": 200195,
+        "orientation": "fwd",
+        "variant": "KRYPTOS/vigenere",
+        "bc_score": 6,
+        "ene_score": 0,
+        "total_24": 6,
+        "key_97": "ECOURSEOFTHEMORNINGEACHEXPECTINGTOBESHOWNALLOVERTHEOFFICEYETSURELYTHECLAIMSOFARCHAEOLOGYFORCONSID",
+        "pt_97": "QZUSQZGKRDASJRTXKNUWJPPJXLCQWTQGYRWNLJICWGIISTHXNNNEHOSRTOFEGLABERMJNCBOHBLBXNXIJCXOXBGNYJSFSAPML",
+        "pt_bc_slice": "BERMJNCBOHB",
+        "pt_ene_slice": "PPJXLCQWTQGYR",
+        "python_verified": true,
+        "location": {
+          "sections": [
+            "Chapter IX: Visitors and the Press"
+          ],
+          "leaves": [
+            249
+          ],
+          "printed_pages": [
+            "207"
+          ],
+          "ia_page_urls": [
+            "https://archive.org/details/tomboftutankhame00cart_1/page/n248/mode/1up"
+          ],
+          "raw_ocr_lines": [
+            {
+              "leaf": 249,
+              "page": "207",
+              "start": 200151,
+              "end": 200196,
+              "text": "if  he  had  a  succession  of  ten  parties  of  visitors  in  the"
+            },
+            {
+              "leaf": 249,
+              "page": "207",
+              "start": 200196,
+              "end": 200239,
+              "text": "course  of  the  morning,  each  expecting  to  be  shown  all"
+            },
+            {
+              "leaf": 249,
+              "page": "207",
+              "start": 200239,
+              "end": 200252,
+              "text": "over  the  office?"
+            },
+            {
+              "leaf": 249,
+              "page": "207",
+              "start": 200252,
+              "end": 200295,
+              "text": "Yet,  surely,  the  claims  of  archaeology  for  considera\u00ac"
+            }
+          ]
+        }
+      }
+    ],
+    "best_total_24_hits": [
+      {
+        "start": 204000,
+        "orientation": "rev",
+        "variant": "STD/beaufort",
+        "bc_score": 4,
+        "ene_score": 4,
+        "total_24": 8,
+        "key_97": "ECEIPYNAMWOHECNEDIVEGNITADEBYLEKILYREVYAMEREHTELPMAXEROFTIRAENSTCEJBOOTSRAEBTIPIHSNOITALEREHTDNAS",
+        "pt_97": "QBURVKQMGPUWDKZTVDUDKIXCFNOMHYYAQTKYICIIDOZMDJFMTMHOUGUCLIVSRIRGEPOIVCUNCQIVQYQLOJLLANQRXXENPTLAB",
+        "pt_bc_slice": "GEPOIVCUNCQ",
+        "pt_ene_slice": "IXCFNOMHYYAQT",
+        "python_verified": true,
+        "location": {
+          "sections": [
+            "Chapter X: Work in the Laboratory"
+          ],
+          "leaves": [
+            255,
+            256
+          ],
+          "printed_pages": [
+            "213",
+            "214"
+          ],
+          "ia_page_urls": [
+            "https://archive.org/details/tomboftutankhame00cart_1/page/n254/mode/1up",
+            "https://archive.org/details/tomboftutankhame00cart_1/page/n255/mode/1up"
+          ],
+          "raw_ocr_lines": [
+            {
+              "leaf": 255,
+              "page": "213",
+              "start": 203962,
+              "end": 204001,
+              "text": "dence  you  can  from  the  position  in  which  it  lies,"
+            },
+            {
+              "leaf": 256,
+              "page": "214",
+              "start": 204001,
+              "end": 204044,
+              "text": "and  the  relationship  it  bears  to  objects  near  it.  For"
+            },
+            {
+              "leaf": 256,
+              "page": "214",
+              "start": 204044,
+              "end": 204085,
+              "text": "example,  there  may  very  likely  be  dating  evidence."
+            },
+            {
+              "leaf": 256,
+              "page": "214",
+              "start": 204085,
+              "end": 204124,
+              "text": "How  many  pieces  there  are  in  museums  with  vague"
+            }
+          ]
+        }
+      },
+      {
+        "start": 183648,
+        "orientation": "fwd",
+        "variant": "KRYPTOS/vigenere",
+        "bc_score": 5,
+        "ene_score": 3,
+        "total_24": 8,
+        "key_97": "TLITTLEDOCKETSSTATINGCLEARLYWHATTHECONTENTSSHOULDHAVEBEENANDINONLYONECASEDIDTHEDOCKETBEARANYSORTO",
+        "pt_97": "RLEWLHGUBOUSTKZGBBNIDPKJINPRTOSVYMQUMEJUWJKKWUTBGNWQICDZVKTOTNPKERLENCMSMJBPSFHHZACZEOIHGHHNOUBPV",
+        "pt_bc_slice": "KERLENCMSMJ",
+        "pt_ene_slice": "PKJINPRTOSVYM",
+        "python_verified": true,
+        "location": {
+          "sections": [
+            "Chapter VIII: Clearing the Antechamber"
+          ],
+          "leaves": [
+            227
+          ],
+          "printed_pages": [
+            "191"
+          ],
+          "ia_page_urls": [
+            "https://archive.org/details/tomboftutankhame00cart_1/page/n226/mode/1up"
+          ],
+          "raw_ocr_lines": [
+            {
+              "leaf": 227,
+              "page": "191",
+              "start": 183618,
+              "end": 183662,
+              "text": "on  the  lids  of  several  there  were  neat  little  dockets"
+            },
+            {
+              "leaf": 227,
+              "page": "191",
+              "start": 183662,
+              "end": 183705,
+              "text": "stating  clearly  what  the  contents  should  have  been,"
+            },
+            {
+              "leaf": 227,
+              "page": "191",
+              "start": 183705,
+              "end": 183746,
+              "text": "and  in  only  one  case  did  the  docket  bear  any  sort  of"
+            }
+          ]
+        }
+      },
+      {
+        "start": 47103,
+        "orientation": "rev",
+        "variant": "KRYPTOS/beaufort",
+        "bc_score": 4,
+        "ene_score": 4,
+        "total_24": 8,
+        "key_97": "ITSITRASIHYBDEDIADNAYHPARGOTOHPFOEUQINHCETEHTYDUTSOTFLESMIHTESEHHTGNERTSSIHDNOYEBDEVORPFLOGNEHWHC",
+        "pt_97": "DVSHCVCRYKALYOOXMXEZOYFSONERTUJFZOJJMIQPUDOBNYEVAZRHFKJVPBLIMQPUFRLIACOQPILWCOPGTQYFJHPLPDSXKHHAB",
+        "pt_bc_slice": "UFRLIACOQPI",
+        "pt_ene_slice": "YFSONERTUJFZO",
+        "python_verified": true,
+        "location": {
+          "sections": [
+            "Introduction (Lady Burghclere)"
+          ],
+          "leaves": [
+            67
+          ],
+          "printed_pages": [
+            "59"
+          ],
+          "ia_page_urls": [
+            "https://archive.org/details/tomboftutankhame00cart_1/page/n66/mode/1up"
+          ],
+          "raw_ocr_lines": [
+            {
+              "leaf": 67,
+              "page": "59",
+              "start": 47064,
+              "end": 47105,
+              "text": "too  painful,  he  took  to  golf,  at  which  he  was  \u201cscratch.\u201d"
+            },
+            {
+              "leaf": 67,
+              "page": "59",
+              "start": 47105,
+              "end": 47148,
+              "text": "When  golf  proved  beyond  his  strength,  he  set  himself"
+            },
+            {
+              "leaf": 67,
+              "page": "59",
+              "start": 47148,
+              "end": 47190,
+              "text": "to  study  the  technique  of  photography,  and  aided  by"
+            },
+            {
+              "leaf": 67,
+              "page": "59",
+              "start": 47190,
+              "end": 47235,
+              "text": "his  artistic  faculty  he  shortly  became  a  master  of  the"
+            }
+          ]
+        }
+      }
+    ],
+    "negative_control_shuffles": {
+      "n_shuffles": 1000,
+      "seed_hex": "0x4b34ca17e1231923",
+      "threads": 2,
+      "elapsed_ms": 5059,
+      "ge_obs_max_bc": 795,
+      "p_emp_max_bc": 0.795205,
+      "ge_obs_lex_bc_ene": 600,
+      "p_emp_lex_bc_ene": 0.6004,
+      "ge_obs_max_total_24": 964,
+      "p_emp_max_total_24": 0.964036,
+      "shuf_max_bc_hist": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        205,
+        719,
+        75,
+        1,
+        0,
+        0,
+        0
+      ],
+      "shuf_max_total_24_hist": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        36,
+        643,
+        285,
+        33,
+        3,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    }
+  },
+  "sensitivity_doran_1923_raw_djvu": {
+    "text_len": 284914,
+    "num_unique_windows": 284818,
+    "max_bc": 6,
+    "num_top_ties": 4,
+    "num_unique_top_tie_windows": 4,
+    "best_ene_among_top_ties": 1,
+    "max_total_24": 8
+  },
+  "secondary_cassell_1923_uk_ignca": {
+    "source_url": "https://archive.org/details/in.gov.ignca.17094",
+    "cleaned_alpha_sha256": "6c06ff26138a2c9e89ca72249e09a8739b5057bbff740cfd4e4bb29320b1dc1c",
+    "text_len": 283107,
+    "num_unique_windows": 283011,
+    "max_bc": 6,
+    "num_top_ties": 5,
+    "num_unique_top_tie_windows": 5,
+    "best_ene_among_top_ties": 1,
+    "max_total_24": 9
+  },
+  "negative_control_book_smith_1923": {
+    "title": "G. Elliot Smith, Tutankhamen and the Discovery of His Tomb (1923, PG #59783)",
+    "source_url": "https://www.gutenberg.org/cache/epub/59783/pg59783.txt",
+    "text_len": 102002,
+    "num_unique_windows": 101906,
+    "max_bc": 6,
+    "num_top_ties": 1,
+    "num_unique_top_tie_windows": 1,
+    "best_ene_among_top_ties": 0,
+    "max_total_24": 9
+  }
+}

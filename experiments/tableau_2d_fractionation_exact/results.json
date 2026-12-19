@@ -1,0 +1,545 @@
+{
+  "experiment": "tableau_2d_fractionation_exact",
+  "elapsed_total_sec": 112.261,
+  "rust_timings_sec": {
+    "total": 109.687,
+    "part_a": 2.108,
+    "part_b": 57.442,
+    "part_c": 50.129
+  },
+  "n_pair_models": 126,
+  "positive_controls_passed": "10/10",
+  "positive_controls": [
+    {
+      "label": "pos_a_1",
+      "part": "A",
+      "survivors": 6,
+      "reencrypted_97": true
+    },
+    {
+      "label": "pos_a_2",
+      "part": "A",
+      "survivors": 3,
+      "reencrypted_97": true
+    },
+    {
+      "label": "pos_a_3",
+      "part": "A",
+      "survivors": 2,
+      "reencrypted_97": true
+    },
+    {
+      "label": "pos_a_4",
+      "part": "A",
+      "survivors": 1,
+      "reencrypted_97": true
+    },
+    {
+      "label": "pos_b_1",
+      "part": "B",
+      "survivors": 3,
+      "reencrypted_97": true
+    },
+    {
+      "label": "pos_b_2",
+      "part": "B",
+      "survivors": 1,
+      "reencrypted_97": true
+    },
+    {
+      "label": "pos_b_3",
+      "part": "B",
+      "survivors": 1,
+      "reencrypted_97": true
+    },
+    {
+      "label": "pos_c_1",
+      "part": "C",
+      "survivors": 2,
+      "reencrypted_97": true
+    },
+    {
+      "label": "pos_c_2",
+      "part": "C",
+      "survivors": 1,
+      "reencrypted_97": true
+    },
+    {
+      "label": "pos_c_3",
+      "part": "C",
+      "survivors": 1,
+      "reencrypted_97": true
+    }
+  ],
+  "k4": {
+    "part_a": {
+      "label": "K4",
+      "total_setting_survivors_p1_6": 0,
+      "by_p": {
+        "1": 0,
+        "2": 0,
+        "3": 0,
+        "4": 0,
+        "5": 0,
+        "6": 0
+      },
+      "holdout_bc_survivors": 0,
+      "holdout_max_ene_chars": 0,
+      "holdout_ene_ge12": 0,
+      "witnesses": []
+    },
+    "part_b": {
+      "label": "K4",
+      "total_survivors_p1_3": 0,
+      "by_p": {
+        "1": 0,
+        "2": 0,
+        "3": 0
+      },
+      "witnesses": []
+    },
+    "part_c": {
+      "label": "K4",
+      "tested_settings": 7297536,
+      "total_survivors_p1_12": 0,
+      "by_p": {
+        "1": 0,
+        "2": 0,
+        "3": 0,
+        "4": 0,
+        "5": 0,
+        "6": 0,
+        "7": 0,
+        "8": 0,
+        "9": 0,
+        "10": 0,
+        "11": 0,
+        "12": 0
+      },
+      "witnesses": []
+    },
+    "witness_audits": {
+      "part_a": [],
+      "part_b": [],
+      "part_c": []
+    }
+  },
+  "shuffles": {
+    "part_a": [
+      {
+        "label": "shuf_1",
+        "total_setting_survivors_p1_6": 0,
+        "by_p": {
+          "1": 0,
+          "2": 0,
+          "3": 0,
+          "4": 0,
+          "5": 0,
+          "6": 0
+        },
+        "holdout_bc_survivors": 0,
+        "holdout_max_ene_chars": 0,
+        "holdout_ene_ge12": 0,
+        "witnesses": []
+      },
+      {
+        "label": "shuf_2",
+        "total_setting_survivors_p1_6": 0,
+        "by_p": {
+          "1": 0,
+          "2": 0,
+          "3": 0,
+          "4": 0,
+          "5": 0,
+          "6": 0
+        },
+        "holdout_bc_survivors": 0,
+        "holdout_max_ene_chars": 0,
+        "holdout_ene_ge12": 0,
+        "witnesses": []
+      },
+      {
+        "label": "shuf_3",
+        "total_setting_survivors_p1_6": 0,
+        "by_p": {
+          "1": 0,
+          "2": 0,
+          "3": 0,
+          "4": 0,
+          "5": 0,
+          "6": 0
+        },
+        "holdout_bc_survivors": 0,
+        "holdout_max_ene_chars": 0,
+        "holdout_ene_ge12": 0,
+        "witnesses": []
+      },
+      {
+        "label": "shuf_4",
+        "total_setting_survivors_p1_6": 0,
+        "by_p": {
+          "1": 0,
+          "2": 0,
+          "3": 0,
+          "4": 0,
+          "5": 0,
+          "6": 0
+        },
+        "holdout_bc_survivors": 0,
+        "holdout_max_ene_chars": 0,
+        "holdout_ene_ge12": 0,
+        "witnesses": []
+      },
+      {
+        "label": "shuf_5",
+        "total_setting_survivors_p1_6": 0,
+        "by_p": {
+          "1": 0,
+          "2": 0,
+          "3": 0,
+          "4": 0,
+          "5": 0,
+          "6": 0
+        },
+        "holdout_bc_survivors": 0,
+        "holdout_max_ene_chars": 0,
+        "holdout_ene_ge12": 0,
+        "witnesses": []
+      },
+      {
+        "label": "shuf_6",
+        "total_setting_survivors_p1_6": 0,
+        "by_p": {
+          "1": 0,
+          "2": 0,
+          "3": 0,
+          "4": 0,
+          "5": 0,
+          "6": 0
+        },
+        "holdout_bc_survivors": 0,
+        "holdout_max_ene_chars": 0,
+        "holdout_ene_ge12": 0,
+        "witnesses": []
+      },
+      {
+        "label": "shuf_7",
+        "total_setting_survivors_p1_6": 0,
+        "by_p": {
+          "1": 0,
+          "2": 0,
+          "3": 0,
+          "4": 0,
+          "5": 0,
+          "6": 0
+        },
+        "holdout_bc_survivors": 0,
+        "holdout_max_ene_chars": 0,
+        "holdout_ene_ge12": 0,
+        "witnesses": []
+      },
+      {
+        "label": "shuf_8",
+        "total_setting_survivors_p1_6": 0,
+        "by_p": {
+          "1": 0,
+          "2": 0,
+          "3": 0,
+          "4": 0,
+          "5": 0,
+          "6": 0
+        },
+        "holdout_bc_survivors": 0,
+        "holdout_max_ene_chars": 0,
+        "holdout_ene_ge12": 0,
+        "witnesses": []
+      },
+      {
+        "label": "shuf_9",
+        "total_setting_survivors_p1_6": 0,
+        "by_p": {
+          "1": 0,
+          "2": 0,
+          "3": 0,
+          "4": 0,
+          "5": 0,
+          "6": 0
+        },
+        "holdout_bc_survivors": 0,
+        "holdout_max_ene_chars": 0,
+        "holdout_ene_ge12": 0,
+        "witnesses": []
+      },
+      {
+        "label": "shuf_10",
+        "total_setting_survivors_p1_6": 0,
+        "by_p": {
+          "1": 0,
+          "2": 0,
+          "3": 0,
+          "4": 0,
+          "5": 0,
+          "6": 0
+        },
+        "holdout_bc_survivors": 0,
+        "holdout_max_ene_chars": 0,
+        "holdout_ene_ge12": 0,
+        "witnesses": []
+      }
+    ],
+    "part_b": [
+      {
+        "label": "shuf_1",
+        "total_survivors_p1_3": 0,
+        "by_p": {
+          "1": 0,
+          "2": 0,
+          "3": 0
+        },
+        "witnesses": []
+      },
+      {
+        "label": "shuf_2",
+        "total_survivors_p1_3": 0,
+        "by_p": {
+          "1": 0,
+          "2": 0,
+          "3": 0
+        },
+        "witnesses": []
+      },
+      {
+        "label": "shuf_3",
+        "total_survivors_p1_3": 0,
+        "by_p": {
+          "1": 0,
+          "2": 0,
+          "3": 0
+        },
+        "witnesses": []
+      },
+      {
+        "label": "shuf_4",
+        "total_survivors_p1_3": 0,
+        "by_p": {
+          "1": 0,
+          "2": 0,
+          "3": 0
+        },
+        "witnesses": []
+      },
+      {
+        "label": "shuf_5",
+        "total_survivors_p1_3": 0,
+        "by_p": {
+          "1": 0,
+          "2": 0,
+          "3": 0
+        },
+        "witnesses": []
+      }
+    ],
+    "part_c": [
+      {
+        "label": "shuf_1",
+        "tested_settings": 7297536,
+        "total_survivors_p1_12": 0,
+        "by_p": {
+          "1": 0,
+          "2": 0,
+          "3": 0,
+          "4": 0,
+          "5": 0,
+          "6": 0,
+          "7": 0,
+          "8": 0,
+          "9": 0,
+          "10": 0,
+          "11": 0,
+          "12": 0
+        },
+        "witnesses": []
+      },
+      {
+        "label": "shuf_2",
+        "tested_settings": 7297536,
+        "total_survivors_p1_12": 0,
+        "by_p": {
+          "1": 0,
+          "2": 0,
+          "3": 0,
+          "4": 0,
+          "5": 0,
+          "6": 0,
+          "7": 0,
+          "8": 0,
+          "9": 0,
+          "10": 0,
+          "11": 0,
+          "12": 0
+        },
+        "witnesses": []
+      },
+      {
+        "label": "shuf_3",
+        "tested_settings": 7297536,
+        "total_survivors_p1_12": 0,
+        "by_p": {
+          "1": 0,
+          "2": 0,
+          "3": 0,
+          "4": 0,
+          "5": 0,
+          "6": 0,
+          "7": 0,
+          "8": 0,
+          "9": 0,
+          "10": 0,
+          "11": 0,
+          "12": 0
+        },
+        "witnesses": []
+      },
+      {
+        "label": "shuf_4",
+        "tested_settings": 7297536,
+        "total_survivors_p1_12": 0,
+        "by_p": {
+          "1": 0,
+          "2": 0,
+          "3": 0,
+          "4": 0,
+          "5": 0,
+          "6": 0,
+          "7": 0,
+          "8": 0,
+          "9": 0,
+          "10": 0,
+          "11": 0,
+          "12": 0
+        },
+        "witnesses": []
+      },
+      {
+        "label": "shuf_5",
+        "tested_settings": 7297536,
+        "total_survivors_p1_12": 0,
+        "by_p": {
+          "1": 0,
+          "2": 0,
+          "3": 0,
+          "4": 0,
+          "5": 0,
+          "6": 0,
+          "7": 0,
+          "8": 0,
+          "9": 0,
+          "10": 0,
+          "11": 0,
+          "12": 0
+        },
+        "witnesses": []
+      },
+      {
+        "label": "shuf_6",
+        "tested_settings": 7297536,
+        "total_survivors_p1_12": 0,
+        "by_p": {
+          "1": 0,
+          "2": 0,
+          "3": 0,
+          "4": 0,
+          "5": 0,
+          "6": 0,
+          "7": 0,
+          "8": 0,
+          "9": 0,
+          "10": 0,
+          "11": 0,
+          "12": 0
+        },
+        "witnesses": []
+      },
+      {
+        "label": "shuf_7",
+        "tested_settings": 7297536,
+        "total_survivors_p1_12": 0,
+        "by_p": {
+          "1": 0,
+          "2": 0,
+          "3": 0,
+          "4": 0,
+          "5": 0,
+          "6": 0,
+          "7": 0,
+          "8": 0,
+          "9": 0,
+          "10": 0,
+          "11": 0,
+          "12": 0
+        },
+        "witnesses": []
+      },
+      {
+        "label": "shuf_8",
+        "tested_settings": 7297536,
+        "total_survivors_p1_12": 0,
+        "by_p": {
+          "1": 0,
+          "2": 0,
+          "3": 0,
+          "4": 0,
+          "5": 0,
+          "6": 0,
+          "7": 0,
+          "8": 0,
+          "9": 0,
+          "10": 0,
+          "11": 0,
+          "12": 0
+        },
+        "witnesses": []
+      },
+      {
+        "label": "shuf_9",
+        "tested_settings": 7297536,
+        "total_survivors_p1_12": 0,
+        "by_p": {
+          "1": 0,
+          "2": 0,
+          "3": 0,
+          "4": 0,
+          "5": 0,
+          "6": 0,
+          "7": 0,
+          "8": 0,
+          "9": 0,
+          "10": 0,
+          "11": 0,
+          "12": 0
+        },
+        "witnesses": []
+      },
+      {
+        "label": "shuf_10",
+        "tested_settings": 7297536,
+        "total_survivors_p1_12": 0,
+        "by_p": {
+          "1": 0,
+          "2": 0,
+          "3": 0,
+          "4": 0,
+          "5": 0,
+          "6": 0,
+          "7": 0,
+          "8": 0,
+          "9": 0,
+          "10": 0,
+          "11": 0,
+          "12": 0
+        },
+        "witnesses": []
+      }
+    ]
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "frontier6": {
+    "frontier": "Frontier 6: Permutation-Invariant Column IoC & Digraph IoC",
+    "elapsed_sec": 6.86,
+    "top_column_ioc": [],
+    "digraph_ioc": {
+      "offset_0": {
+        "digraph_ioc": 0.00266,
+        "null_mean": 0.001283,
+        "z": 1.286
+      },
+      "offset_1": {
+        "digraph_ioc": 0.003546,
+        "null_mean": 0.001306,
+        "z": 2.099
+      }
+    }
+  },
+  "frontier7": {
+    "frontier": "Frontier 7: Exhaustive K3-Style 1- & 2-Stage Matrix Rotations x Periodic Sub",
+    "elapsed_sec": 2.66,
+    "unique_perms": 6072,
+    "total_configs": 1092960,
+    "hits_24": [],
+    "best_full": {
+      "score": 20,
+      "cv": 5,
+      "desc": "L100_end_20x5_snake_read->10x10_rot90 KRY/vig/p=15/Tr->Sub"
+    }
+  }
+}

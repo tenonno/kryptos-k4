@@ -1,0 +1,18 @@
+{
+  "frozen_at_utc": "2026-12-07T01:53:08.719637+00:00",
+  "max_workers": 2,
+  "omp_num_threads": 1,
+  "n_is_samples_per_primer": 2000,
+  "estimators": {
+    "EXACT_UNBIASED_IS_FULL97": "Exact normalized full-97 marginal likelihood P(C|cribs,k) via unbiased IS over (s, pi_P^un, pi_C^un) with exact denominator, ESS, and MC SE",
+    "RELAXED_HMM_PSEUDOLIKELIHOOD": "Exact average over all valid shifts s of 26-state bigram HMM (clearly labeled pseudolikelihood: relaxes shared untouched-letter equalities)",
+    "EXACT_OBSERVED_SUBGRAPH_UNIGRAM": "100% exact shift-marginalized unigram log-BF strictly on s-pinned observed-P positions (zero MC variance)"
+  },
+  "planted_benchmark_n": 8,
+  "matched_k4_noncrib_shuffles_n": 8,
+  "language_models": [
+    "lm_bigram.npz (8 train authors)",
+    "lm_bigram_alt.npz (12 disjoint test_key authors)"
+  ],
+  "engine_sha256": "ffcdd7b41029d512e0544ca28802e357d76c881756c328a3d549a327bb5d563f"
+}

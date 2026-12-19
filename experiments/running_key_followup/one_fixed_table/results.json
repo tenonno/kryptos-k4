@@ -1,0 +1,876 @@
+{
+  "algebraic_duplicate_audit": {
+    "std_kry_affine_distinct": true,
+    "unique_models": 8
+  },
+  "n6_oracle": {
+    "oracle_n": 6,
+    "total": 400,
+    "sat": 122,
+    "unsat": 278,
+    "status": "PASS"
+  },
+  "k1_k2_worked_example": {
+    "checked_kry_models": 8,
+    "all_sat": true,
+    "status": "PASS"
+  },
+  "planted_16_whole_message": {
+    "total": 16,
+    "recovered": 16,
+    "total_spurious_sat_across_16x261k": 0,
+    "cases": [
+      {
+        "model": "RoleA_in_STD",
+        "rep": 0,
+        "true_offset": 5000,
+        "true_d": 5,
+        "total_sat_in_261k": 1,
+        "spurious_sat": 0,
+        "recovered": true,
+        "reencrypt_ok": true
+      },
+      {
+        "model": "RoleA_in_STD",
+        "rep": 1,
+        "true_offset": 19000,
+        "true_d": 12,
+        "total_sat_in_261k": 1,
+        "spurious_sat": 0,
+        "recovered": true,
+        "reencrypt_ok": true
+      },
+      {
+        "model": "RoleA_in_KRY",
+        "rep": 0,
+        "true_offset": 33000,
+        "true_d": 8,
+        "total_sat_in_261k": 1,
+        "spurious_sat": 0,
+        "recovered": true,
+        "reencrypt_ok": true
+      },
+      {
+        "model": "RoleA_in_KRY",
+        "rep": 1,
+        "true_offset": 47000,
+        "true_d": 15,
+        "total_sat_in_261k": 1,
+        "spurious_sat": 0,
+        "recovered": true,
+        "reencrypt_ok": true
+      },
+      {
+        "model": "RoleA_out_STD",
+        "rep": 0,
+        "true_offset": 61000,
+        "true_d": 11,
+        "total_sat_in_261k": 1,
+        "spurious_sat": 0,
+        "recovered": true,
+        "reencrypt_ok": true
+      },
+      {
+        "model": "RoleA_out_STD",
+        "rep": 1,
+        "true_offset": 75000,
+        "true_d": 18,
+        "total_sat_in_261k": 1,
+        "spurious_sat": 0,
+        "recovered": true,
+        "reencrypt_ok": true
+      },
+      {
+        "model": "RoleA_out_KRY",
+        "rep": 0,
+        "true_offset": 89000,
+        "true_d": 14,
+        "total_sat_in_261k": 1,
+        "spurious_sat": 0,
+        "recovered": true,
+        "reencrypt_ok": true
+      },
+      {
+        "model": "RoleA_out_KRY",
+        "rep": 1,
+        "true_offset": 103000,
+        "true_d": 21,
+        "total_sat_in_261k": 1,
+        "spurious_sat": 0,
+        "recovered": true,
+        "reencrypt_ok": true
+      },
+      {
+        "model": "RoleB_in_STD",
+        "rep": 0,
+        "true_offset": 117000,
+        "true_d": 17,
+        "total_sat_in_261k": 1,
+        "spurious_sat": 0,
+        "recovered": true,
+        "reencrypt_ok": true
+      },
+      {
+        "model": "RoleB_in_STD",
+        "rep": 1,
+        "true_offset": 131000,
+        "true_d": 24,
+        "total_sat_in_261k": 1,
+        "spurious_sat": 0,
+        "recovered": true,
+        "reencrypt_ok": true
+      },
+      {
+        "model": "RoleB_in_KRY",
+        "rep": 0,
+        "true_offset": 145000,
+        "true_d": 20,
+        "total_sat_in_261k": 1,
+        "spurious_sat": 0,
+        "recovered": true,
+        "reencrypt_ok": true
+      },
+      {
+        "model": "RoleB_in_KRY",
+        "rep": 1,
+        "true_offset": 159000,
+        "true_d": 1,
+        "total_sat_in_261k": 1,
+        "spurious_sat": 0,
+        "recovered": true,
+        "reencrypt_ok": true
+      },
+      {
+        "model": "RoleB_out_STD",
+        "rep": 0,
+        "true_offset": 173000,
+        "true_d": 23,
+        "total_sat_in_261k": 1,
+        "spurious_sat": 0,
+        "recovered": true,
+        "reencrypt_ok": true
+      },
+      {
+        "model": "RoleB_out_STD",
+        "rep": 1,
+        "true_offset": 187000,
+        "true_d": 4,
+        "total_sat_in_261k": 1,
+        "spurious_sat": 0,
+        "recovered": true,
+        "reencrypt_ok": true
+      },
+      {
+        "model": "RoleB_out_KRY",
+        "rep": 0,
+        "true_offset": 201000,
+        "true_d": 9,
+        "total_sat_in_261k": 1,
+        "spurious_sat": 0,
+        "recovered": true,
+        "reencrypt_ok": true
+      },
+      {
+        "model": "RoleB_out_KRY",
+        "rep": 1,
+        "true_offset": 215000,
+        "true_d": 7,
+        "total_sat_in_261k": 1,
+        "spurious_sat": 0,
+        "recovered": true,
+        "reencrypt_ok": true
+      }
+    ],
+    "status": "PASS"
+  },
+  "stage1_carter_fwd": {
+    "windows": 261584,
+    "reversed": false,
+    "elapsed_sec": 1.8903,
+    "models": [
+      {
+        "name": "RoleA_in_STD",
+        "sat": 0,
+        "unsat": 261584,
+        "unknown": 0,
+        "nodes": 0,
+        "elapsed_sec": 0.0101,
+        "sat_hits": []
+      },
+      {
+        "name": "RoleA_in_KRY",
+        "sat": 0,
+        "unsat": 261584,
+        "unknown": 0,
+        "nodes": 0,
+        "elapsed_sec": 0.01,
+        "sat_hits": []
+      },
+      {
+        "name": "RoleA_out_STD",
+        "sat": 0,
+        "unsat": 261584,
+        "unknown": 0,
+        "nodes": 0,
+        "elapsed_sec": 0.0309,
+        "sat_hits": []
+      },
+      {
+        "name": "RoleA_out_KRY",
+        "sat": 0,
+        "unsat": 261584,
+        "unknown": 0,
+        "nodes": 0,
+        "elapsed_sec": 0.028,
+        "sat_hits": []
+      },
+      {
+        "name": "RoleB_in_STD",
+        "sat": 0,
+        "unsat": 261584,
+        "unknown": 0,
+        "nodes": 0,
+        "elapsed_sec": 0.0103,
+        "sat_hits": []
+      },
+      {
+        "name": "RoleB_in_KRY",
+        "sat": 0,
+        "unsat": 261584,
+        "unknown": 0,
+        "nodes": 0,
+        "elapsed_sec": 0.0106,
+        "sat_hits": []
+      },
+      {
+        "name": "RoleB_out_STD",
+        "sat": 0,
+        "unsat": 261584,
+        "unknown": 0,
+        "nodes": 0,
+        "elapsed_sec": 1.8414,
+        "sat_hits": []
+      },
+      {
+        "name": "RoleB_out_KRY",
+        "sat": 0,
+        "unsat": 261584,
+        "unknown": 0,
+        "nodes": 0,
+        "elapsed_sec": 1.8387,
+        "sat_hits": []
+      }
+    ]
+  },
+  "stage1_carter_rev": {
+    "windows": 261584,
+    "reversed": true,
+    "elapsed_sec": 1.7089,
+    "models": [
+      {
+        "name": "RoleA_in_STD",
+        "sat": 0,
+        "unsat": 261584,
+        "unknown": 0,
+        "nodes": 0,
+        "elapsed_sec": 0.0103,
+        "sat_hits": []
+      },
+      {
+        "name": "RoleA_in_KRY",
+        "sat": 0,
+        "unsat": 261584,
+        "unknown": 0,
+        "nodes": 0,
+        "elapsed_sec": 0.0097,
+        "sat_hits": []
+      },
+      {
+        "name": "RoleA_out_STD",
+        "sat": 0,
+        "unsat": 261584,
+        "unknown": 0,
+        "nodes": 0,
+        "elapsed_sec": 0.0264,
+        "sat_hits": []
+      },
+      {
+        "name": "RoleA_out_KRY",
+        "sat": 0,
+        "unsat": 261584,
+        "unknown": 0,
+        "nodes": 0,
+        "elapsed_sec": 0.0269,
+        "sat_hits": []
+      },
+      {
+        "name": "RoleB_in_STD",
+        "sat": 0,
+        "unsat": 261584,
+        "unknown": 0,
+        "nodes": 0,
+        "elapsed_sec": 0.0099,
+        "sat_hits": []
+      },
+      {
+        "name": "RoleB_in_KRY",
+        "sat": 0,
+        "unsat": 261584,
+        "unknown": 0,
+        "nodes": 0,
+        "elapsed_sec": 0.0095,
+        "sat_hits": []
+      },
+      {
+        "name": "RoleB_out_STD",
+        "sat": 0,
+        "unsat": 261584,
+        "unknown": 0,
+        "nodes": 0,
+        "elapsed_sec": 1.6627,
+        "sat_hits": []
+      },
+      {
+        "name": "RoleB_out_KRY",
+        "sat": 0,
+        "unsat": 261584,
+        "unknown": 0,
+        "nodes": 0,
+        "elapsed_sec": 1.5858,
+        "sat_hits": []
+      }
+    ]
+  },
+  "stage2_unrelated_books": {
+    "smith_1923": {
+      "windows": 101906,
+      "reversed": false,
+      "elapsed_sec": 0.7047,
+      "models": [
+        {
+          "name": "RoleA_in_STD",
+          "sat": 0,
+          "unsat": 101906,
+          "unknown": 0,
+          "nodes": 0,
+          "elapsed_sec": 0.0044,
+          "sat_hits": []
+        },
+        {
+          "name": "RoleA_in_KRY",
+          "sat": 0,
+          "unsat": 101906,
+          "unknown": 0,
+          "nodes": 0,
+          "elapsed_sec": 0.0043,
+          "sat_hits": []
+        },
+        {
+          "name": "RoleA_out_STD",
+          "sat": 0,
+          "unsat": 101906,
+          "unknown": 0,
+          "nodes": 0,
+          "elapsed_sec": 0.0102,
+          "sat_hits": []
+        },
+        {
+          "name": "RoleA_out_KRY",
+          "sat": 0,
+          "unsat": 101906,
+          "unknown": 0,
+          "nodes": 0,
+          "elapsed_sec": 0.0103,
+          "sat_hits": []
+        },
+        {
+          "name": "RoleB_in_STD",
+          "sat": 0,
+          "unsat": 101906,
+          "unknown": 0,
+          "nodes": 0,
+          "elapsed_sec": 0.0043,
+          "sat_hits": []
+        },
+        {
+          "name": "RoleB_in_KRY",
+          "sat": 0,
+          "unsat": 101906,
+          "unknown": 0,
+          "nodes": 0,
+          "elapsed_sec": 0.004,
+          "sat_hits": []
+        },
+        {
+          "name": "RoleB_out_STD",
+          "sat": 0,
+          "unsat": 101906,
+          "unknown": 0,
+          "nodes": 0,
+          "elapsed_sec": 0.6271,
+          "sat_hits": []
+        },
+        {
+          "name": "RoleB_out_KRY",
+          "sat": 0,
+          "unsat": 101906,
+          "unknown": 0,
+          "nodes": 0,
+          "elapsed_sec": 0.6856,
+          "sat_hits": []
+        }
+      ]
+    },
+    "pg120_261k": {
+      "windows": 261584,
+      "reversed": false,
+      "elapsed_sec": 1.8478,
+      "models": [
+        {
+          "name": "RoleA_in_STD",
+          "sat": 0,
+          "unsat": 261584,
+          "unknown": 0,
+          "nodes": 0,
+          "elapsed_sec": 0.0102,
+          "sat_hits": []
+        },
+        {
+          "name": "RoleA_in_KRY",
+          "sat": 0,
+          "unsat": 261584,
+          "unknown": 0,
+          "nodes": 0,
+          "elapsed_sec": 0.0103,
+          "sat_hits": []
+        },
+        {
+          "name": "RoleA_out_STD",
+          "sat": 0,
+          "unsat": 261584,
+          "unknown": 0,
+          "nodes": 0,
+          "elapsed_sec": 0.0282,
+          "sat_hits": []
+        },
+        {
+          "name": "RoleA_out_KRY",
+          "sat": 0,
+          "unsat": 261584,
+          "unknown": 0,
+          "nodes": 0,
+          "elapsed_sec": 0.0279,
+          "sat_hits": []
+        },
+        {
+          "name": "RoleB_in_STD",
+          "sat": 0,
+          "unsat": 261584,
+          "unknown": 0,
+          "nodes": 0,
+          "elapsed_sec": 0.0105,
+          "sat_hits": []
+        },
+        {
+          "name": "RoleB_in_KRY",
+          "sat": 0,
+          "unsat": 261584,
+          "unknown": 0,
+          "nodes": 0,
+          "elapsed_sec": 0.0103,
+          "sat_hits": []
+        },
+        {
+          "name": "RoleB_out_STD",
+          "sat": 0,
+          "unsat": 261584,
+          "unknown": 0,
+          "nodes": 0,
+          "elapsed_sec": 1.7989,
+          "sat_hits": []
+        },
+        {
+          "name": "RoleB_out_KRY",
+          "sat": 0,
+          "unsat": 261584,
+          "unknown": 0,
+          "nodes": 27,
+          "elapsed_sec": 1.7981,
+          "sat_hits": []
+        }
+      ]
+    },
+    "pg36_261k": {
+      "windows": 261584,
+      "reversed": false,
+      "elapsed_sec": 1.729,
+      "models": [
+        {
+          "name": "RoleA_in_STD",
+          "sat": 0,
+          "unsat": 261584,
+          "unknown": 0,
+          "nodes": 0,
+          "elapsed_sec": 0.01,
+          "sat_hits": []
+        },
+        {
+          "name": "RoleA_in_KRY",
+          "sat": 0,
+          "unsat": 261584,
+          "unknown": 0,
+          "nodes": 0,
+          "elapsed_sec": 0.0107,
+          "sat_hits": []
+        },
+        {
+          "name": "RoleA_out_STD",
+          "sat": 0,
+          "unsat": 261584,
+          "unknown": 0,
+          "nodes": 0,
+          "elapsed_sec": 0.0273,
+          "sat_hits": []
+        },
+        {
+          "name": "RoleA_out_KRY",
+          "sat": 0,
+          "unsat": 261584,
+          "unknown": 0,
+          "nodes": 0,
+          "elapsed_sec": 0.0279,
+          "sat_hits": []
+        },
+        {
+          "name": "RoleB_in_STD",
+          "sat": 0,
+          "unsat": 261584,
+          "unknown": 0,
+          "nodes": 0,
+          "elapsed_sec": 0.0132,
+          "sat_hits": []
+        },
+        {
+          "name": "RoleB_in_KRY",
+          "sat": 0,
+          "unsat": 261584,
+          "unknown": 0,
+          "nodes": 0,
+          "elapsed_sec": 0.0137,
+          "sat_hits": []
+        },
+        {
+          "name": "RoleB_out_STD",
+          "sat": 0,
+          "unsat": 261584,
+          "unknown": 0,
+          "nodes": 0,
+          "elapsed_sec": 1.6591,
+          "sat_hits": []
+        },
+        {
+          "name": "RoleB_out_KRY",
+          "sat": 0,
+          "unsat": 261584,
+          "unknown": 0,
+          "nodes": 0,
+          "elapsed_sec": 1.6766,
+          "sat_hits": []
+        }
+      ]
+    }
+  },
+  "stage2_shuffles_5": [
+    {
+      "seed": 1,
+      "total_sat": 0,
+      "total_unknown": 0,
+      "per_model_sat": {
+        "RoleA_in_STD": 0,
+        "RoleA_in_KRY": 0,
+        "RoleA_out_STD": 0,
+        "RoleA_out_KRY": 0,
+        "RoleB_in_STD": 0,
+        "RoleB_in_KRY": 0,
+        "RoleB_out_STD": 0,
+        "RoleB_out_KRY": 0
+      },
+      "elapsed_sec": 2.7306
+    },
+    {
+      "seed": 2,
+      "total_sat": 0,
+      "total_unknown": 0,
+      "per_model_sat": {
+        "RoleA_in_STD": 0,
+        "RoleA_in_KRY": 0,
+        "RoleA_out_STD": 0,
+        "RoleA_out_KRY": 0,
+        "RoleB_in_STD": 0,
+        "RoleB_in_KRY": 0,
+        "RoleB_out_STD": 0,
+        "RoleB_out_KRY": 0
+      },
+      "elapsed_sec": 1.0665
+    },
+    {
+      "seed": 3,
+      "total_sat": 0,
+      "total_unknown": 0,
+      "per_model_sat": {
+        "RoleA_in_STD": 0,
+        "RoleA_in_KRY": 0,
+        "RoleA_out_STD": 0,
+        "RoleA_out_KRY": 0,
+        "RoleB_in_STD": 0,
+        "RoleB_in_KRY": 0,
+        "RoleB_out_STD": 0,
+        "RoleB_out_KRY": 0
+      },
+      "elapsed_sec": 1.681
+    },
+    {
+      "seed": 4,
+      "total_sat": 0,
+      "total_unknown": 0,
+      "per_model_sat": {
+        "RoleA_in_STD": 0,
+        "RoleA_in_KRY": 0,
+        "RoleA_out_STD": 0,
+        "RoleA_out_KRY": 0,
+        "RoleB_in_STD": 0,
+        "RoleB_in_KRY": 0,
+        "RoleB_out_STD": 0,
+        "RoleB_out_KRY": 0
+      },
+      "elapsed_sec": 2.0296
+    },
+    {
+      "seed": 5,
+      "total_sat": 0,
+      "total_unknown": 0,
+      "per_model_sat": {
+        "RoleA_in_STD": 0,
+        "RoleA_in_KRY": 0,
+        "RoleA_out_STD": 0,
+        "RoleA_out_KRY": 0,
+        "RoleB_in_STD": 0,
+        "RoleB_in_KRY": 0,
+        "RoleB_out_STD": 0,
+        "RoleB_out_KRY": 0
+      },
+      "elapsed_sec": 1.467
+    }
+  ],
+  "stage3_bc_ene_domains": {
+    "RoleA_in_STD": {
+      "k4_200win_bc_sat": 1,
+      "k4_200win_bc_unknown": 0,
+      "k4_ene_domains": {
+        "evaluated_windows": 1,
+        "mean_feasible": 10.85,
+        "mean_excluded": 15.15,
+        "mean_unknown": 0.0,
+        "forced_slots": 5,
+        "forced_correct": 0,
+        "true_ene_feasible": 3,
+        "true_ene_excluded": 10,
+        "all13_true_ene_feasible": 0
+      },
+      "planted_2win_ene_domains": {
+        "evaluated_windows": 2,
+        "mean_feasible": 8.73,
+        "mean_excluded": 17.27,
+        "mean_unknown": 0.0,
+        "forced_slots": 13,
+        "forced_correct": 13,
+        "true_ene_feasible": 26,
+        "true_ene_excluded": 0,
+        "all13_true_ene_feasible": 2
+      }
+    },
+    "RoleA_in_KRY": {
+      "k4_200win_bc_sat": 0,
+      "k4_200win_bc_unknown": 0,
+      "k4_ene_domains": {
+        "evaluated_windows": 0,
+        "mean_feasible": 0.0,
+        "mean_excluded": 0.0,
+        "mean_unknown": 0.0,
+        "forced_slots": 0,
+        "forced_correct": 0,
+        "true_ene_feasible": 0,
+        "true_ene_excluded": 0,
+        "all13_true_ene_feasible": 0
+      },
+      "planted_2win_ene_domains": {
+        "evaluated_windows": 2,
+        "mean_feasible": 10.85,
+        "mean_excluded": 15.15,
+        "mean_unknown": 0.0,
+        "forced_slots": 10,
+        "forced_correct": 10,
+        "true_ene_feasible": 26,
+        "true_ene_excluded": 0,
+        "all13_true_ene_feasible": 2
+      }
+    },
+    "RoleA_out_STD": {
+      "k4_200win_bc_sat": 59,
+      "k4_200win_bc_unknown": 0,
+      "k4_ene_domains": {
+        "evaluated_windows": 25,
+        "mean_feasible": 17.57,
+        "mean_excluded": 8.43,
+        "mean_unknown": 0.0,
+        "forced_slots": 40,
+        "forced_correct": 2,
+        "true_ene_feasible": 192,
+        "true_ene_excluded": 133,
+        "all13_true_ene_feasible": 0
+      },
+      "planted_2win_ene_domains": {
+        "evaluated_windows": 2,
+        "mean_feasible": 18.92,
+        "mean_excluded": 7.08,
+        "mean_unknown": 0.0,
+        "forced_slots": 3,
+        "forced_correct": 3,
+        "true_ene_feasible": 26,
+        "true_ene_excluded": 0,
+        "all13_true_ene_feasible": 2
+      }
+    },
+    "RoleA_out_KRY": {
+      "k4_200win_bc_sat": 57,
+      "k4_200win_bc_unknown": 0,
+      "k4_ene_domains": {
+        "evaluated_windows": 25,
+        "mean_feasible": 17.95,
+        "mean_excluded": 8.05,
+        "mean_unknown": 0.0,
+        "forced_slots": 27,
+        "forced_correct": 1,
+        "true_ene_feasible": 182,
+        "true_ene_excluded": 143,
+        "all13_true_ene_feasible": 0
+      },
+      "planted_2win_ene_domains": {
+        "evaluated_windows": 2,
+        "mean_feasible": 18.19,
+        "mean_excluded": 7.81,
+        "mean_unknown": 0.0,
+        "forced_slots": 4,
+        "forced_correct": 4,
+        "true_ene_feasible": 26,
+        "true_ene_excluded": 0,
+        "all13_true_ene_feasible": 2
+      }
+    },
+    "RoleB_in_STD": {
+      "k4_200win_bc_sat": 0,
+      "k4_200win_bc_unknown": 0,
+      "k4_ene_domains": {
+        "evaluated_windows": 0,
+        "mean_feasible": 0.0,
+        "mean_excluded": 0.0,
+        "mean_unknown": 0.0,
+        "forced_slots": 0,
+        "forced_correct": 0,
+        "true_ene_feasible": 0,
+        "true_ene_excluded": 0,
+        "all13_true_ene_feasible": 0
+      },
+      "planted_2win_ene_domains": {
+        "evaluated_windows": 2,
+        "mean_feasible": 10.85,
+        "mean_excluded": 15.15,
+        "mean_unknown": 0.0,
+        "forced_slots": 10,
+        "forced_correct": 10,
+        "true_ene_feasible": 26,
+        "true_ene_excluded": 0,
+        "all13_true_ene_feasible": 2
+      }
+    },
+    "RoleB_in_KRY": {
+      "k4_200win_bc_sat": 0,
+      "k4_200win_bc_unknown": 0,
+      "k4_ene_domains": {
+        "evaluated_windows": 0,
+        "mean_feasible": 0.0,
+        "mean_excluded": 0.0,
+        "mean_unknown": 0.0,
+        "forced_slots": 0,
+        "forced_correct": 0,
+        "true_ene_feasible": 0,
+        "true_ene_excluded": 0,
+        "all13_true_ene_feasible": 0
+      },
+      "planted_2win_ene_domains": {
+        "evaluated_windows": 2,
+        "mean_feasible": 10.85,
+        "mean_excluded": 15.15,
+        "mean_unknown": 0.0,
+        "forced_slots": 10,
+        "forced_correct": 10,
+        "true_ene_feasible": 26,
+        "true_ene_excluded": 0,
+        "all13_true_ene_feasible": 2
+      }
+    },
+    "RoleB_out_STD": {
+      "k4_200win_bc_sat": 125,
+      "k4_200win_bc_unknown": 0,
+      "k4_ene_domains": {
+        "evaluated_windows": 25,
+        "mean_feasible": 19.69,
+        "mean_excluded": 6.31,
+        "mean_unknown": 0.0,
+        "forced_slots": 25,
+        "forced_correct": 2,
+        "true_ene_feasible": 246,
+        "true_ene_excluded": 79,
+        "all13_true_ene_feasible": 0
+      },
+      "planted_2win_ene_domains": {
+        "evaluated_windows": 2,
+        "mean_feasible": 21.85,
+        "mean_excluded": 4.15,
+        "mean_unknown": 0.0,
+        "forced_slots": 1,
+        "forced_correct": 1,
+        "true_ene_feasible": 26,
+        "true_ene_excluded": 0,
+        "all13_true_ene_feasible": 2
+      }
+    },
+    "RoleB_out_KRY": {
+      "k4_200win_bc_sat": 123,
+      "k4_200win_bc_unknown": 0,
+      "k4_ene_domains": {
+        "evaluated_windows": 25,
+        "mean_feasible": 19.99,
+        "mean_excluded": 6.01,
+        "mean_unknown": 0.0,
+        "forced_slots": 22,
+        "forced_correct": 0,
+        "true_ene_feasible": 238,
+        "true_ene_excluded": 87,
+        "all13_true_ene_feasible": 0
+      },
+      "planted_2win_ene_domains": {
+        "evaluated_windows": 2,
+        "mean_feasible": 19.92,
+        "mean_excluded": 6.08,
+        "mean_unknown": 0.0,
+        "forced_slots": 2,
+        "forced_correct": 2,
+        "true_ene_feasible": 26,
+        "true_ene_excluded": 0,
+        "all13_true_ene_feasible": 2
+      }
+    }
+  },
+  "total_elapsed_sec": 41.894
+}

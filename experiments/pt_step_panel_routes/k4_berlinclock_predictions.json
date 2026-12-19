@@ -1,0 +1,42 @@
+{
+  "note": "Saved strictly BEFORE comparing pred_eastnortheast against EASTNORTHEAST.",
+  "abstained": true,
+  "top1_pred_eastnortheast": null,
+  "top1_candidate": null,
+  "stats": {
+    "routes_total": 6,
+    "configs_total": 13608,
+    "bc_slot_consistent": 0,
+    "bc_free_0": 0,
+    "bc_free_1": 0,
+    "bc_free_2": 0,
+    "bc_free_ge3_unexpanded": 0,
+    "fulltext_consistent_candidates": 0,
+    "timed_out": false,
+    "per_route_fulltext_candidates": {
+      "ragged_4_31x3/col_tb_lr/fwd": 0,
+      "ragged_4_31x3/col_tb_lr/inv": 0,
+      "ragged_4_31x3/col_bt_lr/fwd": 0,
+      "ragged_4_31x3/col_bt_lr/inv": 0,
+      "ragged_4_31x3/col_snake_lr/fwd": 0,
+      "ragged_4_31x3/col_snake_lr/inv": 0
+    },
+    "per_route_bc_slot_consistent": {
+      "ragged_4_31x3/col_tb_lr/fwd": 0,
+      "ragged_4_31x3/col_tb_lr/inv": 0,
+      "ragged_4_31x3/col_bt_lr/fwd": 0,
+      "ragged_4_31x3/col_bt_lr/inv": 0,
+      "ragged_4_31x3/col_snake_lr/fwd": 0,
+      "ragged_4_31x3/col_snake_lr/inv": 0
+    },
+    "per_route_free_ge3": {
+      "ragged_4_31x3/col_tb_lr/fwd": 0,
+      "ragged_4_31x3/col_tb_lr/inv": 0,
+      "ragged_4_31x3/col_bt_lr/fwd": 0,
+      "ragged_4_31x3/col_bt_lr/inv": 0,
+      "ragged_4_31x3/col_snake_lr/fwd": 0,
+      "ragged_4_31x3/col_snake_lr/inv": 0
+    }
+  },
+  "top50_candidates": []
+}

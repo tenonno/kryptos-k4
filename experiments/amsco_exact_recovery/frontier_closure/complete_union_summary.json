@@ -1,0 +1,31 @@
+{
+  "total_unique_tuples": 5952,
+  "previously_unsat": 5373,
+  "previously_unknown": 579,
+  "newly_closed_unsat": 579,
+  "final_sat": 0,
+  "final_unsat": 5952,
+  "final_unknown": 0,
+  "closure_fraction": 1.0,
+  "inv422_nodes": 170060264,
+  "inv422_max_ms": 49.45,
+  "fwd157_nodes": 1560350336,
+  "fwd157_fc_prunes": 976077545,
+  "fwd157_max_ms": 2925.845,
+  "by_dir_sub_mode": {
+    "fwd_Beau_UNSAT": 77,
+    "fwd_Vig/VarBeau_UNSAT": 80,
+    "inv_Beau_UNSAT": 211,
+    "inv_Vig/VarBeau_UNSAT": 211
+  },
+  "by_dir_w": {
+    "fwd_w14_UNSAT": 19,
+    "fwd_w15_UNSAT": 27,
+    "fwd_w16_UNSAT": 111,
+    "inv_w12_UNSAT": 32,
+    "inv_w13_UNSAT": 32,
+    "inv_w14_UNSAT": 131,
+    "inv_w15_UNSAT": 77,
+    "inv_w16_UNSAT": 150
+  }
+}

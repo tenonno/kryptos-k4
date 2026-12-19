@@ -1,0 +1,28 @@
+{
+  "protocol_version": "1.0",
+  "frozen_at_utc": "2026-12-07T00:41:48.589843+00:00",
+  "predeclared_models": {
+    "tableaux_6": [
+      "STD/vigenere",
+      "STD/beaufort",
+      "STD/variant",
+      "KRYPTOS/vigenere",
+      "KRYPTOS/beaufort",
+      "KRYPTOS/variant"
+    ],
+    "H_RK": "External Markov-1 English running key (6 tableaux)",
+    "H_PER_clean": "0-restart periodic key p in 5..11 (6 x 7 = 42 models)",
+    "H_MULTIRESET_anchored": "Exact sparse-hazard multi-restart HMM (r_max=4, lam=0.04, phi_0=0, p in 5..11)",
+    "H_MULTIRESET_free": "Exact sparse-hazard multi-restart HMM (r_max=4, lam=0.04, free phi_0, p in 5..11)",
+    "H_PHYS_ROW": "Fixed K4 physical 4x31 row boundaries {4, 35, 66} (2^3=8 subsets, p in 5..8)",
+    "H_NULL": "Uniform random key (-97 ln 26 nats)"
+  },
+  "total_trials": 168,
+  "k4_shuffles": 30,
+  "frozen_hashes_sha256": {
+    "interrupted_models_py": "2793ea05b08bffe3de0642ecfd226601474d99cfa249a43c85f05cd32495d217",
+    "lm_bigram_npz": "1712a22c7d2fb58d9a8fe45bdd9203e246ceeff25ecbba56486a644220ab2c50",
+    "public_bc_only_tsv": "9efc078e6d344b508d96caaa505ee35a9d6980bd7a3f3fafc302c9309b93082e",
+    "truth_json": "e11df8ea2ebc0b02d041f3560afa48f1b4ab54877273a84e36bb7c46aea81034"
+  }
+}

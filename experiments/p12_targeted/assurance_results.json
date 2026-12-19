@@ -1,0 +1,420 @@
+{
+  "seed": 20261209,
+  "threads": 1,
+  "total_cases": 24,
+  "sat_passed": 24,
+  "crib_24_verified": 24,
+  "exact_route_matches": 23,
+  "full_97_verified": 24,
+  "wall_clock_sec": 19.826,
+  "cases": [
+    {
+      "case_id": "STD_Vig_sub0_v0",
+      "setting": "STD_Vig_sub0",
+      "binary": "fast_p12_exact.exe",
+      "boundary_tag": "late_shard(9,8)_offset89_col10",
+      "shard_pair": [
+        9,
+        8
+      ],
+      "status": "SAT",
+      "nodes": 288547,
+      "elapsed_ms": 39,
+      "crib_24_verified": true,
+      "crib_hits": 24,
+      "exact_route": true,
+      "full_97_planted_verified": true
+    },
+    {
+      "case_id": "STD_Vig_sub0_v1",
+      "setting": "STD_Vig_sub0",
+      "binary": "fast_p12_exact.exe",
+      "boundary_tag": "both_short_cols_rank0_1_min_offsets",
+      "shard_pair": [
+        5,
+        4
+      ],
+      "status": "SAT",
+      "nodes": 257782,
+      "elapsed_ms": 38,
+      "crib_24_verified": true,
+      "crib_hits": 24,
+      "exact_route": true,
+      "full_97_planted_verified": true
+    },
+    {
+      "case_id": "STD_Vig_sub0_v2",
+      "setting": "STD_Vig_sub0",
+      "binary": "fast_p12_exact.exe",
+      "boundary_tag": "random_route_repeated_key_vals",
+      "shard_pair": [
+        6,
+        2
+      ],
+      "status": "SAT",
+      "nodes": 186518,
+      "elapsed_ms": 26,
+      "crib_24_verified": true,
+      "crib_hits": 24,
+      "exact_route": true,
+      "full_97_planted_verified": true
+    },
+    {
+      "case_id": "STD_Beau_sub0_v0",
+      "setting": "STD_Beau_sub0",
+      "binary": "fast_p12_exact.exe",
+      "boundary_tag": "late_shard(8,9)_offset89_col10",
+      "shard_pair": [
+        8,
+        9
+      ],
+      "status": "SAT",
+      "nodes": 199237,
+      "elapsed_ms": 29,
+      "crib_24_verified": true,
+      "crib_hits": 24,
+      "exact_route": true,
+      "full_97_planted_verified": true
+    },
+    {
+      "case_id": "STD_Beau_sub0_v1",
+      "setting": "STD_Beau_sub0",
+      "binary": "fast_p12_exact.exe",
+      "boundary_tag": "both_short_cols_rank0_1_min_offsets",
+      "shard_pair": [
+        9,
+        6
+      ],
+      "status": "SAT",
+      "nodes": 97520,
+      "elapsed_ms": 15,
+      "crib_24_verified": true,
+      "crib_hits": 24,
+      "exact_route": true,
+      "full_97_planted_verified": true
+    },
+    {
+      "case_id": "STD_Beau_sub0_v2",
+      "setting": "STD_Beau_sub0",
+      "binary": "fast_p12_exact.exe",
+      "boundary_tag": "random_route_repeated_key_vals",
+      "shard_pair": [
+        4,
+        1
+      ],
+      "status": "SAT",
+      "nodes": 141021,
+      "elapsed_ms": 17,
+      "crib_24_verified": true,
+      "crib_hits": 24,
+      "exact_route": true,
+      "full_97_planted_verified": true
+    },
+    {
+      "case_id": "KRY_Vig_sub0_v0",
+      "setting": "KRY_Vig_sub0",
+      "binary": "fast_p12_exact.exe",
+      "boundary_tag": "late_shard(9,7)_offset89_col10",
+      "shard_pair": [
+        9,
+        7
+      ],
+      "status": "SAT",
+      "nodes": 348704,
+      "elapsed_ms": 44,
+      "crib_24_verified": true,
+      "crib_hits": 24,
+      "exact_route": true,
+      "full_97_planted_verified": true
+    },
+    {
+      "case_id": "KRY_Vig_sub0_v1",
+      "setting": "KRY_Vig_sub0",
+      "binary": "fast_p12_exact.exe",
+      "boundary_tag": "both_short_cols_rank0_1_min_offsets",
+      "shard_pair": [
+        1,
+        4
+      ],
+      "status": "SAT",
+      "nodes": 154720,
+      "elapsed_ms": 21,
+      "crib_24_verified": true,
+      "crib_hits": 24,
+      "exact_route": true,
+      "full_97_planted_verified": true
+    },
+    {
+      "case_id": "KRY_Vig_sub0_v2",
+      "setting": "KRY_Vig_sub0",
+      "binary": "fast_p12_exact.exe",
+      "boundary_tag": "random_route_repeated_key_vals",
+      "shard_pair": [
+        1,
+        3
+      ],
+      "status": "SAT",
+      "nodes": 75531,
+      "elapsed_ms": 11,
+      "crib_24_verified": true,
+      "crib_hits": 24,
+      "exact_route": true,
+      "full_97_planted_verified": true
+    },
+    {
+      "case_id": "KRY_Beau_sub0_v0",
+      "setting": "KRY_Beau_sub0",
+      "binary": "fast_p12_exact.exe",
+      "boundary_tag": "late_shard(7,9)_offset89_col10",
+      "shard_pair": [
+        7,
+        9
+      ],
+      "status": "SAT",
+      "nodes": 153357,
+      "elapsed_ms": 23,
+      "crib_24_verified": true,
+      "crib_hits": 24,
+      "exact_route": true,
+      "full_97_planted_verified": true
+    },
+    {
+      "case_id": "KRY_Beau_sub0_v1",
+      "setting": "KRY_Beau_sub0",
+      "binary": "fast_p12_exact.exe",
+      "boundary_tag": "both_short_cols_rank0_1_min_offsets",
+      "shard_pair": [
+        4,
+        5
+      ],
+      "status": "SAT",
+      "nodes": 307469,
+      "elapsed_ms": 44,
+      "crib_24_verified": true,
+      "crib_hits": 24,
+      "exact_route": true,
+      "full_97_planted_verified": true
+    },
+    {
+      "case_id": "KRY_Beau_sub0_v2",
+      "setting": "KRY_Beau_sub0",
+      "binary": "fast_p12_exact.exe",
+      "boundary_tag": "random_route_repeated_key_vals",
+      "shard_pair": [
+        2,
+        6
+      ],
+      "status": "SAT",
+      "nodes": 311785,
+      "elapsed_ms": 42,
+      "crib_24_verified": true,
+      "crib_hits": 24,
+      "exact_route": true,
+      "full_97_planted_verified": true
+    },
+    {
+      "case_id": "STD_Vig_sub1_v0",
+      "setting": "STD_Vig_sub1",
+      "binary": "fast_p12_sub1.exe",
+      "boundary_tag": "late_shard(8,7)_offset89_col10",
+      "shard_pair": [
+        8,
+        7
+      ],
+      "status": "SAT",
+      "nodes": 6591069,
+      "elapsed_ms": 939,
+      "crib_24_verified": true,
+      "crib_hits": 24,
+      "exact_route": true,
+      "full_97_planted_verified": true
+    },
+    {
+      "case_id": "STD_Vig_sub1_v1",
+      "setting": "STD_Vig_sub1",
+      "binary": "fast_p12_sub1.exe",
+      "boundary_tag": "both_short_cols_rank0_1_min_offsets",
+      "shard_pair": [
+        2,
+        4
+      ],
+      "status": "SAT",
+      "nodes": 7925003,
+      "elapsed_ms": 1079,
+      "crib_24_verified": true,
+      "crib_hits": 24,
+      "exact_route": true,
+      "full_97_planted_verified": true
+    },
+    {
+      "case_id": "STD_Vig_sub1_v2",
+      "setting": "STD_Vig_sub1",
+      "binary": "fast_p12_sub1.exe",
+      "boundary_tag": "random_route_repeated_key_vals",
+      "shard_pair": [
+        2,
+        6
+      ],
+      "status": "SAT",
+      "nodes": 17956227,
+      "elapsed_ms": 2453,
+      "crib_24_verified": true,
+      "crib_hits": 24,
+      "exact_route": true,
+      "full_97_planted_verified": true
+    },
+    {
+      "case_id": "STD_Beau_sub1_v0",
+      "setting": "STD_Beau_sub1",
+      "binary": "fast_p12_sub1.exe",
+      "boundary_tag": "late_shard(7,8)_offset89_col10",
+      "shard_pair": [
+        7,
+        8
+      ],
+      "status": "SAT",
+      "nodes": 14522328,
+      "elapsed_ms": 2077,
+      "crib_24_verified": true,
+      "crib_hits": 24,
+      "exact_route": true,
+      "full_97_planted_verified": true
+    },
+    {
+      "case_id": "STD_Beau_sub1_v1",
+      "setting": "STD_Beau_sub1",
+      "binary": "fast_p12_sub1.exe",
+      "boundary_tag": "both_short_cols_rank0_1_min_offsets",
+      "shard_pair": [
+        9,
+        3
+      ],
+      "status": "SAT",
+      "nodes": 13573134,
+      "elapsed_ms": 1837,
+      "crib_24_verified": true,
+      "crib_hits": 24,
+      "exact_route": true,
+      "full_97_planted_verified": true
+    },
+    {
+      "case_id": "STD_Beau_sub1_v2",
+      "setting": "STD_Beau_sub1",
+      "binary": "fast_p12_sub1.exe",
+      "boundary_tag": "random_route_repeated_key_vals",
+      "shard_pair": [
+        0,
+        3
+      ],
+      "status": "SAT",
+      "nodes": 14621616,
+      "elapsed_ms": 1934,
+      "crib_24_verified": true,
+      "crib_hits": 24,
+      "exact_route": true,
+      "full_97_planted_verified": true
+    },
+    {
+      "case_id": "KRY_Vig_sub1_v0",
+      "setting": "KRY_Vig_sub1",
+      "binary": "fast_p12_sub1.exe",
+      "boundary_tag": "late_shard(9,6)_offset89_col10",
+      "shard_pair": [
+        9,
+        6
+      ],
+      "status": "SAT",
+      "nodes": 16648350,
+      "elapsed_ms": 2330,
+      "crib_24_verified": true,
+      "crib_hits": 24,
+      "exact_route": true,
+      "full_97_planted_verified": true
+    },
+    {
+      "case_id": "KRY_Vig_sub1_v1",
+      "setting": "KRY_Vig_sub1",
+      "binary": "fast_p12_sub1.exe",
+      "boundary_tag": "both_short_cols_rank0_1_min_offsets",
+      "shard_pair": [
+        5,
+        0
+      ],
+      "status": "SAT",
+      "nodes": 13969035,
+      "elapsed_ms": 2014,
+      "crib_24_verified": true,
+      "crib_hits": 24,
+      "exact_route": false,
+      "full_97_planted_verified": true
+    },
+    {
+      "case_id": "KRY_Vig_sub1_v2",
+      "setting": "KRY_Vig_sub1",
+      "binary": "fast_p12_sub1.exe",
+      "boundary_tag": "random_route_repeated_key_vals",
+      "shard_pair": [
+        9,
+        8
+      ],
+      "status": "SAT",
+      "nodes": 9766023,
+      "elapsed_ms": 1417,
+      "crib_24_verified": true,
+      "crib_hits": 24,
+      "exact_route": true,
+      "full_97_planted_verified": true
+    },
+    {
+      "case_id": "KRY_Beau_sub1_v0",
+      "setting": "KRY_Beau_sub1",
+      "binary": "fast_p12_sub1.exe",
+      "boundary_tag": "late_shard(6,9)_offset89_col10",
+      "shard_pair": [
+        6,
+        9
+      ],
+      "status": "SAT",
+      "nodes": 5321012,
+      "elapsed_ms": 763,
+      "crib_24_verified": true,
+      "crib_hits": 24,
+      "exact_route": true,
+      "full_97_planted_verified": true
+    },
+    {
+      "case_id": "KRY_Beau_sub1_v1",
+      "setting": "KRY_Beau_sub1",
+      "binary": "fast_p12_sub1.exe",
+      "boundary_tag": "both_short_cols_rank0_1_min_offsets",
+      "shard_pair": [
+        4,
+        8
+      ],
+      "status": "SAT",
+      "nodes": 1783019,
+      "elapsed_ms": 260,
+      "crib_24_verified": true,
+      "crib_hits": 24,
+      "exact_route": true,
+      "full_97_planted_verified": true
+    },
+    {
+      "case_id": "KRY_Beau_sub1_v2",
+      "setting": "KRY_Beau_sub1",
+      "binary": "fast_p12_sub1.exe",
+      "boundary_tag": "random_route_repeated_key_vals",
+      "shard_pair": [
+        9,
+        1
+      ],
+      "status": "SAT",
+      "nodes": 15819085,
+      "elapsed_ms": 2166,
+      "crib_24_verified": true,
+      "crib_hits": 24,
+      "exact_route": true,
+      "full_97_planted_verified": true
+    }
+  ]
+}

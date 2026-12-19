@@ -1,0 +1,25 @@
+{
+  "verified_at_utc": "2026-12-07T00:01:50.184637+00:00",
+  "test1_1sub_vs_bruteforce_A4_N10": {
+    "rk_max_lp_err": 1.776e-15,
+    "rk_max_loc_post_err": 3.886e-16,
+    "ak_cases_checked": 30,
+    "ak_max_lp_err": 3.553e-15,
+    "ak_max_loc_post_err": 6.106e-16
+  },
+  "test2_1del_vs_bruteforce_A4_9to8": {
+    "rk_max_lp_err": 0.0,
+    "rk_max_loc_post_err": 3.886e-16
+  },
+  "test3_exact_normalization_all_729_ciphertexts_A3_N6": {
+    "H_RK_1sub": 1.0,
+    "H_AK_1sub_L1": 1.0,
+    "H_AK_1sub_L2": 1.0,
+    "H_AK_1sub_L3": 1.0,
+    "H_AK_1sub_L4": 1.0,
+    "H_RK_1del_7to6": 1.0,
+    "H_AK_1del_7to6_L2": 1.0,
+    "H_AK_1del_7to6_L3": 1.0
+  },
+  "all_checks_passed": true
+}

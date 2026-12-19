@@ -1,0 +1,9 @@
+[package]
+name = "h45_rust_hill_alpha"
+version = "0.1.0"
+edition = "2021"
+
+[profile.release]
+opt-level = 3
+lto = true
+codegen-units = 1

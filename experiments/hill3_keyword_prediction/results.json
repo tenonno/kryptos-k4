@@ -1,0 +1,277 @@
+{
+  "experiment": "hill3_keyword_prediction",
+  "frozen_scope_sha256": "d32a5e7207b315d1",
+  "total_elapsed_sec": 71.55,
+  "planted_english_gate": {
+    "n_planted": 12,
+    "all_12_bc_forced_zero_error": true,
+    "mean_bc_forced_ene_within_true": 5.17,
+    "mean_bc_abstained_ene_within_true": 7.83,
+    "two_crib_exact_recovery_count": 12,
+    "mean_total_witnesses_per_planted": 1.0,
+    "cases": [
+      {
+        "case_id": 1,
+        "align": 0,
+        "withheld_keyword": "SCHOLASTIC",
+        "bc_only_within_true_forced_ene": 0,
+        "bc_only_within_true_abstained_ene": 13,
+        "bc_only_within_true_forced_hits": 0,
+        "two_crib_total_witnesses_in_398967": 1,
+        "true_keyword_and_plaintext_recovered": true
+      },
+      {
+        "case_id": 2,
+        "align": 1,
+        "withheld_keyword": "SLURRIES",
+        "bc_only_within_true_forced_ene": 8,
+        "bc_only_within_true_abstained_ene": 5,
+        "bc_only_within_true_forced_hits": 8,
+        "two_crib_total_witnesses_in_398967": 1,
+        "true_keyword_and_plaintext_recovered": true
+      },
+      {
+        "case_id": 3,
+        "align": 2,
+        "withheld_keyword": "CABEZON",
+        "bc_only_within_true_forced_ene": 0,
+        "bc_only_within_true_abstained_ene": 13,
+        "bc_only_within_true_forced_hits": 0,
+        "two_crib_total_witnesses_in_398967": 1,
+        "true_keyword_and_plaintext_recovered": true
+      },
+      {
+        "case_id": 4,
+        "align": 0,
+        "withheld_keyword": "BLITHESOMELY",
+        "bc_only_within_true_forced_ene": 9,
+        "bc_only_within_true_abstained_ene": 4,
+        "bc_only_within_true_forced_hits": 9,
+        "two_crib_total_witnesses_in_398967": 1,
+        "true_keyword_and_plaintext_recovered": true
+      },
+      {
+        "case_id": 5,
+        "align": 1,
+        "withheld_keyword": "SLUGGISHNESS",
+        "bc_only_within_true_forced_ene": 7,
+        "bc_only_within_true_abstained_ene": 6,
+        "bc_only_within_true_forced_hits": 7,
+        "two_crib_total_witnesses_in_398967": 1,
+        "true_keyword_and_plaintext_recovered": true
+      },
+      {
+        "case_id": 6,
+        "align": 2,
+        "withheld_keyword": "APPRAISE",
+        "bc_only_within_true_forced_ene": 0,
+        "bc_only_within_true_abstained_ene": 13,
+        "bc_only_within_true_forced_hits": 0,
+        "two_crib_total_witnesses_in_398967": 1,
+        "true_keyword_and_plaintext_recovered": true
+      },
+      {
+        "case_id": 7,
+        "align": 0,
+        "withheld_keyword": "CHAMPAK",
+        "bc_only_within_true_forced_ene": 0,
+        "bc_only_within_true_abstained_ene": 13,
+        "bc_only_within_true_forced_hits": 0,
+        "two_crib_total_witnesses_in_398967": 1,
+        "true_keyword_and_plaintext_recovered": true
+      },
+      {
+        "case_id": 8,
+        "align": 1,
+        "withheld_keyword": "WARCRAFTS",
+        "bc_only_within_true_forced_ene": 2,
+        "bc_only_within_true_abstained_ene": 11,
+        "bc_only_within_true_forced_hits": 2,
+        "two_crib_total_witnesses_in_398967": 1,
+        "true_keyword_and_plaintext_recovered": true
+      },
+      {
+        "case_id": 9,
+        "align": 2,
+        "withheld_keyword": "NOTOCHORDAL",
+        "bc_only_within_true_forced_ene": 10,
+        "bc_only_within_true_abstained_ene": 3,
+        "bc_only_within_true_forced_hits": 10,
+        "two_crib_total_witnesses_in_398967": 1,
+        "true_keyword_and_plaintext_recovered": true
+      },
+      {
+        "case_id": 10,
+        "align": 0,
+        "withheld_keyword": "DOWNPOURS",
+        "bc_only_within_true_forced_ene": 11,
+        "bc_only_within_true_abstained_ene": 2,
+        "bc_only_within_true_forced_hits": 11,
+        "two_crib_total_witnesses_in_398967": 1,
+        "true_keyword_and_plaintext_recovered": true
+      },
+      {
+        "case_id": 11,
+        "align": 1,
+        "withheld_keyword": "ISOPLETHIC",
+        "bc_only_within_true_forced_ene": 7,
+        "bc_only_within_true_abstained_ene": 6,
+        "bc_only_within_true_forced_hits": 7,
+        "two_crib_total_witnesses_in_398967": 1,
+        "true_keyword_and_plaintext_recovered": true
+      },
+      {
+        "case_id": 12,
+        "align": 2,
+        "withheld_keyword": "NEBULOSITIES",
+        "bc_only_within_true_forced_ene": 8,
+        "bc_only_within_true_abstained_ene": 5,
+        "bc_only_within_true_forced_hits": 8,
+        "two_crib_total_witnesses_in_398967": 1,
+        "true_keyword_and_plaintext_recovered": true
+      }
+    ]
+  },
+  "k4_bc_only_analysis": {
+    "sampled_pairs_total": 9000,
+    "total_bc_survivors_in_sample": 2423,
+    "estimated_bc_survivors_in_full_398967": 107411,
+    "globally_forced_ene_across_all_survivors": 0,
+    "distinct_forced_letters_per_ene_pos_across_survivors": {
+      "21": 26,
+      "22": 26,
+      "23": 26,
+      "24": 26,
+      "25": 26,
+      "26": 26,
+      "27": 26,
+      "28": 26,
+      "29": 25,
+      "30": 26,
+      "31": 26,
+      "32": 25,
+      "33": 26
+    },
+    "survivors_matching_all_forced_ene": 2,
+    "per_align": {
+      "align_0": {
+        "sampled_alphabets": 3000,
+        "bc_consistent_invertible_survivors": 838,
+        "survival_rate": 0.2793,
+        "mean_forced_ene_within_survivor": 8.51,
+        "min_forced_ene": 2,
+        "max_forced_ene": 12,
+        "mean_abstained_ene": 4.49,
+        "max_forced_hits_against_ene": 3,
+        "survivors_with_all_forced_matching_ene": 0
+      },
+      "align_1": {
+        "sampled_alphabets": 3000,
+        "bc_consistent_invertible_survivors": 649,
+        "survival_rate": 0.2163,
+        "mean_forced_ene_within_survivor": 7.68,
+        "min_forced_ene": 0,
+        "max_forced_ene": 11,
+        "mean_abstained_ene": 5.32,
+        "max_forced_hits_against_ene": 3,
+        "survivors_with_all_forced_matching_ene": 0
+      },
+      "align_2": {
+        "sampled_alphabets": 3000,
+        "bc_consistent_invertible_survivors": 936,
+        "survival_rate": 0.312,
+        "mean_forced_ene_within_survivor": 8.37,
+        "min_forced_ene": 0,
+        "max_forced_ene": 12,
+        "mean_abstained_ene": 4.63,
+        "max_forced_hits_against_ene": 3,
+        "survivors_with_all_forced_matching_ene": 2
+      }
+    }
+  },
+  "k4_exact_two_crib_sweep": {
+    "total_pairs_checked": 398967,
+    "gf2_consistent_total": 71,
+    "gf2_and_gf13_consistent_total": 0,
+    "invertible_z26_witnesses_total": 0,
+    "per_align": {
+      "align_0": {
+        "checked": 132989,
+        "gf2_consistent": 19,
+        "gf2_and_gf13_consistent": 0,
+        "invertible_z26_witnesses": 0
+      },
+      "align_1": {
+        "checked": 132989,
+        "gf2_consistent": 13,
+        "gf2_and_gf13_consistent": 0,
+        "invertible_z26_witnesses": 0
+      },
+      "align_2": {
+        "checked": 132989,
+        "gf2_consistent": 39,
+        "gf2_and_gf13_consistent": 0,
+        "invertible_z26_witnesses": 0
+      }
+    },
+    "witnesses": []
+  },
+  "matched_shuffle_negative_controls": {
+    "B_shuffles": 20,
+    "seed": 2026120755,
+    "elapsed_sec": 42.66,
+    "gf2_consistent_mean": 144.65,
+    "gf2_consistent_min_max": [
+      26,
+      565
+    ],
+    "gf2_and_gf13_consistent_total_across_B": 0,
+    "invertible_z26_witnesses_total_across_B": 0,
+    "per_shuffle_gf2": [
+      293,
+      160,
+      78,
+      565,
+      125,
+      120,
+      26,
+      291,
+      77,
+      85,
+      71,
+      94,
+      103,
+      66,
+      124,
+      76,
+      211,
+      98,
+      103,
+      127
+    ],
+    "per_shuffle_inv_witnesses": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "unknown_plaintext_recovered": 0,
+  "bounded_status": "EXACT_ZERO_BOUNDED_PROOF"
+}

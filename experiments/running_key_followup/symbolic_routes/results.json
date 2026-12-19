@@ -1,0 +1,656 @@
+{
+  "k4_carter_92maps_3modes": {
+    "windows_per_map": 261584,
+    "num_jobs": 276,
+    "total_evals": 72197184,
+    "total_sat": 0,
+    "total_unsat": 72197184,
+    "total_unknown": 0,
+    "total_nodes": 925,
+    "elapsed_sec": 5.776,
+    "reasons": {
+      "F0_DOUBLE_ZERO": 21794296,
+      "F0_PAIR_COLLISION": 49925240,
+      "F1_MODP_TRIPLE_COLLISION": 477530,
+      "F2_MOD2_INCONSISTENT": 96,
+      "F2_MOD2_IMBALANCED": 1,
+      "S_EXHAUSTED": 21,
+      "UNKNOWN_NODE_LIMIT": 0
+    },
+    "by_mode": {
+      "vig": {
+        "sat": 0,
+        "unsat": 24065728,
+        "unknown": 0,
+        "nodes": 497,
+        "jobs": 92
+      },
+      "beau": {
+        "sat": 0,
+        "unsat": 24065728,
+        "unknown": 0,
+        "nodes": 259,
+        "jobs": 92
+      },
+      "var": {
+        "sat": 0,
+        "unsat": 24065728,
+        "unknown": 0,
+        "nodes": 169,
+        "jobs": 92
+      }
+    },
+    "by_family": {
+      "ragged_4_31x3": {
+        "sat": 0,
+        "unsat": 53363136,
+        "unknown": 0,
+        "jobs": 204
+      },
+      "k3_restricted": {
+        "sat": 0,
+        "unsat": 18834048,
+        "unknown": 0,
+        "jobs": 72
+      }
+    },
+    "by_order": {
+      "rk_then_trans": {
+        "sat": 0,
+        "unsat": 37668096,
+        "unknown": 0,
+        "jobs": 144
+      },
+      "trans_then_rk": {
+        "sat": 0,
+        "unsat": 34529088,
+        "unknown": 0,
+        "jobs": 132
+      }
+    },
+    "verified_unique_sat_hits": []
+  },
+  "controls_unrelated_books": {
+    "smith_1923": {
+      "windows_per_map": 101906,
+      "num_jobs": 276,
+      "total_evals": 28126056,
+      "total_sat": 0,
+      "total_unsat": 28126056,
+      "total_unknown": 0,
+      "total_nodes": 229,
+      "elapsed_sec": 2.2051,
+      "reasons": {
+        "F0_DOUBLE_ZERO": 8460341,
+        "F0_PAIR_COLLISION": 19475961,
+        "F1_MODP_TRIPLE_COLLISION": 189703,
+        "F2_MOD2_INCONSISTENT": 48,
+        "F2_MOD2_IMBALANCED": 0,
+        "S_EXHAUSTED": 3,
+        "UNKNOWN_NODE_LIMIT": 0
+      },
+      "by_mode": {
+        "vig": {
+          "sat": 0,
+          "unsat": 9375352,
+          "unknown": 0,
+          "nodes": 199,
+          "jobs": 92
+        },
+        "beau": {
+          "sat": 0,
+          "unsat": 9375352,
+          "unknown": 0,
+          "nodes": 0,
+          "jobs": 92
+        },
+        "var": {
+          "sat": 0,
+          "unsat": 9375352,
+          "unknown": 0,
+          "nodes": 30,
+          "jobs": 92
+        }
+      },
+      "by_family": {
+        "ragged_4_31x3": {
+          "sat": 0,
+          "unsat": 20788824,
+          "unknown": 0,
+          "jobs": 204
+        },
+        "k3_restricted": {
+          "sat": 0,
+          "unsat": 7337232,
+          "unknown": 0,
+          "jobs": 72
+        }
+      },
+      "by_order": {
+        "rk_then_trans": {
+          "sat": 0,
+          "unsat": 14674464,
+          "unknown": 0,
+          "jobs": 144
+        },
+        "trans_then_rk": {
+          "sat": 0,
+          "unsat": 13451592,
+          "unknown": 0,
+          "jobs": 132
+        }
+      },
+      "verified_unique_sat_hits": []
+    },
+    "pg120_261k": {
+      "windows_per_map": 261584,
+      "num_jobs": 276,
+      "total_evals": 72197184,
+      "total_sat": 0,
+      "total_unsat": 72197184,
+      "total_unknown": 0,
+      "total_nodes": 657,
+      "elapsed_sec": 5.8396,
+      "reasons": {
+        "F0_DOUBLE_ZERO": 21593218,
+        "F0_PAIR_COLLISION": 50098864,
+        "F1_MODP_TRIPLE_COLLISION": 504959,
+        "F2_MOD2_INCONSISTENT": 123,
+        "F2_MOD2_IMBALANCED": 0,
+        "S_EXHAUSTED": 20,
+        "UNKNOWN_NODE_LIMIT": 0
+      },
+      "by_mode": {
+        "vig": {
+          "sat": 0,
+          "unsat": 24065728,
+          "unknown": 0,
+          "nodes": 118,
+          "jobs": 92
+        },
+        "beau": {
+          "sat": 0,
+          "unsat": 24065728,
+          "unknown": 0,
+          "nodes": 218,
+          "jobs": 92
+        },
+        "var": {
+          "sat": 0,
+          "unsat": 24065728,
+          "unknown": 0,
+          "nodes": 321,
+          "jobs": 92
+        }
+      },
+      "by_family": {
+        "ragged_4_31x3": {
+          "sat": 0,
+          "unsat": 53363136,
+          "unknown": 0,
+          "jobs": 204
+        },
+        "k3_restricted": {
+          "sat": 0,
+          "unsat": 18834048,
+          "unknown": 0,
+          "jobs": 72
+        }
+      },
+      "by_order": {
+        "rk_then_trans": {
+          "sat": 0,
+          "unsat": 37668096,
+          "unknown": 0,
+          "jobs": 144
+        },
+        "trans_then_rk": {
+          "sat": 0,
+          "unsat": 34529088,
+          "unknown": 0,
+          "jobs": 132
+        }
+      },
+      "verified_unique_sat_hits": []
+    },
+    "pg36_261k": {
+      "windows_per_map": 261584,
+      "num_jobs": 276,
+      "total_evals": 72197184,
+      "total_sat": 0,
+      "total_unsat": 72197184,
+      "total_unknown": 0,
+      "total_nodes": 109,
+      "elapsed_sec": 5.7794,
+      "reasons": {
+        "F0_DOUBLE_ZERO": 21720613,
+        "F0_PAIR_COLLISION": 49982624,
+        "F1_MODP_TRIPLE_COLLISION": 493831,
+        "F2_MOD2_INCONSISTENT": 109,
+        "F2_MOD2_IMBALANCED": 0,
+        "S_EXHAUSTED": 7,
+        "UNKNOWN_NODE_LIMIT": 0
+      },
+      "by_mode": {
+        "vig": {
+          "sat": 0,
+          "unsat": 24065728,
+          "unknown": 0,
+          "nodes": 17,
+          "jobs": 92
+        },
+        "beau": {
+          "sat": 0,
+          "unsat": 24065728,
+          "unknown": 0,
+          "nodes": 47,
+          "jobs": 92
+        },
+        "var": {
+          "sat": 0,
+          "unsat": 24065728,
+          "unknown": 0,
+          "nodes": 45,
+          "jobs": 92
+        }
+      },
+      "by_family": {
+        "ragged_4_31x3": {
+          "sat": 0,
+          "unsat": 53363136,
+          "unknown": 0,
+          "jobs": 204
+        },
+        "k3_restricted": {
+          "sat": 0,
+          "unsat": 18834048,
+          "unknown": 0,
+          "jobs": 72
+        }
+      },
+      "by_order": {
+        "rk_then_trans": {
+          "sat": 0,
+          "unsat": 37668096,
+          "unknown": 0,
+          "jobs": 144
+        },
+        "trans_then_rk": {
+          "sat": 0,
+          "unsat": 34529088,
+          "unknown": 0,
+          "jobs": 132
+        }
+      },
+      "verified_unique_sat_hits": []
+    }
+  },
+  "controls_k4_shuffles_5": [
+    {
+      "windows_per_map": 261584,
+      "num_jobs": 276,
+      "total_evals": 72197184,
+      "total_sat": 0,
+      "total_unsat": 72197184,
+      "total_unknown": 0,
+      "total_nodes": 3838,
+      "elapsed_sec": 5.3776,
+      "reasons": {
+        "F0_DOUBLE_ZERO": 25301299,
+        "F0_PAIR_COLLISION": 46522238,
+        "F1_MODP_TRIPLE_COLLISION": 373030,
+        "F2_MOD2_INCONSISTENT": 561,
+        "F2_MOD2_IMBALANCED": 2,
+        "S_EXHAUSTED": 54,
+        "UNKNOWN_NODE_LIMIT": 0
+      },
+      "by_mode": {
+        "vig": {
+          "sat": 0,
+          "unsat": 24065728,
+          "unknown": 0,
+          "nodes": 165,
+          "jobs": 92
+        },
+        "beau": {
+          "sat": 0,
+          "unsat": 24065728,
+          "unknown": 0,
+          "nodes": 848,
+          "jobs": 92
+        },
+        "var": {
+          "sat": 0,
+          "unsat": 24065728,
+          "unknown": 0,
+          "nodes": 2825,
+          "jobs": 92
+        }
+      },
+      "by_family": {
+        "ragged_4_31x3": {
+          "sat": 0,
+          "unsat": 53363136,
+          "unknown": 0,
+          "jobs": 204
+        },
+        "k3_restricted": {
+          "sat": 0,
+          "unsat": 18834048,
+          "unknown": 0,
+          "jobs": 72
+        }
+      },
+      "by_order": {
+        "rk_then_trans": {
+          "sat": 0,
+          "unsat": 37668096,
+          "unknown": 0,
+          "jobs": 144
+        },
+        "trans_then_rk": {
+          "sat": 0,
+          "unsat": 34529088,
+          "unknown": 0,
+          "jobs": 132
+        }
+      },
+      "verified_unique_sat_hits": [],
+      "seed": 1,
+      "sat_hits_sample": []
+    },
+    {
+      "windows_per_map": 261584,
+      "num_jobs": 276,
+      "total_evals": 72197184,
+      "total_sat": 0,
+      "total_unsat": 72197184,
+      "total_unknown": 0,
+      "total_nodes": 3363,
+      "elapsed_sec": 7.332,
+      "reasons": {
+        "F0_DOUBLE_ZERO": 22732721,
+        "F0_PAIR_COLLISION": 48859442,
+        "F1_MODP_TRIPLE_COLLISION": 603829,
+        "F2_MOD2_INCONSISTENT": 1065,
+        "F2_MOD2_IMBALANCED": 5,
+        "S_EXHAUSTED": 122,
+        "UNKNOWN_NODE_LIMIT": 0
+      },
+      "by_mode": {
+        "vig": {
+          "sat": 0,
+          "unsat": 24065728,
+          "unknown": 0,
+          "nodes": 1509,
+          "jobs": 92
+        },
+        "beau": {
+          "sat": 0,
+          "unsat": 24065728,
+          "unknown": 0,
+          "nodes": 815,
+          "jobs": 92
+        },
+        "var": {
+          "sat": 0,
+          "unsat": 24065728,
+          "unknown": 0,
+          "nodes": 1039,
+          "jobs": 92
+        }
+      },
+      "by_family": {
+        "ragged_4_31x3": {
+          "sat": 0,
+          "unsat": 53363136,
+          "unknown": 0,
+          "jobs": 204
+        },
+        "k3_restricted": {
+          "sat": 0,
+          "unsat": 18834048,
+          "unknown": 0,
+          "jobs": 72
+        }
+      },
+      "by_order": {
+        "rk_then_trans": {
+          "sat": 0,
+          "unsat": 37668096,
+          "unknown": 0,
+          "jobs": 144
+        },
+        "trans_then_rk": {
+          "sat": 0,
+          "unsat": 34529088,
+          "unknown": 0,
+          "jobs": 132
+        }
+      },
+      "verified_unique_sat_hits": [],
+      "seed": 2,
+      "sat_hits_sample": []
+    },
+    {
+      "windows_per_map": 261584,
+      "num_jobs": 276,
+      "total_evals": 72197184,
+      "total_sat": 0,
+      "total_unsat": 72197184,
+      "total_unknown": 0,
+      "total_nodes": 17401,
+      "elapsed_sec": 7.0696,
+      "reasons": {
+        "F0_DOUBLE_ZERO": 20786869,
+        "F0_PAIR_COLLISION": 50842764,
+        "F1_MODP_TRIPLE_COLLISION": 562675,
+        "F2_MOD2_INCONSISTENT": 4387,
+        "F2_MOD2_IMBALANCED": 7,
+        "S_EXHAUSTED": 482,
+        "UNKNOWN_NODE_LIMIT": 0
+      },
+      "by_mode": {
+        "vig": {
+          "sat": 0,
+          "unsat": 24065728,
+          "unknown": 0,
+          "nodes": 3450,
+          "jobs": 92
+        },
+        "beau": {
+          "sat": 0,
+          "unsat": 24065728,
+          "unknown": 0,
+          "nodes": 9341,
+          "jobs": 92
+        },
+        "var": {
+          "sat": 0,
+          "unsat": 24065728,
+          "unknown": 0,
+          "nodes": 4610,
+          "jobs": 92
+        }
+      },
+      "by_family": {
+        "ragged_4_31x3": {
+          "sat": 0,
+          "unsat": 53363136,
+          "unknown": 0,
+          "jobs": 204
+        },
+        "k3_restricted": {
+          "sat": 0,
+          "unsat": 18834048,
+          "unknown": 0,
+          "jobs": 72
+        }
+      },
+      "by_order": {
+        "rk_then_trans": {
+          "sat": 0,
+          "unsat": 37668096,
+          "unknown": 0,
+          "jobs": 144
+        },
+        "trans_then_rk": {
+          "sat": 0,
+          "unsat": 34529088,
+          "unknown": 0,
+          "jobs": 132
+        }
+      },
+      "verified_unique_sat_hits": [],
+      "seed": 3,
+      "sat_hits_sample": []
+    },
+    {
+      "windows_per_map": 261584,
+      "num_jobs": 276,
+      "total_evals": 72197184,
+      "total_sat": 0,
+      "total_unsat": 72197184,
+      "total_unknown": 0,
+      "total_nodes": 1419,
+      "elapsed_sec": 5.7185,
+      "reasons": {
+        "F0_DOUBLE_ZERO": 26368149,
+        "F0_PAIR_COLLISION": 45568650,
+        "F1_MODP_TRIPLE_COLLISION": 260165,
+        "F2_MOD2_INCONSISTENT": 197,
+        "F2_MOD2_IMBALANCED": 1,
+        "S_EXHAUSTED": 22,
+        "UNKNOWN_NODE_LIMIT": 0
+      },
+      "by_mode": {
+        "vig": {
+          "sat": 0,
+          "unsat": 24065728,
+          "unknown": 0,
+          "nodes": 129,
+          "jobs": 92
+        },
+        "beau": {
+          "sat": 0,
+          "unsat": 24065728,
+          "unknown": 0,
+          "nodes": 843,
+          "jobs": 92
+        },
+        "var": {
+          "sat": 0,
+          "unsat": 24065728,
+          "unknown": 0,
+          "nodes": 447,
+          "jobs": 92
+        }
+      },
+      "by_family": {
+        "ragged_4_31x3": {
+          "sat": 0,
+          "unsat": 53363136,
+          "unknown": 0,
+          "jobs": 204
+        },
+        "k3_restricted": {
+          "sat": 0,
+          "unsat": 18834048,
+          "unknown": 0,
+          "jobs": 72
+        }
+      },
+      "by_order": {
+        "rk_then_trans": {
+          "sat": 0,
+          "unsat": 37668096,
+          "unknown": 0,
+          "jobs": 144
+        },
+        "trans_then_rk": {
+          "sat": 0,
+          "unsat": 34529088,
+          "unknown": 0,
+          "jobs": 132
+        }
+      },
+      "verified_unique_sat_hits": [],
+      "seed": 4,
+      "sat_hits_sample": []
+    },
+    {
+      "windows_per_map": 261584,
+      "num_jobs": 276,
+      "total_evals": 72197184,
+      "total_sat": 0,
+      "total_unsat": 72197184,
+      "total_unknown": 0,
+      "total_nodes": 15331,
+      "elapsed_sec": 7.1023,
+      "reasons": {
+        "F0_DOUBLE_ZERO": 22090162,
+        "F0_PAIR_COLLISION": 49488951,
+        "F1_MODP_TRIPLE_COLLISION": 616390,
+        "F2_MOD2_INCONSISTENT": 1468,
+        "F2_MOD2_IMBALANCED": 3,
+        "S_EXHAUSTED": 210,
+        "UNKNOWN_NODE_LIMIT": 0
+      },
+      "by_mode": {
+        "vig": {
+          "sat": 0,
+          "unsat": 24065728,
+          "unknown": 0,
+          "nodes": 4441,
+          "jobs": 92
+        },
+        "beau": {
+          "sat": 0,
+          "unsat": 24065728,
+          "unknown": 0,
+          "nodes": 5559,
+          "jobs": 92
+        },
+        "var": {
+          "sat": 0,
+          "unsat": 24065728,
+          "unknown": 0,
+          "nodes": 5331,
+          "jobs": 92
+        }
+      },
+      "by_family": {
+        "ragged_4_31x3": {
+          "sat": 0,
+          "unsat": 53363136,
+          "unknown": 0,
+          "jobs": 204
+        },
+        "k3_restricted": {
+          "sat": 0,
+          "unsat": 18834048,
+          "unknown": 0,
+          "jobs": 72
+        }
+      },
+      "by_order": {
+        "rk_then_trans": {
+          "sat": 0,
+          "unsat": 37668096,
+          "unknown": 0,
+          "jobs": 144
+        },
+        "trans_then_rk": {
+          "sat": 0,
+          "unsat": 34529088,
+          "unknown": 0,
+          "jobs": 132
+        }
+      },
+      "verified_unique_sat_hits": [],
+      "seed": 5,
+      "sat_hits_sample": []
+    }
+  ],
+  "total_elapsed_sec": 52.434
+}

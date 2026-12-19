@@ -1,0 +1,91 @@
+[
+  {
+    "name": "npr_2010_11_22",
+    "url": "https://www.npr.org/2010/11/22/131520768/kryptos-sculptor-drops-new-clue-in-20-year-mystery",
+    "status": 403,
+    "error": "HTTP Error 403: Forbidden"
+  },
+  {
+    "name": "nyt_2010_11_21",
+    "url": "https://www.nytimes.com/2010/11/21/us/21code.html",
+    "status": 403,
+    "error": "HTTP Error 403: Forbidden"
+  },
+  {
+    "name": "cia_foia_stein_1999",
+    "url": "https://www.cia.gov/readingroom/document/06712772",
+    "final_url": "https://www.cia.gov/readingroom/",
+    "status": 200,
+    "content_type": "text/html; charset=utf-8",
+    "bytes_read": 42778,
+    "title": "Freedom of Information Act Electronic Reading Room | CIA FOIA (foia.cia.gov)",
+    "has_forensic": false,
+    "has_coding_chart": false,
+    "has_more_than_one_stage": false,
+    "has_masking": false,
+    "has_BERLIN": false,
+    "has_Kryptos": false,
+    "has_restricted": false,
+    "has_PALIMPSEST": false
+  },
+  {
+    "name": "nsarchive_stein_pdf",
+    "url": "https://nsarchive2.gwu.edu/NSAEBB/NSAEBB431/docs/intell_ebb_010.PDF",
+    "final_url": "https://nsarchive2.gwu.edu/NSAEBB/NSAEBB431/docs/intell_ebb_010.PDF",
+    "status": 200,
+    "content_type": "application/pdf",
+    "bytes_read": 200000
+  },
+  {
+    "name": "bean_histocrypt_2021_ep",
+    "url": "https://ecp.ep.liu.se/index.php/histocrypt/article/view/153",
+    "final_url": "https://ecp.ep.liu.se/index.php/histocrypt/article/view/153",
+    "status": 200,
+    "content_type": "text/html; charset=utf-8",
+    "bytes_read": 15677,
+    "title": "Cryptodiagnosis of “Kryptos K4” | International Conference on Historical Cryptology",
+    "has_forensic": false,
+    "has_coding_chart": false,
+    "has_more_than_one_stage": false,
+    "has_masking": false,
+    "has_BERLIN": false,
+    "has_Kryptos": true,
+    "has_restricted": false,
+    "has_PALIMPSEST": false
+  },
+  {
+    "name": "aaa_si_sanborn",
+    "url": "https://www.aaa.si.edu/collections/jim-sanborn-papers-15950",
+    "status": 403,
+    "error": "HTTP Error 403: Forbidden"
+  },
+  {
+    "name": "aaa_oral_history_2009",
+    "url": "https://www.aaa.si.edu/collections/interviews/oral-history-interview-jim-sanborn-15700",
+    "status": 403,
+    "error": "HTTP Error 403: Forbidden"
+  },
+  {
+    "name": "nsa_foia_kryptos_summary_2007",
+    "url": "https://www.nsa.gov/Portals/70/documents/news-features/declassified-documents/cia-kryptos-sculpture/KRYPTOS_Summary.pdf",
+    "status": 403,
+    "error": "HTTP Error 403: Forbidden"
+  },
+  {
+    "name": "schmeh_2015_workshop_yt",
+    "url": "https://www.youtube.com/watch?v=25YFYKKKkDo",
+    "final_url": "https://www.youtube.com/watch?v=25YFYKKKkDo",
+    "status": 200,
+    "content_type": "text/html; charset=utf-8",
+    "bytes_read": 200000,
+    "title": "",
+    "has_forensic": false,
+    "has_coding_chart": false,
+    "has_more_than_one_stage": false,
+    "has_masking": false,
+    "has_BERLIN": false,
+    "has_Kryptos": true,
+    "has_restricted": true,
+    "has_PALIMPSEST": false
+  }
+]

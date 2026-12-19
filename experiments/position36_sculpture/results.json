@@ -1,0 +1,193 @@
+{
+  "seed": 16436,
+  "target": 36111500,
+  "start": 117,
+  "results": {
+    "thirteen": {
+      "keys": 5,
+      "completions": 31135104000,
+      "planted": 1,
+      "trials": {
+        "real": {
+          "tested": 5,
+          "paths": 0,
+          "nodes": 0,
+          "hit": null,
+          "decided": true,
+          "cipher": "OBKRUOXOGHULBSOLIFBBWFLRVQQPRNGKSSOTWTQSJQSSEKZZWATJKLUDIAWINFBNYPVTTMZFPKWGDKZXTJCDIGKUHUAUEKCAR"
+        },
+        "positive": {
+          "tested": 2,
+          "paths": 2,
+          "nodes": 100,
+          "hit": {
+            "index": 1,
+            "value": 37226837,
+            "sample": {
+              "plaintext": "SMAGNETICFIELDPTHEINFEASTNORTHEASTTHEREDANDTRANSMITTEDUNDERGRUUBERLINCLOCKWNLOCATIONPDOESLANGLEYK",
+              "input": "BFMSKCAJTGIHUYQRONVXWLPZDE",
+              "output": "ABCDEFGHIJKLMNOPQRSTUVWXYZ",
+              "starts": [
+                0,
+                0,
+                9,
+                2,
+                7,
+                4,
+                15,
+                10,
+                6,
+                5,
+                14,
+                13,
+                25
+              ],
+              "steps": [],
+              "first_column": 1,
+              "first_row_shift": 0,
+              "operation": "add",
+              "direction": "forward"
+            }
+          },
+          "decided": true,
+          "cipher": "DCPLYDXULGYMUYWRNGOGLFLRVQQPRNGKSSOQNCYYGAAPTVBJHYVHZYVTFDETVRANYPVTTMZFPKZFIPFGRMXVLIWERIFRJEBUI"
+        },
+        "shuffle": {
+          "tested": 5,
+          "paths": 0,
+          "nodes": 0,
+          "hit": null,
+          "decided": true,
+          "cipher": "UDEBJWLKZGXWJODUKSFNCFLRVQQPRNGKSSOTLOJISISBCZZORXKUBQUWQOAAGIBNYPVTTMZFPKKAKBTFHGSURILWTTWAKDHUE"
+        }
+      }
+    },
+    "sixteen": {
+      "keys": 26250,
+      "completions": 163459296000000,
+      "planted": 20054,
+      "trials": {
+        "real": {
+          "tested": 26250,
+          "paths": 1477,
+          "nodes": 22822,
+          "hit": null,
+          "decided": true,
+          "cipher": "OBKRUOXOGHULBSOLIFBBWFLRVQQPRNGKSSOTWTQSJQSSEKZZWATJKLUDIAWINFBNYPVTTMZFPKWGDKZXTJCDIGKUHUAUEKCAR"
+        },
+        "positive": {
+          "tested": 20055,
+          "paths": 717,
+          "nodes": 11085,
+          "hit": {
+            "index": 20054,
+            "value": 37226837,
+            "sample": {
+              "plaintext": "SMAGNETICFIELDPTHEINFEASTNORTHEASTTHEREDANDTRANSMITTEDUNDERGRUUBERLINCLOCKWNLOCATIONPDOESLANGLEYK",
+              "input": "JLQIKCOFRYNTGAVDBXSMZWPHEU",
+              "output": "ABCDEFGHIJKLMNOPQRSTUVWXYZ",
+              "starts": [
+                0,
+                7,
+                20,
+                16,
+                9,
+                7,
+                24,
+                25,
+                10,
+                6,
+                10,
+                7,
+                6,
+                16,
+                8,
+                23
+              ],
+              "steps": [],
+              "first_column": 1,
+              "first_row_shift": 0,
+              "operation": "add",
+              "direction": "forward"
+            }
+          },
+          "decided": true,
+          "cipher": "SAHCTFJCPNNFHFEIXFXAQFLRVQQPRNGKSSFNHPWOXQZSODSPTKFBHWXJZESTOPHNYPVTTMZFPKFRHWNKLKAAFWEXCHXRSRGGE"
+        },
+        "shuffle": {
+          "tested": 26250,
+          "paths": 878,
+          "nodes": 13741,
+          "hit": null,
+          "decided": true,
+          "cipher": "UDEBJWLKZGXWJODUKSFNCFLRVQQPRNGKSSOTLOJISISBCZZORXKUBQUWQOAAGIBNYPVTTMZFPKKAKBTFHGSURILWTTWAKDHUE"
+        }
+      }
+    },
+    "nine": {
+      "keys": 7549080,
+      "completions": 47008278180864000,
+      "planted": 6903768,
+      "trials": {
+        "real": {
+          "tested": 7549080,
+          "paths": 470603,
+          "nodes": 7806581,
+          "hit": null,
+          "decided": true,
+          "cipher": "OBKRUOXOGHULBSOLIFBBWFLRVQQPRNGKSSOTWTQSJQSSEKZZWATJKLUDIAWINFBNYPVTTMZFPKWGDKZXTJCDIGKUHUAUEKCAR"
+        },
+        "positive": {
+          "tested": 6903769,
+          "paths": 66361,
+          "nodes": 1049099,
+          "hit": {
+            "index": 6903768,
+            "value": 39400046,
+            "sample": {
+              "plaintext": "SPAGNETICFIELDMTHEINFEASTNORTHEASTTHEREDANDTRANSPITTEDUNDERGRUUBERLINCLOCKWNLOCATIONMDOESLANGLEYK",
+              "input": "EBWHKCJDUIOLMPQVNXYSFRAGZT",
+              "output": "ABCDEFGHIJKLMNOPQRSTUVWXYZ",
+              "starts": [
+                0,
+                20,
+                9,
+                3,
+                17,
+                22,
+                2,
+                10,
+                0
+              ],
+              "steps": [
+                24,
+                8,
+                9,
+                1,
+                25,
+                1,
+                23,
+                8,
+                3
+              ],
+              "first_column": 1,
+              "first_row_shift": 0,
+              "operation": "add",
+              "direction": "forward"
+            }
+          },
+          "decided": true,
+          "cipher": "THFAHWBTFSLSPXJYVDFAVFLRVQQPRNGKSSHMSVTOJQXPHMYVVVAMYWWGSJGZFOANYPVTTMZFPKFBUOJSXRYCYPPBXMCMSYHYC"
+        },
+        "shuffle": {
+          "tested": 7549080,
+          "paths": 383628,
+          "nodes": 6180884,
+          "hit": null,
+          "decided": true,
+          "cipher": "UDEBJWLKZGXWJODUKSFNCFLRVQQPRNGKSSOTLOJISISBCZZORXKUBQUWQOAAGIBNYPVTTMZFPKKAKBTFHGSURILWTTWAKDHUE"
+        }
+      }
+    }
+  }
+}

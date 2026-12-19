@@ -1,0 +1,867 @@
+{
+  "additive": 99,
+  "digraph": 50,
+  "cases": {
+    "real": {
+      "single_same": {
+        "minimum": 4,
+        "examples_at_minimum": {
+          "30": [
+            [
+              3,
+              14,
+              44,
+              63
+            ]
+          ],
+          "41": [
+            [
+              41,
+              53,
+              87,
+              91
+            ],
+            [
+              50,
+              53,
+              82,
+              87
+            ],
+            [
+              41,
+              50,
+              53,
+              87
+            ],
+            [
+              53,
+              82,
+              87,
+              91
+            ],
+            [
+              46,
+              82,
+              91,
+              94
+            ],
+            [
+              41,
+              46,
+              50,
+              94
+            ],
+            [
+              46,
+              50,
+              82,
+              94
+            ],
+            [
+              41,
+              46,
+              91,
+              94
+            ]
+          ]
+        },
+        "early_predictions": 28,
+        "early_hits": 3
+      },
+      "single_IN": {
+        "minimum": 4,
+        "examples_at_minimum": {
+          "41": [
+            [
+              41,
+              53,
+              87,
+              91
+            ],
+            [
+              53,
+              82,
+              87,
+              91
+            ],
+            [
+              41,
+              50,
+              53,
+              87
+            ],
+            [
+              50,
+              53,
+              82,
+              87
+            ]
+          ]
+        },
+        "early_predictions": 21,
+        "early_hits": 3
+      },
+      "single_HA": {
+        "minimum": 4,
+        "examples_at_minimum": {
+          "41": [
+            [
+              41,
+              53,
+              87,
+              91
+            ],
+            [
+              50,
+              53,
+              82,
+              87
+            ],
+            [
+              53,
+              82,
+              87,
+              91
+            ],
+            [
+              41,
+              50,
+              53,
+              87
+            ]
+          ]
+        },
+        "early_predictions": 28,
+        "early_hits": 3
+      },
+      "pairs_same": {
+        "minimum": 4,
+        "examples_at_minimum": {
+          "41": [
+            [
+              41,
+              50,
+              53,
+              87
+            ],
+            [
+              41,
+              46,
+              91,
+              94
+            ],
+            [
+              41,
+              46,
+              50,
+              94
+            ],
+            [
+              41,
+              53,
+              87,
+              91
+            ]
+          ]
+        },
+        "early_predictions": 26,
+        "early_hits": 3
+      },
+      "pairs_IN": {
+        "minimum": 4,
+        "examples_at_minimum": {
+          "41": [
+            [
+              41,
+              50,
+              53,
+              87
+            ],
+            [
+              41,
+              53,
+              87,
+              91
+            ]
+          ]
+        },
+        "early_predictions": 19,
+        "early_hits": 2
+      },
+      "pairs_HA": {
+        "minimum": 4,
+        "examples_at_minimum": {
+          "41": [
+            [
+              41,
+              53,
+              87,
+              91
+            ],
+            [
+              41,
+              50,
+              53,
+              87
+            ]
+          ]
+        },
+        "early_predictions": 23,
+        "early_hits": 3
+      },
+      "pairs_same+LANST": {
+        "minimum": 5,
+        "examples_at_minimum": {
+          "41": [
+            [
+              50,
+              52,
+              53,
+              82,
+              87
+            ]
+          ]
+        },
+        "early_predictions": 26,
+        "early_hits": 3
+      },
+      "pairs_IN+LANST": {
+        "minimum": 5,
+        "examples_at_minimum": {
+          "41": [
+            [
+              52,
+              53,
+              82,
+              87,
+              91
+            ]
+          ]
+        },
+        "early_predictions": 19,
+        "early_hits": 2
+      },
+      "pairs_HA+LANST": {
+        "minimum": 5,
+        "examples_at_minimum": {
+          "41": [
+            [
+              50,
+              52,
+              53,
+              82,
+              87
+            ]
+          ]
+        },
+        "early_predictions": 23,
+        "early_hits": 3
+      }
+    },
+    "positive_IN": {
+      "single_same": {
+        "minimum": 0,
+        "examples_at_minimum": {
+          "41": [
+            []
+          ]
+        },
+        "early_predictions": 28,
+        "early_hits": 3
+      },
+      "single_IN": {
+        "minimum": 0,
+        "examples_at_minimum": {
+          "41": [
+            []
+          ]
+        },
+        "early_predictions": 21,
+        "early_hits": 3
+      },
+      "single_HA": {
+        "minimum": 0,
+        "examples_at_minimum": {
+          "41": [
+            []
+          ]
+        },
+        "early_predictions": 28,
+        "early_hits": 3
+      },
+      "pairs_same": {
+        "minimum": 0,
+        "examples_at_minimum": {
+          "41": [
+            []
+          ]
+        },
+        "early_predictions": 26,
+        "early_hits": 3
+      },
+      "pairs_IN": {
+        "minimum": 0,
+        "examples_at_minimum": {
+          "41": [
+            []
+          ]
+        },
+        "early_predictions": 19,
+        "early_hits": 2
+      },
+      "pairs_HA": {
+        "minimum": 0,
+        "examples_at_minimum": {
+          "41": [
+            []
+          ]
+        },
+        "early_predictions": 23,
+        "early_hits": 3
+      },
+      "pairs_same+LANST": {
+        "minimum": 2,
+        "examples_at_minimum": {
+          "41": [
+            [
+              40,
+              41
+            ]
+          ]
+        },
+        "early_predictions": 28,
+        "early_hits": 4
+      },
+      "pairs_IN+LANST": {
+        "minimum": 2,
+        "examples_at_minimum": {
+          "41": [
+            [
+              40,
+              41
+            ]
+          ]
+        },
+        "early_predictions": 21,
+        "early_hits": 3
+      },
+      "pairs_HA+LANST": {
+        "minimum": 2,
+        "examples_at_minimum": {
+          "41": [
+            [
+              40,
+              41
+            ]
+          ]
+        },
+        "early_predictions": 25,
+        "early_hits": 4
+      }
+    },
+    "positive_HA": {
+      "single_same": {
+        "minimum": 0,
+        "examples_at_minimum": {
+          "41": [
+            []
+          ]
+        },
+        "early_predictions": 28,
+        "early_hits": 3
+      },
+      "single_IN": {
+        "minimum": 0,
+        "examples_at_minimum": {
+          "41": [
+            []
+          ]
+        },
+        "early_predictions": 21,
+        "early_hits": 3
+      },
+      "single_HA": {
+        "minimum": 0,
+        "examples_at_minimum": {
+          "41": [
+            []
+          ]
+        },
+        "early_predictions": 28,
+        "early_hits": 3
+      },
+      "pairs_same": {
+        "minimum": 0,
+        "examples_at_minimum": {
+          "41": [
+            []
+          ]
+        },
+        "early_predictions": 26,
+        "early_hits": 3
+      },
+      "pairs_IN": {
+        "minimum": 0,
+        "examples_at_minimum": {
+          "41": [
+            []
+          ]
+        },
+        "early_predictions": 19,
+        "early_hits": 2
+      },
+      "pairs_HA": {
+        "minimum": 0,
+        "examples_at_minimum": {
+          "41": [
+            []
+          ]
+        },
+        "early_predictions": 23,
+        "early_hits": 3
+      },
+      "pairs_same+LANST": {
+        "minimum": 1,
+        "examples_at_minimum": {
+          "41": [
+            [
+              40
+            ]
+          ]
+        },
+        "early_predictions": 28,
+        "early_hits": 3
+      },
+      "pairs_IN+LANST": {
+        "minimum": 1,
+        "examples_at_minimum": {
+          "41": [
+            [
+              40
+            ]
+          ]
+        },
+        "early_predictions": 20,
+        "early_hits": 2
+      },
+      "pairs_HA+LANST": {
+        "minimum": 1,
+        "examples_at_minimum": {
+          "41": [
+            [
+              40
+            ]
+          ]
+        },
+        "early_predictions": 25,
+        "early_hits": 3
+      }
+    },
+    "real_shuffled": {
+      "single_same": {
+        "minimum": 2,
+        "examples_at_minimum": {
+          "30": [
+            [
+              14,
+              44
+            ],
+            [
+              14,
+              63
+            ]
+          ],
+          "41": [
+            [
+              60,
+              91
+            ],
+            [
+              19,
+              91
+            ],
+            [
+              50,
+              60
+            ],
+            [
+              19,
+              50
+            ]
+          ]
+        },
+        "early_predictions": 28,
+        "early_hits": 3
+      },
+      "single_IN": {
+        "minimum": 2,
+        "examples_at_minimum": {
+          "41": [
+            [
+              19,
+              50
+            ],
+            [
+              50,
+              60
+            ],
+            [
+              19,
+              91
+            ],
+            [
+              60,
+              91
+            ]
+          ]
+        },
+        "early_predictions": 21,
+        "early_hits": 3
+      },
+      "single_HA": {
+        "minimum": 2,
+        "examples_at_minimum": {
+          "41": [
+            [
+              19,
+              91
+            ],
+            [
+              50,
+              60
+            ],
+            [
+              19,
+              50
+            ],
+            [
+              60,
+              91
+            ]
+          ]
+        },
+        "early_predictions": 28,
+        "early_hits": 3
+      },
+      "pairs_same": {
+        "minimum": 2,
+        "examples_at_minimum": {
+          "30": [
+            [
+              14,
+              63
+            ]
+          ],
+          "41": [
+            [
+              19,
+              91
+            ],
+            [
+              60,
+              91
+            ],
+            [
+              50,
+              60
+            ],
+            [
+              19,
+              50
+            ]
+          ]
+        },
+        "early_predictions": 29,
+        "early_hits": 3
+      },
+      "pairs_IN": {
+        "minimum": 2,
+        "examples_at_minimum": {
+          "41": [
+            [
+              60,
+              91
+            ],
+            [
+              19,
+              91
+            ],
+            [
+              50,
+              60
+            ],
+            [
+              19,
+              50
+            ]
+          ]
+        },
+        "early_predictions": 23,
+        "early_hits": 3
+      },
+      "pairs_HA": {
+        "minimum": 2,
+        "examples_at_minimum": {
+          "41": [
+            [
+              19,
+              50
+            ],
+            [
+              50,
+              60
+            ],
+            [
+              19,
+              91
+            ],
+            [
+              60,
+              91
+            ]
+          ]
+        },
+        "early_predictions": 32,
+        "early_hits": 3
+      },
+      "pairs_same+LANST": {
+        "minimum": null,
+        "examples_at_minimum": {},
+        "early_predictions": 0,
+        "early_hits": 0
+      },
+      "pairs_IN+LANST": {
+        "minimum": null,
+        "examples_at_minimum": {},
+        "early_predictions": 0,
+        "early_hits": 0
+      },
+      "pairs_HA+LANST": {
+        "minimum": null,
+        "examples_at_minimum": {},
+        "early_predictions": 0,
+        "early_hits": 0
+      }
+    },
+    "positive_IN_shuffled": {
+      "single_same": {
+        "minimum": 1,
+        "examples_at_minimum": {
+          "41": [
+            [
+              16
+            ],
+            [
+              57
+            ]
+          ]
+        },
+        "early_predictions": 28,
+        "early_hits": 3
+      },
+      "single_IN": {
+        "minimum": 1,
+        "examples_at_minimum": {
+          "41": [
+            [
+              16
+            ],
+            [
+              57
+            ]
+          ]
+        },
+        "early_predictions": 21,
+        "early_hits": 3
+      },
+      "single_HA": {
+        "minimum": 1,
+        "examples_at_minimum": {
+          "41": [
+            [
+              16
+            ],
+            [
+              57
+            ]
+          ]
+        },
+        "early_predictions": 28,
+        "early_hits": 3
+      },
+      "pairs_same": {
+        "minimum": 1,
+        "examples_at_minimum": {
+          "41": [
+            [
+              57
+            ],
+            [
+              16
+            ]
+          ]
+        },
+        "early_predictions": 27,
+        "early_hits": 3
+      },
+      "pairs_IN": {
+        "minimum": 1,
+        "examples_at_minimum": {
+          "41": [
+            [
+              16
+            ],
+            [
+              57
+            ]
+          ]
+        },
+        "early_predictions": 21,
+        "early_hits": 3
+      },
+      "pairs_HA": {
+        "minimum": 1,
+        "examples_at_minimum": {
+          "41": [
+            [
+              16
+            ],
+            [
+              57
+            ]
+          ]
+        },
+        "early_predictions": 27,
+        "early_hits": 3
+      },
+      "pairs_same+LANST": {
+        "minimum": null,
+        "examples_at_minimum": {},
+        "early_predictions": 0,
+        "early_hits": 0
+      },
+      "pairs_IN+LANST": {
+        "minimum": null,
+        "examples_at_minimum": {},
+        "early_predictions": 0,
+        "early_hits": 0
+      },
+      "pairs_HA+LANST": {
+        "minimum": null,
+        "examples_at_minimum": {},
+        "early_predictions": 0,
+        "early_hits": 0
+      }
+    },
+    "positive_HA_shuffled": {
+      "single_same": {
+        "minimum": 1,
+        "examples_at_minimum": {
+          "41": [
+            [
+              95
+            ],
+            [
+              54
+            ]
+          ]
+        },
+        "early_predictions": 28,
+        "early_hits": 3
+      },
+      "single_IN": {
+        "minimum": 1,
+        "examples_at_minimum": {
+          "41": [
+            [
+              54
+            ],
+            [
+              95
+            ]
+          ]
+        },
+        "early_predictions": 21,
+        "early_hits": 3
+      },
+      "single_HA": {
+        "minimum": 1,
+        "examples_at_minimum": {
+          "41": [
+            [
+              95
+            ],
+            [
+              54
+            ]
+          ]
+        },
+        "early_predictions": 28,
+        "early_hits": 3
+      },
+      "pairs_same": {
+        "minimum": 1,
+        "examples_at_minimum": {
+          "41": [
+            [
+              95
+            ],
+            [
+              54
+            ]
+          ]
+        },
+        "early_predictions": 26,
+        "early_hits": 3
+      },
+      "pairs_IN": {
+        "minimum": 1,
+        "examples_at_minimum": {
+          "41": [
+            [
+              54
+            ],
+            [
+              95
+            ]
+          ]
+        },
+        "early_predictions": 21,
+        "early_hits": 3
+      },
+      "pairs_HA": {
+        "minimum": 1,
+        "examples_at_minimum": {
+          "41": [
+            [
+              54
+            ],
+            [
+              95
+            ]
+          ]
+        },
+        "early_predictions": 26,
+        "early_hits": 3
+      },
+      "pairs_same+LANST": {
+        "minimum": null,
+        "examples_at_minimum": {},
+        "early_predictions": 0,
+        "early_hits": 0
+      },
+      "pairs_IN+LANST": {
+        "minimum": null,
+        "examples_at_minimum": {},
+        "early_predictions": 0,
+        "early_hits": 0
+      },
+      "pairs_HA+LANST": {
+        "minimum": null,
+        "examples_at_minimum": {},
+        "early_predictions": 0,
+        "early_hits": 0
+      }
+    }
+  }
+}

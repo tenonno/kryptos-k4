@@ -1,0 +1,5338 @@
+{
+ "trans": "amsco",
+ "k4_run": {
+  "variants": 610,
+  "total_jobs": 3864960,
+  "total_solutions": 0,
+  "total_capped": 0,
+  "total_nodes": 1061369086677,
+  "elapsed_sec": 2715.24
+ },
+ "k4_by_kind": {
+  "base": {
+   "jobs": 6336,
+   "jobs_with_solution": 0,
+   "capped": 0
+  },
+  "del": {
+   "jobs": 1862784,
+   "jobs_with_solution": 0,
+   "capped": 0
+  },
+  "ins": {
+   "jobs": 1843776,
+   "jobs_with_solution": 0,
+   "capped": 0
+  },
+  "sub": {
+   "jobs": 152064,
+   "jobs_with_solution": 0,
+   "capped": 0
+  }
+ },
+ "k4_solutions_checked": 0,
+ "k4_reference_failures": 0,
+ "k4_best_bigram_noncrib": null,
+ "shuffles": [
+  0,
+  1,
+  2,
+  3,
+  4
+ ],
+ "shuffle_best_bigram_noncrib": [
+  null,
+  null,
+  null,
+  null,
+  null
+ ],
+ "english_reference_bigram": {
+  "windows": 61,
+  "min": -2.8856532063460487,
+  "mean": -2.5433950383450137
+ },
+ "k4_solutions": [],
+ "cells": [
+  {
+   "kind": "base",
+   "w": 3,
+   "p": 2,
+   "k4_jobs_with_solution": 0,
+   "k4_solutions": 0,
+   "k4_capped": 0,
+   "null_mean_jobs_with_solution": 0.0,
+   "decidable": true
+  },
+  {
+   "kind": "base",
+   "w": 3,
+   "p": 3,
+   "k4_jobs_with_solution": 0,
+   "k4_solutions": 0,
+   "k4_capped": 0,
+   "null_mean_jobs_with_solution": 0.0,
+   "decidable": true
+  },
+  {
+   "kind": "base",
+   "w": 3,
+   "p": 4,
+   "k4_jobs_with_solution": 0,
+   "k4_solutions": 0,
+   "k4_capped": 0,
+   "null_mean_jobs_with_solution": 0.0,
+   "decidable": true
+  },
+  {
+   "kind": "base",
+   "w": 3,
+   "p": 5,
+   "k4_jobs_with_solution": 0,
+   "k4_solutions": 0,
+   "k4_capped": 0,
+   "null_mean_jobs_with_solution": 0.0,
+   "decidable": true
+  },
+  {
+   "kind": "base",
+   "w": 3,
+   "p": 6,
+   "k4_jobs_with_solution": 0,
+   "k4_solutions": 0,
+   "k4_capped": 0,
+   "null_mean_jobs_with_solution": 0.0,
+   "decidable": true
+  },
+  {
+   "kind": "base",
+   "w": 3,
+   "p": 7,
+   "k4_jobs_with_solution": 0,
+   "k4_solutions": 0,
+   "k4_capped": 0,
+   "null_mean_jobs_with_solution": 0.0,
+   "decidable": true
+  },
+  {
+   "kind": "base",
+   "w": 3,
+   "p": 8,
+   "k4_jobs_with_solution": 0,
+   "k4_solutions": 0,
+   "k4_capped": 0,
+   "null_mean_jobs_with_solution": 0.0,
+   "decidable": true
+  },
+  {
+   "kind": "base",
+   "w": 3,
+   "p": 9,
+   "k4_jobs_with_solution": 0,
+   "k4_solutions": 0,
+   "k4_capped": 0,
+   "null_mean_jobs_with_solution": 0.0,
+   "decidable": true
+  },
+  {
+   "kind": "base",
+   "w": 3,
+   "p": 10,
+   "k4_jobs_with_solution": 0,
+   "k4_solutions": 0,
+   "k4_capped": 0,
+   "null_mean_jobs_with_solution": 0.0,
+   "decidable": true
+  },
+  {
+   "kind": "base",
+   "w": 3,
+   "p": 11,
+   "k4_jobs_with_solution": 0,
+   "k4_solutions": 0,
+   "k4_capped": 0,
+   "null_mean_jobs_with_solution": 0.0,
+   "decidable": true
+  },
+  {
+   "kind": "base",
+   "w": 3,
+   "p": 12,
+   "k4_jobs_with_solution": 0,
+   "k4_solutions": 0,
+   "k4_capped": 0,
+   "null_mean_jobs_with_solution": 0.0,
+   "decidable": true
+  },
+  {
+   "kind": "base",
+   "w": 4,
+   "p": 2,
+   "k4_jobs_with_solution": 0,
+   "k4_solutions": 0,
+   "k4_capped": 0,
+   "null_mean_jobs_with_solution": 0.0,
+   "decidable": true
+  },
+  {
+   "kind": "base",
+   "w": 4,
+   "p": 3,
+   "k4_jobs_with_solution": 0,
+   "k4_solutions": 0,
+   "k4_capped": 0,
+   "null_mean_jobs_with_solution": 0.0,
+   "decidable": true
+  },
+  {
+   "kind": "base",
+   "w": 4,
+   "p": 4,
+   "k4_jobs_with_solution": 0,
+   "k4_solutions": 0,
+   "k4_capped": 0,
+   "null_mean_jobs_with_solution": 0.0,
+   "decidable": true
+  },
+  {
+   "kind": "base",
+   "w": 4,
+   "p": 5,
+   "k4_jobs_with_solution": 0,
+   "k4_solutions": 0,
+   "k4_capped": 0,
+   "null_mean_jobs_with_solution": 0.0,
+   "decidable": true
+  },
+  {
+   "kind": "base",
+   "w": 4,
+   "p": 6,
+   "k4_jobs_with_solution": 0,
+   "k4_solutions": 0,
+   "k4_capped": 0,
+   "null_mean_jobs_with_solution": 0.0,
+   "decidable": true
+  },
+  {
+   "kind": "base",
+   "w": 4,
+   "p": 7,
+   "k4_jobs_with_solution": 0,
+   "k4_solutions": 0,
+   "k4_capped": 0,
+   "null_mean_jobs_with_solution": 0.0,
+   "decidable": true
+  },
+  {
+   "kind": "base",
+   "w": 4,
+   "p": 8,
+   "k4_jobs_with_solution": 0,
+   "k4_solutions": 0,
+   "k4_capped": 0,
+   "null_mean_jobs_with_solution": 0.0,
+   "decidable": true
+  },
+  {
+   "kind": "base",
+   "w": 4,
+   "p": 9,
+   "k4_jobs_with_solution": 0,
+   "k4_solutions": 0,
+   "k4_capped": 0,
+   "null_mean_jobs_with_solution": 0.0,
+   "decidable": true
+  },
+  {
+   "kind": "base",
+   "w": 4,
+   "p": 10,
+   "k4_jobs_with_solution": 0,
+   "k4_solutions": 0,
+   "k4_capped": 0,
+   "null_mean_jobs_with_solution": 0.0,
+   "decidable": true
+  },
+  {
+   "kind": "base",
+   "w": 4,
+   "p": 11,
+   "k4_jobs_with_solution": 0,
+   "k4_solutions": 0,
+   "k4_capped": 0,
+   "null_mean_jobs_with_solution": 0.0,
+   "decidable": true
+  },
+  {
+   "kind": "base",
+   "w": 4,
+   "p": 12,
+   "k4_jobs_with_solution": 0,
+   "k4_solutions": 0,
+   "k4_capped": 0,
+   "null_mean_jobs_with_solution": 0.0,
+   "decidable": true
+  },
+  {
+   "kind": "base",
+   "w": 5,
+   "p": 2,
+   "k4_jobs_with_solution": 0,
+   "k4_solutions": 0,
+   "k4_capped": 0,
+   "null_mean_jobs_with_solution": 0.0,
+   "decidable": true
+  },
+  {
+   "kind": "base",
+   "w": 5,
+   "p": 3,
+   "k4_jobs_with_solution": 0,
+   "k4_solutions": 0,
+   "k4_capped": 0,
+   "null_mean_jobs_with_solution": 0.0,
+   "decidable": true
+  },
+  {
+   "kind": "base",
+   "w": 5,
+   "p": 4,
+   "k4_jobs_with_solution": 0,
+   "k4_solutions": 0,
+   "k4_capped": 0,
+   "null_mean_jobs_with_solution": 0.0,
+   "decidable": true
+  },
+  {
+   "kind": "base",
+   "w": 5,
+   "p": 5,
+   "k4_jobs_with_solution": 0,
+   "k4_solutions": 0,
+   "k4_capped": 0,
+   "null_mean_jobs_with_solution": 0.0,
+   "decidable": true
+  },
+  {
+   "kind": "base",
+   "w": 5,
+   "p": 6,
+   "k4_jobs_with_solution": 0,
+   "k4_solutions": 0,
+   "k4_capped": 0,
+   "null_mean_jobs_with_solution": 0.0,
+   "decidable": true
+  },
+  {
+   "kind": "base",
+   "w": 5,
+   "p": 7,
+   "k4_jobs_with_solution": 0,
+   "k4_solutions": 0,
+   "k4_capped": 0,
+   "null_mean_jobs_with_solution": 0.0,
+   "decidable": true
+  },
+  {
+   "kind": "base",
+   "w": 5,
+   "p": 8,
+   "k4_jobs_with_solution": 0,
+   "k4_solutions": 0,
+   "k4_capped": 0,
+   "null_mean_jobs_with_solution": 0.0,
+   "decidable": true
+  },
+  {
+   "kind": "base",
+   "w": 5,
+   "p": 9,
+   "k4_jobs_with_solution": 0,
+   "k4_solutions": 0,
+   "k4_capped": 0,
+   "null_mean_jobs_with_solution": 0.0,
+   "decidable": true
+  },
+  {
+   "kind": "base",
+   "w": 5,
+   "p": 10,
+   "k4_jobs_with_solution": 0,
+   "k4_solutions": 0,
+   "k4_capped": 0,
+   "null_mean_jobs_with_solution": 0.0,
+   "decidable": true
+  },
+  {
+   "kind": "base",
+   "w": 5,
+   "p": 11,
+   "k4_jobs_with_solution": 0,
+   "k4_solutions": 0,
+   "k4_capped": 0,
+   "null_mean_jobs_with_solution": 0.0,
+   "decidable": true
+  },
+  {
+   "kind": "base",
+   "w": 5,
+   "p": 12,
+   "k4_jobs_with_solution": 0,
+   "k4_solutions": 0,
+   "k4_capped": 0,
+   "null_mean_jobs_with_solution": 0.0,
+   "decidable": true
+  },
+  {
+   "kind": "base",
+   "w": 6,
+   "p": 2,
+   "k4_jobs_with_solution": 0,
+   "k4_solutions": 0,
+   "k4_capped": 0,
+   "null_mean_jobs_with_solution": 0.0,
+   "decidable": true
+  },
+  {
+   "kind": "base",
+   "w": 6,
+   "p": 3,
+   "k4_jobs_with_solution": 0,
+   "k4_solutions": 0,
+   "k4_capped": 0,
+   "null_mean_jobs_with_solution": 0.0,
+   "decidable": true
+  },
+  {
+   "kind": "base",
+   "w": 6,
+   "p": 4,
+   "k4_jobs_with_solution": 0,
+   "k4_solutions": 0,
+   "k4_capped": 0,
+   "null_mean_jobs_with_solution": 0.0,
+   "decidable": true
+  },
+  {
+   "kind": "base",
+   "w": 6,
+   "p": 5,
+   "k4_jobs_with_solution": 0,
+   "k4_solutions": 0,
+   "k4_capped": 0,
+   "null_mean_jobs_with_solution": 0.0,
+   "decidable": true
+  },
+  {
+   "kind": "base",
+   "w": 6,
+   "p": 6,
+   "k4_jobs_with_solution": 0,
+   "k4_solutions": 0,
+   "k4_capped": 0,
+   "null_mean_jobs_with_solution": 0.0,
+   "decidable": true
+  },
+  {
+   "kind": "base",
+   "w": 6,
+   "p": 7,
+   "k4_jobs_with_solution": 0,
+   "k4_solutions": 0,
+   "k4_capped": 0,
+   "null_mean_jobs_with_solution": 0.0,
+   "decidable": true
+  },
+  {
+   "kind": "base",
+   "w": 6,
+   "p": 8,
+   "k4_jobs_with_solution": 0,
+   "k4_solutions": 0,
+   "k4_capped": 0,
+   "null_mean_jobs_with_solution": 0.0,
+   "decidable": true
+  },
+  {
+   "kind": "base",
+   "w": 6,
+   "p": 9,
+   "k4_jobs_with_solution": 0,
+   "k4_solutions": 0,
+   "k4_capped": 0,
+   "null_mean_jobs_with_solution": 0.0,
+   "decidable": true
+  },
+  {
+   "kind": "base",
+   "w": 6,
+   "p": 10,
+   "k4_jobs_with_solution": 0,
+   "k4_solutions": 0,
+   "k4_capped": 0,
+   "null_mean_jobs_with_solution": 0.0,
+   "decidable": true
+  },
+  {
+   "kind": "base",
+   "w": 6,
+   "p": 11,
+   "k4_jobs_with_solution": 0,
+   "k4_solutions": 0,
+   "k4_capped": 0,
+   "null_mean_jobs_with_solution": 0.0,
+   "decidable": true
+  },
+  {
+   "kind": "base",
+   "w": 6,
+   "p": 12,
+   "k4_jobs_with_solution": 0,
+   "k4_solutions": 0,
+   "k4_capped": 0,
+   "null_mean_jobs_with_solution": 0.0,
+   "decidable": true
+  },
+  {
+   "kind": "base",
+   "w": 7,
+   "p": 2,
+   "k4_jobs_with_solution": 0,
+   "k4_solutions": 0,
+   "k4_capped": 0,
+   "null_mean_jobs_with_solution": 0.0,
+   "decidable": true
+  },
+  {
+   "kind": "base",
+   "w": 7,
+   "p": 3,
+   "k4_jobs_with_solution": 0,
+   "k4_solutions": 0,
+   "k4_capped": 0,
+   "null_mean_jobs_with_solution": 0.0,
+   "decidable": true
+  },
+  {
+   "kind": "base",
+   "w": 7,
+   "p": 4,
+   "k4_jobs_with_solution": 0,
+   "k4_solutions": 0,
+   "k4_capped": 0,
+   "null_mean_jobs_with_solution": 0.0,
+   "decidable": true
+  },
+  {
+   "kind": "base",
+   "w": 7,
+   "p": 5,
+   "k4_jobs_with_solution": 0,
+   "k4_solutions": 0,
+   "k4_capped": 0,
+   "null_mean_jobs_with_solution": 0.0,
+   "decidable": true
+  },
+  {
+   "kind": "base",
+   "w": 7,
+   "p": 6,
+   "k4_jobs_with_solution": 0,
+   "k4_solutions": 0,
+   "k4_capped": 0,
+   "null_mean_jobs_with_solution": 0.0,
+   "decidable": true
+  },
+  {
+   "kind": "base",
+   "w": 7,
+   "p": 7,
+   "k4_jobs_with_solution": 0,
+   "k4_solutions": 0,
+   "k4_capped": 0,
+   "null_mean_jobs_with_solution": 0.0,
+   "decidable": true
+  },
+  {
+   "kind": "base",
+   "w": 7,
+   "p": 8,
+   "k4_jobs_with_solution": 0,
+   "k4_solutions": 0,
+   "k4_capped": 0,
+   "null_mean_jobs_with_solution": 0.0,
+   "decidable": true
+  },
+  {
+   "kind": "base",
+   "w": 7,
+   "p": 9,
+   "k4_jobs_with_solution": 0,
+   "k4_solutions": 0,
+   "k4_capped": 0,
+   "null_mean_jobs_with_solution": 0.0,
+   "decidable": true
+  },
+  {
+   "kind": "base",
+   "w": 7,
+   "p": 10,
+   "k4_jobs_with_solution": 0,
+   "k4_solutions": 0,
+   "k4_capped": 0,
+   "null_mean_jobs_with_solution": 0.0,
+   "decidable": true
+  },
+  {
+   "kind": "base",
+   "w": 7,
+   "p": 11,
+   "k4_jobs_with_solution": 0,
+   "k4_solutions": 0,
+   "k4_capped": 0,
+   "null_mean_jobs_with_solution": 0.0,
+   "decidable": true
+  },
+  {
+   "kind": "base",
+   "w": 7,
+   "p": 12,
+   "k4_jobs_with_solution": 0,
+   "k4_solutions": 0,
+   "k4_capped": 0,
+   "null_mean_jobs_with_solution": 0.0,
+   "decidable": true
+  },
+  {
+   "kind": "base",
+   "w": 8,
+   "p": 2,
+   "k4_jobs_with_solution": 0,
+   "k4_solutions": 0,
+   "k4_capped": 0,
+   "null_mean_jobs_with_solution": 0.0,
+   "decidable": true
+  },
+  {
+   "kind": "base",
+   "w": 8,
+   "p": 3,
+   "k4_jobs_with_solution": 0,
+   "k4_solutions": 0,
+   "k4_capped": 0,
+   "null_mean_jobs_with_solution": 0.0,
+   "decidable": true
+  },
+  {
+   "kind": "base",
+   "w": 8,
+   "p": 4,
+   "k4_jobs_with_solution": 0,
+   "k4_solutions": 0,
+   "k4_capped": 0,
+   "null_mean_jobs_with_solution": 0.0,
+   "decidable": true
+  },
+  {
+   "kind": "base",
+   "w": 8,
+   "p": 5,
+   "k4_jobs_with_solution": 0,
+   "k4_solutions": 0,
+   "k4_capped": 0,
+   "null_mean_jobs_with_solution": 0.0,
+   "decidable": true
+  },
+  {
+   "kind": "base",
+   "w": 8,
+   "p": 6,
+   "k4_jobs_with_solution": 0,
+   "k4_solutions": 0,
+   "k4_capped": 0,
+   "null_mean_jobs_with_solution": 0.0,
+   "decidable": true
+  },
+  {
+   "kind": "base",
+   "w": 8,
+   "p": 7,
+   "k4_jobs_with_solution": 0,
+   "k4_solutions": 0,
+   "k4_capped": 0,
+   "null_mean_jobs_with_solution": 0.0,
+   "decidable": true
+  },
+  {
+   "kind": "base",
+   "w": 8,
+   "p": 8,
+   "k4_jobs_with_solution": 0,
+   "k4_solutions": 0,
+   "k4_capped": 0,
+   "null_mean_jobs_with_solution": 0.0,
+   "decidable": true
+  },
+  {
+   "kind": "base",
+   "w": 8,
+   "p": 9,
+   "k4_jobs_with_solution": 0,
+   "k4_solutions": 0,
+   "k4_capped": 0,
+   "null_mean_jobs_with_solution": 0.0,
+   "decidable": true
+  },
+  {
+   "kind": "base",
+   "w": 8,
+   "p": 10,
+   "k4_jobs_with_solution": 0,
+   "k4_solutions": 0,
+   "k4_capped": 0,
+   "null_mean_jobs_with_solution": 0.0,
+   "decidable": true
+  },
+  {
+   "kind": "base",
+   "w": 8,
+   "p": 11,
+   "k4_jobs_with_solution": 0,
+   "k4_solutions": 0,
+   "k4_capped": 0,
+   "null_mean_jobs_with_solution": 0.0,
+   "decidable": true
+  },
+  {
+   "kind": "base",
+   "w": 8,
+   "p": 12,
+   "k4_jobs_with_solution": 0,
+   "k4_solutions": 0,
+   "k4_capped": 0,
+   "null_mean_jobs_with_solution": 0.0,
+   "decidable": true
+  },
+  {
+   "kind": "base",
+   "w": 9,
+   "p": 2,
+   "k4_jobs_with_solution": 0,
+   "k4_solutions": 0,
+   "k4_capped": 0,
+   "null_mean_jobs_with_solution": 0.0,
+   "decidable": true
+  },
+  {
+   "kind": "base",
+   "w": 9,
+   "p": 3,
+   "k4_jobs_with_solution": 0,
+   "k4_solutions": 0,
+   "k4_capped": 0,
+   "null_mean_jobs_with_solution": 0.0,
+   "decidable": true
+  },
+  {
+   "kind": "base",
+   "w": 9,
+   "p": 4,
+   "k4_jobs_with_solution": 0,
+   "k4_solutions": 0,
+   "k4_capped": 0,
+   "null_mean_jobs_with_solution": 0.0,
+   "decidable": true
+  },
+  {
+   "kind": "base",
+   "w": 9,
+   "p": 5,
+   "k4_jobs_with_solution": 0,
+   "k4_solutions": 0,
+   "k4_capped": 0,
+   "null_mean_jobs_with_solution": 0.0,
+   "decidable": true
+  },
+  {
+   "kind": "base",
+   "w": 9,
+   "p": 6,
+   "k4_jobs_with_solution": 0,
+   "k4_solutions": 0,
+   "k4_capped": 0,
+   "null_mean_jobs_with_solution": 0.0,
+   "decidable": true
+  },
+  {
+   "kind": "base",
+   "w": 9,
+   "p": 7,
+   "k4_jobs_with_solution": 0,
+   "k4_solutions": 0,
+   "k4_capped": 0,
+   "null_mean_jobs_with_solution": 0.0,
+   "decidable": true
+  },
+  {
+   "kind": "base",
+   "w": 9,
+   "p": 8,
+   "k4_jobs_with_solution": 0,
+   "k4_solutions": 0,
+   "k4_capped": 0,
+   "null_mean_jobs_with_solution": 0.0,
+   "decidable": true
+  },
+  {
+   "kind": "base",
+   "w": 9,
+   "p": 9,
+   "k4_jobs_with_solution": 0,
+   "k4_solutions": 0,
+   "k4_capped": 0,
+   "null_mean_jobs_with_solution": 0.0,
+   "decidable": true
+  },
+  {
+   "kind": "base",
+   "w": 9,
+   "p": 10,
+   "k4_jobs_with_solution": 0,
+   "k4_solutions": 0,
+   "k4_capped": 0,
+   "null_mean_jobs_with_solution": 0.0,
+   "decidable": true
+  },
+  {
+   "kind": "base",
+   "w": 9,
+   "p": 11,
+   "k4_jobs_with_solution": 0,
+   "k4_solutions": 0,
+   "k4_capped": 0,
+   "null_mean_jobs_with_solution": 0.0,
+   "decidable": true
+  },
+  {
+   "kind": "base",
+   "w": 9,
+   "p": 12,
+   "k4_jobs_with_solution": 0,
+   "k4_solutions": 0,
+   "k4_capped": 0,
+   "null_mean_jobs_with_solution": 0.0,
+   "decidable": true
+  },
+  {
+   "kind": "base",
+   "w": 10,
+   "p": 2,
+   "k4_jobs_with_solution": 0,
+   "k4_solutions": 0,
+   "k4_capped": 0,
+   "null_mean_jobs_with_solution": 0.0,
+   "decidable": true
+  },
+  {
+   "kind": "base",
+   "w": 10,
+   "p": 3,
+   "k4_jobs_with_solution": 0,
+   "k4_solutions": 0,
+   "k4_capped": 0,
+   "null_mean_jobs_with_solution": 0.0,
+   "decidable": true
+  },
+  {
+   "kind": "base",
+   "w": 10,
+   "p": 4,
+   "k4_jobs_with_solution": 0,
+   "k4_solutions": 0,
+   "k4_capped": 0,
+   "null_mean_jobs_with_solution": 0.0,
+   "decidable": true
+  },
+  {
+   "kind": "base",
+   "w": 10,
+   "p": 5,
+   "k4_jobs_with_solution": 0,
+   "k4_solutions": 0,
+   "k4_capped": 0,
+   "null_mean_jobs_with_solution": 0.0,
+   "decidable": true
+  },
+  {
+   "kind": "base",
+   "w": 10,
+   "p": 6,
+   "k4_jobs_with_solution": 0,
+   "k4_solutions": 0,
+   "k4_capped": 0,
+   "null_mean_jobs_with_solution": 0.0,
+   "decidable": true
+  },
+  {
+   "kind": "base",
+   "w": 10,
+   "p": 7,
+   "k4_jobs_with_solution": 0,
+   "k4_solutions": 0,
+   "k4_capped": 0,
+   "null_mean_jobs_with_solution": 0.0,
+   "decidable": true
+  },
+  {
+   "kind": "base",
+   "w": 10,
+   "p": 8,
+   "k4_jobs_with_solution": 0,
+   "k4_solutions": 0,
+   "k4_capped": 0,
+   "null_mean_jobs_with_solution": 0.0,
+   "decidable": true
+  },
+  {
+   "kind": "base",
+   "w": 10,
+   "p": 9,
+   "k4_jobs_with_solution": 0,
+   "k4_solutions": 0,
+   "k4_capped": 0,
+   "null_mean_jobs_with_solution": 0.0,
+   "decidable": true
+  },
+  {
+   "kind": "base",
+   "w": 10,
+   "p": 10,
+   "k4_jobs_with_solution": 0,
+   "k4_solutions": 0,
+   "k4_capped": 0,
+   "null_mean_jobs_with_solution": 0.0,
+   "decidable": true
+  },
+  {
+   "kind": "base",
+   "w": 10,
+   "p": 11,
+   "k4_jobs_with_solution": 0,
+   "k4_solutions": 0,
+   "k4_capped": 0,
+   "null_mean_jobs_with_solution": 0.0,
+   "decidable": true
+  },
+  {
+   "kind": "base",
+   "w": 10,
+   "p": 12,
+   "k4_jobs_with_solution": 0,
+   "k4_solutions": 0,
+   "k4_capped": 0,
+   "null_mean_jobs_with_solution": 0.0,
+   "decidable": true
+  },
+  {
+   "kind": "base",
+   "w": 11,
+   "p": 2,
+   "k4_jobs_with_solution": 0,
+   "k4_solutions": 0,
+   "k4_capped": 0,
+   "null_mean_jobs_with_solution": 0.0,
+   "decidable": true
+  },
+  {
+   "kind": "base",
+   "w": 11,
+   "p": 3,
+   "k4_jobs_with_solution": 0,
+   "k4_solutions": 0,
+   "k4_capped": 0,
+   "null_mean_jobs_with_solution": 0.0,
+   "decidable": true
+  },
+  {
+   "kind": "base",
+   "w": 11,
+   "p": 4,
+   "k4_jobs_with_solution": 0,
+   "k4_solutions": 0,
+   "k4_capped": 0,
+   "null_mean_jobs_with_solution": 0.0,
+   "decidable": true
+  },
+  {
+   "kind": "base",
+   "w": 11,
+   "p": 5,
+   "k4_jobs_with_solution": 0,
+   "k4_solutions": 0,
+   "k4_capped": 0,
+   "null_mean_jobs_with_solution": 0.0,
+   "decidable": true
+  },
+  {
+   "kind": "base",
+   "w": 11,
+   "p": 6,
+   "k4_jobs_with_solution": 0,
+   "k4_solutions": 0,
+   "k4_capped": 0,
+   "null_mean_jobs_with_solution": 0.0,
+   "decidable": true
+  },
+  {
+   "kind": "base",
+   "w": 11,
+   "p": 7,
+   "k4_jobs_with_solution": 0,
+   "k4_solutions": 0,
+   "k4_capped": 0,
+   "null_mean_jobs_with_solution": 0.0,
+   "decidable": true
+  },
+  {
+   "kind": "base",
+   "w": 11,
+   "p": 8,
+   "k4_jobs_with_solution": 0,
+   "k4_solutions": 0,
+   "k4_capped": 0,
+   "null_mean_jobs_with_solution": 0.0,
+   "decidable": true
+  },
+  {
+   "kind": "base",
+   "w": 11,
+   "p": 9,
+   "k4_jobs_with_solution": 0,
+   "k4_solutions": 0,
+   "k4_capped": 0,
+   "null_mean_jobs_with_solution": 0.0,
+   "decidable": true
+  },
+  {
+   "kind": "base",
+   "w": 11,
+   "p": 10,
+   "k4_jobs_with_solution": 0,
+   "k4_solutions": 0,
+   "k4_capped": 0,
+   "null_mean_jobs_with_solution": 0.0,
+   "decidable": true
+  },
+  {
+   "kind": "base",
+   "w": 11,
+   "p": 11,
+   "k4_jobs_with_solution": 0,
+   "k4_solutions": 0,
+   "k4_capped": 0,
+   "null_mean_jobs_with_solution": 0.0,
+   "decidable": true
+  },
+  {
+   "kind": "base",
+   "w": 11,
+   "p": 12,
+   "k4_jobs_with_solution": 0,
+   "k4_solutions": 0,
+   "k4_capped": 0,
+   "null_mean_jobs_with_solution": 0.0,
+   "decidable": true
+  },
+  {
+   "kind": "base",
+   "w": 12,
+   "p": 2,
+   "k4_jobs_with_solution": 0,
+   "k4_solutions": 0,
+   "k4_capped": 0,
+   "null_mean_jobs_with_solution": 0.0,
+   "decidable": true
+  },
+  {
+   "kind": "base",
+   "w": 12,
+   "p": 3,
+   "k4_jobs_with_solution": 0,
+   "k4_solutions": 0,
+   "k4_capped": 0,
+   "null_mean_jobs_with_solution": 0.0,
+   "decidable": true
+  },
+  {
+   "kind": "base",
+   "w": 12,
+   "p": 4,
+   "k4_jobs_with_solution": 0,
+   "k4_solutions": 0,
+   "k4_capped": 0,
+   "null_mean_jobs_with_solution": 0.0,
+   "decidable": true
+  },
+  {
+   "kind": "base",
+   "w": 12,
+   "p": 5,
+   "k4_jobs_with_solution": 0,
+   "k4_solutions": 0,
+   "k4_capped": 0,
+   "null_mean_jobs_with_solution": 0.0,
+   "decidable": true
+  },
+  {
+   "kind": "base",
+   "w": 12,
+   "p": 6,
+   "k4_jobs_with_solution": 0,
+   "k4_solutions": 0,
+   "k4_capped": 0,
+   "null_mean_jobs_with_solution": 0.0,
+   "decidable": true
+  },
+  {
+   "kind": "base",
+   "w": 12,
+   "p": 7,
+   "k4_jobs_with_solution": 0,
+   "k4_solutions": 0,
+   "k4_capped": 0,
+   "null_mean_jobs_with_solution": 0.0,
+   "decidable": true
+  },
+  {
+   "kind": "base",
+   "w": 12,
+   "p": 8,
+   "k4_jobs_with_solution": 0,
+   "k4_solutions": 0,
+   "k4_capped": 0,
+   "null_mean_jobs_with_solution": 0.0,
+   "decidable": true
+  },
+  {
+   "kind": "base",
+   "w": 12,
+   "p": 9,
+   "k4_jobs_with_solution": 0,
+   "k4_solutions": 0,
+   "k4_capped": 0,
+   "null_mean_jobs_with_solution": 0.0,
+   "decidable": true
+  },
+  {
+   "kind": "base",
+   "w": 12,
+   "p": 10,
+   "k4_jobs_with_solution": 0,
+   "k4_solutions": 0,
+   "k4_capped": 0,
+   "null_mean_jobs_with_solution": 0.0,
+   "decidable": true
+  },
+  {
+   "kind": "base",
+   "w": 12,
+   "p": 11,
+   "k4_jobs_with_solution": 0,
+   "k4_solutions": 0,
+   "k4_capped": 0,
+   "null_mean_jobs_with_solution": 0.0,
+   "decidable": true
+  },
+  {
+   "kind": "base",
+   "w": 12,
+   "p": 12,
+   "k4_jobs_with_solution": 0,
+   "k4_solutions": 0,
+   "k4_capped": 0,
+   "null_mean_jobs_with_solution": 0.0,
+   "decidable": true
+  },
+  {
+   "kind": "base",
+   "w": 13,
+   "p": 2,
+   "k4_jobs_with_solution": 0,
+   "k4_solutions": 0,
+   "k4_capped": 0,
+   "null_mean_jobs_with_solution": 0.0,
+   "decidable": true
+  },
+  {
+   "kind": "base",
+   "w": 13,
+   "p": 3,
+   "k4_jobs_with_solution": 0,
+   "k4_solutions": 0,
+   "k4_capped": 0,
+   "null_mean_jobs_with_solution": 0.0,
+   "decidable": true
+  },
+  {
+   "kind": "base",
+   "w": 13,
+   "p": 4,
+   "k4_jobs_with_solution": 0,
+   "k4_solutions": 0,
+   "k4_capped": 0,
+   "null_mean_jobs_with_solution": 0.0,
+   "decidable": true
+  },
+  {
+   "kind": "base",
+   "w": 13,
+   "p": 5,
+   "k4_jobs_with_solution": 0,
+   "k4_solutions": 0,
+   "k4_capped": 0,
+   "null_mean_jobs_with_solution": 0.0,
+   "decidable": true
+  },
+  {
+   "kind": "base",
+   "w": 13,
+   "p": 6,
+   "k4_jobs_with_solution": 0,
+   "k4_solutions": 0,
+   "k4_capped": 0,
+   "null_mean_jobs_with_solution": 0.0,
+   "decidable": true
+  },
+  {
+   "kind": "base",
+   "w": 13,
+   "p": 7,
+   "k4_jobs_with_solution": 0,
+   "k4_solutions": 0,
+   "k4_capped": 0,
+   "null_mean_jobs_with_solution": 0.0,
+   "decidable": true
+  },
+  {
+   "kind": "base",
+   "w": 13,
+   "p": 8,
+   "k4_jobs_with_solution": 0,
+   "k4_solutions": 0,
+   "k4_capped": 0,
+   "null_mean_jobs_with_solution": 0.0,
+   "decidable": true
+  },
+  {
+   "kind": "base",
+   "w": 13,
+   "p": 9,
+   "k4_jobs_with_solution": 0,
+   "k4_solutions": 0,
+   "k4_capped": 0,
+   "null_mean_jobs_with_solution": 0.0,
+   "decidable": true
+  },
+  {
+   "kind": "base",
+   "w": 13,
+   "p": 10,
+   "k4_jobs_with_solution": 0,
+   "k4_solutions": 0,
+   "k4_capped": 0,
+   "null_mean_jobs_with_solution": 0.0,
+   "decidable": true
+  },
+  {
+   "kind": "base",
+   "w": 13,
+   "p": 11,
+   "k4_jobs_with_solution": 0,
+   "k4_solutions": 0,
+   "k4_capped": 0,
+   "null_mean_jobs_with_solution": 0.0,
+   "decidable": true
+  },
+  {
+   "kind": "base",
+   "w": 13,
+   "p": 12,
+   "k4_jobs_with_solution": 0,
+   "k4_solutions": 0,
+   "k4_capped": 0,
+   "null_mean_jobs_with_solution": 0.0,
+   "decidable": true
+  },
+  {
+   "kind": "base",
+   "w": 14,
+   "p": 2,
+   "k4_jobs_with_solution": 0,
+   "k4_solutions": 0,
+   "k4_capped": 0,
+   "null_mean_jobs_with_solution": null,
+   "decidable": false
+  },
+  {
+   "kind": "base",
+   "w": 14,
+   "p": 3,
+   "k4_jobs_with_solution": 0,
+   "k4_solutions": 0,
+   "k4_capped": 0,
+   "null_mean_jobs_with_solution": null,
+   "decidable": false
+  },
+  {
+   "kind": "base",
+   "w": 14,
+   "p": 4,
+   "k4_jobs_with_solution": 0,
+   "k4_solutions": 0,
+   "k4_capped": 0,
+   "null_mean_jobs_with_solution": null,
+   "decidable": false
+  },
+  {
+   "kind": "base",
+   "w": 14,
+   "p": 5,
+   "k4_jobs_with_solution": 0,
+   "k4_solutions": 0,
+   "k4_capped": 0,
+   "null_mean_jobs_with_solution": null,
+   "decidable": false
+  },
+  {
+   "kind": "base",
+   "w": 14,
+   "p": 6,
+   "k4_jobs_with_solution": 0,
+   "k4_solutions": 0,
+   "k4_capped": 0,
+   "null_mean_jobs_with_solution": null,
+   "decidable": false
+  },
+  {
+   "kind": "base",
+   "w": 14,
+   "p": 7,
+   "k4_jobs_with_solution": 0,
+   "k4_solutions": 0,
+   "k4_capped": 0,
+   "null_mean_jobs_with_solution": null,
+   "decidable": false
+  },
+  {
+   "kind": "base",
+   "w": 14,
+   "p": 8,
+   "k4_jobs_with_solution": 0,
+   "k4_solutions": 0,
+   "k4_capped": 0,
+   "null_mean_jobs_with_solution": null,
+   "decidable": false
+  },
+  {
+   "kind": "base",
+   "w": 14,
+   "p": 9,
+   "k4_jobs_with_solution": 0,
+   "k4_solutions": 0,
+   "k4_capped": 0,
+   "null_mean_jobs_with_solution": null,
+   "decidable": false
+  },
+  {
+   "kind": "base",
+   "w": 14,
+   "p": 10,
+   "k4_jobs_with_solution": 0,
+   "k4_solutions": 0,
+   "k4_capped": 0,
+   "null_mean_jobs_with_solution": null,
+   "decidable": false
+  },
+  {
+   "kind": "base",
+   "w": 14,
+   "p": 11,
+   "k4_jobs_with_solution": 0,
+   "k4_solutions": 0,
+   "k4_capped": 0,
+   "null_mean_jobs_with_solution": null,
+   "decidable": false
+  },
+  {
+   "kind": "base",
+   "w": 14,
+   "p": 12,
+   "k4_jobs_with_solution": 0,
+   "k4_solutions": 0,
+   "k4_capped": 0,
+   "null_mean_jobs_with_solution": null,
+   "decidable": false
+  },
+  {
+   "kind": "del",
+   "w": 3,
+   "p": 2,
+   "k4_jobs_with_solution": 0,
+   "k4_solutions": 0,
+   "k4_capped": 0,
+   "null_mean_jobs_with_solution": 0.0,
+   "decidable": true
+  },
+  {
+   "kind": "del",
+   "w": 3,
+   "p": 3,
+   "k4_jobs_with_solution": 0,
+   "k4_solutions": 0,
+   "k4_capped": 0,
+   "null_mean_jobs_with_solution": 0.0,
+   "decidable": true
+  },
+  {
+   "kind": "del",
+   "w": 3,
+   "p": 4,
+   "k4_jobs_with_solution": 0,
+   "k4_solutions": 0,
+   "k4_capped": 0,
+   "null_mean_jobs_with_solution": 0.0,
+   "decidable": true
+  },
+  {
+   "kind": "del",
+   "w": 3,
+   "p": 5,
+   "k4_jobs_with_solution": 0,
+   "k4_solutions": 0,
+   "k4_capped": 0,
+   "null_mean_jobs_with_solution": 0.0,
+   "decidable": true
+  },
+  {
+   "kind": "del",
+   "w": 3,
+   "p": 6,
+   "k4_jobs_with_solution": 0,
+   "k4_solutions": 0,
+   "k4_capped": 0,
+   "null_mean_jobs_with_solution": 0.0,
+   "decidable": true
+  },
+  {
+   "kind": "del",
+   "w": 3,
+   "p": 7,
+   "k4_jobs_with_solution": 0,
+   "k4_solutions": 0,
+   "k4_capped": 0,
+   "null_mean_jobs_with_solution": 0.0,
+   "decidable": true
+  },
+  {
+   "kind": "del",
+   "w": 3,
+   "p": 8,
+   "k4_jobs_with_solution": 0,
+   "k4_solutions": 0,
+   "k4_capped": 0,
+   "null_mean_jobs_with_solution": 0.0,
+   "decidable": true
+  },
+  {
+   "kind": "del",
+   "w": 3,
+   "p": 9,
+   "k4_jobs_with_solution": 0,
+   "k4_solutions": 0,
+   "k4_capped": 0,
+   "null_mean_jobs_with_solution": 0.0,
+   "decidable": true
+  },
+  {
+   "kind": "del",
+   "w": 3,
+   "p": 10,
+   "k4_jobs_with_solution": 0,
+   "k4_solutions": 0,
+   "k4_capped": 0,
+   "null_mean_jobs_with_solution": 0.0,
+   "decidable": true
+  },
+  {
+   "kind": "del",
+   "w": 3,
+   "p": 11,
+   "k4_jobs_with_solution": 0,
+   "k4_solutions": 0,
+   "k4_capped": 0,
+   "null_mean_jobs_with_solution": 0.0,
+   "decidable": true
+  },
+  {
+   "kind": "del",
+   "w": 3,
+   "p": 12,
+   "k4_jobs_with_solution": 0,
+   "k4_solutions": 0,
+   "k4_capped": 0,
+   "null_mean_jobs_with_solution": 0.0,
+   "decidable": true
+  },
+  {
+   "kind": "del",
+   "w": 4,
+   "p": 2,
+   "k4_jobs_with_solution": 0,
+   "k4_solutions": 0,
+   "k4_capped": 0,
+   "null_mean_jobs_with_solution": 0.0,
+   "decidable": true
+  },
+  {
+   "kind": "del",
+   "w": 4,
+   "p": 3,
+   "k4_jobs_with_solution": 0,
+   "k4_solutions": 0,
+   "k4_capped": 0,
+   "null_mean_jobs_with_solution": 0.0,
+   "decidable": true
+  },
+  {
+   "kind": "del",
+   "w": 4,
+   "p": 4,
+   "k4_jobs_with_solution": 0,
+   "k4_solutions": 0,
+   "k4_capped": 0,
+   "null_mean_jobs_with_solution": 0.0,
+   "decidable": true
+  },
+  {
+   "kind": "del",
+   "w": 4,
+   "p": 5,
+   "k4_jobs_with_solution": 0,
+   "k4_solutions": 0,
+   "k4_capped": 0,
+   "null_mean_jobs_with_solution": 0.0,
+   "decidable": true
+  },
+  {
+   "kind": "del",
+   "w": 4,
+   "p": 6,
+   "k4_jobs_with_solution": 0,
+   "k4_solutions": 0,
+   "k4_capped": 0,
+   "null_mean_jobs_with_solution": 0.0,
+   "decidable": true
+  },
+  {
+   "kind": "del",
+   "w": 4,
+   "p": 7,
+   "k4_jobs_with_solution": 0,
+   "k4_solutions": 0,
+   "k4_capped": 0,
+   "null_mean_jobs_with_solution": 0.0,
+   "decidable": true
+  },
+  {
+   "kind": "del",
+   "w": 4,
+   "p": 8,
+   "k4_jobs_with_solution": 0,
+   "k4_solutions": 0,
+   "k4_capped": 0,
+   "null_mean_jobs_with_solution": 0.0,
+   "decidable": true
+  },
+  {
+   "kind": "del",
+   "w": 4,
+   "p": 9,
+   "k4_jobs_with_solution": 0,
+   "k4_solutions": 0,
+   "k4_capped": 0,
+   "null_mean_jobs_with_solution": 0.0,
+   "decidable": true
+  },
+  {
+   "kind": "del",
+   "w": 4,
+   "p": 10,
+   "k4_jobs_with_solution": 0,
+   "k4_solutions": 0,
+   "k4_capped": 0,
+   "null_mean_jobs_with_solution": 0.0,
+   "decidable": true
+  },
+  {
+   "kind": "del",
+   "w": 4,
+   "p": 11,
+   "k4_jobs_with_solution": 0,
+   "k4_solutions": 0,
+   "k4_capped": 0,
+   "null_mean_jobs_with_solution": 0.0,
+   "decidable": true
+  },
+  {
+   "kind": "del",
+   "w": 4,
+   "p": 12,
+   "k4_jobs_with_solution": 0,
+   "k4_solutions": 0,
+   "k4_capped": 0,
+   "null_mean_jobs_with_solution": 0.0,
+   "decidable": true
+  },
+  {
+   "kind": "del",
+   "w": 5,
+   "p": 2,
+   "k4_jobs_with_solution": 0,
+   "k4_solutions": 0,
+   "k4_capped": 0,
+   "null_mean_jobs_with_solution": 0.0,
+   "decidable": true
+  },
+  {
+   "kind": "del",
+   "w": 5,
+   "p": 3,
+   "k4_jobs_with_solution": 0,
+   "k4_solutions": 0,
+   "k4_capped": 0,
+   "null_mean_jobs_with_solution": 0.0,
+   "decidable": true
+  },
+  {
+   "kind": "del",
+   "w": 5,
+   "p": 4,
+   "k4_jobs_with_solution": 0,
+   "k4_solutions": 0,
+   "k4_capped": 0,
+   "null_mean_jobs_with_solution": 0.0,
+   "decidable": true
+  },
+  {
+   "kind": "del",
+   "w": 5,
+   "p": 5,
+   "k4_jobs_with_solution": 0,
+   "k4_solutions": 0,
+   "k4_capped": 0,
+   "null_mean_jobs_with_solution": 0.0,
+   "decidable": true
+  },
+  {
+   "kind": "del",
+   "w": 5,
+   "p": 6,
+   "k4_jobs_with_solution": 0,
+   "k4_solutions": 0,
+   "k4_capped": 0,
+   "null_mean_jobs_with_solution": 0.0,
+   "decidable": true
+  },
+  {
+   "kind": "del",
+   "w": 5,
+   "p": 7,
+   "k4_jobs_with_solution": 0,
+   "k4_solutions": 0,
+   "k4_capped": 0,
+   "null_mean_jobs_with_solution": 0.0,
+   "decidable": true
+  },
+  {
+   "kind": "del",
+   "w": 5,
+   "p": 8,
+   "k4_jobs_with_solution": 0,
+   "k4_solutions": 0,
+   "k4_capped": 0,
+   "null_mean_jobs_with_solution": 0.0,
+   "decidable": true
+  },
+  {
+   "kind": "del",
+   "w": 5,
+   "p": 9,
+   "k4_jobs_with_solution": 0,
+   "k4_solutions": 0,
+   "k4_capped": 0,
+   "null_mean_jobs_with_solution": 0.0,
+   "decidable": true
+  },
+  {
+   "kind": "del",
+   "w": 5,
+   "p": 10,
+   "k4_jobs_with_solution": 0,
+   "k4_solutions": 0,
+   "k4_capped": 0,
+   "null_mean_jobs_with_solution": 0.0,
+   "decidable": true
+  },
+  {
+   "kind": "del",
+   "w": 5,
+   "p": 11,
+   "k4_jobs_with_solution": 0,
+   "k4_solutions": 0,
+   "k4_capped": 0,
+   "null_mean_jobs_with_solution": 0.0,
+   "decidable": true
+  },
+  {
+   "kind": "del",
+   "w": 5,
+   "p": 12,
+   "k4_jobs_with_solution": 0,
+   "k4_solutions": 0,
+   "k4_capped": 0,
+   "null_mean_jobs_with_solution": 0.0,
+   "decidable": true
+  },
+  {
+   "kind": "del",
+   "w": 6,
+   "p": 2,
+   "k4_jobs_with_solution": 0,
+   "k4_solutions": 0,
+   "k4_capped": 0,
+   "null_mean_jobs_with_solution": 0.0,
+   "decidable": true
+  },
+  {
+   "kind": "del",
+   "w": 6,
+   "p": 3,
+   "k4_jobs_with_solution": 0,
+   "k4_solutions": 0,
+   "k4_capped": 0,
+   "null_mean_jobs_with_solution": 0.0,
+   "decidable": true
+  },
+  {
+   "kind": "del",
+   "w": 6,
+   "p": 4,
+   "k4_jobs_with_solution": 0,
+   "k4_solutions": 0,
+   "k4_capped": 0,
+   "null_mean_jobs_with_solution": 0.0,
+   "decidable": true
+  },
+  {
+   "kind": "del",
+   "w": 6,
+   "p": 5,
+   "k4_jobs_with_solution": 0,
+   "k4_solutions": 0,
+   "k4_capped": 0,
+   "null_mean_jobs_with_solution": 0.0,
+   "decidable": true
+  },
+  {
+   "kind": "del",
+   "w": 6,
+   "p": 6,
+   "k4_jobs_with_solution": 0,
+   "k4_solutions": 0,
+   "k4_capped": 0,
+   "null_mean_jobs_with_solution": 0.0,
+   "decidable": true
+  },
+  {
+   "kind": "del",
+   "w": 6,
+   "p": 7,
+   "k4_jobs_with_solution": 0,
+   "k4_solutions": 0,
+   "k4_capped": 0,
+   "null_mean_jobs_with_solution": 0.0,
+   "decidable": true
+  },
+  {
+   "kind": "del",
+   "w": 6,
+   "p": 8,
+   "k4_jobs_with_solution": 0,
+   "k4_solutions": 0,
+   "k4_capped": 0,
+   "null_mean_jobs_with_solution": 0.0,
+   "decidable": true
+  },
+  {
+   "kind": "del",
+   "w": 6,
+   "p": 9,
+   "k4_jobs_with_solution": 0,
+   "k4_solutions": 0,
+   "k4_capped": 0,
+   "null_mean_jobs_with_solution": 0.0,
+   "decidable": true
+  },
+  {
+   "kind": "del",
+   "w": 6,
+   "p": 10,
+   "k4_jobs_with_solution": 0,
+   "k4_solutions": 0,
+   "k4_capped": 0,
+   "null_mean_jobs_with_solution": 0.0,
+   "decidable": true
+  },
+  {
+   "kind": "del",
+   "w": 6,
+   "p": 11,
+   "k4_jobs_with_solution": 0,
+   "k4_solutions": 0,
+   "k4_capped": 0,
+   "null_mean_jobs_with_solution": 0.0,
+   "decidable": true
+  },
+  {
+   "kind": "del",
+   "w": 6,
+   "p": 12,
+   "k4_jobs_with_solution": 0,
+   "k4_solutions": 0,
+   "k4_capped": 0,
+   "null_mean_jobs_with_solution": 0.0,
+   "decidable": true
+  },
+  {
+   "kind": "del",
+   "w": 7,
+   "p": 2,
+   "k4_jobs_with_solution": 0,
+   "k4_solutions": 0,
+   "k4_capped": 0,
+   "null_mean_jobs_with_solution": 0.0,
+   "decidable": true
+  },
+  {
+   "kind": "del",
+   "w": 7,
+   "p": 3,
+   "k4_jobs_with_solution": 0,
+   "k4_solutions": 0,
+   "k4_capped": 0,
+   "null_mean_jobs_with_solution": 0.0,
+   "decidable": true
+  },
+  {
+   "kind": "del",
+   "w": 7,
+   "p": 4,
+   "k4_jobs_with_solution": 0,
+   "k4_solutions": 0,
+   "k4_capped": 0,
+   "null_mean_jobs_with_solution": 0.0,
+   "decidable": true
+  },
+  {
+   "kind": "del",
+   "w": 7,
+   "p": 5,
+   "k4_jobs_with_solution": 0,
+   "k4_solutions": 0,
+   "k4_capped": 0,
+   "null_mean_jobs_with_solution": 0.0,
+   "decidable": true
+  },
+  {
+   "kind": "del",
+   "w": 7,
+   "p": 6,
+   "k4_jobs_with_solution": 0,
+   "k4_solutions": 0,
+   "k4_capped": 0,
+   "null_mean_jobs_with_solution": 0.0,
+   "decidable": true
+  },
+  {
+   "kind": "del",
+   "w": 7,
+   "p": 7,
+   "k4_jobs_with_solution": 0,
+   "k4_solutions": 0,
+   "k4_capped": 0,
+   "null_mean_jobs_with_solution": 0.0,
+   "decidable": true
+  },
+  {
+   "kind": "del",
+   "w": 7,
+   "p": 8,
+   "k4_jobs_with_solution": 0,
+   "k4_solutions": 0,
+   "k4_capped": 0,
+   "null_mean_jobs_with_solution": 0.0,
+   "decidable": true
+  },
+  {
+   "kind": "del",
+   "w": 7,
+   "p": 9,
+   "k4_jobs_with_solution": 0,
+   "k4_solutions": 0,
+   "k4_capped": 0,
+   "null_mean_jobs_with_solution": 0.0,
+   "decidable": true
+  },
+  {
+   "kind": "del",
+   "w": 7,
+   "p": 10,
+   "k4_jobs_with_solution": 0,
+   "k4_solutions": 0,
+   "k4_capped": 0,
+   "null_mean_jobs_with_solution": 0.0,
+   "decidable": true
+  },
+  {
+   "kind": "del",
+   "w": 7,
+   "p": 11,
+   "k4_jobs_with_solution": 0,
+   "k4_solutions": 0,
+   "k4_capped": 0,
+   "null_mean_jobs_with_solution": 0.0,
+   "decidable": true
+  },
+  {
+   "kind": "del",
+   "w": 7,
+   "p": 12,
+   "k4_jobs_with_solution": 0,
+   "k4_solutions": 0,
+   "k4_capped": 0,
+   "null_mean_jobs_with_solution": 0.0,
+   "decidable": true
+  },
+  {
+   "kind": "del",
+   "w": 8,
+   "p": 2,
+   "k4_jobs_with_solution": 0,
+   "k4_solutions": 0,
+   "k4_capped": 0,
+   "null_mean_jobs_with_solution": 0.0,
+   "decidable": true
+  },
+  {
+   "kind": "del",
+   "w": 8,
+   "p": 3,
+   "k4_jobs_with_solution": 0,
+   "k4_solutions": 0,
+   "k4_capped": 0,
+   "null_mean_jobs_with_solution": 0.0,
+   "decidable": true
+  },
+  {
+   "kind": "del",
+   "w": 8,
+   "p": 4,
+   "k4_jobs_with_solution": 0,
+   "k4_solutions": 0,
+   "k4_capped": 0,
+   "null_mean_jobs_with_solution": 0.0,
+   "decidable": true
+  },
+  {
+   "kind": "del",
+   "w": 8,
+   "p": 5,
+   "k4_jobs_with_solution": 0,
+   "k4_solutions": 0,
+   "k4_capped": 0,
+   "null_mean_jobs_with_solution": 0.0,
+   "decidable": true
+  },
+  {
+   "kind": "del",
+   "w": 8,
+   "p": 6,
+   "k4_jobs_with_solution": 0,
+   "k4_solutions": 0,
+   "k4_capped": 0,
+   "null_mean_jobs_with_solution": 0.0,
+   "decidable": true
+  },
+  {
+   "kind": "del",
+   "w": 8,
+   "p": 7,
+   "k4_jobs_with_solution": 0,
+   "k4_solutions": 0,
+   "k4_capped": 0,
+   "null_mean_jobs_with_solution": 0.0,
+   "decidable": true
+  },
+  {
+   "kind": "del",
+   "w": 8,
+   "p": 8,
+   "k4_jobs_with_solution": 0,
+   "k4_solutions": 0,
+   "k4_capped": 0,
+   "null_mean_jobs_with_solution": 0.0,
+   "decidable": true
+  },
+  {
+   "kind": "del",
+   "w": 8,
+   "p": 9,
+   "k4_jobs_with_solution": 0,
+   "k4_solutions": 0,
+   "k4_capped": 0,
+   "null_mean_jobs_with_solution": 0.0,
+   "decidable": true
+  },
+  {
+   "kind": "del",
+   "w": 8,
+   "p": 10,
+   "k4_jobs_with_solution": 0,
+   "k4_solutions": 0,
+   "k4_capped": 0,
+   "null_mean_jobs_with_solution": 0.0,
+   "decidable": true
+  },
+  {
+   "kind": "del",
+   "w": 8,
+   "p": 11,
+   "k4_jobs_with_solution": 0,
+   "k4_solutions": 0,
+   "k4_capped": 0,
+   "null_mean_jobs_with_solution": 0.0,
+   "decidable": true
+  },
+  {
+   "kind": "del",
+   "w": 8,
+   "p": 12,
+   "k4_jobs_with_solution": 0,
+   "k4_solutions": 0,
+   "k4_capped": 0,
+   "null_mean_jobs_with_solution": 0.0,
+   "decidable": true
+  },
+  {
+   "kind": "del",
+   "w": 9,
+   "p": 2,
+   "k4_jobs_with_solution": 0,
+   "k4_solutions": 0,
+   "k4_capped": 0,
+   "null_mean_jobs_with_solution": 0.0,
+   "decidable": true
+  },
+  {
+   "kind": "del",
+   "w": 9,
+   "p": 3,
+   "k4_jobs_with_solution": 0,
+   "k4_solutions": 0,
+   "k4_capped": 0,
+   "null_mean_jobs_with_solution": 0.0,
+   "decidable": true
+  },
+  {
+   "kind": "del",
+   "w": 9,
+   "p": 4,
+   "k4_jobs_with_solution": 0,
+   "k4_solutions": 0,
+   "k4_capped": 0,
+   "null_mean_jobs_with_solution": 0.0,
+   "decidable": true
+  },
+  {
+   "kind": "del",
+   "w": 9,
+   "p": 5,
+   "k4_jobs_with_solution": 0,
+   "k4_solutions": 0,
+   "k4_capped": 0,
+   "null_mean_jobs_with_solution": 0.0,
+   "decidable": true
+  },
+  {
+   "kind": "del",
+   "w": 9,
+   "p": 6,
+   "k4_jobs_with_solution": 0,
+   "k4_solutions": 0,
+   "k4_capped": 0,
+   "null_mean_jobs_with_solution": 0.0,
+   "decidable": true
+  },
+  {
+   "kind": "del",
+   "w": 9,
+   "p": 7,
+   "k4_jobs_with_solution": 0,
+   "k4_solutions": 0,
+   "k4_capped": 0,
+   "null_mean_jobs_with_solution": 0.0,
+   "decidable": true
+  },
+  {
+   "kind": "del",
+   "w": 9,
+   "p": 8,
+   "k4_jobs_with_solution": 0,
+   "k4_solutions": 0,
+   "k4_capped": 0,
+   "null_mean_jobs_with_solution": 0.0,
+   "decidable": true
+  },
+  {
+   "kind": "del",
+   "w": 9,
+   "p": 9,
+   "k4_jobs_with_solution": 0,
+   "k4_solutions": 0,
+   "k4_capped": 0,
+   "null_mean_jobs_with_solution": 0.0,
+   "decidable": true
+  },
+  {
+   "kind": "del",
+   "w": 9,
+   "p": 10,
+   "k4_jobs_with_solution": 0,
+   "k4_solutions": 0,
+   "k4_capped": 0,
+   "null_mean_jobs_with_solution": 0.0,
+   "decidable": true
+  },
+  {
+   "kind": "del",
+   "w": 9,
+   "p": 11,
+   "k4_jobs_with_solution": 0,
+   "k4_solutions": 0,
+   "k4_capped": 0,
+   "null_mean_jobs_with_solution": 0.0,
+   "decidable": true
+  },
+  {
+   "kind": "del",
+   "w": 9,
+   "p": 12,
+   "k4_jobs_with_solution": 0,
+   "k4_solutions": 0,
+   "k4_capped": 0,
+   "null_mean_jobs_with_solution": 0.0,
+   "decidable": true
+  },
+  {
+   "kind": "del",
+   "w": 10,
+   "p": 2,
+   "k4_jobs_with_solution": 0,
+   "k4_solutions": 0,
+   "k4_capped": 0,
+   "null_mean_jobs_with_solution": 0.0,
+   "decidable": true
+  },
+  {
+   "kind": "del",
+   "w": 10,
+   "p": 3,
+   "k4_jobs_with_solution": 0,
+   "k4_solutions": 0,
+   "k4_capped": 0,
+   "null_mean_jobs_with_solution": 0.0,
+   "decidable": true
+  },
+  {
+   "kind": "del",
+   "w": 10,
+   "p": 4,
+   "k4_jobs_with_solution": 0,
+   "k4_solutions": 0,
+   "k4_capped": 0,
+   "null_mean_jobs_with_solution": 0.0,
+   "decidable": true
+  },
+  {
+   "kind": "del",
+   "w": 10,
+   "p": 5,
+   "k4_jobs_with_solution": 0,
+   "k4_solutions": 0,
+   "k4_capped": 0,
+   "null_mean_jobs_with_solution": 0.0,
+   "decidable": true
+  },
+  {
+   "kind": "del",
+   "w": 10,
+   "p": 6,
+   "k4_jobs_with_solution": 0,
+   "k4_solutions": 0,
+   "k4_capped": 0,
+   "null_mean_jobs_with_solution": 0.0,
+   "decidable": true
+  },
+  {
+   "kind": "del",
+   "w": 10,
+   "p": 7,
+   "k4_jobs_with_solution": 0,
+   "k4_solutions": 0,
+   "k4_capped": 0,
+   "null_mean_jobs_with_solution": 0.0,
+   "decidable": true
+  },
+  {
+   "kind": "del",
+   "w": 10,
+   "p": 8,
+   "k4_jobs_with_solution": 0,
+   "k4_solutions": 0,
+   "k4_capped": 0,
+   "null_mean_jobs_with_solution": 0.0,
+   "decidable": true
+  },
+  {
+   "kind": "del",
+   "w": 10,
+   "p": 9,
+   "k4_jobs_with_solution": 0,
+   "k4_solutions": 0,
+   "k4_capped": 0,
+   "null_mean_jobs_with_solution": 0.0,
+   "decidable": true
+  },
+  {
+   "kind": "del",
+   "w": 10,
+   "p": 10,
+   "k4_jobs_with_solution": 0,
+   "k4_solutions": 0,
+   "k4_capped": 0,
+   "null_mean_jobs_with_solution": 0.0,
+   "decidable": true
+  },
+  {
+   "kind": "del",
+   "w": 10,
+   "p": 11,
+   "k4_jobs_with_solution": 0,
+   "k4_solutions": 0,
+   "k4_capped": 0,
+   "null_mean_jobs_with_solution": 0.0,
+   "decidable": true
+  },
+  {
+   "kind": "del",
+   "w": 10,
+   "p": 12,
+   "k4_jobs_with_solution": 0,
+   "k4_solutions": 0,
+   "k4_capped": 0,
+   "null_mean_jobs_with_solution": 0.0,
+   "decidable": true
+  },
+  {
+   "kind": "del",
+   "w": 11,
+   "p": 2,
+   "k4_jobs_with_solution": 0,
+   "k4_solutions": 0,
+   "k4_capped": 0,
+   "null_mean_jobs_with_solution": 0.0,
+   "decidable": true
+  },
+  {
+   "kind": "del",
+   "w": 11,
+   "p": 3,
+   "k4_jobs_with_solution": 0,
+   "k4_solutions": 0,
+   "k4_capped": 0,
+   "null_mean_jobs_with_solution": 0.0,
+   "decidable": true
+  },
+  {
+   "kind": "del",
+   "w": 11,
+   "p": 4,
+   "k4_jobs_with_solution": 0,
+   "k4_solutions": 0,
+   "k4_capped": 0,
+   "null_mean_jobs_with_solution": 0.0,
+   "decidable": true
+  },
+  {
+   "kind": "del",
+   "w": 11,
+   "p": 5,
+   "k4_jobs_with_solution": 0,
+   "k4_solutions": 0,
+   "k4_capped": 0,
+   "null_mean_jobs_with_solution": 0.0,
+   "decidable": true
+  },
+  {
+   "kind": "del",
+   "w": 11,
+   "p": 6,
+   "k4_jobs_with_solution": 0,
+   "k4_solutions": 0,
+   "k4_capped": 0,
+   "null_mean_jobs_with_solution": 0.0,
+   "decidable": true
+  },
+  {
+   "kind": "del",
+   "w": 11,
+   "p": 7,
+   "k4_jobs_with_solution": 0,
+   "k4_solutions": 0,
+   "k4_capped": 0,
+   "null_mean_jobs_with_solution": 0.0,
+   "decidable": true
+  },
+  {
+   "kind": "del",
+   "w": 11,
+   "p": 8,
+   "k4_jobs_with_solution": 0,
+   "k4_solutions": 0,
+   "k4_capped": 0,
+   "null_mean_jobs_with_solution": 0.0,
+   "decidable": true
+  },
+  {
+   "kind": "del",
+   "w": 11,
+   "p": 9,
+   "k4_jobs_with_solution": 0,
+   "k4_solutions": 0,
+   "k4_capped": 0,
+   "null_mean_jobs_with_solution": 0.0,
+   "decidable": true
+  },
+  {
+   "kind": "del",
+   "w": 11,
+   "p": 10,
+   "k4_jobs_with_solution": 0,
+   "k4_solutions": 0,
+   "k4_capped": 0,
+   "null_mean_jobs_with_solution": 0.0,
+   "decidable": true
+  },
+  {
+   "kind": "del",
+   "w": 11,
+   "p": 11,
+   "k4_jobs_with_solution": 0,
+   "k4_solutions": 0,
+   "k4_capped": 0,
+   "null_mean_jobs_with_solution": 0.0,
+   "decidable": true
+  },
+  {
+   "kind": "del",
+   "w": 11,
+   "p": 12,
+   "k4_jobs_with_solution": 0,
+   "k4_solutions": 0,
+   "k4_capped": 0,
+   "null_mean_jobs_with_solution": 0.0,
+   "decidable": true
+  },
+  {
+   "kind": "del",
+   "w": 12,
+   "p": 2,
+   "k4_jobs_with_solution": 0,
+   "k4_solutions": 0,
+   "k4_capped": 0,
+   "null_mean_jobs_with_solution": 0.0,
+   "decidable": true
+  },
+  {
+   "kind": "del",
+   "w": 12,
+   "p": 3,
+   "k4_jobs_with_solution": 0,
+   "k4_solutions": 0,
+   "k4_capped": 0,
+   "null_mean_jobs_with_solution": 0.0,
+   "decidable": true
+  },
+  {
+   "kind": "del",
+   "w": 12,
+   "p": 4,
+   "k4_jobs_with_solution": 0,
+   "k4_solutions": 0,
+   "k4_capped": 0,
+   "null_mean_jobs_with_solution": 0.0,
+   "decidable": true
+  },
+  {
+   "kind": "del",
+   "w": 12,
+   "p": 5,
+   "k4_jobs_with_solution": 0,
+   "k4_solutions": 0,
+   "k4_capped": 0,
+   "null_mean_jobs_with_solution": 0.0,
+   "decidable": true
+  },
+  {
+   "kind": "del",
+   "w": 12,
+   "p": 6,
+   "k4_jobs_with_solution": 0,
+   "k4_solutions": 0,
+   "k4_capped": 0,
+   "null_mean_jobs_with_solution": 0.0,
+   "decidable": true
+  },
+  {
+   "kind": "del",
+   "w": 12,
+   "p": 7,
+   "k4_jobs_with_solution": 0,
+   "k4_solutions": 0,
+   "k4_capped": 0,
+   "null_mean_jobs_with_solution": 0.0,
+   "decidable": true
+  },
+  {
+   "kind": "del",
+   "w": 12,
+   "p": 8,
+   "k4_jobs_with_solution": 0,
+   "k4_solutions": 0,
+   "k4_capped": 0,
+   "null_mean_jobs_with_solution": 0.0,
+   "decidable": true
+  },
+  {
+   "kind": "del",
+   "w": 12,
+   "p": 9,
+   "k4_jobs_with_solution": 0,
+   "k4_solutions": 0,
+   "k4_capped": 0,
+   "null_mean_jobs_with_solution": 0.0,
+   "decidable": true
+  },
+  {
+   "kind": "del",
+   "w": 12,
+   "p": 10,
+   "k4_jobs_with_solution": 0,
+   "k4_solutions": 0,
+   "k4_capped": 0,
+   "null_mean_jobs_with_solution": 0.0,
+   "decidable": true
+  },
+  {
+   "kind": "del",
+   "w": 12,
+   "p": 11,
+   "k4_jobs_with_solution": 0,
+   "k4_solutions": 0,
+   "k4_capped": 0,
+   "null_mean_jobs_with_solution": 0.0,
+   "decidable": true
+  },
+  {
+   "kind": "del",
+   "w": 12,
+   "p": 12,
+   "k4_jobs_with_solution": 0,
+   "k4_solutions": 0,
+   "k4_capped": 0,
+   "null_mean_jobs_with_solution": 0.0,
+   "decidable": true
+  },
+  {
+   "kind": "del",
+   "w": 13,
+   "p": 2,
+   "k4_jobs_with_solution": 0,
+   "k4_solutions": 0,
+   "k4_capped": 0,
+   "null_mean_jobs_with_solution": 0.0,
+   "decidable": true
+  },
+  {
+   "kind": "del",
+   "w": 13,
+   "p": 3,
+   "k4_jobs_with_solution": 0,
+   "k4_solutions": 0,
+   "k4_capped": 0,
+   "null_mean_jobs_with_solution": 0.0,
+   "decidable": true
+  },
+  {
+   "kind": "del",
+   "w": 13,
+   "p": 4,
+   "k4_jobs_with_solution": 0,
+   "k4_solutions": 0,
+   "k4_capped": 0,
+   "null_mean_jobs_with_solution": 0.0,
+   "decidable": true
+  },
+  {
+   "kind": "del",
+   "w": 13,
+   "p": 5,
+   "k4_jobs_with_solution": 0,
+   "k4_solutions": 0,
+   "k4_capped": 0,
+   "null_mean_jobs_with_solution": 0.0,
+   "decidable": true
+  },
+  {
+   "kind": "del",
+   "w": 13,
+   "p": 6,
+   "k4_jobs_with_solution": 0,
+   "k4_solutions": 0,
+   "k4_capped": 0,
+   "null_mean_jobs_with_solution": 0.0,
+   "decidable": true
+  },
+  {
+   "kind": "del",
+   "w": 13,
+   "p": 7,
+   "k4_jobs_with_solution": 0,
+   "k4_solutions": 0,
+   "k4_capped": 0,
+   "null_mean_jobs_with_solution": 0.0,
+   "decidable": true
+  },
+  {
+   "kind": "del",
+   "w": 13,
+   "p": 8,
+   "k4_jobs_with_solution": 0,
+   "k4_solutions": 0,
+   "k4_capped": 0,
+   "null_mean_jobs_with_solution": 0.0,
+   "decidable": true
+  },
+  {
+   "kind": "del",
+   "w": 13,
+   "p": 9,
+   "k4_jobs_with_solution": 0,
+   "k4_solutions": 0,
+   "k4_capped": 0,
+   "null_mean_jobs_with_solution": 0.0,
+   "decidable": true
+  },
+  {
+   "kind": "del",
+   "w": 13,
+   "p": 10,
+   "k4_jobs_with_solution": 0,
+   "k4_solutions": 0,
+   "k4_capped": 0,
+   "null_mean_jobs_with_solution": 0.0,
+   "decidable": true
+  },
+  {
+   "kind": "del",
+   "w": 13,
+   "p": 11,
+   "k4_jobs_with_solution": 0,
+   "k4_solutions": 0,
+   "k4_capped": 0,
+   "null_mean_jobs_with_solution": 0.0,
+   "decidable": true
+  },
+  {
+   "kind": "del",
+   "w": 13,
+   "p": 12,
+   "k4_jobs_with_solution": 0,
+   "k4_solutions": 0,
+   "k4_capped": 0,
+   "null_mean_jobs_with_solution": 0.0,
+   "decidable": true
+  },
+  {
+   "kind": "del",
+   "w": 14,
+   "p": 2,
+   "k4_jobs_with_solution": 0,
+   "k4_solutions": 0,
+   "k4_capped": 0,
+   "null_mean_jobs_with_solution": null,
+   "decidable": false
+  },
+  {
+   "kind": "del",
+   "w": 14,
+   "p": 3,
+   "k4_jobs_with_solution": 0,
+   "k4_solutions": 0,
+   "k4_capped": 0,
+   "null_mean_jobs_with_solution": null,
+   "decidable": false
+  },
+  {
+   "kind": "del",
+   "w": 14,
+   "p": 4,
+   "k4_jobs_with_solution": 0,
+   "k4_solutions": 0,
+   "k4_capped": 0,
+   "null_mean_jobs_with_solution": null,
+   "decidable": false
+  },
+  {
+   "kind": "del",
+   "w": 14,
+   "p": 5,
+   "k4_jobs_with_solution": 0,
+   "k4_solutions": 0,
+   "k4_capped": 0,
+   "null_mean_jobs_with_solution": null,
+   "decidable": false
+  },
+  {
+   "kind": "del",
+   "w": 14,
+   "p": 6,
+   "k4_jobs_with_solution": 0,
+   "k4_solutions": 0,
+   "k4_capped": 0,
+   "null_mean_jobs_with_solution": null,
+   "decidable": false
+  },
+  {
+   "kind": "del",
+   "w": 14,
+   "p": 7,
+   "k4_jobs_with_solution": 0,
+   "k4_solutions": 0,
+   "k4_capped": 0,
+   "null_mean_jobs_with_solution": null,
+   "decidable": false
+  },
+  {
+   "kind": "del",
+   "w": 14,
+   "p": 8,
+   "k4_jobs_with_solution": 0,
+   "k4_solutions": 0,
+   "k4_capped": 0,
+   "null_mean_jobs_with_solution": null,
+   "decidable": false
+  },
+  {
+   "kind": "del",
+   "w": 14,
+   "p": 9,
+   "k4_jobs_with_solution": 0,
+   "k4_solutions": 0,
+   "k4_capped": 0,
+   "null_mean_jobs_with_solution": null,
+   "decidable": false
+  },
+  {
+   "kind": "del",
+   "w": 14,
+   "p": 10,
+   "k4_jobs_with_solution": 0,
+   "k4_solutions": 0,
+   "k4_capped": 0,
+   "null_mean_jobs_with_solution": null,
+   "decidable": false
+  },
+  {
+   "kind": "del",
+   "w": 14,
+   "p": 11,
+   "k4_jobs_with_solution": 0,
+   "k4_solutions": 0,
+   "k4_capped": 0,
+   "null_mean_jobs_with_solution": null,
+   "decidable": false
+  },
+  {
+   "kind": "del",
+   "w": 14,
+   "p": 12,
+   "k4_jobs_with_solution": 0,
+   "k4_solutions": 0,
+   "k4_capped": 0,
+   "null_mean_jobs_with_solution": null,
+   "decidable": false
+  },
+  {
+   "kind": "ins",
+   "w": 3,
+   "p": 2,
+   "k4_jobs_with_solution": 0,
+   "k4_solutions": 0,
+   "k4_capped": 0,
+   "null_mean_jobs_with_solution": 0.0,
+   "decidable": true
+  },
+  {
+   "kind": "ins",
+   "w": 3,
+   "p": 3,
+   "k4_jobs_with_solution": 0,
+   "k4_solutions": 0,
+   "k4_capped": 0,
+   "null_mean_jobs_with_solution": 0.0,
+   "decidable": true
+  },
+  {
+   "kind": "ins",
+   "w": 3,
+   "p": 4,
+   "k4_jobs_with_solution": 0,
+   "k4_solutions": 0,
+   "k4_capped": 0,
+   "null_mean_jobs_with_solution": 0.0,
+   "decidable": true
+  },
+  {
+   "kind": "ins",
+   "w": 3,
+   "p": 5,
+   "k4_jobs_with_solution": 0,
+   "k4_solutions": 0,
+   "k4_capped": 0,
+   "null_mean_jobs_with_solution": 0.0,
+   "decidable": true
+  },
+  {
+   "kind": "ins",
+   "w": 3,
+   "p": 6,
+   "k4_jobs_with_solution": 0,
+   "k4_solutions": 0,
+   "k4_capped": 0,
+   "null_mean_jobs_with_solution": 0.0,
+   "decidable": true
+  },
+  {
+   "kind": "ins",
+   "w": 3,
+   "p": 7,
+   "k4_jobs_with_solution": 0,
+   "k4_solutions": 0,
+   "k4_capped": 0,
+   "null_mean_jobs_with_solution": 0.0,
+   "decidable": true
+  },
+  {
+   "kind": "ins",
+   "w": 3,
+   "p": 8,
+   "k4_jobs_with_solution": 0,
+   "k4_solutions": 0,
+   "k4_capped": 0,
+   "null_mean_jobs_with_solution": 0.0,
+   "decidable": true
+  },
+  {
+   "kind": "ins",
+   "w": 3,
+   "p": 9,
+   "k4_jobs_with_solution": 0,
+   "k4_solutions": 0,
+   "k4_capped": 0,
+   "null_mean_jobs_with_solution": 0.0,
+   "decidable": true
+  },
+  {
+   "kind": "ins",
+   "w": 3,
+   "p": 10,
+   "k4_jobs_with_solution": 0,
+   "k4_solutions": 0,
+   "k4_capped": 0,
+   "null_mean_jobs_with_solution": 0.0,
+   "decidable": true
+  },
+  {
+   "kind": "ins",
+   "w": 3,
+   "p": 11,
+   "k4_jobs_with_solution": 0,
+   "k4_solutions": 0,
+   "k4_capped": 0,
+   "null_mean_jobs_with_solution": 0.0,
+   "decidable": true
+  },
+  {
+   "kind": "ins",
+   "w": 3,
+   "p": 12,
+   "k4_jobs_with_solution": 0,
+   "k4_solutions": 0,
+   "k4_capped": 0,
+   "null_mean_jobs_with_solution": 0.0,
+   "decidable": true
+  },
+  {
+   "kind": "ins",
+   "w": 4,
+   "p": 2,
+   "k4_jobs_with_solution": 0,
+   "k4_solutions": 0,
+   "k4_capped": 0,
+   "null_mean_jobs_with_solution": 0.0,
+   "decidable": true
+  },
+  {
+   "kind": "ins",
+   "w": 4,
+   "p": 3,
+   "k4_jobs_with_solution": 0,
+   "k4_solutions": 0,
+   "k4_capped": 0,
+   "null_mean_jobs_with_solution": 0.0,
+   "decidable": true
+  },
+  {
+   "kind": "ins",
+   "w": 4,
+   "p": 4,
+   "k4_jobs_with_solution": 0,
+   "k4_solutions": 0,
+   "k4_capped": 0,
+   "null_mean_jobs_with_solution": 0.0,
+   "decidable": true
+  },
+  {
+   "kind": "ins",
+   "w": 4,
+   "p": 5,
+   "k4_jobs_with_solution": 0,
+   "k4_solutions": 0,
+   "k4_capped": 0,
+   "null_mean_jobs_with_solution": 0.0,
+   "decidable": true
+  },
+  {
+   "kind": "ins",
+   "w": 4,
+   "p": 6,
+   "k4_jobs_with_solution": 0,
+   "k4_solutions": 0,
+   "k4_capped": 0,
+   "null_mean_jobs_with_solution": 0.0,
+   "decidable": true
+  },
+  {
+   "kind": "ins",
+   "w": 4,
+   "p": 7,
+   "k4_jobs_with_solution": 0,
+   "k4_solutions": 0,
+   "k4_capped": 0,
+   "null_mean_jobs_with_solution": 0.0,
+   "decidable": true
+  },
+  {
+   "kind": "ins",
+   "w": 4,
+   "p": 8,
+   "k4_jobs_with_solution": 0,
+   "k4_solutions": 0,
+   "k4_capped": 0,
+   "null_mean_jobs_with_solution": 0.0,
+   "decidable": true
+  },
+  {
+   "kind": "ins",
+   "w": 4,
+   "p": 9,
+   "k4_jobs_with_solution": 0,
+   "k4_solutions": 0,
+   "k4_capped": 0,
+   "null_mean_jobs_with_solution": 0.0,
+   "decidable": true
+  },
+  {
+   "kind": "ins",
+   "w": 4,
+   "p": 10,
+   "k4_jobs_with_solution": 0,
+   "k4_solutions": 0,
+   "k4_capped": 0,
+   "null_mean_jobs_with_solution": 0.0,
+   "decidable": true
+  },
+  {
+   "kind": "ins",
+   "w": 4,
+   "p": 11,
+   "k4_jobs_with_solution": 0,
+   "k4_solutions": 0,
+   "k4_capped": 0,
+   "null_mean_jobs_with_solution": 0.0,
+   "decidable": true
+  },
+  {
+   "kind": "ins",
+   "w": 4,
+   "p": 12,
+   "k4_jobs_with_solution": 0,
+   "k4_solutions": 0,
+   "k4_capped": 0,
+   "null_mean_jobs_with_solution": 0.0,
+   "decidable": true
+  },
+  {
+   "kind": "ins",
+   "w": 5,
+   "p": 2,
+   "k4_jobs_with_solution": 0,
+   "k4_solutions": 0,
+   "k4_capped": 0,
+   "null_mean_jobs_with_solution": 0.0,
+   "decidable": true
+  },
+  {
+   "kind": "ins",
+   "w": 5,
+   "p": 3,
+   "k4_jobs_with_solution": 0,
+   "k4_solutions": 0,
+   "k4_capped": 0,
+   "null_mean_jobs_with_solution": 0.0,
+   "decidable": true
+  },
+  {
+   "kind": "ins",
+   "w": 5,
+   "p": 4,
+   "k4_jobs_with_solution": 0,
+   "k4_solutions": 0,
+   "k4_capped": 0,
+   "null_mean_jobs_with_solution": 0.0,
+   "decidable": true
+  },
+  {
+   "kind": "ins",
+   "w": 5,
+   "p": 5,
+   "k4_jobs_with_solution": 0,
+   "k4_solutions": 0,
+   "k4_capped": 0,
+   "null_mean_jobs_with_solution": 0.0,
+   "decidable": true
+  },
+  {
+   "kind": "ins",
+   "w": 5,
+   "p": 6,
+   "k4_jobs_with_solution": 0,
+   "k4_solutions": 0,
+   "k4_capped": 0,
+   "null_mean_jobs_with_solution": 0.0,
+   "decidable": true
+  },
+  {
+   "kind": "ins",
+   "w": 5,
+   "p": 7,
+   "k4_jobs_with_solution": 0,
+   "k4_solutions": 0,
+   "k4_capped": 0,
+   "null_mean_jobs_with_solution": 0.0,
+   "decidable": true
+  },
+  {
+   "kind": "ins",
+   "w": 5,
+   "p": 8,
+   "k4_jobs_with_solution": 0,
+   "k4_solutions": 0,
+   "k4_capped": 0,
+   "null_mean_jobs_with_solution": 0.0,
+   "decidable": true
+  },
+  {
+   "kind": "ins",
+   "w": 5,
+   "p": 9,
+   "k4_jobs_with_solution": 0,
+   "k4_solutions": 0,
+   "k4_capped": 0,
+   "null_mean_jobs_with_solution": 0.0,
+   "decidable": true
+  },
+  {
+   "kind": "ins",
+   "w": 5,
+   "p": 10,
+   "k4_jobs_with_solution": 0,
+   "k4_solutions": 0,
+   "k4_capped": 0,
+   "null_mean_jobs_with_solution": 0.0,
+   "decidable": true
+  },
+  {
+   "kind": "ins",
+   "w": 5,
+   "p": 11,
+   "k4_jobs_with_solution": 0,
+   "k4_solutions": 0,
+   "k4_capped": 0,
+   "null_mean_jobs_with_solution": 0.0,
+   "decidable": true
+  },
+  {
+   "kind": "ins",
+   "w": 5,
+   "p": 12,
+   "k4_jobs_with_solution": 0,
+   "k4_solutions": 0,
+   "k4_capped": 0,
+   "null_mean_jobs_with_solution": 0.0,
+   "decidable": true
+  },
+  {
+   "kind": "ins",
+   "w": 6,
+   "p": 2,
+   "k4_jobs_with_solution": 0,
+   "k4_solutions": 0,
+   "k4_capped": 0,
+   "null_mean_jobs_with_solution": 0.0,
+   "decidable": true
+  },
+  {
+   "kind": "ins",
+   "w": 6,
+   "p": 3,
+   "k4_jobs_with_solution": 0,
+   "k4_solutions": 0,
+   "k4_capped": 0,
+   "null_mean_jobs_with_solution": 0.0,
+   "decidable": true
+  },
+  {
+   "kind": "ins",
+   "w": 6,
+   "p": 4,
+   "k4_jobs_with_solution": 0,
+   "k4_solutions": 0,
+   "k4_capped": 0,
+   "null_mean_jobs_with_solution": 0.0,
+   "decidable": true
+  },
+  {
+   "kind": "ins",
+   "w": 6,
+   "p": 5,
+   "k4_jobs_with_solution": 0,
+   "k4_solutions": 0,
+   "k4_capped": 0,
+   "null_mean_jobs_with_solution": 0.0,
+   "decidable": true
+  },
+  {
+   "kind": "ins",
+   "w": 6,
+   "p": 6,
+   "k4_jobs_with_solution": 0,
+   "k4_solutions": 0,
+   "k4_capped": 0,
+   "null_mean_jobs_with_solution": 0.0,
+   "decidable": true
+  },
+  {
+   "kind": "ins",
+   "w": 6,
+   "p": 7,
+   "k4_jobs_with_solution": 0,
+   "k4_solutions": 0,
+   "k4_capped": 0,
+   "null_mean_jobs_with_solution": 0.0,
+   "decidable": true
+  },
+  {
+   "kind": "ins",
+   "w": 6,
+   "p": 8,
+   "k4_jobs_with_solution": 0,
+   "k4_solutions": 0,
+   "k4_capped": 0,
+   "null_mean_jobs_with_solution": 0.0,
+   "decidable": true
+  },
+  {
+   "kind": "ins",
+   "w": 6,
+   "p": 9,
+   "k4_jobs_with_solution": 0,
+   "k4_solutions": 0,
+   "k4_capped": 0,
+   "null_mean_jobs_with_solution": 0.0,
+   "decidable": true
+  },
+  {
+   "kind": "ins",
+   "w": 6,
+   "p": 10,
+   "k4_jobs_with_solution": 0,
+   "k4_solutions": 0,
+   "k4_capped": 0,
+   "null_mean_jobs_with_solution": 0.0,
+   "decidable": true
+  },
+  {
+   "kind": "ins",
+   "w": 6,
+   "p": 11,
+   "k4_jobs_with_solution": 0,
+   "k4_solutions": 0,
+   "k4_capped": 0,
+   "null_mean_jobs_with_solution": 0.0,
+   "decidable": true
+  },
+  {
+   "kind": "ins",
+   "w": 6,
+   "p": 12,
+   "k4_jobs_with_solution": 0,
+   "k4_solutions": 0,
+   "k4_capped": 0,
+   "null_mean_jobs_with_solution": 0.0,
+   "decidable": true
+  },
+  {
+   "kind": "ins",
+   "w": 7,
+   "p": 2,
+   "k4_jobs_with_solution": 0,
+   "k4_solutions": 0,
+   "k4_capped": 0,
+   "null_mean_jobs_with_solution": 0.0,
+   "decidable": true
+  },
+  {
+   "kind": "ins",
+   "w": 7,
+   "p": 3,
+   "k4_jobs_with_solution": 0,
+   "k4_solutions": 0,
+   "k4_capped": 0,
+   "null_mean_jobs_with_solution": 0.0,
+   "decidable": true
+  },
+  {
+   "kind": "ins",
+   "w": 7,
+   "p": 4,
+   "k4_jobs_with_solution": 0,
+   "k4_solutions": 0,
+   "k4_capped": 0,
+   "null_mean_jobs_with_solution": 0.0,
+   "decidable": true
+  },
+  {
+   "kind": "ins",
+   "w": 7,
+   "p": 5,
+   "k4_jobs_with_solution": 0,
+   "k4_solutions": 0,
+   "k4_capped": 0,
+   "null_mean_jobs_with_solution": 0.0,
+   "decidable": true
+  },
+  {
+   "kind": "ins",
+   "w": 7,
+   "p": 6,
+   "k4_jobs_with_solution": 0,
+   "k4_solutions": 0,
+   "k4_capped": 0,
+   "null_mean_jobs_with_solution": 0.0,
+   "decidable": true
+  },
+  {
+   "kind": "ins",
+   "w": 7,
+   "p": 7,
+   "k4_jobs_with_solution": 0,
+   "k4_solutions": 0,
+   "k4_capped": 0,
+   "null_mean_jobs_with_solution": 0.0,
+   "decidable": true
+  },
+  {
+   "kind": "ins",
+   "w": 7,
+   "p": 8,
+   "k4_jobs_with_solution": 0,
+   "k4_solutions": 0,
+   "k4_capped": 0,
+   "null_mean_jobs_with_solution": 0.0,
+   "decidable": true
+  },
+  {
+   "kind": "ins",
+   "w": 7,
+   "p": 9,
+   "k4_jobs_with_solution": 0,
+   "k4_solutions": 0,
+   "k4_capped": 0,
+   "null_mean_jobs_with_solution": 0.0,
+   "decidable": true
+  },
+  {
+   "kind": "ins",
+   "w": 7,
+   "p": 10,
+   "k4_jobs_with_solution": 0,
+   "k4_solutions": 0,
+   "k4_capped": 0,
+   "null_mean_jobs_with_solution": 0.0,
+   "decidable": true
+  },
+  {
+   "kind": "ins",
+   "w": 7,
+   "p": 11,
+   "k4_jobs_with_solution": 0,
+   "k4_solutions": 0,
+   "k4_capped": 0,
+   "null_mean_jobs_with_solution": 0.0,
+   "decidable": true
+  },
+  {
+   "kind": "ins",
+   "w": 7,
+   "p": 12,
+   "k4_jobs_with_solution": 0,
+   "k4_solutions": 0,
+   "k4_capped": 0,
+   "null_mean_jobs_with_solution": 0.0,
+   "decidable": true
+  },
+  {
+   "kind": "ins",
+   "w": 8,
+   "p": 2,
+   "k4_jobs_with_solution": 0,
+   "k4_solutions": 0,
+   "k4_capped": 0,
+   "null_mean_jobs_with_solution": 0.0,
+   "decidable": true
+  },
+  {
+   "kind": "ins",
+   "w": 8,
+   "p": 3,
+   "k4_jobs_with_solution": 0,
+   "k4_solutions": 0,
+   "k4_capped": 0,
+   "null_mean_jobs_with_solution": 0.0,
+   "decidable": true
+  },
+  {
+   "kind": "ins",
+   "w": 8,
+   "p": 4,
+   "k4_jobs_with_solution": 0,
+   "k4_solutions": 0,
+   "k4_capped": 0,
+   "null_mean_jobs_with_solution": 0.0,
+   "decidable": true
+  },
+  {
+   "kind": "ins",
+   "w": 8,
+   "p": 5,
+   "k4_jobs_with_solution": 0,
+   "k4_solutions": 0,
+   "k4_capped": 0,
+   "null_mean_jobs_with_solution": 0.0,
+   "decidable": true
+  },
+  {
+   "kind": "ins",
+   "w": 8,
+   "p": 6,
+   "k4_jobs_with_solution": 0,
+   "k4_solutions": 0,
+   "k4_capped": 0,
+   "null_mean_jobs_with_solution": 0.0,
+   "decidable": true
+  },
+  {
+   "kind": "ins",
+   "w": 8,
+   "p": 7,
+   "k4_jobs_with_solution": 0,
+   "k4_solutions": 0,
+   "k4_capped": 0,
+   "null_mean_jobs_with_solution": 0.0,
+   "decidable": true
+  },
+  {
+   "kind": "ins",
+   "w": 8,
+   "p": 8,
+   "k4_jobs_with_solution": 0,
+   "k4_solutions": 0,
+   "k4_capped": 0,
+   "null_mean_jobs_with_solution": 0.0,
+   "decidable": true
+  },
+  {
+   "kind": "ins",
+   "w": 8,
+   "p": 9,
+   "k4_jobs_with_solution": 0,
+   "k4_solutions": 0,
+   "k4_capped": 0,
+   "null_mean_jobs_with_solution": 0.0,
+   "decidable": true
+  },
+  {
+   "kind": "ins",
+   "w": 8,
+   "p": 10,
+   "k4_jobs_with_solution": 0,
+   "k4_solutions": 0,
+   "k4_capped": 0,
+   "null_mean_jobs_with_solution": 0.0,
+   "decidable": true
+  },
+  {
+   "kind": "ins",
+   "w": 8,
+   "p": 11,
+   "k4_jobs_with_solution": 0,
+   "k4_solutions": 0,
+   "k4_capped": 0,
+   "null_mean_jobs_with_solution": 0.0,
+   "decidable": true
+  },
+  {
+   "kind": "ins",
+   "w": 8,
+   "p": 12,
+   "k4_jobs_with_solution": 0,
+   "k4_solutions": 0,
+   "k4_capped": 0,
+   "null_mean_jobs_with_solution": 0.0,
+   "decidable": true
+  },
+  {
+   "kind": "ins",
+   "w": 9,
+   "p": 2,
+   "k4_jobs_with_solution": 0,
+   "k4_solutions": 0,
+   "k4_capped": 0,
+   "null_mean_jobs_with_solution": 0.0,
+   "decidable": true
+  },
+  {
+   "kind": "ins",
+   "w": 9,
+   "p": 3,
+   "k4_jobs_with_solution": 0,
+   "k4_solutions": 0,
+   "k4_capped": 0,
+   "null_mean_jobs_with_solution": 0.0,
+   "decidable": true
+  },
+  {
+   "kind": "ins",
+   "w": 9,
+   "p": 4,
+   "k4_jobs_with_solution": 0,
+   "k4_solutions": 0,
+   "k4_capped": 0,
+   "null_mean_jobs_with_solution": 0.0,
+   "decidable": true
+  },
+  {
+   "kind": "ins",
+   "w": 9,
+   "p": 5,
+   "k4_jobs_with_solution": 0,
+   "k4_solutions": 0,
+   "k4_capped": 0,
+   "null_mean_jobs_with_solution": 0.0,
+   "decidable": true
+  },
+  {
+   "kind": "ins",
+   "w": 9,
+   "p": 6,
+   "k4_jobs_with_solution": 0,
+   "k4_solutions": 0,
+   "k4_capped": 0,
+   "null_mean_jobs_with_solution": 0.0,
+   "decidable": true
+  },
+  {
+   "kind": "ins",
+   "w": 9,
+   "p": 7,
+   "k4_jobs_with_solution": 0,
+   "k4_solutions": 0,
+   "k4_capped": 0,
+   "null_mean_jobs_with_solution": 0.0,
+   "decidable": true
+  },
+  {
+   "kind": "ins",
+   "w": 9,
+   "p": 8,
+   "k4_jobs_with_solution": 0,
+   "k4_solutions": 0,
+   "k4_capped": 0,
+   "null_mean_jobs_with_solution": 0.0,
+   "decidable": true
+  },
+  {
+   "kind": "ins",
+   "w": 9,
+   "p": 9,
+   "k4_jobs_with_solution": 0,
+   "k4_solutions": 0,
+   "k4_capped": 0,
+   "null_mean_jobs_with_solution": 0.0,
+   "decidable": true
+  },
+  {
+   "kind": "ins",
+   "w": 9,
+   "p": 10,
+   "k4_jobs_with_solution": 0,
+   "k4_solutions": 0,
+   "k4_capped": 0,
+   "null_mean_jobs_with_solution": 0.0,
+   "decidable": true
+  },
+  {
+   "kind": "ins",
+   "w": 9,
+   "p": 11,
+   "k4_jobs_with_solution": 0,
+   "k4_solutions": 0,
+   "k4_capped": 0,
+   "null_mean_jobs_with_solution": 0.0,
+   "decidable": true
+  },
+  {
+   "kind": "ins",
+   "w": 9,
+   "p": 12,
+   "k4_jobs_with_solution": 0,
+   "k4_solutions": 0,
+   "k4_capped": 0,
+   "null_mean_jobs_with_solution": 0.0,
+   "decidable": true
+  },
+  {
+   "kind": "ins",
+   "w": 10,
+   "p": 2,
+   "k4_jobs_with_solution": 0,
+   "k4_solutions": 0,
+   "k4_capped": 0,
+   "null_mean_jobs_with_solution": 0.0,
+   "decidable": true
+  },
+  {
+   "kind": "ins",
+   "w": 10,
+   "p": 3,
+   "k4_jobs_with_solution": 0,
+   "k4_solutions": 0,
+   "k4_capped": 0,
+   "null_mean_jobs_with_solution": 0.0,
+   "decidable": true
+  },
+  {
+   "kind": "ins",
+   "w": 10,
+   "p": 4,
+   "k4_jobs_with_solution": 0,
+   "k4_solutions": 0,
+   "k4_capped": 0,
+   "null_mean_jobs_with_solution": 0.0,
+   "decidable": true
+  },
+  {
+   "kind": "ins",
+   "w": 10,
+   "p": 5,
+   "k4_jobs_with_solution": 0,
+   "k4_solutions": 0,
+   "k4_capped": 0,
+   "null_mean_jobs_with_solution": 0.0,
+   "decidable": true
+  },
+  {
+   "kind": "ins",
+   "w": 10,
+   "p": 6,
+   "k4_jobs_with_solution": 0,
+   "k4_solutions": 0,
+   "k4_capped": 0,
+   "null_mean_jobs_with_solution": 0.0,
+   "decidable": true
+  },
+  {
+   "kind": "ins",
+   "w": 10,
+   "p": 7,
+   "k4_jobs_with_solution": 0,
+   "k4_solutions": 0,
+   "k4_capped": 0,
+   "null_mean_jobs_with_solution": 0.0,
+   "decidable": true
+  },
+  {
+   "kind": "ins",
+   "w": 10,
+   "p": 8,
+   "k4_jobs_with_solution": 0,
+   "k4_solutions": 0,
+   "k4_capped": 0,
+   "null_mean_jobs_with_solution": 0.0,
+   "decidable": true
+  },
+  {
+   "kind": "ins",
+   "w": 10,
+   "p": 9,
+   "k4_jobs_with_solution": 0,
+   "k4_solutions": 0,
+   "k4_capped": 0,
+   "null_mean_jobs_with_solution": 0.0,
+   "decidable": true
+  },
+  {
+   "kind": "ins",
+   "w": 10,
+   "p": 10,
+   "k4_jobs_with_solution": 0,
+   "k4_solutions": 0,
+   "k4_capped": 0,
+   "null_mean_jobs_with_solution": 0.0,
+   "decidable": true
+  },
+  {
+   "kind": "ins",
+   "w": 10,
+   "p": 11,
+   "k4_jobs_with_solution": 0,
+   "k4_solutions": 0,
+   "k4_capped": 0,
+   "null_mean_jobs_with_solution": 0.0,
+   "decidable": true
+  },
+  {
+   "kind": "ins",
+   "w": 10,
+   "p": 12,
+   "k4_jobs_with_solution": 0,
+   "k4_solutions": 0,
+   "k4_capped": 0,
+   "null_mean_jobs_with_solution": 0.0,
+   "decidable": true
+  },
+  {
+   "kind": "ins",
+   "w": 11,
+   "p": 2,
+   "k4_jobs_with_solution": 0,
+   "k4_solutions": 0,
+   "k4_capped": 0,
+   "null_mean_jobs_with_solution": 0.0,
+   "decidable": true
+  },
+  {
+   "kind": "ins",
+   "w": 11,
+   "p": 3,
+   "k4_jobs_with_solution": 0,
+   "k4_solutions": 0,
+   "k4_capped": 0,
+   "null_mean_jobs_with_solution": 0.0,
+   "decidable": true
+  },
+  {
+   "kind": "ins",
+   "w": 11,
+   "p": 4,
+   "k4_jobs_with_solution": 0,
+   "k4_solutions": 0,
+   "k4_capped": 0,
+   "null_mean_jobs_with_solution": 0.0,
+   "decidable": true
+  },
+  {
+   "kind": "ins",
+   "w": 11,
+   "p": 5,
+   "k4_jobs_with_solution": 0,
+   "k4_solutions": 0,
+   "k4_capped": 0,
+   "null_mean_jobs_with_solution": 0.0,
+   "decidable": true
+  },
+  {
+   "kind": "ins",
+   "w": 11,
+   "p": 6,
+   "k4_jobs_with_solution": 0,
+   "k4_solutions": 0,
+   "k4_capped": 0,
+   "null_mean_jobs_with_solution": 0.0,
+   "decidable": true
+  },
+  {
+   "kind": "ins",
+   "w": 11,
+   "p": 7,
+   "k4_jobs_with_solution": 0,
+   "k4_solutions": 0,
+   "k4_capped": 0,
+   "null_mean_jobs_with_solution": 0.0,
+   "decidable": true
+  },
+  {
+   "kind": "ins",
+   "w": 11,
+   "p": 8,
+   "k4_jobs_with_solution": 0,
+   "k4_solutions": 0,
+   "k4_capped": 0,
+   "null_mean_jobs_with_solution": 0.0,
+   "decidable": true
+  },
+  {
+   "kind": "ins",
+   "w": 11,
+   "p": 9,
+   "k4_jobs_with_solution": 0,
+   "k4_solutions": 0,
+   "k4_capped": 0,
+   "null_mean_jobs_with_solution": 0.0,
+   "decidable": true
+  },
+  {
+   "kind": "ins",
+   "w": 11,
+   "p": 10,
+   "k4_jobs_with_solution": 0,
+   "k4_solutions": 0,
+   "k4_capped": 0,
+   "null_mean_jobs_with_solution": 0.0,
+   "decidable": true
+  },
+  {
+   "kind": "ins",
+   "w": 11,
+   "p": 11,
+   "k4_jobs_with_solution": 0,
+   "k4_solutions": 0,
+   "k4_capped": 0,
+   "null_mean_jobs_with_solution": 0.0,
+   "decidable": true
+  },
+  {
+   "kind": "ins",
+   "w": 11,
+   "p": 12,
+   "k4_jobs_with_solution": 0,
+   "k4_solutions": 0,
+   "k4_capped": 0,
+   "null_mean_jobs_with_solution": 0.0,
+   "decidable": true
+  },
+  {
+   "kind": "ins",
+   "w": 12,
+   "p": 2,
+   "k4_jobs_with_solution": 0,
+   "k4_solutions": 0,
+   "k4_capped": 0,
+   "null_mean_jobs_with_solution": 0.0,
+   "decidable": true
+  },
+  {
+   "kind": "ins",
+   "w": 12,
+   "p": 3,
+   "k4_jobs_with_solution": 0,
+   "k4_solutions": 0,
+   "k4_capped": 0,
+   "null_mean_jobs_with_solution": 0.0,
+   "decidable": true
+  },
+  {
+   "kind": "ins",
+   "w": 12,
+   "p": 4,
+   "k4_jobs_with_solution": 0,
+   "k4_solutions": 0,
+   "k4_capped": 0,
+   "null_mean_jobs_with_solution": 0.0,
+   "decidable": true
+  },
+  {
+   "kind": "ins",
+   "w": 12,
+   "p": 5,
+   "k4_jobs_with_solution": 0,
+   "k4_solutions": 0,
+   "k4_capped": 0,
+   "null_mean_jobs_with_solution": 0.0,
+   "decidable": true
+  },
+  {
+   "kind": "ins",
+   "w": 12,
+   "p": 6,
+   "k4_jobs_with_solution": 0,
+   "k4_solutions": 0,
+   "k4_capped": 0,
+   "null_mean_jobs_with_solution": 0.0,
+   "decidable": true
+  },
+  {
+   "kind": "ins",
+   "w": 12,
+   "p": 7,
+   "k4_jobs_with_solution": 0,
+   "k4_solutions": 0,
+   "k4_capped": 0,
+   "null_mean_jobs_with_solution": 0.0,
+   "decidable": true
+  },
+  {
+   "kind": "ins",
+   "w": 12,
+   "p": 8,
+   "k4_jobs_with_solution": 0,
+   "k4_solutions": 0,
+   "k4_capped": 0,
+   "null_mean_jobs_with_solution": 0.0,
+   "decidable": true
+  },
+  {
+   "kind": "ins",
+   "w": 12,
+   "p": 9,
+   "k4_jobs_with_solution": 0,
+   "k4_solutions": 0,
+   "k4_capped": 0,
+   "null_mean_jobs_with_solution": 0.0,
+   "decidable": true
+  },
+  {
+   "kind": "ins",
+   "w": 12,
+   "p": 10,
+   "k4_jobs_with_solution": 0,
+   "k4_solutions": 0,
+   "k4_capped": 0,
+   "null_mean_jobs_with_solution": 0.0,
+   "decidable": true
+  },
+  {
+   "kind": "ins",
+   "w": 12,
+   "p": 11,
+   "k4_jobs_with_solution": 0,
+   "k4_solutions": 0,
+   "k4_capped": 0,
+   "null_mean_jobs_with_solution": 0.0,
+   "decidable": true
+  },
+  {
+   "kind": "ins",
+   "w": 12,
+   "p": 12,
+   "k4_jobs_with_solution": 0,
+   "k4_solutions": 0,
+   "k4_capped": 0,
+   "null_mean_jobs_with_solution": 0.0,
+   "decidable": true
+  },
+  {
+   "kind": "ins",
+   "w": 13,
+   "p": 2,
+   "k4_jobs_with_solution": 0,
+   "k4_solutions": 0,
+   "k4_capped": 0,
+   "null_mean_jobs_with_solution": 0.0,
+   "decidable": true
+  },
+  {
+   "kind": "ins",
+   "w": 13,
+   "p": 3,
+   "k4_jobs_with_solution": 0,
+   "k4_solutions": 0,
+   "k4_capped": 0,
+   "null_mean_jobs_with_solution": 0.0,
+   "decidable": true
+  },
+  {
+   "kind": "ins",
+   "w": 13,
+   "p": 4,
+   "k4_jobs_with_solution": 0,
+   "k4_solutions": 0,
+   "k4_capped": 0,
+   "null_mean_jobs_with_solution": 0.0,
+   "decidable": true
+  },
+  {
+   "kind": "ins",
+   "w": 13,
+   "p": 5,
+   "k4_jobs_with_solution": 0,
+   "k4_solutions": 0,
+   "k4_capped": 0,
+   "null_mean_jobs_with_solution": 0.0,
+   "decidable": true
+  },
+  {
+   "kind": "ins",
+   "w": 13,
+   "p": 6,
+   "k4_jobs_with_solution": 0,
+   "k4_solutions": 0,
+   "k4_capped": 0,
+   "null_mean_jobs_with_solution": 0.0,
+   "decidable": true
+  },
+  {
+   "kind": "ins",
+   "w": 13,
+   "p": 7,
+   "k4_jobs_with_solution": 0,
+   "k4_solutions": 0,
+   "k4_capped": 0,
+   "null_mean_jobs_with_solution": 0.0,
+   "decidable": true
+  },
+  {
+   "kind": "ins",
+   "w": 13,
+   "p": 8,
+   "k4_jobs_with_solution": 0,
+   "k4_solutions": 0,
+   "k4_capped": 0,
+   "null_mean_jobs_with_solution": 0.0,
+   "decidable": true
+  },
+  {
+   "kind": "ins",
+   "w": 13,
+   "p": 9,
+   "k4_jobs_with_solution": 0,
+   "k4_solutions": 0,
+   "k4_capped": 0,
+   "null_mean_jobs_with_solution": 0.0,
+   "decidable": true
+  },
+  {
+   "kind": "ins",
+   "w": 13,
+   "p": 10,
+   "k4_jobs_with_solution": 0,
+   "k4_solutions": 0,
+   "k4_capped": 0,
+   "null_mean_jobs_with_solution": 0.0,
+   "decidable": true
+  },
+  {
+   "kind": "ins",
+   "w": 13,
+   "p": 11,
+   "k4_jobs_with_solution": 0,
+   "k4_solutions": 0,
+   "k4_capped": 0,
+   "null_mean_jobs_with_solution": 0.0,
+   "decidable": true
+  },
+  {
+   "kind": "ins",
+   "w": 13,
+   "p": 12,
+   "k4_jobs_with_solution": 0,
+   "k4_solutions": 0,
+   "k4_capped": 0,
+   "null_mean_jobs_with_solution": 0.0,
+   "decidable": true
+  },
+  {
+   "kind": "ins",
+   "w": 14,
+   "p": 2,
+   "k4_jobs_with_solution": 0,
+   "k4_solutions": 0,
+   "k4_capped": 0,
+   "null_mean_jobs_with_solution": null,
+   "decidable": false
+  },
+  {
+   "kind": "ins",
+   "w": 14,
+   "p": 3,
+   "k4_jobs_with_solution": 0,
+   "k4_solutions": 0,
+   "k4_capped": 0,
+   "null_mean_jobs_with_solution": null,
+   "decidable": false
+  },
+  {
+   "kind": "ins",
+   "w": 14,
+   "p": 4,
+   "k4_jobs_with_solution": 0,
+   "k4_solutions": 0,
+   "k4_capped": 0,
+   "null_mean_jobs_with_solution": null,
+   "decidable": false
+  },
+  {
+   "kind": "ins",
+   "w": 14,
+   "p": 5,
+   "k4_jobs_with_solution": 0,
+   "k4_solutions": 0,
+   "k4_capped": 0,
+   "null_mean_jobs_with_solution": null,
+   "decidable": false
+  },
+  {
+   "kind": "ins",
+   "w": 14,
+   "p": 6,
+   "k4_jobs_with_solution": 0,
+   "k4_solutions": 0,
+   "k4_capped": 0,
+   "null_mean_jobs_with_solution": null,
+   "decidable": false
+  },
+  {
+   "kind": "ins",
+   "w": 14,
+   "p": 7,
+   "k4_jobs_with_solution": 0,
+   "k4_solutions": 0,
+   "k4_capped": 0,
+   "null_mean_jobs_with_solution": null,
+   "decidable": false
+  },
+  {
+   "kind": "ins",
+   "w": 14,
+   "p": 8,
+   "k4_jobs_with_solution": 0,
+   "k4_solutions": 0,
+   "k4_capped": 0,
+   "null_mean_jobs_with_solution": null,
+   "decidable": false
+  },
+  {
+   "kind": "ins",
+   "w": 14,
+   "p": 9,
+   "k4_jobs_with_solution": 0,
+   "k4_solutions": 0,
+   "k4_capped": 0,
+   "null_mean_jobs_with_solution": null,
+   "decidable": false
+  },
+  {
+   "kind": "ins",
+   "w": 14,
+   "p": 10,
+   "k4_jobs_with_solution": 0,
+   "k4_solutions": 0,
+   "k4_capped": 0,
+   "null_mean_jobs_with_solution": null,
+   "decidable": false
+  },
+  {
+   "kind": "ins",
+   "w": 14,
+   "p": 11,
+   "k4_jobs_with_solution": 0,
+   "k4_solutions": 0,
+   "k4_capped": 0,
+   "null_mean_jobs_with_solution": null,
+   "decidable": false
+  },
+  {
+   "kind": "ins",
+   "w": 14,
+   "p": 12,
+   "k4_jobs_with_solution": 0,
+   "k4_solutions": 0,
+   "k4_capped": 0,
+   "null_mean_jobs_with_solution": null,
+   "decidable": false
+  },
+  {
+   "kind": "sub",
+   "w": 3,
+   "p": 2,
+   "k4_jobs_with_solution": 0,
+   "k4_solutions": 0,
+   "k4_capped": 0,
+   "null_mean_jobs_with_solution": 0.0,
+   "decidable": true
+  },
+  {
+   "kind": "sub",
+   "w": 3,
+   "p": 3,
+   "k4_jobs_with_solution": 0,
+   "k4_solutions": 0,
+   "k4_capped": 0,
+   "null_mean_jobs_with_solution": 0.0,
+   "decidable": true
+  },
+  {
+   "kind": "sub",
+   "w": 3,
+   "p": 4,
+   "k4_jobs_with_solution": 0,
+   "k4_solutions": 0,
+   "k4_capped": 0,
+   "null_mean_jobs_with_solution": 0.0,
+   "decidable": true
+  },
+  {
+   "kind": "sub",
+   "w": 3,
+   "p": 5,
+   "k4_jobs_with_solution": 0,
+   "k4_solutions": 0,
+   "k4_capped": 0,
+   "null_mean_jobs_with_solution": 0.0,
+   "decidable": true
+  },
+  {
+   "kind": "sub",
+   "w": 3,
+   "p": 6,
+   "k4_jobs_with_solution": 0,
+   "k4_solutions": 0,
+   "k4_capped": 0,
+   "null_mean_jobs_with_solution": 0.0,
+   "decidable": true
+  },
+  {
+   "kind": "sub",
+   "w": 3,
+   "p": 7,
+   "k4_jobs_with_solution": 0,
+   "k4_solutions": 0,
+   "k4_capped": 0,
+   "null_mean_jobs_with_solution": 0.0,
+   "decidable": true
+  },
+  {
+   "kind": "sub",
+   "w": 3,
+   "p": 8,
+   "k4_jobs_with_solution": 0,
+   "k4_solutions": 0,
+   "k4_capped": 0,
+   "null_mean_jobs_with_solution": 0.0,
+   "decidable": true
+  },
+  {
+   "kind": "sub",
+   "w": 3,
+   "p": 9,
+   "k4_jobs_with_solution": 0,
+   "k4_solutions": 0,
+   "k4_capped": 0,
+   "null_mean_jobs_with_solution": 0.0,
+   "decidable": true
+  },
+  {
+   "kind": "sub",
+   "w": 3,
+   "p": 10,
+   "k4_jobs_with_solution": 0,
+   "k4_solutions": 0,
+   "k4_capped": 0,
+   "null_mean_jobs_with_solution": 0.0,
+   "decidable": true
+  },
+  {
+   "kind": "sub",
+   "w": 3,
+   "p": 11,
+   "k4_jobs_with_solution": 0,
+   "k4_solutions": 0,
+   "k4_capped": 0,
+   "null_mean_jobs_with_solution": 0.0,
+   "decidable": true
+  },
+  {
+   "kind": "sub",
+   "w": 3,
+   "p": 12,
+   "k4_jobs_with_solution": 0,
+   "k4_solutions": 0,
+   "k4_capped": 0,
+   "null_mean_jobs_with_solution": 0.0,
+   "decidable": true
+  },
+  {
+   "kind": "sub",
+   "w": 4,
+   "p": 2,
+   "k4_jobs_with_solution": 0,
+   "k4_solutions": 0,
+   "k4_capped": 0,
+   "null_mean_jobs_with_solution": 0.0,
+   "decidable": true
+  },
+  {
+   "kind": "sub",
+   "w": 4,
+   "p": 3,
+   "k4_jobs_with_solution": 0,
+   "k4_solutions": 0,
+   "k4_capped": 0,
+   "null_mean_jobs_with_solution": 0.0,
+   "decidable": true
+  },
+  {
+   "kind": "sub",
+   "w": 4,
+   "p": 4,
+   "k4_jobs_with_solution": 0,
+   "k4_solutions": 0,
+   "k4_capped": 0,
+   "null_mean_jobs_with_solution": 0.0,
+   "decidable": true
+  },
+  {
+   "kind": "sub",
+   "w": 4,
+   "p": 5,
+   "k4_jobs_with_solution": 0,
+   "k4_solutions": 0,
+   "k4_capped": 0,
+   "null_mean_jobs_with_solution": 0.0,
+   "decidable": true
+  },
+  {
+   "kind": "sub",
+   "w": 4,
+   "p": 6,
+   "k4_jobs_with_solution": 0,
+   "k4_solutions": 0,
+   "k4_capped": 0,
+   "null_mean_jobs_with_solution": 0.0,
+   "decidable": true
+  },
+  {
+   "kind": "sub",
+   "w": 4,
+   "p": 7,
+   "k4_jobs_with_solution": 0,
+   "k4_solutions": 0,
+   "k4_capped": 0,
+   "null_mean_jobs_with_solution": 0.0,
+   "decidable": true
+  },
+  {
+   "kind": "sub",
+   "w": 4,
+   "p": 8,
+   "k4_jobs_with_solution": 0,
+   "k4_solutions": 0,
+   "k4_capped": 0,
+   "null_mean_jobs_with_solution": 0.0,
+   "decidable": true
+  },
+  {
+   "kind": "sub",
+   "w": 4,
+   "p": 9,
+   "k4_jobs_with_solution": 0,
+   "k4_solutions": 0,
+   "k4_capped": 0,
+   "null_mean_jobs_with_solution": 0.0,
+   "decidable": true
+  },
+  {
+   "kind": "sub",
+   "w": 4,
+   "p": 10,
+   "k4_jobs_with_solution": 0,
+   "k4_solutions": 0,
+   "k4_capped": 0,
+   "null_mean_jobs_with_solution": 0.0,
+   "decidable": true
+  },
+  {
+   "kind": "sub",
+   "w": 4,
+   "p": 11,
+   "k4_jobs_with_solution": 0,
+   "k4_solutions": 0,
+   "k4_capped": 0,
+   "null_mean_jobs_with_solution": 0.0,
+   "decidable": true
+  },
+  {
+   "kind": "sub",
+   "w": 4,
+   "p": 12,
+   "k4_jobs_with_solution": 0,
+   "k4_solutions": 0,
+   "k4_capped": 0,
+   "null_mean_jobs_with_solution": 0.0,
+   "decidable": true
+  },
+  {
+   "kind": "sub",
+   "w": 5,
+   "p": 2,
+   "k4_jobs_with_solution": 0,
+   "k4_solutions": 0,
+   "k4_capped": 0,
+   "null_mean_jobs_with_solution": 0.0,
+   "decidable": true
+  },
+  {
+   "kind": "sub",
+   "w": 5,
+   "p": 3,
+   "k4_jobs_with_solution": 0,
+   "k4_solutions": 0,
+   "k4_capped": 0,
+   "null_mean_jobs_with_solution": 0.0,
+   "decidable": true
+  },
+  {
+   "kind": "sub",
+   "w": 5,
+   "p": 4,
+   "k4_jobs_with_solution": 0,
+   "k4_solutions": 0,
+   "k4_capped": 0,
+   "null_mean_jobs_with_solution": 0.0,
+   "decidable": true
+  },
+  {
+   "kind": "sub",
+   "w": 5,
+   "p": 5,
+   "k4_jobs_with_solution": 0,
+   "k4_solutions": 0,
+   "k4_capped": 0,
+   "null_mean_jobs_with_solution": 0.0,
+   "decidable": true
+  },
+  {
+   "kind": "sub",
+   "w": 5,
+   "p": 6,
+   "k4_jobs_with_solution": 0,
+   "k4_solutions": 0,
+   "k4_capped": 0,
+   "null_mean_jobs_with_solution": 0.0,
+   "decidable": true
+  },
+  {
+   "kind": "sub",
+   "w": 5,
+   "p": 7,
+   "k4_jobs_with_solution": 0,
+   "k4_solutions": 0,
+   "k4_capped": 0,
+   "null_mean_jobs_with_solution": 0.0,
+   "decidable": true
+  },
+  {
+   "kind": "sub",
+   "w": 5,
+   "p": 8,
+   "k4_jobs_with_solution": 0,
+   "k4_solutions": 0,
+   "k4_capped": 0,
+   "null_mean_jobs_with_solution": 0.0,
+   "decidable": true
+  },
+  {
+   "kind": "sub",
+   "w": 5,
+   "p": 9,
+   "k4_jobs_with_solution": 0,
+   "k4_solutions": 0,
+   "k4_capped": 0,
+   "null_mean_jobs_with_solution": 0.0,
+   "decidable": true
+  },
+  {
+   "kind": "sub",
+   "w": 5,
+   "p": 10,
+   "k4_jobs_with_solution": 0,
+   "k4_solutions": 0,
+   "k4_capped": 0,
+   "null_mean_jobs_with_solution": 0.0,
+   "decidable": true
+  },
+  {
+   "kind": "sub",
+   "w": 5,
+   "p": 11,
+   "k4_jobs_with_solution": 0,
+   "k4_solutions": 0,
+   "k4_capped": 0,
+   "null_mean_jobs_with_solution": 0.0,
+   "decidable": true
+  },
+  {
+   "kind": "sub",
+   "w": 5,
+   "p": 12,
+   "k4_jobs_with_solution": 0,
+   "k4_solutions": 0,
+   "k4_capped": 0,
+   "null_mean_jobs_with_solution": 0.0,
+   "decidable": true
+  },
+  {
+   "kind": "sub",
+   "w": 6,
+   "p": 2,
+   "k4_jobs_with_solution": 0,
+   "k4_solutions": 0,
+   "k4_capped": 0,
+   "null_mean_jobs_with_solution": 0.0,
+   "decidable": true
+  },
+  {
+   "kind": "sub",
+   "w": 6,
+   "p": 3,
+   "k4_jobs_with_solution": 0,
+   "k4_solutions": 0,
+   "k4_capped": 0,
+   "null_mean_jobs_with_solution": 0.0,
+   "decidable": true
+  },
+  {
+   "kind": "sub",
+   "w": 6,
+   "p": 4,
+   "k4_jobs_with_solution": 0,
+   "k4_solutions": 0,
+   "k4_capped": 0,
+   "null_mean_jobs_with_solution": 0.0,
+   "decidable": true
+  },
+  {
+   "kind": "sub",
+   "w": 6,
+   "p": 5,
+   "k4_jobs_with_solution": 0,
+   "k4_solutions": 0,
+   "k4_capped": 0,
+   "null_mean_jobs_with_solution": 0.0,
+   "decidable": true
+  },
+  {
+   "kind": "sub",
+   "w": 6,
+   "p": 6,
+   "k4_jobs_with_solution": 0,
+   "k4_solutions": 0,
+   "k4_capped": 0,
+   "null_mean_jobs_with_solution": 0.0,
+   "decidable": true
+  },
+  {
+   "kind": "sub",
+   "w": 6,
+   "p": 7,
+   "k4_jobs_with_solution": 0,
+   "k4_solutions": 0,
+   "k4_capped": 0,
+   "null_mean_jobs_with_solution": 0.0,
+   "decidable": true
+  },
+  {
+   "kind": "sub",
+   "w": 6,
+   "p": 8,
+   "k4_jobs_with_solution": 0,
+   "k4_solutions": 0,
+   "k4_capped": 0,
+   "null_mean_jobs_with_solution": 0.0,
+   "decidable": true
+  },
+  {
+   "kind": "sub",
+   "w": 6,
+   "p": 9,
+   "k4_jobs_with_solution": 0,
+   "k4_solutions": 0,
+   "k4_capped": 0,
+   "null_mean_jobs_with_solution": 0.0,
+   "decidable": true
+  },
+  {
+   "kind": "sub",
+   "w": 6,
+   "p": 10,
+   "k4_jobs_with_solution": 0,
+   "k4_solutions": 0,
+   "k4_capped": 0,
+   "null_mean_jobs_with_solution": 0.0,
+   "decidable": true
+  },
+  {
+   "kind": "sub",
+   "w": 6,
+   "p": 11,
+   "k4_jobs_with_solution": 0,
+   "k4_solutions": 0,
+   "k4_capped": 0,
+   "null_mean_jobs_with_solution": 0.0,
+   "decidable": true
+  },
+  {
+   "kind": "sub",
+   "w": 6,
+   "p": 12,
+   "k4_jobs_with_solution": 0,
+   "k4_solutions": 0,
+   "k4_capped": 0,
+   "null_mean_jobs_with_solution": 0.0,
+   "decidable": true
+  },
+  {
+   "kind": "sub",
+   "w": 7,
+   "p": 2,
+   "k4_jobs_with_solution": 0,
+   "k4_solutions": 0,
+   "k4_capped": 0,
+   "null_mean_jobs_with_solution": 0.0,
+   "decidable": true
+  },
+  {
+   "kind": "sub",
+   "w": 7,
+   "p": 3,
+   "k4_jobs_with_solution": 0,
+   "k4_solutions": 0,
+   "k4_capped": 0,
+   "null_mean_jobs_with_solution": 0.0,
+   "decidable": true
+  },
+  {
+   "kind": "sub",
+   "w": 7,
+   "p": 4,
+   "k4_jobs_with_solution": 0,
+   "k4_solutions": 0,
+   "k4_capped": 0,
+   "null_mean_jobs_with_solution": 0.0,
+   "decidable": true
+  },
+  {
+   "kind": "sub",
+   "w": 7,
+   "p": 5,
+   "k4_jobs_with_solution": 0,
+   "k4_solutions": 0,
+   "k4_capped": 0,
+   "null_mean_jobs_with_solution": 0.0,
+   "decidable": true
+  },
+  {
+   "kind": "sub",
+   "w": 7,
+   "p": 6,
+   "k4_jobs_with_solution": 0,
+   "k4_solutions": 0,
+   "k4_capped": 0,
+   "null_mean_jobs_with_solution": 0.0,
+   "decidable": true
+  },
+  {
+   "kind": "sub",
+   "w": 7,
+   "p": 7,
+   "k4_jobs_with_solution": 0,
+   "k4_solutions": 0,
+   "k4_capped": 0,
+   "null_mean_jobs_with_solution": 0.0,
+   "decidable": true
+  },
+  {
+   "kind": "sub",
+   "w": 7,
+   "p": 8,
+   "k4_jobs_with_solution": 0,
+   "k4_solutions": 0,
+   "k4_capped": 0,
+   "null_mean_jobs_with_solution": 0.0,
+   "decidable": true
+  },
+  {
+   "kind": "sub",
+   "w": 7,
+   "p": 9,
+   "k4_jobs_with_solution": 0,
+   "k4_solutions": 0,
+   "k4_capped": 0,
+   "null_mean_jobs_with_solution": 0.0,
+   "decidable": true
+  },
+  {
+   "kind": "sub",
+   "w": 7,
+   "p": 10,
+   "k4_jobs_with_solution": 0,
+   "k4_solutions": 0,
+   "k4_capped": 0,
+   "null_mean_jobs_with_solution": 0.0,
+   "decidable": true
+  },
+  {
+   "kind": "sub",
+   "w": 7,
+   "p": 11,
+   "k4_jobs_with_solution": 0,
+   "k4_solutions": 0,
+   "k4_capped": 0,
+   "null_mean_jobs_with_solution": 0.0,
+   "decidable": true
+  },
+  {
+   "kind": "sub",
+   "w": 7,
+   "p": 12,
+   "k4_jobs_with_solution": 0,
+   "k4_solutions": 0,
+   "k4_capped": 0,
+   "null_mean_jobs_with_solution": 0.0,
+   "decidable": true
+  },
+  {
+   "kind": "sub",
+   "w": 8,
+   "p": 2,
+   "k4_jobs_with_solution": 0,
+   "k4_solutions": 0,
+   "k4_capped": 0,
+   "null_mean_jobs_with_solution": 0.0,
+   "decidable": true
+  },
+  {
+   "kind": "sub",
+   "w": 8,
+   "p": 3,
+   "k4_jobs_with_solution": 0,
+   "k4_solutions": 0,
+   "k4_capped": 0,
+   "null_mean_jobs_with_solution": 0.0,
+   "decidable": true
+  },
+  {
+   "kind": "sub",
+   "w": 8,
+   "p": 4,
+   "k4_jobs_with_solution": 0,
+   "k4_solutions": 0,
+   "k4_capped": 0,
+   "null_mean_jobs_with_solution": 0.0,
+   "decidable": true
+  },
+  {
+   "kind": "sub",
+   "w": 8,
+   "p": 5,
+   "k4_jobs_with_solution": 0,
+   "k4_solutions": 0,
+   "k4_capped": 0,
+   "null_mean_jobs_with_solution": 0.0,
+   "decidable": true
+  },
+  {
+   "kind": "sub",
+   "w": 8,
+   "p": 6,
+   "k4_jobs_with_solution": 0,
+   "k4_solutions": 0,
+   "k4_capped": 0,
+   "null_mean_jobs_with_solution": 0.0,
+   "decidable": true
+  },
+  {
+   "kind": "sub",
+   "w": 8,
+   "p": 7,
+   "k4_jobs_with_solution": 0,
+   "k4_solutions": 0,
+   "k4_capped": 0,
+   "null_mean_jobs_with_solution": 0.0,
+   "decidable": true
+  },
+  {
+   "kind": "sub",
+   "w": 8,
+   "p": 8,
+   "k4_jobs_with_solution": 0,
+   "k4_solutions": 0,
+   "k4_capped": 0,
+   "null_mean_jobs_with_solution": 0.0,
+   "decidable": true
+  },
+  {
+   "kind": "sub",
+   "w": 8,
+   "p": 9,
+   "k4_jobs_with_solution": 0,
+   "k4_solutions": 0,
+   "k4_capped": 0,
+   "null_mean_jobs_with_solution": 0.0,
+   "decidable": true
+  },
+  {
+   "kind": "sub",
+   "w": 8,
+   "p": 10,
+   "k4_jobs_with_solution": 0,
+   "k4_solutions": 0,
+   "k4_capped": 0,
+   "null_mean_jobs_with_solution": 0.0,
+   "decidable": true
+  },
+  {
+   "kind": "sub",
+   "w": 8,
+   "p": 11,
+   "k4_jobs_with_solution": 0,
+   "k4_solutions": 0,
+   "k4_capped": 0,
+   "null_mean_jobs_with_solution": 0.0,
+   "decidable": true
+  },
+  {
+   "kind": "sub",
+   "w": 8,
+   "p": 12,
+   "k4_jobs_with_solution": 0,
+   "k4_solutions": 0,
+   "k4_capped": 0,
+   "null_mean_jobs_with_solution": 0.0,
+   "decidable": true
+  },
+  {
+   "kind": "sub",
+   "w": 9,
+   "p": 2,
+   "k4_jobs_with_solution": 0,
+   "k4_solutions": 0,
+   "k4_capped": 0,
+   "null_mean_jobs_with_solution": 0.0,
+   "decidable": true
+  },
+  {
+   "kind": "sub",
+   "w": 9,
+   "p": 3,
+   "k4_jobs_with_solution": 0,
+   "k4_solutions": 0,
+   "k4_capped": 0,
+   "null_mean_jobs_with_solution": 0.0,
+   "decidable": true
+  },
+  {
+   "kind": "sub",
+   "w": 9,
+   "p": 4,
+   "k4_jobs_with_solution": 0,
+   "k4_solutions": 0,
+   "k4_capped": 0,
+   "null_mean_jobs_with_solution": 0.0,
+   "decidable": true
+  },
+  {
+   "kind": "sub",
+   "w": 9,
+   "p": 5,
+   "k4_jobs_with_solution": 0,
+   "k4_solutions": 0,
+   "k4_capped": 0,
+   "null_mean_jobs_with_solution": 0.0,
+   "decidable": true
+  },
+  {
+   "kind": "sub",
+   "w": 9,
+   "p": 6,
+   "k4_jobs_with_solution": 0,
+   "k4_solutions": 0,
+   "k4_capped": 0,
+   "null_mean_jobs_with_solution": 0.0,
+   "decidable": true
+  },
+  {
+   "kind": "sub",
+   "w": 9,
+   "p": 7,
+   "k4_jobs_with_solution": 0,
+   "k4_solutions": 0,
+   "k4_capped": 0,
+   "null_mean_jobs_with_solution": 0.0,
+   "decidable": true
+  },
+  {
+   "kind": "sub",
+   "w": 9,
+   "p": 8,
+   "k4_jobs_with_solution": 0,
+   "k4_solutions": 0,
+   "k4_capped": 0,
+   "null_mean_jobs_with_solution": 0.0,
+   "decidable": true
+  },
+  {
+   "kind": "sub",
+   "w": 9,
+   "p": 9,
+   "k4_jobs_with_solution": 0,
+   "k4_solutions": 0,
+   "k4_capped": 0,
+   "null_mean_jobs_with_solution": 0.0,
+   "decidable": true
+  },
+  {
+   "kind": "sub",
+   "w": 9,
+   "p": 10,
+   "k4_jobs_with_solution": 0,
+   "k4_solutions": 0,
+   "k4_capped": 0,
+   "null_mean_jobs_with_solution": 0.0,
+   "decidable": true
+  },
+  {
+   "kind": "sub",
+   "w": 9,
+   "p": 11,
+   "k4_jobs_with_solution": 0,
+   "k4_solutions": 0,
+   "k4_capped": 0,
+   "null_mean_jobs_with_solution": 0.0,
+   "decidable": true
+  },
+  {
+   "kind": "sub",
+   "w": 9,
+   "p": 12,
+   "k4_jobs_with_solution": 0,
+   "k4_solutions": 0,
+   "k4_capped": 0,
+   "null_mean_jobs_with_solution": 0.0,
+   "decidable": true
+  },
+  {
+   "kind": "sub",
+   "w": 10,
+   "p": 2,
+   "k4_jobs_with_solution": 0,
+   "k4_solutions": 0,
+   "k4_capped": 0,
+   "null_mean_jobs_with_solution": 0.0,
+   "decidable": true
+  },
+  {
+   "kind": "sub",
+   "w": 10,
+   "p": 3,
+   "k4_jobs_with_solution": 0,
+   "k4_solutions": 0,
+   "k4_capped": 0,
+   "null_mean_jobs_with_solution": 0.0,
+   "decidable": true
+  },
+  {
+   "kind": "sub",
+   "w": 10,
+   "p": 4,
+   "k4_jobs_with_solution": 0,
+   "k4_solutions": 0,
+   "k4_capped": 0,
+   "null_mean_jobs_with_solution": 0.0,
+   "decidable": true
+  },
+  {
+   "kind": "sub",
+   "w": 10,
+   "p": 5,
+   "k4_jobs_with_solution": 0,
+   "k4_solutions": 0,
+   "k4_capped": 0,
+   "null_mean_jobs_with_solution": 0.0,
+   "decidable": true
+  },
+  {
+   "kind": "sub",
+   "w": 10,
+   "p": 6,
+   "k4_jobs_with_solution": 0,
+   "k4_solutions": 0,
+   "k4_capped": 0,
+   "null_mean_jobs_with_solution": 0.0,
+   "decidable": true
+  },
+  {
+   "kind": "sub",
+   "w": 10,
+   "p": 7,
+   "k4_jobs_with_solution": 0,
+   "k4_solutions": 0,
+   "k4_capped": 0,
+   "null_mean_jobs_with_solution": 0.0,
+   "decidable": true
+  },
+  {
+   "kind": "sub",
+   "w": 10,
+   "p": 8,
+   "k4_jobs_with_solution": 0,
+   "k4_solutions": 0,
+   "k4_capped": 0,
+   "null_mean_jobs_with_solution": 0.0,
+   "decidable": true
+  },
+  {
+   "kind": "sub",
+   "w": 10,
+   "p": 9,
+   "k4_jobs_with_solution": 0,
+   "k4_solutions": 0,
+   "k4_capped": 0,
+   "null_mean_jobs_with_solution": 0.0,
+   "decidable": true
+  },
+  {
+   "kind": "sub",
+   "w": 10,
+   "p": 10,
+   "k4_jobs_with_solution": 0,
+   "k4_solutions": 0,
+   "k4_capped": 0,
+   "null_mean_jobs_with_solution": 0.0,
+   "decidable": true
+  },
+  {
+   "kind": "sub",
+   "w": 10,
+   "p": 11,
+   "k4_jobs_with_solution": 0,
+   "k4_solutions": 0,
+   "k4_capped": 0,
+   "null_mean_jobs_with_solution": 0.0,
+   "decidable": true
+  },
+  {
+   "kind": "sub",
+   "w": 10,
+   "p": 12,
+   "k4_jobs_with_solution": 0,
+   "k4_solutions": 0,
+   "k4_capped": 0,
+   "null_mean_jobs_with_solution": 0.0,
+   "decidable": true
+  },
+  {
+   "kind": "sub",
+   "w": 11,
+   "p": 2,
+   "k4_jobs_with_solution": 0,
+   "k4_solutions": 0,
+   "k4_capped": 0,
+   "null_mean_jobs_with_solution": 0.0,
+   "decidable": true
+  },
+  {
+   "kind": "sub",
+   "w": 11,
+   "p": 3,
+   "k4_jobs_with_solution": 0,
+   "k4_solutions": 0,
+   "k4_capped": 0,
+   "null_mean_jobs_with_solution": 0.0,
+   "decidable": true
+  },
+  {
+   "kind": "sub",
+   "w": 11,
+   "p": 4,
+   "k4_jobs_with_solution": 0,
+   "k4_solutions": 0,
+   "k4_capped": 0,
+   "null_mean_jobs_with_solution": 0.0,
+   "decidable": true
+  },
+  {
+   "kind": "sub",
+   "w": 11,
+   "p": 5,
+   "k4_jobs_with_solution": 0,
+   "k4_solutions": 0,
+   "k4_capped": 0,
+   "null_mean_jobs_with_solution": 0.0,
+   "decidable": true
+  },
+  {
+   "kind": "sub",
+   "w": 11,
+   "p": 6,
+   "k4_jobs_with_solution": 0,
+   "k4_solutions": 0,
+   "k4_capped": 0,
+   "null_mean_jobs_with_solution": 0.0,
+   "decidable": true
+  },
+  {
+   "kind": "sub",
+   "w": 11,
+   "p": 7,
+   "k4_jobs_with_solution": 0,
+   "k4_solutions": 0,
+   "k4_capped": 0,
+   "null_mean_jobs_with_solution": 0.0,
+   "decidable": true
+  },
+  {
+   "kind": "sub",
+   "w": 11,
+   "p": 8,
+   "k4_jobs_with_solution": 0,
+   "k4_solutions": 0,
+   "k4_capped": 0,
+   "null_mean_jobs_with_solution": 0.0,
+   "decidable": true
+  },
+  {
+   "kind": "sub",
+   "w": 11,
+   "p": 9,
+   "k4_jobs_with_solution": 0,
+   "k4_solutions": 0,
+   "k4_capped": 0,
+   "null_mean_jobs_with_solution": 0.0,
+   "decidable": true
+  },
+  {
+   "kind": "sub",
+   "w": 11,
+   "p": 10,
+   "k4_jobs_with_solution": 0,
+   "k4_solutions": 0,
+   "k4_capped": 0,
+   "null_mean_jobs_with_solution": 0.0,
+   "decidable": true
+  },
+  {
+   "kind": "sub",
+   "w": 11,
+   "p": 11,
+   "k4_jobs_with_solution": 0,
+   "k4_solutions": 0,
+   "k4_capped": 0,
+   "null_mean_jobs_with_solution": 0.0,
+   "decidable": true
+  },
+  {
+   "kind": "sub",
+   "w": 11,
+   "p": 12,
+   "k4_jobs_with_solution": 0,
+   "k4_solutions": 0,
+   "k4_capped": 0,
+   "null_mean_jobs_with_solution": 0.0,
+   "decidable": true
+  },
+  {
+   "kind": "sub",
+   "w": 12,
+   "p": 2,
+   "k4_jobs_with_solution": 0,
+   "k4_solutions": 0,
+   "k4_capped": 0,
+   "null_mean_jobs_with_solution": 0.0,
+   "decidable": true
+  },
+  {
+   "kind": "sub",
+   "w": 12,
+   "p": 3,
+   "k4_jobs_with_solution": 0,
+   "k4_solutions": 0,
+   "k4_capped": 0,
+   "null_mean_jobs_with_solution": 0.0,
+   "decidable": true
+  },
+  {
+   "kind": "sub",
+   "w": 12,
+   "p": 4,
+   "k4_jobs_with_solution": 0,
+   "k4_solutions": 0,
+   "k4_capped": 0,
+   "null_mean_jobs_with_solution": 0.0,
+   "decidable": true
+  },
+  {
+   "kind": "sub",
+   "w": 12,
+   "p": 5,
+   "k4_jobs_with_solution": 0,
+   "k4_solutions": 0,
+   "k4_capped": 0,
+   "null_mean_jobs_with_solution": 0.0,
+   "decidable": true
+  },
+  {
+   "kind": "sub",
+   "w": 12,
+   "p": 6,
+   "k4_jobs_with_solution": 0,
+   "k4_solutions": 0,
+   "k4_capped": 0,
+   "null_mean_jobs_with_solution": 0.0,
+   "decidable": true
+  },
+  {
+   "kind": "sub",
+   "w": 12,
+   "p": 7,
+   "k4_jobs_with_solution": 0,
+   "k4_solutions": 0,
+   "k4_capped": 0,
+   "null_mean_jobs_with_solution": 0.0,
+   "decidable": true
+  },
+  {
+   "kind": "sub",
+   "w": 12,
+   "p": 8,
+   "k4_jobs_with_solution": 0,
+   "k4_solutions": 0,
+   "k4_capped": 0,
+   "null_mean_jobs_with_solution": 0.0,
+   "decidable": true
+  },
+  {
+   "kind": "sub",
+   "w": 12,
+   "p": 9,
+   "k4_jobs_with_solution": 0,
+   "k4_solutions": 0,
+   "k4_capped": 0,
+   "null_mean_jobs_with_solution": 0.0,
+   "decidable": true
+  },
+  {
+   "kind": "sub",
+   "w": 12,
+   "p": 10,
+   "k4_jobs_with_solution": 0,
+   "k4_solutions": 0,
+   "k4_capped": 0,
+   "null_mean_jobs_with_solution": 0.0,
+   "decidable": true
+  },
+  {
+   "kind": "sub",
+   "w": 12,
+   "p": 11,
+   "k4_jobs_with_solution": 0,
+   "k4_solutions": 0,
+   "k4_capped": 0,
+   "null_mean_jobs_with_solution": 0.0,
+   "decidable": true
+  },
+  {
+   "kind": "sub",
+   "w": 12,
+   "p": 12,
+   "k4_jobs_with_solution": 0,
+   "k4_solutions": 0,
+   "k4_capped": 0,
+   "null_mean_jobs_with_solution": 0.0,
+   "decidable": true
+  },
+  {
+   "kind": "sub",
+   "w": 13,
+   "p": 2,
+   "k4_jobs_with_solution": 0,
+   "k4_solutions": 0,
+   "k4_capped": 0,
+   "null_mean_jobs_with_solution": 0.0,
+   "decidable": true
+  },
+  {
+   "kind": "sub",
+   "w": 13,
+   "p": 3,
+   "k4_jobs_with_solution": 0,
+   "k4_solutions": 0,
+   "k4_capped": 0,
+   "null_mean_jobs_with_solution": 0.0,
+   "decidable": true
+  },
+  {
+   "kind": "sub",
+   "w": 13,
+   "p": 4,
+   "k4_jobs_with_solution": 0,
+   "k4_solutions": 0,
+   "k4_capped": 0,
+   "null_mean_jobs_with_solution": 0.0,
+   "decidable": true
+  },
+  {
+   "kind": "sub",
+   "w": 13,
+   "p": 5,
+   "k4_jobs_with_solution": 0,
+   "k4_solutions": 0,
+   "k4_capped": 0,
+   "null_mean_jobs_with_solution": 0.0,
+   "decidable": true
+  },
+  {
+   "kind": "sub",
+   "w": 13,
+   "p": 6,
+   "k4_jobs_with_solution": 0,
+   "k4_solutions": 0,
+   "k4_capped": 0,
+   "null_mean_jobs_with_solution": 0.0,
+   "decidable": true
+  },
+  {
+   "kind": "sub",
+   "w": 13,
+   "p": 7,
+   "k4_jobs_with_solution": 0,
+   "k4_solutions": 0,
+   "k4_capped": 0,
+   "null_mean_jobs_with_solution": 0.0,
+   "decidable": true
+  },
+  {
+   "kind": "sub",
+   "w": 13,
+   "p": 8,
+   "k4_jobs_with_solution": 0,
+   "k4_solutions": 0,
+   "k4_capped": 0,
+   "null_mean_jobs_with_solution": 0.0,
+   "decidable": true
+  },
+  {
+   "kind": "sub",
+   "w": 13,
+   "p": 9,
+   "k4_jobs_with_solution": 0,
+   "k4_solutions": 0,
+   "k4_capped": 0,
+   "null_mean_jobs_with_solution": 0.0,
+   "decidable": true
+  },
+  {
+   "kind": "sub",
+   "w": 13,
+   "p": 10,
+   "k4_jobs_with_solution": 0,
+   "k4_solutions": 0,
+   "k4_capped": 0,
+   "null_mean_jobs_with_solution": 0.0,
+   "decidable": true
+  },
+  {
+   "kind": "sub",
+   "w": 13,
+   "p": 11,
+   "k4_jobs_with_solution": 0,
+   "k4_solutions": 0,
+   "k4_capped": 0,
+   "null_mean_jobs_with_solution": 0.0,
+   "decidable": true
+  },
+  {
+   "kind": "sub",
+   "w": 13,
+   "p": 12,
+   "k4_jobs_with_solution": 0,
+   "k4_solutions": 0,
+   "k4_capped": 0,
+   "null_mean_jobs_with_solution": 0.0,
+   "decidable": true
+  },
+  {
+   "kind": "sub",
+   "w": 14,
+   "p": 2,
+   "k4_jobs_with_solution": 0,
+   "k4_solutions": 0,
+   "k4_capped": 0,
+   "null_mean_jobs_with_solution": null,
+   "decidable": false
+  },
+  {
+   "kind": "sub",
+   "w": 14,
+   "p": 3,
+   "k4_jobs_with_solution": 0,
+   "k4_solutions": 0,
+   "k4_capped": 0,
+   "null_mean_jobs_with_solution": null,
+   "decidable": false
+  },
+  {
+   "kind": "sub",
+   "w": 14,
+   "p": 4,
+   "k4_jobs_with_solution": 0,
+   "k4_solutions": 0,
+   "k4_capped": 0,
+   "null_mean_jobs_with_solution": null,
+   "decidable": false
+  },
+  {
+   "kind": "sub",
+   "w": 14,
+   "p": 5,
+   "k4_jobs_with_solution": 0,
+   "k4_solutions": 0,
+   "k4_capped": 0,
+   "null_mean_jobs_with_solution": null,
+   "decidable": false
+  },
+  {
+   "kind": "sub",
+   "w": 14,
+   "p": 6,
+   "k4_jobs_with_solution": 0,
+   "k4_solutions": 0,
+   "k4_capped": 0,
+   "null_mean_jobs_with_solution": null,
+   "decidable": false
+  },
+  {
+   "kind": "sub",
+   "w": 14,
+   "p": 7,
+   "k4_jobs_with_solution": 0,
+   "k4_solutions": 0,
+   "k4_capped": 0,
+   "null_mean_jobs_with_solution": null,
+   "decidable": false
+  },
+  {
+   "kind": "sub",
+   "w": 14,
+   "p": 8,
+   "k4_jobs_with_solution": 0,
+   "k4_solutions": 0,
+   "k4_capped": 0,
+   "null_mean_jobs_with_solution": null,
+   "decidable": false
+  },
+  {
+   "kind": "sub",
+   "w": 14,
+   "p": 9,
+   "k4_jobs_with_solution": 0,
+   "k4_solutions": 0,
+   "k4_capped": 0,
+   "null_mean_jobs_with_solution": null,
+   "decidable": false
+  },
+  {
+   "kind": "sub",
+   "w": 14,
+   "p": 10,
+   "k4_jobs_with_solution": 0,
+   "k4_solutions": 0,
+   "k4_capped": 0,
+   "null_mean_jobs_with_solution": null,
+   "decidable": false
+  },
+  {
+   "kind": "sub",
+   "w": 14,
+   "p": 11,
+   "k4_jobs_with_solution": 0,
+   "k4_solutions": 0,
+   "k4_capped": 0,
+   "null_mean_jobs_with_solution": null,
+   "decidable": false
+  },
+  {
+   "kind": "sub",
+   "w": 14,
+   "p": 12,
+   "k4_jobs_with_solution": 0,
+   "k4_solutions": 0,
+   "k4_capped": 0,
+   "null_mean_jobs_with_solution": null,
+   "decidable": false
+  }
+ ]
+}

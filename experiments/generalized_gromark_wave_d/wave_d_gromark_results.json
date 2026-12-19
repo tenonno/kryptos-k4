@@ -1,0 +1,155 @@
+{
+  "controls": [
+    {
+      "control": 1,
+      "true": [
+        "M1_STD",
+        7,
+        [
+          3,
+          5,
+          1,
+          6,
+          2
+        ],
+        2,
+        0
+      ],
+      "rank1": [
+        "M1_STD",
+        7,
+        "3,5,1,6,2",
+        2,
+        0
+      ],
+      "unk_recovered": 51,
+      "unk_known": 51,
+      "unk_bg": -5.784,
+      "elapsed_s": 0.196
+    },
+    {
+      "control": 2,
+      "true": [
+        "M1_KRY",
+        11,
+        [
+          9,
+          2,
+          7,
+          4
+        ],
+        1,
+        0
+      ],
+      "rank1": [
+        "M1_KRY",
+        11,
+        "9,2,7,4",
+        1,
+        0
+      ],
+      "unk_recovered": 44,
+      "unk_known": 44,
+      "unk_bg": -5.4881,
+      "elapsed_s": 0.189
+    },
+    {
+      "control": 3,
+      "true": [
+        "M2_SAME26",
+        9,
+        [
+          4,
+          1,
+          8,
+          3,
+          5
+        ],
+        3,
+        0
+      ],
+      "rank1": [
+        "M2_SAME26",
+        9,
+        "4,1,8,3,5",
+        3,
+        0
+      ],
+      "unk_recovered": 48,
+      "unk_known": 48,
+      "unk_bg": -5.4678,
+      "elapsed_s": 0.134
+    },
+    {
+      "control": 4,
+      "true": [
+        "M2_SAME26",
+        6,
+        [
+          5,
+          2,
+          4,
+          1,
+          3,
+          2
+        ],
+        5,
+        4
+      ],
+      "rank1": [
+        "M2_SAME26",
+        6,
+        "5,2,4,1,3,2",
+        5,
+        4
+      ],
+      "unk_recovered": 49,
+      "unk_known": 49,
+      "unk_bg": -5.3026,
+      "elapsed_s": 0.192
+    }
+  ],
+  "real_k4": {
+    "n_families": 127,
+    "total_primers_tested": 3313675,
+    "m1_std_sat": 0,
+    "m1_kry_sat": 0,
+    "m1b_std_sat": 0,
+    "m1b_kry_sat": 0,
+    "m2_same26_sat": 0,
+    "elapsed_s": 0.185,
+    "top_hits": []
+  },
+  "shuffles": [
+    {
+      "shuffle": 1,
+      "m1_std_sat": 0,
+      "m1_kry_sat": 0,
+      "m1b_std_sat": 0,
+      "m1b_kry_sat": 0,
+      "m2_same26_sat": 0,
+      "max_score": -999.0,
+      "max_bg": -99.0
+    },
+    {
+      "shuffle": 2,
+      "m1_std_sat": 0,
+      "m1_kry_sat": 0,
+      "m1b_std_sat": 0,
+      "m1b_kry_sat": 0,
+      "m2_same26_sat": 0,
+      "max_score": -999.0,
+      "max_bg": -99.0
+    },
+    {
+      "shuffle": 3,
+      "m1_std_sat": 0,
+      "m1_kry_sat": 0,
+      "m1b_std_sat": 0,
+      "m1b_kry_sat": 0,
+      "m2_same26_sat": 0,
+      "max_score": -999.0,
+      "max_bg": -99.0
+    }
+  ]
+}

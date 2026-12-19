@@ -1,0 +1,224 @@
+{
+  "seed": 2026120861,
+  "threads": 4,
+  "total_wall_sec": 315.013,
+  "num_streams": 107,
+  "total_raw_windows": 2204125,
+  "unique_97char_windows": 1887298,
+  "extraction_stats": {
+    "k123_word_streams": {
+      "k123_words/k123_carved_with_xq_initial": 162,
+      "k123_words/k123_carved_with_xq_final": 162,
+      "k123_words/k123_carved_with_xq_second": 162,
+      "k123_words/k123_carved_with_xq_len_mod26": 162,
+      "k123_words/k123_carved_no_xq_initial": 156,
+      "k123_words/k123_carved_no_xq_final": 156,
+      "k123_words/k123_carved_no_xq_second": 156,
+      "k123_words/k123_carved_no_xq_len_mod26": 156,
+      "k123_words/k123_intended_with_xq_initial": 162,
+      "k123_words/k123_intended_with_xq_final": 162,
+      "k123_words/k123_intended_with_xq_second": 162,
+      "k123_words/k123_intended_with_xq_len_mod26": 162,
+      "k123_words/k123_intended_no_xq_initial": 155,
+      "k123_words/k123_intended_no_xq_final": 155,
+      "k123_words/k123_intended_no_xq_second": 155,
+      "k123_words/k123_intended_no_xq_len_mod26": 155
+    },
+    "sculpture_decimation": {
+      "raw_cyclic_windows": 397247,
+      "unique_97char_keys": 394478
+    }
+  },
+  "family1_fixed_32models": {
+    "num_models": 32,
+    "num_maps": 92,
+    "evaluations_per_ct": 6488944000,
+    "elapsed_sec": 2.3746,
+    "positive_controls_recovered": "9/10",
+    "positive_controls": [
+      {
+        "case": 0,
+        "planted_stream": "k123_words/k123_carved_with_xq_initial",
+        "planted_offset": 37,
+        "planted_map_id": 66,
+        "planted_model": "C:STD_P:+STD_K:+STD",
+        "bc11_candidates": 4,
+        "full24_candidates": 2,
+        "holdout_ene_13": 13,
+        "unknown_73_recovered": 73,
+        "exact_97_recovered": true
+      },
+      {
+        "case": 1,
+        "planted_stream": "k123_words/k123_intended_with_xq_len_mod26",
+        "planted_offset": 26,
+        "planted_map_id": 19,
+        "planted_model": "C:STD_P:+STD_K:+KRY",
+        "bc11_candidates": 4,
+        "full24_candidates": 4,
+        "holdout_ene_13": 13,
+        "unknown_73_recovered": 67,
+        "exact_97_recovered": false
+      },
+      {
+        "case": 2,
+        "planted_stream": "carter_v1/carter_v1_doran_raw_word_len_mod26",
+        "planted_offset": 20538,
+        "planted_map_id": 65,
+        "planted_model": "C:STD_P:-STD_K:+KRY",
+        "bc11_candidates": 4,
+        "full24_candidates": 4,
+        "holdout_ene_13": 13,
+        "unknown_73_recovered": 73,
+        "exact_97_recovered": true
+      },
+      {
+        "case": 3,
+        "planted_stream": "carter_v23/vol3_cassell_1933_ignca_word_final",
+        "planted_offset": 11132,
+        "planted_map_id": 37,
+        "planted_model": "C:STD_P:-KRY_K:-STD",
+        "bc11_candidates": 1,
+        "full24_candidates": 1,
+        "holdout_ene_13": 13,
+        "unknown_73_recovered": 73,
+        "exact_97_recovered": true
+      },
+      {
+        "case": 4,
+        "planted_stream": "carter_journals/season-1_diary_word_initial",
+        "planted_offset": 1437,
+        "planted_map_id": 65,
+        "planted_model": "C:STD_P:-KRY_K:+KRY",
+        "bc11_candidates": 2,
+        "full24_candidates": 2,
+        "holdout_ene_13": 13,
+        "unknown_73_recovered": 73,
+        "exact_97_recovered": true
+      },
+      {
+        "case": 5,
+        "planted_stream": "carter_journals/season-2_diary_word_len_mod26",
+        "planted_offset": 113,
+        "planted_map_id": 73,
+        "planted_model": "C:KRY_P:+STD_K:+STD",
+        "bc11_candidates": 4,
+        "full24_candidates": 4,
+        "holdout_ene_13": 13,
+        "unknown_73_recovered": 73,
+        "exact_97_recovered": true
+      },
+      {
+        "case": 6,
+        "planted_stream": "carter_journals/season-4_journal_word_final",
+        "planted_offset": 2076,
+        "planted_map_id": 13,
+        "planted_model": "C:KRY_P:-STD_K:-STD",
+        "bc11_candidates": 2,
+        "full24_candidates": 2,
+        "holdout_ene_13": 13,
+        "unknown_73_recovered": 73,
+        "exact_97_recovered": true
+      },
+      {
+        "case": 7,
+        "planted_stream": "carter_journals/season-8_journal_word_initial",
+        "planted_offset": 13,
+        "planted_map_id": 12,
+        "planted_model": "C:KRY_P:-STD_K:-KRY",
+        "bc11_candidates": 2,
+        "full24_candidates": 2,
+        "holdout_ene_13": 13,
+        "unknown_73_recovered": 73,
+        "exact_97_recovered": true
+      },
+      {
+        "case": 8,
+        "planted_stream": "berlin_docs/reagan_1987_word_len_mod26",
+        "planted_offset": 2540,
+        "planted_map_id": 14,
+        "planted_model": "C:KRY_P:-KRY_K:+STD",
+        "bc11_candidates": 2,
+        "full24_candidates": 2,
+        "holdout_ene_13": 13,
+        "unknown_73_recovered": 73,
+        "exact_97_recovered": true
+      },
+      {
+        "case": 9,
+        "planted_stream": "berlin_docs/kennedy_1963_word_final",
+        "planted_offset": 468,
+        "planted_map_id": 85,
+        "planted_model": "C:KRY_P:+KRY_K:-KRY",
+        "bc11_candidates": 1,
+        "full24_candidates": 1,
+        "holdout_ene_13": 13,
+        "unknown_73_recovered": 73,
+        "exact_97_recovered": true
+      }
+    ],
+    "k4": {
+      "tag": "k4",
+      "full24_count": 0,
+      "bc11_count": 0,
+      "full24_hits": [],
+      "bc11_hits": []
+    },
+    "shuffle_controls": {
+      "n": 50,
+      "shuffles_with_full24": 0,
+      "total_full24": 0,
+      "shuffles_with_bc11": 0,
+      "total_bc11": 0
+    }
+  },
+  "family2_arbitrary_shared_s26": {
+    "unique_windows_per_map": 1887298,
+    "num_jobs": 276,
+    "evaluations_per_ct": 520894248,
+    "positive_controls_recovered": "10/10",
+    "k4": {
+      "windows_per_map": 1887298,
+      "num_jobs": 276,
+      "total_elapsed_sec": 38.6148,
+      "total_sat": 0,
+      "total_unsat": 520894248,
+      "total_unknown": 0,
+      "total_nodes": 177666,
+      "sat_jobs": []
+    },
+    "k4_witness_audits": [],
+    "shuffle_controls": {
+      "n": 5,
+      "shuffles_with_sat": 0,
+      "mean_sat": 0.0,
+      "runs": [
+        {
+          "shuffle_idx": 0,
+          "total_sat": 0,
+          "total_unknown": 0
+        },
+        {
+          "shuffle_idx": 1,
+          "total_sat": 0,
+          "total_unknown": 0
+        },
+        {
+          "shuffle_idx": 2,
+          "total_sat": 0,
+          "total_unknown": 0
+        },
+        {
+          "shuffle_idx": 3,
+          "total_sat": 0,
+          "total_unknown": 0
+        },
+        {
+          "shuffle_idx": 4,
+          "total_sat": 0,
+          "total_unknown": 0
+        }
+      ]
+    }
+  }
+}

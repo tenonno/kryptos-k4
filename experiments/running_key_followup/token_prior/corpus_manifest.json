@@ -1,0 +1,125 @@
+{
+  "cache_dir": "%TEMP%\\k4_token_prior_cache",
+  "books": [
+    {
+      "book_id": "austen_pride",
+      "split": "train",
+      "author": "Jane Austen",
+      "genre": "novel",
+      "pg_id": 1342,
+      "title": "Pride and Prejudice",
+      "url": "https://www.gutenberg.org/cache/epub/1342/pg1342.txt",
+      "raw_bytes": 738046,
+      "raw_sha256": "81300b79e8a8d65ac530a97578417d06137e3bbc90622a10a65e5036183d2500",
+      "body_words_default": 127864
+    },
+    {
+      "book_id": "doyle_holmes",
+      "split": "train",
+      "author": "Arthur Conan Doyle",
+      "genre": "detective",
+      "pg_id": 1661,
+      "title": "The Adventures of Sherlock Holmes",
+      "url": "https://www.gutenberg.org/cache/epub/1661/pg1661.txt",
+      "raw_bytes": 607606,
+      "raw_sha256": "922e2a12ccb43a4c9544c260b2166c6ad2097aeb5957faeee113f173bb857cd0",
+      "body_words_default": 105301
+    },
+    {
+      "book_id": "darwin_origin",
+      "split": "train",
+      "author": "Charles Darwin",
+      "genre": "science",
+      "pg_id": 1228,
+      "title": "On the Origin of Species",
+      "url": "https://www.gutenberg.org/cache/epub/1228/pg1228.txt",
+      "raw_bytes": 970611,
+      "raw_sha256": "362142cb7c6f90850477520cfe2a62fe423ae92ea8eb6d9cd8b30ddb39de60b9",
+      "body_words_default": 155901
+    },
+    {
+      "book_id": "melville_moby",
+      "split": "train",
+      "author": "Herman Melville",
+      "genre": "maritime",
+      "pg_id": 2701,
+      "title": "Moby-Dick",
+      "url": "https://www.gutenberg.org/cache/epub/2701/pg2701.txt",
+      "raw_bytes": 1276315,
+      "raw_sha256": "b5e88b71a1cda068e9ab1d94344c9d932338ba6da1a66def97a1aecd9cfcc87d",
+      "body_words_default": 216625
+    },
+    {
+      "book_id": "poe_works1",
+      "split": "train",
+      "author": "Edgar Allan Poe",
+      "genre": "mystery",
+      "pg_id": 2147,
+      "title": "The Works of Edgar Allan Poe, Vol. 1",
+      "url": "https://www.gutenberg.org/cache/epub/2147/pg2147.txt",
+      "raw_bytes": 606476,
+      "raw_sha256": "c8d5fec040f1dc29be8d4e9cb7d3279b65bf894adea50544d99d400b2d587386",
+      "body_words_default": 91417
+    },
+    {
+      "book_id": "federalist",
+      "split": "train",
+      "author": "Hamilton/Madison/Jay",
+      "genre": "essays",
+      "pg_id": 1404,
+      "title": "The Federalist Papers",
+      "url": "https://www.gutenberg.org/cache/epub/1404/pg1404.txt",
+      "raw_bytes": 1186849,
+      "raw_sha256": "0b92fadc9d7afd767eefd27805a20e44417ff26d1fb2f964229f39dcc7b2a65d",
+      "body_words_default": 192302
+    },
+    {
+      "book_id": "smith_tut",
+      "split": "eval",
+      "author": "G. Elliot Smith",
+      "genre": "archaeology",
+      "pg_id": 59783,
+      "title": "Tutankhamen and the Discovery of His Tomb",
+      "url": "https://www.gutenberg.org/cache/epub/59783/pg59783.txt",
+      "raw_bytes": 154822,
+      "raw_sha256": "ebb4eb13b2a71641ef1e933b22e0ba6f7d823d35b1690cd545de50df9813f1ce",
+      "body_words_default": 21600
+    },
+    {
+      "book_id": "wells_worlds",
+      "split": "eval",
+      "author": "H. G. Wells",
+      "genre": "scifi",
+      "pg_id": 36,
+      "title": "The War of the Worlds",
+      "url": "https://www.gutenberg.org/cache/epub/36/pg36.txt",
+      "raw_bytes": 366624,
+      "raw_sha256": "8417469e3ab664749f7b36ebb85799075818207b0380b54c27d07d592a44117d",
+      "body_words_default": 60627
+    },
+    {
+      "book_id": "stevenson_treasure",
+      "split": "eval",
+      "author": "Robert Louis Stevenson",
+      "genre": "adventure",
+      "pg_id": 120,
+      "title": "Treasure Island",
+      "url": "https://www.gutenberg.org/cache/epub/120/pg120.txt",
+      "raw_bytes": 399873,
+      "raw_sha256": "5bc08275eacea8640b1aa185c645283bb8c564d7b23df6b03437d229b4fc6ebd",
+      "body_words_default": 69089
+    },
+    {
+      "book_id": "buchan_39steps",
+      "split": "eval",
+      "author": "John Buchan",
+      "genre": "espionage",
+      "pg_id": 558,
+      "title": "The Thirty-Nine Steps",
+      "url": "https://www.gutenberg.org/cache/epub/558/pg558.txt",
+      "raw_bytes": 242116,
+      "raw_sha256": "b0976c17f2861c14f2a0eca6fd72dcc611cbe2a49e8df26e80e951d55e3dd53f",
+      "body_words_default": 41439
+    }
+  ]
+}

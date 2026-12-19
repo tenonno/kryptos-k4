@@ -1,0 +1,88 @@
+{
+  "families": {
+    "one_per_word/all_starts": {
+      "settings": 5256,
+      "train_best": 3,
+      "tied_settings": 17,
+      "distinct_predictions": 16,
+      "max_holdout": 2,
+      "exact_predictions": 0
+    },
+    "one_per_word/edge_only": {
+      "settings": 72,
+      "train_best": 2,
+      "tied_settings": 1,
+      "distinct_predictions": 1,
+      "max_holdout": 1,
+      "exact_predictions": 0
+    },
+    "repeat_for_length/all_starts": {
+      "settings": 5256,
+      "train_best": 4,
+      "tied_settings": 6,
+      "distinct_predictions": 3,
+      "max_holdout": 4,
+      "exact_predictions": 0
+    },
+    "repeat_for_length/edge_only": {
+      "settings": 72,
+      "train_best": 2,
+      "tied_settings": 2,
+      "distinct_predictions": 2,
+      "max_holdout": 0,
+      "exact_predictions": 0
+    },
+    "reverse_chunks/all_starts": {
+      "settings": 10512,
+      "train_best": 4,
+      "tied_settings": 1,
+      "distinct_predictions": 1,
+      "max_holdout": 1,
+      "exact_predictions": 0
+    },
+    "reverse_chunks/edge_only": {
+      "settings": 144,
+      "train_best": 3,
+      "tied_settings": 2,
+      "distinct_predictions": 1,
+      "max_holdout": 0,
+      "exact_predictions": 0
+    },
+    "repeat_single_word/all_starts": {
+      "settings": 1752,
+      "train_best": 3,
+      "tied_settings": 4,
+      "distinct_predictions": 1,
+      "max_holdout": 0,
+      "exact_predictions": 0
+    },
+    "repeat_single_word/edge_only": {
+      "settings": 24,
+      "train_best": 2,
+      "tied_settings": 5,
+      "distinct_predictions": 3,
+      "max_holdout": 1,
+      "exact_predictions": 0
+    }
+  },
+  "shuffle_comparison": {
+    "all_starts": {
+      "predictions": 21,
+      "observed": 4,
+      "trials": 9999,
+      "at_least": 177
+    },
+    "edge_only": {
+      "predictions": 7,
+      "observed": 1,
+      "trials": 9999,
+      "at_least": 9712
+    },
+    "combined": {
+      "predictions": 28,
+      "observed": 4,
+      "trials": 9999,
+      "at_least": 250
+    }
+  }
+}

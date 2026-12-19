@@ -1,0 +1,6271 @@
+{
+  "seed": 19443,
+  "budget": 10000000,
+  "timeout": 40,
+  "bases": {
+    "standard": "ABCDEFGHIJKLMNOPQRSTUVWXYZ",
+    "kryptos": "KRYPTOSABCDEFGHIJLMNQUVWXZ"
+  },
+  "cases": {
+    "real": {
+      "cipher": "OBKRUOXOGHULBSOLIFBBWFLRVQQPRNGKSSOTWTQSJQSSEKZZWATJKLUDIAWINFBNYPVTTMZFPKWGDKZXTJCDIGKUHUAUEKCAR",
+      "tests": {
+        "standard": {
+          "front": {
+            "checked": 326,
+            "incompatible": 0,
+            "direct": [
+              {
+                "order": "ABCDEFGHIJKLMNOPQRSTUVWXYZ",
+                "calls": {
+                  "69": "T"
+                }
+              },
+              {
+                "order": "BACDEFGHIJKLMNOPQRSTUVWXYZ",
+                "calls": {
+                  "69": "T"
+                }
+              },
+              {
+                "order": "CBADEFGHIJKLMNOPQRSTUVWXYZ",
+                "calls": {
+                  "69": "T"
+                }
+              },
+              {
+                "order": "DBCAEFGHIJKLMNOPQRSTUVWXYZ",
+                "calls": {
+                  "69": "T"
+                }
+              },
+              {
+                "order": "EBCDAFGHIJKLMNOPQRSTUVWXYZ",
+                "calls": {
+                  "69": "T"
+                }
+              },
+              {
+                "order": "FBCDEAGHIJKLMNOPQRSTUVWXYZ",
+                "calls": {
+                  "69": "T"
+                }
+              },
+              {
+                "order": "GBCDEFAHIJKLMNOPQRSTUVWXYZ",
+                "calls": {
+                  "69": "T"
+                }
+              },
+              {
+                "order": "HBCDEFGAIJKLMNOPQRSTUVWXYZ",
+                "calls": {
+                  "69": "T"
+                }
+              },
+              {
+                "order": "IBCDEFGHAJKLMNOPQRSTUVWXYZ",
+                "calls": {
+                  "69": "T"
+                }
+              },
+              {
+                "order": "JBCDEFGHIAKLMNOPQRSTUVWXYZ",
+                "calls": {
+                  "69": "T"
+                }
+              },
+              {
+                "order": "KBCDEFGHIJALMNOPQRSTUVWXYZ",
+                "calls": {
+                  "69": "T"
+                }
+              },
+              {
+                "order": "LBCDEFGHIJKAMNOPQRSTUVWXYZ",
+                "calls": {
+                  "69": "T"
+                }
+              },
+              {
+                "order": "MBCDEFGHIJKLANOPQRSTUVWXYZ",
+                "calls": {
+                  "69": "T"
+                }
+              },
+              {
+                "order": "NBCDEFGHIJKLMAOPQRSTUVWXYZ",
+                "calls": {
+                  "69": "T"
+                }
+              },
+              {
+                "order": "OBCDEFGHIJKLMNAPQRSTUVWXYZ",
+                "calls": {
+                  "69": "T"
+                }
+              },
+              {
+                "order": "PBCDEFGHIJKLMNOAQRSTUVWXYZ",
+                "calls": {
+                  "69": "T"
+                }
+              },
+              {
+                "order": "QBCDEFGHIJKLMNOPARSTUVWXYZ",
+                "calls": {
+                  "69": "T"
+                }
+              },
+              {
+                "order": "UBCDEFGHIJKLMNOPQRSTAVWXYZ",
+                "calls": {
+                  "69": "T"
+                }
+              },
+              {
+                "order": "VBCDEFGHIJKLMNOPQRSTUAWXYZ",
+                "calls": {
+                  "70": "T"
+                }
+              },
+              {
+                "order": "WBCDEFGHIJKLMNOPQRSTUVAXYZ",
+                "calls": {
+                  "69": "T"
+                }
+              },
+              {
+                "order": "XBCDEFGHIJKLMNOPQRSTUVWAYZ",
+                "calls": {
+                  "69": "T"
+                }
+              },
+              {
+                "order": "YBCDEFGHIJKLMNOPQRSTUVWXAZ",
+                "calls": {
+                  "69": "T"
+                }
+              },
+              {
+                "order": "ZBCDEFGHIJKLMNOPQRSTUVWXYA",
+                "calls": {
+                  "69": "T"
+                }
+              },
+              {
+                "order": "ACBDEFGHIJKLMNOPQRSTUVWXYZ",
+                "calls": {
+                  "69": "T"
+                }
+              },
+              {
+                "order": "ADCBEFGHIJKLMNOPQRSTUVWXYZ",
+                "calls": {
+                  "69": "T"
+                }
+              },
+              {
+                "order": "AECDBFGHIJKLMNOPQRSTUVWXYZ",
+                "calls": {
+                  "69": "T"
+                }
+              },
+              {
+                "order": "AFCDEBGHIJKLMNOPQRSTUVWXYZ",
+                "calls": {
+                  "69": "T"
+                }
+              },
+              {
+                "order": "AGCDEFBHIJKLMNOPQRSTUVWXYZ",
+                "calls": {
+                  "69": "T"
+                }
+              },
+              {
+                "order": "AHCDEFGBIJKLMNOPQRSTUVWXYZ",
+                "calls": {
+                  "69": "T"
+                }
+              },
+              {
+                "order": "AICDEFGHBJKLMNOPQRSTUVWXYZ",
+                "calls": {
+                  "69": "T"
+                }
+              },
+              {
+                "order": "AJCDEFGHIBKLMNOPQRSTUVWXYZ",
+                "calls": {
+                  "69": "T"
+                }
+              },
+              {
+                "order": "AKCDEFGHIJBLMNOPQRSTUVWXYZ",
+                "calls": {
+                  "69": "T"
+                }
+              },
+              {
+                "order": "ALCDEFGHIJKBMNOPQRSTUVWXYZ",
+                "calls": {
+                  "69": "T"
+                }
+              },
+              {
+                "order": "AMCDEFGHIJKLBNOPQRSTUVWXYZ",
+                "calls": {
+                  "69": "T"
+                }
+              },
+              {
+                "order": "ANCDEFGHIJKLMBOPQRSTUVWXYZ",
+                "calls": {
+                  "69": "T"
+                }
+              },
+              {
+                "order": "AOCDEFGHIJKLMNBPQRSTUVWXYZ",
+                "calls": {
+                  "69": "T"
+                }
+              },
+              {
+                "order": "APCDEFGHIJKLMNOBQRSTUVWXYZ",
+                "calls": {
+                  "69": "T"
+                }
+              },
+              {
+                "order": "AQCDEFGHIJKLMNOPBRSTUVWXYZ",
+                "calls": {
+                  "69": "T"
+                }
+              },
+              {
+                "order": "AUCDEFGHIJKLMNOPQRSTBVWXYZ",
+                "calls": {
+                  "69": "T"
+                }
+              },
+              {
+                "order": "AWCDEFGHIJKLMNOPQRSTUVBXYZ",
+                "calls": {
+                  "69": "T"
+                }
+              },
+              {
+                "order": "AXCDEFGHIJKLMNOPQRSTUVWBYZ",
+                "calls": {
+                  "69": "T"
+                }
+              },
+              {
+                "order": "AYCDEFGHIJKLMNOPQRSTUVWXBZ",
+                "calls": {
+                  "69": "T"
+                }
+              },
+              {
+                "order": "AZCDEFGHIJKLMNOPQRSTUVWXYB",
+                "calls": {
+                  "69": "T"
+                }
+              },
+              {
+                "order": "ABDCEFGHIJKLMNOPQRSTUVWXYZ",
+                "calls": {
+                  "69": "T"
+                }
+              },
+              {
+                "order": "ABEDCFGHIJKLMNOPQRSTUVWXYZ",
+                "calls": {
+                  "69": "T"
+                }
+              },
+              {
+                "order": "ABFDECGHIJKLMNOPQRSTUVWXYZ",
+                "calls": {
+                  "69": "T"
+                }
+              },
+              {
+                "order": "ABGDEFCHIJKLMNOPQRSTUVWXYZ",
+                "calls": {
+                  "69": "T"
+                }
+              },
+              {
+                "order": "ABHDEFGCIJKLMNOPQRSTUVWXYZ",
+                "calls": {
+                  "69": "T"
+                }
+              },
+              {
+                "order": "ABIDEFGHCJKLMNOPQRSTUVWXYZ",
+                "calls": {
+                  "69": "T"
+                }
+              },
+              {
+                "order": "ABJDEFGHICKLMNOPQRSTUVWXYZ",
+                "calls": {
+                  "69": "T"
+                }
+              },
+              {
+                "order": "ABKDEFGHIJCLMNOPQRSTUVWXYZ",
+                "calls": {
+                  "69": "T"
+                }
+              },
+              {
+                "order": "ABLDEFGHIJKCMNOPQRSTUVWXYZ",
+                "calls": {
+                  "69": "T"
+                }
+              },
+              {
+                "order": "ABMDEFGHIJKLCNOPQRSTUVWXYZ",
+                "calls": {
+                  "69": "T"
+                }
+              },
+              {
+                "order": "ABNDEFGHIJKLMCOPQRSTUVWXYZ",
+                "calls": {
+                  "69": "T"
+                }
+              },
+              {
+                "order": "ABODEFGHIJKLMNCPQRSTUVWXYZ",
+                "calls": {
+                  "69": "T"
+                }
+              },
+              {
+                "order": "ABPDEFGHIJKLMNOCQRSTUVWXYZ",
+                "calls": {
+                  "69": "T"
+                }
+              },
+              {
+                "order": "ABQDEFGHIJKLMNOPCRSTUVWXYZ",
+                "calls": {
+                  "69": "T"
+                }
+              },
+              {
+                "order": "ABUDEFGHIJKLMNOPQRSTCVWXYZ",
+                "calls": {
+                  "69": "T"
+                }
+              },
+              {
+                "order": "ABWDEFGHIJKLMNOPQRSTUVCXYZ",
+                "calls": {
+                  "69": "T"
+                }
+              },
+              {
+                "order": "ABXDEFGHIJKLMNOPQRSTUVWCYZ",
+                "calls": {
+                  "69": "T"
+                }
+              },
+              {
+                "order": "ABYDEFGHIJKLMNOPQRSTUVWXCZ",
+                "calls": {
+                  "69": "T"
+                }
+              },
+              {
+                "order": "ABZDEFGHIJKLMNOPQRSTUVWXYC",
+                "calls": {
+                  "69": "T"
+                }
+              },
+              {
+                "order": "ABCEDFGHIJKLMNOPQRSTUVWXYZ",
+                "calls": {
+                  "69": "T"
+                }
+              },
+              {
+                "order": "ABCFEDGHIJKLMNOPQRSTUVWXYZ",
+                "calls": {
+                  "69": "T"
+                }
+              },
+              {
+                "order": "ABCGEFDHIJKLMNOPQRSTUVWXYZ",
+                "calls": {
+                  "67": "E",
+                  "69": "T"
+                }
+              },
+              {
+                "order": "ABCHEFGDIJKLMNOPQRSTUVWXYZ",
+                "calls": {
+                  "69": "T"
+                }
+              },
+              {
+                "order": "ABCIEFGHDJKLMNOPQRSTUVWXYZ",
+                "calls": {
+                  "69": "T"
+                }
+              },
+              {
+                "order": "ABCJEFGHIDKLMNOPQRSTUVWXYZ",
+                "calls": {
+                  "69": "T"
+                }
+              },
+              {
+                "order": "ABCKEFGHIJDLMNOPQRSTUVWXYZ",
+                "calls": {
+                  "69": "T"
+                }
+              },
+              {
+                "order": "ABCLEFGHIJKDMNOPQRSTUVWXYZ",
+                "calls": {
+                  "69": "T"
+                }
+              },
+              {
+                "order": "ABCMEFGHIJKLDNOPQRSTUVWXYZ",
+                "calls": {
+                  "69": "T"
+                }
+              },
+              {
+                "order": "ABCNEFGHIJKLMDOPQRSTUVWXYZ",
+                "calls": {
+                  "69": "T"
+                }
+              },
+              {
+                "order": "ABCOEFGHIJKLMNDPQRSTUVWXYZ",
+                "calls": {
+                  "69": "T"
+                }
+              },
+              {
+                "order": "ABCPEFGHIJKLMNODQRSTUVWXYZ",
+                "calls": {
+                  "69": "T"
+                }
+              },
+              {
+                "order": "ABCQEFGHIJKLMNOPDRSTUVWXYZ",
+                "calls": {
+                  "69": "T"
+                }
+              },
+              {
+                "order": "ABCUEFGHIJKLMNOPQRSTDVWXYZ",
+                "calls": {
+                  "69": "T"
+                }
+              },
+              {
+                "order": "ABCWEFGHIJKLMNOPQRSTUVDXYZ",
+                "calls": {
+                  "69": "T"
+                }
+              },
+              {
+                "order": "ABCXEFGHIJKLMNOPQRSTUVWDYZ",
+                "calls": {
+                  "69": "T"
+                }
+              },
+              {
+                "order": "ABCYEFGHIJKLMNOPQRSTUVWXDZ",
+                "calls": {
+                  "69": "T"
+                }
+              },
+              {
+                "order": "ABCZEFGHIJKLMNOPQRSTUVWXYD",
+                "calls": {
+                  "69": "T"
+                }
+              },
+              {
+                "order": "ABCDFEGHIJKLMNOPQRSTUVWXYZ",
+                "calls": {
+                  "69": "T"
+                }
+              },
+              {
+                "order": "ABCDGFEHIJKLMNOPQRSTUVWXYZ",
+                "calls": {
+                  "69": "T"
+                }
+              },
+              {
+                "order": "ABCDHFGEIJKLMNOPQRSTUVWXYZ",
+                "calls": {
+                  "69": "T"
+                }
+              },
+              {
+                "order": "ABCDIFGHEJKLMNOPQRSTUVWXYZ",
+                "calls": {
+                  "69": "T"
+                }
+              },
+              {
+                "order": "ABCDJFGHIEKLMNOPQRSTUVWXYZ",
+                "calls": {
+                  "69": "T"
+                }
+              },
+              {
+                "order": "ABCDKFGHIJELMNOPQRSTUVWXYZ",
+                "calls": {
+                  "69": "T"
+                }
+              },
+              {
+                "order": "ABCDLFGHIJKEMNOPQRSTUVWXYZ",
+                "calls": {
+                  "69": "T"
+                }
+              },
+              {
+                "order": "ABCDMFGHIJKLENOPQRSTUVWXYZ",
+                "calls": {
+                  "69": "T"
+                }
+              },
+              {
+                "order": "ABCDNFGHIJKLMEOPQRSTUVWXYZ",
+                "calls": {
+                  "69": "T"
+                }
+              },
+              {
+                "order": "ABCDOFGHIJKLMNEPQRSTUVWXYZ",
+                "calls": {
+                  "69": "T"
+                }
+              },
+              {
+                "order": "ABCDPFGHIJKLMNOEQRSTUVWXYZ",
+                "calls": {
+                  "69": "T"
+                }
+              },
+              {
+                "order": "ABCDQFGHIJKLMNOPERSTUVWXYZ",
+                "calls": {
+                  "69": "T"
+                }
+              },
+              {
+                "order": "ABCDRFGHIJKLMNOPQESTUVWXYZ",
+                "calls": {
+                  "69": "T"
+                }
+              },
+              {
+                "order": "ABCDUFGHIJKLMNOPQRSTEVWXYZ",
+                "calls": {
+                  "69": "T"
+                }
+              },
+              {
+                "order": "ABCDWFGHIJKLMNOPQRSTUVEXYZ",
+                "calls": {
+                  "69": "T"
+                }
+              },
+              {
+                "order": "ABCDXFGHIJKLMNOPQRSTUVWEYZ",
+                "calls": {
+                  "69": "T"
+                }
+              },
+              {
+                "order": "ABCDYFGHIJKLMNOPQRSTUVWXEZ",
+                "calls": {
+                  "69": "T"
+                }
+              },
+              {
+                "order": "ABCDZFGHIJKLMNOPQRSTUVWXYE",
+                "calls": {
+                  "69": "T"
+                }
+              },
+              {
+                "order": "ABCDEGFHIJKLMNOPQRSTUVWXYZ",
+                "calls": {
+                  "69": "T"
+                }
+              },
+              {
+                "order": "ABCDEHGFIJKLMNOPQRSTUVWXYZ",
+                "calls": {
+                  "69": "T"
+                }
+              },
+              {
+                "order": "ABCDEIGHFJKLMNOPQRSTUVWXYZ",
+                "calls": {
+                  "69": "T"
+                }
+              },
+              {
+                "order": "ABCDEJGHIFKLMNOPQRSTUVWXYZ",
+                "calls": {
+                  "69": "T"
+                }
+              },
+              {
+                "order": "ABCDEKGHIJFLMNOPQRSTUVWXYZ",
+                "calls": {
+                  "69": "T"
+                }
+              },
+              {
+                "order": "ABCDELGHIJKFMNOPQRSTUVWXYZ",
+                "calls": {
+                  "69": "T"
+                }
+              },
+              {
+                "order": "ABCDEMGHIJKLFNOPQRSTUVWXYZ",
+                "calls": {
+                  "69": "T"
+                }
+              },
+              {
+                "order": "ABCDENGHIJKLMFOPQRSTUVWXYZ",
+                "calls": {
+                  "69": "T"
+                }
+              },
+              {
+                "order": "ABCDEOGHIJKLMNFPQRSTUVWXYZ",
+                "calls": {
+                  "69": "T"
+                }
+              },
+              {
+                "order": "ABCDEPGHIJKLMNOFQRSTUVWXYZ",
+                "calls": {
+                  "69": "T"
+                }
+              },
+              {
+                "order": "ABCDEQGHIJKLMNOPFRSTUVWXYZ",
+                "calls": {
+                  "69": "T"
+                }
+              },
+              {
+                "order": "ABCDESGHIJKLMNOPQRFTUVWXYZ",
+                "calls": {
+                  "69": "T"
+                }
+              },
+              {
+                "order": "ABCDEUGHIJKLMNOPQRSTFVWXYZ",
+                "calls": {
+                  "69": "T"
+                }
+              },
+              {
+                "order": "ABCDEWGHIJKLMNOPQRSTUVFXYZ",
+                "calls": {
+                  "69": "T"
+                }
+              },
+              {
+                "order": "ABCDEXGHIJKLMNOPQRSTUVWFYZ",
+                "calls": {
+                  "69": "T"
+                }
+              },
+              {
+                "order": "ABCDEYGHIJKLMNOPQRSTUVWXFZ",
+                "calls": {
+                  "69": "T"
+                }
+              },
+              {
+                "order": "ABCDEZGHIJKLMNOPQRSTUVWXYF",
+                "calls": {
+                  "69": "T"
+                }
+              },
+              {
+                "order": "ABCDEFHGIJKLMNOPQRSTUVWXYZ",
+                "calls": {
+                  "69": "T"
+                }
+              },
+              {
+                "order": "ABCDEFIHGJKLMNOPQRSTUVWXYZ",
+                "calls": {
+                  "69": "T"
+                }
+              },
+              {
+                "order": "ABCDEFJHIGKLMNOPQRSTUVWXYZ",
+                "calls": {
+                  "69": "T"
+                }
+              },
+              {
+                "order": "ABCDEFKHIJGLMNOPQRSTUVWXYZ",
+                "calls": {
+                  "69": "T"
+                }
+              },
+              {
+                "order": "ABCDEFLHIJKGMNOPQRSTUVWXYZ",
+                "calls": {
+                  "69": "T"
+                }
+              },
+              {
+                "order": "ABCDEFMHIJKLGNOPQRSTUVWXYZ",
+                "calls": {
+                  "69": "T",
+                  "70": "T"
+                }
+              },
+              {
+                "order": "ABCDEFNHIJKLMGOPQRSTUVWXYZ",
+                "calls": {
+                  "69": "T"
+                }
+              },
+              {
+                "order": "ABCDEFOHIJKLMNGPQRSTUVWXYZ",
+                "calls": {
+                  "69": "T"
+                }
+              },
+              {
+                "order": "ABCDEFPHIJKLMNOGQRSTUVWXYZ",
+                "calls": {
+                  "69": "T"
+                }
+              },
+              {
+                "order": "ABCDEFQHIJKLMNOPGRSTUVWXYZ",
+                "calls": {
+                  "69": "T"
+                }
+              },
+              {
+                "order": "ABCDEFTHIJKLMNOPQRSGUVWXYZ",
+                "calls": {
+                  "68": "A"
+                }
+              },
+              {
+                "order": "ABCDEFUHIJKLMNOPQRSTGVWXYZ",
+                "calls": {
+                  "69": "T"
+                }
+              },
+              {
+                "order": "ABCDEFWHIJKLMNOPQRSTUVGXYZ",
+                "calls": {
+                  "69": "T"
+                }
+              },
+              {
+                "order": "ABCDEFXHIJKLMNOPQRSTUVWGYZ",
+                "calls": {
+                  "69": "T"
+                }
+              },
+              {
+                "order": "ABCDEFYHIJKLMNOPQRSTUVWXGZ",
+                "calls": {
+                  "69": "T"
+                }
+              },
+              {
+                "order": "ABCDEFZHIJKLMNOPQRSTUVWXYG",
+                "calls": {
+                  "69": "T"
+                }
+              },
+              {
+                "order": "ABCDEFGIHJKLMNOPQRSTUVWXYZ",
+                "calls": {
+                  "69": "T"
+                }
+              },
+              {
+                "order": "ABCDEFGJIHKLMNOPQRSTUVWXYZ",
+                "calls": {
+                  "69": "T"
+                }
+              },
+              {
+                "order": "ABCDEFGKIJHLMNOPQRSTUVWXYZ",
+                "calls": {
+                  "69": "T"
+                }
+              },
+              {
+                "order": "ABCDEFGLIJKHMNOPQRSTUVWXYZ",
+                "calls": {
+                  "69": "T"
+                }
+              },
+              {
+                "order": "ABCDEFGMIJKLHNOPQRSTUVWXYZ",
+                "calls": {
+                  "69": "T"
+                }
+              },
+              {
+                "order": "ABCDEFGNIJKLMHOPQRSTUVWXYZ",
+                "calls": {
+                  "69": "T"
+                }
+              },
+              {
+                "order": "ABCDEFGOIJKLMNHPQRSTUVWXYZ",
+                "calls": {
+                  "69": "T"
+                }
+              },
+              {
+                "order": "ABCDEFGPIJKLMNOHQRSTUVWXYZ",
+                "calls": {
+                  "69": "T"
+                }
+              },
+              {
+                "order": "ABCDEFGQIJKLMNOPHRSTUVWXYZ",
+                "calls": {
+                  "69": "T"
+                }
+              },
+              {
+                "order": "ABCDEFGSIJKLMNOPQRHTUVWXYZ",
+                "calls": {
+                  "69": "S"
+                }
+              },
+              {
+                "order": "ABCDEFGUIJKLMNOPQRSTHVWXYZ",
+                "calls": {
+                  "69": "T"
+                }
+              },
+              {
+                "order": "ABCDEFGWIJKLMNOPQRSTUVHXYZ",
+                "calls": {
+                  "69": "T"
+                }
+              },
+              {
+                "order": "ABCDEFGXIJKLMNOPQRSTUVWHYZ",
+                "calls": {
+                  "69": "T"
+                }
+              },
+              {
+                "order": "ABCDEFGYIJKLMNOPQRSTUVWXHZ",
+                "calls": {
+                  "69": "T"
+                }
+              },
+              {
+                "order": "ABCDEFGZIJKLMNOPQRSTUVWXYH",
+                "calls": {
+                  "69": "T"
+                }
+              },
+              {
+                "order": "ABCDEFGHJIKLMNOPQRSTUVWXYZ",
+                "calls": {
+                  "69": "T"
+                }
+              },
+              {
+                "order": "ABCDEFGHKJILMNOPQRSTUVWXYZ",
+                "calls": {
+                  "69": "T"
+                }
+              },
+              {
+                "order": "ABCDEFGHLJKIMNOPQRSTUVWXYZ",
+                "calls": {
+                  "69": "T"
+                }
+              },
+              {
+                "order": "ABCDEFGHMJKLINOPQRSTUVWXYZ",
+                "calls": {
+                  "69": "T"
+                }
+              },
+              {
+                "order": "ABCDEFGHNJKLMIOPQRSTUVWXYZ",
+                "calls": {
+                  "69": "T"
+                }
+              },
+              {
+                "order": "ABCDEFGHOJKLMNIPQRSTUVWXYZ",
+                "calls": {
+                  "69": "T"
+                }
+              },
+              {
+                "order": "ABCDEFGHPJKLMNOIQRSTUVWXYZ",
+                "calls": {
+                  "69": "T"
+                }
+              },
+              {
+                "order": "ABCDEFGHQJKLMNOPIRSTUVWXYZ",
+                "calls": {
+                  "69": "T"
+                }
+              },
+              {
+                "order": "ABCDEFGHUJKLMNOPQRSTIVWXYZ",
+                "calls": {
+                  "69": "T"
+                }
+              },
+              {
+                "order": "ABCDEFGHWJKLMNOPQRSTUVIXYZ",
+                "calls": {
+                  "69": "T"
+                }
+              },
+              {
+                "order": "ABCDEFGHXJKLMNOPQRSTUVWIYZ",
+                "calls": {
+                  "69": "T"
+                }
+              },
+              {
+                "order": "ABCDEFGHYJKLMNOPQRSTUVWXIZ",
+                "calls": {
+                  "69": "T"
+                }
+              },
+              {
+                "order": "ABCDEFGHZJKLMNOPQRSTUVWXYI",
+                "calls": {
+                  "69": "T"
+                }
+              },
+              {
+                "order": "ABCDEFGHIKJLMNOPQRSTUVWXYZ",
+                "calls": {
+                  "69": "T"
+                }
+              },
+              {
+                "order": "ABCDEFGHILKJMNOPQRSTUVWXYZ",
+                "calls": {
+                  "69": "T"
+                }
+              },
+              {
+                "order": "ABCDEFGHIMKLJNOPQRSTUVWXYZ",
+                "calls": {
+                  "69": "T",
+                  "70": "S"
+                }
+              },
+              {
+                "order": "ABCDEFGHINKLMJOPQRSTUVWXYZ",
+                "calls": {
+                  "69": "T"
+                }
+              },
+              {
+                "order": "ABCDEFGHIOKLMNJPQRSTUVWXYZ",
+                "calls": {
+                  "69": "T"
+                }
+              },
+              {
+                "order": "ABCDEFGHIPKLMNOJQRSTUVWXYZ",
+                "calls": {
+                  "69": "T"
+                }
+              },
+              {
+                "order": "ABCDEFGHIQKLMNOPJRSTUVWXYZ",
+                "calls": {
+                  "69": "T"
+                }
+              },
+              {
+                "order": "ABCDEFGHIUKLMNOPQRSTJVWXYZ",
+                "calls": {
+                  "69": "T"
+                }
+              },
+              {
+                "order": "ABCDEFGHIWKLMNOPQRSTUVJXYZ",
+                "calls": {
+                  "69": "T"
+                }
+              },
+              {
+                "order": "ABCDEFGHIXKLMNOPQRSTUVWJYZ",
+                "calls": {
+                  "69": "T"
+                }
+              },
+              {
+                "order": "ABCDEFGHIYKLMNOPQRSTUVWXJZ",
+                "calls": {
+                  "69": "T"
+                }
+              },
+              {
+                "order": "ABCDEFGHIZKLMNOPQRSTUVWXYJ",
+                "calls": {
+                  "69": "T"
+                }
+              },
+              {
+                "order": "ABCDEFGHIJLKMNOPQRSTUVWXYZ",
+                "calls": {
+                  "69": "T"
+                }
+              },
+              {
+                "order": "ABCDEFGHIJMLKNOPQRSTUVWXYZ",
+                "calls": {
+                  "69": "T"
+                }
+              },
+              {
+                "order": "ABCDEFGHIJNLMKOPQRSTUVWXYZ",
+                "calls": {
+                  "69": "T"
+                }
+              },
+              {
+                "order": "ABCDEFGHIJOLMNKPQRSTUVWXYZ",
+                "calls": {
+                  "69": "T"
+                }
+              },
+              {
+                "order": "ABCDEFGHIJPLMNOKQRSTUVWXYZ",
+                "calls": {
+                  "69": "T"
+                }
+              },
+              {
+                "order": "ABCDEFGHIJQLMNOPKRSTUVWXYZ",
+                "calls": {
+                  "69": "T"
+                }
+              },
+              {
+                "order": "ABCDEFGHIJULMNOPQRSTKVWXYZ",
+                "calls": {
+                  "69": "T"
+                }
+              },
+              {
+                "order": "ABCDEFGHIJVLMNOPQRSTUKWXYZ",
+                "calls": {
+                  "67": "E"
+                }
+              },
+              {
+                "order": "ABCDEFGHIJWLMNOPQRSTUVKXYZ",
+                "calls": {
+                  "69": "T"
+                }
+              },
+              {
+                "order": "ABCDEFGHIJXLMNOPQRSTUVWKYZ",
+                "calls": {
+                  "68": "A",
+                  "69": "T"
+                }
+              },
+              {
+                "order": "ABCDEFGHIJYLMNOPQRSTUVWXKZ",
+                "calls": {
+                  "69": "T"
+                }
+              },
+              {
+                "order": "ABCDEFGHIJZLMNOPQRSTUVWXYK",
+                "calls": {
+                  "69": "T"
+                }
+              },
+              {
+                "order": "ABCDEFGHIJKMLNOPQRSTUVWXYZ",
+                "calls": {
+                  "69": "T"
+                }
+              },
+              {
+                "order": "ABCDEFGHIJKNMLOPQRSTUVWXYZ",
+                "calls": {
+                  "69": "T"
+                }
+              },
+              {
+                "order": "ABCDEFGHIJKOMNLPQRSTUVWXYZ",
+                "calls": {
+                  "69": "T"
+                }
+              },
+              {
+                "order": "ABCDEFGHIJKPMNOLQRSTUVWXYZ",
+                "calls": {
+                  "69": "T"
+                }
+              },
+              {
+                "order": "ABCDEFGHIJKQMNOPLRSTUVWXYZ",
+                "calls": {
+                  "69": "T"
+                }
+              },
+              {
+                "order": "ABCDEFGHIJKUMNOPQRSTLVWXYZ",
+                "calls": {
+                  "69": "T"
+                }
+              },
+              {
+                "order": "ABCDEFGHIJKWMNOPQRSTUVLXYZ",
+                "calls": {
+                  "69": "T"
+                }
+              },
+              {
+                "order": "ABCDEFGHIJKXMNOPQRSTUVWLYZ",
+                "calls": {
+                  "69": "T"
+                }
+              },
+              {
+                "order": "ABCDEFGHIJKYMNOPQRSTUVWXLZ",
+                "calls": {
+                  "69": "T"
+                }
+              },
+              {
+                "order": "ABCDEFGHIJKZMNOPQRSTUVWXYL",
+                "calls": {
+                  "69": "T"
+                }
+              },
+              {
+                "order": "ABCDEFGHIJKLNMOPQRSTUVWXYZ",
+                "calls": {
+                  "69": "T"
+                }
+              },
+              {
+                "order": "ABCDEFGHIJKLONMPQRSTUVWXYZ",
+                "calls": {
+                  "69": "T"
+                }
+              },
+              {
+                "order": "ABCDEFGHIJKLPNOMQRSTUVWXYZ",
+                "calls": {
+                  "69": "T"
+                }
+              },
+              {
+                "order": "ABCDEFGHIJKLQNOPMRSTUVWXYZ",
+                "calls": {
+                  "69": "T"
+                }
+              },
+              {
+                "order": "ABCDEFGHIJKLUNOPQRSTMVWXYZ",
+                "calls": {
+                  "69": "T"
+                }
+              },
+              {
+                "order": "ABCDEFGHIJKLWNOPQRSTUVMXYZ",
+                "calls": {
+                  "69": "T"
+                }
+              },
+              {
+                "order": "ABCDEFGHIJKLXNOPQRSTUVWMYZ",
+                "calls": {
+                  "69": "T"
+                }
+              },
+              {
+                "order": "ABCDEFGHIJKLYNOPQRSTUVWXMZ",
+                "calls": {
+                  "69": "T"
+                }
+              },
+              {
+                "order": "ABCDEFGHIJKLZNOPQRSTUVWXYM",
+                "calls": {
+                  "69": "T"
+                }
+              },
+              {
+                "order": "ABCDEFGHIJKLMONPQRSTUVWXYZ",
+                "calls": {
+                  "69": "T"
+                }
+              },
+              {
+                "order": "ABCDEFGHIJKLMPONQRSTUVWXYZ",
+                "calls": {
+                  "69": "T"
+                }
+              },
+              {
+                "order": "ABCDEFGHIJKLMQOPNRSTUVWXYZ",
+                "calls": {
+                  "69": "T"
+                }
+              },
+              {
+                "order": "ABCDEFGHIJKLMUOPQRSTNVWXYZ",
+                "calls": {
+                  "69": "T"
+                }
+              },
+              {
+                "order": "ABCDEFGHIJKLMVOPQRSTUNWXYZ",
+                "calls": {
+                  "70": "T"
+                }
+              },
+              {
+                "order": "ABCDEFGHIJKLMWOPQRSTUVNXYZ",
+                "calls": {
+                  "69": "T"
+                }
+              },
+              {
+                "order": "ABCDEFGHIJKLMXOPQRSTUVWNYZ",
+                "calls": {
+                  "69": "T"
+                }
+              },
+              {
+                "order": "ABCDEFGHIJKLMYOPQRSTUVWXNZ",
+                "calls": {
+                  "69": "T"
+                }
+              },
+              {
+                "order": "ABCDEFGHIJKLMZOPQRSTUVWXYN",
+                "calls": {
+                  "69": "T"
+                }
+              },
+              {
+                "order": "ABCDEFGHIJKLMNPOQRSTUVWXYZ",
+                "calls": {
+                  "69": "T"
+                }
+              },
+              {
+                "order": "ABCDEFGHIJKLMNQPORSTUVWXYZ",
+                "calls": {
+                  "69": "T"
+                }
+              },
+              {
+                "order": "ABCDEFGHIJKLMNSPQROTUVWXYZ",
+                "calls": {
+                  "70": "T"
+                }
+              },
+              {
+                "order": "ABCDEFGHIJKLMNUPQRSTOVWXYZ",
+                "calls": {
+                  "69": "T"
+                }
+              },
+              {
+                "order": "ABCDEFGHIJKLMNWPQRSTUVOXYZ",
+                "calls": {
+                  "69": "T"
+                }
+              },
+              {
+                "order": "ABCDEFGHIJKLMNXPQRSTUVWOYZ",
+                "calls": {
+                  "69": "T"
+                }
+              },
+              {
+                "order": "ABCDEFGHIJKLMNYPQRSTUVWXOZ",
+                "calls": {
+                  "69": "T"
+                }
+              },
+              {
+                "order": "ABCDEFGHIJKLMNZPQRSTUVWXYO",
+                "calls": {
+                  "69": "T"
+                }
+              },
+              {
+                "order": "ABCDEFGHIJKLMNOQPRSTUVWXYZ",
+                "calls": {
+                  "69": "T"
+                }
+              },
+              {
+                "order": "ABCDEFGHIJKLMNOUQRSTPVWXYZ",
+                "calls": {
+                  "69": "T"
+                }
+              },
+              {
+                "order": "ABCDEFGHIJKLMNOWQRSTUVPXYZ",
+                "calls": {
+                  "69": "T"
+                }
+              },
+              {
+                "order": "ABCDEFGHIJKLMNOXQRSTUVWPYZ",
+                "calls": {
+                  "69": "T"
+                }
+              },
+              {
+                "order": "ABCDEFGHIJKLMNOYQRSTUVWXPZ",
+                "calls": {
+                  "69": "T"
+                }
+              },
+              {
+                "order": "ABCDEFGHIJKLMNOZQRSTUVWXYP",
+                "calls": {
+                  "69": "T"
+                }
+              },
+              {
+                "order": "ABCDEFGHIJKLMNOPURSTQVWXYZ",
+                "calls": {
+                  "69": "T"
+                }
+              },
+              {
+                "order": "ABCDEFGHIJKLMNOPWRSTUVQXYZ",
+                "calls": {
+                  "69": "T"
+                }
+              },
+              {
+                "order": "ABCDEFGHIJKLMNOPXRSTUVWQYZ",
+                "calls": {
+                  "69": "T"
+                }
+              },
+              {
+                "order": "ABCDEFGHIJKLMNOPYRSTUVWXQZ",
+                "calls": {
+                  "69": "T"
+                }
+              },
+              {
+                "order": "ABCDEFGHIJKLMNOPZRSTUVWXYQ",
+                "calls": {
+                  "69": "T"
+                }
+              },
+              {
+                "order": "ABCDEFGHIJKLMNOPQRSVUTWXYZ",
+                "calls": {
+                  "69": "T"
+                }
+              },
+              {
+                "order": "ABCDEFGHIJKLMNOPQRSWUVTXYZ",
+                "calls": {
+                  "69": "S"
+                }
+              },
+              {
+                "order": "ABCDEFGHIJKLMNOPQRSTVUWXYZ",
+                "calls": {
+                  "70": "S"
+                }
+              },
+              {
+                "order": "ABCDEFGHIJKLMNOPQRSTWVUXYZ",
+                "calls": {
+                  "69": "T"
+                }
+              },
+              {
+                "order": "ABCDEFGHIJKLMNOPQRSTXVWUYZ",
+                "calls": {
+                  "69": "T"
+                }
+              },
+              {
+                "order": "ABCDEFGHIJKLMNOPQRSTYVWXUZ",
+                "calls": {
+                  "69": "T"
+                }
+              },
+              {
+                "order": "ABCDEFGHIJKLMNOPQRSTZVWXYU",
+                "calls": {
+                  "69": "T"
+                }
+              },
+              {
+                "order": "ABCDEFGHIJKLMNOPQRSTUVXWYZ",
+                "calls": {
+                  "69": "T"
+                }
+              },
+              {
+                "order": "ABCDEFGHIJKLMNOPQRSTUVYXWZ",
+                "calls": {
+                  "69": "T"
+                }
+              },
+              {
+                "order": "ABCDEFGHIJKLMNOPQRSTUVZXYW",
+                "calls": {
+                  "69": "T"
+                }
+              },
+              {
+                "order": "ABCDEFGHIJKLMNOPQRSTUVWYXZ",
+                "calls": {
+                  "69": "T"
+                }
+              },
+              {
+                "order": "ABCDEFGHIJKLMNOPQRSTUVWZYX",
+                "calls": {
+                  "69": "T"
+                }
+              },
+              {
+                "order": "ABCDEFGHIJKLMNOPQRSTUVWXZY",
+                "calls": {
+                  "69": "T"
+                }
+              }
+            ],
+            "hits": 0
+          },
+          "any": {
+            "layers": [
+              {
+                "distance": 0,
+                "tested": 1,
+                "linear": 0,
+                "keys": 0,
+                "done": true
+              },
+              {
+                "distance": 1,
+                "tested": 325,
+                "linear": 12,
+                "keys": 2,
+                "done": true
+              }
+            ],
+            "offset_counts": [
+              4,
+              13
+            ],
+            "tables": 1,
+            "minimum": 1,
+            "domains": {
+              "1": "S",
+              "2": "H",
+              "3": "B",
+              "4": "DFGJMPQUVWXYZ",
+              "5": "HR",
+              "6": "DFGJMPQUVWXYZ",
+              "7": "ADFGJMPQUVWXYZ",
+              "8": "DFGJMPQUVWXYZ",
+              "9": "E",
+              "10": "DFGJMPQUVWXYZ",
+              "11": "E",
+              "12": "E",
+              "13": "DFGJMPQUVWXYZ",
+              "14": "KL",
+              "15": "DFGJMPQUVWXYZ",
+              "16": "E",
+              "17": "H",
+              "18": "DFGIJMPQUVWXYZ",
+              "19": "DFGJMPQUVWXYZ",
+              "20": "DFGJMPQUVWXYZ",
+              "21": "S",
+              "35": "H",
+              "36": "R",
+              "37": "H",
+              "38": "DFGJMPQUVWXYZ",
+              "39": "B",
+              "40": "L",
+              "41": "A",
+              "42": "T",
+              "43": "S",
+              "44": "T",
+              "45": "H",
+              "46": "DFGJMPQUVWXYZ",
+              "47": "L",
+              "48": "R",
+              "49": "DFGJMPQUVWXYZ",
+              "50": "CDFGJMPQUVWXYZ",
+              "51": "C",
+              "52": "DFGJMPQUVWXYZ",
+              "53": "DFGJMPQUVWXYZ",
+              "54": "S",
+              "55": "O",
+              "56": "DFGJMPQUVWXYZ",
+              "57": "DFGIJMPQUVWXYZ",
+              "58": "N",
+              "59": "BS",
+              "60": "DFGJMPQUVWXYZ",
+              "61": "N",
+              "62": "B",
+              "63": "DFGJMPQUVWXYZ",
+              "75": "B",
+              "76": "DFGJMPQUVWXYZ",
+              "77": "DFGJMPQUVWXYZ",
+              "78": "DFGJMPQUVWXYZ",
+              "79": "DFGJMPQUVWXYZ",
+              "80": "DFGJMPQUVWXYZ",
+              "81": "C",
+              "82": "DFGJMPQUVWXYZ",
+              "83": "B",
+              "84": "DFGJMPQUVWXYZ",
+              "85": "DFGIJMPQUVWXYZ",
+              "86": "DFGJKMPQUVWXYZ",
+              "87": "DFGJMPQUVWXYZ",
+              "88": "K",
+              "89": "T",
+              "90": "T",
+              "91": "DFGJMPQUVWXYZ",
+              "92": "K",
+              "93": "H",
+              "94": "DFGJMPQUVWXYZ",
+              "95": "EO",
+              "96": "N",
+              "97": "K"
+            },
+            "forced": {
+              "1": "S",
+              "2": "H",
+              "3": "B",
+              "9": "E",
+              "11": "E",
+              "12": "E",
+              "16": "E",
+              "17": "H",
+              "21": "S",
+              "35": "H",
+              "36": "R",
+              "37": "H",
+              "39": "B",
+              "40": "L",
+              "41": "A",
+              "42": "T",
+              "43": "S",
+              "44": "T",
+              "45": "H",
+              "47": "L",
+              "48": "R",
+              "51": "C",
+              "54": "S",
+              "55": "O",
+              "58": "N",
+              "61": "N",
+              "62": "B",
+              "75": "B",
+              "81": "C",
+              "83": "B",
+              "88": "K",
+              "89": "T",
+              "90": "T",
+              "92": "K",
+              "93": "H",
+              "96": "N",
+              "97": "K"
+            },
+            "counts": {
+              "36O": 0,
+              "36I": 0,
+              "LAN": 0,
+              "IN": 0,
+              "78N": 0,
+              "same": 0
+            }
+          },
+          "adjacent": {
+            "layers": [
+              {
+                "distance": 0,
+                "tested": 1,
+                "linear": 0,
+                "keys": 0,
+                "done": true
+              },
+              {
+                "distance": 1,
+                "tested": 25,
+                "linear": 0,
+                "keys": 0,
+                "done": true
+              },
+              {
+                "distance": 2,
+                "tested": 324,
+                "linear": 2,
+                "keys": 0,
+                "done": true
+              },
+              {
+                "distance": 3,
+                "tested": 2899,
+                "linear": 29,
+                "keys": 0,
+                "done": true
+              },
+              {
+                "distance": 4,
+                "tested": 20124,
+                "linear": 253,
+                "keys": 0,
+                "done": true
+              },
+              {
+                "distance": 5,
+                "tested": 115480,
+                "linear": 1687,
+                "keys": 0,
+                "done": true
+              },
+              {
+                "distance": 6,
+                "tested": 570050,
+                "linear": 9220,
+                "keys": 0,
+                "done": true
+              },
+              {
+                "distance": 7,
+                "tested": 2487421,
+                "linear": 43092,
+                "keys": 6,
+                "done": true
+              }
+            ],
+            "offset_counts": [
+              4,
+              13
+            ],
+            "tables": 3,
+            "minimum": 7,
+            "domains": {
+              "1": "DFGIJMPQSUVWXYZ",
+              "2": "DFGHJMOPQUVWXYZ",
+              "3": "BDEFGIJMPQUVWXYZ",
+              "4": "DFGJMPQSUVWXYZ",
+              "5": "DEFGHJMPQRUVWXYZ",
+              "6": "DFGJMPQTUVWXYZ",
+              "7": "ADFGJMPQTUVWXYZ",
+              "8": "DFGJMPQUVWXYZ",
+              "9": "DEFGHJMPQUVWXYZ",
+              "10": "DFGJMPQUVWXYZ",
+              "11": "DEFGJMOPQUVWXYZ",
+              "12": "DEFGJMPQUVWXYZ",
+              "13": "ADFGJMPQUVWXYZ",
+              "14": "DFGJKLMNPQTUVWXYZ",
+              "15": "DFGIJMOPQUVWXYZ",
+              "16": "DEFGJMPQUVWXYZ",
+              "17": "HS",
+              "18": "DFGIJMOPQUVWXYZ",
+              "19": "DFGJMPQUVWXYZ",
+              "20": "DFGJMOPQUVWXYZ",
+              "21": "BDFGJMPQSUVWXYZ",
+              "35": "BDFGHJMPQUVWXYZ",
+              "36": "DFGJMPQRUVWXYZ",
+              "37": "DFGHJMPQRUVWXYZ",
+              "38": "DFGHJMPQUVWXYZ",
+              "39": "BDFGJMPQUVWXYZ",
+              "40": "DFGJLMPQUVWXYZ",
+              "41": "A",
+              "42": "CDFGJMPQTUVWXYZ",
+              "43": "S",
+              "44": "T",
+              "45": "DFGHJMPQUVWXYZ",
+              "46": "ADFGJMPQUVWXYZ",
+              "47": "DFGJLMPQUVWXYZ",
+              "48": "DFGJMPQRSUVWXYZ",
+              "49": "DFGJMPQUVWXYZ",
+              "50": "CDFGJKMPQUVWXYZ",
+              "51": "CDFGJMPQUVWXYZ",
+              "52": "DFGJMPQRUVWXYZ",
+              "53": "DFGHJMPQRUVWXYZ",
+              "54": "DEFGIJMPQSUVWXYZ",
+              "55": "DFGIJMOPQUVWXYZ",
+              "56": "DFGHJMPQUVWXYZ",
+              "57": "DFGIJMOPQUVWXYZ",
+              "58": "DFGJMNPQTUVWXYZ",
+              "59": "BDFGJMPQSUVWXYZ",
+              "60": "ADFGJKMPQUVWXYZ",
+              "61": "CN",
+              "62": "BDFGHJMPQUVWXYZ",
+              "63": "DFGJKMPQUVWXYZ",
+              "75": "BDFGJMPQUVWXYZ",
+              "76": "ADFGJMPQUVWXYZ",
+              "77": "ADFGJMPQUVWXYZ",
+              "78": "ADFGJMPQUVWXYZ",
+              "79": "DFGJMPQUVWXYZ",
+              "80": "DFGJMPQUVWXYZ",
+              "81": "CDFGJMPQUVWXYZ",
+              "82": "DFGJMPQRUVWXYZ",
+              "83": "BDFGIJMPQUVWXYZ",
+              "84": "DFGIJMPQUVWXYZ",
+              "85": "DFGIJMPQUVWXYZ",
+              "86": "DFGJKMNPQUVWXYZ",
+              "87": "DFGHJMPQSUVWXYZ",
+              "88": "DFGJKMPQUVWXYZ",
+              "89": "ACDFGJMPQTUVWXYZ",
+              "90": "DFGJMPQTUVWXYZ",
+              "91": "DFGJMPQUVWXYZ",
+              "92": "ADFGJKMPQUVWXYZ",
+              "93": "DFGHJMPQUVWXYZ",
+              "94": "ADFGJMPQUVWXYZ",
+              "95": "DEFGHJMOPQRSUVWXYZ",
+              "96": "DFGJMNPQTUVWXYZ",
+              "97": "DFGJKMPQUVWXYZ"
+            },
+            "forced": {
+              "41": "A",
+              "43": "S",
+              "44": "T"
+            },
+            "counts": {
+              "36O": 0,
+              "36I": 0,
+              "LAN": 0,
+              "IN": 0,
+              "78N": 0,
+              "same": 0
+            }
+          }
+        },
+        "kryptos": {
+          "front": {
+            "checked": 326,
+            "incompatible": 0,
+            "direct": [
+              {
+                "order": "RKYPTOSABCDEFGHIJLMNQUVWXZ",
+                "calls": {
+                  "69": "S"
+                }
+              },
+              {
+                "order": "TRYPKOSABCDEFGHIJLMNQUVWXZ",
+                "calls": {
+                  "69": "S"
+                }
+              },
+              {
+                "order": "KCYPTOSABRDEFGHIJLMNQUVWXZ",
+                "calls": {
+                  "69": "T"
+                }
+              },
+              {
+                "order": "KGYPTOSABCDEFRHIJLMNQUVWXZ",
+                "calls": {
+                  "69": "S"
+                }
+              },
+              {
+                "order": "KRVPTOSABCDEFGHIJLMNQUYWXZ",
+                "calls": {
+                  "69": "T",
+                  "70": "S"
+                }
+              },
+              {
+                "order": "KRYVTOSABCDEFGHIJLMNQUPWXZ",
+                "calls": {
+                  "70": "T"
+                }
+              },
+              {
+                "order": "KRYPDOSABCTEFGHIJLMNQUVWXZ",
+                "calls": {
+                  "68": "A",
+                  "69": "T"
+                }
+              },
+              {
+                "order": "KRYPTSOABCDEFGHIJLMNQUVWXZ",
+                "calls": {
+                  "69": "T"
+                }
+              },
+              {
+                "order": "KRYPTOBASCDEFGHIJLMNQUVWXZ",
+                "calls": {
+                  "70": "S"
+                }
+              },
+              {
+                "order": "KRYPTOFABCDESGHIJLMNQUVWXZ",
+                "calls": {
+                  "69": "S"
+                }
+              },
+              {
+                "order": "KRYPTOJABCDEFGHISLMNQUVWXZ",
+                "calls": {
+                  "70": "T"
+                }
+              },
+              {
+                "order": "KRYPTOMABCDEFGHIJLSNQUVWXZ",
+                "calls": {
+                  "69": "T",
+                  "70": "S"
+                }
+              },
+              {
+                "order": "KRYPTOUABCDEFGHIJLMNQSVWXZ",
+                "calls": {
+                  "70": "S"
+                }
+              },
+              {
+                "order": "KRYPTOVABCDEFGHIJLMNQUSWXZ",
+                "calls": {
+                  "70": "S"
+                }
+              },
+              {
+                "order": "KRYPTOSABCMEFGHIJLDNQUVWXZ",
+                "calls": {
+                  "70": "S"
+                }
+              },
+              {
+                "order": "KRYPTOSABCDELGHIJFMNQUVWXZ",
+                "calls": {
+                  "68": "A"
+                }
+              },
+              {
+                "order": "KRYPTOSABCDEFHGIJLMNQUVWXZ",
+                "calls": {
+                  "67": "E"
+                }
+              },
+              {
+                "order": "KRYPTOSABCDEFGHIVLMNQUJWXZ",
+                "calls": {
+                  "70": "T"
+                }
+              },
+              {
+                "order": "KRYPTOSABCDEFGHIJVMNQULWXZ",
+                "calls": {
+                  "67": "E"
+                }
+              },
+              {
+                "order": "KRYPTOSABCDEFGHIJZMNQUVWXL",
+                "calls": {
+                  "68": "A"
+                }
+              },
+              {
+                "order": "KRYPTOSABCDEFGHIJLQNMUVWXZ",
+                "calls": {
+                  "70": "T"
+                }
+              },
+              {
+                "order": "KRYPTOSABCDEFGHIJLVNQUMWXZ",
+                "calls": {
+                  "70": "S"
+                }
+              }
+            ],
+            "hits": 0
+          },
+          "any": {
+            "layers": [
+              {
+                "distance": 0,
+                "tested": 1,
+                "linear": 0,
+                "keys": 0,
+                "done": true
+              },
+              {
+                "distance": 1,
+                "tested": 325,
+                "linear": 1,
+                "keys": 0,
+                "done": true
+              },
+              {
+                "distance": 2,
+                "tested": 50050,
+                "linear": 436,
+                "keys": 0,
+                "done": true
+              },
+              {
+                "distance": 3,
+                "tested": 4858750,
+                "linear": 62619,
+                "keys": 0,
+                "done": true
+              },
+              {
+                "distance": 4,
+                "tested": 5090874,
+                "linear": 154672,
+                "keys": 0,
+                "done": false
+              }
+            ],
+            "offset_counts": [
+              4,
+              13
+            ]
+          },
+          "adjacent": {
+            "layers": [
+              {
+                "distance": 0,
+                "tested": 1,
+                "linear": 0,
+                "keys": 0,
+                "done": true
+              },
+              {
+                "distance": 1,
+                "tested": 25,
+                "linear": 0,
+                "keys": 0,
+                "done": true
+              },
+              {
+                "distance": 2,
+                "tested": 324,
+                "linear": 2,
+                "keys": 0,
+                "done": true
+              },
+              {
+                "distance": 3,
+                "tested": 2899,
+                "linear": 33,
+                "keys": 0,
+                "done": true
+              },
+              {
+                "distance": 4,
+                "tested": 20124,
+                "linear": 312,
+                "keys": 0,
+                "done": true
+              },
+              {
+                "distance": 5,
+                "tested": 115480,
+                "linear": 2079,
+                "keys": 0,
+                "done": true
+              },
+              {
+                "distance": 6,
+                "tested": 570050,
+                "linear": 10945,
+                "keys": 0,
+                "done": true
+              },
+              {
+                "distance": 7,
+                "tested": 2487421,
+                "linear": 48923,
+                "keys": 0,
+                "done": true
+              },
+              {
+                "distance": 8,
+                "tested": 6803676,
+                "linear": 132710,
+                "keys": 0,
+                "done": false
+              }
+            ],
+            "offset_counts": [
+              4,
+              13
+            ]
+          }
+        }
+      }
+    },
+    "positive1": {
+      "cipher": "RFYAQQOOSSRVZFEUXRFZUFAFODPDAGIXSFRQLFYRYQSFEWAPAWZQSGIQUVOWWDFXCTWOAUWQVEXWSXSBZQAIQCBRSVZXEWABJ",
+      "tests": {
+        "standard": {
+          "front": {
+            "checked": 326,
+            "incompatible": 3,
+            "direct": [
+              {
+                "order": "WBCDEFGHIJKLMNOPQRSTUVAXYZ",
+                "calls": {
+                  "69": "T"
+                }
+              },
+              {
+                "order": "ABCDSFGHIJKLMNOPQRETUVWXYZ",
+                "calls": {
+                  "69": "S"
+                }
+              },
+              {
+                "order": "ABCDEGFHIJKLMNOPQRSTUVWXYZ",
+                "calls": {
+                  "70": "S"
+                }
+              },
+              {
+                "order": "ABCDEKGHIJFLMNOPQRSTUVWXYZ",
+                "calls": {
+                  "70": "T"
+                }
+              },
+              {
+                "order": "ABCDELGHIJKFMNOPQRSTUVWXYZ",
+                "calls": {
+                  "67": "E"
+                }
+              },
+              {
+                "order": "ABCDEYGHIJKLMNOPQRSTUVWXFZ",
+                "calls": {
+                  "67": "E"
+                }
+              },
+              {
+                "order": "ABCDEFSHIJKLMNOPQRGTUVWXYZ",
+                "calls": {
+                  "69": "T"
+                }
+              },
+              {
+                "order": "ABCDEFGHXJKLMNOPQRSTUVWIYZ",
+                "calls": {
+                  "68": "A"
+                }
+              },
+              {
+                "order": "ABCDEFGHYJKLMNOPQRSTUVWXIZ",
+                "calls": {
+                  "67": "E"
+                }
+              },
+              {
+                "order": "ABCDEFGHIJOLMNKPQRSTUVWXYZ",
+                "calls": {
+                  "69": "T"
+                }
+              },
+              {
+                "order": "ABCDEFGHIJKOMNLPQRSTUVWXYZ",
+                "calls": {
+                  "68": "A"
+                }
+              },
+              {
+                "order": "ABCDEFGHIJKLMONPQRSTUVWXYZ",
+                "calls": {
+                  "70": "S"
+                }
+              },
+              {
+                "order": "ABCDEFGHIJKLMNOPQUSTRVWXYZ",
+                "calls": {
+                  "70": "S"
+                }
+              },
+              {
+                "order": "ABCDEFGHIJKLMNOPQRTSUVWXYZ",
+                "calls": {
+                  "69": "T"
+                }
+              },
+              {
+                "order": "ABCDEFGHIJKLMNOPQRVTUSWXYZ",
+                "calls": {
+                  "70": "S"
+                }
+              },
+              {
+                "order": "ABCDEFGHIJKLMNOPQRSTVUWXYZ",
+                "calls": {
+                  "70": "T"
+                }
+              },
+              {
+                "order": "ABCDEFGHIJKLMNOPQRSTWVUXYZ",
+                "calls": {
+                  "67": "E"
+                }
+              }
+            ],
+            "hits": 0
+          },
+          "any": {
+            "layers": [
+              {
+                "distance": 0,
+                "tested": 1,
+                "linear": 1,
+                "keys": 2,
+                "done": true
+              }
+            ],
+            "offset_counts": [
+              4,
+              13
+            ],
+            "tables": 1,
+            "minimum": 0,
+            "domains": {
+              "1": "DFGIJMPQUVWXYZ",
+              "2": "ADFGJMPQUVWXYZ",
+              "3": "DFGJMPQUVWXYZ",
+              "4": "H",
+              "5": "DFGJLMPQUVWXYZ",
+              "6": "H",
+              "7": "L",
+              "8": "DFGJMPQUVWXYZ",
+              "9": "L",
+              "10": "DFGJMPQUVWXYZ",
+              "11": "O",
+              "12": "DFGJMPQUVWXYZ",
+              "13": "DFGJMPQUVWXYZ",
+              "14": "NT",
+              "15": "L",
+              "16": "DFGJMPQUVWXYZ",
+              "17": "DFGIJMPQUVWXYZ",
+              "18": "DFGJMPQUVWXYZ",
+              "19": "H",
+              "20": "ADFGJMPQUVWXYZ",
+              "21": "DFGJMPQUVWXYZ",
+              "35": "O",
+              "36": "DFGJMPQUVWXYZ",
+              "37": "DFGIJMPQUVWXYZ",
+              "38": "E",
+              "39": "N",
+              "40": "DFGJMPQUVWXYZ",
+              "41": "DEFGJMPQUVWXYZ",
+              "42": "H",
+              "43": "S",
+              "44": "T",
+              "45": "R",
+              "46": "C",
+              "47": "ADFGJMPQUVWXYZ",
+              "48": "T",
+              "49": "B",
+              "50": "DFGHJMPQUVWXYZ",
+              "51": "DFGJMPQUVWXYZ",
+              "52": "DFGJMPQUVWXYZ",
+              "53": "DFGJMPQUVWXYZ",
+              "54": "DFGJMPQUVWXYZ",
+              "55": "DFGJMPQUVWXYZ",
+              "56": "DFGJMPQUVWXYZ",
+              "57": "DFGJMPQUVWXYZ",
+              "58": "DFGJMPQUVWXYZ",
+              "59": "A",
+              "60": "DFGJMPQUVWXYZ",
+              "61": "B",
+              "62": "B",
+              "63": "C",
+              "75": "DFGJMPQUVWXYZ",
+              "76": "DFGIJMPQUVWXYZ",
+              "77": "DFGJLMPQUVWXYZ",
+              "78": "R",
+              "79": "E",
+              "80": "DFGJMPQUVWXYZ",
+              "81": "DFGJMPQUVWXYZ",
+              "82": "DFGJMPQUVWXYZ",
+              "83": "E",
+              "84": "DFGJMPQUVWXYZ",
+              "85": "S",
+              "86": "CDFGJMPQUVWXYZ",
+              "87": "DFGIJMPQUVWXYZ",
+              "88": "R",
+              "89": "ADFGJMPQUVWXYZ",
+              "90": "N",
+              "91": "DFGJMPQUVWXYZ",
+              "92": "N",
+              "93": "R",
+              "94": "C",
+              "95": "ST",
+              "96": "B",
+              "97": "O"
+            },
+            "forced": {
+              "4": "H",
+              "6": "H",
+              "7": "L",
+              "9": "L",
+              "11": "O",
+              "15": "L",
+              "19": "H",
+              "35": "O",
+              "38": "E",
+              "39": "N",
+              "42": "H",
+              "43": "S",
+              "44": "T",
+              "45": "R",
+              "46": "C",
+              "48": "T",
+              "49": "B",
+              "59": "A",
+              "61": "B",
+              "62": "B",
+              "63": "C",
+              "78": "R",
+              "79": "E",
+              "83": "E",
+              "85": "S",
+              "88": "R",
+              "90": "N",
+              "92": "N",
+              "93": "R",
+              "94": "C",
+              "96": "B",
+              "97": "O"
+            },
+            "counts": {
+              "36O": 0,
+              "36I": 0,
+              "LAN": 0,
+              "IN": 0,
+              "78N": 0,
+              "same": 0
+            }
+          },
+          "adjacent": {
+            "layers": [
+              {
+                "distance": 0,
+                "tested": 1,
+                "linear": 1,
+                "keys": 2,
+                "done": true
+              }
+            ],
+            "offset_counts": [
+              4,
+              13
+            ],
+            "tables": 1,
+            "minimum": 0,
+            "domains": {
+              "1": "DFGIJMPQUVWXYZ",
+              "2": "ADFGJMPQUVWXYZ",
+              "3": "DFGJMPQUVWXYZ",
+              "4": "H",
+              "5": "DFGJLMPQUVWXYZ",
+              "6": "H",
+              "7": "L",
+              "8": "DFGJMPQUVWXYZ",
+              "9": "L",
+              "10": "DFGJMPQUVWXYZ",
+              "11": "O",
+              "12": "DFGJMPQUVWXYZ",
+              "13": "DFGJMPQUVWXYZ",
+              "14": "NT",
+              "15": "L",
+              "16": "DFGJMPQUVWXYZ",
+              "17": "DFGIJMPQUVWXYZ",
+              "18": "DFGJMPQUVWXYZ",
+              "19": "H",
+              "20": "ADFGJMPQUVWXYZ",
+              "21": "DFGJMPQUVWXYZ",
+              "35": "O",
+              "36": "DFGJMPQUVWXYZ",
+              "37": "DFGIJMPQUVWXYZ",
+              "38": "E",
+              "39": "N",
+              "40": "DFGJMPQUVWXYZ",
+              "41": "DEFGJMPQUVWXYZ",
+              "42": "H",
+              "43": "S",
+              "44": "T",
+              "45": "R",
+              "46": "C",
+              "47": "ADFGJMPQUVWXYZ",
+              "48": "T",
+              "49": "B",
+              "50": "DFGHJMPQUVWXYZ",
+              "51": "DFGJMPQUVWXYZ",
+              "52": "DFGJMPQUVWXYZ",
+              "53": "DFGJMPQUVWXYZ",
+              "54": "DFGJMPQUVWXYZ",
+              "55": "DFGJMPQUVWXYZ",
+              "56": "DFGJMPQUVWXYZ",
+              "57": "DFGJMPQUVWXYZ",
+              "58": "DFGJMPQUVWXYZ",
+              "59": "A",
+              "60": "DFGJMPQUVWXYZ",
+              "61": "B",
+              "62": "B",
+              "63": "C",
+              "75": "DFGJMPQUVWXYZ",
+              "76": "DFGIJMPQUVWXYZ",
+              "77": "DFGJLMPQUVWXYZ",
+              "78": "R",
+              "79": "E",
+              "80": "DFGJMPQUVWXYZ",
+              "81": "DFGJMPQUVWXYZ",
+              "82": "DFGJMPQUVWXYZ",
+              "83": "E",
+              "84": "DFGJMPQUVWXYZ",
+              "85": "S",
+              "86": "CDFGJMPQUVWXYZ",
+              "87": "DFGIJMPQUVWXYZ",
+              "88": "R",
+              "89": "ADFGJMPQUVWXYZ",
+              "90": "N",
+              "91": "DFGJMPQUVWXYZ",
+              "92": "N",
+              "93": "R",
+              "94": "C",
+              "95": "ST",
+              "96": "B",
+              "97": "O"
+            },
+            "forced": {
+              "4": "H",
+              "6": "H",
+              "7": "L",
+              "9": "L",
+              "11": "O",
+              "15": "L",
+              "19": "H",
+              "35": "O",
+              "38": "E",
+              "39": "N",
+              "42": "H",
+              "43": "S",
+              "44": "T",
+              "45": "R",
+              "46": "C",
+              "48": "T",
+              "49": "B",
+              "59": "A",
+              "61": "B",
+              "62": "B",
+              "63": "C",
+              "78": "R",
+              "79": "E",
+              "83": "E",
+              "85": "S",
+              "88": "R",
+              "90": "N",
+              "92": "N",
+              "93": "R",
+              "94": "C",
+              "96": "B",
+              "97": "O"
+            },
+            "counts": {
+              "36O": 0,
+              "36I": 0,
+              "LAN": 0,
+              "IN": 0,
+              "78N": 0,
+              "same": 0
+            }
+          }
+        },
+        "kryptos": {
+          "front": {
+            "checked": 326,
+            "incompatible": 2,
+            "direct": [
+              {
+                "order": "SRYPTOKABCDEFGHIJLMNQUVWXZ",
+                "calls": {
+                  "70": "S"
+                }
+              },
+              {
+                "order": "FRYPTOSABCDEKGHIJLMNQUVWXZ",
+                "calls": {
+                  "67": "E"
+                }
+              },
+              {
+                "order": "KUYPTOSABCDEFGHIJLMNQRVWXZ",
+                "calls": {
+                  "70": "S"
+                }
+              },
+              {
+                "order": "KWYPTOSABCDEFGHIJLMNQUVRXZ",
+                "calls": {
+                  "67": "E"
+                }
+              },
+              {
+                "order": "KRYFTOSABCDEPGHIJLMNQUVWXZ",
+                "calls": {
+                  "70": "T"
+                }
+              },
+              {
+                "order": "KRYPTASOBCDEFGHIJLMNQUVWXZ",
+                "calls": {
+                  "70": "S"
+                }
+              },
+              {
+                "order": "KRYPTHSABCDEFGOIJLMNQUVWXZ",
+                "calls": {
+                  "68": "A"
+                }
+              },
+              {
+                "order": "KRYPTNSABCDEFGHIJLMOQUVWXZ",
+                "calls": {
+                  "69": "T"
+                }
+              },
+              {
+                "order": "KRYPTUSABCDEFGHIJLMNQOVWXZ",
+                "calls": {
+                  "70": "S"
+                }
+              },
+              {
+                "order": "KRYPTOCABSDEFGHIJLMNQUVWXZ",
+                "calls": {
+                  "69": "T"
+                }
+              },
+              {
+                "order": "KRYPTOEABCDSFGHIJLMNQUVWXZ",
+                "calls": {
+                  "69": "S"
+                }
+              },
+              {
+                "order": "KRYPTOVABCDEFGHIJLMNQUSWXZ",
+                "calls": {
+                  "69": "T"
+                }
+              },
+              {
+                "order": "KRYPTOSBACDEFGHIJLMNQUVWXZ",
+                "calls": {
+                  "69": "S"
+                }
+              },
+              {
+                "order": "KRYPTOSUBCDEFGHIJLMNQAVWXZ",
+                "calls": {
+                  "69": "T"
+                }
+              },
+              {
+                "order": "KRYPTOSABIDEFGHCJLMNQUVWXZ",
+                "calls": {
+                  "67": "E"
+                }
+              },
+              {
+                "order": "KRYPTOSABCFEDGHIJLMNQUVWXZ",
+                "calls": {
+                  "70": "S"
+                }
+              },
+              {
+                "order": "KRYPTOSABCDEGFHIJLMNQUVWXZ",
+                "calls": {
+                  "67": "E"
+                }
+              },
+              {
+                "order": "KRYPTOSABCDENGHIJLMFQUVWXZ",
+                "calls": {
+                  "69": "T"
+                }
+              },
+              {
+                "order": "KRYPTOSABCDEFGUIJLMNQHVWXZ",
+                "calls": {
+                  "70": "T"
+                }
+              },
+              {
+                "order": "KRYPTOSABCDEFGHWJLMNQUVIXZ",
+                "calls": {
+                  "67": "E"
+                }
+              },
+              {
+                "order": "KRYPTOSABCDEFGHIJXMNQUVWLZ",
+                "calls": {
+                  "68": "A"
+                }
+              }
+            ],
+            "hits": 0
+          },
+          "any": {
+            "layers": [
+              {
+                "distance": 0,
+                "tested": 1,
+                "linear": 0,
+                "keys": 0,
+                "done": true
+              },
+              {
+                "distance": 1,
+                "tested": 325,
+                "linear": 10,
+                "keys": 0,
+                "done": true
+              },
+              {
+                "distance": 2,
+                "tested": 50050,
+                "linear": 1972,
+                "keys": 0,
+                "done": true
+              },
+              {
+                "distance": 3,
+                "tested": 4858750,
+                "linear": 191659,
+                "keys": 0,
+                "done": true
+              },
+              {
+                "distance": 4,
+                "tested": 5090874,
+                "linear": 200898,
+                "keys": 0,
+                "done": false
+              }
+            ],
+            "offset_counts": [
+              4,
+              13
+            ]
+          },
+          "adjacent": {
+            "layers": [
+              {
+                "distance": 0,
+                "tested": 1,
+                "linear": 0,
+                "keys": 0,
+                "done": true
+              },
+              {
+                "distance": 1,
+                "tested": 25,
+                "linear": 0,
+                "keys": 0,
+                "done": true
+              },
+              {
+                "distance": 2,
+                "tested": 324,
+                "linear": 4,
+                "keys": 0,
+                "done": true
+              },
+              {
+                "distance": 3,
+                "tested": 2899,
+                "linear": 51,
+                "keys": 0,
+                "done": true
+              },
+              {
+                "distance": 4,
+                "tested": 20124,
+                "linear": 364,
+                "keys": 0,
+                "done": true
+              },
+              {
+                "distance": 5,
+                "tested": 115480,
+                "linear": 1996,
+                "keys": 0,
+                "done": true
+              },
+              {
+                "distance": 6,
+                "tested": 570050,
+                "linear": 9500,
+                "keys": 0,
+                "done": true
+              },
+              {
+                "distance": 7,
+                "tested": 2487421,
+                "linear": 40989,
+                "keys": 0,
+                "done": true
+              },
+              {
+                "distance": 8,
+                "tested": 6803676,
+                "linear": 112541,
+                "keys": 0,
+                "done": false
+              }
+            ],
+            "offset_counts": [
+              4,
+              13
+            ]
+          }
+        }
+      }
+    },
+    "positive2": {
+      "cipher": "TSWXJNDCPCHKDVSFIUFFMMKMSDQZAJHZPPWHUNSHWUPPOMMOCDVXKEOFANHQHWUPRFQCWWOVDXESACEMVXEHDHQFDDFGOMBAE",
+      "tests": {
+        "standard": {
+          "front": {
+            "checked": 326,
+            "incompatible": 0,
+            "direct": [
+              {
+                "order": "AWCDEFGHIJKLMNOPQRSTUVBXYZ",
+                "calls": {
+                  "69": "S"
+                }
+              },
+              {
+                "order": "ABHDEFGCIJKLMNOPQRSTUVWXYZ",
+                "calls": {
+                  "68": "A"
+                }
+              },
+              {
+                "order": "ABCWEFGHIJKLMNOPQRSTUVDXYZ",
+                "calls": {
+                  "70": "T"
+                }
+              },
+              {
+                "order": "ABCDSFGHIJKLMNOPQRETUVWXYZ",
+                "calls": {
+                  "70": "S"
+                }
+              },
+              {
+                "order": "ABCDEFMHIJKLGNOPQRSTUVWXYZ",
+                "calls": {
+                  "69": "T"
+                }
+              },
+              {
+                "order": "ABCDEFPHIJKLMNOGQRSTUVWXYZ",
+                "calls": {
+                  "69": "T",
+                  "70": "S"
+                }
+              },
+              {
+                "order": "ABCDEFWHIJKLMNOPQRSTUVGXYZ",
+                "calls": {
+                  "70": "S"
+                }
+              },
+              {
+                "order": "ABCDEFGSIJKLMNOPQRHTUVWXYZ",
+                "calls": {
+                  "67": "E"
+                }
+              },
+              {
+                "order": "ABCDEFGHIJZLMNOPQRSTUVWXYK",
+                "calls": {
+                  "68": "A"
+                }
+              },
+              {
+                "order": "ABCDEFGHIJKLTNOPQRSMUVWXYZ",
+                "calls": {
+                  "69": "T"
+                }
+              },
+              {
+                "order": "ABCDEFGHIJKLMQOPNRSTUVWXYZ",
+                "calls": {
+                  "67": "E"
+                }
+              },
+              {
+                "order": "ABCDEFGHIJKLMNPOQRSTUVWXYZ",
+                "calls": {
+                  "69": "S"
+                }
+              },
+              {
+                "order": "ABCDEFGHIJKLMNOTQRSPUVWXYZ",
+                "calls": {
+                  "69": "T",
+                  "70": "S"
+                }
+              },
+              {
+                "order": "ABCDEFGHIJKLMNOYQRSTUVWXPZ",
+                "calls": {
+                  "70": "T"
+                }
+              },
+              {
+                "order": "ABCDEFGHIJKLMNOPQRUTSVWXYZ",
+                "calls": {
+                  "69": "T"
+                }
+              },
+              {
+                "order": "ABCDEFGHIJKLMNOPQRSTUVYXWZ",
+                "calls": {
+                  "69": "T"
+                }
+              },
+              {
+                "order": "ABCDEFGHIJKLMNOPQRSTUVWXZY",
+                "calls": {
+                  "68": "A"
+                }
+              }
+            ],
+            "hits": 0
+          },
+          "any": {
+            "layers": [
+              {
+                "distance": 0,
+                "tested": 1,
+                "linear": 0,
+                "keys": 0,
+                "done": true
+              },
+              {
+                "distance": 1,
+                "tested": 325,
+                "linear": 9,
+                "keys": 2,
+                "done": true
+              }
+            ],
+            "offset_counts": [
+              4,
+              13
+            ],
+            "tables": 1,
+            "minimum": 1,
+            "domains": {
+              "1": "DFGJMPQUVWXYZ",
+              "2": "S",
+              "3": "T",
+              "4": "L",
+              "5": "DFGJMPQUVWXYZ",
+              "6": "R",
+              "7": "DFGJMPQUVWXYZ",
+              "8": "DFGJMPQUVWXYZ",
+              "9": "S",
+              "10": "E",
+              "11": "DFGIJMPQUVWXYZ",
+              "12": "S",
+              "13": "DFGIJMPQUVWXYZ",
+              "14": "A",
+              "15": "L",
+              "16": "R",
+              "17": "DFGJMPQUVWXYZ",
+              "18": "DFGJMPQUVWXYZ",
+              "19": "DFGJMPQUVWXYZ",
+              "20": "T",
+              "21": "O",
+              "35": "L",
+              "36": "K",
+              "37": "H",
+              "38": "ADFGJMPQUVWXYZ",
+              "39": "B",
+              "40": "DFGJMPQUVWXYZ",
+              "41": "RT",
+              "42": "DFGJMPQUVWXYZ",
+              "43": "S",
+              "44": "T",
+              "45": "DFGJMPQUVWXYZ",
+              "46": "DFGJMPQUVWXYZ",
+              "47": "K",
+              "48": "DFGJMPQUVWXYZ",
+              "49": "DFGJMPQUVWXYZ",
+              "50": "A",
+              "51": "S",
+              "52": "DFGJMPQUVWXYZ",
+              "53": "DFGJMPQUVWXYZ",
+              "54": "E",
+              "55": "B",
+              "56": "O",
+              "57": "DFGJMPQUVWXYZ",
+              "58": "H",
+              "59": "DFGJMPQUVWXYZ",
+              "60": "C",
+              "61": "DFGJMPQUVWXYZ",
+              "62": "DFGIJMPQUVWXYZ",
+              "63": "R",
+              "75": "N",
+              "76": "DFGJMPQUVWXYZ",
+              "77": "HK",
+              "78": "DFGJMPQUVWXYZ",
+              "79": "B",
+              "80": "S",
+              "81": "S",
+              "82": "DFGJMPQUVWXYZ",
+              "83": "DFGJMPQUVWXYZ",
+              "84": "DFGJMPQUVWXYZ",
+              "85": "E",
+              "86": "DFGJMNPQUVWXYZ",
+              "87": "R",
+              "88": "DFGJMPQUVWXYZ",
+              "89": "DFGJMPQUVWXYZ",
+              "90": "O",
+              "91": "DFGIJMPQUVWXYZ",
+              "92": "DFGJMPQUVWXYZ",
+              "93": "DFGJMPQUVWXYZ",
+              "94": "DFGJMPQUVWXYZ",
+              "95": "CS",
+              "96": "C",
+              "97": "R"
+            },
+            "forced": {
+              "2": "S",
+              "3": "T",
+              "4": "L",
+              "6": "R",
+              "9": "S",
+              "10": "E",
+              "12": "S",
+              "14": "A",
+              "15": "L",
+              "16": "R",
+              "20": "T",
+              "21": "O",
+              "35": "L",
+              "36": "K",
+              "37": "H",
+              "39": "B",
+              "43": "S",
+              "44": "T",
+              "47": "K",
+              "50": "A",
+              "51": "S",
+              "54": "E",
+              "55": "B",
+              "56": "O",
+              "58": "H",
+              "60": "C",
+              "63": "R",
+              "75": "N",
+              "79": "B",
+              "80": "S",
+              "81": "S",
+              "85": "E",
+              "87": "R",
+              "90": "O",
+              "96": "C",
+              "97": "R"
+            },
+            "counts": {
+              "36O": 0,
+              "36I": 0,
+              "LAN": 0,
+              "IN": 0,
+              "78N": 0,
+              "same": 0
+            }
+          },
+          "adjacent": {
+            "layers": [
+              {
+                "distance": 0,
+                "tested": 1,
+                "linear": 0,
+                "keys": 0,
+                "done": true
+              },
+              {
+                "distance": 1,
+                "tested": 25,
+                "linear": 0,
+                "keys": 0,
+                "done": true
+              },
+              {
+                "distance": 2,
+                "tested": 324,
+                "linear": 1,
+                "keys": 0,
+                "done": true
+              },
+              {
+                "distance": 3,
+                "tested": 2899,
+                "linear": 22,
+                "keys": 2,
+                "done": true
+              }
+            ],
+            "offset_counts": [
+              4,
+              13
+            ],
+            "tables": 1,
+            "minimum": 3,
+            "domains": {
+              "1": "DFGJMPQUVWXYZ",
+              "2": "S",
+              "3": "T",
+              "4": "L",
+              "5": "DFGJMPQUVWXYZ",
+              "6": "R",
+              "7": "DFGJMPQUVWXYZ",
+              "8": "DFGJMPQUVWXYZ",
+              "9": "S",
+              "10": "E",
+              "11": "DFGIJMPQUVWXYZ",
+              "12": "S",
+              "13": "DFGIJMPQUVWXYZ",
+              "14": "A",
+              "15": "L",
+              "16": "R",
+              "17": "DFGJMPQUVWXYZ",
+              "18": "DFGJMPQUVWXYZ",
+              "19": "DFGJMPQUVWXYZ",
+              "20": "T",
+              "21": "O",
+              "35": "L",
+              "36": "K",
+              "37": "H",
+              "38": "ADFGJMPQUVWXYZ",
+              "39": "B",
+              "40": "DFGJMPQUVWXYZ",
+              "41": "RT",
+              "42": "DFGJMPQUVWXYZ",
+              "43": "S",
+              "44": "T",
+              "45": "DFGJMPQUVWXYZ",
+              "46": "DFGJMPQUVWXYZ",
+              "47": "K",
+              "48": "DFGJMPQUVWXYZ",
+              "49": "DFGJMPQUVWXYZ",
+              "50": "A",
+              "51": "S",
+              "52": "DFGJMPQUVWXYZ",
+              "53": "DFGJMPQUVWXYZ",
+              "54": "E",
+              "55": "B",
+              "56": "O",
+              "57": "DFGJMPQUVWXYZ",
+              "58": "H",
+              "59": "DFGJMPQUVWXYZ",
+              "60": "C",
+              "61": "DFGJMPQUVWXYZ",
+              "62": "DFGIJMPQUVWXYZ",
+              "63": "R",
+              "75": "N",
+              "76": "DFGJMPQUVWXYZ",
+              "77": "HK",
+              "78": "DFGJMPQUVWXYZ",
+              "79": "B",
+              "80": "S",
+              "81": "S",
+              "82": "DFGJMPQUVWXYZ",
+              "83": "DFGJMPQUVWXYZ",
+              "84": "DFGJMPQUVWXYZ",
+              "85": "E",
+              "86": "DFGJMNPQUVWXYZ",
+              "87": "R",
+              "88": "DFGJMPQUVWXYZ",
+              "89": "DFGJMPQUVWXYZ",
+              "90": "O",
+              "91": "DFGIJMPQUVWXYZ",
+              "92": "DFGJMPQUVWXYZ",
+              "93": "DFGJMPQUVWXYZ",
+              "94": "DFGJMPQUVWXYZ",
+              "95": "CS",
+              "96": "C",
+              "97": "R"
+            },
+            "forced": {
+              "2": "S",
+              "3": "T",
+              "4": "L",
+              "6": "R",
+              "9": "S",
+              "10": "E",
+              "12": "S",
+              "14": "A",
+              "15": "L",
+              "16": "R",
+              "20": "T",
+              "21": "O",
+              "35": "L",
+              "36": "K",
+              "37": "H",
+              "39": "B",
+              "43": "S",
+              "44": "T",
+              "47": "K",
+              "50": "A",
+              "51": "S",
+              "54": "E",
+              "55": "B",
+              "56": "O",
+              "58": "H",
+              "60": "C",
+              "63": "R",
+              "75": "N",
+              "79": "B",
+              "80": "S",
+              "81": "S",
+              "85": "E",
+              "87": "R",
+              "90": "O",
+              "96": "C",
+              "97": "R"
+            },
+            "counts": {
+              "36O": 0,
+              "36I": 0,
+              "LAN": 0,
+              "IN": 0,
+              "78N": 0,
+              "same": 0
+            }
+          }
+        },
+        "kryptos": {
+          "front": {
+            "checked": 326,
+            "incompatible": 0,
+            "direct": [
+              {
+                "order": "PRYKTOSABCDEFGHIJLMNQUVWXZ",
+                "calls": {
+                  "68": "A"
+                }
+              },
+              {
+                "order": "JRYPTOSABCDEFGHIKLMNQUVWXZ",
+                "calls": {
+                  "68": "A"
+                }
+              },
+              {
+                "order": "KSYPTORABCDEFGHIJLMNQUVWXZ",
+                "calls": {
+                  "69": "T"
+                }
+              },
+              {
+                "order": "KRYNTOSABCDEFGHIJLMPQUVWXZ",
+                "calls": {
+                  "69": "S"
+                }
+              },
+              {
+                "order": "KRYZTOSABCDEFGHIJLMNQUVWXP",
+                "calls": {
+                  "70": "T"
+                }
+              },
+              {
+                "order": "KRYPTSOABCDEFGHIJLMNQUVWXZ",
+                "calls": {
+                  "70": "S"
+                }
+              },
+              {
+                "order": "KRYPTOEABCDSFGHIJLMNQUVWXZ",
+                "calls": {
+                  "70": "T"
+                }
+              },
+              {
+                "order": "KRYPTOMABCDEFGHIJLSNQUVWXZ",
+                "calls": {
+                  "67": "E"
+                }
+              },
+              {
+                "order": "KRYPTOXABCDEFGHIJLMNQUVWSZ",
+                "calls": {
+                  "70": "T"
+                }
+              },
+              {
+                "order": "KRYPTOSZBCDEFGHIJLMNQUVWXA",
+                "calls": {
+                  "68": "A"
+                }
+              },
+              {
+                "order": "KRYPTOSAHCDEFGBIJLMNQUVWXZ",
+                "calls": {
+                  "67": "E"
+                }
+              },
+              {
+                "order": "KRYPTOSABUDEFGHIJLMNQCVWXZ",
+                "calls": {
+                  "68": "A"
+                }
+              },
+              {
+                "order": "KRYPTOSABCDMFGHIJLENQUVWXZ",
+                "calls": {
+                  "69": "S"
+                }
+              },
+              {
+                "order": "KRYPTOSABCDEFGHIJWMNQUVLXZ",
+                "calls": {
+                  "70": "T"
+                }
+              },
+              {
+                "order": "KRYPTOSABCDEFGHIJLNMQUVWXZ",
+                "calls": {
+                  "67": "E"
+                }
+              },
+              {
+                "order": "KRYPTOSABCDEFGHIJLXNQUVWMZ",
+                "calls": {
+                  "69": "S"
+                }
+              },
+              {
+                "order": "KRYPTOSABCDEFGHIJLMNWUVQXZ",
+                "calls": {
+                  "70": "S"
+                }
+              },
+              {
+                "order": "KRYPTOSABCDEFGHIJLMNXUVWQZ",
+                "calls": {
+                  "67": "E"
+                }
+              },
+              {
+                "order": "KRYPTOSABCDEFGHIJLMNQWVUXZ",
+                "calls": {
+                  "69": "S"
+                }
+              }
+            ],
+            "hits": 0
+          },
+          "any": {
+            "layers": [
+              {
+                "distance": 0,
+                "tested": 1,
+                "linear": 0,
+                "keys": 0,
+                "done": true
+              },
+              {
+                "distance": 1,
+                "tested": 325,
+                "linear": 1,
+                "keys": 0,
+                "done": true
+              },
+              {
+                "distance": 2,
+                "tested": 50050,
+                "linear": 439,
+                "keys": 0,
+                "done": true
+              },
+              {
+                "distance": 3,
+                "tested": 4858750,
+                "linear": 64430,
+                "keys": 0,
+                "done": true
+              },
+              {
+                "distance": 4,
+                "tested": 5090874,
+                "linear": 176734,
+                "keys": 0,
+                "done": false
+              }
+            ],
+            "offset_counts": [
+              4,
+              13
+            ]
+          },
+          "adjacent": {
+            "layers": [
+              {
+                "distance": 0,
+                "tested": 1,
+                "linear": 0,
+                "keys": 0,
+                "done": true
+              },
+              {
+                "distance": 1,
+                "tested": 25,
+                "linear": 0,
+                "keys": 0,
+                "done": true
+              },
+              {
+                "distance": 2,
+                "tested": 324,
+                "linear": 3,
+                "keys": 0,
+                "done": true
+              },
+              {
+                "distance": 3,
+                "tested": 2899,
+                "linear": 39,
+                "keys": 0,
+                "done": true
+              },
+              {
+                "distance": 4,
+                "tested": 20124,
+                "linear": 317,
+                "keys": 0,
+                "done": true
+              },
+              {
+                "distance": 5,
+                "tested": 115480,
+                "linear": 2014,
+                "keys": 0,
+                "done": true
+              },
+              {
+                "distance": 6,
+                "tested": 570050,
+                "linear": 10550,
+                "keys": 0,
+                "done": true
+              },
+              {
+                "distance": 7,
+                "tested": 2487421,
+                "linear": 47241,
+                "keys": 0,
+                "done": true
+              },
+              {
+                "distance": 8,
+                "tested": 6803676,
+                "linear": 129647,
+                "keys": 0,
+                "done": false
+              }
+            ],
+            "offset_counts": [
+              4,
+              13
+            ]
+          }
+        }
+      }
+    },
+    "shuffle_real": {
+      "cipher": "URDUIKZISZLWADOBBLBOWFLRVQQPRNGKSSXKBDQUGXSSEKNGTITJSIKJCATWAKRNYPVTTMZFPKOFCUFUTJLBWZWHAOUHEKGOQ",
+      "tests": {
+        "standard": {
+          "front": {
+            "checked": 326,
+            "incompatible": 30,
+            "direct": [
+              {
+                "order": "ABCDEFGHIJKLMNOPQRSTUVWXYZ",
+                "calls": {
+                  "64": "H",
+                  "69": "T"
+                }
+              },
+              {
+                "order": "BACDEFGHIJKLMNOPQRSTUVWXYZ",
+                "calls": {
+                  "64": "H",
+                  "69": "T"
+                }
+              },
+              {
+                "order": "CBADEFGHIJKLMNOPQRSTUVWXYZ",
+                "calls": {
+                  "64": "H",
+                  "69": "T"
+                }
+              },
+              {
+                "order": "DBCAEFGHIJKLMNOPQRSTUVWXYZ",
+                "calls": {
+                  "64": "H",
+                  "69": "T"
+                }
+              },
+              {
+                "order": "EBCDAFGHIJKLMNOPQRSTUVWXYZ",
+                "calls": {
+                  "64": "H",
+                  "69": "T"
+                }
+              },
+              {
+                "order": "FBCDEAGHIJKLMNOPQRSTUVWXYZ",
+                "calls": {
+                  "64": "H",
+                  "69": "T"
+                }
+              },
+              {
+                "order": "GBCDEFAHIJKLMNOPQRSTUVWXYZ",
+                "calls": {
+                  "64": "H",
+                  "69": "T"
+                }
+              },
+              {
+                "order": "HBCDEFGAIJKLMNOPQRSTUVWXYZ",
+                "calls": {
+                  "64": "H",
+                  "69": "T"
+                }
+              },
+              {
+                "order": "IBCDEFGHAJKLMNOPQRSTUVWXYZ",
+                "calls": {
+                  "64": "H",
+                  "69": "T"
+                }
+              },
+              {
+                "order": "JBCDEFGHIAKLMNOPQRSTUVWXYZ",
+                "calls": {
+                  "64": "H",
+                  "69": "T"
+                }
+              },
+              {
+                "order": "KBCDEFGHIJALMNOPQRSTUVWXYZ",
+                "calls": {
+                  "64": "H",
+                  "69": "T"
+                }
+              },
+              {
+                "order": "LBCDEFGHIJKAMNOPQRSTUVWXYZ",
+                "calls": {
+                  "64": "H",
+                  "69": "T"
+                }
+              },
+              {
+                "order": "MBCDEFGHIJKLANOPQRSTUVWXYZ",
+                "calls": {
+                  "64": "H",
+                  "69": "T"
+                }
+              },
+              {
+                "order": "NBCDEFGHIJKLMAOPQRSTUVWXYZ",
+                "calls": {
+                  "64": "H",
+                  "69": "T"
+                }
+              },
+              {
+                "order": "OBCDEFGHIJKLMNAPQRSTUVWXYZ",
+                "calls": {
+                  "64": "H",
+                  "69": "T"
+                }
+              },
+              {
+                "order": "PBCDEFGHIJKLMNOAQRSTUVWXYZ",
+                "calls": {
+                  "64": "H",
+                  "69": "T"
+                }
+              },
+              {
+                "order": "QBCDEFGHIJKLMNOPARSTUVWXYZ",
+                "calls": {
+                  "64": "H",
+                  "69": "T"
+                }
+              },
+              {
+                "order": "SBCDEFGHIJKLMNOPQRATUVWXYZ",
+                "calls": {
+                  "64": "H"
+                }
+              },
+              {
+                "order": "TBCDEFGHIJKLMNOPQRSAUVWXYZ",
+                "calls": {
+                  "64": "H"
+                }
+              },
+              {
+                "order": "UBCDEFGHIJKLMNOPQRSTAVWXYZ",
+                "calls": {
+                  "64": "H",
+                  "69": "T"
+                }
+              },
+              {
+                "order": "WBCDEFGHIJKLMNOPQRSTUVAXYZ",
+                "calls": {
+                  "64": "H",
+                  "69": "T"
+                }
+              },
+              {
+                "order": "XBCDEFGHIJKLMNOPQRSTUVWAYZ",
+                "calls": {
+                  "64": "H",
+                  "69": "T"
+                }
+              },
+              {
+                "order": "YBCDEFGHIJKLMNOPQRSTUVWXAZ",
+                "calls": {
+                  "64": "H",
+                  "69": "T"
+                }
+              },
+              {
+                "order": "ZBCDEFGHIJKLMNOPQRSTUVWXYA",
+                "calls": {
+                  "64": "H",
+                  "69": "T"
+                }
+              },
+              {
+                "order": "ACBDEFGHIJKLMNOPQRSTUVWXYZ",
+                "calls": {
+                  "64": "H",
+                  "69": "T"
+                }
+              },
+              {
+                "order": "ADCBEFGHIJKLMNOPQRSTUVWXYZ",
+                "calls": {
+                  "64": "H",
+                  "69": "T"
+                }
+              },
+              {
+                "order": "AECDBFGHIJKLMNOPQRSTUVWXYZ",
+                "calls": {
+                  "64": "H",
+                  "69": "T"
+                }
+              },
+              {
+                "order": "AFCDEBGHIJKLMNOPQRSTUVWXYZ",
+                "calls": {
+                  "64": "H",
+                  "69": "T"
+                }
+              },
+              {
+                "order": "AGCDEFBHIJKLMNOPQRSTUVWXYZ",
+                "calls": {
+                  "64": "H",
+                  "69": "T"
+                }
+              },
+              {
+                "order": "AHCDEFGBIJKLMNOPQRSTUVWXYZ",
+                "calls": {
+                  "64": "H",
+                  "69": "T"
+                }
+              },
+              {
+                "order": "AICDEFGHBJKLMNOPQRSTUVWXYZ",
+                "calls": {
+                  "64": "H",
+                  "69": "T"
+                }
+              },
+              {
+                "order": "AJCDEFGHIBKLMNOPQRSTUVWXYZ",
+                "calls": {
+                  "64": "H",
+                  "69": "T"
+                }
+              },
+              {
+                "order": "AKCDEFGHIJBLMNOPQRSTUVWXYZ",
+                "calls": {
+                  "64": "H",
+                  "69": "T"
+                }
+              },
+              {
+                "order": "ALCDEFGHIJKBMNOPQRSTUVWXYZ",
+                "calls": {
+                  "64": "H",
+                  "69": "T"
+                }
+              },
+              {
+                "order": "AMCDEFGHIJKLBNOPQRSTUVWXYZ",
+                "calls": {
+                  "64": "H",
+                  "69": "T"
+                }
+              },
+              {
+                "order": "ANCDEFGHIJKLMBOPQRSTUVWXYZ",
+                "calls": {
+                  "64": "H",
+                  "69": "T"
+                }
+              },
+              {
+                "order": "AOCDEFGHIJKLMNBPQRSTUVWXYZ",
+                "calls": {
+                  "64": "H",
+                  "69": "T"
+                }
+              },
+              {
+                "order": "APCDEFGHIJKLMNOBQRSTUVWXYZ",
+                "calls": {
+                  "64": "H",
+                  "69": "T"
+                }
+              },
+              {
+                "order": "AQCDEFGHIJKLMNOPBRSTUVWXYZ",
+                "calls": {
+                  "64": "H",
+                  "69": "T"
+                }
+              },
+              {
+                "order": "ARCDEFGHIJKLMNOPQBSTUVWXYZ",
+                "calls": {
+                  "64": "H"
+                }
+              },
+              {
+                "order": "ASCDEFGHIJKLMNOPQRBTUVWXYZ",
+                "calls": {
+                  "64": "H"
+                }
+              },
+              {
+                "order": "ATCDEFGHIJKLMNOPQRSBUVWXYZ",
+                "calls": {
+                  "64": "H"
+                }
+              },
+              {
+                "order": "AUCDEFGHIJKLMNOPQRSTBVWXYZ",
+                "calls": {
+                  "64": "H",
+                  "69": "T"
+                }
+              },
+              {
+                "order": "AVCDEFGHIJKLMNOPQRSTUBWXYZ",
+                "calls": {
+                  "64": "H"
+                }
+              },
+              {
+                "order": "AWCDEFGHIJKLMNOPQRSTUVBXYZ",
+                "calls": {
+                  "64": "H",
+                  "69": "T"
+                }
+              },
+              {
+                "order": "AXCDEFGHIJKLMNOPQRSTUVWBYZ",
+                "calls": {
+                  "64": "H",
+                  "69": "T"
+                }
+              },
+              {
+                "order": "AYCDEFGHIJKLMNOPQRSTUVWXBZ",
+                "calls": {
+                  "64": "H",
+                  "69": "T"
+                }
+              },
+              {
+                "order": "AZCDEFGHIJKLMNOPQRSTUVWXYB",
+                "calls": {
+                  "64": "H",
+                  "69": "T"
+                }
+              },
+              {
+                "order": "ABDCEFGHIJKLMNOPQRSTUVWXYZ",
+                "calls": {
+                  "64": "H",
+                  "69": "T"
+                }
+              },
+              {
+                "order": "ABEDCFGHIJKLMNOPQRSTUVWXYZ",
+                "calls": {
+                  "64": "H",
+                  "69": "T"
+                }
+              },
+              {
+                "order": "ABFDECGHIJKLMNOPQRSTUVWXYZ",
+                "calls": {
+                  "64": "H",
+                  "69": "T"
+                }
+              },
+              {
+                "order": "ABGDEFCHIJKLMNOPQRSTUVWXYZ",
+                "calls": {
+                  "64": "H",
+                  "69": "T"
+                }
+              },
+              {
+                "order": "ABHDEFGCIJKLMNOPQRSTUVWXYZ",
+                "calls": {
+                  "64": "H",
+                  "69": "T"
+                }
+              },
+              {
+                "order": "ABIDEFGHCJKLMNOPQRSTUVWXYZ",
+                "calls": {
+                  "64": "H",
+                  "69": "T"
+                }
+              },
+              {
+                "order": "ABJDEFGHICKLMNOPQRSTUVWXYZ",
+                "calls": {
+                  "64": "H",
+                  "69": "T"
+                }
+              },
+              {
+                "order": "ABKDEFGHIJCLMNOPQRSTUVWXYZ",
+                "calls": {
+                  "64": "H",
+                  "69": "T"
+                }
+              },
+              {
+                "order": "ABLDEFGHIJKCMNOPQRSTUVWXYZ",
+                "calls": {
+                  "64": "H",
+                  "69": "T"
+                }
+              },
+              {
+                "order": "ABMDEFGHIJKLCNOPQRSTUVWXYZ",
+                "calls": {
+                  "64": "H",
+                  "69": "T"
+                }
+              },
+              {
+                "order": "ABNDEFGHIJKLMCOPQRSTUVWXYZ",
+                "calls": {
+                  "64": "H",
+                  "69": "T"
+                }
+              },
+              {
+                "order": "ABODEFGHIJKLMNCPQRSTUVWXYZ",
+                "calls": {
+                  "64": "H",
+                  "69": "T"
+                }
+              },
+              {
+                "order": "ABPDEFGHIJKLMNOCQRSTUVWXYZ",
+                "calls": {
+                  "64": "H",
+                  "69": "T"
+                }
+              },
+              {
+                "order": "ABQDEFGHIJKLMNOPCRSTUVWXYZ",
+                "calls": {
+                  "64": "H",
+                  "69": "T"
+                }
+              },
+              {
+                "order": "ABSDEFGHIJKLMNOPQRCTUVWXYZ",
+                "calls": {
+                  "64": "H"
+                }
+              },
+              {
+                "order": "ABTDEFGHIJKLMNOPQRSCUVWXYZ",
+                "calls": {
+                  "64": "H"
+                }
+              },
+              {
+                "order": "ABUDEFGHIJKLMNOPQRSTCVWXYZ",
+                "calls": {
+                  "64": "H",
+                  "69": "T"
+                }
+              },
+              {
+                "order": "ABWDEFGHIJKLMNOPQRSTUVCXYZ",
+                "calls": {
+                  "64": "H",
+                  "69": "T"
+                }
+              },
+              {
+                "order": "ABXDEFGHIJKLMNOPQRSTUVWCYZ",
+                "calls": {
+                  "64": "H",
+                  "69": "T"
+                }
+              },
+              {
+                "order": "ABYDEFGHIJKLMNOPQRSTUVWXCZ",
+                "calls": {
+                  "64": "H",
+                  "69": "T"
+                }
+              },
+              {
+                "order": "ABZDEFGHIJKLMNOPQRSTUVWXYC",
+                "calls": {
+                  "64": "H",
+                  "69": "T"
+                }
+              },
+              {
+                "order": "ABCEDFGHIJKLMNOPQRSTUVWXYZ",
+                "calls": {
+                  "64": "H",
+                  "69": "T"
+                }
+              },
+              {
+                "order": "ABCFEDGHIJKLMNOPQRSTUVWXYZ",
+                "calls": {
+                  "64": "H",
+                  "69": "T"
+                }
+              },
+              {
+                "order": "ABCGEFDHIJKLMNOPQRSTUVWXYZ",
+                "calls": {
+                  "64": "H",
+                  "67": "E",
+                  "69": "T"
+                }
+              },
+              {
+                "order": "ABCHEFGDIJKLMNOPQRSTUVWXYZ",
+                "calls": {
+                  "64": "H",
+                  "69": "T"
+                }
+              },
+              {
+                "order": "ABCIEFGHDJKLMNOPQRSTUVWXYZ",
+                "calls": {
+                  "64": "H",
+                  "69": "T"
+                }
+              },
+              {
+                "order": "ABCJEFGHIDKLMNOPQRSTUVWXYZ",
+                "calls": {
+                  "64": "H",
+                  "69": "T"
+                }
+              },
+              {
+                "order": "ABCKEFGHIJDLMNOPQRSTUVWXYZ",
+                "calls": {
+                  "64": "H",
+                  "69": "T"
+                }
+              },
+              {
+                "order": "ABCLEFGHIJKDMNOPQRSTUVWXYZ",
+                "calls": {
+                  "64": "H",
+                  "69": "T"
+                }
+              },
+              {
+                "order": "ABCMEFGHIJKLDNOPQRSTUVWXYZ",
+                "calls": {
+                  "64": "H",
+                  "69": "T"
+                }
+              },
+              {
+                "order": "ABCNEFGHIJKLMDOPQRSTUVWXYZ",
+                "calls": {
+                  "64": "H",
+                  "69": "T"
+                }
+              },
+              {
+                "order": "ABCOEFGHIJKLMNDPQRSTUVWXYZ",
+                "calls": {
+                  "64": "H",
+                  "69": "T"
+                }
+              },
+              {
+                "order": "ABCPEFGHIJKLMNODQRSTUVWXYZ",
+                "calls": {
+                  "64": "H",
+                  "69": "T"
+                }
+              },
+              {
+                "order": "ABCQEFGHIJKLMNOPDRSTUVWXYZ",
+                "calls": {
+                  "64": "H",
+                  "69": "T"
+                }
+              },
+              {
+                "order": "ABCREFGHIJKLMNOPQDSTUVWXYZ",
+                "calls": {
+                  "64": "H"
+                }
+              },
+              {
+                "order": "ABCSEFGHIJKLMNOPQRDTUVWXYZ",
+                "calls": {
+                  "64": "H"
+                }
+              },
+              {
+                "order": "ABCTEFGHIJKLMNOPQRSDUVWXYZ",
+                "calls": {
+                  "64": "H"
+                }
+              },
+              {
+                "order": "ABCUEFGHIJKLMNOPQRSTDVWXYZ",
+                "calls": {
+                  "64": "H",
+                  "69": "T"
+                }
+              },
+              {
+                "order": "ABCVEFGHIJKLMNOPQRSTUDWXYZ",
+                "calls": {
+                  "64": "H"
+                }
+              },
+              {
+                "order": "ABCWEFGHIJKLMNOPQRSTUVDXYZ",
+                "calls": {
+                  "64": "H",
+                  "69": "T"
+                }
+              },
+              {
+                "order": "ABCXEFGHIJKLMNOPQRSTUVWDYZ",
+                "calls": {
+                  "64": "H",
+                  "69": "T"
+                }
+              },
+              {
+                "order": "ABCYEFGHIJKLMNOPQRSTUVWXDZ",
+                "calls": {
+                  "64": "H",
+                  "69": "T"
+                }
+              },
+              {
+                "order": "ABCZEFGHIJKLMNOPQRSTUVWXYD",
+                "calls": {
+                  "64": "H",
+                  "69": "T"
+                }
+              },
+              {
+                "order": "ABCDFEGHIJKLMNOPQRSTUVWXYZ",
+                "calls": {
+                  "64": "H",
+                  "69": "T"
+                }
+              },
+              {
+                "order": "ABCDGFEHIJKLMNOPQRSTUVWXYZ",
+                "calls": {
+                  "64": "H",
+                  "69": "T"
+                }
+              },
+              {
+                "order": "ABCDHFGEIJKLMNOPQRSTUVWXYZ",
+                "calls": {
+                  "64": "H",
+                  "69": "T"
+                }
+              },
+              {
+                "order": "ABCDIFGHEJKLMNOPQRSTUVWXYZ",
+                "calls": {
+                  "64": "H",
+                  "69": "T"
+                }
+              },
+              {
+                "order": "ABCDJFGHIEKLMNOPQRSTUVWXYZ",
+                "calls": {
+                  "64": "H",
+                  "69": "T"
+                }
+              },
+              {
+                "order": "ABCDKFGHIJELMNOPQRSTUVWXYZ",
+                "calls": {
+                  "64": "H",
+                  "69": "T"
+                }
+              },
+              {
+                "order": "ABCDLFGHIJKEMNOPQRSTUVWXYZ",
+                "calls": {
+                  "64": "H",
+                  "69": "T"
+                }
+              },
+              {
+                "order": "ABCDMFGHIJKLENOPQRSTUVWXYZ",
+                "calls": {
+                  "64": "H",
+                  "69": "T"
+                }
+              },
+              {
+                "order": "ABCDNFGHIJKLMEOPQRSTUVWXYZ",
+                "calls": {
+                  "64": "H",
+                  "69": "T"
+                }
+              },
+              {
+                "order": "ABCDOFGHIJKLMNEPQRSTUVWXYZ",
+                "calls": {
+                  "64": "H",
+                  "69": "T"
+                }
+              },
+              {
+                "order": "ABCDPFGHIJKLMNOEQRSTUVWXYZ",
+                "calls": {
+                  "64": "H",
+                  "69": "T"
+                }
+              },
+              {
+                "order": "ABCDQFGHIJKLMNOPERSTUVWXYZ",
+                "calls": {
+                  "64": "H",
+                  "69": "T"
+                }
+              },
+              {
+                "order": "ABCDTFGHIJKLMNOPQRSEUVWXYZ",
+                "calls": {
+                  "64": "H"
+                }
+              },
+              {
+                "order": "ABCDUFGHIJKLMNOPQRSTEVWXYZ",
+                "calls": {
+                  "64": "H",
+                  "69": "T"
+                }
+              },
+              {
+                "order": "ABCDWFGHIJKLMNOPQRSTUVEXYZ",
+                "calls": {
+                  "64": "H",
+                  "69": "T"
+                }
+              },
+              {
+                "order": "ABCDXFGHIJKLMNOPQRSTUVWEYZ",
+                "calls": {
+                  "64": "H",
+                  "69": "T"
+                }
+              },
+              {
+                "order": "ABCDYFGHIJKLMNOPQRSTUVWXEZ",
+                "calls": {
+                  "64": "H",
+                  "69": "T"
+                }
+              },
+              {
+                "order": "ABCDZFGHIJKLMNOPQRSTUVWXYE",
+                "calls": {
+                  "64": "H",
+                  "69": "T"
+                }
+              },
+              {
+                "order": "ABCDEGFHIJKLMNOPQRSTUVWXYZ",
+                "calls": {
+                  "64": "H",
+                  "69": "T"
+                }
+              },
+              {
+                "order": "ABCDEHGFIJKLMNOPQRSTUVWXYZ",
+                "calls": {
+                  "64": "H",
+                  "69": "T"
+                }
+              },
+              {
+                "order": "ABCDEIGHFJKLMNOPQRSTUVWXYZ",
+                "calls": {
+                  "64": "H",
+                  "69": "T"
+                }
+              },
+              {
+                "order": "ABCDEJGHIFKLMNOPQRSTUVWXYZ",
+                "calls": {
+                  "64": "H",
+                  "69": "T"
+                }
+              },
+              {
+                "order": "ABCDEKGHIJFLMNOPQRSTUVWXYZ",
+                "calls": {
+                  "64": "H",
+                  "69": "T"
+                }
+              },
+              {
+                "order": "ABCDELGHIJKFMNOPQRSTUVWXYZ",
+                "calls": {
+                  "64": "H",
+                  "69": "T"
+                }
+              },
+              {
+                "order": "ABCDEMGHIJKLFNOPQRSTUVWXYZ",
+                "calls": {
+                  "64": "H",
+                  "69": "T",
+                  "70": "O"
+                }
+              },
+              {
+                "order": "ABCDENGHIJKLMFOPQRSTUVWXYZ",
+                "calls": {
+                  "64": "H",
+                  "69": "T"
+                }
+              },
+              {
+                "order": "ABCDEOGHIJKLMNFPQRSTUVWXYZ",
+                "calls": {
+                  "64": "H",
+                  "69": "T"
+                }
+              },
+              {
+                "order": "ABCDEPGHIJKLMNOFQRSTUVWXYZ",
+                "calls": {
+                  "64": "H",
+                  "69": "T"
+                }
+              },
+              {
+                "order": "ABCDEQGHIJKLMNOPFRSTUVWXYZ",
+                "calls": {
+                  "64": "H",
+                  "69": "T"
+                }
+              },
+              {
+                "order": "ABCDERGHIJKLMNOPQFSTUVWXYZ",
+                "calls": {
+                  "64": "H"
+                }
+              },
+              {
+                "order": "ABCDESGHIJKLMNOPQRFTUVWXYZ",
+                "calls": {
+                  "64": "H",
+                  "69": "T"
+                }
+              },
+              {
+                "order": "ABCDETGHIJKLMNOPQRSFUVWXYZ",
+                "calls": {
+                  "64": "H"
+                }
+              },
+              {
+                "order": "ABCDEUGHIJKLMNOPQRSTFVWXYZ",
+                "calls": {
+                  "64": "H",
+                  "69": "T"
+                }
+              },
+              {
+                "order": "ABCDEVGHIJKLMNOPQRSTUFWXYZ",
+                "calls": {
+                  "64": "H"
+                }
+              },
+              {
+                "order": "ABCDEWGHIJKLMNOPQRSTUVFXYZ",
+                "calls": {
+                  "64": "H",
+                  "69": "T"
+                }
+              },
+              {
+                "order": "ABCDEXGHIJKLMNOPQRSTUVWFYZ",
+                "calls": {
+                  "64": "H",
+                  "69": "T"
+                }
+              },
+              {
+                "order": "ABCDEYGHIJKLMNOPQRSTUVWXFZ",
+                "calls": {
+                  "64": "H",
+                  "69": "T"
+                }
+              },
+              {
+                "order": "ABCDEZGHIJKLMNOPQRSTUVWXYF",
+                "calls": {
+                  "64": "H",
+                  "69": "T"
+                }
+              },
+              {
+                "order": "ABCDEFHGIJKLMNOPQRSTUVWXYZ",
+                "calls": {
+                  "64": "H",
+                  "69": "T"
+                }
+              },
+              {
+                "order": "ABCDEFIHGJKLMNOPQRSTUVWXYZ",
+                "calls": {
+                  "64": "H",
+                  "69": "T"
+                }
+              },
+              {
+                "order": "ABCDEFJHIGKLMNOPQRSTUVWXYZ",
+                "calls": {
+                  "64": "H",
+                  "69": "T"
+                }
+              },
+              {
+                "order": "ABCDEFKHIJGLMNOPQRSTUVWXYZ",
+                "calls": {
+                  "64": "H",
+                  "69": "T"
+                }
+              },
+              {
+                "order": "ABCDEFLHIJKGMNOPQRSTUVWXYZ",
+                "calls": {
+                  "64": "H",
+                  "69": "T"
+                }
+              },
+              {
+                "order": "ABCDEFMHIJKLGNOPQRSTUVWXYZ",
+                "calls": {
+                  "64": "H",
+                  "69": "T",
+                  "70": "T"
+                }
+              },
+              {
+                "order": "ABCDEFNHIJKLMGOPQRSTUVWXYZ",
+                "calls": {
+                  "64": "H",
+                  "69": "T"
+                }
+              },
+              {
+                "order": "ABCDEFOHIJKLMNGPQRSTUVWXYZ",
+                "calls": {
+                  "64": "H",
+                  "69": "T"
+                }
+              },
+              {
+                "order": "ABCDEFPHIJKLMNOGQRSTUVWXYZ",
+                "calls": {
+                  "64": "H",
+                  "69": "T"
+                }
+              },
+              {
+                "order": "ABCDEFQHIJKLMNOPGRSTUVWXYZ",
+                "calls": {
+                  "64": "H",
+                  "69": "T"
+                }
+              },
+              {
+                "order": "ABCDEFSHIJKLMNOPQRGTUVWXYZ",
+                "calls": {
+                  "64": "H"
+                }
+              },
+              {
+                "order": "ABCDEFTHIJKLMNOPQRSGUVWXYZ",
+                "calls": {
+                  "64": "H",
+                  "68": "A"
+                }
+              },
+              {
+                "order": "ABCDEFUHIJKLMNOPQRSTGVWXYZ",
+                "calls": {
+                  "64": "H",
+                  "69": "T"
+                }
+              },
+              {
+                "order": "ABCDEFWHIJKLMNOPQRSTUVGXYZ",
+                "calls": {
+                  "64": "H",
+                  "69": "T"
+                }
+              },
+              {
+                "order": "ABCDEFXHIJKLMNOPQRSTUVWGYZ",
+                "calls": {
+                  "64": "H",
+                  "69": "T"
+                }
+              },
+              {
+                "order": "ABCDEFYHIJKLMNOPQRSTUVWXGZ",
+                "calls": {
+                  "64": "H",
+                  "69": "T"
+                }
+              },
+              {
+                "order": "ABCDEFZHIJKLMNOPQRSTUVWXYG",
+                "calls": {
+                  "64": "H",
+                  "69": "T"
+                }
+              },
+              {
+                "order": "ABCDEFGIHJKLMNOPQRSTUVWXYZ",
+                "calls": {
+                  "64": "H",
+                  "69": "T"
+                }
+              },
+              {
+                "order": "ABCDEFGJIHKLMNOPQRSTUVWXYZ",
+                "calls": {
+                  "64": "H",
+                  "69": "T"
+                }
+              },
+              {
+                "order": "ABCDEFGKIJHLMNOPQRSTUVWXYZ",
+                "calls": {
+                  "64": "H",
+                  "69": "T"
+                }
+              },
+              {
+                "order": "ABCDEFGLIJKHMNOPQRSTUVWXYZ",
+                "calls": {
+                  "64": "H",
+                  "69": "T"
+                }
+              },
+              {
+                "order": "ABCDEFGMIJKLHNOPQRSTUVWXYZ",
+                "calls": {
+                  "64": "H",
+                  "69": "T"
+                }
+              },
+              {
+                "order": "ABCDEFGNIJKLMHOPQRSTUVWXYZ",
+                "calls": {
+                  "64": "H",
+                  "69": "T"
+                }
+              },
+              {
+                "order": "ABCDEFGOIJKLMNHPQRSTUVWXYZ",
+                "calls": {
+                  "64": "H",
+                  "69": "T"
+                }
+              },
+              {
+                "order": "ABCDEFGPIJKLMNOHQRSTUVWXYZ",
+                "calls": {
+                  "64": "H",
+                  "69": "T"
+                }
+              },
+              {
+                "order": "ABCDEFGQIJKLMNOPHRSTUVWXYZ",
+                "calls": {
+                  "64": "H",
+                  "69": "T"
+                }
+              },
+              {
+                "order": "ABCDEFGRIJKLMNOPQHSTUVWXYZ",
+                "calls": {
+                  "64": "H"
+                }
+              },
+              {
+                "order": "ABCDEFGSIJKLMNOPQRHTUVWXYZ",
+                "calls": {
+                  "64": "H",
+                  "69": "S"
+                }
+              },
+              {
+                "order": "ABCDEFGTIJKLMNOPQRSHUVWXYZ",
+                "calls": {
+                  "64": "H"
+                }
+              },
+              {
+                "order": "ABCDEFGUIJKLMNOPQRSTHVWXYZ",
+                "calls": {
+                  "64": "H",
+                  "69": "T"
+                }
+              },
+              {
+                "order": "ABCDEFGVIJKLMNOPQRSTUHWXYZ",
+                "calls": {
+                  "64": "H"
+                }
+              },
+              {
+                "order": "ABCDEFGWIJKLMNOPQRSTUVHXYZ",
+                "calls": {
+                  "64": "H",
+                  "69": "T"
+                }
+              },
+              {
+                "order": "ABCDEFGXIJKLMNOPQRSTUVWHYZ",
+                "calls": {
+                  "64": "H",
+                  "69": "T"
+                }
+              },
+              {
+                "order": "ABCDEFGYIJKLMNOPQRSTUVWXHZ",
+                "calls": {
+                  "64": "H",
+                  "69": "T"
+                }
+              },
+              {
+                "order": "ABCDEFGZIJKLMNOPQRSTUVWXYH",
+                "calls": {
+                  "64": "H",
+                  "69": "T"
+                }
+              },
+              {
+                "order": "ABCDEFGHJIKLMNOPQRSTUVWXYZ",
+                "calls": {
+                  "64": "H",
+                  "69": "T"
+                }
+              },
+              {
+                "order": "ABCDEFGHKJILMNOPQRSTUVWXYZ",
+                "calls": {
+                  "64": "H",
+                  "69": "T"
+                }
+              },
+              {
+                "order": "ABCDEFGHLJKIMNOPQRSTUVWXYZ",
+                "calls": {
+                  "64": "H",
+                  "69": "T"
+                }
+              },
+              {
+                "order": "ABCDEFGHMJKLINOPQRSTUVWXYZ",
+                "calls": {
+                  "64": "H",
+                  "69": "T"
+                }
+              },
+              {
+                "order": "ABCDEFGHNJKLMIOPQRSTUVWXYZ",
+                "calls": {
+                  "64": "H",
+                  "69": "T"
+                }
+              },
+              {
+                "order": "ABCDEFGHOJKLMNIPQRSTUVWXYZ",
+                "calls": {
+                  "64": "H",
+                  "69": "T"
+                }
+              },
+              {
+                "order": "ABCDEFGHPJKLMNOIQRSTUVWXYZ",
+                "calls": {
+                  "64": "H",
+                  "69": "T"
+                }
+              },
+              {
+                "order": "ABCDEFGHQJKLMNOPIRSTUVWXYZ",
+                "calls": {
+                  "64": "H",
+                  "69": "T"
+                }
+              },
+              {
+                "order": "ABCDEFGHSJKLMNOPQRITUVWXYZ",
+                "calls": {
+                  "64": "H"
+                }
+              },
+              {
+                "order": "ABCDEFGHTJKLMNOPQRSIUVWXYZ",
+                "calls": {
+                  "64": "H"
+                }
+              },
+              {
+                "order": "ABCDEFGHUJKLMNOPQRSTIVWXYZ",
+                "calls": {
+                  "64": "H",
+                  "69": "T"
+                }
+              },
+              {
+                "order": "ABCDEFGHWJKLMNOPQRSTUVIXYZ",
+                "calls": {
+                  "64": "H",
+                  "69": "T"
+                }
+              },
+              {
+                "order": "ABCDEFGHXJKLMNOPQRSTUVWIYZ",
+                "calls": {
+                  "64": "H",
+                  "69": "T"
+                }
+              },
+              {
+                "order": "ABCDEFGHYJKLMNOPQRSTUVWXIZ",
+                "calls": {
+                  "64": "H",
+                  "69": "T"
+                }
+              },
+              {
+                "order": "ABCDEFGHZJKLMNOPQRSTUVWXYI",
+                "calls": {
+                  "64": "H",
+                  "69": "T"
+                }
+              },
+              {
+                "order": "ABCDEFGHIKJLMNOPQRSTUVWXYZ",
+                "calls": {
+                  "64": "H",
+                  "69": "T"
+                }
+              },
+              {
+                "order": "ABCDEFGHILKJMNOPQRSTUVWXYZ",
+                "calls": {
+                  "64": "H",
+                  "69": "T"
+                }
+              },
+              {
+                "order": "ABCDEFGHIMKLJNOPQRSTUVWXYZ",
+                "calls": {
+                  "64": "H",
+                  "69": "T",
+                  "70": "S"
+                }
+              },
+              {
+                "order": "ABCDEFGHINKLMJOPQRSTUVWXYZ",
+                "calls": {
+                  "64": "H",
+                  "69": "T"
+                }
+              },
+              {
+                "order": "ABCDEFGHIOKLMNJPQRSTUVWXYZ",
+                "calls": {
+                  "64": "H",
+                  "69": "T"
+                }
+              },
+              {
+                "order": "ABCDEFGHIPKLMNOJQRSTUVWXYZ",
+                "calls": {
+                  "64": "H",
+                  "69": "T"
+                }
+              },
+              {
+                "order": "ABCDEFGHIQKLMNOPJRSTUVWXYZ",
+                "calls": {
+                  "64": "H",
+                  "69": "T"
+                }
+              },
+              {
+                "order": "ABCDEFGHISKLMNOPQRJTUVWXYZ",
+                "calls": {
+                  "64": "H"
+                }
+              },
+              {
+                "order": "ABCDEFGHITKLMNOPQRSJUVWXYZ",
+                "calls": {
+                  "64": "H"
+                }
+              },
+              {
+                "order": "ABCDEFGHIUKLMNOPQRSTJVWXYZ",
+                "calls": {
+                  "64": "H",
+                  "69": "T"
+                }
+              },
+              {
+                "order": "ABCDEFGHIVKLMNOPQRSTUJWXYZ",
+                "calls": {
+                  "64": "H"
+                }
+              },
+              {
+                "order": "ABCDEFGHIWKLMNOPQRSTUVJXYZ",
+                "calls": {
+                  "64": "H",
+                  "69": "T"
+                }
+              },
+              {
+                "order": "ABCDEFGHIXKLMNOPQRSTUVWJYZ",
+                "calls": {
+                  "64": "H",
+                  "69": "T"
+                }
+              },
+              {
+                "order": "ABCDEFGHIYKLMNOPQRSTUVWXJZ",
+                "calls": {
+                  "64": "H",
+                  "69": "T"
+                }
+              },
+              {
+                "order": "ABCDEFGHIZKLMNOPQRSTUVWXYJ",
+                "calls": {
+                  "64": "H",
+                  "69": "T"
+                }
+              },
+              {
+                "order": "ABCDEFGHIJLKMNOPQRSTUVWXYZ",
+                "calls": {
+                  "64": "H",
+                  "69": "T"
+                }
+              },
+              {
+                "order": "ABCDEFGHIJMLKNOPQRSTUVWXYZ",
+                "calls": {
+                  "64": "H",
+                  "69": "T"
+                }
+              },
+              {
+                "order": "ABCDEFGHIJNLMKOPQRSTUVWXYZ",
+                "calls": {
+                  "64": "H",
+                  "69": "T"
+                }
+              },
+              {
+                "order": "ABCDEFGHIJOLMNKPQRSTUVWXYZ",
+                "calls": {
+                  "64": "H",
+                  "69": "T"
+                }
+              },
+              {
+                "order": "ABCDEFGHIJPLMNOKQRSTUVWXYZ",
+                "calls": {
+                  "64": "H",
+                  "69": "T"
+                }
+              },
+              {
+                "order": "ABCDEFGHIJQLMNOPKRSTUVWXYZ",
+                "calls": {
+                  "64": "H",
+                  "69": "T"
+                }
+              },
+              {
+                "order": "ABCDEFGHIJSLMNOPQRKTUVWXYZ",
+                "calls": {
+                  "64": "H"
+                }
+              },
+              {
+                "order": "ABCDEFGHIJTLMNOPQRSKUVWXYZ",
+                "calls": {
+                  "64": "H"
+                }
+              },
+              {
+                "order": "ABCDEFGHIJULMNOPQRSTKVWXYZ",
+                "calls": {
+                  "64": "H",
+                  "69": "T"
+                }
+              },
+              {
+                "order": "ABCDEFGHIJWLMNOPQRSTUVKXYZ",
+                "calls": {
+                  "64": "H",
+                  "69": "T"
+                }
+              },
+              {
+                "order": "ABCDEFGHIJXLMNOPQRSTUVWKYZ",
+                "calls": {
+                  "64": "H",
+                  "68": "A",
+                  "69": "T"
+                }
+              },
+              {
+                "order": "ABCDEFGHIJYLMNOPQRSTUVWXKZ",
+                "calls": {
+                  "64": "H",
+                  "69": "T"
+                }
+              },
+              {
+                "order": "ABCDEFGHIJZLMNOPQRSTUVWXYK",
+                "calls": {
+                  "64": "H",
+                  "69": "T"
+                }
+              },
+              {
+                "order": "ABCDEFGHIJKMLNOPQRSTUVWXYZ",
+                "calls": {
+                  "64": "H",
+                  "69": "T"
+                }
+              },
+              {
+                "order": "ABCDEFGHIJKNMLOPQRSTUVWXYZ",
+                "calls": {
+                  "64": "H",
+                  "69": "T"
+                }
+              },
+              {
+                "order": "ABCDEFGHIJKOMNLPQRSTUVWXYZ",
+                "calls": {
+                  "64": "H",
+                  "69": "T"
+                }
+              },
+              {
+                "order": "ABCDEFGHIJKPMNOLQRSTUVWXYZ",
+                "calls": {
+                  "64": "H",
+                  "69": "T"
+                }
+              },
+              {
+                "order": "ABCDEFGHIJKQMNOPLRSTUVWXYZ",
+                "calls": {
+                  "64": "H",
+                  "69": "T"
+                }
+              },
+              {
+                "order": "ABCDEFGHIJKRMNOPQLSTUVWXYZ",
+                "calls": {
+                  "64": "H"
+                }
+              },
+              {
+                "order": "ABCDEFGHIJKSMNOPQRLTUVWXYZ",
+                "calls": {
+                  "64": "H"
+                }
+              },
+              {
+                "order": "ABCDEFGHIJKTMNOPQRSLUVWXYZ",
+                "calls": {
+                  "64": "H"
+                }
+              },
+              {
+                "order": "ABCDEFGHIJKUMNOPQRSTLVWXYZ",
+                "calls": {
+                  "64": "H",
+                  "69": "T"
+                }
+              },
+              {
+                "order": "ABCDEFGHIJKWMNOPQRSTUVLXYZ",
+                "calls": {
+                  "64": "H",
+                  "69": "T"
+                }
+              },
+              {
+                "order": "ABCDEFGHIJKXMNOPQRSTUVWLYZ",
+                "calls": {
+                  "64": "H",
+                  "69": "T"
+                }
+              },
+              {
+                "order": "ABCDEFGHIJKYMNOPQRSTUVWXLZ",
+                "calls": {
+                  "64": "H",
+                  "69": "T"
+                }
+              },
+              {
+                "order": "ABCDEFGHIJKZMNOPQRSTUVWXYL",
+                "calls": {
+                  "64": "H",
+                  "69": "T"
+                }
+              },
+              {
+                "order": "ABCDEFGHIJKLNMOPQRSTUVWXYZ",
+                "calls": {
+                  "64": "H",
+                  "69": "T"
+                }
+              },
+              {
+                "order": "ABCDEFGHIJKLONMPQRSTUVWXYZ",
+                "calls": {
+                  "64": "H",
+                  "69": "T"
+                }
+              },
+              {
+                "order": "ABCDEFGHIJKLPNOMQRSTUVWXYZ",
+                "calls": {
+                  "64": "H",
+                  "69": "T"
+                }
+              },
+              {
+                "order": "ABCDEFGHIJKLQNOPMRSTUVWXYZ",
+                "calls": {
+                  "64": "H",
+                  "69": "T"
+                }
+              },
+              {
+                "order": "ABCDEFGHIJKLSNOPQRMTUVWXYZ",
+                "calls": {
+                  "64": "H"
+                }
+              },
+              {
+                "order": "ABCDEFGHIJKLTNOPQRSMUVWXYZ",
+                "calls": {
+                  "64": "H"
+                }
+              },
+              {
+                "order": "ABCDEFGHIJKLUNOPQRSTMVWXYZ",
+                "calls": {
+                  "64": "H",
+                  "69": "T"
+                }
+              },
+              {
+                "order": "ABCDEFGHIJKLWNOPQRSTUVMXYZ",
+                "calls": {
+                  "64": "H",
+                  "69": "T"
+                }
+              },
+              {
+                "order": "ABCDEFGHIJKLXNOPQRSTUVWMYZ",
+                "calls": {
+                  "64": "H",
+                  "69": "T"
+                }
+              },
+              {
+                "order": "ABCDEFGHIJKLYNOPQRSTUVWXMZ",
+                "calls": {
+                  "64": "H",
+                  "69": "T"
+                }
+              },
+              {
+                "order": "ABCDEFGHIJKLZNOPQRSTUVWXYM",
+                "calls": {
+                  "64": "H",
+                  "69": "T"
+                }
+              },
+              {
+                "order": "ABCDEFGHIJKLMONPQRSTUVWXYZ",
+                "calls": {
+                  "64": "H",
+                  "69": "T"
+                }
+              },
+              {
+                "order": "ABCDEFGHIJKLMPONQRSTUVWXYZ",
+                "calls": {
+                  "64": "H",
+                  "69": "T"
+                }
+              },
+              {
+                "order": "ABCDEFGHIJKLMQOPNRSTUVWXYZ",
+                "calls": {
+                  "64": "H",
+                  "69": "T"
+                }
+              },
+              {
+                "order": "ABCDEFGHIJKLMROPQNSTUVWXYZ",
+                "calls": {
+                  "64": "H"
+                }
+              },
+              {
+                "order": "ABCDEFGHIJKLMSOPQRNTUVWXYZ",
+                "calls": {
+                  "64": "H"
+                }
+              },
+              {
+                "order": "ABCDEFGHIJKLMTOPQRSNUVWXYZ",
+                "calls": {
+                  "64": "H"
+                }
+              },
+              {
+                "order": "ABCDEFGHIJKLMUOPQRSTNVWXYZ",
+                "calls": {
+                  "64": "H",
+                  "69": "T"
+                }
+              },
+              {
+                "order": "ABCDEFGHIJKLMVOPQRSTUNWXYZ",
+                "calls": {
+                  "64": "H",
+                  "70": "T"
+                }
+              },
+              {
+                "order": "ABCDEFGHIJKLMWOPQRSTUVNXYZ",
+                "calls": {
+                  "64": "H",
+                  "69": "T"
+                }
+              },
+              {
+                "order": "ABCDEFGHIJKLMXOPQRSTUVWNYZ",
+                "calls": {
+                  "64": "H",
+                  "69": "T"
+                }
+              },
+              {
+                "order": "ABCDEFGHIJKLMYOPQRSTUVWXNZ",
+                "calls": {
+                  "64": "H",
+                  "69": "T"
+                }
+              },
+              {
+                "order": "ABCDEFGHIJKLMZOPQRSTUVWXYN",
+                "calls": {
+                  "64": "H",
+                  "69": "T"
+                }
+              },
+              {
+                "order": "ABCDEFGHIJKLMNPOQRSTUVWXYZ",
+                "calls": {
+                  "64": "H",
+                  "69": "T"
+                }
+              },
+              {
+                "order": "ABCDEFGHIJKLMNQPORSTUVWXYZ",
+                "calls": {
+                  "64": "H",
+                  "69": "T"
+                }
+              },
+              {
+                "order": "ABCDEFGHIJKLMNSPQROTUVWXYZ",
+                "calls": {
+                  "64": "H",
+                  "70": "T"
+                }
+              },
+              {
+                "order": "ABCDEFGHIJKLMNTPQRSOUVWXYZ",
+                "calls": {
+                  "64": "H"
+                }
+              },
+              {
+                "order": "ABCDEFGHIJKLMNUPQRSTOVWXYZ",
+                "calls": {
+                  "64": "H",
+                  "69": "T"
+                }
+              },
+              {
+                "order": "ABCDEFGHIJKLMNWPQRSTUVOXYZ",
+                "calls": {
+                  "64": "H",
+                  "69": "T"
+                }
+              },
+              {
+                "order": "ABCDEFGHIJKLMNXPQRSTUVWOYZ",
+                "calls": {
+                  "64": "H",
+                  "69": "T"
+                }
+              },
+              {
+                "order": "ABCDEFGHIJKLMNYPQRSTUVWXOZ",
+                "calls": {
+                  "64": "H",
+                  "69": "T"
+                }
+              },
+              {
+                "order": "ABCDEFGHIJKLMNZPQRSTUVWXYO",
+                "calls": {
+                  "64": "H",
+                  "69": "T"
+                }
+              },
+              {
+                "order": "ABCDEFGHIJKLMNOQPRSTUVWXYZ",
+                "calls": {
+                  "64": "H",
+                  "69": "T"
+                }
+              },
+              {
+                "order": "ABCDEFGHIJKLMNORQPSTUVWXYZ",
+                "calls": {
+                  "64": "H"
+                }
+              },
+              {
+                "order": "ABCDEFGHIJKLMNOSQRPTUVWXYZ",
+                "calls": {
+                  "64": "H"
+                }
+              },
+              {
+                "order": "ABCDEFGHIJKLMNOTQRSPUVWXYZ",
+                "calls": {
+                  "64": "H"
+                }
+              },
+              {
+                "order": "ABCDEFGHIJKLMNOUQRSTPVWXYZ",
+                "calls": {
+                  "64": "H",
+                  "69": "T"
+                }
+              },
+              {
+                "order": "ABCDEFGHIJKLMNOVQRSTUPWXYZ",
+                "calls": {
+                  "64": "H"
+                }
+              },
+              {
+                "order": "ABCDEFGHIJKLMNOWQRSTUVPXYZ",
+                "calls": {
+                  "64": "H",
+                  "69": "T"
+                }
+              },
+              {
+                "order": "ABCDEFGHIJKLMNOXQRSTUVWPYZ",
+                "calls": {
+                  "64": "H",
+                  "69": "T"
+                }
+              },
+              {
+                "order": "ABCDEFGHIJKLMNOYQRSTUVWXPZ",
+                "calls": {
+                  "64": "H",
+                  "69": "T"
+                }
+              },
+              {
+                "order": "ABCDEFGHIJKLMNOZQRSTUVWXYP",
+                "calls": {
+                  "64": "H",
+                  "69": "T"
+                }
+              },
+              {
+                "order": "ABCDEFGHIJKLMNOPSRQTUVWXYZ",
+                "calls": {
+                  "64": "H"
+                }
+              },
+              {
+                "order": "ABCDEFGHIJKLMNOPTRSQUVWXYZ",
+                "calls": {
+                  "64": "H"
+                }
+              },
+              {
+                "order": "ABCDEFGHIJKLMNOPWRSTUVQXYZ",
+                "calls": {
+                  "64": "H",
+                  "69": "T"
+                }
+              },
+              {
+                "order": "ABCDEFGHIJKLMNOPXRSTUVWQYZ",
+                "calls": {
+                  "64": "H",
+                  "69": "T",
+                  "70": "O"
+                }
+              },
+              {
+                "order": "ABCDEFGHIJKLMNOPYRSTUVWXQZ",
+                "calls": {
+                  "64": "H",
+                  "69": "T"
+                }
+              },
+              {
+                "order": "ABCDEFGHIJKLMNOPZRSTUVWXYQ",
+                "calls": {
+                  "64": "H",
+                  "69": "T"
+                }
+              },
+              {
+                "order": "ABCDEFGHIJKLMNOPQTSRUVWXYZ",
+                "calls": {
+                  "64": "H"
+                }
+              },
+              {
+                "order": "ABCDEFGHIJKLMNOPQVSTURWXYZ",
+                "calls": {
+                  "64": "H"
+                }
+              },
+              {
+                "order": "ABCDEFGHIJKLMNOPQXSTUVWRYZ",
+                "calls": {
+                  "64": "H"
+                }
+              },
+              {
+                "order": "ABCDEFGHIJKLMNOPQZSTUVWXYR",
+                "calls": {
+                  "64": "H"
+                }
+              },
+              {
+                "order": "ABCDEFGHIJKLMNOPQRTSUVWXYZ",
+                "calls": {
+                  "64": "H"
+                }
+              },
+              {
+                "order": "ABCDEFGHIJKLMNOPQRUTSVWXYZ",
+                "calls": {
+                  "64": "H"
+                }
+              },
+              {
+                "order": "ABCDEFGHIJKLMNOPQRWTUVSXYZ",
+                "calls": {
+                  "64": "H"
+                }
+              },
+              {
+                "order": "ABCDEFGHIJKLMNOPQRXTUVWSYZ",
+                "calls": {
+                  "64": "H"
+                }
+              },
+              {
+                "order": "ABCDEFGHIJKLMNOPQRYTUVWXSZ",
+                "calls": {
+                  "64": "H"
+                }
+              },
+              {
+                "order": "ABCDEFGHIJKLMNOPQRZTUVWXYS",
+                "calls": {
+                  "64": "H"
+                }
+              },
+              {
+                "order": "ABCDEFGHIJKLMNOPQRSUTVWXYZ",
+                "calls": {
+                  "64": "H"
+                }
+              },
+              {
+                "order": "ABCDEFGHIJKLMNOPQRSVUTWXYZ",
+                "calls": {
+                  "64": "H",
+                  "69": "T"
+                }
+              },
+              {
+                "order": "ABCDEFGHIJKLMNOPQRSWUVTXYZ",
+                "calls": {
+                  "64": "H",
+                  "69": "S"
+                }
+              },
+              {
+                "order": "ABCDEFGHIJKLMNOPQRSXUVWTYZ",
+                "calls": {
+                  "64": "H"
+                }
+              },
+              {
+                "order": "ABCDEFGHIJKLMNOPQRSYUVWXTZ",
+                "calls": {
+                  "64": "H"
+                }
+              },
+              {
+                "order": "ABCDEFGHIJKLMNOPQRSZUVWXYT",
+                "calls": {
+                  "64": "H"
+                }
+              },
+              {
+                "order": "ABCDEFGHIJKLMNOPQRSTWVUXYZ",
+                "calls": {
+                  "64": "H",
+                  "69": "T"
+                }
+              },
+              {
+                "order": "ABCDEFGHIJKLMNOPQRSTXVWUYZ",
+                "calls": {
+                  "64": "H",
+                  "69": "T"
+                }
+              },
+              {
+                "order": "ABCDEFGHIJKLMNOPQRSTYVWXUZ",
+                "calls": {
+                  "64": "H",
+                  "69": "T"
+                }
+              },
+              {
+                "order": "ABCDEFGHIJKLMNOPQRSTZVWXYU",
+                "calls": {
+                  "64": "H",
+                  "69": "T"
+                }
+              },
+              {
+                "order": "ABCDEFGHIJKLMNOPQRSTUXWVYZ",
+                "calls": {
+                  "64": "H"
+                }
+              },
+              {
+                "order": "ABCDEFGHIJKLMNOPQRSTUZWXYV",
+                "calls": {
+                  "64": "H"
+                }
+              },
+              {
+                "order": "ABCDEFGHIJKLMNOPQRSTUVXWYZ",
+                "calls": {
+                  "64": "H",
+                  "69": "T"
+                }
+              },
+              {
+                "order": "ABCDEFGHIJKLMNOPQRSTUVYXWZ",
+                "calls": {
+                  "64": "H",
+                  "69": "T"
+                }
+              },
+              {
+                "order": "ABCDEFGHIJKLMNOPQRSTUVZXYW",
+                "calls": {
+                  "64": "H",
+                  "69": "T"
+                }
+              },
+              {
+                "order": "ABCDEFGHIJKLMNOPQRSTUVWYXZ",
+                "calls": {
+                  "64": "H",
+                  "69": "T"
+                }
+              },
+              {
+                "order": "ABCDEFGHIJKLMNOPQRSTUVWZYX",
+                "calls": {
+                  "64": "H",
+                  "69": "T"
+                }
+              },
+              {
+                "order": "ABCDEFGHIJKLMNOPQRSTUVWXZY",
+                "calls": {
+                  "64": "H",
+                  "69": "T"
+                }
+              }
+            ],
+            "hits": 0
+          },
+          "any": {
+            "layers": [
+              {
+                "distance": 0,
+                "tested": 1,
+                "linear": 0,
+                "keys": 0,
+                "done": true
+              },
+              {
+                "distance": 1,
+                "tested": 325,
+                "linear": 0,
+                "keys": 0,
+                "done": true
+              },
+              {
+                "distance": 2,
+                "tested": 50050,
+                "linear": 1,
+                "keys": 0,
+                "done": true
+              },
+              {
+                "distance": 3,
+                "tested": 4858750,
+                "linear": 226,
+                "keys": 0,
+                "done": true
+              },
+              {
+                "distance": 4,
+                "tested": 5090874,
+                "linear": 231,
+                "keys": 0,
+                "done": false
+              }
+            ],
+            "offset_counts": [
+              4,
+              13
+            ]
+          },
+          "adjacent": {
+            "layers": [
+              {
+                "distance": 0,
+                "tested": 1,
+                "linear": 0,
+                "keys": 0,
+                "done": true
+              },
+              {
+                "distance": 1,
+                "tested": 25,
+                "linear": 0,
+                "keys": 0,
+                "done": true
+              },
+              {
+                "distance": 2,
+                "tested": 324,
+                "linear": 0,
+                "keys": 0,
+                "done": true
+              },
+              {
+                "distance": 3,
+                "tested": 2899,
+                "linear": 0,
+                "keys": 0,
+                "done": true
+              },
+              {
+                "distance": 4,
+                "tested": 20124,
+                "linear": 0,
+                "keys": 0,
+                "done": true
+              },
+              {
+                "distance": 5,
+                "tested": 115480,
+                "linear": 0,
+                "keys": 0,
+                "done": true
+              },
+              {
+                "distance": 6,
+                "tested": 570050,
+                "linear": 3,
+                "keys": 0,
+                "done": true
+              },
+              {
+                "distance": 7,
+                "tested": 2487421,
+                "linear": 31,
+                "keys": 0,
+                "done": true
+              },
+              {
+                "distance": 8,
+                "tested": 6803676,
+                "linear": 103,
+                "keys": 0,
+                "done": false
+              }
+            ],
+            "offset_counts": [
+              4,
+              13
+            ]
+          }
+        },
+        "kryptos": {
+          "front": {
+            "checked": 326,
+            "incompatible": 304,
+            "direct": [
+              {
+                "order": "RKYPTOSABCDEFGHIJLMNQUVWXZ",
+                "calls": {
+                  "64": "H",
+                  "69": "S",
+                  "70": "O"
+                }
+              },
+              {
+                "order": "KYRPTOSABCDEFGHIJLMNQUVWXZ",
+                "calls": {
+                  "64": "H"
+                }
+              },
+              {
+                "order": "KTYPROSABCDEFGHIJLMNQUVWXZ",
+                "calls": {
+                  "64": "H"
+                }
+              },
+              {
+                "order": "KSYPTORABCDEFGHIJLMNQUVWXZ",
+                "calls": {
+                  "64": "H"
+                }
+              },
+              {
+                "order": "KBYPTOSARCDEFGHIJLMNQUVWXZ",
+                "calls": {
+                  "64": "H"
+                }
+              },
+              {
+                "order": "KDYPTOSABCREFGHIJLMNQUVWXZ",
+                "calls": {
+                  "64": "H"
+                }
+              },
+              {
+                "order": "KFYPTOSABCDERGHIJLMNQUVWXZ",
+                "calls": {
+                  "64": "H"
+                }
+              },
+              {
+                "order": "KHYPTOSABCDEFGRIJLMNQUVWXZ",
+                "calls": {
+                  "64": "H"
+                }
+              },
+              {
+                "order": "KMYPTOSABCDEFGHIJLRNQUVWXZ",
+                "calls": {
+                  "64": "H"
+                }
+              },
+              {
+                "order": "KQYPTOSABCDEFGHIJLMNRUVWXZ",
+                "calls": {
+                  "64": "H"
+                }
+              },
+              {
+                "order": "KXYPTOSABCDEFGHIJLMNQUVWRZ",
+                "calls": {
+                  "64": "H"
+                }
+              },
+              {
+                "order": "KRYVTOSABCDEFGHIJLMNQUPWXZ",
+                "calls": {
+                  "64": "H",
+                  "70": "T"
+                }
+              },
+              {
+                "order": "KRYPTOSVBCDEFGHIJLMNQUAWXZ",
+                "calls": {
+                  "64": "H"
+                }
+              },
+              {
+                "order": "KRYPTOSABVDEFGHIJLMNQUCWXZ",
+                "calls": {
+                  "64": "H"
+                }
+              },
+              {
+                "order": "KRYPTOSABCDVFGHIJLMNQUEWXZ",
+                "calls": {
+                  "64": "H"
+                }
+              },
+              {
+                "order": "KRYPTOSABCDEFVHIJLMNQUGWXZ",
+                "calls": {
+                  "64": "H"
+                }
+              },
+              {
+                "order": "KRYPTOSABCDEFGHVJLMNQUIWXZ",
+                "calls": {
+                  "64": "H"
+                }
+              },
+              {
+                "order": "KRYPTOSABCDEFGHIJVMNQULWXZ",
+                "calls": {
+                  "64": "H",
+                  "67": "E"
+                }
+              },
+              {
+                "order": "KRYPTOSABCDEFGHIJLMVQUNWXZ",
+                "calls": {
+                  "64": "H"
+                }
+              },
+              {
+                "order": "KRYPTOSABCDEFGHIJLMNQVUWXZ",
+                "calls": {
+                  "64": "H",
+                  "69": "O"
+                }
+              },
+              {
+                "order": "KRYPTOSABCDEFGHIJLMNQUWVXZ",
+                "calls": {
+                  "64": "H"
+                }
+              },
+              {
+                "order": "KRYPTOSABCDEFGHIJLMNQUZWXV",
+                "calls": {
+                  "64": "H"
+                }
+              }
+            ],
+            "hits": 0
+          },
+          "any": {
+            "layers": [
+              {
+                "distance": 0,
+                "tested": 1,
+                "linear": 0,
+                "keys": 0,
+                "done": true
+              },
+              {
+                "distance": 1,
+                "tested": 325,
+                "linear": 0,
+                "keys": 0,
+                "done": true
+              },
+              {
+                "distance": 2,
+                "tested": 50050,
+                "linear": 0,
+                "keys": 0,
+                "done": true
+              },
+              {
+                "distance": 3,
+                "tested": 4858750,
+                "linear": 33,
+                "keys": 0,
+                "done": true
+              },
+              {
+                "distance": 4,
+                "tested": 5090874,
+                "linear": 1069,
+                "keys": 0,
+                "done": false
+              }
+            ],
+            "offset_counts": [
+              4,
+              13
+            ]
+          },
+          "adjacent": {
+            "layers": [
+              {
+                "distance": 0,
+                "tested": 1,
+                "linear": 0,
+                "keys": 0,
+                "done": true
+              },
+              {
+                "distance": 1,
+                "tested": 25,
+                "linear": 0,
+                "keys": 0,
+                "done": true
+              },
+              {
+                "distance": 2,
+                "tested": 324,
+                "linear": 0,
+                "keys": 0,
+                "done": true
+              },
+              {
+                "distance": 3,
+                "tested": 2899,
+                "linear": 0,
+                "keys": 0,
+                "done": true
+              },
+              {
+                "distance": 4,
+                "tested": 20124,
+                "linear": 2,
+                "keys": 0,
+                "done": true
+              },
+              {
+                "distance": 5,
+                "tested": 115480,
+                "linear": 20,
+                "keys": 0,
+                "done": true
+              },
+              {
+                "distance": 6,
+                "tested": 570050,
+                "linear": 106,
+                "keys": 0,
+                "done": true
+              },
+              {
+                "distance": 7,
+                "tested": 2487421,
+                "linear": 418,
+                "keys": 0,
+                "done": true
+              },
+              {
+                "distance": 8,
+                "tested": 6803676,
+                "linear": 741,
+                "keys": 0,
+                "done": false
+              }
+            ],
+            "offset_counts": [
+              4,
+              13
+            ]
+          }
+        }
+      }
+    },
+    "shuffle_positive1": {
+      "cipher": "XBISAASUSASVOQBCGFFZQFAFODPDAGIXSFRUSFWZORSFEWQZWQZQQVYFAUAWOSYXCTWOAUWQVEPQRRVXZQRLEIRJYWBFEWXXD",
+      "tests": {
+        "standard": {
+          "front": {
+            "checked": 326,
+            "incompatible": 324,
+            "direct": [
+              {
+                "order": "ABCDEHGFIJKLMNOPQRSTUVWXYZ",
+                "calls": {
+                  "65": "T",
+                  "71": "S"
+                }
+              },
+              {
+                "order": "ABCDEUGHIJKLMNOPQRSTFVWXYZ",
+                "calls": {
+                  "65": "T",
+                  "71": "S"
+                }
+              }
+            ],
+            "hits": 0
+          },
+          "any": {
+            "layers": [
+              {
+                "distance": 0,
+                "tested": 1,
+                "linear": 0,
+                "keys": 0,
+                "done": true
+              },
+              {
+                "distance": 1,
+                "tested": 325,
+                "linear": 0,
+                "keys": 0,
+                "done": true
+              },
+              {
+                "distance": 2,
+                "tested": 50050,
+                "linear": 0,
+                "keys": 0,
+                "done": true
+              },
+              {
+                "distance": 3,
+                "tested": 4858750,
+                "linear": 0,
+                "keys": 0,
+                "done": true
+              },
+              {
+                "distance": 4,
+                "tested": 5090874,
+                "linear": 0,
+                "keys": 0,
+                "done": false
+              }
+            ],
+            "offset_counts": [
+              1,
+              1
+            ]
+          },
+          "adjacent": {
+            "layers": [
+              {
+                "distance": 0,
+                "tested": 1,
+                "linear": 0,
+                "keys": 0,
+                "done": true
+              },
+              {
+                "distance": 1,
+                "tested": 25,
+                "linear": 0,
+                "keys": 0,
+                "done": true
+              },
+              {
+                "distance": 2,
+                "tested": 324,
+                "linear": 0,
+                "keys": 0,
+                "done": true
+              },
+              {
+                "distance": 3,
+                "tested": 2899,
+                "linear": 0,
+                "keys": 0,
+                "done": true
+              },
+              {
+                "distance": 4,
+                "tested": 20124,
+                "linear": 0,
+                "keys": 0,
+                "done": true
+              },
+              {
+                "distance": 5,
+                "tested": 115480,
+                "linear": 0,
+                "keys": 0,
+                "done": true
+              },
+              {
+                "distance": 6,
+                "tested": 570050,
+                "linear": 0,
+                "keys": 0,
+                "done": true
+              },
+              {
+                "distance": 7,
+                "tested": 2487421,
+                "linear": 0,
+                "keys": 0,
+                "done": true
+              },
+              {
+                "distance": 8,
+                "tested": 6803676,
+                "linear": 0,
+                "keys": 0,
+                "done": false
+              }
+            ],
+            "offset_counts": [
+              1,
+              1
+            ]
+          }
+        },
+        "kryptos": {
+          "front": {
+            "checked": 326,
+            "incompatible": 323,
+            "direct": [
+              {
+                "order": "KRYPTISABCDEFGHOJLMNQUVWXZ",
+                "calls": {
+                  "71": "R"
+                }
+              },
+              {
+                "order": "KRYPTOSAFCDEBGHIJLMNQUVWXZ",
+                "calls": {
+                  "71": "R"
+                }
+              }
+            ],
+            "hits": 0
+          },
+          "any": {
+            "layers": [
+              {
+                "distance": 0,
+                "tested": 1,
+                "linear": 0,
+                "keys": 0,
+                "done": true
+              },
+              {
+                "distance": 1,
+                "tested": 325,
+                "linear": 0,
+                "keys": 0,
+                "done": true
+              },
+              {
+                "distance": 2,
+                "tested": 50050,
+                "linear": 0,
+                "keys": 0,
+                "done": true
+              },
+              {
+                "distance": 3,
+                "tested": 4858750,
+                "linear": 0,
+                "keys": 0,
+                "done": true
+              },
+              {
+                "distance": 4,
+                "tested": 5090874,
+                "linear": 0,
+                "keys": 0,
+                "done": false
+              }
+            ],
+            "offset_counts": [
+              1,
+              1
+            ]
+          },
+          "adjacent": {
+            "layers": [
+              {
+                "distance": 0,
+                "tested": 1,
+                "linear": 0,
+                "keys": 0,
+                "done": true
+              },
+              {
+                "distance": 1,
+                "tested": 25,
+                "linear": 0,
+                "keys": 0,
+                "done": true
+              },
+              {
+                "distance": 2,
+                "tested": 324,
+                "linear": 0,
+                "keys": 0,
+                "done": true
+              },
+              {
+                "distance": 3,
+                "tested": 2899,
+                "linear": 0,
+                "keys": 0,
+                "done": true
+              },
+              {
+                "distance": 4,
+                "tested": 20124,
+                "linear": 0,
+                "keys": 0,
+                "done": true
+              },
+              {
+                "distance": 5,
+                "tested": 115480,
+                "linear": 0,
+                "keys": 0,
+                "done": true
+              },
+              {
+                "distance": 6,
+                "tested": 570050,
+                "linear": 0,
+                "keys": 0,
+                "done": true
+              },
+              {
+                "distance": 7,
+                "tested": 2487421,
+                "linear": 0,
+                "keys": 0,
+                "done": true
+              },
+              {
+                "distance": 8,
+                "tested": 6803676,
+                "linear": 0,
+                "keys": 0,
+                "done": false
+              }
+            ],
+            "offset_counts": [
+              1,
+              1
+            ]
+          }
+        }
+      }
+    },
+    "shuffle_positive2": {
+      "cipher": "SAUWDIJTFDUPUHSECHFEDMKMSDQZAJHZPPWFKHOMAEPPOMUHEDVXGBNXFQEFWCHPRFQCWWOVDXCDVSHHVXOFMANKWQNMOMDCS",
+      "tests": {
+        "standard": {
+          "front": {
+            "checked": 326,
+            "incompatible": 324,
+            "direct": [],
+            "hits": 0
+          },
+          "any": {
+            "layers": [
+              {
+                "distance": 0,
+                "tested": 1,
+                "linear": 0,
+                "keys": 0,
+                "done": true
+              },
+              {
+                "distance": 1,
+                "tested": 325,
+                "linear": 0,
+                "keys": 0,
+                "done": true
+              },
+              {
+                "distance": 2,
+                "tested": 50050,
+                "linear": 0,
+                "keys": 0,
+                "done": true
+              },
+              {
+                "distance": 3,
+                "tested": 4858750,
+                "linear": 0,
+                "keys": 0,
+                "done": true
+              },
+              {
+                "distance": 4,
+                "tested": 5090874,
+                "linear": 4,
+                "keys": 0,
+                "done": false
+              }
+            ],
+            "offset_counts": [
+              2,
+              1
+            ]
+          },
+          "adjacent": {
+            "layers": [
+              {
+                "distance": 0,
+                "tested": 1,
+                "linear": 0,
+                "keys": 0,
+                "done": true
+              },
+              {
+                "distance": 1,
+                "tested": 25,
+                "linear": 0,
+                "keys": 0,
+                "done": true
+              },
+              {
+                "distance": 2,
+                "tested": 324,
+                "linear": 0,
+                "keys": 0,
+                "done": true
+              },
+              {
+                "distance": 3,
+                "tested": 2899,
+                "linear": 0,
+                "keys": 0,
+                "done": true
+              },
+              {
+                "distance": 4,
+                "tested": 20124,
+                "linear": 0,
+                "keys": 0,
+                "done": true
+              },
+              {
+                "distance": 5,
+                "tested": 115480,
+                "linear": 0,
+                "keys": 0,
+                "done": true
+              },
+              {
+                "distance": 6,
+                "tested": 570050,
+                "linear": 0,
+                "keys": 0,
+                "done": true
+              },
+              {
+                "distance": 7,
+                "tested": 2487421,
+                "linear": 0,
+                "keys": 0,
+                "done": true
+              },
+              {
+                "distance": 8,
+                "tested": 6803676,
+                "linear": 0,
+                "keys": 0,
+                "done": false
+              }
+            ],
+            "offset_counts": [
+              2,
+              1
+            ]
+          }
+        },
+        "kryptos": {
+          "front": {
+            "checked": 326,
+            "incompatible": 326,
+            "direct": [],
+            "hits": 0
+          },
+          "any": {
+            "layers": [
+              {
+                "distance": 0,
+                "tested": 1,
+                "linear": 0,
+                "keys": 0,
+                "done": true
+              },
+              {
+                "distance": 1,
+                "tested": 325,
+                "linear": 0,
+                "keys": 0,
+                "done": true
+              },
+              {
+                "distance": 2,
+                "tested": 50050,
+                "linear": 0,
+                "keys": 0,
+                "done": true
+              },
+              {
+                "distance": 3,
+                "tested": 4858750,
+                "linear": 2,
+                "keys": 0,
+                "done": true
+              },
+              {
+                "distance": 4,
+                "tested": 5090874,
+                "linear": 2,
+                "keys": 0,
+                "done": false
+              }
+            ],
+            "offset_counts": [
+              2,
+              1
+            ]
+          },
+          "adjacent": {
+            "layers": [
+              {
+                "distance": 0,
+                "tested": 1,
+                "linear": 0,
+                "keys": 0,
+                "done": true
+              },
+              {
+                "distance": 1,
+                "tested": 25,
+                "linear": 0,
+                "keys": 0,
+                "done": true
+              },
+              {
+                "distance": 2,
+                "tested": 324,
+                "linear": 0,
+                "keys": 0,
+                "done": true
+              },
+              {
+                "distance": 3,
+                "tested": 2899,
+                "linear": 0,
+                "keys": 0,
+                "done": true
+              },
+              {
+                "distance": 4,
+                "tested": 20124,
+                "linear": 0,
+                "keys": 0,
+                "done": true
+              },
+              {
+                "distance": 5,
+                "tested": 115480,
+                "linear": 0,
+                "keys": 0,
+                "done": true
+              },
+              {
+                "distance": 6,
+                "tested": 570050,
+                "linear": 0,
+                "keys": 0,
+                "done": true
+              },
+              {
+                "distance": 7,
+                "tested": 2487421,
+                "linear": 0,
+                "keys": 0,
+                "done": true
+              },
+              {
+                "distance": 8,
+                "tested": 6803676,
+                "linear": 0,
+                "keys": 0,
+                "done": false
+              }
+            ],
+            "offset_counts": [
+              2,
+              1
+            ]
+          }
+        }
+      }
+    }
+  }
+}

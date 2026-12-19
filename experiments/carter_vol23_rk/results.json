@@ -1,0 +1,841 @@
+{
+ "seed": 2026120811,
+ "positive_controls": [
+  {
+   "text": "vol2_doran_1927",
+   "truth": {
+    "start": 55934,
+    "map_id": 55,
+    "mode": "beau",
+    "d": 12,
+    "alphabet": "MWFTHQCZRPULEKSGDAYNIVJOXB"
+   },
+   "recovered": true,
+   "total_sat": 1,
+   "sat_jobs": [
+    {
+     "map_id": 55,
+     "label": "ragged_4_31x3/row_lr_bt/fwd|rk_then_trans|rev",
+     "mode": "beau",
+     "hits": [
+      {
+       "offset": 55934,
+       "alphabet": "SFHBIGPQMUDLCVJAEZWOYKRTXN",
+       "nullity_p": 2,
+       "active_vars": 21,
+       "nodes": 15,
+       "distinct_witnesses": 1
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "text": "vol2_doran_1927",
+   "truth": {
+    "start": 276293,
+    "map_id": 5,
+    "mode": "vig",
+    "d": 2,
+    "alphabet": "QEVGBASITYZKUNHORWLCPJXMDF"
+   },
+   "recovered": true,
+   "total_sat": 1,
+   "sat_jobs": [
+    {
+     "map_id": 5,
+     "label": "ragged_4_31x3/col_tb_lr/fwd|trans_then_rk|rev",
+     "mode": "vig",
+     "hits": [
+      {
+       "offset": 276293,
+       "alphabet": "DJLOUYSGQMPWHKTAVFXCRNZIBE",
+       "nullity_p": 1,
+       "active_vars": 24,
+       "nodes": 2,
+       "distinct_witnesses": 1
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "text": "vol2_doran_1927",
+   "truth": {
+    "start": 163909,
+    "map_id": 71,
+    "mode": "var",
+    "d": 18,
+    "alphabet": "PGXLIKJNCFREAYSQMWUZTDVHOB"
+   },
+   "recovered": true,
+   "total_sat": 1,
+   "sat_jobs": [
+    {
+     "map_id": 71,
+     "label": "k3_cipher_window/first97/fwd|trans_then_rk|rev",
+     "mode": "var",
+     "hits": [
+      {
+       "offset": 163909,
+       "alphabet": "CLOFSKIBTQRJPDMEXGVWANZHUY",
+       "nullity_p": 5,
+       "active_vars": 23,
+       "nodes": 13236,
+       "distinct_witnesses": 12
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "text": "vol2_doran_1927",
+   "truth": {
+    "start": 107783,
+    "map_id": 80,
+    "mode": "var",
+    "d": 8,
+    "alphabet": "WZYNBPRVGCJEXUHODFMSITAKLQ"
+   },
+   "recovered": true,
+   "total_sat": 1,
+   "sat_jobs": [
+    {
+     "map_id": 80,
+     "label": "k3_plain_window/first97/inv|rk_then_trans|fwd",
+     "mode": "var",
+     "hits": [
+      {
+       "offset": 107783,
+       "alphabet": "MKYPQFAZREDTWVJOIXBCHSLNGU",
+       "nullity_p": 2,
+       "active_vars": 22,
+       "nodes": 15,
+       "distinct_witnesses": 1
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "text": "vol3_cassell_1933_ignca",
+   "truth": {
+    "start": 67954,
+    "map_id": 17,
+    "mode": "vig",
+    "d": 8,
+    "alphabet": "CMSAJBZQOIFYHRPVNXGWUKDTEL"
+   },
+   "recovered": true,
+   "total_sat": 1,
+   "sat_jobs": [
+    {
+     "map_id": 17,
+     "label": "ragged_4_31x3/col_bt_lr/inv|trans_then_rk|rev",
+     "mode": "vig",
+     "hits": [
+      {
+       "offset": 67954,
+       "alphabet": "GHWRQMKSDNUXYBLZCVPOFIATJE",
+       "nullity_p": 3,
+       "active_vars": 23,
+       "nodes": 28,
+       "distinct_witnesses": 2
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "text": "vol3_cassell_1933_ignca",
+   "truth": {
+    "start": 195607,
+    "map_id": 57,
+    "mode": "beau",
+    "d": 2,
+    "alphabet": "OBYDSNKQCPZFIXLURAGETWMHVJ"
+   },
+   "recovered": true,
+   "total_sat": 1,
+   "sat_jobs": [
+    {
+     "map_id": 57,
+     "label": "ragged_4_31x3/row_lr_bt/fwd|trans_then_rk|rev",
+     "mode": "beau",
+     "hits": [
+      {
+       "offset": 195607,
+       "alphabet": "VELPSFTJZNOWRQKBMAIUYHGXCD",
+       "nullity_p": 2,
+       "active_vars": 22,
+       "nodes": 15,
+       "distinct_witnesses": 2
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "text": "vol3_cassell_1933_ignca",
+   "truth": {
+    "start": 82875,
+    "map_id": 24,
+    "mode": "vig",
+    "d": 21,
+    "alphabet": "DGHOFWZXEBKQSVANTMRJICLUPY"
+   },
+   "recovered": true,
+   "total_sat": 1,
+   "sat_jobs": [
+    {
+     "map_id": 24,
+     "label": "ragged_4_31x3/col_tb_rl/inv|trans_then_rk|fwd",
+     "mode": "vig",
+     "hits": [
+      {
+       "offset": 82875,
+       "alphabet": "PKNIYMBAJQOEVRUHWSFLGZXTCD",
+       "nullity_p": 2,
+       "active_vars": 22,
+       "nodes": 15,
+       "distinct_witnesses": 2
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "text": "vol3_cassell_1933_ignca",
+   "truth": {
+    "start": 107588,
+    "map_id": 72,
+    "mode": "vig",
+    "d": 10,
+    "alphabet": "CULVSWHTZKYOJEGIPAXRMBNQFD"
+   },
+   "recovered": true,
+   "total_sat": 1,
+   "sat_jobs": [
+    {
+     "map_id": 72,
+     "label": "k3_cipher_window/first97/inv|rk_then_trans|fwd",
+     "mode": "vig",
+     "hits": [
+      {
+       "offset": 107588,
+       "alphabet": "PEYTSFUBXIJKHVCQMAGOZWLDNR",
+       "nullity_p": 2,
+       "active_vars": 23,
+       "nodes": 15,
+       "distinct_witnesses": 1
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "k4": {
+  "vol2_doran_1927.clean": {
+   "windows_per_map": 340934,
+   "total_elapsed_sec": 8.6255,
+   "total_sat": 0,
+   "total_unsat": 94097784,
+   "total_unknown": 0,
+   "total_nodes": 1225,
+   "sat_jobs": []
+  },
+  "vol2_doran_1927.raw": {
+   "windows_per_map": 351089,
+   "total_elapsed_sec": 8.7326,
+   "total_sat": 0,
+   "total_unsat": 96900564,
+   "total_unknown": 0,
+   "total_nodes": 1180,
+   "sat_jobs": []
+  },
+  "vol2_cassell_1927.clean": {
+   "windows_per_map": 347555,
+   "total_elapsed_sec": 8.7225,
+   "total_sat": 0,
+   "total_unsat": 95925180,
+   "total_unknown": 0,
+   "total_nodes": 971,
+   "sat_jobs": []
+  },
+  "vol2_cassell_1927.raw": {
+   "windows_per_map": 350100,
+   "total_elapsed_sec": 8.8218,
+   "total_sat": 0,
+   "total_unsat": 96627600,
+   "total_unknown": 0,
+   "total_nodes": 1312,
+   "sat_jobs": []
+  },
+  "vol3_cassell_1933_ignca.clean": {
+   "windows_per_map": 260325,
+   "total_elapsed_sec": 6.2172,
+   "total_sat": 0,
+   "total_unsat": 71849700,
+   "total_unknown": 0,
+   "total_nodes": 1980,
+   "sat_jobs": []
+  },
+  "vol3_cassell_1933_ignca.raw": {
+   "windows_per_map": 262159,
+   "total_elapsed_sec": 6.426,
+   "total_sat": 0,
+   "total_unsat": 72355884,
+   "total_unknown": 0,
+   "total_nodes": 2097,
+   "sat_jobs": []
+  },
+  "vol3_cassell_1933_dli106169.clean": {
+   "windows_per_map": 259094,
+   "total_elapsed_sec": 6.0653,
+   "total_sat": 0,
+   "total_unsat": 71509944,
+   "total_unknown": 0,
+   "total_nodes": 1170,
+   "sat_jobs": []
+  },
+  "vol3_cassell_1933_dli106169.raw": {
+   "windows_per_map": 261003,
+   "total_elapsed_sec": 6.3185,
+   "total_sat": 0,
+   "total_unsat": 72036828,
+   "total_unknown": 0,
+   "total_nodes": 1196,
+   "sat_jobs": []
+  },
+  "vol3_cassell_1933_dli77360.clean": {
+   "windows_per_map": 258728,
+   "total_elapsed_sec": 6.0986,
+   "total_sat": 0,
+   "total_unsat": 71408928,
+   "total_unknown": 0,
+   "total_nodes": 1553,
+   "sat_jobs": []
+  },
+  "vol3_cassell_1933_dli77360.raw": {
+   "windows_per_map": 260804,
+   "total_elapsed_sec": 6.2924,
+   "total_sat": 0,
+   "total_unsat": 71981904,
+   "total_unknown": 0,
+   "total_nodes": 1553,
+   "sat_jobs": []
+  }
+ },
+ "shuffles": {
+  "vol2_doran_1927": [
+   {
+    "seed": 2026120811,
+    "sat": 0,
+    "unknown": 0
+   },
+   {
+    "seed": 2026120812,
+    "sat": 0,
+    "unknown": 0
+   },
+   {
+    "seed": 2026120813,
+    "sat": 0,
+    "unknown": 0
+   },
+   {
+    "seed": 2026120814,
+    "sat": 0,
+    "unknown": 0
+   },
+   {
+    "seed": 2026120815,
+    "sat": 0,
+    "unknown": 0
+   },
+   {
+    "seed": 2026120816,
+    "sat": 0,
+    "unknown": 0
+   },
+   {
+    "seed": 2026120817,
+    "sat": 0,
+    "unknown": 0
+   },
+   {
+    "seed": 2026120818,
+    "sat": 0,
+    "unknown": 0
+   },
+   {
+    "seed": 2026120819,
+    "sat": 0,
+    "unknown": 0
+   },
+   {
+    "seed": 2026120820,
+    "sat": 0,
+    "unknown": 0
+   },
+   {
+    "seed": 2026120821,
+    "sat": 0,
+    "unknown": 0
+   },
+   {
+    "seed": 2026120822,
+    "sat": 0,
+    "unknown": 0
+   },
+   {
+    "seed": 2026120823,
+    "sat": 0,
+    "unknown": 0
+   },
+   {
+    "seed": 2026120824,
+    "sat": 0,
+    "unknown": 0
+   },
+   {
+    "seed": 2026120825,
+    "sat": 0,
+    "unknown": 0
+   },
+   {
+    "seed": 2026120826,
+    "sat": 0,
+    "unknown": 0
+   },
+   {
+    "seed": 2026120827,
+    "sat": 0,
+    "unknown": 0
+   },
+   {
+    "seed": 2026120828,
+    "sat": 0,
+    "unknown": 0
+   },
+   {
+    "seed": 2026120829,
+    "sat": 0,
+    "unknown": 0
+   },
+   {
+    "seed": 2026120830,
+    "sat": 0,
+    "unknown": 0
+   }
+  ],
+  "vol2_cassell_1927": [
+   {
+    "seed": 2026120811,
+    "sat": 0,
+    "unknown": 0
+   },
+   {
+    "seed": 2026120812,
+    "sat": 0,
+    "unknown": 0
+   },
+   {
+    "seed": 2026120813,
+    "sat": 0,
+    "unknown": 0
+   },
+   {
+    "seed": 2026120814,
+    "sat": 0,
+    "unknown": 0
+   },
+   {
+    "seed": 2026120815,
+    "sat": 0,
+    "unknown": 0
+   },
+   {
+    "seed": 2026120816,
+    "sat": 0,
+    "unknown": 0
+   },
+   {
+    "seed": 2026120817,
+    "sat": 0,
+    "unknown": 0
+   },
+   {
+    "seed": 2026120818,
+    "sat": 0,
+    "unknown": 0
+   },
+   {
+    "seed": 2026120819,
+    "sat": 0,
+    "unknown": 0
+   },
+   {
+    "seed": 2026120820,
+    "sat": 0,
+    "unknown": 0
+   },
+   {
+    "seed": 2026120821,
+    "sat": 0,
+    "unknown": 0
+   },
+   {
+    "seed": 2026120822,
+    "sat": 0,
+    "unknown": 0
+   },
+   {
+    "seed": 2026120823,
+    "sat": 0,
+    "unknown": 0
+   },
+   {
+    "seed": 2026120824,
+    "sat": 0,
+    "unknown": 0
+   },
+   {
+    "seed": 2026120825,
+    "sat": 0,
+    "unknown": 0
+   },
+   {
+    "seed": 2026120826,
+    "sat": 0,
+    "unknown": 0
+   },
+   {
+    "seed": 2026120827,
+    "sat": 0,
+    "unknown": 0
+   },
+   {
+    "seed": 2026120828,
+    "sat": 0,
+    "unknown": 0
+   },
+   {
+    "seed": 2026120829,
+    "sat": 0,
+    "unknown": 0
+   },
+   {
+    "seed": 2026120830,
+    "sat": 0,
+    "unknown": 0
+   }
+  ],
+  "vol3_cassell_1933_ignca": [
+   {
+    "seed": 2026120811,
+    "sat": 0,
+    "unknown": 0
+   },
+   {
+    "seed": 2026120812,
+    "sat": 0,
+    "unknown": 0
+   },
+   {
+    "seed": 2026120813,
+    "sat": 0,
+    "unknown": 0
+   },
+   {
+    "seed": 2026120814,
+    "sat": 0,
+    "unknown": 0
+   },
+   {
+    "seed": 2026120815,
+    "sat": 0,
+    "unknown": 0
+   },
+   {
+    "seed": 2026120816,
+    "sat": 0,
+    "unknown": 0
+   },
+   {
+    "seed": 2026120817,
+    "sat": 0,
+    "unknown": 0
+   },
+   {
+    "seed": 2026120818,
+    "sat": 0,
+    "unknown": 0
+   },
+   {
+    "seed": 2026120819,
+    "sat": 0,
+    "unknown": 0
+   },
+   {
+    "seed": 2026120820,
+    "sat": 1,
+    "unknown": 0
+   },
+   {
+    "seed": 2026120821,
+    "sat": 0,
+    "unknown": 0
+   },
+   {
+    "seed": 2026120822,
+    "sat": 0,
+    "unknown": 0
+   },
+   {
+    "seed": 2026120823,
+    "sat": 0,
+    "unknown": 0
+   },
+   {
+    "seed": 2026120824,
+    "sat": 0,
+    "unknown": 0
+   },
+   {
+    "seed": 2026120825,
+    "sat": 0,
+    "unknown": 0
+   },
+   {
+    "seed": 2026120826,
+    "sat": 0,
+    "unknown": 0
+   },
+   {
+    "seed": 2026120827,
+    "sat": 0,
+    "unknown": 0
+   },
+   {
+    "seed": 2026120828,
+    "sat": 0,
+    "unknown": 0
+   },
+   {
+    "seed": 2026120829,
+    "sat": 0,
+    "unknown": 0
+   },
+   {
+    "seed": 2026120830,
+    "sat": 0,
+    "unknown": 0
+   }
+  ],
+  "vol3_cassell_1933_dli106169": [
+   {
+    "seed": 2026120811,
+    "sat": 0,
+    "unknown": 0
+   },
+   {
+    "seed": 2026120812,
+    "sat": 0,
+    "unknown": 0
+   },
+   {
+    "seed": 2026120813,
+    "sat": 0,
+    "unknown": 0
+   },
+   {
+    "seed": 2026120814,
+    "sat": 0,
+    "unknown": 0
+   },
+   {
+    "seed": 2026120815,
+    "sat": 0,
+    "unknown": 0
+   },
+   {
+    "seed": 2026120816,
+    "sat": 0,
+    "unknown": 0
+   },
+   {
+    "seed": 2026120817,
+    "sat": 0,
+    "unknown": 0
+   },
+   {
+    "seed": 2026120818,
+    "sat": 0,
+    "unknown": 0
+   },
+   {
+    "seed": 2026120819,
+    "sat": 0,
+    "unknown": 0
+   },
+   {
+    "seed": 2026120820,
+    "sat": 0,
+    "unknown": 0
+   },
+   {
+    "seed": 2026120821,
+    "sat": 0,
+    "unknown": 0
+   },
+   {
+    "seed": 2026120822,
+    "sat": 0,
+    "unknown": 0
+   },
+   {
+    "seed": 2026120823,
+    "sat": 0,
+    "unknown": 0
+   },
+   {
+    "seed": 2026120824,
+    "sat": 0,
+    "unknown": 0
+   },
+   {
+    "seed": 2026120825,
+    "sat": 0,
+    "unknown": 0
+   },
+   {
+    "seed": 2026120826,
+    "sat": 0,
+    "unknown": 0
+   },
+   {
+    "seed": 2026120827,
+    "sat": 1,
+    "unknown": 0
+   },
+   {
+    "seed": 2026120828,
+    "sat": 0,
+    "unknown": 0
+   },
+   {
+    "seed": 2026120829,
+    "sat": 0,
+    "unknown": 0
+   },
+   {
+    "seed": 2026120830,
+    "sat": 0,
+    "unknown": 0
+   }
+  ],
+  "vol3_cassell_1933_dli77360": [
+   {
+    "seed": 2026120811,
+    "sat": 0,
+    "unknown": 0
+   },
+   {
+    "seed": 2026120812,
+    "sat": 0,
+    "unknown": 0
+   },
+   {
+    "seed": 2026120813,
+    "sat": 0,
+    "unknown": 0
+   },
+   {
+    "seed": 2026120814,
+    "sat": 0,
+    "unknown": 0
+   },
+   {
+    "seed": 2026120815,
+    "sat": 0,
+    "unknown": 0
+   },
+   {
+    "seed": 2026120816,
+    "sat": 0,
+    "unknown": 0
+   },
+   {
+    "seed": 2026120817,
+    "sat": 0,
+    "unknown": 0
+   },
+   {
+    "seed": 2026120818,
+    "sat": 0,
+    "unknown": 0
+   },
+   {
+    "seed": 2026120819,
+    "sat": 0,
+    "unknown": 0
+   },
+   {
+    "seed": 2026120820,
+    "sat": 0,
+    "unknown": 0
+   },
+   {
+    "seed": 2026120821,
+    "sat": 0,
+    "unknown": 0
+   },
+   {
+    "seed": 2026120822,
+    "sat": 0,
+    "unknown": 0
+   },
+   {
+    "seed": 2026120823,
+    "sat": 0,
+    "unknown": 0
+   },
+   {
+    "seed": 2026120824,
+    "sat": 0,
+    "unknown": 0
+   },
+   {
+    "seed": 2026120825,
+    "sat": 0,
+    "unknown": 0
+   },
+   {
+    "seed": 2026120826,
+    "sat": 0,
+    "unknown": 0
+   },
+   {
+    "seed": 2026120827,
+    "sat": 1,
+    "unknown": 0
+   },
+   {
+    "seed": 2026120828,
+    "sat": 0,
+    "unknown": 0
+   },
+   {
+    "seed": 2026120829,
+    "sat": 0,
+    "unknown": 0
+   },
+   {
+    "seed": 2026120830,
+    "sat": 0,
+    "unknown": 0
+   }
+  ]
+ }
+}

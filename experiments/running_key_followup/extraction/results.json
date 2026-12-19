@@ -1,0 +1,944 @@
+{
+  "protocol_ref": "experiments/running_key_followup/extraction/PROTOCOL.md",
+  "max_threads": 2,
+  "n_shuffles_family": 300,
+  "edition_variation_doran_vs_toronto": {
+    "word_initial": {
+      "doran_len": 59109,
+      "toronto_len": 60677,
+      "aligned_windows": 4,
+      "aligned_tokens": 4000,
+      "exact_agreement_rate": 0.9825,
+      "divergence_per_1k": 17.5,
+      "note": "High cross-edition stability (words largely preserved across 1923 US/UK editions)."
+    },
+    "word_final": {
+      "doran_len": 59109,
+      "toronto_len": 60677,
+      "aligned_windows": 4,
+      "aligned_tokens": 4000,
+      "exact_agreement_rate": 0.9825,
+      "divergence_per_1k": 17.5,
+      "note": "High cross-edition stability (words largely preserved across 1923 US/UK editions)."
+    },
+    "word_len_mod26": {
+      "doran_len": 59109,
+      "toronto_len": 60677,
+      "aligned_windows": 4,
+      "aligned_tokens": 4000,
+      "exact_agreement_rate": 0.9597,
+      "divergence_per_1k": 40.25,
+      "note": "High cross-edition stability (words largely preserved across 1923 US/UK editions)."
+    },
+    "line_initial": {
+      "doran_len": 6723,
+      "toronto_len": 7422,
+      "sample_lines_compared": 500,
+      "positional_match_rate": 0.044,
+      "longest_common_substring_in_500_lines": 10,
+      "note": "Completely edition-dependent (Doran NY and Cassell London/NY have different physical line wraps)."
+    },
+    "line_final": {
+      "doran_len": 6723,
+      "toronto_len": 7422,
+      "sample_lines_compared": 500,
+      "positional_match_rate": 0.122,
+      "longest_common_substring_in_500_lines": 9,
+      "note": "Completely edition-dependent (Doran NY and Cassell London/NY have different physical line wraps)."
+    }
+  },
+  "linguistic_transfer_calibration": {
+    "uniform_random_baseline": {
+      "ioc": 0.03846,
+      "entropy_bits": 4.7004,
+      "markov_mean_nats": -4.5165,
+      "markov_sd_nats": 0.2952,
+      "markov_1pct_fpr_threshold": -3.7656
+    },
+    "streams": {
+      "contiguous_english_carter": {
+        "length": 261680,
+        "ioc": 0.06644,
+        "entropy_bits": 4.1706,
+        "kl_div_from_english_bits": 0.0066,
+        "top5_letters_pct": [
+          [
+            "E",
+            13.07
+          ],
+          [
+            "T",
+            9.64
+          ],
+          [
+            "A",
+            8.08
+          ],
+          [
+            "O",
+            7.68
+          ],
+          [
+            "N",
+            6.93
+          ]
+        ],
+        "english_markov_mean_nats": -2.3984,
+        "english_markov_tpr_at_1pct_fpr": 0.995,
+        "english_markov_roc_auc_vs_rand": 0.9959
+      },
+      "word_initial": {
+        "length": 59109,
+        "ioc": 0.07852,
+        "entropy_bits": 4.0476,
+        "kl_div_from_english_bits": 0.3294,
+        "top5_letters_pct": [
+          [
+            "T",
+            17.6
+          ],
+          [
+            "A",
+            11.39
+          ],
+          [
+            "O",
+            8.48
+          ],
+          [
+            "W",
+            7.5
+          ],
+          [
+            "I",
+            6.54
+          ]
+        ],
+        "english_markov_mean_nats": -4.1779,
+        "english_markov_tpr_at_1pct_fpr": 0.14,
+        "english_markov_roc_auc_vs_rand": 0.7608
+      },
+      "word_final": {
+        "length": 59109,
+        "ioc": 0.10167,
+        "entropy_bits": 3.7002,
+        "kl_div_from_english_bits": 0.424,
+        "top5_letters_pct": [
+          [
+            "E",
+            21.04
+          ],
+          [
+            "S",
+            11.59
+          ],
+          [
+            "D",
+            11.17
+          ],
+          [
+            "T",
+            9.45
+          ],
+          [
+            "N",
+            8.73
+          ]
+        ],
+        "english_markov_mean_nats": -4.0554,
+        "english_markov_tpr_at_1pct_fpr": 0.23,
+        "english_markov_roc_auc_vs_rand": 0.8215
+      },
+      "word_len_mod26": {
+        "length": 59109,
+        "ioc": 0.14355,
+        "entropy_bits": 3.0875,
+        "kl_div_from_english_bits": 1.9089,
+        "top5_letters_pct": [
+          [
+            "C",
+            22.07
+          ],
+          [
+            "B",
+            18.98
+          ],
+          [
+            "D",
+            17.22
+          ],
+          [
+            "E",
+            11.57
+          ],
+          [
+            "F",
+            7.65
+          ]
+        ],
+        "english_markov_mean_nats": -4.6313,
+        "english_markov_tpr_at_1pct_fpr": 0.0,
+        "english_markov_roc_auc_vs_rand": 0.3875
+      },
+      "line_initial": {
+        "length": 6723,
+        "ioc": 0.07183,
+        "entropy_bits": 4.1322,
+        "kl_div_from_english_bits": 0.3063,
+        "top5_letters_pct": [
+          [
+            "T",
+            17.11
+          ],
+          [
+            "A",
+            8.75
+          ],
+          [
+            "S",
+            6.89
+          ],
+          [
+            "O",
+            6.69
+          ],
+          [
+            "W",
+            6.66
+          ]
+        ],
+        "english_markov_mean_nats": -4.3183,
+        "english_markov_tpr_at_1pct_fpr": 0.04,
+        "english_markov_roc_auc_vs_rand": 0.6735
+      },
+      "line_final": {
+        "length": 6723,
+        "ioc": 0.09137,
+        "entropy_bits": 3.8818,
+        "kl_div_from_english_bits": 0.3106,
+        "top5_letters_pct": [
+          [
+            "E",
+            19.89
+          ],
+          [
+            "S",
+            11.24
+          ],
+          [
+            "N",
+            9.31
+          ],
+          [
+            "D",
+            9.25
+          ],
+          [
+            "T",
+            8.0
+          ]
+        ],
+        "english_markov_mean_nats": -4.017,
+        "english_markov_tpr_at_1pct_fpr": 0.285,
+        "english_markov_roc_auc_vs_rand": 0.8208
+      }
+    }
+  },
+  "family_scans": {
+    "carter_doran_1923": {
+      "n_rules": 5,
+      "rules": [
+        "word_initial",
+        "word_final",
+        "word_len_mod26",
+        "line_initial",
+        "line_final"
+      ],
+      "observed": {
+        "family_bc_exact_11_count": 0,
+        "family_max_bc": 5,
+        "family_n_top_ties": 35,
+        "family_top1_bc_only": {
+          "rule_idx": 0,
+          "rule": "word_initial",
+          "mode_idx": 0,
+          "mode": "KRYPTOS/vigenere/fwd",
+          "offset": 44288,
+          "bc": 5,
+          "predictive_ene": 1,
+          "east_both_diag": 1
+        },
+        "family_max_ene_among_ties": 1,
+        "family_unranked_joint24_diagnostic": 8,
+        "per_rule": {
+          "word_initial": {
+            "chars": 59109,
+            "n_windows": 59013,
+            "bc_exact_11_count": 0,
+            "max_bc": 5,
+            "n_top_ties": 10,
+            "top1_bc_only": {
+              "mode_idx": 0,
+              "mode": "KRYPTOS/vigenere/fwd",
+              "offset": 44288,
+              "bc": 5,
+              "predictive_ene": 1,
+              "east_both_diag": 1
+            },
+            "max_ene_among_ties": 1,
+            "unranked_joint24_diagnostic": 7,
+            "crosscheck": {
+              "verified": true,
+              "bc": 5,
+              "ene": 1,
+              "pt_bc": "HEXGIFFLOCN",
+              "pt_ene": "EGBKWJUCICCZZ"
+            }
+          },
+          "word_final": {
+            "chars": 59109,
+            "n_windows": 59013,
+            "bc_exact_11_count": 0,
+            "max_bc": 5,
+            "n_top_ties": 11,
+            "top1_bc_only": {
+              "mode_idx": 0,
+              "mode": "KRYPTOS/vigenere/fwd",
+              "offset": 15512,
+              "bc": 5,
+              "predictive_ene": 0,
+              "east_both_diag": 0
+            },
+            "max_ene_among_ties": 1,
+            "unranked_joint24_diagnostic": 8,
+            "crosscheck": {
+              "verified": true,
+              "bc": 5,
+              "ene": 0,
+              "pt_bc": "BERLTNFFBXI",
+              "pt_ene": "REJZYYMURAMRO"
+            }
+          },
+          "word_len_mod26": {
+            "chars": 59109,
+            "n_windows": 59013,
+            "bc_exact_11_count": 0,
+            "max_bc": 5,
+            "n_top_ties": 12,
+            "top1_bc_only": {
+              "mode_idx": 0,
+              "mode": "KRYPTOS/vigenere/fwd",
+              "offset": 1392,
+              "bc": 5,
+              "predictive_ene": 1,
+              "east_both_diag": 1
+            },
+            "max_ene_among_ties": 1,
+            "unranked_joint24_diagnostic": 7,
+            "crosscheck": {
+              "verified": true,
+              "bc": 5,
+              "ene": 1,
+              "pt_bc": "BNIGIUCLOJL",
+              "pt_ene": "WAFHOSQRSOLXX"
+            }
+          },
+          "line_initial": {
+            "chars": 6723,
+            "n_windows": 6627,
+            "bc_exact_11_count": 0,
+            "max_bc": 5,
+            "n_top_ties": 1,
+            "top1_bc_only": {
+              "mode_idx": 8,
+              "mode": "STD/beaufort/fwd",
+              "offset": 3905,
+              "bc": 5,
+              "predictive_ene": 0,
+              "east_both_diag": 0
+            },
+            "max_ene_among_ties": 0,
+            "unranked_joint24_diagnostic": 6,
+            "crosscheck": {
+              "verified": true,
+              "bc": 5,
+              "ene": 0,
+              "pt_bc": "BERNITOUONI",
+              "pt_ene": "NLXYDGQJSIREW"
+            }
+          },
+          "line_final": {
+            "chars": 6723,
+            "n_windows": 6627,
+            "bc_exact_11_count": 0,
+            "max_bc": 5,
+            "n_top_ties": 1,
+            "top1_bc_only": {
+              "mode_idx": 8,
+              "mode": "STD/beaufort/fwd",
+              "offset": 5525,
+              "bc": 5,
+              "predictive_ene": 1,
+              "east_both_diag": 0
+            },
+            "max_ene_among_ties": 1,
+            "unranked_joint24_diagnostic": 7,
+            "crosscheck": {
+              "verified": true,
+              "bc": 5,
+              "ene": 1,
+              "pt_bc": "BPOLLNCTICU",
+              "pt_ene": "MBBDBOOHRAJZM"
+            }
+          }
+        },
+        "family_top1_crosscheck": {
+          "verified": true,
+          "bc": 5,
+          "ene": 1,
+          "pt_bc": "HEXGIFFLOCN",
+          "pt_ene": "EGBKWJUCICCZZ"
+        }
+      },
+      "whole_family_null_300": {
+        "n_shuffles": 300,
+        "p_family_max_bc": 1.0,
+        "p_family_lex_top1_ene": 0.85382,
+        "p_family_lex_ties_ene": 0.99668,
+        "null_family_max_bc_mean": 5.8467
+      },
+      "elapsed_sec": 3.16
+    },
+    "carter_toronto_1923": {
+      "n_rules": 5,
+      "rules": [
+        "word_initial",
+        "word_final",
+        "word_len_mod26",
+        "line_initial",
+        "line_final"
+      ],
+      "observed": {
+        "family_bc_exact_11_count": 0,
+        "family_max_bc": 5,
+        "family_n_top_ties": 38,
+        "family_top1_bc_only": {
+          "rule_idx": 0,
+          "rule": "word_initial",
+          "mode_idx": 0,
+          "mode": "KRYPTOS/vigenere/fwd",
+          "offset": 47028,
+          "bc": 5,
+          "predictive_ene": 0,
+          "east_both_diag": 0
+        },
+        "family_max_ene_among_ties": 1,
+        "family_unranked_joint24_diagnostic": 8,
+        "per_rule": {
+          "word_initial": {
+            "chars": 60677,
+            "n_windows": 60581,
+            "bc_exact_11_count": 0,
+            "max_bc": 5,
+            "n_top_ties": 12,
+            "top1_bc_only": {
+              "mode_idx": 0,
+              "mode": "KRYPTOS/vigenere/fwd",
+              "offset": 47028,
+              "bc": 5,
+              "predictive_ene": 0,
+              "east_both_diag": 0
+            },
+            "max_ene_among_ties": 1,
+            "unranked_joint24_diagnostic": 7,
+            "crosscheck": {
+              "verified": true,
+              "bc": 5,
+              "ene": 0,
+              "pt_bc": "CXMLINTLOWN",
+              "pt_ene": "QLTGAJBQVCCKQ"
+            }
+          },
+          "word_final": {
+            "chars": 60677,
+            "n_windows": 60581,
+            "bc_exact_11_count": 0,
+            "max_bc": 5,
+            "n_top_ties": 10,
+            "top1_bc_only": {
+              "mode_idx": 0,
+              "mode": "KRYPTOS/vigenere/fwd",
+              "offset": 16711,
+              "bc": 5,
+              "predictive_ene": 0,
+              "east_both_diag": 0
+            },
+            "max_ene_among_ties": 1,
+            "unranked_joint24_diagnostic": 8,
+            "crosscheck": {
+              "verified": true,
+              "bc": 5,
+              "ene": 0,
+              "pt_bc": "BERLTNFFBXI",
+              "pt_ene": "SSUEWYEJGUQXR"
+            }
+          },
+          "word_len_mod26": {
+            "chars": 60677,
+            "n_windows": 60581,
+            "bc_exact_11_count": 0,
+            "max_bc": 5,
+            "n_top_ties": 12,
+            "top1_bc_only": {
+              "mode_idx": 0,
+              "mode": "KRYPTOS/vigenere/fwd",
+              "offset": 1958,
+              "bc": 5,
+              "predictive_ene": 1,
+              "east_both_diag": 0
+            },
+            "max_ene_among_ties": 1,
+            "unranked_joint24_diagnostic": 7,
+            "crosscheck": {
+              "verified": true,
+              "bc": 5,
+              "ene": 1,
+              "pt_bc": "BFIGIUCLOJL",
+              "pt_ene": "YYLAFOIMNKMWX"
+            }
+          },
+          "line_initial": {
+            "chars": 7422,
+            "n_windows": 7326,
+            "bc_exact_11_count": 0,
+            "max_bc": 5,
+            "n_top_ties": 3,
+            "top1_bc_only": {
+              "mode_idx": 0,
+              "mode": "KRYPTOS/vigenere/fwd",
+              "offset": 4098,
+              "bc": 5,
+              "predictive_ene": 0,
+              "east_both_diag": 0
+            },
+            "max_ene_among_ties": 0,
+            "unranked_joint24_diagnostic": 6,
+            "crosscheck": {
+              "verified": true,
+              "bc": 5,
+              "ene": 0,
+              "pt_bc": "BEWLKRCABCN",
+              "pt_ene": "AGUZBWSMGRULR"
+            }
+          },
+          "line_final": {
+            "chars": 7422,
+            "n_windows": 7326,
+            "bc_exact_11_count": 0,
+            "max_bc": 5,
+            "n_top_ties": 1,
+            "top1_bc_only": {
+              "mode_idx": 8,
+              "mode": "STD/beaufort/fwd",
+              "offset": 3309,
+              "bc": 5,
+              "predictive_ene": 1,
+              "east_both_diag": 1
+            },
+            "max_ene_among_ties": 1,
+            "unranked_joint24_diagnostic": 7,
+            "crosscheck": {
+              "verified": true,
+              "bc": 5,
+              "ene": 1,
+              "pt_bc": "BJXLLNRLOPU",
+              "pt_ene": "MHAQHKOFGYAWI"
+            }
+          }
+        },
+        "family_top1_crosscheck": {
+          "verified": true,
+          "bc": 5,
+          "ene": 0,
+          "pt_bc": "CXMLINTLOWN",
+          "pt_ene": "QLTGAJBQVCCKQ"
+        }
+      },
+      "whole_family_null_300": {
+        "n_shuffles": 300,
+        "p_family_max_bc": 1.0,
+        "p_family_lex_top1_ene": 1.0,
+        "p_family_lex_ties_ene": 1.0,
+        "null_family_max_bc_mean": 5.84
+      },
+      "elapsed_sec": 3.38
+    },
+    "cia_ike_1959": {
+      "n_rules": 3,
+      "rules": [
+        "word_initial",
+        "word_final",
+        "word_len_mod26"
+      ],
+      "observed": {
+        "family_bc_exact_11_count": 0,
+        "family_max_bc": 6,
+        "family_n_top_ties": 1,
+        "family_top1_bc_only": {
+          "rule_idx": 2,
+          "rule": "word_len_mod26",
+          "mode_idx": 0,
+          "mode": "KRYPTOS/vigenere/fwd",
+          "offset": 15,
+          "bc": 6,
+          "predictive_ene": 1,
+          "east_both_diag": 1
+        },
+        "family_max_ene_among_ties": 1,
+        "family_unranked_joint24_diagnostic": 7,
+        "per_rule": {
+          "word_initial": {
+            "chars": 350,
+            "n_windows": 254,
+            "bc_exact_11_count": 0,
+            "max_bc": 4,
+            "n_top_ties": 2,
+            "top1_bc_only": {
+              "mode_idx": 1,
+              "mode": "KRYPTOS/vigenere/rev",
+              "offset": 235,
+              "bc": 4,
+              "predictive_ene": 0,
+              "east_both_diag": 0
+            },
+            "max_ene_among_ties": 0,
+            "unranked_joint24_diagnostic": 5,
+            "crosscheck": {
+              "verified": true,
+              "bc": 4,
+              "ene": 0,
+              "pt_bc": "TXRIINHMODN",
+              "pt_ene": "BYXMLAVFCXVYX"
+            }
+          },
+          "word_final": {
+            "chars": 350,
+            "n_windows": 254,
+            "bc_exact_11_count": 0,
+            "max_bc": 3,
+            "n_top_ties": 20,
+            "top1_bc_only": {
+              "mode_idx": 0,
+              "mode": "KRYPTOS/vigenere/fwd",
+              "offset": 187,
+              "bc": 3,
+              "predictive_ene": 0,
+              "east_both_diag": 0
+            },
+            "max_ene_among_ties": 2,
+            "unranked_joint24_diagnostic": 5,
+            "crosscheck": {
+              "verified": true,
+              "bc": 3,
+              "ene": 0,
+              "pt_bc": "BRYQQNAUOWJ",
+              "pt_ene": "RGJFRCPIBAIVV"
+            }
+          },
+          "word_len_mod26": {
+            "chars": 350,
+            "n_windows": 254,
+            "bc_exact_11_count": 0,
+            "max_bc": 6,
+            "n_top_ties": 1,
+            "top1_bc_only": {
+              "mode_idx": 0,
+              "mode": "KRYPTOS/vigenere/fwd",
+              "offset": 15,
+              "bc": 6,
+              "predictive_ene": 1,
+              "east_both_diag": 1
+            },
+            "max_ene_among_ties": 1,
+            "unranked_joint24_diagnostic": 7,
+            "crosscheck": {
+              "verified": true,
+              "bc": 6,
+              "ene": 1,
+              "pt_bc": "BQHGINCLOHH",
+              "pt_ene": "PALGFDNNDYMHW"
+            }
+          }
+        },
+        "family_top1_crosscheck": {
+          "verified": true,
+          "bc": 6,
+          "ene": 1,
+          "pt_bc": "BQHGINCLOHH",
+          "pt_ene": "PALGFDNNDYMHW"
+        }
+      },
+      "whole_family_null_300": {
+        "n_shuffles": 300,
+        "p_family_max_bc": 0.00997,
+        "p_family_lex_top1_ene": 0.00332,
+        "p_family_lex_ties_ene": 0.00664,
+        "null_family_max_bc_mean": 4.1933
+      },
+      "elapsed_sec": 0.24
+    },
+    "cia_jfk_1961": {
+      "n_rules": 3,
+      "rules": [
+        "word_initial",
+        "word_final",
+        "word_len_mod26"
+      ],
+      "observed": {
+        "family_bc_exact_11_count": 0,
+        "family_max_bc": 4,
+        "family_n_top_ties": 7,
+        "family_top1_bc_only": {
+          "rule_idx": 1,
+          "rule": "word_final",
+          "mode_idx": 1,
+          "mode": "KRYPTOS/vigenere/rev",
+          "offset": 112,
+          "bc": 4,
+          "predictive_ene": 0,
+          "east_both_diag": 0
+        },
+        "family_max_ene_among_ties": 1,
+        "family_unranked_joint24_diagnostic": 7,
+        "per_rule": {
+          "word_initial": {
+            "chars": 499,
+            "n_windows": 403,
+            "bc_exact_11_count": 0,
+            "max_bc": 3,
+            "n_top_ties": 31,
+            "top1_bc_only": {
+              "mode_idx": 0,
+              "mode": "KRYPTOS/vigenere/fwd",
+              "offset": 21,
+              "bc": 3,
+              "predictive_ene": 0,
+              "east_both_diag": 0
+            },
+            "max_ene_among_ties": 2,
+            "unranked_joint24_diagnostic": 5,
+            "crosscheck": {
+              "verified": true,
+              "bc": 3,
+              "ene": 0,
+              "pt_bc": "TGRZJNPDOIE",
+              "pt_ene": "WGMDJHZWJBVZO"
+            }
+          },
+          "word_final": {
+            "chars": 499,
+            "n_windows": 403,
+            "bc_exact_11_count": 0,
+            "max_bc": 4,
+            "n_top_ties": 2,
+            "top1_bc_only": {
+              "mode_idx": 1,
+              "mode": "KRYPTOS/vigenere/rev",
+              "offset": 112,
+              "bc": 4,
+              "predictive_ene": 0,
+              "east_both_diag": 0
+            },
+            "max_ene_among_ties": 0,
+            "unranked_joint24_diagnostic": 5,
+            "crosscheck": {
+              "verified": true,
+              "bc": 4,
+              "ene": 0,
+              "pt_bc": "BERLFKASRBQ",
+              "pt_ene": "DSDJMCXJGVVKU"
+            }
+          },
+          "word_len_mod26": {
+            "chars": 499,
+            "n_windows": 403,
+            "bc_exact_11_count": 0,
+            "max_bc": 4,
+            "n_top_ties": 5,
+            "top1_bc_only": {
+              "mode_idx": 8,
+              "mode": "STD/beaufort/fwd",
+              "offset": 31,
+              "bc": 4,
+              "predictive_ene": 0,
+              "east_both_diag": 0
+            },
+            "max_ene_among_ties": 1,
+            "unranked_joint24_diagnostic": 7,
+            "crosscheck": {
+              "verified": true,
+              "bc": 4,
+              "ene": 0,
+              "pt_bc": "OEOJINQLYRT",
+              "pt_ene": "YUOGMQMKPZTLQ"
+            }
+          }
+        },
+        "family_top1_crosscheck": {
+          "verified": true,
+          "bc": 4,
+          "ene": 0,
+          "pt_bc": "BERLFKASRBQ",
+          "pt_ene": "DSDJMCXJGVVKU"
+        }
+      },
+      "whole_family_null_300": {
+        "n_shuffles": 300,
+        "p_family_max_bc": 1.0,
+        "p_family_lex_top1_ene": 1.0,
+        "p_family_lex_ties_ene": 0.95017,
+        "null_family_max_bc_mean": 4.35
+      },
+      "elapsed_sec": 0.25
+    },
+    "smith_1923_control": {
+      "n_rules": 3,
+      "rules": [
+        "word_initial",
+        "word_final",
+        "word_len_mod26"
+      ],
+      "observed": {
+        "family_bc_exact_11_count": 0,
+        "family_max_bc": 6,
+        "family_n_top_ties": 1,
+        "family_top1_bc_only": {
+          "rule_idx": 0,
+          "rule": "word_initial",
+          "mode_idx": 11,
+          "mode": "STD/variant/rev",
+          "offset": 8572,
+          "bc": 6,
+          "predictive_ene": 0,
+          "east_both_diag": 0
+        },
+        "family_max_ene_among_ties": 0,
+        "family_unranked_joint24_diagnostic": 7,
+        "per_rule": {
+          "word_initial": {
+            "chars": 21523,
+            "n_windows": 21427,
+            "bc_exact_11_count": 0,
+            "max_bc": 6,
+            "n_top_ties": 1,
+            "top1_bc_only": {
+              "mode_idx": 11,
+              "mode": "STD/variant/rev",
+              "offset": 8572,
+              "bc": 6,
+              "predictive_ene": 0,
+              "east_both_diag": 0
+            },
+            "max_ene_among_ties": 0,
+            "unranked_joint24_diagnostic": 7,
+            "crosscheck": {
+              "verified": true,
+              "bc": 6,
+              "ene": 0,
+              "pt_bc": "BERNMMDLNCK",
+              "pt_ene": "NTTWXIWFGZSVX"
+            }
+          },
+          "word_final": {
+            "chars": 21523,
+            "n_windows": 21427,
+            "bc_exact_11_count": 0,
+            "max_bc": 4,
+            "n_top_ties": 70,
+            "top1_bc_only": {
+              "mode_idx": 0,
+              "mode": "KRYPTOS/vigenere/fwd",
+              "offset": 597,
+              "bc": 4,
+              "predictive_ene": 0,
+              "east_both_diag": 0
+            },
+            "max_ene_among_ties": 3,
+            "unranked_joint24_diagnostic": 7,
+            "crosscheck": {
+              "verified": true,
+              "bc": 4,
+              "ene": 0,
+              "pt_bc": "BEYLQNFURXZ",
+              "pt_ene": "YKUFJJXRLQVLU"
+            }
+          },
+          "word_len_mod26": {
+            "chars": 21523,
+            "n_windows": 21427,
+            "bc_exact_11_count": 0,
+            "max_bc": 5,
+            "n_top_ties": 5,
+            "top1_bc_only": {
+              "mode_idx": 1,
+              "mode": "KRYPTOS/vigenere/rev",
+              "offset": 5905,
+              "bc": 5,
+              "predictive_ene": 0,
+              "east_both_diag": 0
+            },
+            "max_ene_among_ties": 0,
+            "unranked_joint24_diagnostic": 7,
+            "crosscheck": {
+              "verified": true,
+              "bc": 5,
+              "ene": 0,
+              "pt_bc": "BINGINCLUQF",
+              "pt_ene": "RSMHBSQNBKLXU"
+            }
+          }
+        },
+        "family_top1_crosscheck": {
+          "verified": true,
+          "bc": 6,
+          "ene": 0,
+          "pt_bc": "BERNMMDLNCK",
+          "pt_ene": "NTTWXIWFGZSVX"
+        }
+      },
+      "whole_family_null_300": {
+        "n_shuffles": 300,
+        "p_family_max_bc": 0.48837,
+        "p_family_lex_top1_ene": 0.48837,
+        "p_family_lex_ties_ene": 0.48837,
+        "null_family_max_bc_mean": 5.49
+      },
+      "elapsed_sec": 1.22
+    }
+  },
+  "planted_fixtures_and_perturbations": {
+    "clean_fixtures_tested": 10,
+    "clean_fixtures_passed": 10,
+    "perturbation_p1_1sub_in_bc": {
+      "max_bc": 10,
+      "top1_offset": 20000,
+      "expected_offset": 20000,
+      "top1_ene": 13,
+      "recovered_true_locus": true
+    },
+    "perturbation_p2_1word_split_in_bc": {
+      "max_bc": 7,
+      "top1_offset": 19999,
+      "top1_ene": 0,
+      "note": "1-word split/insertion inside BC breaks 11/11 exact match down to max(prefix, suffix)."
+    },
+    "perturbation_p3_1word_del_between_cribs": {
+      "max_bc": 11,
+      "top1_offset": 20001,
+      "expected_shifted_offset": 20001,
+      "top1_ene_at_delta0": 0,
+      "recovered_bc_11": true
+    }
+  },
+  "total_wall_sec": 9.28
+}

@@ -1,0 +1,123 @@
+{
+  "samples": 98304,
+  "hidden_changes": 104,
+  "main": {
+    "short": {
+      "positive": {
+        "n": 98304,
+        "hit": 13505,
+        "actual_T": 8983,
+        "guess_T": 39625,
+        "correct_T": 5640,
+        "same": 1551,
+        "same_truth_T": 204,
+        "same_hit": 204
+      },
+      "negative": {
+        "n": 98304,
+        "hit": 11061,
+        "actual_T": 8983,
+        "guess_T": 34497,
+        "correct_T": 3161,
+        "same": 1520,
+        "same_truth_T": 143,
+        "same_hit": 143
+      },
+      "paired": {
+        "unchanged_pattern": 10910,
+        "gain": 6229,
+        "loss": 3785
+      }
+    },
+    "long": {
+      "positive": {
+        "n": 98304,
+        "hit": 13573,
+        "actual_T": 8983,
+        "guess_T": 36720,
+        "correct_T": 5328,
+        "same": 29,
+        "same_truth_T": 3,
+        "same_hit": 3
+      },
+      "negative": {
+        "n": 98304,
+        "hit": 10985,
+        "actual_T": 8983,
+        "guess_T": 31115,
+        "correct_T": 2854,
+        "same": 18,
+        "same_truth_T": 2,
+        "same_hit": 2
+      },
+      "paired": {
+        "unchanged_pattern": 336,
+        "gain": 7088,
+        "loss": 4500
+      }
+    }
+  },
+  "without_a": {
+    "short": {
+      "positive": {
+        "n": 90372,
+        "hit": 12140,
+        "actual_T": 8111,
+        "guess_T": 31374,
+        "correct_T": 4715,
+        "same": 1118,
+        "same_truth_T": 110,
+        "same_hit": 109
+      },
+      "negative": {
+        "n": 90372,
+        "hit": 9588,
+        "actual_T": 8111,
+        "guess_T": 22414,
+        "correct_T": 2009,
+        "same": 1362,
+        "same_truth_T": 127,
+        "same_hit": 153
+      },
+      "paired": {
+        "unchanged_pattern": 10085,
+        "gain": 6746,
+        "loss": 4194
+      }
+    },
+    "long": {
+      "positive": {
+        "n": 90372,
+        "hit": 12284,
+        "actual_T": 8111,
+        "guess_T": 30917,
+        "correct_T": 4631,
+        "same": 20,
+        "same_truth_T": 2,
+        "same_hit": 1
+      },
+      "negative": {
+        "n": 90372,
+        "hit": 9375,
+        "actual_T": 8111,
+        "guess_T": 23042,
+        "correct_T": 2075,
+        "same": 16,
+        "same_truth_T": 2
+      },
+      "paired": {
+        "unchanged_pattern": 312,
+        "gain": 7695,
+        "loss": 4786
+      }
+    }
+  },
+  "test_pt_leave_one_book": {
+    "short": 24,
+    "long": 24
+  },
+  "test_key_leave_one_book": {
+    "short": 24,
+    "long": 24
+  }
+}

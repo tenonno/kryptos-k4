@@ -1,0 +1,24 @@
+{
+  "verified_at_utc": "2026-12-06T23:51:24.173411+00:00",
+  "test1_brute_force_A4_N10": {
+    "rk_modes_checked": 3,
+    "rk_max_log_prob_abs_error": 3.553e-15,
+    "rk_max_posterior_marginal_abs_error": 1.887e-15,
+    "ak_cases_checked": 30,
+    "ak_max_log_prob_abs_error": 3.553e-15,
+    "ak_max_posterior_marginal_abs_error": 3.886e-16,
+    "passed": true
+  },
+  "test2_exact_normalization_sum_over_all_2187_ciphertexts_A3_N7": {
+    "H_RK_vigenere": 1.0,
+    "H_AK_english_L1": 1.0,
+    "H_AK_english_L2": 1.0,
+    "H_AK_english_L3": 1.0,
+    "H_AK_english_L4": 1.0,
+    "H_AK_uniform_L1": 1.0,
+    "H_AK_uniform_L2": 1.0,
+    "H_AK_uniform_L3": 1.0,
+    "H_AK_uniform_L4": 1.0
+  },
+  "all_checks_passed": true
+}

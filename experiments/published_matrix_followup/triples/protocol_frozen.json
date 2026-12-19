@@ -1,0 +1,35 @@
+{
+  "frozen_at_utc": "2026-12-07T01:17:39.992320+00:00",
+  "max_workers": 2,
+  "omp_num_threads": 1,
+  "model_family": "Direct 3x3 Linear & Affine Invertible Hill over Z_26 with same arbitrary shared letter numbering pi: Sigma -> Z_26, exact 13/13 parity balance",
+  "offsets": [
+    0,
+    1,
+    2
+  ],
+  "gl3_f2_size": 168,
+  "affine_shifts_f2": 8,
+  "total_classes_per_offset_affine": 1344,
+  "total_classes_all_3_offsets_affine": 4032,
+  "unpaired_char_convention": "identity (align0: pos 96; align1: pos 0; align2: pos 0,1,95,96; never supplied as crib truth)",
+  "ablation_suite": [
+    "full_24",
+    "leave_out_EAST1_21_24",
+    "leave_out_EAST2_30_33",
+    "leave_out_BOTH_EAST",
+    "leave_out_NORTH_25_29",
+    "leave_out_BC_63_73",
+    "leave_out_ENE_21_33",
+    "leave_one_3letter_block_out_all_crib_blocks"
+  ],
+  "matched_controls_shuffles": {
+    "n_shuffles": 20,
+    "seed": 20261207
+  },
+  "mod13_policy": "GL3(F13) has order 9,726,417,792 (~9.73e9); DO NOT claim exhaustive GL3(F13). If parity survives on K4, inspect surviving classes for compact exact obstructions or constrained Z26 solving with honest bounded UNKNOWN.",
+  "artifacts_sha256": {
+    "hill3_parity_and_crt.py": "81ebbbdddf6374463c7e69fa1ab023cc1176c0795ae9f24976456039b40dcd2a",
+    "oracle_3x3_verification.json": "598af250c195d77d38929a26457ce54cd617a82d8faa57482d68cd6d7fa26902"
+  }
+}

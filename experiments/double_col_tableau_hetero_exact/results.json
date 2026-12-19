@@ -1,0 +1,1448 @@
+{
+  "experiment_id": "H282",
+  "title": "彫刻右タブロー異種表引き（外枠 STD × 本体 KRYPTOS：Quagmire I / II 周期換字 p=2..12 ＆ 非線形クロス軸を含む異種 PT/CT-Autokey L=1..12）× 二重不完全列転置（中間層 T1_S_T2・全4方向・全順列対）厳密検証",
+  "newly_confirmed_k4_chars": 0,
+  "oracles": {
+    "part_a_n29_hetero_periodic": {
+      "passed": 1440,
+      "total": 1440,
+      "sat_cases": 759,
+      "unsat_cases": 681,
+      "elapsed_ms": 27
+    },
+    "part_b_m5_n19_hetero_autokey": {
+      "passed": 4608,
+      "total": 4608,
+      "sat_cases": 2325,
+      "unsat_cases": 2283,
+      "elapsed_ms": 55
+    },
+    "combined_oracle_passed": 6048,
+    "combined_oracle_total": 6048
+  },
+  "compute": {
+    "threads": 4,
+    "stage1_jobs": 60384,
+    "stage1_elapsed_sec": 1491.991,
+    "stage2_part_a_jobs": 82368,
+    "stage2_part_a_elapsed_sec": 1193.176,
+    "stage2_part_b_jobs": 221184,
+    "stage2_part_b_elapsed_sec": 521.355,
+    "stage2_total_jobs": 303552,
+    "total_wall_sec": 3236.026
+  },
+  "stage1_split_crib_holdout": {
+    "train_crib": "22..34 EASTNORTHEAST (13 chars)",
+    "heldout_test_crib": "64..74 BERLINCLOCK (11 chars, untouched in search, scoring & tie-break)",
+    "settings_per_target": 3552,
+    "part_a_settings": 480,
+    "part_b_settings": 3072,
+    "real_k4": {
+      "tag": "k4",
+      "abstained": true,
+      "matching_settings": 0,
+      "total_witnesses": 0,
+      "heldout_bc_matches": 0,
+      "heldout_bc_total": 11,
+      "selected_candidate": null
+    },
+    "positive_controls_summary": {
+      "count": 8,
+      "passed_ge_8_of_11": 7,
+      "exact_11_of_11": 6,
+      "mean_unknown_73_matches": 63.38
+    },
+    "positive_controls": [
+      {
+        "tag": "s1_pos_0",
+        "abstained": false,
+        "matching_settings": 1,
+        "total_witnesses": 1,
+        "heldout_bc_matches": 11,
+        "heldout_bc_total": 11,
+        "selected_candidate": {
+          "part": "PartA_Periodic",
+          "w1": 6,
+          "w2": 6,
+          "dir": "fwd_fwd",
+          "layer": "S_T1_T2",
+          "pair_idx": 0,
+          "pair": "STD_to_KRY",
+          "mode": 0,
+          "p": 2,
+          "pi1": [
+            3,
+            4,
+            0,
+            2,
+            5,
+            1
+          ],
+          "pi2": [
+            3,
+            4,
+            1,
+            0,
+            2,
+            5
+          ],
+          "key": [
+            24,
+            25
+          ],
+          "determined_unknown_73": 73,
+          "unknown_73_mean_bigram_ll": -2.58289,
+          "predicted_bc_11": "BERLINCLOCK",
+          "masked_pt_97": "ASPULLEDOUTBYTHEROOTSEASTNORTHEASTEDATHERANDMRPHILLIPSGLAREDSOSBERLINCLOCKUBYBEGANTOCRYGILBERTHAD",
+          "filled_pt_97": "ASPULLEDOUTBYTHEROOTSEASTNORTHEASTEDATHERANDMRPHILLIPSGLAREDSOSBERLINCLOCKUBYBEGANTOCRYGILBERTHAD"
+        },
+        "unknown_73_exact_matches": 73,
+        "ct_syn": "PJMYCYEYOCVSJLMCJKCIVVSKJXIYGYYONJFXYOYCGOMGLDFGNPKIGSLJRJEKSGMDPPAOLYXXKFDXLYZZAMRLGLFTZFJDZKMDJ",
+        "planted_summary": {
+          "part": "PartA_Periodic",
+          "w1": 6,
+          "w2": 6,
+          "dir": "fwd_fwd",
+          "layer": "S_T1_T2",
+          "pair": "STD_to_KRY",
+          "mode": "+rP+K",
+          "p_or_l": 2
+        }
+      },
+      {
+        "tag": "s1_pos_1",
+        "abstained": false,
+        "matching_settings": 1,
+        "total_witnesses": 6,
+        "heldout_bc_matches": 11,
+        "heldout_bc_total": 11,
+        "selected_candidate": {
+          "part": "PartA_Periodic",
+          "w1": 7,
+          "w2": 7,
+          "dir": "fwd_inv",
+          "layer": "T1_S_T2",
+          "pair_idx": 1,
+          "pair": "KRY_to_STD",
+          "mode": 1,
+          "p": 2,
+          "pi1": [
+            4,
+            0,
+            3,
+            5,
+            2,
+            6,
+            1
+          ],
+          "pi2": [
+            3,
+            1,
+            2,
+            6,
+            4,
+            0,
+            5
+          ],
+          "key": [
+            23,
+            6
+          ],
+          "determined_unknown_73": 73,
+          "unknown_73_mean_bigram_ll": -2.522832,
+          "predicted_bc_11": "BERLINCLOCK",
+          "masked_pt_97": "RSKIRTSISHALLFEELTHATEASTNORTHEASTTOTHEMANDBEVERYDIGNIFIEDITWONBERLINCLOCKLIEVEINFAIRIESTHENIMAFR",
+          "filled_pt_97": "RSKIRTSISHALLFEELTHATEASTNORTHEASTTOTHEMANDBEVERYDIGNIFIEDITWONBERLINCLOCKLIEVEINFAIRIESTHENIMAFR"
+        },
+        "unknown_73_exact_matches": 73,
+        "ct_syn": "OWIWFATRRZPXRPUMTJSVQTVCNGQBFTQRASTTBVOMTZNNBMSYWVWNRMIURMTATWSEYPRIMNXGXGFBIMKNUOMZRWRTRRJMNZUMI",
+        "planted_summary": {
+          "part": "PartA_Periodic",
+          "w1": 7,
+          "w2": 7,
+          "dir": "fwd_inv",
+          "layer": "T1_S_T2",
+          "pair": "KRY_to_STD",
+          "mode": "-rP+K",
+          "p_or_l": 2
+        }
+      },
+      {
+        "tag": "s1_pos_2",
+        "abstained": false,
+        "matching_settings": 1,
+        "total_witnesses": 1,
+        "heldout_bc_matches": 8,
+        "heldout_bc_total": 11,
+        "selected_candidate": {
+          "part": "PartA_Periodic",
+          "w1": 8,
+          "w2": 8,
+          "dir": "fwd_fwd",
+          "layer": "T1_T2_S",
+          "pair_idx": 0,
+          "pair": "STD_to_KRY",
+          "mode": 1,
+          "p": 3,
+          "pi1": [
+            3,
+            4,
+            6,
+            5,
+            1,
+            2,
+            0,
+            7
+          ],
+          "pi2": [
+            1,
+            6,
+            4,
+            5,
+            7,
+            2,
+            3,
+            0
+          ],
+          "key": [
+            25,
+            25,
+            6
+          ],
+          "determined_unknown_73": 73,
+          "unknown_73_mean_bigram_ll": -2.721541,
+          "predicted_bc_11": "BERLINCLAWS",
+          "masked_pt_97": "HEGRASSCSIKTAFYCKANDSEASTNORTHEASTOOKEDOASLOCEIHADNOROOMTOBREATBERLINCLAWSFTHEHORTHEMIDONTEVENKNO",
+          "filled_pt_97": "HEGRASSCSIKTAFYCKANDSEASTNORTHEASTOOKEDOASLOCEIHADNOROOMTOBREATBERLINCLAWSFTHEHORTHEMIDONTEVENKNO"
+        },
+        "unknown_73_exact_matches": 54,
+        "ct_syn": "SSTRMYLAUAPMEAQEUXVFZZWMEZNVATSNUAEOEZZLQYAIRZWSBSYSMNEEYSAMVUIZVMZSNIBZBTYUISFSOSFQBLVAHYUBMMUSF",
+        "planted_summary": {
+          "part": "PartA_Periodic",
+          "w1": 8,
+          "w2": 8,
+          "dir": "fwd_fwd",
+          "layer": "T1_T2_S",
+          "pair": "STD_to_KRY",
+          "mode": "-rP+K",
+          "p_or_l": 3
+        }
+      },
+      {
+        "tag": "s1_pos_3",
+        "abstained": false,
+        "matching_settings": 1,
+        "total_witnesses": 1,
+        "heldout_bc_matches": 11,
+        "heldout_bc_total": 11,
+        "selected_candidate": {
+          "part": "PartA_Periodic",
+          "w1": 7,
+          "w2": 8,
+          "dir": "fwd_inv",
+          "layer": "S_T1_T2",
+          "pair_idx": 1,
+          "pair": "KRY_to_STD",
+          "mode": 0,
+          "p": 3,
+          "pi1": [
+            5,
+            2,
+            6,
+            4,
+            0,
+            3,
+            1
+          ],
+          "pi2": [
+            5,
+            0,
+            6,
+            4,
+            1,
+            2,
+            7,
+            3
+          ],
+          "key": [
+            7,
+            5,
+            4
+          ],
+          "determined_unknown_73": 73,
+          "unknown_73_mean_bigram_ll": -2.593038,
+          "predicted_bc_11": "BERLINCLOCK",
+          "masked_pt_97": "HOWBEENLEDINTOAPPEARIEASTNORTHEASTETINGORDINARILYHEWASVERYFIXEDBERLINCLOCKHECALLEDAGENPRAYERMEETI",
+          "filled_pt_97": "HOWBEENLEDINTOAPPEARIEASTNORTHEASTETINGORDINARILYHEWASVERYFIXEDBERLINCLOCKHECALLEDAGENPRAYERMEETI"
+        },
+        "unknown_73_exact_matches": 73,
+        "ct_syn": "GFWKQPWMWUTMOLHRBSFSRGSIRRPWSJAMIMWYQLKTKILPXGTYSVSJOVIFYWGQYDQPLLPJKQOIESUYMXJQRJPYUSQKFILWKMOPQ",
+        "planted_summary": {
+          "part": "PartA_Periodic",
+          "w1": 7,
+          "w2": 8,
+          "dir": "fwd_inv",
+          "layer": "S_T1_T2",
+          "pair": "KRY_to_STD",
+          "mode": "+rP+K",
+          "p_or_l": 3
+        }
+      },
+      {
+        "tag": "s1_pos_4",
+        "abstained": false,
+        "matching_settings": 1,
+        "total_witnesses": 1,
+        "heldout_bc_matches": 11,
+        "heldout_bc_total": 11,
+        "selected_candidate": {
+          "part": "PartB_HeteroAutokey",
+          "w1": 6,
+          "w2": 6,
+          "dir": "fwd_fwd",
+          "layer": "T1_S_T2",
+          "law_id": 8,
+          "law_meta": {
+            "law_id": 8,
+            "pair_idx": 0,
+            "pair": "STD_to_KRY",
+            "ap": "STD",
+            "ac": "KRYPTOS",
+            "autokey": "CT",
+            "is_ct": true,
+            "ak_idx": 0,
+            "ak": "STD",
+            "sp": 1,
+            "sk": 1,
+            "nonlinear_cross_axis": true
+          },
+          "l": 1,
+          "pi1": [
+            1,
+            3,
+            5,
+            4,
+            2,
+            0
+          ],
+          "pi2": [
+            0,
+            4,
+            1,
+            2,
+            3,
+            5
+          ],
+          "primer": [
+            255
+          ],
+          "determined_unknown_73": 72,
+          "unknown_73_mean_bigram_ll": -2.515121,
+          "predicted_bc_11": "BERLINCLOCK",
+          "masked_pt_97": "A?PAIDNOHEEDTOHISDOLEEASTNORTHEASTCHESHEWASRUNNINGHEREANDTHEREOBERLINCLOCKINSPECTINGROOMSANDCUPBO",
+          "filled_pt_97": "AZPAIDNOHEEDTOHISDOLEEASTNORTHEASTCHESHEWASRUNNINGHEREANDTHEREOBERLINCLOCKINSPECTINGROOMSANDCUPBO"
+        },
+        "unknown_73_exact_matches": 72,
+        "ct_syn": "ZOTNXEWQFSNXQLKBWTNNIRCGKYXUZRABDGOULJXPTCOKRNGHFQQBYDKIBQOYORSEARPTLOGJAJUGSTOVTNULUZQDEKBRNDHRJ",
+        "planted_summary": {
+          "part": "PartB_HeteroAutokey",
+          "w1": 6,
+          "w2": 6,
+          "dir": "fwd_fwd",
+          "layer": "T1_S_T2",
+          "pair": "STD_to_KRY",
+          "autokey": "CT",
+          "ak": "STD",
+          "signs": "sp=+1,sk=+1",
+          "nonlinear_cross_axis": true,
+          "p_or_l": 1
+        }
+      },
+      {
+        "tag": "s1_pos_5",
+        "abstained": false,
+        "matching_settings": 1,
+        "total_witnesses": 16,
+        "heldout_bc_matches": 11,
+        "heldout_bc_total": 11,
+        "selected_candidate": {
+          "part": "PartB_HeteroAutokey",
+          "w1": 7,
+          "w2": 7,
+          "dir": "fwd_inv",
+          "layer": "S_T1_T2",
+          "law_id": 6,
+          "law_meta": {
+            "law_id": 6,
+            "pair_idx": 0,
+            "pair": "STD_to_KRY",
+            "ap": "STD",
+            "ac": "KRYPTOS",
+            "autokey": "PT",
+            "is_ct": false,
+            "ak_idx": 1,
+            "ak": "KRYPTOS",
+            "sp": -1,
+            "sk": 1,
+            "nonlinear_cross_axis": true
+          },
+          "l": 2,
+          "pi1": [
+            0,
+            1,
+            3,
+            5,
+            4,
+            2,
+            6
+          ],
+          "pi2": [
+            4,
+            1,
+            5,
+            0,
+            6,
+            3,
+            2
+          ],
+          "primer": [
+            16,
+            24
+          ],
+          "determined_unknown_73": 73,
+          "unknown_73_mean_bigram_ll": -2.507894,
+          "predicted_bc_11": "BERLINCLOCK",
+          "masked_pt_97": "DMIRATIONTOADAGAINTOAEASTNORTHEASTOUTONTHETOPWHOWASITGOTTHEMTOGBERLINCLOCKWHOMANAGEDTOGETONTHEFRO",
+          "filled_pt_97": "DMIRATIONTOADAGAINTOAEASTNORTHEASTOUTONTHETOPWHOWASITGOTTHEMTOGBERLINCLOCKWHOMANAGEDTOGETONTHEFRO"
+        },
+        "unknown_73_exact_matches": 73,
+        "ct_syn": "BFKQGRIYYZYJOTOAAFTQVJATORHNHQYNFHNFFMKDLFCWKAUCVJOMIOGCTWQZFYMTCXKTKNNUGLBUGPOCIYAGWVDOMRQXFLXFC",
+        "planted_summary": {
+          "part": "PartB_HeteroAutokey",
+          "w1": 7,
+          "w2": 7,
+          "dir": "fwd_inv",
+          "layer": "S_T1_T2",
+          "pair": "STD_to_KRY",
+          "autokey": "PT",
+          "ak": "KRYPTOS",
+          "signs": "sp=-1,sk=+1",
+          "nonlinear_cross_axis": true,
+          "p_or_l": 2
+        }
+      },
+      {
+        "tag": "s1_pos_6",
+        "abstained": false,
+        "matching_settings": 1,
+        "total_witnesses": 1,
+        "heldout_bc_matches": 11,
+        "heldout_bc_total": 11,
+        "selected_candidate": {
+          "part": "PartB_HeteroAutokey",
+          "w1": 7,
+          "w2": 8,
+          "dir": "fwd_fwd",
+          "layer": "T1_T2_S",
+          "law_id": 29,
+          "law_meta": {
+            "law_id": 29,
+            "pair_idx": 1,
+            "pair": "KRY_to_STD",
+            "ap": "KRYPTOS",
+            "ac": "STD",
+            "autokey": "CT",
+            "is_ct": true,
+            "ak_idx": 1,
+            "ak": "KRYPTOS",
+            "sp": 1,
+            "sk": -1,
+            "nonlinear_cross_axis": true
+          },
+          "l": 1,
+          "pi1": [
+            2,
+            5,
+            1,
+            6,
+            3,
+            4,
+            0
+          ],
+          "pi2": [
+            7,
+            2,
+            0,
+            6,
+            4,
+            5,
+            3,
+            1
+          ],
+          "primer": [
+            255
+          ],
+          "determined_unknown_73": 72,
+          "unknown_73_mean_bigram_ll": -2.333584,
+          "predicted_bc_11": "BERLINCLOCK",
+          "masked_pt_97": "EARDPETERCROWPETERTHEEASTNORTHEASTSALWAYSTHUSTHATHE?IGNALLEDHISBERLINCLOCKERTHEYWHISPEREDANDGATHE",
+          "filled_pt_97": "EARDPETERCROWPETERTHEEASTNORTHEASTSALWAYSTHUSTHATHEIIGNALLEDHISBERLINCLOCKERTHEYWHISPEREDANDGATHE"
+        },
+        "unknown_73_exact_matches": 72,
+        "ct_syn": "PUYFZFYIPIPAEYCYTAZFLLXQHXQHAETXTPLQQMTLNMOOKFDBGYZISLUJRDDBAQNAUQHSYBGYPDSAEAWMPIZMZKBXRQTDRZHWR",
+        "planted_summary": {
+          "part": "PartB_HeteroAutokey",
+          "w1": 7,
+          "w2": 8,
+          "dir": "fwd_fwd",
+          "layer": "T1_T2_S",
+          "pair": "KRY_to_STD",
+          "autokey": "CT",
+          "ak": "KRYPTOS",
+          "signs": "sp=+1,sk=-1",
+          "nonlinear_cross_axis": true,
+          "p_or_l": 1
+        }
+      },
+      {
+        "tag": "s1_pos_7",
+        "abstained": false,
+        "matching_settings": 1,
+        "total_witnesses": 3,
+        "heldout_bc_matches": 0,
+        "heldout_bc_total": 11,
+        "selected_candidate": {
+          "part": "PartB_HeteroAutokey",
+          "w1": 8,
+          "w2": 7,
+          "dir": "inv_fwd",
+          "layer": "T1_S_T2",
+          "law_id": 19,
+          "law_meta": {
+            "law_id": 19,
+            "pair_idx": 1,
+            "pair": "KRY_to_STD",
+            "ap": "KRYPTOS",
+            "ac": "STD",
+            "autokey": "PT",
+            "is_ct": false,
+            "ak_idx": 0,
+            "ak": "STD",
+            "sp": -1,
+            "sk": -1,
+            "nonlinear_cross_axis": true
+          },
+          "l": 2,
+          "pi1": [
+            0,
+            2,
+            5,
+            1,
+            3,
+            4,
+            6,
+            7
+          ],
+          "pi2": [
+            5,
+            6,
+            0,
+            2,
+            3,
+            1,
+            4
+          ],
+          "primer": [
+            14,
+            6
+          ],
+          "determined_unknown_73": 73,
+          "unknown_73_mean_bigram_ll": -2.505944,
+          "predicted_bc_11": "DHEKNOWNHEI",
+          "masked_pt_97": "EKEWASDOINGITIMEHEHADEASTNORTHEASTHATHOOKORMETHISTKBERLINCLOCHADHEKNOWNHEICKINGWITHOUHENOWWENTONT",
+          "filled_pt_97": "EKEWASDOINGITIMEHEHADEASTNORTHEASTHATHOOKORMETHISTKBERLINCLOCHADHEKNOWNHEICKINGWITHOUHENOWWENTONT"
+        },
+        "unknown_73_exact_matches": 17,
+        "ct_syn": "OHEQHHZQHZCOHCELMFPDKPXUHNODZRYFLUMZPABUZHONQEVTZCJOOOUPYRTCDEHDHTGHBSSBXSLSQLDDZFWEMLNLWDLSYGXXD",
+        "planted_summary": {
+          "part": "PartB_HeteroAutokey",
+          "w1": 8,
+          "w2": 7,
+          "dir": "inv_fwd",
+          "layer": "T1_S_T2",
+          "pair": "KRY_to_STD",
+          "autokey": "PT",
+          "ak": "STD",
+          "signs": "sp=-1,sk=-1",
+          "nonlinear_cross_axis": true,
+          "p_or_l": 2
+        }
+      }
+    ],
+    "negative_shuffles_summary": {
+      "count": 8,
+      "abstained_count": 8,
+      "max_heldout_bc_matches": 0
+    },
+    "negative_shuffles": [
+      {
+        "tag": "s1_shuf_0",
+        "abstained": true,
+        "matching_settings": 0,
+        "total_witnesses": 0,
+        "heldout_bc_matches": 0,
+        "heldout_bc_total": 11,
+        "selected_candidate": null
+      },
+      {
+        "tag": "s1_shuf_1",
+        "abstained": true,
+        "matching_settings": 0,
+        "total_witnesses": 0,
+        "heldout_bc_matches": 0,
+        "heldout_bc_total": 11,
+        "selected_candidate": null
+      },
+      {
+        "tag": "s1_shuf_2",
+        "abstained": true,
+        "matching_settings": 0,
+        "total_witnesses": 0,
+        "heldout_bc_matches": 0,
+        "heldout_bc_total": 11,
+        "selected_candidate": null
+      },
+      {
+        "tag": "s1_shuf_3",
+        "abstained": true,
+        "matching_settings": 0,
+        "total_witnesses": 0,
+        "heldout_bc_matches": 0,
+        "heldout_bc_total": 11,
+        "selected_candidate": null
+      },
+      {
+        "tag": "s1_shuf_4",
+        "abstained": true,
+        "matching_settings": 0,
+        "total_witnesses": 0,
+        "heldout_bc_matches": 0,
+        "heldout_bc_total": 11,
+        "selected_candidate": null
+      },
+      {
+        "tag": "s1_shuf_5",
+        "abstained": true,
+        "matching_settings": 0,
+        "total_witnesses": 0,
+        "heldout_bc_matches": 0,
+        "heldout_bc_total": 11,
+        "selected_candidate": null
+      },
+      {
+        "tag": "s1_shuf_6",
+        "abstained": true,
+        "matching_settings": 0,
+        "total_witnesses": 0,
+        "heldout_bc_matches": 0,
+        "heldout_bc_total": 11,
+        "selected_candidate": null
+      },
+      {
+        "tag": "s1_shuf_7",
+        "abstained": true,
+        "matching_settings": 0,
+        "total_witnesses": 0,
+        "heldout_bc_matches": 0,
+        "heldout_bc_total": 11,
+        "selected_candidate": null
+      }
+    ]
+  },
+  "stage2_full_24crib_exact": {
+    "settings_per_target": 25296,
+    "part_a_non_redundant_settings": 6864,
+    "part_a_full_schedules": 27456,
+    "part_b_settings": 18432,
+    "real_k4_summary": {
+      "settings_tested": 25296,
+      "part_a_exact_zero": 6864,
+      "part_b_exact_zero": 18432,
+      "total_exact_zero": 25296,
+      "witness_found": 0,
+      "unresolved_timeout": 0,
+      "part_a_nodes": 4492681600,
+      "part_b_nodes": 212887366,
+      "total_nodes": 4705568966
+    },
+    "real_k4_part_a_breakdown": [
+      {
+        "w1": 6,
+        "w2": 6,
+        "perm_space": 518400,
+        "settings": 528,
+        "full_schedules": 2112,
+        "exact_zero": 528,
+        "witness_found": 0,
+        "unresolved_timeout": 0,
+        "total_nodes": 409039,
+        "sum_thread_ms": 20
+      },
+      {
+        "w1": 7,
+        "w2": 7,
+        "perm_space": 25401600,
+        "settings": 528,
+        "full_schedules": 2112,
+        "exact_zero": 528,
+        "witness_found": 0,
+        "unresolved_timeout": 0,
+        "total_nodes": 18956461,
+        "sum_thread_ms": 1901
+      },
+      {
+        "w1": 8,
+        "w2": 8,
+        "perm_space": 1625702400,
+        "settings": 528,
+        "full_schedules": 2112,
+        "exact_zero": 528,
+        "witness_found": 0,
+        "unresolved_timeout": 0,
+        "total_nodes": 179893378,
+        "sum_thread_ms": 17562
+      },
+      {
+        "w1": 6,
+        "w2": 8,
+        "perm_space": 29030400,
+        "settings": 528,
+        "full_schedules": 2112,
+        "exact_zero": 528,
+        "witness_found": 0,
+        "unresolved_timeout": 0,
+        "total_nodes": 2824766,
+        "sum_thread_ms": 165
+      },
+      {
+        "w1": 8,
+        "w2": 6,
+        "perm_space": 29030400,
+        "settings": 528,
+        "full_schedules": 2112,
+        "exact_zero": 528,
+        "witness_found": 0,
+        "unresolved_timeout": 0,
+        "total_nodes": 2111327,
+        "sum_thread_ms": 585
+      },
+      {
+        "w1": 7,
+        "w2": 8,
+        "perm_space": 203212800,
+        "settings": 528,
+        "full_schedules": 2112,
+        "exact_zero": 528,
+        "witness_found": 0,
+        "unresolved_timeout": 0,
+        "total_nodes": 32170434,
+        "sum_thread_ms": 2858
+      },
+      {
+        "w1": 8,
+        "w2": 7,
+        "perm_space": 203212800,
+        "settings": 528,
+        "full_schedules": 2112,
+        "exact_zero": 528,
+        "witness_found": 0,
+        "unresolved_timeout": 0,
+        "total_nodes": 11960280,
+        "sum_thread_ms": 2648
+      },
+      {
+        "w1": 7,
+        "w2": 9,
+        "perm_space": 1828915200,
+        "settings": 528,
+        "full_schedules": 2112,
+        "exact_zero": 528,
+        "witness_found": 0,
+        "unresolved_timeout": 0,
+        "total_nodes": 177448187,
+        "sum_thread_ms": 10748
+      },
+      {
+        "w1": 9,
+        "w2": 7,
+        "perm_space": 1828915200,
+        "settings": 528,
+        "full_schedules": 2112,
+        "exact_zero": 528,
+        "witness_found": 0,
+        "unresolved_timeout": 0,
+        "total_nodes": 100487940,
+        "sum_thread_ms": 15525
+      },
+      {
+        "w1": 7,
+        "w2": 10,
+        "perm_space": 18289152000,
+        "settings": 528,
+        "full_schedules": 2112,
+        "exact_zero": 528,
+        "witness_found": 0,
+        "unresolved_timeout": 0,
+        "total_nodes": 447833867,
+        "sum_thread_ms": 24482
+      },
+      {
+        "w1": 10,
+        "w2": 7,
+        "perm_space": 18289152000,
+        "settings": 528,
+        "full_schedules": 2112,
+        "exact_zero": 528,
+        "witness_found": 0,
+        "unresolved_timeout": 0,
+        "total_nodes": 229318854,
+        "sum_thread_ms": 30008
+      },
+      {
+        "w1": 8,
+        "w2": 10,
+        "perm_space": 146313216000,
+        "settings": 528,
+        "full_schedules": 2112,
+        "exact_zero": 528,
+        "witness_found": 0,
+        "unresolved_timeout": 0,
+        "total_nodes": 1818467166,
+        "sum_thread_ms": 109485
+      },
+      {
+        "w1": 10,
+        "w2": 8,
+        "perm_space": 146313216000,
+        "settings": 528,
+        "full_schedules": 2112,
+        "exact_zero": 528,
+        "witness_found": 0,
+        "unresolved_timeout": 0,
+        "total_nodes": 1470799901,
+        "sum_thread_ms": 182270
+      }
+    ],
+    "real_k4_part_b_breakdown": [
+      {
+        "w1": 6,
+        "w2": 6,
+        "perm_space": 518400,
+        "settings": 4608,
+        "exact_zero": 4608,
+        "witness_found": 0,
+        "unresolved_timeout": 0,
+        "total_nodes": 2211689,
+        "sum_thread_ms": 5309
+      },
+      {
+        "w1": 7,
+        "w2": 7,
+        "perm_space": 25401600,
+        "settings": 4608,
+        "exact_zero": 4608,
+        "witness_found": 0,
+        "unresolved_timeout": 0,
+        "total_nodes": 69842284,
+        "sum_thread_ms": 44445
+      },
+      {
+        "w1": 7,
+        "w2": 8,
+        "perm_space": 203212800,
+        "settings": 4608,
+        "exact_zero": 4608,
+        "witness_found": 0,
+        "unresolved_timeout": 0,
+        "total_nodes": 92832077,
+        "sum_thread_ms": 64815
+      },
+      {
+        "w1": 8,
+        "w2": 7,
+        "perm_space": 203212800,
+        "settings": 4608,
+        "exact_zero": 4608,
+        "witness_found": 0,
+        "unresolved_timeout": 0,
+        "total_nodes": 48001316,
+        "sum_thread_ms": 57394
+      }
+    ],
+    "real_k4_hits": [],
+    "blinded_positive_controls_summary": {
+      "count": 6,
+      "settings_scanned_per_positive": 25296,
+      "recovered": 6,
+      "total_forced_unknown_wrong": 0,
+      "total_spurious_other_settings": 0
+    },
+    "blinded_positive_controls": [
+      {
+        "tag": "s2_pos_0",
+        "planted": {
+          "part": "PartA_Periodic",
+          "w1": 7,
+          "w2": 7,
+          "dir": "fwd_fwd",
+          "layer": "T1_S_T2",
+          "pair_idx": 0,
+          "pair": "STD_to_KRY",
+          "mode": 0,
+          "p": 7,
+          "pi1": [
+            3,
+            0,
+            5,
+            2,
+            1,
+            4,
+            6
+          ],
+          "pi2": [
+            5,
+            2,
+            0,
+            3,
+            1,
+            4,
+            6
+          ]
+        },
+        "settings_scanned": 25296,
+        "unresolved_timeout": 0,
+        "total_hit_settings": 1,
+        "spurious_other_settings": 0,
+        "true_setting_recovered": true,
+        "true_setting_witness_count": 6,
+        "forced_unknown_letters_count": 18,
+        "forced_unknown_correct": 18,
+        "forced_unknown_wrong": 0,
+        "first_witness_unknown_73_matches": 23,
+        "ct_syn": "PHPKTHKNAMGAKEZTLQASSDRWFRZUOOOQJIYSCCUDBYSWLXRCOIGRKLTQNTAYMZPAQJHMJDTMWMWMBWEKVALKSUBQBBIXYDUVZ",
+        "recovered_first_witness": {
+          "pi1": [
+            3,
+            0,
+            5,
+            2,
+            1,
+            4,
+            6
+          ],
+          "pi2": [
+            0,
+            2,
+            1,
+            3,
+            5,
+            4,
+            6
+          ],
+          "key": [
+            255,
+            255,
+            19,
+            13,
+            4,
+            255,
+            255
+          ]
+        },
+        "recovered_first_plaintext_97": "DHADNEAFJCFVQIYINGTOGEASTNORTHEASTNHUDTOSQICPGVIZASTOHOLUJGFKPCBERLINCLOCKEWHOWTODOWCQHESZKUKYVWI",
+        "total_nodes": 4717980081
+      },
+      {
+        "tag": "s2_pos_1",
+        "planted": {
+          "part": "PartA_Periodic",
+          "w1": 7,
+          "w2": 9,
+          "dir": "inv_fwd",
+          "layer": "S_T1_T2",
+          "pair_idx": 1,
+          "pair": "KRY_to_STD",
+          "mode": 1,
+          "p": 9,
+          "pi1": [
+            3,
+            1,
+            4,
+            2,
+            5,
+            6,
+            0
+          ],
+          "pi2": [
+            6,
+            8,
+            0,
+            7,
+            1,
+            5,
+            3,
+            4,
+            2
+          ]
+        },
+        "settings_scanned": 25296,
+        "unresolved_timeout": 0,
+        "total_hit_settings": 1,
+        "spurious_other_settings": 0,
+        "true_setting_recovered": true,
+        "true_setting_witness_count": 12,
+        "forced_unknown_letters_count": 31,
+        "forced_unknown_correct": 31,
+        "forced_unknown_wrong": 0,
+        "first_witness_unknown_73_matches": 45,
+        "ct_syn": "CAACMCQIADBFCKPDBNGDXRYTJIGXAINGLMKZZMYTDAKQCEAOFKDCDCDSKYTJFQAOUQBUGLKUNKOFIBMMANQDICUSWAKUOHZKE",
+        "recovered_first_witness": {
+          "pi1": [
+            4,
+            2,
+            5,
+            1,
+            6,
+            0,
+            3
+          ],
+          "pi2": [
+            7,
+            0,
+            1,
+            8,
+            2,
+            6,
+            4,
+            5,
+            3
+          ],
+          "key": [
+            5,
+            9,
+            6,
+            4,
+            17,
+            16,
+            10,
+            19,
+            13
+          ]
+        },
+        "recovered_first_plaintext_97": "ENTTOSTATESPRISONFORAEASTNORTHEASTOFINALLYNBDTOLMLYDKWUSTHISBANBERLINCLOCKASSEWEDUPFSOXJNDPVZVHJV",
+        "total_nodes": 4697534093
+      },
+      {
+        "tag": "s2_pos_2",
+        "planted": {
+          "part": "PartA_Periodic",
+          "w1": 8,
+          "w2": 10,
+          "dir": "fwd_inv",
+          "layer": "T1_S_T2",
+          "pair_idx": 0,
+          "pair": "STD_to_KRY",
+          "mode": 1,
+          "p": 10,
+          "pi1": [
+            3,
+            6,
+            5,
+            7,
+            4,
+            0,
+            1,
+            2
+          ],
+          "pi2": [
+            1,
+            0,
+            7,
+            5,
+            2,
+            4,
+            9,
+            3,
+            6,
+            8
+          ]
+        },
+        "settings_scanned": 25296,
+        "unresolved_timeout": 0,
+        "total_hit_settings": 1,
+        "spurious_other_settings": 0,
+        "true_setting_recovered": true,
+        "true_setting_witness_count": 1,
+        "forced_unknown_letters_count": 73,
+        "forced_unknown_correct": 73,
+        "forced_unknown_wrong": 0,
+        "first_witness_unknown_73_matches": 73,
+        "ct_syn": "FVDBSVCOXHAPCBWVNYVOWAGGRACUJARBYHVGPZPYFZXNULOQESMPXRNXSEHQDZMDBIKZUMOLJNJUBPIZUTLJNDZXPLSUULHQH",
+        "recovered_first_witness": {
+          "pi1": [
+            3,
+            6,
+            5,
+            7,
+            4,
+            0,
+            1,
+            2
+          ],
+          "pi2": [
+            1,
+            0,
+            7,
+            5,
+            2,
+            4,
+            9,
+            3,
+            6,
+            8
+          ],
+          "key": [
+            16,
+            20,
+            15,
+            25,
+            12,
+            22,
+            3,
+            10,
+            12,
+            10
+          ]
+        },
+        "recovered_first_plaintext_97": "LYOURSSINCERELYANDWITEASTNORTHEASTONTOTHEDATEOFHERRETURNTHETONEBERLINCLOCKRPRISEDTHEYOUNGMANWHATW",
+        "total_nodes": 4678644237
+      },
+      {
+        "tag": "s2_pos_3",
+        "planted": {
+          "part": "PartB_HeteroAutokey",
+          "w1": 6,
+          "w2": 6,
+          "dir": "fwd_fwd",
+          "layer": "T1_S_T2",
+          "law_id": 8,
+          "law_meta": {
+            "law_id": 8,
+            "pair_idx": 0,
+            "pair": "STD_to_KRY",
+            "ap": "STD",
+            "ac": "KRYPTOS",
+            "autokey": "CT",
+            "is_ct": true,
+            "ak_idx": 0,
+            "ak": "STD",
+            "sp": 1,
+            "sk": 1,
+            "nonlinear_cross_axis": true
+          },
+          "l": 6,
+          "pi1": [
+            0,
+            4,
+            5,
+            1,
+            3,
+            2
+          ],
+          "pi2": [
+            3,
+            0,
+            2,
+            1,
+            5,
+            4
+          ]
+        },
+        "settings_scanned": 25296,
+        "unresolved_timeout": 0,
+        "total_hit_settings": 1,
+        "spurious_other_settings": 0,
+        "true_setting_recovered": true,
+        "true_setting_witness_count": 1,
+        "forced_unknown_letters_count": 69,
+        "forced_unknown_correct": 69,
+        "forced_unknown_wrong": 0,
+        "first_witness_unknown_73_matches": 69,
+        "ct_syn": "EMOATABTNSZJDTNLCTUWMBNWVUYEKGSDOUQCYSPWDSOGDHRCICFOSPIIZFCFCUAHHGLCOAAHXDVZFMABCKHKXBCCDUTRDOHUX",
+        "recovered_first_witness": {
+          "pi1": [
+            0,
+            4,
+            5,
+            1,
+            3,
+            2
+          ],
+          "pi2": [
+            3,
+            0,
+            2,
+            1,
+            5,
+            4
+          ],
+          "primer": [
+            255,
+            255,
+            255,
+            255,
+            7,
+            9
+          ]
+        },
+        "recovered_first_plaintext_97": "JNBEYOJDANDIVAVESHLSAEASTNORTHEASTOICEANDIKNOWWHATITLOOKSLIKETHBERLINCLOCKENTDAZEDWITHINARTICULAT",
+        "total_nodes": 4715575727
+      },
+      {
+        "tag": "s2_pos_4",
+        "planted": {
+          "part": "PartB_HeteroAutokey",
+          "w1": 7,
+          "w2": 8,
+          "dir": "fwd_inv",
+          "layer": "S_T1_T2",
+          "law_id": 6,
+          "law_meta": {
+            "law_id": 6,
+            "pair_idx": 0,
+            "pair": "STD_to_KRY",
+            "ap": "STD",
+            "ac": "KRYPTOS",
+            "autokey": "PT",
+            "is_ct": false,
+            "ak_idx": 1,
+            "ak": "KRYPTOS",
+            "sp": -1,
+            "sk": 1,
+            "nonlinear_cross_axis": true
+          },
+          "l": 8,
+          "pi1": [
+            6,
+            4,
+            1,
+            5,
+            0,
+            2,
+            3
+          ],
+          "pi2": [
+            5,
+            7,
+            0,
+            3,
+            2,
+            4,
+            6,
+            1
+          ]
+        },
+        "settings_scanned": 25296,
+        "unresolved_timeout": 0,
+        "total_hit_settings": 1,
+        "spurious_other_settings": 0,
+        "true_setting_recovered": true,
+        "true_setting_witness_count": 1,
+        "forced_unknown_letters_count": 73,
+        "forced_unknown_correct": 73,
+        "forced_unknown_wrong": 0,
+        "first_witness_unknown_73_matches": 73,
+        "ct_syn": "TCDQETPRWULDQIFODSDWECUXQKULEOPRPQPOJWLLSLNRMPJFIERXQZCZTBFLBHRCVLWKCHVMBMGQSFQMMTMYPOOYONWRUTNNK",
+        "recovered_first_witness": {
+          "pi1": [
+            6,
+            4,
+            1,
+            5,
+            0,
+            2,
+            3
+          ],
+          "pi2": [
+            5,
+            7,
+            0,
+            3,
+            2,
+            4,
+            6,
+            1
+          ],
+          "primer": [
+            19,
+            13,
+            0,
+            9,
+            5,
+            15,
+            18,
+            17
+          ]
+        },
+        "recovered_first_plaintext_97": "STREAKOFDYINGLIGHTOVEEASTNORTHEASTIEICLIMBEDUPINTOTHELOFTANDTHRBERLINCLOCKYFORHERWHILESHEUNHARNES",
+        "total_nodes": 4709022936
+      },
+      {
+        "tag": "s2_pos_5",
+        "planted": {
+          "part": "PartB_HeteroAutokey",
+          "w1": 8,
+          "w2": 7,
+          "dir": "inv_fwd",
+          "layer": "T1_T2_S",
+          "law_id": 31,
+          "law_meta": {
+            "law_id": 31,
+            "pair_idx": 1,
+            "pair": "KRY_to_STD",
+            "ap": "KRYPTOS",
+            "ac": "STD",
+            "autokey": "CT",
+            "is_ct": true,
+            "ak_idx": 1,
+            "ak": "KRYPTOS",
+            "sp": -1,
+            "sk": -1,
+            "nonlinear_cross_axis": true
+          },
+          "l": 10,
+          "pi1": [
+            4,
+            5,
+            2,
+            7,
+            6,
+            3,
+            1,
+            0
+          ],
+          "pi2": [
+            5,
+            4,
+            0,
+            6,
+            2,
+            1,
+            3
+          ]
+        },
+        "settings_scanned": 25296,
+        "unresolved_timeout": 0,
+        "total_hit_settings": 1,
+        "spurious_other_settings": 0,
+        "true_setting_recovered": true,
+        "true_setting_witness_count": 6,
+        "forced_unknown_letters_count": 32,
+        "forced_unknown_correct": 32,
+        "forced_unknown_wrong": 0,
+        "first_witness_unknown_73_matches": 44,
+        "ct_syn": "PZNOLYZZCIOWDMMUWIKGQCXPEUUGPCEYYMBAVUQGETXXMLAWZGERJLPFTLAJEOTCUWQDNBFKHPRCVYWMNTILGACBGBOHFSYPK",
+        "recovered_first_witness": {
+          "pi1": [
+            4,
+            5,
+            2,
+            6,
+            7,
+            3,
+            1,
+            0
+          ],
+          "pi2": [
+            5,
+            4,
+            0,
+            6,
+            2,
+            1,
+            3
+          ],
+          "primer": [
+            255,
+            255,
+            255,
+            15,
+            255,
+            255,
+            255,
+            255,
+            255,
+            255
+          ]
+        },
+        "recovered_first_plaintext_97": "WRSTHENNMNETEENYEARXOEASTNORTHEASTONRYITWOREARSAEERWORANSSTOFTGBERLINCLOCKLNICOMPLETEDMYAYADEMICC",
+        "total_nodes": 4716141701
+      }
+    ],
+    "negative_shuffle_controls_summary": {
+      "count": 5,
+      "settings_scanned_per_shuffle": 25296,
+      "total_jobs": 126480,
+      "shuffles_with_any_hit": 0,
+      "total_hit_settings": 0,
+      "unresolved_timeout": 0
+    },
+    "negative_shuffle_controls": [
+      {
+        "tag": "s2_shuf_0",
+        "settings_scanned": 25296,
+        "exact_zero": 25296,
+        "witness_found": 0,
+        "unresolved_timeout": 0,
+        "total_nodes": 4713798046,
+        "hits": []
+      },
+      {
+        "tag": "s2_shuf_1",
+        "settings_scanned": 25296,
+        "exact_zero": 25296,
+        "witness_found": 0,
+        "unresolved_timeout": 0,
+        "total_nodes": 4731823771,
+        "hits": []
+      },
+      {
+        "tag": "s2_shuf_2",
+        "settings_scanned": 25296,
+        "exact_zero": 25296,
+        "witness_found": 0,
+        "unresolved_timeout": 0,
+        "total_nodes": 4720384127,
+        "hits": []
+      },
+      {
+        "tag": "s2_shuf_3",
+        "settings_scanned": 25296,
+        "exact_zero": 25296,
+        "witness_found": 0,
+        "unresolved_timeout": 0,
+        "total_nodes": 4735538120,
+        "hits": []
+      },
+      {
+        "tag": "s2_shuf_4",
+        "settings_scanned": 25296,
+        "exact_zero": 25296,
+        "witness_found": 0,
+        "unresolved_timeout": 0,
+        "total_nodes": 4722559766,
+        "hits": []
+      }
+    ]
+  }
+}

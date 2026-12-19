@@ -1,0 +1,62 @@
+[
+  {
+    "name": "Exp 26: Josephus Circle Elimination Transposition (490 Routes) x Sub",
+    "elapsed_sec": 2.26,
+    "unique_routes": 490,
+    "total_evals": 64680,
+    "best": {
+      "matches": 15,
+      "cv": 4,
+      "ioc": 0.04167,
+      "ll": -3.7122,
+      "meta": "STD/vig/S->T/p=11",
+      "key": "JKBMVMNMHKG",
+      "sample": "NTHYTNHFHNEBJXYGYDDMVEASTNQTEIEAIBBHGXFAHMRAOGMEBKINVHVXUTENIANBJGLIVCLOCKIQVVXGGQGBJWVDUZZPFHTGY",
+      "evals": 132,
+      "josephus": "jos_k22_s48_inv"
+    }
+  },
+  {
+    "name": "Exp 27: Reverse-Direction & Cross-Alphabet Autokey (L=1..14)",
+    "elapsed_sec": 0.0,
+    "total_evals": 14352,
+    "best": {
+      "matches": 5,
+      "total_pairs": 24,
+      "meta": "CT_autokey/fwd/PT=STD,CT=STD/vbeau/L=3"
+    }
+  },
+  {
+    "name": "Exp 28: 'Boxing the Compass' (32-Point Chant) & Roman/Spelled Numerals",
+    "elapsed_sec": 0.19,
+    "total_evals": 940992,
+    "best": {
+      "matches": 7,
+      "ioc": 0.04124,
+      "meta": "STD/vbeau/col_POINT/compass32_ccw@50/sh=6",
+      "sample": "DIYEYRCRRGOCLROMMSDKAPAETCORYVUMAOSXEJOZVGESUUPGNGZVEQLUSQMIUKJSQRIINDMCBQRFHEWRMATHORRCEGXKQXHHE"
+    }
+  },
+  {
+    "name": "Exp 29: Exhaustive Quadratic / Trithemius Polynomial Shift (All 26^3) x Trans",
+    "elapsed_sec": 0.17,
+    "total_evals": 843648,
+    "best": {
+      "matches": 8,
+      "ioc": 0.03544,
+      "meta": "STD/beau/id/poly=(2,12,4)",
+      "sample": "QRAPMWVQOHSDTMEZYBJRIPDVTEODTTAAAMGVQVEMJUOOGIFVSMVLUHQDYKWWHJLBWPXRNULNPKSGLKFVRXEHKYKUFUUKOAEGT"
+    }
+  },
+  {
+    "name": "Exp 30: Dynamic Paper-Alphabet Updating (MTF / MTB / Swap-Neighbor)",
+    "elapsed_sec": 0.08,
+    "total_evals": 2125,
+    "best": {
+      "matches": 5,
+      "ioc": 0.04038,
+      "meta": "WELTZEITUHR/MTF_pt/sh=8",
+      "sample": "CLHLLBKREVBSMJZJEHXYMLAXMITCYVSADFZZXZRPYJYJSCOQTJEHFRAQCBZTVVKXARWGNEGXCCMPBCEIXAYTSACZGVORZXLLF"
+    }
+  }
+]

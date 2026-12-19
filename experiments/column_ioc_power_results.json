@@ -1,0 +1,94 @@
+{
+  "seed": 2026120702,
+  "statistic": "unweighted mean within-column IoC. Highest z over 25 periods and 3 trims",
+  "signal_threshold": 1.8,
+  "real_peak_z": 1.469005643857454,
+  "real_peak_period": 25,
+  "null_trials": 4000,
+  "null_hits": 2736,
+  "null_95_cut": 3.5281334934452735,
+  "null_mean_z_max_abs": 0.04202406676960921,
+  "null_sd_z_max_deviation": 0.020694428333328685,
+  "planted": [
+    {
+      "source": "k2",
+      "period": 3,
+      "trials": 1000,
+      "true_period_hits": 948,
+      "any_period_hits": 980,
+      "above_global_cut": 731
+    },
+    {
+      "source": "k2",
+      "period": 7,
+      "trials": 1000,
+      "true_period_hits": 885,
+      "any_period_hits": 964,
+      "above_global_cut": 490
+    },
+    {
+      "source": "k2",
+      "period": 12,
+      "trials": 1000,
+      "true_period_hits": 742,
+      "any_period_hits": 939,
+      "above_global_cut": 361
+    },
+    {
+      "source": "k2",
+      "period": 19,
+      "trials": 1000,
+      "true_period_hits": 531,
+      "any_period_hits": 837,
+      "above_global_cut": 170
+    },
+    {
+      "source": "k2",
+      "period": 26,
+      "trials": 1000,
+      "true_period_hits": 409,
+      "any_period_hits": 822,
+      "above_global_cut": 135
+    },
+    {
+      "source": "k3",
+      "period": 3,
+      "trials": 1000,
+      "true_period_hits": 955,
+      "any_period_hits": 990,
+      "above_global_cut": 721
+    },
+    {
+      "source": "k3",
+      "period": 7,
+      "trials": 1000,
+      "true_period_hits": 883,
+      "any_period_hits": 955,
+      "above_global_cut": 520
+    },
+    {
+      "source": "k3",
+      "period": 12,
+      "trials": 1000,
+      "true_period_hits": 754,
+      "any_period_hits": 956,
+      "above_global_cut": 367
+    },
+    {
+      "source": "k3",
+      "period": 19,
+      "trials": 1000,
+      "true_period_hits": 591,
+      "any_period_hits": 826,
+      "above_global_cut": 187
+    },
+    {
+      "source": "k3",
+      "period": 26,
+      "trials": 1000,
+      "true_period_hits": 473,
+      "any_period_hits": 831,
+      "above_global_cut": 172
+    }
+  ]
+}

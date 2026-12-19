@@ -1,0 +1,210 @@
+{
+  "positives": 400,
+  "cases": {
+    "cipher/+1": {
+      "STD": {
+        "status": "excluded",
+        "event": "F",
+        "starts": [
+          22,
+          72
+        ],
+        "increments": [
+          10,
+          22
+        ]
+      },
+      "KRYPTOS": {
+        "status": "excluded",
+        "event": "F",
+        "starts": [
+          22,
+          72
+        ],
+        "increments": [
+          9,
+          13
+        ]
+      },
+      "free": {
+        "status": "consistent; fitted using both cribs",
+        "alphabet": "LRDKFYOIZSTJQHGUAVCNPWBMEX",
+        "weight_by_az": [
+          6,
+          12,
+          14,
+          2,
+          16,
+          4,
+          23,
+          16,
+          14,
+          2,
+          13,
+          8,
+          3,
+          10,
+          4,
+          24,
+          13,
+          15,
+          25,
+          14,
+          8,
+          12,
+          18,
+          8,
+          12,
+          16
+        ],
+        "initial_shift": 8,
+        "attempts": 42,
+        "example_plaintext": "ETYAUEHQACFIWBPTSCOPIEASTNORTHEASTZZYDALKDQHKCTPVPZWJWDITYFEBMJBERLINCLOCKZSLXVCWZHSQYMBQEVTJLDQV"
+      }
+    },
+    "cipher/-1": {
+      "STD": {
+        "status": "excluded",
+        "event": "F",
+        "starts": [
+          22,
+          72
+        ],
+        "increments": [
+          2,
+          24
+        ]
+      },
+      "KRYPTOS": {
+        "status": "excluded",
+        "event": "F",
+        "starts": [
+          22,
+          72
+        ],
+        "increments": [
+          1,
+          21
+        ]
+      },
+      "free": {
+        "status": "consistent; fitted using both cribs",
+        "alphabet": "ELAKDGRHJSUTZYMBVOWQICNXFP",
+        "weight_by_az": [
+          18,
+          20,
+          14,
+          10,
+          20,
+          5,
+          0,
+          14,
+          14,
+          0,
+          13,
+          12,
+          4,
+          2,
+          22,
+          12,
+          21,
+          12,
+          2,
+          2,
+          16,
+          14,
+          24,
+          14,
+          18,
+          2
+        ],
+        "initial_shift": 14,
+        "attempts": 62,
+        "example_plaintext": "XCLTQAWZIWKAEEIRPSXOJEASTNORTHEASTGHAHLRSFKGVHTYSXRTVGJDFDRAMMABERLINCLOCKLZYFAQQFTVUYBCMPXHHFQEM"
+      }
+    },
+    "plain/+1": {
+      "STD": {
+        "status": "excluded",
+        "event": "E",
+        "starts": [
+          22,
+          31
+        ],
+        "increments": [
+          10,
+          8
+        ]
+      },
+      "KRYPTOS": {
+        "status": "excluded",
+        "event": "E",
+        "starts": [
+          22,
+          31
+        ],
+        "increments": [
+          9,
+          17
+        ]
+      },
+      "free": {
+        "status": "excluded even with separate arbitrary input/output alphabets",
+        "starts": [
+          24,
+          33
+        ],
+        "plaintext_pair": "ST",
+        "ciphertext_pairs": [
+          "RV",
+          "SS"
+        ]
+      }
+    },
+    "plain/-1": {
+      "STD": {
+        "status": "excluded",
+        "event": "E",
+        "starts": [
+          22,
+          31
+        ],
+        "increments": [
+          2,
+          0
+        ]
+      },
+      "KRYPTOS": {
+        "status": "excluded",
+        "event": "E",
+        "starts": [
+          22,
+          31
+        ],
+        "increments": [
+          1,
+          9
+        ]
+      },
+      "free": {
+        "status": "excluded even with separate arbitrary input/output alphabets",
+        "starts": [
+          24,
+          33
+        ],
+        "plaintext_pair": "ST",
+        "ciphertext_pairs": [
+          "RV",
+          "SS"
+        ]
+      }
+    }
+  },
+  "shuffle_seed": 120716,
+  "shuffles": 199,
+  "shuffle_attempt_limit": 2000,
+  "witnessed_shuffle_lower_bounds": {
+    "1": 139,
+    "-1": 141
+  }
+}

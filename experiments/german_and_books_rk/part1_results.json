@@ -1,0 +1,2459 @@
+{
+  "elapsed_seconds": 45.73,
+  "search_space": {
+    "identity_perms": 1,
+    "phys_k3_perms": 23,
+    "columnar_w2_7_unique_perms": 11824,
+    "columnar_w2_7_raw_col_perms": 5912,
+    "total_unique_perms": 11848,
+    "cipher_modes": [
+      "STD/vig",
+      "STD/beau",
+      "STD/var",
+      "KRY/vig",
+      "KRY/beau",
+      "KRY/var"
+    ],
+    "total_unique_cipher_configs": 142170,
+    "n_shuffles": 100
+  },
+  "language_models": {
+    "DE_AE": {
+      "sources": [
+        {
+          "filename": "pg2229_goethe_faust1.txt",
+          "url": "https://www.gutenberg.org/cache/epub/2229/pg2229.txt",
+          "raw_bytes": 218440,
+          "raw_sha256": "fed2a58edd6910ee96d27ada614d34bcc41f03750d86541c41246bb74c564ff7"
+        },
+        {
+          "filename": "pg22367_kafka_verwandlung.txt",
+          "url": "https://www.gutenberg.org/cache/epub/22367/pg22367.txt",
+          "raw_bytes": 145983,
+          "raw_sha256": "359d3f5983c812393f4bd7ee49a350ffffc7d476015e58d6b84b6c848dd2b0e9"
+        },
+        {
+          "filename": "pg7205_nietzsche_zarathustra.txt",
+          "url": "https://www.gutenberg.org/cache/epub/7205/pg7205.txt",
+          "raw_bytes": 565299,
+          "raw_sha256": "4f71adfeeb39e64055acc2fc3f58964cf39f03d27bf2264d25313bc45d8658ec"
+        }
+      ],
+      "umlaut_mode": "AE/OE/UE/SS",
+      "corpus_chars": 668848,
+      "corpus_sha256": "97947ca3e005a0f75cf3691f22d5ecffbf5ba02fa086180b32bf6fa86885818b"
+    },
+    "DE_SIMPLE": {
+      "sources": [
+        {
+          "filename": "pg2229_goethe_faust1.txt",
+          "url": "https://www.gutenberg.org/cache/epub/2229/pg2229.txt",
+          "raw_bytes": 218440,
+          "raw_sha256": "fed2a58edd6910ee96d27ada614d34bcc41f03750d86541c41246bb74c564ff7"
+        },
+        {
+          "filename": "pg22367_kafka_verwandlung.txt",
+          "url": "https://www.gutenberg.org/cache/epub/22367/pg22367.txt",
+          "raw_bytes": 145983,
+          "raw_sha256": "359d3f5983c812393f4bd7ee49a350ffffc7d476015e58d6b84b6c848dd2b0e9"
+        },
+        {
+          "filename": "pg7205_nietzsche_zarathustra.txt",
+          "url": "https://www.gutenberg.org/cache/epub/7205/pg7205.txt",
+          "raw_bytes": 565299,
+          "raw_sha256": "4f71adfeeb39e64055acc2fc3f58964cf39f03d27bf2264d25313bc45d8658ec"
+        }
+      ],
+      "umlaut_mode": "A/O/U/S",
+      "corpus_chars": 657576,
+      "corpus_sha256": "9f551f04d11323dcc93bd909aa1ae9f76e0b992e8d1addbd0eb7aecb406a3241"
+    },
+    "FR": {
+      "sources": [
+        {
+          "filename": "pg17489_hugo_miserables1.txt",
+          "url": "https://www.gutenberg.org/cache/epub/17489/pg17489.txt",
+          "raw_bytes": 710496,
+          "raw_sha256": "a5de514ba7b9f2e1790e7e259c4e8b7a35ae1d29e4bf9a5f8767039c58b80503"
+        },
+        {
+          "filename": "pg5097_verne_20000lieues.txt",
+          "url": "https://www.gutenberg.org/cache/epub/5097/pg5097.txt",
+          "raw_bytes": 942632,
+          "raw_sha256": "53507b025cd3580f4fbfa546baabb36f25adfb48b581c5b5016d91ad69d36c68"
+        }
+      ],
+      "corpus_chars": 1200662,
+      "corpus_sha256": "eca034962519cc05a4a8ad2ad99c92820f9ebbce26f1390bf71d4fbb8c038470"
+    },
+    "LA": {
+      "sources": [
+        {
+          "filename": "pg218_caesar_de_bello_gallico.txt",
+          "url": "https://www.gutenberg.org/cache/epub/218/pg218.txt",
+          "raw_bytes": 169899,
+          "raw_sha256": "84ac8411841a4d8f5f4a49b6a2cd1f466917c6a5af72916d5e0b2b1ecb2f659c"
+        },
+        {
+          "filename": "pg227_virgil_aeneidos.txt",
+          "url": "https://www.gutenberg.org/cache/epub/227/pg227.txt",
+          "raw_bytes": 495876,
+          "raw_sha256": "2620ba82c00964d1a1f0458c8cf171946f158a06de0d0e764594170602c4c7b8"
+        }
+      ],
+      "corpus_chars": 490940,
+      "corpus_sha256": "5168deae3233142232c9dcac98774cf87392802b5fdb465ed9d8ebcfdf6d3598"
+    },
+    "EN": {
+      "sources": [
+        {
+          "filename": "pg59783_smith_tutankhamen.txt",
+          "url": "https://www.gutenberg.org/cache/epub/59783/pg59783.txt",
+          "raw_bytes": 154822,
+          "raw_sha256": "ebb4eb13b2a71641ef1e933b22e0ba6f7d823d35b1690cd545de50df9813f1ce"
+        },
+        {
+          "filename": "pg1342_austen_pride.txt",
+          "url": "https://www.gutenberg.org/cache/epub/1342/pg1342.txt",
+          "raw_bytes": 772386,
+          "raw_sha256": "3f6bb9d6f78e0293b56acd4714dd68cb7d6d1d293402031ce9d5a216bcaf9d75"
+        }
+      ],
+      "corpus_chars": 665943,
+      "corpus_sha256": "28f3425f4ee65b0176c675570881576c8c41d2ec8b620d8c4f797c7194af26dd"
+    }
+  },
+  "synthetic_positive_controls": {
+    "german_key_97": "DIEWELTZEITUHRAUFDEMALEXANDERPLATZINBERLINZEIGTDIEUHRZEITENVONVIERUNDZWANZIGZEITZONENDERGANZENERD",
+    "key_at_ene_21_33": "LEXANDERPLATZ",
+    "key_at_bc_63_73": "IERUNDZWANZ",
+    "tests": {
+      "single_layer_identity_KRY_vig": {
+        "detected_rank1": true,
+        "top1_score": 2.50171,
+        "top2_score": 1.74926,
+        "margin": 0.75245,
+        "top1_config": "identity|rk_then_trans|KRY/vig",
+        "top2_config": "col_w7_2340615/inv|trans_then_rk|KRY/vig"
+      },
+      "columnar_w5_rk_then_trans_STD_beau": {
+        "detected_rank1": true,
+        "top1_score": 2.50171,
+        "top2_score": 1.6346,
+        "margin": 0.86711,
+        "top1_config": "col_w5_20413/inv|rk_then_trans|STD/beau",
+        "top2_config": "col_w7_2510436/fwd|trans_then_rk|KRY/var"
+      },
+      "columnar_w5_trans_then_rk_KRY_vig": {
+        "target_config": "col_w5_20413/fwd|trans_then_rk|KRY/vig",
+        "detected_in_top10_rank": 6,
+        "top1": {
+          "score_centered_markov2": 1.80104,
+          "route": "col_w5_30214/fwd",
+          "order": "trans_then_rk",
+          "cipher": "KRY/vig",
+          "key_runs": [
+            "T",
+            "U",
+            "A",
+            "ND",
+            "LA",
+            "NB",
+            "IN",
+            "GT",
+            "UH",
+            "IT",
+            "ON",
+            "RU",
+            "WA",
+            "Z"
+          ],
+          "n_adj_bigrams": 10,
+          "n_adj_trigrams": 0
+        }
+      }
+    }
+  },
+  "results": {
+    "identity": {
+      "rk_then_trans": {
+        "DE_AE": {
+          "k4_best_score": 0.78343,
+          "k4_best_route": "identity",
+          "k4_best_cipher": "STD/var",
+          "null_mean": 0.47722,
+          "null_std": 0.25768,
+          "null_max": 1.41432,
+          "z_score": 1.188,
+          "p_empirical": 0.0891,
+          "top5": [
+            {
+              "score_centered_markov2": 0.78343,
+              "route": "identity",
+              "order": "rk_then_trans",
+              "cipher": "STD/var",
+              "key_ene_13": "ZPBYXYCCUYQAB",
+              "key_bc_11": "OGCQPUQMJNA",
+              "markov2_raw_per_char": -4.20966,
+              "bigram_joint_per_gram": -12.12526,
+              "trigram_joint_per_gram": -15.71852
+            },
+            {
+              "score_centered_markov2": 0.12729,
+              "route": "identity",
+              "order": "rk_then_trans",
+              "cipher": "STD/vig",
+              "key_ene_13": "BLZCDCYYGCKAZ",
+              "key_bc_11": "MUYKLGKORNA",
+              "markov2_raw_per_char": -4.8658,
+              "bigram_joint_per_gram": -9.25155,
+              "trigram_joint_per_gram": -14.2523
+            },
+            {
+              "score_centered_markov2": 0.00757,
+              "route": "identity",
+              "order": "rk_then_trans",
+              "cipher": "KRY/vig",
+              "key_ene_13": "RDUMRIYWOYNKY",
+              "key_bc_11": "ELYOIECBAQK",
+              "markov2_raw_per_char": -4.98551,
+              "bigram_joint_per_gram": -9.70145,
+              "trigram_joint_per_gram": -14.13697
+            },
+            {
+              "score_centered_markov2": -0.07666,
+              "route": "identity",
+              "order": "rk_then_trans",
+              "cipher": "KRY/var",
+              "key_ene_13": "ZJOBZEXPUXAKX",
+              "key_bc_11": "ICXUEILMNSK",
+              "markov2_raw_per_char": -5.06974,
+              "bigram_joint_per_gram": -9.34546,
+              "trigram_joint_per_gram": -14.01077
+            },
+            {
+              "score_centered_markov2": -0.19867,
+              "route": "identity",
+              "order": "rk_then_trans",
+              "cipher": "STD/beau",
+              "key_ene_13": "JLJODEGKUKKKL",
+              "key_bc_11": "OCGGBGOKTRU",
+              "markov2_raw_per_char": -5.19175,
+              "bigram_joint_per_gram": -8.40626,
+              "trigram_joint_per_gram": -13.64708
+            }
+          ]
+        },
+        "DE_SIMPLE": {
+          "k4_best_score": 0.78576,
+          "k4_best_route": "identity",
+          "k4_best_cipher": "STD/var",
+          "null_mean": 0.47683,
+          "null_std": 0.25966,
+          "null_max": 1.50312,
+          "z_score": 1.19,
+          "p_empirical": 0.1089,
+          "top5": [
+            {
+              "score_centered_markov2": 0.78576,
+              "route": "identity",
+              "order": "rk_then_trans",
+              "cipher": "STD/var",
+              "key_ene_13": "ZPBYXYCCUYQAB",
+              "key_bc_11": "OGCQPUQMJNA",
+              "markov2_raw_per_char": -4.20816,
+              "bigram_joint_per_gram": -12.09155,
+              "trigram_joint_per_gram": -15.70157
+            },
+            {
+              "score_centered_markov2": 0.1937,
+              "route": "identity",
+              "order": "rk_then_trans",
+              "cipher": "STD/vig",
+              "key_ene_13": "BLZCDCYYGCKAZ",
+              "key_bc_11": "MUYKLGKORNA",
+              "markov2_raw_per_char": -4.80022,
+              "bigram_joint_per_gram": -9.22648,
+              "trigram_joint_per_gram": -14.14947
+            },
+            {
+              "score_centered_markov2": 0.0443,
+              "route": "identity",
+              "order": "rk_then_trans",
+              "cipher": "KRY/vig",
+              "key_ene_13": "RDUMRIYWOYNKY",
+              "key_bc_11": "ELYOIECBAQK",
+              "markov2_raw_per_char": -4.94962,
+              "bigram_joint_per_gram": -9.72551,
+              "trigram_joint_per_gram": -14.11975
+            },
+            {
+              "score_centered_markov2": -0.00534,
+              "route": "identity",
+              "order": "rk_then_trans",
+              "cipher": "KRY/var",
+              "key_ene_13": "ZJOBZEXPUXAKX",
+              "key_bc_11": "ICXUEILMNSK",
+              "markov2_raw_per_char": -4.99926,
+              "bigram_joint_per_gram": -9.40386,
+              "trigram_joint_per_gram": -13.99381
+            },
+            {
+              "score_centered_markov2": -0.19098,
+              "route": "identity",
+              "order": "rk_then_trans",
+              "cipher": "STD/beau",
+              "key_ene_13": "JLJODEGKUKKKL",
+              "key_bc_11": "OCGGBGOKTRU",
+              "markov2_raw_per_char": -5.1849,
+              "bigram_joint_per_gram": -8.38645,
+              "trigram_joint_per_gram": -13.62581
+            }
+          ]
+        },
+        "FR": {
+          "k4_best_score": 0.41798,
+          "k4_best_route": "identity",
+          "k4_best_cipher": "STD/beau",
+          "null_mean": 0.5122,
+          "null_std": 0.28426,
+          "null_max": 1.42014,
+          "z_score": -0.331,
+          "p_empirical": 0.6337,
+          "top5": [
+            {
+              "score_centered_markov2": 0.41798,
+              "route": "identity",
+              "order": "rk_then_trans",
+              "cipher": "STD/beau",
+              "key_ene_13": "JLJODEGKUKKKL",
+              "key_bc_11": "OCGGBGOKTRU",
+              "markov2_raw_per_char": -4.71256,
+              "bigram_joint_per_gram": -10.52996,
+              "trigram_joint_per_gram": -14.67595
+            },
+            {
+              "score_centered_markov2": 0.2749,
+              "route": "identity",
+              "order": "rk_then_trans",
+              "cipher": "KRY/vig",
+              "key_ene_13": "RDUMRIYWOYNKY",
+              "key_bc_11": "ELYOIECBAQK",
+              "markov2_raw_per_char": -4.85563,
+              "bigram_joint_per_gram": -8.74646,
+              "trigram_joint_per_gram": -13.42339
+            },
+            {
+              "score_centered_markov2": 0.20961,
+              "route": "identity",
+              "order": "rk_then_trans",
+              "cipher": "STD/vig",
+              "key_ene_13": "BLZCDCYYGCKAZ",
+              "key_bc_11": "MUYKLGKORNA",
+              "markov2_raw_per_char": -4.92092,
+              "bigram_joint_per_gram": -10.00062,
+              "trigram_joint_per_gram": -15.12795
+            },
+            {
+              "score_centered_markov2": -0.03359,
+              "route": "identity",
+              "order": "rk_then_trans",
+              "cipher": "KRY/var",
+              "key_ene_13": "ZJOBZEXPUXAKX",
+              "key_bc_11": "ICXUEILMNSK",
+              "markov2_raw_per_char": -5.16413,
+              "bigram_joint_per_gram": -8.546,
+              "trigram_joint_per_gram": -13.30637
+            },
+            {
+              "score_centered_markov2": -0.35733,
+              "route": "identity",
+              "order": "rk_then_trans",
+              "cipher": "STD/var",
+              "key_ene_13": "ZPBYXYCCUYQAB",
+              "key_bc_11": "OGCQPUQMJNA",
+              "markov2_raw_per_char": -5.48786,
+              "bigram_joint_per_gram": -9.74684,
+              "trigram_joint_per_gram": -15.69596
+            }
+          ]
+        },
+        "LA": {
+          "k4_best_score": 0.58511,
+          "k4_best_route": "identity",
+          "k4_best_cipher": "KRY/vig",
+          "null_mean": 0.49986,
+          "null_std": 0.25157,
+          "null_max": 1.06049,
+          "z_score": 0.339,
+          "p_empirical": 0.3861,
+          "top5": [
+            {
+              "score_centered_markov2": 0.58511,
+              "route": "identity",
+              "order": "rk_then_trans",
+              "cipher": "KRY/vig",
+              "key_ene_13": "RDUMRIYWOYNKY",
+              "key_bc_11": "ELYOIECBAQK",
+              "markov2_raw_per_char": -4.22547,
+              "bigram_joint_per_gram": -9.14132,
+              "trigram_joint_per_gram": -12.69805
+            },
+            {
+              "score_centered_markov2": 0.36813,
+              "route": "identity",
+              "order": "rk_then_trans",
+              "cipher": "STD/beau",
+              "key_ene_13": "JLJODEGKUKKKL",
+              "key_bc_11": "OCGGBGOKTRU",
+              "markov2_raw_per_char": -4.44246,
+              "bigram_joint_per_gram": -10.6926,
+              "trigram_joint_per_gram": -14.2293
+            },
+            {
+              "score_centered_markov2": 0.36048,
+              "route": "identity",
+              "order": "rk_then_trans",
+              "cipher": "STD/vig",
+              "key_ene_13": "BLZCDCYYGCKAZ",
+              "key_bc_11": "MUYKLGKORNA",
+              "markov2_raw_per_char": -4.4501,
+              "bigram_joint_per_gram": -10.48032,
+              "trigram_joint_per_gram": -14.60196
+            },
+            {
+              "score_centered_markov2": -0.02352,
+              "route": "identity",
+              "order": "rk_then_trans",
+              "cipher": "KRY/beau",
+              "key_ene_13": "WXAKGZTOAXAFD",
+              "key_bc_11": "RGTGNWRJLFK",
+              "markov2_raw_per_char": -4.83411,
+              "bigram_joint_per_gram": -10.87169,
+              "trigram_joint_per_gram": -14.38168
+            },
+            {
+              "score_centered_markov2": -0.02419,
+              "route": "identity",
+              "order": "rk_then_trans",
+              "cipher": "STD/var",
+              "key_ene_13": "ZPBYXYCCUYQAB",
+              "key_bc_11": "OGCQPUQMJNA",
+              "markov2_raw_per_char": -4.83477,
+              "bigram_joint_per_gram": -10.54581,
+              "trigram_joint_per_gram": -14.93663
+            }
+          ]
+        },
+        "EN": {
+          "k4_best_score": -0.07811,
+          "k4_best_route": "identity",
+          "k4_best_cipher": "STD/vig",
+          "null_mean": 0.56127,
+          "null_std": 0.26522,
+          "null_max": 1.25269,
+          "z_score": -2.411,
+          "p_empirical": 0.9901,
+          "top5": [
+            {
+              "score_centered_markov2": -0.07811,
+              "route": "identity",
+              "order": "rk_then_trans",
+              "cipher": "STD/vig",
+              "key_ene_13": "BLZCDCYYGCKAZ",
+              "key_bc_11": "MUYKLGKORNA",
+              "markov2_raw_per_char": -5.14422,
+              "bigram_joint_per_gram": -8.68089,
+              "trigram_joint_per_gram": -14.1675
+            },
+            {
+              "score_centered_markov2": -0.18518,
+              "route": "identity",
+              "order": "rk_then_trans",
+              "cipher": "STD/var",
+              "key_ene_13": "ZPBYXYCCUYQAB",
+              "key_bc_11": "OGCQPUQMJNA",
+              "markov2_raw_per_char": -5.25129,
+              "bigram_joint_per_gram": -10.16349,
+              "trigram_joint_per_gram": -15.27036
+            },
+            {
+              "score_centered_markov2": -0.19278,
+              "route": "identity",
+              "order": "rk_then_trans",
+              "cipher": "STD/beau",
+              "key_ene_13": "JLJODEGKUKKKL",
+              "key_bc_11": "OCGGBGOKTRU",
+              "markov2_raw_per_char": -5.25889,
+              "bigram_joint_per_gram": -9.22087,
+              "trigram_joint_per_gram": -14.25883
+            },
+            {
+              "score_centered_markov2": -0.30499,
+              "route": "identity",
+              "order": "rk_then_trans",
+              "cipher": "KRY/vig",
+              "key_ene_13": "RDUMRIYWOYNKY",
+              "key_bc_11": "ELYOIECBAQK",
+              "markov2_raw_per_char": -5.3711,
+              "bigram_joint_per_gram": -7.4885,
+              "trigram_joint_per_gram": -12.93692
+            },
+            {
+              "score_centered_markov2": -0.69904,
+              "route": "identity",
+              "order": "rk_then_trans",
+              "cipher": "KRY/var",
+              "key_ene_13": "ZJOBZEXPUXAKX",
+              "key_bc_11": "ICXUEILMNSK",
+              "markov2_raw_per_char": -5.76515,
+              "bigram_joint_per_gram": -8.79933,
+              "trigram_joint_per_gram": -14.2288
+            }
+          ]
+        }
+      }
+    },
+    "phys_k3": {
+      "rk_then_trans": {
+        "DE_AE": {
+          "k4_best_score": 0.95923,
+          "k4_best_route": "ragged_4_31x3/row_snake_tb/fwd",
+          "k4_best_cipher": "KRY/vig",
+          "null_mean": 1.00385,
+          "null_std": 0.15118,
+          "null_max": 1.34868,
+          "z_score": -0.295,
+          "p_empirical": 0.5743,
+          "top5": [
+            {
+              "score_centered_markov2": 0.95923,
+              "route": "ragged_4_31x3/row_snake_tb/fwd",
+              "order": "rk_then_trans",
+              "cipher": "KRY/vig",
+              "key_ene_13": "RBERGPJLKYXMR",
+              "key_bc_11": "ELYDMJLQJXU",
+              "markov2_raw_per_char": -4.03386,
+              "bigram_joint_per_gram": -10.73782,
+              "trigram_joint_per_gram": -14.12289
+            },
+            {
+              "score_centered_markov2": 0.95592,
+              "route": "k3_cipher_window/first97/inv",
+              "order": "rk_then_trans",
+              "cipher": "KRY/beau",
+              "key_ene_13": "IINWWKERQXWUT",
+              "key_bc_11": "ERMOBGILLSL",
+              "markov2_raw_per_char": -4.03717,
+              "bigram_joint_per_gram": -7.73373,
+              "trigram_joint_per_gram": -11.76274
+            },
+            {
+              "score_centered_markov2": 0.92362,
+              "route": "ragged_4_31x3/col_bt_rl/fwd",
+              "order": "rk_then_trans",
+              "cipher": "KRY/beau",
+              "key_ene_13": "THUOHYTMUOYUX",
+              "key_bc_11": "ZURVYTIHELK",
+              "markov2_raw_per_char": -4.06946,
+              "bigram_joint_per_gram": -8.69664,
+              "trigram_joint_per_gram": -12.44446
+            },
+            {
+              "score_centered_markov2": 0.88223,
+              "route": "ragged_4_31x3/row_rl_tb/fwd",
+              "order": "rk_then_trans",
+              "cipher": "KRY/vig",
+              "key_ene_13": "RBERGPJLKYXMR",
+              "key_bc_11": "VFPDMJLQJXU",
+              "markov2_raw_per_char": -4.11085,
+              "bigram_joint_per_gram": -11.14745,
+              "trigram_joint_per_gram": -14.12289
+            },
+            {
+              "score_centered_markov2": 0.81867,
+              "route": "ragged_4_31x3/col_tb_lr/inv",
+              "order": "rk_then_trans",
+              "cipher": "KRY/vig",
+              "key_ene_13": "OHRIKLLZZHYQP",
+              "key_bc_11": "GDSCJQBHAHR",
+              "markov2_raw_per_char": -4.17441,
+              "bigram_joint_per_gram": -8.84899,
+              "trigram_joint_per_gram": -12.72888
+            }
+          ]
+        },
+        "DE_SIMPLE": {
+          "k4_best_score": 1.06874,
+          "k4_best_route": "k3_cipher_window/first97/inv",
+          "k4_best_cipher": "KRY/beau",
+          "null_mean": 0.99717,
+          "null_std": 0.14016,
+          "null_max": 1.35804,
+          "z_score": 0.511,
+          "p_empirical": 0.2772,
+          "top5": [
+            {
+              "score_centered_markov2": 1.06874,
+              "route": "k3_cipher_window/first97/inv",
+              "order": "rk_then_trans",
+              "cipher": "KRY/beau",
+              "key_ene_13": "IINWWKERQXWUT",
+              "key_bc_11": "ERMOBGILLSL",
+              "markov2_raw_per_char": -3.92518,
+              "bigram_joint_per_gram": -7.71216,
+              "trigram_joint_per_gram": -11.61027
+            },
+            {
+              "score_centered_markov2": 0.96254,
+              "route": "ragged_4_31x3/row_snake_tb/fwd",
+              "order": "rk_then_trans",
+              "cipher": "KRY/vig",
+              "key_ene_13": "RBERGPJLKYXMR",
+              "key_bc_11": "ELYDMJLQJXU",
+              "markov2_raw_per_char": -4.03138,
+              "bigram_joint_per_gram": -10.72789,
+              "trigram_joint_per_gram": -14.10845
+            },
+            {
+              "score_centered_markov2": 0.90342,
+              "route": "ragged_4_31x3/col_bt_rl/fwd",
+              "order": "rk_then_trans",
+              "cipher": "KRY/beau",
+              "key_ene_13": "THUOHYTMUOYUX",
+              "key_bc_11": "ZURVYTIHELK",
+              "markov2_raw_per_char": -4.0905,
+              "bigram_joint_per_gram": -8.6549,
+              "trigram_joint_per_gram": -12.42726
+            },
+            {
+              "score_centered_markov2": 0.88555,
+              "route": "ragged_4_31x3/row_rl_tb/fwd",
+              "order": "rk_then_trans",
+              "cipher": "KRY/vig",
+              "key_ene_13": "RBERGPJLKYXMR",
+              "key_bc_11": "VFPDMJLQJXU",
+              "markov2_raw_per_char": -4.10837,
+              "bigram_joint_per_gram": -11.1339,
+              "trigram_joint_per_gram": -14.10845
+            },
+            {
+              "score_centered_markov2": 0.82085,
+              "route": "ragged_4_31x3/col_tb_lr/inv",
+              "order": "rk_then_trans",
+              "cipher": "KRY/vig",
+              "key_ene_13": "OHRIKLLZZHYQP",
+              "key_bc_11": "GDSCJQBHAHR",
+              "markov2_raw_per_char": -4.17306,
+              "bigram_joint_per_gram": -8.81034,
+              "trigram_joint_per_gram": -12.7005
+            }
+          ]
+        },
+        "FR": {
+          "k4_best_score": 1.15292,
+          "k4_best_route": "ragged_4_31x3/col_bt_lr/fwd",
+          "k4_best_cipher": "KRY/var",
+          "null_mean": 1.064,
+          "null_std": 0.18605,
+          "null_max": 1.6966,
+          "z_score": 0.478,
+          "p_empirical": 0.2574,
+          "top5": [
+            {
+              "score_centered_markov2": 1.15292,
+              "route": "ragged_4_31x3/col_bt_lr/fwd",
+              "order": "rk_then_trans",
+              "cipher": "KRY/var",
+              "key_ene_13": "ERIAGWHNBRART",
+              "key_bc_11": "GVAPBZHQYYE",
+              "markov2_raw_per_char": -3.97761,
+              "bigram_joint_per_gram": -9.17474,
+              "trigram_joint_per_gram": -12.9326
+            },
+            {
+              "score_centered_markov2": 0.87907,
+              "route": "k3_cipher_window/first97/inv",
+              "order": "rk_then_trans",
+              "cipher": "KRY/beau",
+              "key_ene_13": "IINWWKERQXWUT",
+              "key_bc_11": "ERMOBGILLSL",
+              "markov2_raw_per_char": -4.25146,
+              "bigram_joint_per_gram": -8.68593,
+              "trigram_joint_per_gram": -13.07648
+            },
+            {
+              "score_centered_markov2": 0.72601,
+              "route": "ragged_4_31x3/row_rl_bt/fwd",
+              "order": "rk_then_trans",
+              "cipher": "KRY/var",
+              "key_ene_13": "XDSRASCKDITTE",
+              "key_bc_11": "YORTVMSWEGZ",
+              "markov2_raw_per_char": -4.40452,
+              "bigram_joint_per_gram": -7.89767,
+              "trigram_joint_per_gram": -12.19029
+            },
+            {
+              "score_centered_markov2": 0.68932,
+              "route": "ragged_4_31x3/row_snake_tb/fwd",
+              "order": "rk_then_trans",
+              "cipher": "KRY/vig",
+              "key_ene_13": "RBERGPJLKYXMR",
+              "key_bc_11": "ELYDMJLQJXU",
+              "markov2_raw_per_char": -4.44121,
+              "bigram_joint_per_gram": -10.29544,
+              "trigram_joint_per_gram": -14.53466
+            },
+            {
+              "score_centered_markov2": 0.6763,
+              "route": "ragged_4_31x3/col_tb_lr/fwd",
+              "order": "rk_then_trans",
+              "cipher": "STD/var",
+              "key_ene_13": "TIISVSZPBQQPI",
+              "key_bc_11": "LWXVIGNPULC",
+              "markov2_raw_per_char": -4.45424,
+              "bigram_joint_per_gram": -9.11998,
+              "trigram_joint_per_gram": -13.41511
+            }
+          ]
+        },
+        "LA": {
+          "k4_best_score": 1.14417,
+          "k4_best_route": "ragged_4_31x3/col_tb_lr/fwd",
+          "k4_best_cipher": "STD/var",
+          "null_mean": 0.98028,
+          "null_std": 0.16908,
+          "null_max": 1.69453,
+          "z_score": 0.969,
+          "p_empirical": 0.1782,
+          "top5": [
+            {
+              "score_centered_markov2": 1.14417,
+              "route": "ragged_4_31x3/col_tb_lr/fwd",
+              "order": "rk_then_trans",
+              "cipher": "STD/var",
+              "key_ene_13": "TIISVSZPBQQPI",
+              "key_bc_11": "LWXVIGNPULC",
+              "markov2_raw_per_char": -3.66642,
+              "bigram_joint_per_gram": -9.10109,
+              "trigram_joint_per_gram": -12.25424
+            },
+            {
+              "score_centered_markov2": 1.06219,
+              "route": "ragged_4_31x3/row_snake_tb/fwd",
+              "order": "rk_then_trans",
+              "cipher": "KRY/vig",
+              "key_ene_13": "RBERGPJLKYXMR",
+              "key_bc_11": "ELYDMJLQJXU",
+              "markov2_raw_per_char": -3.7484,
+              "bigram_joint_per_gram": -10.24464,
+              "trigram_joint_per_gram": -13.64113
+            },
+            {
+              "score_centered_markov2": 1.05373,
+              "route": "ragged_4_31x3/col_bt_lr/fwd",
+              "order": "rk_then_trans",
+              "cipher": "KRY/var",
+              "key_ene_13": "ERIAGWHNBRART",
+              "key_bc_11": "GVAPBZHQYYE",
+              "markov2_raw_per_char": -3.75685,
+              "bigram_joint_per_gram": -9.71706,
+              "trigram_joint_per_gram": -12.5609
+            },
+            {
+              "score_centered_markov2": 0.86563,
+              "route": "ragged_4_31x3/col_bt_lr/fwd",
+              "order": "rk_then_trans",
+              "cipher": "KRY/beau",
+              "key_ene_13": "EGWRZGHIQUAET",
+              "key_bc_11": "PKUOVGTHBJI",
+              "markov2_raw_per_char": -3.94495,
+              "bigram_joint_per_gram": -10.02552,
+              "trigram_joint_per_gram": -12.99295
+            },
+            {
+              "score_centered_markov2": 0.82997,
+              "route": "ragged_4_31x3/row_rl_tb/fwd",
+              "order": "rk_then_trans",
+              "cipher": "KRY/vig",
+              "key_ene_13": "RBERGPJLKYXMR",
+              "key_bc_11": "VFPDMJLQJXU",
+              "markov2_raw_per_char": -3.98061,
+              "bigram_joint_per_gram": -11.01852,
+              "trigram_joint_per_gram": -14.138
+            }
+          ]
+        },
+        "EN": {
+          "k4_best_score": 1.18911,
+          "k4_best_route": "ragged_4_31x3/col_tb_lr/fwd",
+          "k4_best_cipher": "STD/var",
+          "null_mean": 1.10294,
+          "null_std": 0.18002,
+          "null_max": 1.62375,
+          "z_score": 0.479,
+          "p_empirical": 0.3267,
+          "top5": [
+            {
+              "score_centered_markov2": 1.18911,
+              "route": "ragged_4_31x3/col_tb_lr/fwd",
+              "order": "rk_then_trans",
+              "cipher": "STD/var",
+              "key_ene_13": "TIISVSZPBQQPI",
+              "key_bc_11": "LWXVIGNPULC",
+              "markov2_raw_per_char": -3.877,
+              "bigram_joint_per_gram": -9.52587,
+              "trigram_joint_per_gram": -13.20714
+            },
+            {
+              "score_centered_markov2": 0.82883,
+              "route": "ragged_4_31x3/col_bt_lr/fwd",
+              "order": "rk_then_trans",
+              "cipher": "KRY/var",
+              "key_ene_13": "ERIAGWHNBRART",
+              "key_bc_11": "GVAPBZHQYYE",
+              "markov2_raw_per_char": -4.23728,
+              "bigram_joint_per_gram": -8.0975,
+              "trigram_joint_per_gram": -12.38486
+            },
+            {
+              "score_centered_markov2": 0.72002,
+              "route": "ragged_4_31x3/col_tb_lr/fwd",
+              "order": "rk_then_trans",
+              "cipher": "STD/vig",
+              "key_ene_13": "HSSIFIBLZKKLS",
+              "key_bc_11": "PEDFSUNLGPY",
+              "markov2_raw_per_char": -4.34609,
+              "bigram_joint_per_gram": -7.67697,
+              "trigram_joint_per_gram": -12.10365
+            },
+            {
+              "score_centered_markov2": 0.70234,
+              "route": "ragged_4_31x3/col_tb_rl/fwd",
+              "order": "rk_then_trans",
+              "cipher": "STD/beau",
+              "key_ene_13": "YRATCKLJHLQAN",
+              "key_bc_11": "LSBOARIMGYV",
+              "markov2_raw_per_char": -4.36377,
+              "bigram_joint_per_gram": -7.95723,
+              "trigram_joint_per_gram": -12.37545
+            },
+            {
+              "score_centered_markov2": 0.70224,
+              "route": "ragged_4_31x3/row_snake_tb/fwd",
+              "order": "rk_then_trans",
+              "cipher": "KRY/vig",
+              "key_ene_13": "RBERGPJLKYXMR",
+              "key_bc_11": "ELYDMJLQJXU",
+              "markov2_raw_per_char": -4.36387,
+              "bigram_joint_per_gram": -9.42079,
+              "trigram_joint_per_gram": -13.64628
+            }
+          ]
+        }
+      },
+      "trans_then_rk": {
+        "DE_AE": {
+          "k4_best_score": 0.9135,
+          "k4_best_route": "k3_plain_window/first97/fwd",
+          "k4_best_cipher": "KRY/var",
+          "null_mean": 1.11294,
+          "null_std": 0.17482,
+          "null_max": 1.69852,
+          "z_score": -1.141,
+          "p_empirical": 0.8911,
+          "top5": [
+            {
+              "score_centered_markov2": 0.9135,
+              "route": "k3_plain_window/first97/fwd",
+              "order": "trans_then_rk",
+              "cipher": "KRY/var",
+              "key_runs": [
+                "CK",
+                "RX",
+                "FQ",
+                "DE",
+                "UE",
+                "O",
+                "E",
+                "AU",
+                "OA",
+                "BR",
+                "RU",
+                "OD",
+                "DP"
+              ],
+              "n_adj_bigrams": 11,
+              "n_adj_trigrams": 0
+            },
+            {
+              "score_centered_markov2": 0.84568,
+              "route": "k3_plain_window/last97/inv",
+              "order": "trans_then_rk",
+              "cipher": "KRY/beau",
+              "key_runs": [
+                "H",
+                "M",
+                "GN",
+                "DR",
+                "SW",
+                "RD",
+                "M",
+                "TV",
+                "DQ",
+                "KI",
+                "SH",
+                "IV",
+                "D",
+                "IK"
+              ],
+              "n_adj_bigrams": 10,
+              "n_adj_trigrams": 0
+            },
+            {
+              "score_centered_markov2": 0.75051,
+              "route": "ragged_4_31x3/col_bt_rl/fwd",
+              "order": "trans_then_rk",
+              "cipher": "STD/beau",
+              "key_runs": [
+                "DUZM",
+                "JUGKR",
+                "GRB",
+                "AHKA",
+                "UHOH",
+                "UAHA"
+              ],
+              "n_adj_bigrams": 18,
+              "n_adj_trigrams": 12
+            },
+            {
+              "score_centered_markov2": 0.74393,
+              "route": "ragged_4_31x3/row_lr_bt/inv",
+              "order": "trans_then_rk",
+              "cipher": "KRY/vig",
+              "key_runs": [
+                "HNAMTKIO",
+                "ABE",
+                "GWDOLDFVAPHRL"
+              ],
+              "n_adj_bigrams": 21,
+              "n_adj_trigrams": 18
+            },
+            {
+              "score_centered_markov2": 0.7152,
+              "route": "ragged_4_31x3/row_rl_tb/fwd",
+              "order": "trans_then_rk",
+              "cipher": "KRY/vig",
+              "key_runs": [
+                "RMXYKLJPGREBR",
+                "PFV",
+                "UXJQLJMD"
+              ],
+              "n_adj_bigrams": 21,
+              "n_adj_trigrams": 18
+            }
+          ]
+        },
+        "DE_SIMPLE": {
+          "k4_best_score": 0.84861,
+          "k4_best_route": "k3_plain_window/last97/inv",
+          "k4_best_cipher": "KRY/beau",
+          "null_mean": 1.11166,
+          "null_std": 0.17356,
+          "null_max": 1.68211,
+          "z_score": -1.516,
+          "p_empirical": 0.9703,
+          "top5": [
+            {
+              "score_centered_markov2": 0.84861,
+              "route": "k3_plain_window/last97/inv",
+              "order": "trans_then_rk",
+              "cipher": "KRY/beau",
+              "key_runs": [
+                "H",
+                "M",
+                "GN",
+                "DR",
+                "SW",
+                "RD",
+                "M",
+                "TV",
+                "DQ",
+                "KI",
+                "SH",
+                "IV",
+                "D",
+                "IK"
+              ],
+              "n_adj_bigrams": 10,
+              "n_adj_trigrams": 0
+            },
+            {
+              "score_centered_markov2": 0.84388,
+              "route": "k3_plain_window/first97/fwd",
+              "order": "trans_then_rk",
+              "cipher": "KRY/var",
+              "key_runs": [
+                "CK",
+                "RX",
+                "FQ",
+                "DE",
+                "UE",
+                "O",
+                "E",
+                "AU",
+                "OA",
+                "BR",
+                "RU",
+                "OD",
+                "DP"
+              ],
+              "n_adj_bigrams": 11,
+              "n_adj_trigrams": 0
+            },
+            {
+              "score_centered_markov2": 0.82615,
+              "route": "ragged_4_31x3/col_bt_rl/fwd",
+              "order": "trans_then_rk",
+              "cipher": "STD/beau",
+              "key_runs": [
+                "DUZM",
+                "JUGKR",
+                "GRB",
+                "AHKA",
+                "UHOH",
+                "UAHA"
+              ],
+              "n_adj_bigrams": 18,
+              "n_adj_trigrams": 12
+            },
+            {
+              "score_centered_markov2": 0.78869,
+              "route": "ragged_4_31x3/row_lr_bt/inv",
+              "order": "trans_then_rk",
+              "cipher": "KRY/vig",
+              "key_runs": [
+                "HNAMTKIO",
+                "ABE",
+                "GWDOLDFVAPHRL"
+              ],
+              "n_adj_bigrams": 21,
+              "n_adj_trigrams": 18
+            },
+            {
+              "score_centered_markov2": 0.72625,
+              "route": "ragged_4_31x3/row_rl_tb/fwd",
+              "order": "trans_then_rk",
+              "cipher": "KRY/vig",
+              "key_runs": [
+                "RMXYKLJPGREBR",
+                "PFV",
+                "UXJQLJMD"
+              ],
+              "n_adj_bigrams": 21,
+              "n_adj_trigrams": 18
+            }
+          ]
+        },
+        "FR": {
+          "k4_best_score": 0.86123,
+          "k4_best_route": "k3_plain_window/first97/fwd",
+          "k4_best_cipher": "KRY/var",
+          "null_mean": 1.09849,
+          "null_std": 0.19607,
+          "null_max": 1.7436,
+          "z_score": -1.21,
+          "p_empirical": 0.9208,
+          "top5": [
+            {
+              "score_centered_markov2": 0.86123,
+              "route": "k3_plain_window/first97/fwd",
+              "order": "trans_then_rk",
+              "cipher": "KRY/var",
+              "key_runs": [
+                "CK",
+                "RX",
+                "FQ",
+                "DE",
+                "UE",
+                "O",
+                "E",
+                "AU",
+                "OA",
+                "BR",
+                "RU",
+                "OD",
+                "DP"
+              ],
+              "n_adj_bigrams": 11,
+              "n_adj_trigrams": 0
+            },
+            {
+              "score_centered_markov2": 0.85587,
+              "route": "ragged_4_31x3/row_snake_tb/fwd",
+              "order": "trans_then_rk",
+              "cipher": "KRY/vig",
+              "key_runs": [
+                "RMXYKLJPGREBR",
+                "ELY",
+                "UXJQLJMD"
+              ],
+              "n_adj_bigrams": 21,
+              "n_adj_trigrams": 18
+            },
+            {
+              "score_centered_markov2": 0.79953,
+              "route": "ragged_4_31x3/col_bt_rl/inv",
+              "order": "trans_then_rk",
+              "cipher": "STD/beau",
+              "key_runs": [
+                "S",
+                "SQ",
+                "IM",
+                "O",
+                "F",
+                "M",
+                "O",
+                "G",
+                "U",
+                "F",
+                "P",
+                "K",
+                "S",
+                "O",
+                "U",
+                "F",
+                "L",
+                "N",
+                "I",
+                "U",
+                "C",
+                "N"
+              ],
+              "n_adj_bigrams": 2,
+              "n_adj_trigrams": 0
+            },
+            {
+              "score_centered_markov2": 0.78554,
+              "route": "k3_plain_window/last97/fwd",
+              "order": "trans_then_rk",
+              "cipher": "STD/var",
+              "key_runs": [
+                "OD",
+                "XN",
+                "ZD",
+                "DC",
+                "UG",
+                "YW",
+                "MI",
+                "BL",
+                "Y",
+                "I",
+                "NH",
+                "EN",
+                "SP"
+              ],
+              "n_adj_bigrams": 11,
+              "n_adj_trigrams": 0
+            },
+            {
+              "score_centered_markov2": 0.73828,
+              "route": "ragged_4_31x3/col_snake_rl/inv",
+              "order": "trans_then_rk",
+              "cipher": "STD/beau",
+              "key_runs": [
+                "B",
+                "SQ",
+                "ZV",
+                "O",
+                "M",
+                "ME",
+                "GF",
+                "FH",
+                "KJ",
+                "O",
+                "U",
+                "BL",
+                "TI",
+                "NC",
+                "C"
+              ],
+              "n_adj_bigrams": 9,
+              "n_adj_trigrams": 0
+            }
+          ]
+        },
+        "LA": {
+          "k4_best_score": 1.37147,
+          "k4_best_route": "ragged_4_31x3/col_bt_rl/inv",
+          "k4_best_cipher": "STD/beau",
+          "null_mean": 1.31543,
+          "null_std": 0.19706,
+          "null_max": 1.88762,
+          "z_score": 0.284,
+          "p_empirical": 0.4059,
+          "top5": [
+            {
+              "score_centered_markov2": 1.37147,
+              "route": "ragged_4_31x3/col_bt_rl/inv",
+              "order": "trans_then_rk",
+              "cipher": "STD/beau",
+              "key_runs": [
+                "S",
+                "SQ",
+                "IM",
+                "O",
+                "F",
+                "M",
+                "O",
+                "G",
+                "U",
+                "F",
+                "P",
+                "K",
+                "S",
+                "O",
+                "U",
+                "F",
+                "L",
+                "N",
+                "I",
+                "U",
+                "C",
+                "N"
+              ],
+              "n_adj_bigrams": 2,
+              "n_adj_trigrams": 0
+            },
+            {
+              "score_centered_markov2": 1.21351,
+              "route": "k3_plain_window/first97/fwd",
+              "order": "trans_then_rk",
+              "cipher": "KRY/var",
+              "key_runs": [
+                "CK",
+                "RX",
+                "FQ",
+                "DE",
+                "UE",
+                "O",
+                "E",
+                "AU",
+                "OA",
+                "BR",
+                "RU",
+                "OD",
+                "DP"
+              ],
+              "n_adj_bigrams": 11,
+              "n_adj_trigrams": 0
+            },
+            {
+              "score_centered_markov2": 1.10863,
+              "route": "ragged_4_31x3/row_snake_tb/fwd",
+              "order": "trans_then_rk",
+              "cipher": "KRY/vig",
+              "key_runs": [
+                "RMXYKLJPGREBR",
+                "ELY",
+                "UXJQLJMD"
+              ],
+              "n_adj_bigrams": 21,
+              "n_adj_trigrams": 18
+            },
+            {
+              "score_centered_markov2": 1.05507,
+              "route": "k3_cipher_window/first97/inv",
+              "order": "trans_then_rk",
+              "cipher": "KRY/var",
+              "key_runs": [
+                "X",
+                "DCZP",
+                "D",
+                "T",
+                "B",
+                "IFAZ",
+                "U",
+                "L",
+                "A",
+                "EN",
+                "V",
+                "O",
+                "L",
+                "L",
+                "NL",
+                "P"
+              ],
+              "n_adj_bigrams": 8,
+              "n_adj_trigrams": 4
+            },
+            {
+              "score_centered_markov2": 0.91966,
+              "route": "k3_plain_window/first97/inv",
+              "order": "trans_then_rk",
+              "cipher": "STD/var",
+              "key_runs": [
+                "NU",
+                "TU",
+                "ZD",
+                "VI",
+                "H",
+                "AS",
+                "TX",
+                "TL",
+                "CV",
+                "RU",
+                "T",
+                "IO",
+                "W",
+                "X"
+              ],
+              "n_adj_bigrams": 10,
+              "n_adj_trigrams": 0
+            }
+          ]
+        },
+        "EN": {
+          "k4_best_score": 0.95438,
+          "k4_best_route": "ragged_4_31x3/row_snake_tb/fwd",
+          "k4_best_cipher": "KRY/vig",
+          "null_mean": 1.05257,
+          "null_std": 0.1703,
+          "null_max": 1.56622,
+          "z_score": -0.577,
+          "p_empirical": 0.7327,
+          "top5": [
+            {
+              "score_centered_markov2": 0.95438,
+              "route": "ragged_4_31x3/row_snake_tb/fwd",
+              "order": "trans_then_rk",
+              "cipher": "KRY/vig",
+              "key_runs": [
+                "RMXYKLJPGREBR",
+                "ELY",
+                "UXJQLJMD"
+              ],
+              "n_adj_bigrams": 21,
+              "n_adj_trigrams": 18
+            },
+            {
+              "score_centered_markov2": 0.7952,
+              "route": "k3_plain_window/first97/fwd",
+              "order": "trans_then_rk",
+              "cipher": "KRY/var",
+              "key_runs": [
+                "CK",
+                "RX",
+                "FQ",
+                "DE",
+                "UE",
+                "O",
+                "E",
+                "AU",
+                "OA",
+                "BR",
+                "RU",
+                "OD",
+                "DP"
+              ],
+              "n_adj_bigrams": 11,
+              "n_adj_trigrams": 0
+            },
+            {
+              "score_centered_markov2": 0.79207,
+              "route": "k3_plain_window/first97/inv",
+              "order": "trans_then_rk",
+              "cipher": "KRY/var",
+              "key_runs": [
+                "WE",
+                "CQ",
+                "CY",
+                "UG",
+                "S",
+                "KB",
+                "EW",
+                "WA",
+                "YT",
+                "MT",
+                "F",
+                "SQ",
+                "V",
+                "S"
+              ],
+              "n_adj_bigrams": 10,
+              "n_adj_trigrams": 0
+            },
+            {
+              "score_centered_markov2": 0.78133,
+              "route": "k3_plain_window/last97/inv",
+              "order": "trans_then_rk",
+              "cipher": "KRY/beau",
+              "key_runs": [
+                "H",
+                "M",
+                "GN",
+                "DR",
+                "SW",
+                "RD",
+                "M",
+                "TV",
+                "DQ",
+                "KI",
+                "SH",
+                "IV",
+                "D",
+                "IK"
+              ],
+              "n_adj_bigrams": 10,
+              "n_adj_trigrams": 0
+            },
+            {
+              "score_centered_markov2": 0.77139,
+              "route": "k3_plain_window/last97/fwd",
+              "order": "trans_then_rk",
+              "cipher": "KRY/var",
+              "key_runs": [
+                "TP",
+                "FL",
+                "HH",
+                "PY",
+                "JE",
+                "WC",
+                "OR",
+                "RA",
+                "B",
+                "S",
+                "YP",
+                "ON",
+                "CM"
+              ],
+              "n_adj_bigrams": 11,
+              "n_adj_trigrams": 0
+            }
+          ]
+        }
+      }
+    },
+    "columnar_w2_7": {
+      "rk_then_trans": {
+        "DE_AE": {
+          "k4_best_score": 1.69034,
+          "k4_best_route": "col_w7_5624310/inv",
+          "k4_best_cipher": "KRY/var",
+          "null_mean": 1.66486,
+          "null_std": 0.14619,
+          "null_max": 2.18309,
+          "z_score": 0.174,
+          "p_empirical": 0.4059,
+          "top5": [
+            {
+              "score_centered_markov2": 1.69034,
+              "route": "col_w7_5624310/inv",
+              "order": "rk_then_trans",
+              "cipher": "KRY/var",
+              "key_ene_13": "ETNABTICHEMSC",
+              "key_bc_11": "WFTIEOBLAOW",
+              "markov2_raw_per_char": -3.30275,
+              "bigram_joint_per_gram": -6.46556,
+              "trigram_joint_per_gram": -9.36104
+            },
+            {
+              "score_centered_markov2": 1.54293,
+              "route": "col_w7_5641320/inv",
+              "order": "rk_then_trans",
+              "cipher": "KRY/var",
+              "key_ene_13": "EVPASTICHEMSC",
+              "key_bc_11": "WAYIMOBLIEW",
+              "markov2_raw_per_char": -3.45016,
+              "bigram_joint_per_gram": -6.51655,
+              "trigram_joint_per_gram": -10.04825
+            },
+            {
+              "score_centered_markov2": 1.52754,
+              "route": "col_w7_5624301/inv",
+              "order": "rk_then_trans",
+              "cipher": "KRY/var",
+              "key_ene_13": "BANABTITNEMSC",
+              "key_bc_11": "CKTIEOBNOOW",
+              "markov2_raw_per_char": -3.46555,
+              "bigram_joint_per_gram": -6.45284,
+              "trigram_joint_per_gram": -9.93919
+            },
+            {
+              "score_centered_markov2": 1.47734,
+              "route": "col_w7_2615340/inv",
+              "order": "rk_then_trans",
+              "cipher": "KRY/vig",
+              "key_ene_13": "ISUNDSELFDBQV",
+              "key_bc_11": "PFGEDEMCZFP",
+              "markov2_raw_per_char": -3.51574,
+              "bigram_joint_per_gram": -7.71822,
+              "trigram_joint_per_gram": -10.60694
+            },
+            {
+              "score_centered_markov2": 1.47012,
+              "route": "col_w7_5432106/inv",
+              "order": "rk_then_trans",
+              "cipher": "KRY/var",
+              "key_ene_13": "EMSTATSAUFRXC",
+              "key_bc_11": "DBEGHOCGCCS",
+              "markov2_raw_per_char": -3.52296,
+              "bigram_joint_per_gram": -8.04559,
+              "trigram_joint_per_gram": -10.7936
+            }
+          ]
+        },
+        "DE_SIMPLE": {
+          "k4_best_score": 1.69295,
+          "k4_best_route": "col_w7_5624310/inv",
+          "k4_best_cipher": "KRY/var",
+          "null_mean": 1.65932,
+          "null_std": 0.14641,
+          "null_max": 2.17617,
+          "z_score": 0.23,
+          "p_empirical": 0.396,
+          "top5": [
+            {
+              "score_centered_markov2": 1.69295,
+              "route": "col_w7_5624310/inv",
+              "order": "rk_then_trans",
+              "cipher": "KRY/var",
+              "key_ene_13": "ETNABTICHEMSC",
+              "key_bc_11": "WFTIEOBLAOW",
+              "markov2_raw_per_char": -3.30096,
+              "bigram_joint_per_gram": -6.44316,
+              "trigram_joint_per_gram": -9.33676
+            },
+            {
+              "score_centered_markov2": 1.63725,
+              "route": "col_w7_5641320/inv",
+              "order": "rk_then_trans",
+              "cipher": "KRY/var",
+              "key_ene_13": "EVPASTICHEMSC",
+              "key_bc_11": "WAYIMOBLIEW",
+              "markov2_raw_per_char": -3.35667,
+              "bigram_joint_per_gram": -6.49596,
+              "trigram_joint_per_gram": -9.91596
+            },
+            {
+              "score_centered_markov2": 1.54705,
+              "route": "col_w7_5624301/inv",
+              "order": "rk_then_trans",
+              "cipher": "KRY/var",
+              "key_ene_13": "BANABTITNEMSC",
+              "key_bc_11": "CKTIEOBNOOW",
+              "markov2_raw_per_char": -3.44687,
+              "bigram_joint_per_gram": -6.41817,
+              "trigram_joint_per_gram": -9.89219
+            },
+            {
+              "score_centered_markov2": 1.52147,
+              "route": "col_w7_5432106/inv",
+              "order": "rk_then_trans",
+              "cipher": "KRY/var",
+              "key_ene_13": "EMSTATSAUFRXC",
+              "key_bc_11": "DBEGHOCGCCS",
+              "markov2_raw_per_char": -3.47245,
+              "bigram_joint_per_gram": -8.02306,
+              "trigram_joint_per_gram": -10.7079
+            },
+            {
+              "score_centered_markov2": 1.49006,
+              "route": "col_w6_310425/fwd",
+              "order": "rk_then_trans",
+              "cipher": "STD/var",
+              "key_ene_13": "UHATKJYJKYGEW",
+              "key_bc_11": "UCHFURMTYYR",
+              "markov2_raw_per_char": -3.50385,
+              "bigram_joint_per_gram": -8.88912,
+              "trigram_joint_per_gram": -12.03938
+            }
+          ]
+        },
+        "FR": {
+          "k4_best_score": 1.77296,
+          "k4_best_route": "col_w7_1640253/inv",
+          "k4_best_cipher": "STD/vig",
+          "null_mean": 1.77083,
+          "null_std": 0.15566,
+          "null_max": 2.29374,
+          "z_score": 0.014,
+          "p_empirical": 0.396,
+          "top5": [
+            {
+              "score_centered_markov2": 1.77296,
+              "route": "col_w7_1640253/inv",
+              "order": "rk_then_trans",
+              "cipher": "STD/vig",
+              "key_ene_13": "ARERTBORNEUSR",
+              "key_bc_11": "SDHTOMPYGNA",
+              "markov2_raw_per_char": -3.35757,
+              "bigram_joint_per_gram": -6.48893,
+              "trigram_joint_per_gram": -10.05046
+            },
+            {
+              "score_centered_markov2": 1.77202,
+              "route": "col_w7_4132056/inv",
+              "order": "rk_then_trans",
+              "cipher": "KRY/var",
+              "key_ene_13": "VUSTMOSESFREA",
+              "key_bc_11": "ODEGRUCUCCS",
+              "markov2_raw_per_char": -3.35852,
+              "bigram_joint_per_gram": -6.1042,
+              "trigram_joint_per_gram": -9.26746
+            },
+            {
+              "score_centered_markov2": 1.71473,
+              "route": "col_w7_4650213/inv",
+              "order": "rk_then_trans",
+              "cipher": "STD/vig",
+              "key_ene_13": "APERESORDEUCR",
+              "key_bc_11": "SVHTZJPYJNA",
+              "markov2_raw_per_char": -3.41581,
+              "bigram_joint_per_gram": -7.86617,
+              "trigram_joint_per_gram": -11.25371
+            },
+            {
+              "score_centered_markov2": 1.69578,
+              "route": "col_w7_5640213/inv",
+              "order": "rk_then_trans",
+              "cipher": "STD/vig",
+              "key_ene_13": "APERTDORDEUSB",
+              "key_bc_11": "SVHTOUPYJNA",
+              "markov2_raw_per_char": -3.43476,
+              "bigram_joint_per_gram": -7.14849,
+              "trigram_joint_per_gram": -10.55288
+            },
+            {
+              "score_centered_markov2": 1.69158,
+              "route": "col_w7_5641203/inv",
+              "order": "rk_then_trans",
+              "cipher": "STD/vig",
+              "key_ene_13": "LEERTDORDEUSB",
+              "key_bc_11": "YPHTOUPMVNA",
+              "markov2_raw_per_char": -3.43896,
+              "bigram_joint_per_gram": -6.70632,
+              "trigram_joint_per_gram": -10.1845
+            }
+          ]
+        },
+        "LA": {
+          "k4_best_score": 1.70252,
+          "k4_best_route": "col_w7_4650213/inv",
+          "k4_best_cipher": "STD/vig",
+          "null_mean": 1.55843,
+          "null_std": 0.12369,
+          "null_max": 2.05671,
+          "z_score": 1.165,
+          "p_empirical": 0.099,
+          "top5": [
+            {
+              "score_centered_markov2": 1.70252,
+              "route": "col_w7_4650213/inv",
+              "order": "rk_then_trans",
+              "cipher": "STD/vig",
+              "key_ene_13": "APERESORDEUCR",
+              "key_bc_11": "SVHTZJPYJNA",
+              "markov2_raw_per_char": -3.10807,
+              "bigram_joint_per_gram": -8.0619,
+              "trigram_joint_per_gram": -10.96861
+            },
+            {
+              "score_centered_markov2": 1.61905,
+              "route": "col_w7_4132065/inv",
+              "order": "rk_then_trans",
+              "cipher": "KRY/var",
+              "key_ene_13": "VUSTMORESFREC",
+              "key_bc_11": "ODEGRBEUCCS",
+              "markov2_raw_per_char": -3.19153,
+              "bigram_joint_per_gram": -5.91019,
+              "trigram_joint_per_gram": -8.95862
+            },
+            {
+              "score_centered_markov2": 1.60473,
+              "route": "col_w7_5642031/inv",
+              "order": "rk_then_trans",
+              "cipher": "KRY/var",
+              "key_ene_13": "HAURSTIINEASC",
+              "key_bc_11": "SKWMMOBHONY",
+              "markov2_raw_per_char": -3.20585,
+              "bigram_joint_per_gram": -6.89368,
+              "trigram_joint_per_gram": -9.56631
+            },
+            {
+              "score_centered_markov2": 1.59817,
+              "route": "col_w7_4120365/inv",
+              "order": "rk_then_trans",
+              "cipher": "KRY/var",
+              "key_ene_13": "EUSIMOROSOHEC",
+              "key_bc_11": "MDWHRBELCIT",
+              "markov2_raw_per_char": -3.21241,
+              "bigram_joint_per_gram": -6.542,
+              "trigram_joint_per_gram": -9.77196
+            },
+            {
+              "score_centered_markov2": 1.58306,
+              "route": "col_w7_5120364/inv",
+              "order": "rk_then_trans",
+              "cipher": "KRY/var",
+              "key_ene_13": "EUSINTROSOHEC",
+              "key_bc_11": "MDWHTOELCIT",
+              "markov2_raw_per_char": -3.22752,
+              "bigram_joint_per_gram": -6.61014,
+              "trigram_joint_per_gram": -9.82245
+            }
+          ]
+        },
+        "EN": {
+          "k4_best_score": 2.15336,
+          "k4_best_route": "col_w7_5416023/inv",
+          "k4_best_cipher": "KRY/var",
+          "null_mean": 1.79581,
+          "null_std": 0.14975,
+          "null_max": 2.19666,
+          "z_score": 2.388,
+          "p_empirical": 0.0198,
+          "top5": [
+            {
+              "score_centered_markov2": 2.15336,
+              "route": "col_w7_5416023/inv",
+              "order": "rk_then_trans",
+              "cipher": "KRY/var",
+              "key_ene_13": "HAPTATRIBEFXC",
+              "key_bc_11": "SAYSHONHEEK",
+              "markov2_raw_per_char": -2.91275,
+              "bigram_joint_per_gram": -6.12838,
+              "trigram_joint_per_gram": -8.87529
+            },
+            {
+              "score_centered_markov2": 1.95266,
+              "route": "col_w7_5602314/inv",
+              "order": "rk_then_trans",
+              "cipher": "KRY/var",
+              "key_ene_13": "XTUANTITHEMEC",
+              "key_bc_11": "EFWITOBGANW",
+              "markov2_raw_per_char": -3.11345,
+              "bigram_joint_per_gram": -5.82118,
+              "trigram_joint_per_gram": -8.75792
+            },
+            {
+              "score_centered_markov2": 1.94181,
+              "route": "col_w7_5410623/inv",
+              "order": "rk_then_trans",
+              "cipher": "KRY/var",
+              "key_ene_13": "EAPTATFOBEFXC",
+              "key_bc_11": "MAYSHOSLEEK",
+              "markov2_raw_per_char": -3.1243,
+              "bigram_joint_per_gram": -6.32557,
+              "trigram_joint_per_gram": -9.32379
+            },
+            {
+              "score_centered_markov2": 1.91071,
+              "route": "col_w7_5641320/inv",
+              "order": "rk_then_trans",
+              "cipher": "KRY/var",
+              "key_ene_13": "EVPASTICHEMSC",
+              "key_bc_11": "WAYIMOBLIEW",
+              "markov2_raw_per_char": -3.1554,
+              "bigram_joint_per_gram": -5.96212,
+              "trigram_joint_per_gram": -9.15229
+            },
+            {
+              "score_centered_markov2": 1.7987,
+              "route": "col_w7_5610324/inv",
+              "order": "rk_then_trans",
+              "cipher": "KRY/var",
+              "key_ene_13": "KQPANTITHEMEC",
+              "key_bc_11": "THYITOBRREW",
+              "markov2_raw_per_char": -3.26741,
+              "bigram_joint_per_gram": -5.9921,
+              "trigram_joint_per_gram": -9.02302
+            }
+          ]
+        }
+      },
+      "trans_then_rk": {
+        "DE_AE": {
+          "k4_best_score": 1.72266,
+          "k4_best_route": "col_w7_4520361/inv",
+          "k4_best_cipher": "KRY/var",
+          "null_mean": 1.70538,
+          "null_std": 0.09142,
+          "null_max": 1.95859,
+          "z_score": 0.189,
+          "p_empirical": 0.4257,
+          "top5": [
+            {
+              "score_centered_markov2": 1.72266,
+              "route": "col_w7_4520361/inv",
+              "order": "trans_then_rk",
+              "cipher": "KRY/var",
+              "key_runs": [
+                "ME",
+                "R",
+                "NV",
+                "M",
+                "SO",
+                "WI",
+                "EO",
+                "ML",
+                "IH",
+                "HT",
+                "R",
+                "E",
+                "AN",
+                "KO"
+              ],
+              "n_adj_bigrams": 10,
+              "n_adj_trigrams": 0
+            },
+            {
+              "score_centered_markov2": 1.67676,
+              "route": "col_w7_4012365/inv",
+              "order": "trans_then_rk",
+              "cipher": "KRY/var",
+              "key_runs": [
+                "ME",
+                "R",
+                "ZV",
+                "AU",
+                "AB",
+                "AE",
+                "SF",
+                "EC",
+                "IH",
+                "HT",
+                "R",
+                "E",
+                "OC",
+                "B"
+              ],
+              "n_adj_bigrams": 10,
+              "n_adj_trigrams": 0
+            },
+            {
+              "score_centered_markov2": 1.66677,
+              "route": "col_w7_4520316/inv",
+              "order": "trans_then_rk",
+              "cipher": "KRY/var",
+              "key_runs": [
+                "ME",
+                "R",
+                "NV",
+                "M",
+                "SO",
+                "WI",
+                "EO",
+                "ML",
+                "IH",
+                "HT",
+                "AL",
+                "GR",
+                "S",
+                "C"
+              ],
+              "n_adj_bigrams": 10,
+              "n_adj_trigrams": 0
+            },
+            {
+              "score_centered_markov2": 1.66595,
+              "route": "col_w7_4623015/inv",
+              "order": "trans_then_rk",
+              "cipher": "KRY/var",
+              "key_runs": [
+                "ME",
+                "R",
+                "I",
+                "B",
+                "NE",
+                "TO",
+                "NA",
+                "GD",
+                "HI",
+                "SH",
+                "TH",
+                "FA",
+                "OC",
+                "B"
+              ],
+              "n_adj_bigrams": 10,
+              "n_adj_trigrams": 0
+            },
+            {
+              "score_centered_markov2": 1.6527,
+              "route": "col_w7_4512306/inv",
+              "order": "trans_then_rk",
+              "cipher": "KRY/var",
+              "key_runs": [
+                "ME",
+                "R",
+                "NV",
+                "M",
+                "AB",
+                "AE",
+                "SF",
+                "EC",
+                "IH",
+                "HT",
+                "EA",
+                "DG",
+                "S",
+                "C"
+              ],
+              "n_adj_bigrams": 10,
+              "n_adj_trigrams": 0
+            }
+          ]
+        },
+        "DE_SIMPLE": {
+          "k4_best_score": 1.72625,
+          "k4_best_route": "col_w7_4520361/inv",
+          "k4_best_cipher": "KRY/var",
+          "null_mean": 1.70086,
+          "null_std": 0.09224,
+          "null_max": 1.94273,
+          "z_score": 0.275,
+          "p_empirical": 0.396,
+          "top5": [
+            {
+              "score_centered_markov2": 1.72625,
+              "route": "col_w7_4520361/inv",
+              "order": "trans_then_rk",
+              "cipher": "KRY/var",
+              "key_runs": [
+                "ME",
+                "R",
+                "NV",
+                "M",
+                "SO",
+                "WI",
+                "EO",
+                "ML",
+                "IH",
+                "HT",
+                "R",
+                "E",
+                "AN",
+                "KO"
+              ],
+              "n_adj_bigrams": 10,
+              "n_adj_trigrams": 0
+            },
+            {
+              "score_centered_markov2": 1.67328,
+              "route": "col_w7_4623015/inv",
+              "order": "trans_then_rk",
+              "cipher": "KRY/var",
+              "key_runs": [
+                "ME",
+                "R",
+                "I",
+                "B",
+                "NE",
+                "TO",
+                "NA",
+                "GD",
+                "HI",
+                "SH",
+                "TH",
+                "FA",
+                "OC",
+                "B"
+              ],
+              "n_adj_bigrams": 10,
+              "n_adj_trigrams": 0
+            },
+            {
+              "score_centered_markov2": 1.67074,
+              "route": "col_w7_4520316/inv",
+              "order": "trans_then_rk",
+              "cipher": "KRY/var",
+              "key_runs": [
+                "ME",
+                "R",
+                "NV",
+                "M",
+                "SO",
+                "WI",
+                "EO",
+                "ML",
+                "IH",
+                "HT",
+                "AL",
+                "GR",
+                "S",
+                "C"
+              ],
+              "n_adj_bigrams": 10,
+              "n_adj_trigrams": 0
+            },
+            {
+              "score_centered_markov2": 1.6186,
+              "route": "col_w7_4526013/inv",
+              "order": "trans_then_rk",
+              "cipher": "KRY/var",
+              "key_runs": [
+                "ME",
+                "R",
+                "NV",
+                "M",
+                "SO",
+                "WI",
+                "R",
+                "N",
+                "HI",
+                "SH",
+                "TH",
+                "FA",
+                "TF",
+                "SK"
+              ],
+              "n_adj_bigrams": 10,
+              "n_adj_trigrams": 0
+            },
+            {
+              "score_centered_markov2": 1.61666,
+              "route": "col_w7_4120365/inv",
+              "order": "trans_then_rk",
+              "cipher": "KRY/var",
+              "key_runs": [
+                "ME",
+                "R",
+                "US",
+                "DC",
+                "SO",
+                "WI",
+                "EO",
+                "ML",
+                "IH",
+                "HT",
+                "R",
+                "E",
+                "OC",
+                "B"
+              ],
+              "n_adj_bigrams": 10,
+              "n_adj_trigrams": 0
+            }
+          ]
+        },
+        "FR": {
+          "k4_best_score": 1.75636,
+          "k4_best_route": "col_w7_5132064/inv",
+          "k4_best_cipher": "KRY/var",
+          "null_mean": 1.66661,
+          "null_std": 0.11586,
+          "null_max": 1.99191,
+          "z_score": 0.775,
+          "p_empirical": 0.2376,
+          "top5": [
+            {
+              "score_centered_markov2": 1.75636,
+              "route": "col_w7_5132064/inv",
+              "order": "trans_then_rk",
+              "cipher": "KRY/var",
+              "key_runs": [
+                "TC",
+                "O",
+                "US",
+                "DC",
+                "TR",
+                "GS",
+                "SF",
+                "EC",
+                "VE",
+                "OU",
+                "R",
+                "E",
+                "NE",
+                "T"
+              ],
+              "n_adj_bigrams": 10,
+              "n_adj_trigrams": 0
+            },
+            {
+              "score_centered_markov2": 1.71872,
+              "route": "col_w7_4512036/inv",
+              "order": "trans_then_rk",
+              "cipher": "KRY/var",
+              "key_runs": [
+                "ME",
+                "R",
+                "NV",
+                "M",
+                "AB",
+                "AE",
+                "SF",
+                "EC",
+                "VE",
+                "OU",
+                "TD",
+                "NV",
+                "S",
+                "C"
+              ],
+              "n_adj_bigrams": 10,
+              "n_adj_trigrams": 0
+            },
+            {
+              "score_centered_markov2": 1.70548,
+              "route": "col_w7_4532016/inv",
+              "order": "trans_then_rk",
+              "cipher": "KRY/var",
+              "key_runs": [
+                "ME",
+                "R",
+                "NV",
+                "M",
+                "TR",
+                "GS",
+                "SF",
+                "EC",
+                "VE",
+                "OU",
+                "AL",
+                "GR",
+                "S",
+                "C"
+              ],
+              "n_adj_bigrams": 10,
+              "n_adj_trigrams": 0
+            },
+            {
+              "score_centered_markov2": 1.70249,
+              "route": "col_w7_3504261/inv",
+              "order": "trans_then_rk",
+              "cipher": "KRY/beau",
+              "key_runs": [
+                "OY",
+                "OU",
+                "LF",
+                "Q",
+                "ED",
+                "FE",
+                "NO",
+                "O",
+                "UT",
+                "TO",
+                "R",
+                "A",
+                "AC",
+                "VO"
+              ],
+              "n_adj_bigrams": 10,
+              "n_adj_trigrams": 0
+            },
+            {
+              "score_centered_markov2": 1.6565,
+              "route": "col_w7_3104256/inv",
+              "order": "trans_then_rk",
+              "cipher": "KRY/beau",
+              "key_runs": [
+                "OY",
+                "OU",
+                "NV",
+                "FR",
+                "ED",
+                "FE",
+                "NO",
+                "O",
+                "UT",
+                "TO",
+                "OR",
+                "L",
+                "V",
+                "C"
+              ],
+              "n_adj_bigrams": 10,
+              "n_adj_trigrams": 0
+            }
+          ]
+        },
+        "LA": {
+          "k4_best_score": 2.03061,
+          "k4_best_route": "col_w7_4506213/inv",
+          "k4_best_cipher": "STD/beau",
+          "null_mean": 2.00076,
+          "null_std": 0.11608,
+          "null_max": 2.37584,
+          "z_score": 0.257,
+          "p_empirical": 0.3366,
+          "top5": [
+            {
+              "score_centered_markov2": 2.03061,
+              "route": "col_w7_4506213/inv",
+              "order": "trans_then_rk",
+              "cipher": "STD/beau",
+              "key_runs": [
+                "EM",
+                "P",
+                "TU",
+                "E",
+                "OL",
+                "UB",
+                "B",
+                "L",
+                "OM",
+                "PR",
+                "PR",
+                "DL",
+                "DU",
+                "PU"
+              ],
+              "n_adj_bigrams": 10,
+              "n_adj_trigrams": 0
+            },
+            {
+              "score_centered_markov2": 1.99488,
+              "route": "col_w7_1506243/inv",
+              "order": "trans_then_rk",
+              "cipher": "STD/beau",
+              "key_runs": [
+                "RB",
+                "LI",
+                "TU",
+                "E",
+                "OL",
+                "UB",
+                "B",
+                "L",
+                "OM",
+                "PR",
+                "CC",
+                "H",
+                "DU",
+                "PU"
+              ],
+              "n_adj_bigrams": 10,
+              "n_adj_trigrams": 0
+            },
+            {
+              "score_centered_markov2": 1.94996,
+              "route": "col_w7_3126540/fwd",
+              "order": "trans_then_rk",
+              "cipher": "STD/vig",
+              "key_runs": [
+                "R",
+                "S",
+                "A",
+                "A",
+                "E",
+                "N",
+                "R",
+                "O",
+                "O",
+                "I",
+                "A",
+                "P",
+                "A",
+                "E",
+                "G",
+                "P",
+                "M",
+                "P",
+                "M",
+                "R",
+                "S",
+                "M",
+                "N",
+                "E"
+              ],
+              "n_adj_bigrams": 0,
+              "n_adj_trigrams": 0
+            },
+            {
+              "score_centered_markov2": 1.94996,
+              "route": "col_w7_0126543/fwd",
+              "order": "trans_then_rk",
+              "cipher": "STD/vig",
+              "key_runs": [
+                "R",
+                "S",
+                "A",
+                "A",
+                "E",
+                "N",
+                "R",
+                "O",
+                "O",
+                "I",
+                "A",
+                "P",
+                "A",
+                "E",
+                "G",
+                "P",
+                "M",
+                "P",
+                "M",
+                "R",
+                "S",
+                "M",
+                "N",
+                "E"
+              ],
+              "n_adj_bigrams": 0,
+              "n_adj_trigrams": 0
+            },
+            {
+              "score_centered_markov2": 1.94614,
+              "route": "col_w7_4560213/inv",
+              "order": "trans_then_rk",
+              "cipher": "STD/beau",
+              "key_runs": [
+                "EM",
+                "P",
+                "TU",
+                "E",
+                "B",
+                "V",
+                "ID",
+                "UU",
+                "OM",
+                "PR",
+                "PR",
+                "DL",
+                "DU",
+                "PU"
+              ],
+              "n_adj_bigrams": 10,
+              "n_adj_trigrams": 0
+            }
+          ]
+        },
+        "EN": {
+          "k4_best_score": 1.55042,
+          "k4_best_route": "col_w7_5623014/inv",
+          "k4_best_cipher": "KRY/var",
+          "null_mean": 1.4431,
+          "null_std": 0.09482,
+          "null_max": 1.71796,
+          "z_score": 1.132,
+          "p_empirical": 0.1287,
+          "top5": [
+            {
+              "score_centered_markov2": 1.55042,
+              "route": "col_w7_5623014/inv",
+              "order": "trans_then_rk",
+              "cipher": "KRY/var",
+              "key_runs": [
+                "TC",
+                "O",
+                "I",
+                "B",
+                "NE",
+                "TO",
+                "NA",
+                "GD",
+                "HI",
+                "SH",
+                "TH",
+                "FA",
+                "NE",
+                "T"
+              ],
+              "n_adj_bigrams": 10,
+              "n_adj_trigrams": 0
+            },
+            {
+              "score_centered_markov2": 1.51866,
+              "route": "col_w7_5126034/inv",
+              "order": "trans_then_rk",
+              "cipher": "KRY/var",
+              "key_runs": [
+                "TC",
+                "O",
+                "US",
+                "DC",
+                "SO",
+                "WI",
+                "R",
+                "N",
+                "HI",
+                "SH",
+                "RA",
+                "MY",
+                "NE",
+                "T"
+              ],
+              "n_adj_bigrams": 10,
+              "n_adj_trigrams": 0
+            },
+            {
+              "score_centered_markov2": 1.46665,
+              "route": "col_w7_4623015/inv",
+              "order": "trans_then_rk",
+              "cipher": "KRY/var",
+              "key_runs": [
+                "ME",
+                "R",
+                "I",
+                "B",
+                "NE",
+                "TO",
+                "NA",
+                "GD",
+                "HI",
+                "SH",
+                "TH",
+                "FA",
+                "OC",
+                "B"
+              ],
+              "n_adj_bigrams": 10,
+              "n_adj_trigrams": 0
+            },
+            {
+              "score_centered_markov2": 1.4578,
+              "route": "col_w7_4526031/inv",
+              "order": "trans_then_rk",
+              "cipher": "KRY/var",
+              "key_runs": [
+                "ME",
+                "R",
+                "NV",
+                "M",
+                "SO",
+                "WI",
+                "R",
+                "N",
+                "HI",
+                "SH",
+                "RA",
+                "MY",
+                "AN",
+                "KO"
+              ],
+              "n_adj_bigrams": 10,
+              "n_adj_trigrams": 0
+            },
+            {
+              "score_centered_markov2": 1.4473,
+              "route": "col_w7_5132064/inv",
+              "order": "trans_then_rk",
+              "cipher": "KRY/var",
+              "key_runs": [
+                "TC",
+                "O",
+                "US",
+                "DC",
+                "TR",
+                "GS",
+                "SF",
+                "EC",
+                "VE",
+                "OU",
+                "R",
+                "E",
+                "NE",
+                "T"
+              ],
+              "n_adj_bigrams": 10,
+              "n_adj_trigrams": 0
+            }
+          ]
+        }
+      }
+    }
+  }
+}

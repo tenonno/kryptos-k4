@@ -1,0 +1,368 @@
+{
+  "protocol_ref": "experiments/running_key_followup/keyed_tableau/PROTOCOL.md",
+  "max_threads": 2,
+  "dict_sha256": "5951b314a2513040fba4937af1cd22f08c413ba4be08b3bd71843c0a26ce6117",
+  "catalog_sizes": {
+    "sculpture_primary_unique_canons": 61,
+    "dict_4000_unique_canons": 4000,
+    "dict_full_unique_canons": 132895
+  },
+  "verification": {
+    "k1_k2_roundtrip_verified": true,
+    "small_oracle_alphabet": 4,
+    "small_oracle_ene_len": 3,
+    "small_oracle_mixture_total_prob": 1.0,
+    "passed": true
+  },
+  "k4_catalog_scans": {
+    "baseline_STD_same_alpha": {
+      "observed": {
+        "n_hypotheses": 78,
+        "bc_selected_alpha_idx": 0,
+        "bc_selected_mode_idx": 2,
+        "bc_selected_delta": 24,
+        "bc_selected_ll_bc": -3.61783,
+        "bc_selected_heldout_ll_ene": -5.73328,
+        "bayes_mix_pred_ll_ene": -5.10408,
+        "unranked_joint24_max_ll": -4.40552,
+        "unranked_joint24_meta": [
+          0,
+          1,
+          2
+        ],
+        "bc_selected_keyword": "STD",
+        "bc_selected_mode": "variant",
+        "unranked_joint24_keyword": "STD",
+        "unranked_joint24_mode": "beaufort",
+        "unranked_joint24_delta": 2
+      },
+      "matched_null": {
+        "n_shuffles": 500,
+        "p_bc": 0.41916,
+        "p_heldout_ene": 0.6487,
+        "p_bayes_mix_ene": 0.77645,
+        "p_joint24": 0.70659,
+        "null_bc_q99": -2.8096,
+        "null_mix_q99": -3.7185,
+        "null_j24_q99": -3.6122,
+        "null_mix_mean": -4.765
+      },
+      "elapsed_sec": 0.26
+    },
+    "baseline_KRYPTOS_same_alpha": {
+      "observed": {
+        "n_hypotheses": 78,
+        "bc_selected_alpha_idx": 0,
+        "bc_selected_mode_idx": 1,
+        "bc_selected_delta": 5,
+        "bc_selected_ll_bc": -3.60703,
+        "bc_selected_heldout_ll_ene": -6.94004,
+        "bayes_mix_pred_ll_ene": -4.53595,
+        "unranked_joint24_max_ll": -4.1107,
+        "unranked_joint24_meta": [
+          0,
+          1,
+          25
+        ],
+        "bc_selected_keyword": "KRYPTOS",
+        "bc_selected_mode": "beaufort",
+        "unranked_joint24_keyword": "KRYPTOS",
+        "unranked_joint24_mode": "beaufort",
+        "unranked_joint24_delta": 25
+      },
+      "matched_null": {
+        "n_shuffles": 500,
+        "p_bc": 0.41717,
+        "p_heldout_ene": 0.99002,
+        "p_bayes_mix_ene": 0.27345,
+        "p_joint24": 0.25349,
+        "null_bc_q99": -2.7465,
+        "null_mix_q99": -3.8451,
+        "null_j24_q99": -3.6503,
+        "null_mix_mean": -4.7711
+      },
+      "elapsed_sec": 0.24
+    },
+    "sculpture_primary_same_alpha": {
+      "observed": {
+        "n_hypotheses": 4758,
+        "bc_selected_alpha_idx": 19,
+        "bc_selected_mode_idx": 2,
+        "bc_selected_delta": 21,
+        "bc_selected_ll_bc": -2.56798,
+        "bc_selected_heldout_ll_ene": -7.32312,
+        "bayes_mix_pred_ll_ene": -4.18981,
+        "unranked_joint24_max_ll": -3.43911,
+        "unranked_joint24_meta": [
+          48,
+          1,
+          12
+        ],
+        "bc_selected_keyword": "LODESTONE",
+        "bc_selected_mode": "variant",
+        "unranked_joint24_keyword": "BERLIN",
+        "unranked_joint24_mode": "beaufort",
+        "unranked_joint24_delta": 12
+      },
+      "matched_null": {
+        "n_shuffles": 500,
+        "p_bc": 0.20758,
+        "p_heldout_ene": 0.99601,
+        "p_bayes_mix_ene": 0.27944,
+        "p_joint24": 0.18962,
+        "null_bc_q99": -2.2221,
+        "null_mix_q99": -3.4768,
+        "null_j24_q99": -3.0844,
+        "null_mix_mean": -4.3346
+      },
+      "elapsed_sec": 0.85
+    },
+    "sculpture_primary_std_key_col": {
+      "observed": {
+        "n_hypotheses": 4758,
+        "bc_selected_alpha_idx": 11,
+        "bc_selected_mode_idx": 1,
+        "bc_selected_delta": 10,
+        "bc_selected_ll_bc": -2.85186,
+        "bc_selected_heldout_ll_ene": -5.84174,
+        "bayes_mix_pred_ll_ene": -4.39295,
+        "unranked_joint24_max_ll": -3.65052,
+        "unranked_joint24_meta": [
+          18,
+          1,
+          18
+        ],
+        "bc_selected_keyword": "LIGHT",
+        "bc_selected_mode": "beaufort",
+        "unranked_joint24_keyword": "MAGNETIC",
+        "unranked_joint24_mode": "beaufort",
+        "unranked_joint24_delta": 18
+      },
+      "matched_null": {
+        "n_shuffles": 500,
+        "p_bc": 0.79641,
+        "p_heldout_ene": 0.73253,
+        "p_bayes_mix_ene": 0.52495,
+        "p_joint24": 0.62475,
+        "null_bc_q99": -2.2356,
+        "null_mix_q99": -3.4827,
+        "null_j24_q99": -3.085,
+        "null_mix_mean": -4.3379
+      },
+      "elapsed_sec": 0.84
+    },
+    "dict_4000_same_alpha": {
+      "observed": {
+        "n_hypotheses": 312000,
+        "bc_selected_alpha_idx": 292,
+        "bc_selected_mode_idx": 1,
+        "bc_selected_delta": 13,
+        "bc_selected_ll_bc": -2.23189,
+        "bc_selected_heldout_ll_ene": -5.02118,
+        "bayes_mix_pred_ll_ene": -4.0236,
+        "unranked_joint24_max_ll": -3.18877,
+        "unranked_joint24_meta": [
+          223,
+          1,
+          1
+        ],
+        "bc_selected_keyword": "LIVERYMEN",
+        "bc_selected_mode": "beaufort",
+        "unranked_joint24_keyword": "SYMPATRIC",
+        "unranked_joint24_mode": "beaufort",
+        "unranked_joint24_delta": 1
+      },
+      "matched_null": {
+        "n_shuffles": 200,
+        "p_bc": 0.37313,
+        "p_heldout_ene": 0.25373,
+        "p_bayes_mix_ene": 0.75622,
+        "p_joint24": 0.75622,
+        "null_bc_q99": -1.9868,
+        "null_mix_q99": -3.1888,
+        "null_j24_q99": -2.6926,
+        "null_mix_mean": -3.8854
+      },
+      "elapsed_sec": 11.11
+    },
+    "dict_4000_std_key_col": {
+      "observed": {
+        "n_hypotheses": 312000,
+        "bc_selected_alpha_idx": 3249,
+        "bc_selected_mode_idx": 1,
+        "bc_selected_delta": 11,
+        "bc_selected_ll_bc": -2.26507,
+        "bc_selected_heldout_ll_ene": -4.61121,
+        "bayes_mix_pred_ll_ene": -3.85604,
+        "unranked_joint24_max_ll": -3.10783,
+        "unranked_joint24_meta": [
+          2991,
+          1,
+          18
+        ],
+        "bc_selected_keyword": "CROAKILY",
+        "bc_selected_mode": "beaufort",
+        "unranked_joint24_keyword": "BAITER",
+        "unranked_joint24_mode": "beaufort",
+        "unranked_joint24_delta": 18
+      },
+      "matched_null": {
+        "n_shuffles": 200,
+        "p_bc": 0.48259,
+        "p_heldout_ene": 0.1194,
+        "p_bayes_mix_ene": 0.36318,
+        "p_joint24": 0.44776,
+        "null_bc_q99": -1.9547,
+        "null_mix_q99": -3.2681,
+        "null_j24_q99": -2.761,
+        "null_mix_mean": -3.9053
+      },
+      "elapsed_sec": 8.59
+    },
+    "dict_full_132895_same_alpha": {
+      "observed": {
+        "n_hypotheses": 10365810,
+        "bc_selected_alpha_idx": 74807,
+        "bc_selected_mode_idx": 2,
+        "bc_selected_delta": 11,
+        "bc_selected_ll_bc": -2.04858,
+        "bc_selected_heldout_ll_ene": -6.13036,
+        "bayes_mix_pred_ll_ene": -3.81366,
+        "unranked_joint24_max_ll": -2.91291,
+        "unranked_joint24_meta": [
+          109433,
+          2,
+          18
+        ],
+        "bc_selected_keyword": "MOUSTACHIO",
+        "bc_selected_mode": "variant",
+        "unranked_joint24_keyword": "SNOWLIKE"
+      },
+      "matched_null": {
+        "n_shuffles": 30,
+        "p_bc": 0.70968,
+        "p_heldout_ene": 0.64516,
+        "p_bayes_mix_ene": 0.90323,
+        "p_joint24": 0.90323,
+        "null_bc_q99": -1.7279,
+        "null_mix_q99": -3.1843,
+        "null_j24_q99": -2.5546,
+        "null_mix_mean": -3.6209
+      },
+      "elapsed_sec": 55.95
+    }
+  },
+  "representative_benchmark_dict4000": {
+    "in_dictionary_positives": {
+      "n_trials": 100,
+      "pooled_tpr_bc_at_1pct": 0.14,
+      "pooled_tpr_bayes_mix_at_1pct": 0.93,
+      "pooled_tpr_j24_at_1pct": 0.94,
+      "exact_canon_alphabet_recovery_rate": 0.99,
+      "per_author_tpr_bayes_mix": {
+        "smith_tut": 0.92,
+        "wells_worlds": 0.88,
+        "stevenson_treasure": 0.96,
+        "buchan_39steps": 0.96
+      },
+      "per_author_tpr_j24": {
+        "smith_tut": 0.92,
+        "wells_worlds": 0.92,
+        "stevenson_treasure": 0.96,
+        "buchan_39steps": 0.96
+      }
+    },
+    "out_of_dictionary_positives": {
+      "n_trials": 100,
+      "pooled_tpr_bc_at_1pct": 0.02,
+      "pooled_tpr_bayes_mix_at_1pct": 0.0,
+      "pooled_tpr_j24_at_1pct": 0.01,
+      "exact_canon_alphabet_recovery_rate": 0.0,
+      "per_author_tpr_bayes_mix": {
+        "smith_tut": 0.0,
+        "wells_worlds": 0.0,
+        "stevenson_treasure": 0.0,
+        "buchan_39steps": 0.0
+      },
+      "per_author_tpr_j24": {
+        "smith_tut": 0.04,
+        "wells_worlds": 0.0,
+        "stevenson_treasure": 0.0,
+        "buchan_39steps": 0.0
+      }
+    },
+    "periodic_p5_12": {
+      "n_trials": 50,
+      "fpr_bc_at_1pct": 0.0,
+      "fpr_bayes_mix_at_1pct": 0.0,
+      "fpr_j24_at_1pct": 0.0
+    },
+    "autokey_primer5_10": {
+      "n_trials": 50,
+      "fpr_bc_at_1pct": 0.02,
+      "fpr_bayes_mix_at_1pct": 0.04,
+      "fpr_j24_at_1pct": 0.04
+    }
+  },
+  "optional_fixed_routes_sculpture_primary": {
+    "ragged_4_31x3/col_tb_lr/fwd": {
+      "observed": {
+        "n_hypotheses": 4758,
+        "bc_selected_alpha_idx": 27,
+        "bc_selected_mode_idx": 1,
+        "bc_selected_delta": 24,
+        "bc_selected_ll_bc": -2.82089,
+        "bc_selected_heldout_ll_ene": -5.92008,
+        "bayes_mix_pred_ll_ene": -4.61034,
+        "unranked_joint24_max_ll": -3.78385,
+        "unranked_joint24_meta": [
+          27,
+          2,
+          23
+        ],
+        "bc_selected_keyword": "LAYERTWO"
+      },
+      "matched_null": {
+        "n_shuffles": 200,
+        "p_bc": 0.68657,
+        "p_heldout_ene": 0.77612,
+        "p_bayes_mix_ene": 0.85075,
+        "p_joint24": 0.92537,
+        "null_bc_q99": -2.3347,
+        "null_mix_q99": -3.5076,
+        "null_j24_q99": -3.1717,
+        "null_mix_mean": -4.3245
+      }
+    },
+    "k3_cipher_window/first97/fwd": {
+      "observed": {
+        "n_hypotheses": 4758,
+        "bc_selected_alpha_idx": 19,
+        "bc_selected_mode_idx": 0,
+        "bc_selected_delta": 14,
+        "bc_selected_ll_bc": -2.39836,
+        "bc_selected_heldout_ll_ene": -4.46068,
+        "bayes_mix_pred_ll_ene": -4.30883,
+        "unranked_joint24_max_ll": -3.4476,
+        "unranked_joint24_meta": [
+          52,
+          2,
+          13
+        ],
+        "bc_selected_keyword": "LODESTONE"
+      },
+      "matched_null": {
+        "n_shuffles": 200,
+        "p_bc": 0.0398,
+        "p_heldout_ene": 0.06468,
+        "p_bayes_mix_ene": 0.42786,
+        "p_joint24": 0.199,
+        "null_bc_q99": -2.3304,
+        "null_mix_q99": -3.606,
+        "null_j24_q99": -3.1426,
+        "null_mix_mean": -4.3276
+      }
+    }
+  },
+  "total_wall_sec": 112.19
+}

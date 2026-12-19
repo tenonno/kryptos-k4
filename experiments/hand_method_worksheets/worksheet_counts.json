@@ -1,0 +1,236 @@
+{
+  "k1_k2_quagmire3_97": {
+    "length": 97,
+    "ct_prefix_20": "JXRMMZDJEVTFZERJNCEA",
+    "units_per_message": {
+      "lookups": 97,
+      "writes": 97,
+      "arith": 97,
+      "working_sheets": 1,
+      "state_regs": 1
+    },
+    "setup": {
+      "pre_supplied_tableau": 0,
+      "construct_7row_strip_writes": 182,
+      "construct_full_26x26_writes": 676
+    },
+    "error_prop_single_ct_sub": {
+      "trials": 2425,
+      "min_corrupted": 1,
+      "median_corrupted": 1,
+      "mean_corrupted": 1,
+      "max_corrupted": 1,
+      "frac_exact_1": 1.0,
+      "frac_exact_2": 0.0,
+      "frac_gt_2": 0.0
+    }
+  },
+  "k3_actual_336": {
+    "length": 336,
+    "shape_in_k4_k123_py": "14x24 -> rotCW(24x14) -> 42x8 -> rotCW(8x42)",
+    "units_per_message": {
+      "lookups": 0,
+      "writes_explicit_3pass": 1008,
+      "writes_direct_read_2pass": 672,
+      "arith": 0,
+      "working_sheets": 2,
+      "state_regs": 0
+    },
+    "setup": {
+      "pre_supplied_grid": 0,
+      "draw_2_grids": 2
+    },
+    "error_prop_single_ct_sub": {
+      "trials": 8400,
+      "min_corrupted": 1,
+      "median_corrupted": 1.0,
+      "mean_corrupted": 1,
+      "max_corrupted": 1,
+      "frac_exact_1": 1.0,
+      "frac_exact_2": 0.0,
+      "frac_gt_2": 0.0
+    }
+  },
+  "single_col_w11_plus_p7_97": {
+    "length": 97,
+    "ct_prefix_20": "MRNFAGZAQJFOLEATHQJE",
+    "units_per_message": {
+      "lookups": 97,
+      "writes": 291,
+      "writes_fused": 194,
+      "arith": 97,
+      "working_sheets": 1,
+      "state_regs": 1
+    },
+    "setup": {
+      "col_rank_derivation": 11,
+      "tableau_pre_supplied": 0,
+      "tableau_7row_writes": 182
+    },
+    "error_prop_single_ct_sub": {
+      "trials": 2425,
+      "min_corrupted": 1,
+      "median_corrupted": 1,
+      "mean_corrupted": 1,
+      "max_corrupted": 1,
+      "frac_exact_1": 1.0,
+      "frac_exact_2": 0.0,
+      "frac_gt_2": 0.0
+    }
+  },
+  "double_col_w9_w10_plus_p7_97": {
+    "length": 97,
+    "ct_prefix_20": "CRDUGMJREWOTJJQDJEWQ",
+    "units_per_message": {
+      "lookups": 97,
+      "writes": 388,
+      "writes_fused": 291,
+      "arith": 97,
+      "working_sheets": 2,
+      "state_regs": 1
+    },
+    "setup": {
+      "col_rank_derivation": 19,
+      "tableau_pre_supplied": 0,
+      "tableau_7row_writes": 182
+    },
+    "error_prop_single_ct_sub": {
+      "trials": 2425,
+      "min_corrupted": 1,
+      "median_corrupted": 1,
+      "mean_corrupted": 1,
+      "max_corrupted": 1,
+      "frac_exact_1": 1.0,
+      "frac_exact_2": 0.0,
+      "frac_gt_2": 0.0
+    }
+  },
+  "cumulative_ct_feedback_97": {
+    "length": 97,
+    "ct_prefix_20": "AQFQMYINQQNZIYLFTEDC",
+    "rule": "s_{i+1} = (s_i + w(C_i)) mod 26, vowel=+1, consonant=+2",
+    "units_per_message": {
+      "lookups": 97,
+      "writes": 97,
+      "arith": 194,
+      "working_sheets": 1,
+      "state_regs": 2
+    },
+    "setup": {
+      "pre_supplied_strip": 0,
+      "construct_strip_writes": 26
+    },
+    "error_prop_single_ct_sub": {
+      "trials": 2425,
+      "min_corrupted": 1,
+      "median_corrupted": 1,
+      "mean_corrupted": 15.69,
+      "max_corrupted": 97,
+      "frac_exact_1": 0.6899,
+      "frac_exact_2": 0.0021,
+      "frac_gt_2": 0.308
+    }
+  },
+  "noncumulative_ct_autokey_lag1_97": {
+    "length": 97,
+    "ct_prefix_20": "AKCXCYSGNWXPVRNTOEIJ",
+    "rule": "s_i = C_{i-1} (non-cumulative lag-1 CT autokey)",
+    "units_per_message": {
+      "lookups": 97,
+      "writes": 97,
+      "arith": 97,
+      "working_sheets": 1,
+      "state_regs": 1
+    },
+    "setup": {
+      "pre_supplied_strip": 0,
+      "construct_strip_writes": 26
+    },
+    "error_prop_single_ct_sub": {
+      "trials": 2425,
+      "min_corrupted": 1,
+      "median_corrupted": 2,
+      "mean_corrupted": 1.99,
+      "max_corrupted": 2,
+      "frac_exact_1": 0.0103,
+      "frac_exact_2": 0.9897,
+      "frac_gt_2": 0.0
+    }
+  },
+  "cumulative_pt_feedback_97": {
+    "length": 97,
+    "ct_prefix_20": "AQFQLKGMMMLWFKHCKAAS",
+    "rule": "s_{i+1} = (s_i + w(P_i)) mod 26, vowel=+1, consonant=+2",
+    "units_per_message": {
+      "lookups": 97,
+      "writes": 97,
+      "arith": 194,
+      "working_sheets": 1,
+      "state_regs": 2
+    },
+    "setup": {
+      "pre_supplied_strip": 0,
+      "construct_strip_writes": 26
+    },
+    "error_prop_single_ct_sub": {
+      "trials": 2425,
+      "min_corrupted": 1,
+      "median_corrupted": 1,
+      "mean_corrupted": 11.49,
+      "max_corrupted": 97,
+      "frac_exact_1": 0.5711,
+      "frac_exact_2": 0.1245,
+      "frac_gt_2": 0.3043
+    }
+  },
+  "book_running_key_97": {
+    "length": 97,
+    "ct_prefix_20": "KWWKQTWEAEMBXSVKSZCG",
+    "units_per_message": {
+      "lookups": 194,
+      "writes": 97,
+      "writes_with_key_copy": 194,
+      "arith": 0,
+      "working_sheets": 1,
+      "state_regs": 1
+    },
+    "setup": {
+      "pre_supplied_book_and_tableau": 0
+    },
+    "error_prop_single_ct_sub": {
+      "trials": 2425,
+      "min_corrupted": 1,
+      "median_corrupted": 1,
+      "mean_corrupted": 1,
+      "max_corrupted": 1,
+      "frac_exact_1": 1.0,
+      "frac_exact_2": 0.0,
+      "frac_gt_2": 0.0
+    }
+  },
+  "m209_paper_emulation_97": {
+    "length": 97,
+    "ct_prefix_20": "RXPCNXYKZRAWEWFGADNY",
+    "units_per_message": {
+      "lookups": 679,
+      "writes": 194,
+      "arith": 679,
+      "working_sheets": 2,
+      "state_regs": 6
+    },
+    "setup": {
+      "pre_supplied_key_sheet": 0,
+      "construct_pin_strips_writes": 158
+    },
+    "error_prop_single_ct_sub": {
+      "trials": 2425,
+      "min_corrupted": 1,
+      "median_corrupted": 1,
+      "mean_corrupted": 1,
+      "max_corrupted": 1,
+      "frac_exact_1": 1.0,
+      "frac_exact_2": 0.0,
+      "frac_gt_2": 0.0
+    }
+  }
+}

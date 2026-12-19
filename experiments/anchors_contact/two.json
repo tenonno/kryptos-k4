@@ -1,0 +1,955 @@
+{
+ "real": {
+  "both_small": {
+   "1": {
+    "B.H": {
+     "sample": {
+      "mask": "001100100",
+      "pt": "HJIDFWXUGFGPZNFPRMLDDEASTNORTHEASTFOBMHLANSTBZVIDYWFSSSODNMZZFZBERLINCLOCKSQUZXBWFGESKRYYNJCBZDCY",
+      "odd": "BDEFGHIJMOPRS",
+      "alphabet": [
+       "UDAJKPLBNFWSCHQITMXEYGVRZO",
+       "CEAHKJUPWIVGLMYDXFNRTOQSZB"
+      ],
+      "b": "BYBCLEHOL",
+      "d": "XBDBZBXXD"
+     },
+     "pending": [],
+     "special": {
+      "010101010": null,
+      "000000111": null
+     }
+    }
+   }
+  },
+  "both_all": {
+   "0": {
+    "BEH": {
+     "sample": {
+      "mask": "001100100",
+      "pt": "SFFOJCZURGFMZXEOBDQMOEASTNORTHEASTPOBEHLANSTGZZFOWCGJSEGOARWNMWBERLINCLOCKPUQWZSCGPEPNHUUNPTGZBXU",
+      "odd": "BDEFGHIJMOPRS",
+      "alphabet": [
+       "WOTPKMQBAGNECSXJVFUDLIYRZH",
+       "QETHXSNMCFKDLIYOWBARVJUPZG"
+      ],
+      "b": "BKBCFCZWJ",
+      "d": "XTDBZBXFD"
+     },
+     "pending": [],
+     "special": {
+      "010101010": null,
+      "000000111": null
+     }
+    },
+    "BER": {
+     "sample": {
+      "mask": "000100100",
+      "pt": "DOBPGTYCFJOSZNGBPRWPHEASTNORTHEASTEOBERLANSTDZCGPXTJISHRBURYZMYBERLINCLOCKDKWYYITJSMSLMNKNMTDZBKN",
+      "odd": "BDEFGHIJMOPRS",
+      "alphabet": [
+       "XFVMYOWBAJLHCDNGTSKPUIQRZE",
+       "ZGCEADXHQBWIVMLONPYJUFTRKS"
+      ],
+      "b": "BWDAFYFCF",
+      "d": "XTRBZBXND"
+     },
+     "pending": [],
+     "special": {
+      "010101010": null,
+      "000000111": null
+     }
+    },
+    "REH": {
+     "sample": {
+      "mask": "000100101",
+      "pt": "GGDIRZZYGIGEKXHBMSAFBEASTNORTHEASTMOREHLANSTIKWDIZZMGMHSBZFXNSXBERLINCLOCKMTCXZPZMIFDUPQTQETIKJYQ",
+      "odd": "BDEFGHIJMOPRS",
+      "alphabet": [
+       "KFNHZSYEVDCJAGUBQPXRWOLMTI",
+       "KSNECGYFXOABVRLPWIQHZMUJTD"
+      ],
+      "b": "BOBABKDIB",
+      "d": "HTDBZBXDD"
+     },
+     "pending": [],
+     "special": {
+      "010101010": null,
+      "000000111": null
+     }
+    },
+    "RER": {
+     "sample": {
+      "mask": "000000111",
+      "pt": "PDEMBXUZGJDPXLJFDIQGHEASTNORTHEASTRORERLANSTDXZOMXXGSFESETGLZDTBERLINCLOCKDNULUGXGIJJCPVKAHTDXHYV",
+      "odd": "BDEFGHIJMOPRS",
+      "alphabet": [
+       "XSYEVFUHADCOQPLBZMWRTIKGNJ",
+       "TONSZBCEWDARXFLPQMKIVHUGYJ"
+      ],
+      "b": "BSHAFOBKJ",
+      "d": "HTRBZBXPD"
+     },
+     "pending": [],
+     "special": {
+      "010101010": null,
+      "000000111": {
+       "mask": "000000111",
+       "pt": "PDEMBXUZGJDPXLJFDIQGHEASTNORTHEASTRORERLANSTDXZOMXXGSFESETGLZDTBERLINCLOCKDNULUGXGIJJCPVKAHTDXHYV",
+       "odd": "BDEFGHIJMOPRS",
+       "alphabet": [
+        "XSYEVFUHADCOQPLBZMWRTIKGNJ",
+        "TONSZBCEWDARXFLPQMKIVHUGYJ"
+       ],
+       "b": "BSHAFOBKJ",
+       "d": "HTRBZBXPD"
+      }
+     }
+    }
+   }
+  }
+ },
+ "one": {
+  "both_small": {
+   "0": {
+    "CER": {
+     "sample": {
+      "mask": "000000000",
+      "pt": "PYXQBECBRCJLMLQWCPIIOEASTNORTHEASTIOCEREISSTHAAXZLANFBJDCVCWKTEBERLINCLOCKMQBNAWANZOPAAZWMGDHAJJL",
+      "odd": "BDEFGHIJMOPRS",
+      "alphabet": [
+       "YPQMCIXEAHWGNFVSZDUOTBLRKJ"
+      ],
+      "b": "BSHCJULYX",
+      "d": "XDDBXBDZX"
+     },
+     "pending": [],
+     "special": {
+      "010101010": {
+       "mask": "010101010",
+       "pt": "DWXVBECRRCOZIZVUQDIDOEASTNORTHEASTDOCEREISSTHAAXUZAWPBMHCXCYQTGBERLINCLOCKFVBNAYAWUOGAANYFEHHAMOZ",
+       "odd": "BDEFGHIJMOPRS",
+       "alphabet": [
+        "KDYFCIXGAHUEWPLSNJVOTBZRQM",
+        "AFYMNPXSUHCJTRLBKOWGVIQDZE"
+       ],
+       "b": "BAHKJCLGX",
+       "d": "XDDBXBDZX"
+      },
+      "000000111": {
+       "mask": "000000111",
+       "pt": "JZUXBHCDDCFLGLCUYPIIOEASTNORTHEASTGOCEREISSTHAAUWLYQSRFSCNCQYYEBERLINCLOCKGXBNNWYQWOJAYXTFDSHAFJZ",
+       "odd": "BDEFGHIJMOPRS",
+       "alphabet": [
+        "ZJXGCIUEAHYDQPNMWSVOTBLRKF",
+        "XPWFTJZEYHKILGCBAMNOURQDVS"
+       ],
+       "b": "BSHCJSBWX",
+       "d": "XDDBXBDXX"
+      }
+     }
+    }
+   }
+  },
+  "both_all": {
+   "0": {
+    "CEH": {
+     "sample": {
+      "mask": "000000001",
+      "pt": "OQQXBECBECJXMLXWCRIIFEASTNORTHEASTIOCEHEISSTPAAAZLANHJJDUVCWKTBBERLINCLOCKSXBNAWANZDOAAZWGFDPAJJL",
+      "odd": "BDEFGHIJMOPRS",
+      "alphabet": [
+       "QOXMCIYEAGWFNHVSZDUPTBLRKJ",
+       "KDTBAPUFLHCSQMNOXJYEWIZRVG"
+      ],
+      "b": "BSNCJULYB",
+      "d": "XDRBXBDZX"
+     },
+     "pending": [],
+     "special": {
+      "010101010": null,
+      "000000111": {
+       "mask": "000000111",
+       "pt": "GQQWGGCFSCDWJWLUQGMMIEASTNORTHEASTEOCEHEISSTPXXXUWWVSFDOYAZCQQMBERLINCLOCKFWGNNZWVUOGAWATRIOPXMPY",
+       "odd": "BDEFGHIJMOPRS",
+       "alphabet": [
+        "QGWJCMNEXSZIVHAFUOYPTBLRKD",
+        "ADZGTRYBQMWPLECHXINJUOVFKS"
+       ],
+       "b": "BSNCDABWV",
+       "d": "XDRBXBDXX"
+      }
+     }
+    },
+    "CER": {
+     "sample": {
+      "mask": "000000000",
+      "pt": "PYXQBECBRCJLMLQWCPIIOEASTNORTHEASTIOCEREISSTHAAXZLANFBJDCVCWKTEBERLINCLOCKMQBNAWANZOPAAZWMGDHAJJL",
+      "odd": "BDEFGHIJMOPRS",
+      "alphabet": [
+       "YPQMCIXEAHWGNFVSZDUOTBLRKJ"
+      ],
+      "b": "BSHCJULYX",
+      "d": "XDDBXBDZX"
+     },
+     "pending": [],
+     "special": {
+      "010101010": {
+       "mask": "010101010",
+       "pt": "DWXVBECRRCOZIZVUQDIDOEASTNORTHEASTDOCEREISSTHAAXUZAWPBMHCXCYQTGBERLINCLOCKFVBNAYAWUOGAANYFEHHAMOZ",
+       "odd": "BDEFGHIJMOPRS",
+       "alphabet": [
+        "KDYFCIXGAHUEWPLSNJVOTBZRQM",
+        "AFYMNPXSUHCJTRLBKOWGVIQDZE"
+       ],
+       "b": "BAHKJCLGX",
+       "d": "XDDBXBDZX"
+      },
+      "000000111": {
+       "mask": "000000111",
+       "pt": "JZAVPDCPDCGLITZVYRDDPEASTNORTHEASTGOCEREISSTHYYAXTAWSFGMCUVYYYJBERLINCLOCKIVPNNKAWXPJAAUTEOMHYRRZ",
+       "odd": "BDEFGHIJMOPRS",
+       "alphabet": [
+        "ZJVICDAEYHNOWSUFXMQPTBLRKG",
+        "UOKFTDZIYRQELGCJAHNMVBWPXS"
+       ],
+       "b": "BSHCLWBWP",
+       "d": "XDDBXBDXX"
+      }
+     }
+    }
+   }
+  }
+ },
+ "two": {
+  "both_small": {
+   "0": {
+    "BTR": {
+     "sample": {
+      "mask": "000100101",
+      "pt": "IZRRZONBGVIFKUTJUJLFKEASTNORTHEASTPOBTREANSTPATSUFSMSLPLZRGDMPFBERLINCLOCKBRLWNTSMZJFTUZLHLLPAJQM",
+      "odd": "BDEFGHIJMOPRS",
+      "alphabet": [
+       "KDCMZIYGWFVSAHTJNBQELRUOXP",
+       "XHZOYDWIUBTRAJKELSVGCFQPNM"
+      ],
+      "b": "BMTANQLAD",
+      "d": "DDXZDZZBX"
+     },
+     "pending": [],
+     "special": {
+      "010101010": null,
+      "000000111": null
+     }
+    },
+    "RTR": {
+     "sample": {
+      "mask": "000000101",
+      "pt": "OWROKDWRRQMMCCTMXMVHXEASTNORTHEASTGORTREANSTFNTJVMSDSVJLKOBIDGHBERLINCLOCKPONAWTSDWSGUXXLPCLFNSCD",
+      "odd": "BDEFGHIJMOPRS",
+      "alphabet": [
+       "USVPTONRCELFXDQGKIYBWMZJAH",
+       "VSQRCHKFWDAPXOYGUIZBTJLMNE"
+      ],
+      "b": "BWHGBABKT",
+      "d": "ZDXZDZZBX"
+     },
+     "pending": [],
+     "special": {
+      "010101010": {
+       "mask": "010101010",
+       "pt": "SARFCHLMRQOJZKTDXDYILEASTNORTHEASTJORTREANSTGNTMYESESVMLAFGREJIBERLINCLOCKFFTULTSEADJWXALPCLGNBZE",
+       "odd": "BDEFGHIJMOPRS",
+       "alphabet": [
+        "KDYFVSNRCIXGLEQPAOWBZJUMTH",
+        "TFNMZELPXHWJKRQBAOVGUICSYD"
+       ],
+       "b": "BAHKJEXOP",
+       "d": "ZDXZDZZBX"
+      },
+      "000000111": {
+       "mask": "000000111",
+       "pt": "GYRGLFZEPQPPCWYEKEWHXEASTNORTHEASTDORTREANSTIVTOWMSJGLOLKGJRJDDBERLINCLOCKFGZQZTSJYDMYWULRCLIVPUJ",
+       "odd": "BDEFGHIJMOPRS",
+       "alphabet": [
+        "ZDWFTGVRCELIXJQMKSABYPNOUH",
+        "LSKPCDXIZJARUOQHVGWMTBNEYF"
+       ],
+       "b": "BWHGHKBUT",
+       "d": "ZDXZDZZBX"
+      }
+     }
+    }
+   }
+  },
+  "both_all": {
+   "0": {
+    "BKH": {
+     "sample": {
+      "mask": "000000111",
+      "pt": "PXFOTRYRIZHPNNUMNMVJNEASTNORTHEASTROBKHEANSTDULDXDSGMZFKUOFFGHFBERLINCLOCKSOUKYLSGVFRKVWCBVVDUJLG",
+      "odd": "BDEFGHIJMOPRS",
+      "alphabet": [
+       "YDCGAPKJXSZOUMNELBQHVRTIWF",
+       "ZSAICFVDYGNBWOQEUHLPTJXMKR"
+      ],
+      "b": "BIPAVSBST",
+      "d": "DTFZDZZVX"
+     },
+     "pending": [],
+     "special": {
+      "010101010": null,
+      "000000111": {
+       "mask": "000000111",
+       "pt": "PXFOTRYRIZHPNNUMNMVJNEASTNORTHEASTROBKHEANSTDULDXDSGMZFKUOFFGHFBERLINCLOCKSOUKYLSGVFRKVWCBVVDUJLG",
+       "odd": "BDEFGHIJMOPRS",
+       "alphabet": [
+        "YDCGAPKJXSZOUMNELBQHVRTIWF",
+        "ZSAICFVDYGNBWOQEUHLPTJXMKR"
+       ],
+       "b": "BIPAVSBST",
+       "d": "DTFZDZZVX"
+      }
+     }
+    },
+    "BKR": {
+     "sample": {
+      "mask": "000000110",
+      "pt": "OWRPTOVERVSJXXTJCEYGQEASTNORTHEASTJOBKREANSTMZLPWDSFGUMKAPMJFIIBERLINCLOCKBPZLVQSFYERKAKUFYYMZGQF",
+      "odd": "BDEFGHIJMOPRS",
+      "alphabet": [
+       "QDCFAOKGWJVPZHXELBUSYRTINM",
+       "QSAOCBNPVFXHKMURWEYDTIZJLG"
+      ],
+      "b": "BITAVIBAB",
+      "d": "DTXZDZZTX"
+     },
+     "pending": [],
+     "special": {
+      "010101010": null,
+      "000000111": {
+       "mask": "000000111",
+       "pt": "JXRMTRYRIZFSNNUMNMVOYEASTNORTHEASTROBKREANSTDULMXPSGMZDKAMDDGHFBERLINCLOCKBMUKYLSGVERKVWCBVVDUOLG",
+       "odd": "BDEFGHIJMOPRS",
+       "alphabet": [
+        "YPCGAJKOXSZMUHNELBQFVRTIWD",
+        "ZSAICFVDYGNBWOQEUHLPTJXMKR"
+       ],
+       "b": "BITAVSBST",
+       "d": "DTXZDZZVX"
+      }
+     }
+    },
+    "BTH": {
+     "sample": {
+      "mask": "000000101",
+      "pt": "MYFONHKIRTGMXQTJVJAMXEASTNORTHEASTROBTHEANSTGNTGWBSPSZFLNOEDPRFBERLINCLOCKJOCQKTSPYFRKVULMALGNDXP",
+      "odd": "BDEFGHIJMOPRS",
+      "alphabet": [
+       "YGCPQMZSWJTONIXELBVHARKDUF",
+       "ZSYRCFWGKPXMUOQEVHABTILJND"
+      ],
+      "b": "BQPAFUBET",
+      "d": "DDFZDZZBX"
+     },
+     "pending": [],
+     "special": {
+      "010101010": null,
+      "000000111": {
+       "mask": "000000111",
+       "pt": "DYPMKHAMHTGDVVTRZRXDVEASTNORTHEASTHOBTHEANSTGNTGZGSJDVPLNMPIJJIBERLINCLOCKOMNAAKSJYPRQUQYBXLGNSVJ",
+       "odd": "BDEFGHIJMOPRS",
+       "alphabet": [
+        "YGCJADQSZOTMNFVELBUHXRKIWP",
+        "VSKHCILGAJYBQOWMUPNDTFZRXE"
+       ],
+       "b": "BQPAVUBCT",
+       "d": "DDFZDZZZX"
+      }
+     }
+    },
+    "BTR": {
+     "sample": {
+      "mask": "000100100",
+      "pt": "OLRIYOWIRLDPZQZFQMTMYEASTNORTHEASTSOBTREANSTEWTDCOSJJQEYUIJPJJGBERLINCLOCKBIVVWVSJLMMLULAJTYEWDYJ",
+      "odd": "BDEFGHIJMOPRS",
+      "alphabet": [
+       "YICJUOKFAPLDWHXMVBQSTRZGNE",
+       "AFUDNSQBCRXIWJZELHYPVMKOTG"
+      ],
+      "b": "BGTARIXQB",
+      "d": "DDXZDZZPX"
+     },
+     "pending": [],
+     "special": {
+      "010101010": null,
+      "000000111": null
+     }
+    },
+    "RKH": {
+     "sample": {
+      "mask": "001000110",
+      "pt": "PASPQOARBVFOCYQRUFADZEASTNORTHEASTGORKHEANSTJWLJAHSFMTJKKPJRFGIBERLINCLOCKEPLVATSFVSGUAQLDCVJWPXF",
+      "odd": "BDEFGHIJMOPRS",
+      "alphabet": [
+       "KDAOUPWRCELMYFVGTSZBQINJXH",
+       "KIZMXBTHNRVPLSUJCGYOAFWEQD"
+      ],
+      "b": "BOBGXKPID",
+      "d": "ZTFZDZZBX"
+     },
+     "pending": [],
+     "special": {
+      "010101010": null,
+      "000000111": null
+     }
+    },
+    "RKR": {
+     "sample": {
+      "mask": "000000111",
+      "pt": "FXRFVIYBDQIPCWWHZHXSVEASTNORTHEASTDORKREANSTJNLDXOSIEWDKTFMOIIMBERLINCLOCKGFXUYASIQSMZVKXRCQJNDCI",
+      "odd": "BDEFGHIJMOPRS",
+      "alphabet": [
+       "KSXGWFNRCELJVIQMTOYBAPZDUH",
+       "WSADCMLJYIXRKOQBUFNETGZHVP"
+      ],
+      "b": "BOHGFABCT",
+      "d": "ZTXZDZZZX"
+     },
+     "pending": [],
+     "special": {
+      "010101010": null,
+      "000000111": {
+       "mask": "000000111",
+       "pt": "FXRFVIYBDQIPCWWHZHXSVEASTNORTHEASTDORKREANSTJNLDXOSIEWDKTFMOIIMBERLINCLOCKGFXUYASIQSMZVKXRCQJNDCI",
+       "odd": "BDEFGHIJMOPRS",
+       "alphabet": [
+        "KSXGWFNRCELJVIQMTOYBAPZDUH",
+        "WSADCMLJYIXRKOQBUFNETGZHVP"
+       ],
+       "b": "BOHGFABCT",
+       "d": "ZTXZDZZZX"
+      }
+     }
+    },
+    "RTH": {
+     "sample": {
+      "mask": "001000110",
+      "pt": "GNSGKOYRIVJDCCZRVDQMUEASTNORTHEASTGORTHEANSTJXTJQJSFMVPLKGBGFGBBERLINCLOCKIGXUYTSFNSSYYWLMCLJXOWF",
+      "odd": "BDEFGHIJMOPRS",
+      "alphabet": [
+       "YOQHTGXRCELDUFVSKIZBNJWPAM",
+       "KOUMAPTHNRZBLSVJCGXDYFQIWE"
+      ],
+      "b": "BWBGBMPIF",
+      "d": "ZDFZDZZBX"
+     },
+     "pending": [],
+     "special": {
+      "010101010": null,
+      "000000111": null
+     }
+    },
+    "RTR": {
+     "sample": {
+      "mask": "000000101",
+      "pt": "OWROKDWRRQMMCCTMXMVHXEASTNORTHEASTGORTREANSTFNTJVMSDSVJLKOBIDGHBERLINCLOCKPONAWTSDWSGUXXLPCLFNSCD",
+      "odd": "BDEFGHIJMOPRS",
+      "alphabet": [
+       "USVPTONRCELFXDQGKIYBWMZJAH",
+       "VSQRCHKFWDAPXOYGUIZBTJLMNE"
+      ],
+      "b": "BWHGBABKT",
+      "d": "ZDXZDZZBX"
+     },
+     "pending": [],
+     "special": {
+      "010101010": {
+       "mask": "010101010",
+       "pt": "SARFCHLMRQOJZKTDXDYILEASTNORTHEASTJORTREANSTGNTMYESESVMLAFGREJIBERLINCLOCKFFTULTSEADJWXALPCLGNBZE",
+       "odd": "BDEFGHIJMOPRS",
+       "alphabet": [
+        "KDYFVSNRCIXGLEQPAOWBZJUMTH",
+        "TFNMZELPXHWJKRQBAOVGUICSYD"
+       ],
+       "b": "BAHKJEXOP",
+       "d": "ZDXZDZZBX"
+      },
+      "000000111": {
+       "mask": "000000111",
+       "pt": "JVRJZRYEPZSSCQYHXHUHXEASTNORTHEASTPORTREANSTMQTGUBSFRAGLKJOMFFIBERLINCLOCKDJTWYVSFVPIYQQZJCLMQHUF",
+       "odd": "BDEFGHIJMOPRS",
+       "alphabet": [
+        "NPUDTJQRCELMXFZIKOWBVSAGYH",
+        "ASVPCILMYFZJQOKEWBNRTGXHUD"
+       ],
+       "b": "BWHGDGBCT",
+       "d": "ZDXZDZZZX"
+      }
+     }
+    }
+   }
+  }
+ },
+ "real_shuffle": {
+  "both_small": {
+   "2": {
+    "..H": {
+     "sample": {
+      "mask": "000000110",
+      "pt": "ISIBJZTWSSHSZXFEHSNSOEASTNORTHEASTDHOIHKNYSTGALJFUWJRPPOELGWXIKBERLINCLOCKDUWWKEWJMDIVPAACOKGAMVV",
+      "odd": "BDEFGHIJMOPRS",
+      "alphabet": [
+       "WSUDABCEZPYRXHQOVILMKFTGNJ",
+       "TFYSXECIVHQRZBKGLPNDAOWJUM"
+      ],
+      "b": "BYXWJOBEV",
+      "d": "BZBBZBXXD"
+     },
+     "pending": [],
+     "special": {
+      "010101010": null,
+      "000000111": {
+       "mask": "000000111",
+       "pt": "GSGBSYTXPPRPAKFBRPZIDEASTNORTHEASTIEDSHVXTSTFWNJICXJBSMOELPXNPQBERLINCLOCKSXWXQEXJRSGVRXUTDAFWFLA",
+       "odd": "BDEFGHIJMOPRS",
+       "alphabet": [
+        "NPXSWBCEAMYRTHUDKGLOVIQFZJ",
+        "TRWSNBCEAOYMKGQDUFZHXPVJLI"
+       ],
+       "b": "BWXWFMBGB",
+       "d": "BDBBZBXDD"
+      }
+     }
+    }
+   }
+  },
+  "both_all": {
+   "0": {
+    "BEH": {
+     "sample": {
+      "mask": "000000111",
+      "pt": "OPDSDXTKBSDBYKFEDBUDJEASTNORTHEASTOJBEHVLUSTFWVMPZWPSGPBOLJWXICBERLINCLOCKSNVWYJWPJSJQRUCLGWFWRVN",
+      "odd": "BDEFGHIJMOPRS",
+      "alphabet": [
+       "LDVPZGAFTMNBWSKEYOQIXRUHCJ",
+       "TOKSXECDNFZHWBYMAILRUGVPQJ"
+      ],
+      "b": "BWNOHCBYJ",
+      "d": "PNBBZBXFD"
+     },
+     "pending": [],
+     "special": {
+      "010101010": null,
+      "000000111": {
+       "mask": "000000111",
+       "pt": "OPDSDXTKBSDBYKFEDBUDJEASTNORTHEASTOJBEHVLUSTFWVMPZWPSGPBOLJWXICBERLINCLOCKSNVWYJWPJSJQRUCLGWFWRVN",
+       "odd": "BDEFGHIJMOPRS",
+       "alphabet": [
+        "LDVPZGAFTMNBWSKEYOQIXRUHCJ",
+        "TOKSXECDNFZHWBYMAILRUGVPQJ"
+       ],
+       "b": "BWNOHCBYJ",
+       "d": "PNBBZBXFD"
+      }
+     }
+    },
+    "BER": {
+     "sample": {
+      "mask": "000000111",
+      "pt": "JHIGGLTYPGMPNLGOMPZMGEASTNORTHEASTESBERQVQSTFVQOHNAHRGHBOLBAYSLBERLINCLOCKIUKAQHAHODOYMVLNIVFVPTZ",
+      "odd": "BDEFGHIJMOPRS",
+      "alphabet": [
+       "LMQHYIWPTFUBVGKENJASXRZDCO",
+       "TJKSYOCBZRLIXFQMAPUDVENHWG"
+      ],
+      "b": "BWJOVWBWF",
+      "d": "PNJBZBXZD"
+     },
+     "pending": [],
+     "special": {
+      "010101010": null,
+      "000000111": {
+       "mask": "000000111",
+       "pt": "JHIGGLTYPGMPNLGOMPZMGEASTNORTHEASTESBERQVQSTFVQOHNAHRGHBOLBAYSLBERLINCLOCKIUKAQHAHODOYMVLNIVFVPTZ",
+       "odd": "BDEFGHIJMOPRS",
+       "alphabet": [
+        "LMQHYIWPTFUBVGKENJASXRZDCO",
+        "TJKSYOCBZRLIXFQMAPUDVENHWG"
+       ],
+       "b": "BWJOVWBWF",
+       "d": "PNJBZBXZD"
+      }
+     }
+    },
+    "REH": {
+     "sample": {
+      "mask": "000000111",
+      "pt": "IHGFRQTZJORJYKJBRJVRBEASTNORTHEASTFRREHCLASTFUCEHQZJOBFPSLOZXPLBERLINCLOCKIWCZABZJOIOVBWWUHUFUDUK",
+      "odd": "BDEFGHIJMOPRS",
+      "alphabet": [
+       "CHQBAGTMWPUFKEYJVINDZSXOLR",
+       "TDUSXBCPKRVOYGAHLENFWIZJQM"
+      ],
+      "b": "BYJQJUBEZ",
+      "d": "FNBBZBXXD"
+     },
+     "pending": [],
+     "special": {
+      "010101010": null,
+      "000000111": {
+       "mask": "000000111",
+       "pt": "IHGFRQTZJORJYKJBRJVRBEASTNORTHEASTFRREHCLASTFUCEHQZJOBFPSLOZXPLBERLINCLOCKIWCZABZJOIOVBWWUHUFUDUK",
+       "odd": "BDEFGHIJMOPRS",
+       "alphabet": [
+        "CHQBAGTMWPUFKEYJVINDZSXOLR",
+        "TDUSXBCPKRVOYGAHLENFWIZJQM"
+       ],
+       "b": "BYJQJUBEZ",
+       "d": "FNBBZBXXD"
+      }
+     }
+    },
+    "RER": {
+     "sample": {
+      "mask": "000000111",
+      "pt": "IMOGRQTXGJRGVKFPRGURIEASTNORTHEASTBRRERCLASTEXCBMQWFSSGOBLJWKEQBERLINCLOCKOYCWQJWFJMJUBWCTMXEXPXN",
+      "odd": "BDEFGHIJMOPRS",
+      "alphabet": [
+       "CMQBADTHYOXGKEVFUINPWSZJLR",
+       "TBXSKPCRNOUDZHQIYELMWGAFVJ"
+      ],
+      "b": "BYFQJUBYB",
+      "d": "FNJBZBXFD"
+     },
+     "pending": [],
+     "special": {
+      "010101010": null,
+      "000000111": {
+       "mask": "000000111",
+       "pt": "IMOGRQTXGJRGVKFPRGURIEASTNORTHEASTBRRERCLASTEXCBMQWFSSGOBLJWKEQBERLINCLOCKOYCWQJWFJMJUBWCTMXEXPXN",
+       "odd": "BDEFGHIJMOPRS",
+       "alphabet": [
+        "CMQBADTHYOXGKEVFUINPWSZJLR",
+        "TBXSKPCRNOUDZHQIYELMWGAFVJ"
+       ],
+       "b": "BYFQJUBYB",
+       "d": "FNJBZBXFD"
+      }
+     }
+    }
+   }
+  }
+ },
+ "one_shuffle": {
+  "both_small": {
+   "2": {
+    ".E.": {
+     "sample": {
+      "mask": "000100000",
+      "pt": "EXTXJPQEFCMUIWXWZFPHGEASTNORTHEASTPDZEDRGJSTHQXVAXQNFJPINQYYXUGBERLINCLOCKONJYYNQNQFBVWZAREHHQSJQ",
+      "odd": "BDEFGHIJMOPRS",
+      "alphabet": [
+       "VMKJCEWFQHUINDASYPXOTBLRZG",
+       "TOCPWGYJXEQIUMZHVBASKRNDLF"
+      ],
+      "b": "BKHADULYX",
+      "d": "XXDBXBDZX"
+     },
+     "pending": [],
+     "special": {
+      "010101010": null,
+      "000000111": null
+     }
+    }
+   }
+  },
+  "both_all": {
+   "1": {
+    ".EH": {
+     "sample": {
+      "mask": "000100011",
+      "pt": "EZAXJOYRECFYRQZVCEOPIEASTNORTHEASTISXEHOMDSTRYZYWWYNIBOJUYXUZTHBERLINCLOCKSCJUUUYNYHPYVXZIEPRYRDY",
+      "odd": "BDEFGHIJMOPRS",
+      "alphabet": [
+       "WFKDCEVMYPLJNGQSUOZITBARXH",
+       "ZHNFABUDXEYRVGKSQPWJTOCMLI"
+      ],
+      "b": "BKFAVULSV",
+      "d": "XXHBXBDHX"
+     },
+     "pending": [],
+     "special": {
+      "010101010": null,
+      "000000111": null
+     }
+    },
+    ".ER": {
+     "sample": {
+      "mask": "000100101",
+      "pt": "FNXWEJUBGZRUHUCWTGJHPEASTNORTHEASTGPLERBRHSTDUNKVTYXBIFPKUNQQXFBERLINCLOCKPTEQVLYXUISKZKZSSHDUBHU",
+      "odd": "BDEFGHIJMOPRS",
+      "alphabet": [
+       "VPZIYFABNOTSQJCMLRKDXEWGUH",
+       "KGYDAMCPWEUHNOXJZSVFQBTILR"
+      ],
+      "b": "BUHALYJWD",
+      "d": "ZXPBXBDPX"
+     },
+     "pending": [],
+     "special": {
+      "010101010": null,
+      "000000111": null
+     }
+    }
+   }
+  }
+ },
+ "two_shuffle": {
+  "both_small": {
+   "0": {
+    "BKR": {
+     "sample": null,
+     "pending": [],
+     "special": {
+      "010101010": null,
+      "000000111": null
+     }
+    },
+    "BTR": {
+     "sample": null,
+     "pending": [],
+     "special": {
+      "010101010": null,
+      "000000111": null
+     }
+    }
+   },
+   "1": {
+    ".KR": {
+     "sample": null,
+     "pending": [],
+     "special": {}
+    },
+    ".TR": {
+     "sample": null,
+     "pending": [],
+     "special": {}
+    },
+    "B.R": {
+     "sample": null,
+     "pending": [],
+     "special": {}
+    },
+    "BK.": {
+     "sample": null,
+     "pending": [],
+     "special": {}
+    },
+    "BT.": {
+     "sample": null,
+     "pending": [],
+     "special": {}
+    }
+   },
+   "2": {
+    "..R": {
+     "sample": null,
+     "pending": [],
+     "special": {}
+    },
+    ".K.": {
+     "sample": null,
+     "pending": [],
+     "special": {}
+    },
+    ".T.": {
+     "sample": null,
+     "pending": [],
+     "special": {}
+    },
+    "B..": {
+     "sample": null,
+     "pending": [],
+     "special": {}
+    }
+   },
+   "3": {
+    "...": {
+     "sample": null,
+     "pending": [],
+     "special": {}
+    }
+   }
+  },
+  "both_all": {
+   "0": {
+    "BKH": {
+     "sample": null,
+     "pending": [],
+     "special": {
+      "010101010": null,
+      "000000111": null
+     }
+    },
+    "BKR": {
+     "sample": null,
+     "pending": [],
+     "special": {
+      "010101010": null,
+      "000000111": null
+     }
+    },
+    "BTH": {
+     "sample": null,
+     "pending": [],
+     "special": {
+      "010101010": null,
+      "000000111": null
+     }
+    },
+    "BTR": {
+     "sample": null,
+     "pending": [],
+     "special": {
+      "010101010": null,
+      "000000111": null
+     }
+    },
+    "RKH": {
+     "sample": null,
+     "pending": [],
+     "special": {
+      "010101010": null,
+      "000000111": null
+     }
+    },
+    "RKR": {
+     "sample": null,
+     "pending": [],
+     "special": {
+      "010101010": null,
+      "000000111": null
+     }
+    },
+    "RTH": {
+     "sample": null,
+     "pending": [],
+     "special": {
+      "010101010": null,
+      "000000111": null
+     }
+    },
+    "RTR": {
+     "sample": null,
+     "pending": [],
+     "special": {
+      "010101010": null,
+      "000000111": null
+     }
+    }
+   },
+   "1": {
+    ".KH": {
+     "sample": null,
+     "pending": [],
+     "special": {}
+    },
+    ".KR": {
+     "sample": null,
+     "pending": [],
+     "special": {}
+    },
+    ".TH": {
+     "sample": null,
+     "pending": [],
+     "special": {}
+    },
+    ".TR": {
+     "sample": null,
+     "pending": [],
+     "special": {}
+    },
+    "B.H": {
+     "sample": null,
+     "pending": [],
+     "special": {}
+    },
+    "B.R": {
+     "sample": null,
+     "pending": [],
+     "special": {}
+    },
+    "BK.": {
+     "sample": null,
+     "pending": [],
+     "special": {}
+    },
+    "BT.": {
+     "sample": null,
+     "pending": [],
+     "special": {}
+    },
+    "R.H": {
+     "sample": null,
+     "pending": [],
+     "special": {}
+    },
+    "R.R": {
+     "sample": null,
+     "pending": [],
+     "special": {}
+    },
+    "RK.": {
+     "sample": null,
+     "pending": [],
+     "special": {}
+    },
+    "RT.": {
+     "sample": null,
+     "pending": [],
+     "special": {}
+    }
+   },
+   "2": {
+    "..H": {
+     "sample": null,
+     "pending": [],
+     "special": {}
+    },
+    "..R": {
+     "sample": null,
+     "pending": [],
+     "special": {}
+    },
+    ".K.": {
+     "sample": null,
+     "pending": [],
+     "special": {}
+    },
+    ".T.": {
+     "sample": null,
+     "pending": [],
+     "special": {}
+    },
+    "B..": {
+     "sample": null,
+     "pending": [],
+     "special": {}
+    },
+    "R..": {
+     "sample": null,
+     "pending": [],
+     "special": {}
+    }
+   },
+   "3": {
+    "...": {
+     "sample": null,
+     "pending": [],
+     "special": {}
+    }
+   }
+  }
+ }
+}

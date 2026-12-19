@@ -1,0 +1,831 @@
+{
+ "levels": [
+  36111500,
+  39270081
+ ],
+ "examples": 2719,
+ "tests": {
+  "actual": {
+   "all": {
+    "top": -25173099,
+    "query": [
+     302,
+     302,
+     190962108,
+     6226430,
+     298,
+     0
+    ],
+    "offset": 0,
+    "threshold": -25173098,
+    "focus": {
+     "36I": {
+      "count": 76,
+      "score": -27262845,
+      "outputs": {
+       "ABCDEFGRIJKLMNOPQTSHUVWXYZ": 17,
+       "ATCDEFGRIJKLMNOPQHSBUVWXYZ": 8,
+       "AZCDEFGRIJKLMNOPQHSTUVWXYB": 18,
+       "ABCTEFGRIJKLMNOPQHSDUVWXYZ": 15,
+       "ABCDQFGHIJKLMNOPETSRUVWXYZ": 10,
+       "ABCDEFGRITKLMNOPQHSJUVWXYZ": 8
+      }
+     },
+     "36O": {
+      "count": 71,
+      "score": -26114306,
+      "outputs": {
+       "ABCDEFGRIJKLMNOHQPSTUVWXYZ": 7,
+       "SBCDEFGHIJKLMNORQPATUVWXYZ": 11,
+       "APCDEFGRIJKLMNOBQHSTUVWXYZ": 12,
+       "ABSDEFGHIJKLMNOPQRCVUTWXYZ": 19,
+       "ABCDENGHIJKLMFORQPSTUVWXYZ": 8,
+       "ABCDEFQHITKLMNOPGRSJUVWXYZ": 14
+      }
+     },
+     "41A": {
+      "count": 14,
+      "score": -26114306,
+      "outputs": {
+       "ABCDEFQHITKLMNOPGRSJUVWXYZ": 14
+      }
+     },
+     "42N": {
+      "count": 14,
+      "score": -28894921,
+      "outputs": {
+       "ABCDEFQHITKLMNOPGRSJUVWXYZ": 5,
+       "ABCDEFQHIJKZMNOPGRSTUVWXYL": 5,
+       "ABCDEFQHIJKLMNOPGRSXUVWTYZ": 4
+      }
+     },
+     "41AN": {
+      "count": 5,
+      "score": -28894921,
+      "outputs": {
+       "ABCDEFQHITKLMNOPGRSJUVWXYZ": 5
+      }
+     },
+     "45IN": {
+      "count": 0,
+      "score": null,
+      "outputs": {}
+     },
+     "45HA": {
+      "count": 20,
+      "score": -37893653,
+      "outputs": {
+       "ABCDEFGRIJKLMNOPQTSHUVWXYZ": 3,
+       "SBCDEFGHIJKLMNORQPATUVWXYZ": 4,
+       "APCDEFGRIJKLMNOBQHSTUVWXYZ": 4,
+       "AZCDEFGRIJKLMNOPQHSTUVWXYB": 5,
+       "ABCDEFGHQJKLMNORIPSTUVWXYZ": 4
+      }
+     },
+     "45RA": {
+      "count": 25,
+      "score": -27262845,
+      "outputs": {
+       "ABCDEFGRIJKLMNOPQTSHUVWXYZ": 3,
+       "AZCDEFGRIJKLMNOPQHSTUVWXYB": 4,
+       "ABQDEFGHIJKLMNOPCVSTURWXYZ": 5,
+       "ABCTEFGRIJKLMNOPQHSDUVWXYZ": 4,
+       "ABCDQFGHIJKLMNOPETSRUVWXYZ": 2,
+       "ABCDEFGRITKLMNOPQHSJUVWXYZ": 2,
+       "ABCDEFGHQJKLMNORIPSTUVWXYZ": 5
+      }
+     }
+    },
+    "local_terms": [
+     -4789413,
+     1327652,
+     1222612,
+     1409128,
+     1253870
+    ]
+   },
+   "outside": {
+    "top": 96552,
+    "query": [
+     302,
+     302,
+     106336464,
+     173049,
+     245,
+     0
+    ],
+    "offset": -18760902,
+    "threshold": -18664349,
+    "focus": {
+     "36I": {
+      "count": 76,
+      "score": 96552,
+      "outputs": {
+       "ABCDEFGRIJKLMNOPQTSHUVWXYZ": 17,
+       "ATCDEFGRIJKLMNOPQHSBUVWXYZ": 8,
+       "AZCDEFGRIJKLMNOPQHSTUVWXYB": 18,
+       "ABCTEFGRIJKLMNOPQHSDUVWXYZ": 15,
+       "ABCDQFGHIJKLMNOPETSRUVWXYZ": 10,
+       "ABCDEFGRITKLMNOPQHSJUVWXYZ": 8
+      }
+     },
+     "36O": {
+      "count": 71,
+      "score": -9119689,
+      "outputs": {
+       "ABCDEFGRIJKLMNOHQPSTUVWXYZ": 7,
+       "SBCDEFGHIJKLMNORQPATUVWXYZ": 11,
+       "APCDEFGRIJKLMNOBQHSTUVWXYZ": 12,
+       "ABSDEFGHIJKLMNOPQRCVUTWXYZ": 19,
+       "ABCDENGHIJKLMFORQPSTUVWXYZ": 8,
+       "ABCDEFQHITKLMNOPGRSJUVWXYZ": 14
+      }
+     },
+     "41A": {
+      "count": 14,
+      "score": -9210693,
+      "outputs": {
+       "ABCDEFQHITKLMNOPGRSJUVWXYZ": 14
+      }
+     },
+     "42N": {
+      "count": 14,
+      "score": -4719723,
+      "outputs": {
+       "ABCDEFQHITKLMNOPGRSJUVWXYZ": 5,
+       "ABCDEFQHIJKZMNOPGRSTUVWXYL": 5,
+       "ABCDEFQHIJKLMNOPGRSXUVWTYZ": 4
+      }
+     },
+     "41AN": {
+      "count": 5,
+      "score": -12691582,
+      "outputs": {
+       "ABCDEFQHITKLMNOPGRSJUVWXYZ": 5
+      }
+     },
+     "45IN": {
+      "count": 0,
+      "score": null,
+      "outputs": {}
+     },
+     "45HA": {
+      "count": 20,
+      "score": 96552,
+      "outputs": {
+       "ABCDEFGRIJKLMNOPQTSHUVWXYZ": 3,
+       "SBCDEFGHIJKLMNORQPATUVWXYZ": 4,
+       "APCDEFGRIJKLMNOBQHSTUVWXYZ": 4,
+       "AZCDEFGRIJKLMNOPQHSTUVWXYB": 5,
+       "ABCDEFGHQJKLMNORIPSTUVWXYZ": 4
+      }
+     },
+     "45RA": {
+      "count": 25,
+      "score": -13068113,
+      "outputs": {
+       "ABCDEFGRIJKLMNOPQTSHUVWXYZ": 3,
+       "AZCDEFGRIJKLMNOPQHSTUVWXYB": 4,
+       "ABQDEFGHIJKLMNOPCVSTURWXYZ": 5,
+       "ABCTEFGRIJKLMNOPQHSDUVWXYZ": 4,
+       "ABCDQFGHIJKLMNOPETSRUVWXYZ": 2,
+       "ABCDEFGRITKLMNOPQHSJUVWXYZ": 2,
+       "ABCDEFGHQJKLMNORIPSTUVWXYZ": 5
+      }
+     }
+    },
+    "local_terms": [
+     0,
+     -4991479,
+     0,
+     0,
+     1253870
+    ]
+   },
+   "omit": {
+    "top": -15537145,
+    "query": [
+     302,
+     302,
+     182917104,
+     1638578,
+     292,
+     0
+    ],
+    "offset": 0,
+    "threshold": -15537144,
+    "focus": {
+     "36I": {
+      "count": 76,
+      "score": -18992496,
+      "outputs": {
+       "ABCDEFGRIJKLMNOPQTSHUVWXYZ": 17,
+       "ATCDEFGRIJKLMNOPQHSBUVWXYZ": 8,
+       "AZCDEFGRIJKLMNOPQHSTUVWXYB": 18,
+       "ABCTEFGRIJKLMNOPQHSDUVWXYZ": 15,
+       "ABCDQFGHIJKLMNOPETSRUVWXYZ": 10,
+       "ABCDEFGRITKLMNOPQHSJUVWXYZ": 8
+      }
+     },
+     "36O": {
+      "count": 71,
+      "score": -21020029,
+      "outputs": {
+       "ABCDEFGRIJKLMNOHQPSTUVWXYZ": 7,
+       "SBCDEFGHIJKLMNORQPATUVWXYZ": 11,
+       "APCDEFGRIJKLMNOBQHSTUVWXYZ": 12,
+       "ABSDEFGHIJKLMNOPQRCVUTWXYZ": 19,
+       "ABCDENGHIJKLMFORQPSTUVWXYZ": 8,
+       "ABCDEFQHITKLMNOPGRSJUVWXYZ": 14
+      }
+     },
+     "41A": {
+      "count": 14,
+      "score": -21020029,
+      "outputs": {
+       "ABCDEFQHITKLMNOPGRSJUVWXYZ": 14
+      }
+     },
+     "42N": {
+      "count": 14,
+      "score": -21020029,
+      "outputs": {
+       "ABCDEFQHITKLMNOPGRSJUVWXYZ": 5,
+       "ABCDEFQHIJKZMNOPGRSTUVWXYL": 5,
+       "ABCDEFQHIJKLMNOPGRSXUVWTYZ": 4
+      }
+     },
+     "41AN": {
+      "count": 5,
+      "score": -21020029,
+      "outputs": {
+       "ABCDEFQHITKLMNOPGRSJUVWXYZ": 5
+      }
+     },
+     "45IN": {
+      "count": 0,
+      "score": null,
+      "outputs": {}
+     },
+     "45HA": {
+      "count": 20,
+      "score": -33808562,
+      "outputs": {
+       "ABCDEFGRIJKLMNOPQTSHUVWXYZ": 3,
+       "SBCDEFGHIJKLMNORQPATUVWXYZ": 4,
+       "APCDEFGRIJKLMNOBQHSTUVWXYZ": 4,
+       "AZCDEFGRIJKLMNOPQHSTUVWXYB": 5,
+       "ABCDEFGHQJKLMNORIPSTUVWXYZ": 4
+      }
+     },
+     "45RA": {
+      "count": 25,
+      "score": -18992496,
+      "outputs": {
+       "ABCDEFGRIJKLMNOPQTSHUVWXYZ": 3,
+       "AZCDEFGRIJKLMNOPQHSTUVWXYB": 4,
+       "ABQDEFGHIJKLMNOPCVSTURWXYZ": 5,
+       "ABCTEFGRIJKLMNOPQHSDUVWXYZ": 4,
+       "ABCDQFGHIJKLMNOPETSRUVWXYZ": 2,
+       "ABCDEFGRITKLMNOPQHSJUVWXYZ": 2,
+       "ABCDEFGHQJKLMNORIPSTUVWXYZ": 5
+      }
+     }
+    },
+    "local_terms": [
+     -1606478,
+     -7217105,
+     0,
+     0,
+     -7090910
+    ]
+   }
+  },
+  "planted": {
+   "all": {
+    "top": 43399694,
+    "query": [
+     302,
+     301,
+     174733310,
+     346,
+     6,
+     0
+    ],
+    "offset": 0,
+    "threshold": 43399695,
+    "focus": {
+     "36I": {
+      "count": 0,
+      "score": null,
+      "outputs": {}
+     },
+     "36O": {
+      "count": 18,
+      "score": -42824508,
+      "outputs": {
+       "AZCDEFGRIJKLMNOPQHSTUVWXYB": 18
+      }
+     },
+     "41A": {
+      "count": 82,
+      "score": 43399694,
+      "outputs": {
+       "APCDEFQHIJKLMNOBGRSTUVWXYZ": 18,
+       "ABCTEFGRIJKLMNOPQHSDUVWXYZ": 15,
+       "ABCDEFQHIVKLMNOPGRSTUJWXYZ": 18,
+       "ABCDEFQHIJKLMNOPGRSTUXWVYZ": 11,
+       "ABCDEFQHIJKLMNOPGRSTUZWXYV": 20
+      }
+     },
+     "42N": {
+      "count": 22,
+      "score": 43399694,
+      "outputs": {
+       "ABCDEFGRIJKLMNOPQTSHUVWXYZ": 3,
+       "SBCDEFGHIJKLMNORQPATUVWXYZ": 3,
+       "ABCTEFGRIJKLMNOPQHSDUVWXYZ": 4,
+       "ABCDQFGHIJKLMNOPETSRUVWXYZ": 2,
+       "ABCDEFQHIJKLMNOPGRSTUXWVYZ": 3,
+       "ABCDEFQHIJKLMNOPGRSTUZWXYV": 4,
+       "ABCDEFGRITKLMNOPQHSJUVWXYZ": 3
+      }
+     },
+     "41AN": {
+      "count": 11,
+      "score": 43399694,
+      "outputs": {
+       "ABCTEFGRIJKLMNOPQHSDUVWXYZ": 4,
+       "ABCDEFQHIJKLMNOPGRSTUXWVYZ": 3,
+       "ABCDEFQHIJKLMNOPGRSTUZWXYV": 4
+      }
+     },
+     "45IN": {
+      "count": 10,
+      "score": -55736121,
+      "outputs": {
+       "ABCDEFGRIJKLMNOPQTSHUVWXYZ": 3,
+       "ABQDEFGHIJKLMNOPCVSTURWXYZ": 5,
+       "ABCDQFGHIJKLMNOPETSRUVWXYZ": 2
+      }
+     },
+     "45HA": {
+      "count": 18,
+      "score": -42894743,
+      "outputs": {
+       "APCDEFQHIJKLMNOBGRSTUVWXYZ": 6,
+       "ABCDEFQHIVKLMNOPGRSTUJWXYZ": 4,
+       "ABCDEFQHIJKLMNOPGRSXUVWTYZ": 4,
+       "ABCDEFQHIJKLMNOPGRSTUZWXYV": 4
+      }
+     },
+     "45RA": {
+      "count": 11,
+      "score": 43399694,
+      "outputs": {
+       "ABCDEFQHIJKLMNOPGRSXUVWTYZ": 4,
+       "ABCDEFQHIJKLMNOPGRSTUXWVYZ": 3,
+       "ABCDEFQHIJKLMNOPGRSTUZWXYV": 4
+      }
+     }
+    },
+    "local_terms": [
+     1148552,
+     2160191,
+     2950813,
+     1306737,
+     -185435
+    ]
+   },
+   "outside": {
+    "top": 17788103,
+    "query": [
+     302,
+     292,
+     91765651,
+     755,
+     29,
+     0
+    ],
+    "offset": -18760902,
+    "threshold": -972798,
+    "focus": {
+     "36I": {
+      "count": 0,
+      "score": null,
+      "outputs": {}
+     },
+     "36O": {
+      "count": 18,
+      "score": -7869455,
+      "outputs": {
+       "AZCDEFGRIJKLMNOPQHSTUVWXYB": 18
+      }
+     },
+     "41A": {
+      "count": 82,
+      "score": 17788103,
+      "outputs": {
+       "APCDEFQHIJKLMNOBGRSTUVWXYZ": 18,
+       "ABCTEFGRIJKLMNOPQHSDUVWXYZ": 15,
+       "ABCDEFQHIVKLMNOPGRSTUJWXYZ": 18,
+       "ABCDEFQHIJKLMNOPGRSTUXWVYZ": 11,
+       "ABCDEFQHIJKLMNOPGRSTUZWXYV": 20
+      }
+     },
+     "42N": {
+      "count": 22,
+      "score": 17788103,
+      "outputs": {
+       "ABCDEFGRIJKLMNOPQTSHUVWXYZ": 3,
+       "SBCDEFGHIJKLMNORQPATUVWXYZ": 3,
+       "ABCTEFGRIJKLMNOPQHSDUVWXYZ": 4,
+       "ABCDQFGHIJKLMNOPETSRUVWXYZ": 2,
+       "ABCDEFQHIJKLMNOPGRSTUXWVYZ": 3,
+       "ABCDEFQHIJKLMNOPGRSTUZWXYV": 4,
+       "ABCDEFGRITKLMNOPQHSJUVWXYZ": 3
+      }
+     },
+     "41AN": {
+      "count": 11,
+      "score": 17788103,
+      "outputs": {
+       "ABCTEFGRIJKLMNOPQHSDUVWXYZ": 4,
+       "ABCDEFQHIJKLMNOPGRSTUXWVYZ": 3,
+       "ABCDEFQHIJKLMNOPGRSTUZWXYV": 4
+      }
+     },
+     "45IN": {
+      "count": 10,
+      "score": -17936014,
+      "outputs": {
+       "ABCDEFGRIJKLMNOPQTSHUVWXYZ": 3,
+       "ABQDEFGHIJKLMNOPCVSTURWXYZ": 5,
+       "ABCDQFGHIJKLMNOPETSRUVWXYZ": 2
+      }
+     },
+     "45HA": {
+      "count": 18,
+      "score": -19069296,
+      "outputs": {
+       "APCDEFQHIJKLMNOBGRSTUVWXYZ": 6,
+       "ABCDEFQHIVKLMNOPGRSTUJWXYZ": 4,
+       "ABCDEFQHIJKLMNOPGRSXUVWTYZ": 4,
+       "ABCDEFQHIJKLMNOPGRSTUZWXYV": 4
+      }
+     },
+     "45RA": {
+      "count": 11,
+      "score": 17788103,
+      "outputs": {
+       "ABCDEFQHIJKLMNOPGRSXUVWTYZ": 4,
+       "ABCDEFQHIJKLMNOPGRSTUXWVYZ": 3,
+       "ABCDEFQHIJKLMNOPGRSTUZWXYV": 4
+      }
+     }
+    },
+    "local_terms": [
+     -446364,
+     681454,
+     358845,
+     1306737,
+     -185435
+    ]
+   },
+   "omit": {
+    "top": 36018836,
+    "query": [
+     302,
+     300,
+     163602356,
+     699,
+     12,
+     0
+    ],
+    "offset": 0,
+    "threshold": 36018837,
+    "focus": {
+     "36I": {
+      "count": 0,
+      "score": null,
+      "outputs": {}
+     },
+     "36O": {
+      "count": 18,
+      "score": -29961825,
+      "outputs": {
+       "AZCDEFGRIJKLMNOPQHSTUVWXYB": 18
+      }
+     },
+     "41A": {
+      "count": 82,
+      "score": 36018836,
+      "outputs": {
+       "APCDEFQHIJKLMNOBGRSTUVWXYZ": 18,
+       "ABCTEFGRIJKLMNOPQHSDUVWXYZ": 15,
+       "ABCDEFQHIVKLMNOPGRSTUJWXYZ": 18,
+       "ABCDEFQHIJKLMNOPGRSTUXWVYZ": 11,
+       "ABCDEFQHIJKLMNOPGRSTUZWXYV": 20
+      }
+     },
+     "42N": {
+      "count": 22,
+      "score": 36018836,
+      "outputs": {
+       "ABCDEFGRIJKLMNOPQTSHUVWXYZ": 3,
+       "SBCDEFGHIJKLMNORQPATUVWXYZ": 3,
+       "ABCTEFGRIJKLMNOPQHSDUVWXYZ": 4,
+       "ABCDQFGHIJKLMNOPETSRUVWXYZ": 2,
+       "ABCDEFQHIJKLMNOPGRSTUXWVYZ": 3,
+       "ABCDEFQHIJKLMNOPGRSTUZWXYV": 4,
+       "ABCDEFGRITKLMNOPQHSJUVWXYZ": 3
+      }
+     },
+     "41AN": {
+      "count": 11,
+      "score": 36018836,
+      "outputs": {
+       "ABCTEFGRIJKLMNOPQHSDUVWXYZ": 4,
+       "ABCDEFQHIJKLMNOPGRSTUXWVYZ": 3,
+       "ABCDEFQHIJKLMNOPGRSTUZWXYV": 4
+      }
+     },
+     "45IN": {
+      "count": 10,
+      "score": -45216921,
+      "outputs": {
+       "ABCDEFGRIJKLMNOPQTSHUVWXYZ": 3,
+       "ABQDEFGHIJKLMNOPCVSTURWXYZ": 5,
+       "ABCDQFGHIJKLMNOPETSRUVWXYZ": 2
+      }
+     },
+     "45HA": {
+      "count": 18,
+      "score": -44733418,
+      "outputs": {
+       "APCDEFQHIJKLMNOBGRSTUVWXYZ": 6,
+       "ABCDEFQHIVKLMNOPGRSTUJWXYZ": 4,
+       "ABCDEFQHIJKLMNOPGRSXUVWTYZ": 4,
+       "ABCDEFQHIJKLMNOPGRSTUZWXYV": 4
+      }
+     },
+     "45RA": {
+      "count": 11,
+      "score": 36018836,
+      "outputs": {
+       "ABCDEFQHIJKLMNOPGRSXUVWTYZ": 4,
+       "ABCDEFQHIJKLMNOPGRSTUXWVYZ": 3,
+       "ABCDEFQHIJKLMNOPGRSTUZWXYV": 4
+      }
+     }
+    },
+    "local_terms": [
+     1148552,
+     2160191,
+     2950813,
+     1306737,
+     -185435
+    ]
+   }
+  },
+  "mixed": {
+   "all": {
+    "top": -23437140,
+    "query": [
+     302,
+     302,
+     184793570,
+     3510220,
+     291,
+     0
+    ],
+    "offset": 0,
+    "threshold": -23437139,
+    "focus": {
+     "36I": {
+      "count": 52,
+      "score": -29119839,
+      "outputs": {
+       "SBCDEFGHIJKLMNORQPATUVWXYZ": 11,
+       "ABSDEFGHIJKLMNOPQRCVUTWXYZ": 19,
+       "ABCDENGHIJKLMFORQPSTUVWXYZ": 8,
+       "ABCDEFQHITKLMNOPGRSJUVWXYZ": 14
+      }
+     },
+     "36O": {
+      "count": 104,
+      "score": -23437140,
+      "outputs": {
+       "APCDEFQHIJKLMNOBGRSTUVWXYZ": 18,
+       "ATCDEFQHIJKLMNOPGRSBUVWXYZ": 5,
+       "ABQDEFGHIJKLMNOPCVSTURWXYZ": 14,
+       "ABCTEFQHIJKLMNOPGRSDUVWXYZ": 20,
+       "ABCDEFQHIVKLMNOPGRSTUJWXYZ": 18,
+       "ABCDEFQHIJKLMNOPGRSXUVWTYZ": 21,
+       "ABCDEFGRITKLMNOPQHSJUVWXYZ": 8
+      }
+     },
+     "41A": {
+      "count": 0,
+      "score": null,
+      "outputs": {}
+     },
+     "42N": {
+      "count": 14,
+      "score": -24923144,
+      "outputs": {
+       "ABCDEFQHITKLMNOPGRSJUVWXYZ": 5,
+       "ABCDEFQHIJKZMNOPGRSTUVWXYL": 5,
+       "ABCDEFQHIJKLMNOPGRSXUVWTYZ": 4
+      }
+     },
+     "41AN": {
+      "count": 0,
+      "score": null,
+      "outputs": {}
+     },
+     "45IN": {
+      "count": 0,
+      "score": null,
+      "outputs": {}
+     },
+     "45HA": {
+      "count": 0,
+      "score": null,
+      "outputs": {}
+     },
+     "45RA": {
+      "count": 0,
+      "score": null,
+      "outputs": {}
+     }
+    },
+    "local_terms": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   "outside": {
+    "top": -2548748,
+    "query": [
+     302,
+     302,
+     99955059,
+     599129,
+     249,
+     0
+    ],
+    "offset": -18760902,
+    "threshold": -21309649,
+    "focus": {
+     "36I": {
+      "count": 52,
+      "score": -11234605,
+      "outputs": {
+       "SBCDEFGHIJKLMNORQPATUVWXYZ": 11,
+       "ABSDEFGHIJKLMNOPQRCVUTWXYZ": 19,
+       "ABCDENGHIJKLMFORQPSTUVWXYZ": 8,
+       "ABCDEFQHITKLMNOPGRSJUVWXYZ": 14
+      }
+     },
+     "36O": {
+      "count": 104,
+      "score": -2548748,
+      "outputs": {
+       "APCDEFQHIJKLMNOBGRSTUVWXYZ": 18,
+       "ATCDEFQHIJKLMNOPGRSBUVWXYZ": 5,
+       "ABQDEFGHIJKLMNOPCVSTURWXYZ": 14,
+       "ABCTEFQHIJKLMNOPGRSDUVWXYZ": 20,
+       "ABCDEFQHIVKLMNOPGRSTUJWXYZ": 18,
+       "ABCDEFQHIJKLMNOPGRSXUVWTYZ": 21,
+       "ABCDEFGRITKLMNOPQHSJUVWXYZ": 8
+      }
+     },
+     "41A": {
+      "count": 0,
+      "score": null,
+      "outputs": {}
+     },
+     "42N": {
+      "count": 14,
+      "score": -12757795,
+      "outputs": {
+       "ABCDEFQHITKLMNOPGRSJUVWXYZ": 5,
+       "ABCDEFQHIJKZMNOPGRSTUVWXYL": 5,
+       "ABCDEFQHIJKLMNOPGRSXUVWTYZ": 4
+      }
+     },
+     "41AN": {
+      "count": 0,
+      "score": null,
+      "outputs": {}
+     },
+     "45IN": {
+      "count": 0,
+      "score": null,
+      "outputs": {}
+     },
+     "45HA": {
+      "count": 0,
+      "score": null,
+      "outputs": {}
+     },
+     "45RA": {
+      "count": 0,
+      "score": null,
+      "outputs": {}
+     }
+    },
+    "local_terms": [
+     -5359123,
+     -3458498,
+     0,
+     0,
+     -2162438
+    ]
+   },
+   "omit": {
+    "top": -17788406,
+    "query": [
+     302,
+     302,
+     173615601,
+     2279912,
+     289,
+     0
+    ],
+    "offset": 0,
+    "threshold": -17788405,
+    "focus": {
+     "36I": {
+      "count": 52,
+      "score": -23793680,
+      "outputs": {
+       "SBCDEFGHIJKLMNORQPATUVWXYZ": 11,
+       "ABSDEFGHIJKLMNOPQRCVUTWXYZ": 19,
+       "ABCDENGHIJKLMFORQPSTUVWXYZ": 8,
+       "ABCDEFQHITKLMNOPGRSJUVWXYZ": 14
+      }
+     },
+     "36O": {
+      "count": 104,
+      "score": -17788406,
+      "outputs": {
+       "APCDEFQHIJKLMNOBGRSTUVWXYZ": 18,
+       "ATCDEFQHIJKLMNOPGRSBUVWXYZ": 5,
+       "ABQDEFGHIJKLMNOPCVSTURWXYZ": 14,
+       "ABCTEFQHIJKLMNOPGRSDUVWXYZ": 20,
+       "ABCDEFQHIVKLMNOPGRSTUJWXYZ": 18,
+       "ABCDEFQHIJKLMNOPGRSXUVWTYZ": 21,
+       "ABCDEFGRITKLMNOPQHSJUVWXYZ": 8
+      }
+     },
+     "41A": {
+      "count": 0,
+      "score": null,
+      "outputs": {}
+     },
+     "42N": {
+      "count": 14,
+      "score": -17788406,
+      "outputs": {
+       "ABCDEFQHITKLMNOPGRSJUVWXYZ": 5,
+       "ABCDEFQHIJKZMNOPGRSTUVWXYL": 5,
+       "ABCDEFQHIJKLMNOPGRSXUVWTYZ": 4
+      }
+     },
+     "41AN": {
+      "count": 0,
+      "score": null,
+      "outputs": {}
+     },
+     "45IN": {
+      "count": 0,
+      "score": null,
+      "outputs": {}
+     },
+     "45HA": {
+      "count": 0,
+      "score": null,
+      "outputs": {}
+     },
+     "45RA": {
+      "count": 0,
+      "score": null,
+      "outputs": {}
+     }
+    },
+    "local_terms": [
+     -7936358,
+     0,
+     0,
+     0,
+     -3768330
+    ]
+   }
+  }
+ }
+}

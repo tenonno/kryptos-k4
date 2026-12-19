@@ -1,0 +1,250 @@
+{
+  "k4_by_mode": {
+    "vig": {
+      "sat": 0,
+      "unsat": 24065728,
+      "unknown": 0,
+      "nodes": 497,
+      "jobs": 92
+    },
+    "beau": {
+      "sat": 0,
+      "unsat": 24065728,
+      "unknown": 0,
+      "nodes": 259,
+      "jobs": 92
+    },
+    "var": {
+      "sat": 0,
+      "unsat": 24065728,
+      "unknown": 0,
+      "nodes": 169,
+      "jobs": 92
+    }
+  },
+  "k4_by_family": {
+    "ragged_4_31x3": {
+      "sat": 0,
+      "unsat": 53363136,
+      "unknown": 0,
+      "jobs": 204
+    },
+    "k3_restricted": {
+      "sat": 0,
+      "unsat": 18834048,
+      "unknown": 0,
+      "jobs": 72
+    }
+  },
+  "k4_by_order": {
+    "rk_then_trans": {
+      "sat": 0,
+      "unsat": 37668096,
+      "unknown": 0,
+      "jobs": 144
+    },
+    "trans_then_rk": {
+      "sat": 0,
+      "unsat": 34529088,
+      "unknown": 0,
+      "jobs": 132
+    }
+  },
+  "s_exhausted_jobs_count": 17,
+  "s_exhausted_jobs": [
+    {
+      "map_id": 0,
+      "label": "ragged_4_31x3/identity/fwd|rk_then_trans|fwd",
+      "mode": "beau",
+      "s_exhausted": 1,
+      "nodes": 199
+    },
+    {
+      "map_id": 6,
+      "label": "ragged_4_31x3/col_tb_lr/inv|rk_then_trans|fwd",
+      "mode": "vig",
+      "s_exhausted": 1,
+      "nodes": 15
+    },
+    {
+      "map_id": 8,
+      "label": "ragged_4_31x3/col_tb_lr/inv|trans_then_rk|fwd",
+      "mode": "beau",
+      "s_exhausted": 1,
+      "nodes": 15
+    },
+    {
+      "map_id": 23,
+      "label": "ragged_4_31x3/col_tb_rl/inv|rk_then_trans|rev",
+      "mode": "var",
+      "s_exhausted": 1,
+      "nodes": 17
+    },
+    {
+      "map_id": 25,
+      "label": "ragged_4_31x3/col_tb_rl/inv|trans_then_rk|rev",
+      "mode": "var",
+      "s_exhausted": 1,
+      "nodes": 15
+    },
+    {
+      "map_id": 62,
+      "label": "ragged_4_31x3/row_rl_bt/fwd|rk_then_trans|fwd",
+      "mode": "beau",
+      "s_exhausted": 2,
+      "nodes": 30
+    },
+    {
+      "map_id": 62,
+      "label": "ragged_4_31x3/row_rl_bt/fwd|rk_then_trans|fwd",
+      "mode": "var",
+      "s_exhausted": 2,
+      "nodes": 45
+    },
+    {
+      "map_id": 71,
+      "label": "k3_cipher_window/first97/fwd|trans_then_rk|rev",
+      "mode": "var",
+      "s_exhausted": 1,
+      "nodes": 15
+    },
+    {
+      "map_id": 88,
+      "label": "k3_plain_window/last97/inv|rk_then_trans|fwd",
+      "mode": "var",
+      "s_exhausted": 2,
+      "nodes": 32
+    },
+    {
+      "map_id": 88,
+      "label": "k3_plain_window/last97/inv|rk_then_trans|fwd",
+      "mode": "vig",
+      "s_exhausted": 1,
+      "nodes": 15
+    },
+    {
+      "map_id": 89,
+      "label": "k3_plain_window/last97/inv|rk_then_trans|rev",
+      "mode": "var",
+      "s_exhausted": 1,
+      "nodes": 15
+    },
+    {
+      "map_id": 89,
+      "label": "k3_plain_window/last97/inv|rk_then_trans|rev",
+      "mode": "vig",
+      "s_exhausted": 1,
+      "nodes": 93
+    },
+    {
+      "map_id": 90,
+      "label": "k3_plain_window/last97/inv|trans_then_rk|fwd",
+      "mode": "beau",
+      "s_exhausted": 1,
+      "nodes": 15
+    },
+    {
+      "map_id": 90,
+      "label": "k3_plain_window/last97/inv|trans_then_rk|fwd",
+      "mode": "var",
+      "s_exhausted": 1,
+      "nodes": 15
+    },
+    {
+      "map_id": 90,
+      "label": "k3_plain_window/last97/inv|trans_then_rk|fwd",
+      "mode": "vig",
+      "s_exhausted": 2,
+      "nodes": 359
+    },
+    {
+      "map_id": 91,
+      "label": "k3_plain_window/last97/inv|trans_then_rk|rev",
+      "mode": "var",
+      "s_exhausted": 1,
+      "nodes": 15
+    },
+    {
+      "map_id": 91,
+      "label": "k3_plain_window/last97/inv|trans_then_rk|rev",
+      "mode": "vig",
+      "s_exhausted": 1,
+      "nodes": 15
+    }
+  ],
+  "z3_spot_checks": [
+    {
+      "map_id": 0,
+      "label": "ragged_4_31x3/identity/fwd|rk_then_trans|fwd",
+      "mode": "beau",
+      "offset": 1295,
+      "z3": "UNSAT"
+    },
+    {
+      "map_id": 0,
+      "label": "ragged_4_31x3/identity/fwd|rk_then_trans|fwd",
+      "mode": "beau",
+      "offset": 1311,
+      "z3": "UNKNOWN"
+    },
+    {
+      "map_id": 6,
+      "label": "ragged_4_31x3/col_tb_lr/inv|rk_then_trans|fwd",
+      "mode": "vig",
+      "offset": 9,
+      "z3": "UNSAT"
+    },
+    {
+      "map_id": 6,
+      "label": "ragged_4_31x3/col_tb_lr/inv|rk_then_trans|fwd",
+      "mode": "vig",
+      "offset": 98,
+      "z3": "UNSAT"
+    },
+    {
+      "map_id": 8,
+      "label": "ragged_4_31x3/col_tb_lr/inv|trans_then_rk|fwd",
+      "mode": "beau",
+      "offset": 63,
+      "z3": "UNSAT"
+    },
+    {
+      "map_id": 8,
+      "label": "ragged_4_31x3/col_tb_lr/inv|trans_then_rk|fwd",
+      "mode": "beau",
+      "offset": 100,
+      "z3": "UNSAT"
+    },
+    {
+      "map_id": 23,
+      "label": "ragged_4_31x3/col_tb_rl/inv|rk_then_trans|rev",
+      "mode": "var",
+      "offset": 65,
+      "z3": "UNSAT"
+    },
+    {
+      "map_id": 23,
+      "label": "ragged_4_31x3/col_tb_rl/inv|rk_then_trans|rev",
+      "mode": "var",
+      "offset": 76,
+      "z3": "UNSAT"
+    },
+    {
+      "map_id": 25,
+      "label": "ragged_4_31x3/col_tb_rl/inv|trans_then_rk|rev",
+      "mode": "var",
+      "offset": 75,
+      "z3": "UNSAT"
+    },
+    {
+      "map_id": 25,
+      "label": "ragged_4_31x3/col_tb_rl/inv|trans_then_rk|rev",
+      "mode": "var",
+      "offset": 257,
+      "z3": "UNSAT"
+    }
+  ],
+  "z3_confirmed_unsat": 9,
+  "z3_timeout": 1,
+  "elapsed_sec": 14.733
+}

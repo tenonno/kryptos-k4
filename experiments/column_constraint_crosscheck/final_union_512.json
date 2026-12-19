@@ -1,0 +1,621 @@
+{
+  "counts": {
+    "total_canonical": 512,
+    "total_full_768": 768,
+    "ecr_ckpt_files_read": 62,
+    "overlap_ecr_vs_cc_certified": 208,
+    "disagreements": 0
+  },
+  "overall": {
+    "ecr_combined": {
+      "canonical": {
+        "SAT": 0,
+        "UNSAT": 416,
+        "UNKNOWN": 96
+      },
+      "full": {
+        "SAT": 0,
+        "UNSAT": 624,
+        "UNKNOWN": 144
+      }
+    },
+    "cc_combined": {
+      "canonical": {
+        "SAT": 0,
+        "UNSAT": 288,
+        "UNKNOWN": 224
+      },
+      "full": {
+        "SAT": 0,
+        "UNSAT": 432,
+        "UNKNOWN": 336
+      }
+    },
+    "merged_final": {
+      "canonical": {
+        "SAT": 0,
+        "UNSAT": 496,
+        "UNKNOWN": 16
+      },
+      "full": {
+        "SAT": 0,
+        "UNSAT": 744,
+        "UNKNOWN": 24
+      }
+    }
+  },
+  "w1011_inv1_by_period": {
+    "5": {
+      "ecr": {
+        "canonical": {
+          "SAT": 0,
+          "UNSAT": 8,
+          "UNKNOWN": 0
+        },
+        "full": {
+          "SAT": 0,
+          "UNSAT": 12,
+          "UNKNOWN": 0
+        }
+      },
+      "cc": {
+        "canonical": {
+          "SAT": 0,
+          "UNSAT": 0,
+          "UNKNOWN": 8
+        },
+        "full": {
+          "SAT": 0,
+          "UNSAT": 0,
+          "UNKNOWN": 12
+        }
+      },
+      "merged": {
+        "canonical": {
+          "SAT": 0,
+          "UNSAT": 8,
+          "UNKNOWN": 0
+        },
+        "full": {
+          "SAT": 0,
+          "UNSAT": 12,
+          "UNKNOWN": 0
+        }
+      },
+      "ecr_shards_sample": [
+        "90/90"
+      ],
+      "cc_shards_sample": []
+    },
+    "6": {
+      "ecr": {
+        "canonical": {
+          "SAT": 0,
+          "UNSAT": 8,
+          "UNKNOWN": 0
+        },
+        "full": {
+          "SAT": 0,
+          "UNSAT": 12,
+          "UNKNOWN": 0
+        }
+      },
+      "cc": {
+        "canonical": {
+          "SAT": 0,
+          "UNSAT": 0,
+          "UNKNOWN": 8
+        },
+        "full": {
+          "SAT": 0,
+          "UNSAT": 0,
+          "UNKNOWN": 12
+        }
+      },
+      "merged": {
+        "canonical": {
+          "SAT": 0,
+          "UNSAT": 8,
+          "UNKNOWN": 0
+        },
+        "full": {
+          "SAT": 0,
+          "UNSAT": 12,
+          "UNKNOWN": 0
+        }
+      },
+      "ecr_shards_sample": [
+        "90/90"
+      ],
+      "cc_shards_sample": []
+    },
+    "7": {
+      "ecr": {
+        "canonical": {
+          "SAT": 0,
+          "UNSAT": 0,
+          "UNKNOWN": 8
+        },
+        "full": {
+          "SAT": 0,
+          "UNSAT": 0,
+          "UNKNOWN": 12
+        }
+      },
+      "cc": {
+        "canonical": {
+          "SAT": 0,
+          "UNSAT": 8,
+          "UNKNOWN": 0
+        },
+        "full": {
+          "SAT": 0,
+          "UNSAT": 12,
+          "UNKNOWN": 0
+        }
+      },
+      "merged": {
+        "canonical": {
+          "SAT": 0,
+          "UNSAT": 8,
+          "UNKNOWN": 0
+        },
+        "full": {
+          "SAT": 0,
+          "UNSAT": 12,
+          "UNKNOWN": 0
+        }
+      },
+      "ecr_shards_sample": [],
+      "cc_shards_sample": [
+        "90/90"
+      ]
+    },
+    "8": {
+      "ecr": {
+        "canonical": {
+          "SAT": 0,
+          "UNSAT": 0,
+          "UNKNOWN": 8
+        },
+        "full": {
+          "SAT": 0,
+          "UNSAT": 0,
+          "UNKNOWN": 12
+        }
+      },
+      "cc": {
+        "canonical": {
+          "SAT": 0,
+          "UNSAT": 8,
+          "UNKNOWN": 0
+        },
+        "full": {
+          "SAT": 0,
+          "UNSAT": 12,
+          "UNKNOWN": 0
+        }
+      },
+      "merged": {
+        "canonical": {
+          "SAT": 0,
+          "UNSAT": 8,
+          "UNKNOWN": 0
+        },
+        "full": {
+          "SAT": 0,
+          "UNSAT": 12,
+          "UNKNOWN": 0
+        }
+      },
+      "ecr_shards_sample": [],
+      "cc_shards_sample": [
+        "90/90"
+      ]
+    },
+    "9": {
+      "ecr": {
+        "canonical": {
+          "SAT": 0,
+          "UNSAT": 0,
+          "UNKNOWN": 8
+        },
+        "full": {
+          "SAT": 0,
+          "UNSAT": 0,
+          "UNKNOWN": 12
+        }
+      },
+      "cc": {
+        "canonical": {
+          "SAT": 0,
+          "UNSAT": 8,
+          "UNKNOWN": 0
+        },
+        "full": {
+          "SAT": 0,
+          "UNSAT": 12,
+          "UNKNOWN": 0
+        }
+      },
+      "merged": {
+        "canonical": {
+          "SAT": 0,
+          "UNSAT": 8,
+          "UNKNOWN": 0
+        },
+        "full": {
+          "SAT": 0,
+          "UNSAT": 12,
+          "UNKNOWN": 0
+        }
+      },
+      "ecr_shards_sample": [],
+      "cc_shards_sample": [
+        "90/90"
+      ]
+    },
+    "10": {
+      "ecr": {
+        "canonical": {
+          "SAT": 0,
+          "UNSAT": 0,
+          "UNKNOWN": 8
+        },
+        "full": {
+          "SAT": 0,
+          "UNSAT": 0,
+          "UNKNOWN": 12
+        }
+      },
+      "cc": {
+        "canonical": {
+          "SAT": 0,
+          "UNSAT": 8,
+          "UNKNOWN": 0
+        },
+        "full": {
+          "SAT": 0,
+          "UNSAT": 12,
+          "UNKNOWN": 0
+        }
+      },
+      "merged": {
+        "canonical": {
+          "SAT": 0,
+          "UNSAT": 8,
+          "UNKNOWN": 0
+        },
+        "full": {
+          "SAT": 0,
+          "UNSAT": 12,
+          "UNKNOWN": 0
+        }
+      },
+      "ecr_shards_sample": [],
+      "cc_shards_sample": [
+        "90/90"
+      ]
+    },
+    "11": {
+      "ecr": {
+        "canonical": {
+          "SAT": 0,
+          "UNSAT": 0,
+          "UNKNOWN": 8
+        },
+        "full": {
+          "SAT": 0,
+          "UNSAT": 0,
+          "UNKNOWN": 12
+        }
+      },
+      "cc": {
+        "canonical": {
+          "SAT": 0,
+          "UNSAT": 0,
+          "UNKNOWN": 8
+        },
+        "full": {
+          "SAT": 0,
+          "UNSAT": 0,
+          "UNKNOWN": 12
+        }
+      },
+      "merged": {
+        "canonical": {
+          "SAT": 0,
+          "UNSAT": 0,
+          "UNKNOWN": 8
+        },
+        "full": {
+          "SAT": 0,
+          "UNSAT": 0,
+          "UNKNOWN": 12
+        }
+      },
+      "ecr_shards_sample": [],
+      "cc_shards_sample": [
+        "62/90"
+      ]
+    },
+    "12": {
+      "ecr": {
+        "canonical": {
+          "SAT": 0,
+          "UNSAT": 0,
+          "UNKNOWN": 8
+        },
+        "full": {
+          "SAT": 0,
+          "UNSAT": 0,
+          "UNKNOWN": 12
+        }
+      },
+      "cc": {
+        "canonical": {
+          "SAT": 0,
+          "UNSAT": 0,
+          "UNKNOWN": 8
+        },
+        "full": {
+          "SAT": 0,
+          "UNSAT": 0,
+          "UNKNOWN": 12
+        }
+      },
+      "merged": {
+        "canonical": {
+          "SAT": 0,
+          "UNSAT": 0,
+          "UNKNOWN": 8
+        },
+        "full": {
+          "SAT": 0,
+          "UNSAT": 0,
+          "UNKNOWN": 12
+        }
+      },
+      "ecr_shards_sample": [],
+      "cc_shards_sample": [
+        "0/90"
+      ]
+    }
+  },
+  "remaining_unresolved_canonical": 16,
+  "remaining_unresolved_full768": 24,
+  "remaining_unresolved": [
+    {
+      "cal_w1": 10,
+      "cal_w2": 11,
+      "invert": true,
+      "sub_on_ct": false,
+      "alphabet": "STD",
+      "mode": "Vig",
+      "period": 11,
+      "covered_schedule_ids": [
+        601,
+        665
+      ],
+      "ecr_cont_shards": null,
+      "cc_p7_12_shards": "62/90"
+    },
+    {
+      "cal_w1": 10,
+      "cal_w2": 11,
+      "invert": true,
+      "sub_on_ct": true,
+      "alphabet": "STD",
+      "mode": "Vig",
+      "period": 11,
+      "covered_schedule_ids": [
+        603,
+        667
+      ],
+      "ecr_cont_shards": null,
+      "cc_p7_12_shards": "62/90"
+    },
+    {
+      "cal_w1": 10,
+      "cal_w2": 11,
+      "invert": true,
+      "sub_on_ct": false,
+      "alphabet": "STD",
+      "mode": "Vig",
+      "period": 12,
+      "covered_schedule_ids": [
+        605,
+        669
+      ],
+      "ecr_cont_shards": null,
+      "cc_p7_12_shards": "0/90"
+    },
+    {
+      "cal_w1": 10,
+      "cal_w2": 11,
+      "invert": true,
+      "sub_on_ct": true,
+      "alphabet": "STD",
+      "mode": "Vig",
+      "period": 12,
+      "covered_schedule_ids": [
+        607,
+        671
+      ],
+      "ecr_cont_shards": null,
+      "cc_p7_12_shards": "0/90"
+    },
+    {
+      "cal_w1": 10,
+      "cal_w2": 11,
+      "invert": true,
+      "sub_on_ct": false,
+      "alphabet": "STD",
+      "mode": "Beau",
+      "period": 11,
+      "covered_schedule_ids": [
+        633
+      ],
+      "ecr_cont_shards": null,
+      "cc_p7_12_shards": "62/90"
+    },
+    {
+      "cal_w1": 10,
+      "cal_w2": 11,
+      "invert": true,
+      "sub_on_ct": true,
+      "alphabet": "STD",
+      "mode": "Beau",
+      "period": 11,
+      "covered_schedule_ids": [
+        635
+      ],
+      "ecr_cont_shards": null,
+      "cc_p7_12_shards": "62/90"
+    },
+    {
+      "cal_w1": 10,
+      "cal_w2": 11,
+      "invert": true,
+      "sub_on_ct": false,
+      "alphabet": "STD",
+      "mode": "Beau",
+      "period": 12,
+      "covered_schedule_ids": [
+        637
+      ],
+      "ecr_cont_shards": null,
+      "cc_p7_12_shards": "0/90"
+    },
+    {
+      "cal_w1": 10,
+      "cal_w2": 11,
+      "invert": true,
+      "sub_on_ct": true,
+      "alphabet": "STD",
+      "mode": "Beau",
+      "period": 12,
+      "covered_schedule_ids": [
+        639
+      ],
+      "ecr_cont_shards": null,
+      "cc_p7_12_shards": "0/90"
+    },
+    {
+      "cal_w1": 10,
+      "cal_w2": 11,
+      "invert": true,
+      "sub_on_ct": false,
+      "alphabet": "KRYPTOS",
+      "mode": "Vig",
+      "period": 11,
+      "covered_schedule_ids": [
+        697,
+        761
+      ],
+      "ecr_cont_shards": null,
+      "cc_p7_12_shards": "62/90"
+    },
+    {
+      "cal_w1": 10,
+      "cal_w2": 11,
+      "invert": true,
+      "sub_on_ct": true,
+      "alphabet": "KRYPTOS",
+      "mode": "Vig",
+      "period": 11,
+      "covered_schedule_ids": [
+        699,
+        763
+      ],
+      "ecr_cont_shards": null,
+      "cc_p7_12_shards": "62/90"
+    },
+    {
+      "cal_w1": 10,
+      "cal_w2": 11,
+      "invert": true,
+      "sub_on_ct": false,
+      "alphabet": "KRYPTOS",
+      "mode": "Vig",
+      "period": 12,
+      "covered_schedule_ids": [
+        701,
+        765
+      ],
+      "ecr_cont_shards": null,
+      "cc_p7_12_shards": "0/90"
+    },
+    {
+      "cal_w1": 10,
+      "cal_w2": 11,
+      "invert": true,
+      "sub_on_ct": true,
+      "alphabet": "KRYPTOS",
+      "mode": "Vig",
+      "period": 12,
+      "covered_schedule_ids": [
+        703,
+        767
+      ],
+      "ecr_cont_shards": null,
+      "cc_p7_12_shards": "0/90"
+    },
+    {
+      "cal_w1": 10,
+      "cal_w2": 11,
+      "invert": true,
+      "sub_on_ct": false,
+      "alphabet": "KRYPTOS",
+      "mode": "Beau",
+      "period": 11,
+      "covered_schedule_ids": [
+        729
+      ],
+      "ecr_cont_shards": null,
+      "cc_p7_12_shards": "62/90"
+    },
+    {
+      "cal_w1": 10,
+      "cal_w2": 11,
+      "invert": true,
+      "sub_on_ct": true,
+      "alphabet": "KRYPTOS",
+      "mode": "Beau",
+      "period": 11,
+      "covered_schedule_ids": [
+        731
+      ],
+      "ecr_cont_shards": null,
+      "cc_p7_12_shards": "62/90"
+    },
+    {
+      "cal_w1": 10,
+      "cal_w2": 11,
+      "invert": true,
+      "sub_on_ct": false,
+      "alphabet": "KRYPTOS",
+      "mode": "Beau",
+      "period": 12,
+      "covered_schedule_ids": [
+        733
+      ],
+      "ecr_cont_shards": null,
+      "cc_p7_12_shards": "0/90"
+    },
+    {
+      "cal_w1": 10,
+      "cal_w2": 11,
+      "invert": true,
+      "sub_on_ct": true,
+      "alphabet": "KRYPTOS",
+      "mode": "Beau",
+      "period": 12,
+      "covered_schedule_ids": [
+        735
+      ],
+      "ecr_cont_shards": null,
+      "cc_p7_12_shards": "0/90"
+    }
+  ]
+}

@@ -1,0 +1,145 @@
+{
+  "total_elapsed_sec": 4.538,
+  "synthetic_positive_tests": {
+    "model1": "PASS (pure ADD RTL p=7, SUB_PK LTR p=11, Sub-then-Trans w=5, Trans-then-Sub w=4)",
+    "model2": "PASS (PT-autokey serial lag=1, CT-autokey serial RTL lag=5, PT-autokey lagged lag=7)",
+    "model3": "PASS (194-digit carry KRYPTOS 00_25, exact periodic p=7 '3141592' 01_26, Polybius 11..55 BERLIN)",
+    "model4": "PASS (4-digit '1989' carry VIC 2-digit KRY Beau, 8-digit '19891109' mod10 VIC 1-digit STD Vig)"
+  },
+  "model1": {
+    "model": "Model 1: Base-26 Carry Arithmetic (Periodic + Small Columnar Transposition)",
+    "pure_periods_tested": "1..20",
+    "pure_configs_tested": 240,
+    "pure_hits_count": 0,
+    "pure_hits": [],
+    "trans_widths_tested": "2..6",
+    "trans_perms_tested": 872,
+    "trans_periods_tested": "2..10",
+    "trans_configs_tested": 188352,
+    "trans_hits_count": 0,
+    "trans_hits": [],
+    "elapsed_sec": 0.703
+  },
+  "model2": {
+    "model": "Model 2: Base-26 Self-Accumulating / Carry-Propagating Autokey",
+    "lags_tested": "1..12",
+    "k_offsets_tested": "0..25",
+    "configs_tested": 14976,
+    "hits_count": 0,
+    "hits": [],
+    "elapsed_sec": 0.058
+  },
+  "model3": {
+    "model": "Model 3: 2-Digit Decimal Carry Arithmetic (00..25 / 01..26 / Polybius 11..55)",
+    "keywords_scan": {
+      "configs_tested": 19890,
+      "best_match": 6,
+      "best_info": {
+        "kind": "direct_decrypt",
+        "scheme": "00_25",
+        "alpha": "STD",
+        "keyword": "COMPASS",
+        "op": "ADD",
+        "mode": "full194_carry",
+        "dir": "RTL",
+        "shift": 1,
+        "matches": 6,
+        "max_possible": 24,
+        "plaintext": "JAXWDYLKBPZLPJKACALQAUAPJLRFOTEZFLWNLNLEVQDVKACIAXGMZNELBRQFGFNBEVJPVCTOUAWQLXPBOOCLCCXYVDEVEVSDZ"
+      },
+      "hits_count": 0,
+      "hits": []
+    },
+    "periodic_digits_scan": {
+      "configs_tested": 396,
+      "nodes_visited": 700410,
+      "hits_count": 0,
+      "hits": []
+    },
+    "elapsed_sec": 1.308
+  },
+  "model4": {
+    "model": "Model 4: VIC-Style Chain Addition (mod 10 & Carry-Propagating)",
+    "named_seeds_scan": {
+      "configs_tested": 27168,
+      "best_score": 7,
+      "best_record": {
+        "seed": "a00_8:TOMB",
+        "rule": "FIB",
+        "with_carry": true,
+        "start_mode": "include_seed",
+        "key_width": 2,
+        "alpha": "STD",
+        "cipher_mode": "Beau",
+        "crib_matches": 7,
+        "plaintext": "FNCKBXFYNAZFBSGIBBFWRFBLTGOMTQIESWTKLDRGJLATPUNBYLJHWIGOLURWSFTYESISBCLVSHHMEMDPUFNCBJBAMKLUYAYTC",
+        "metrics": {
+          "non_crib_ioc": 0.03881,
+          "non_crib_bigram_ll": -8.1618,
+          "non_crib_chi2": 184.16
+        }
+      },
+      "hits_ge_12": 0
+    },
+    "exhaustive_4digit_scan": {
+      "configs_tested": 960000,
+      "best_score": 8,
+      "best_record": {
+        "seed": "2487",
+        "rule": "FIB",
+        "with_carry": false,
+        "start_mode": "include_seed",
+        "key_width": 1,
+        "alpha": "KRY",
+        "cipher_mode": "Vig",
+        "crib_matches": 8,
+        "plaintext": "PTMQFYWWSHQBYKXEGTPAQEEQVNGZWHEQSRXRQVIXIEYTBXNLVTUCMJUPDRLFEBBJRXLVUHJOWKHABXXLUIARATZUSHZGOWBXV",
+        "metrics": {
+          "non_crib_ioc": 0.03653,
+          "non_crib_bigram_ll": -8.7687,
+          "non_crib_chi2": 787.32
+        }
+      },
+      "hits_ge_threshold": 0,
+      "hits": []
+    },
+    "exhaustive_5digit_vic_scan": {
+      "configs_tested": 4800000,
+      "best_score": 9,
+      "best_record": {
+        "seed": "49885",
+        "rule": "VIC",
+        "with_carry": true,
+        "start_mode": "include_seed",
+        "key_width": 2,
+        "alpha": "STD",
+        "cipher_mode": "Var",
+        "crib_matches": 9,
+        "plaintext": "LLLAREVGOOHKLBHRUMZSWXFSVFORTHGESTIRTOHTSZOKEKVTMNNRCTMLDKXRCNTARRNWMPAKWKMMROFPNSEEJEJQAUVCXTOAD",
+        "metrics": {
+          "non_crib_ioc": 0.04072,
+          "non_crib_bigram_ll": -7.7945,
+          "non_crib_chi2": 194.63
+        }
+      },
+      "hits_ge_threshold": 0,
+      "hits": []
+    },
+    "overall_best_negative_control": {
+      "n_shuffles": 200,
+      "observed": {
+        "non_crib_ioc": 0.04072,
+        "non_crib_bigram_ll": -7.7945,
+        "non_crib_chi2": 194.63
+      },
+      "perm_bigram_mean": -7.6834,
+      "p_bigram_vs_perm": 0.84,
+      "rand_ioc_mean": 0.0383,
+      "p_ioc_vs_rand": 0.22,
+      "rand_bigram_mean": -8.6929,
+      "p_bigram_vs_rand": 0.01
+    },
+    "elapsed_sec": 0.666
+  },
+  "extra_negative_controls": []
+}

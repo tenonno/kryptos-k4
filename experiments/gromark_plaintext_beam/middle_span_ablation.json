@@ -1,0 +1,43 @@
+{
+  "beam_w": 128,
+  "rows": [
+    {
+      "id": "planted_00_carroll",
+      "feasible": true,
+      "mid_acc29": 0.5862,
+      "heldout_forced_hits": 21,
+      "heldout_forced_total": 31
+    },
+    {
+      "id": "planted_01_carroll",
+      "feasible": true,
+      "mid_acc29": 0.7241,
+      "heldout_forced_hits": 24,
+      "heldout_forced_total": 26
+    },
+    {
+      "id": "planted_02_carroll",
+      "feasible": true,
+      "mid_acc29": 0.6897,
+      "heldout_forced_hits": 23,
+      "heldout_forced_total": 35
+    },
+    {
+      "id": "planted_03_conrad",
+      "feasible": false,
+      "dead_end_at": "global_completion"
+    },
+    {
+      "id": "planted_04_conrad",
+      "feasible": false,
+      "dead_end_at": "global_completion"
+    },
+    {
+      "id": "planted_05_conrad",
+      "feasible": false,
+      "dead_end_at": "global_completion"
+    }
+  ],
+  "n_feasible": 3,
+  "elapsed_s": 2.19
+}

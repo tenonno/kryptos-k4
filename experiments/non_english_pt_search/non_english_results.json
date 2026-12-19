@@ -1,0 +1,3023 @@
+{
+  "experiment": "milestone3_non_english_pt_search",
+  "elapsed_seconds": 101.01,
+  "part_c_synthetic_positive_controls": {
+    "normal_english_reference": {
+      "fwd_en_bigram": -5.772480339348924,
+      "rev_en_bigram": -6.599053881780233,
+      "german_bigram": -6.319413729646259,
+      "telegraph_coord": 10.921095890410959,
+      "lang_agnostic_struct": 17.737448379500755
+    },
+    "random_baseline_mean_std": {
+      "fwd_en_bigram": {
+        "mean": -9.110772523776527,
+        "std": 0.4251418024477836
+      },
+      "rev_en_bigram": {
+        "mean": -9.111844755493948,
+        "std": 0.42863584548188005
+      },
+      "german_bigram": {
+        "mean": -9.313286235130779,
+        "std": 0.4088400652686751
+      },
+      "telegraph_coord": {
+        "mean": 3.3440076178444214,
+        "std": 1.8873441216508084
+      },
+      "lang_agnostic_struct": {
+        "mean": 1.9200855887609647,
+        "std": 1.0994584514507495
+      }
+    },
+    "cases": {
+      "reversed_english": {
+        "target_profile": "rev_en_bigram",
+        "scores": {
+          "fwd_en_bigram": -6.321250580576489,
+          "rev_en_bigram": -5.481021726490226,
+          "german_bigram": -6.226194153150552,
+          "telegraph_coord": 6.0,
+          "lang_agnostic_struct": 16.18633472583207
+        },
+        "z_scores_vs_random": {
+          "fwd_en_bigram": 6.561391815952161,
+          "rev_en_bigram": 8.470647210855372,
+          "german_bigram": 7.550855075692006,
+          "telegraph_coord": 1.4072645002504656,
+          "lang_agnostic_struct": 12.97570555599132
+        },
+        "fwd_en_drop_vs_normal": -0.5488,
+        "recovery_rank_with_crib": 1,
+        "recovery_rank_pure_target_profile": 1,
+        "recovery_rank_pure_fwd_en": 1,
+        "holdout_berlin_to_ene_predicted": 13,
+        "holdout_passed": true
+      },
+      "german": {
+        "target_profile": "german_bigram",
+        "scores": {
+          "fwd_en_bigram": -6.286377634974614,
+          "rev_en_bigram": -6.771540312552408,
+          "german_bigram": -5.555697954409979,
+          "telegraph_coord": 4.0,
+          "lang_agnostic_struct": 12.543932467940804
+        },
+        "z_scores_vs_random": {
+          "fwd_en_bigram": 6.643418437190279,
+          "rev_en_bigram": 5.459889712001403,
+          "german_bigram": 9.190851386474186,
+          "telegraph_coord": 0.3475743372023751,
+          "lang_agnostic_struct": 9.662799776709651
+        },
+        "fwd_en_drop_vs_normal": -0.5139,
+        "recovery_rank_with_crib": 1,
+        "recovery_rank_pure_target_profile": 1,
+        "recovery_rank_pure_fwd_en": 1,
+        "holdout_berlin_to_ene_predicted": 13,
+        "holdout_passed": true
+      },
+      "telegraph_coord": {
+        "target_profile": "telegraph_coord",
+        "scores": {
+          "fwd_en_bigram": -7.3197438961096655,
+          "rev_en_bigram": -7.566720545166082,
+          "german_bigram": -8.353254424930117,
+          "telegraph_coord": 69.4853710488371,
+          "lang_agnostic_struct": 33.00910475819132
+        },
+        "z_scores_vs_random": {
+          "fwd_en_bigram": 4.2127794005550365,
+          "rev_en_bigram": 3.6047480083958203,
+          "german_bigram": 2.3481842699779496,
+          "telegraph_coord": 35.04467609920581,
+          "lang_agnostic_struct": 28.276665778873223
+        },
+        "fwd_en_drop_vs_normal": -1.5473,
+        "recovery_rank_with_crib": 1,
+        "recovery_rank_pure_target_profile": 1,
+        "recovery_rank_pure_fwd_en": 1,
+        "holdout_berlin_to_ene_predicted": 13,
+        "holdout_passed": true
+      },
+      "repetitive_struct": {
+        "target_profile": "lang_agnostic_struct",
+        "scores": {
+          "fwd_en_bigram": -13.411526901632888,
+          "rev_en_bigram": -13.411526901632888,
+          "german_bigram": -12.727669423258202,
+          "telegraph_coord": 7.823415522825925,
+          "lang_agnostic_struct": 126.26561975093809
+        },
+        "z_scores_vs_random": {
+          "fwd_en_bigram": -10.116046818013348,
+          "rev_en_bigram": -10.031083940973627,
+          "german_bigram": -8.3513908693944,
+          "telegraph_coord": 2.373392246594377,
+          "lang_agnostic_struct": 113.09707428971198
+        },
+        "fwd_en_drop_vs_normal": -7.639,
+        "recovery_rank_with_crib": 1,
+        "recovery_rank_pure_target_profile": 1,
+        "recovery_rank_pure_fwd_en": 120,
+        "holdout_berlin_to_ene_predicted": 13,
+        "holdout_passed": true
+      }
+    }
+  },
+  "part_a_forward_k4": {
+    "label": "K4_forward",
+    "families": {
+      "single_periodic_p1_26": {
+        "evaluated": 156,
+        "max_crib": 23,
+        "max_crib_p2_12": 13,
+        "best_by_crib": {
+          "crib_matches": 23,
+          "scores": {
+            "fwd_en_bigram": -9.39070764912232,
+            "rev_en_bigram": -9.444431266353227,
+            "german_bigram": -9.090393636338298,
+            "telegraph_coord": 3.6502548988627623,
+            "lang_agnostic_struct": 2.1333214071267044
+          },
+          "meta": {
+            "alphabet": "STD",
+            "mode": "vig",
+            "period": 26,
+            "key": "CYYGCKAZAAAMUYKLGKORNALZCD"
+          },
+          "plaintext": "MDMLSEXPGHUZHUEACVNKJFASTNORTHEASTOTWHWUZFMIQTMZLBRGINWXGQWJNFBBERLINCLOCKLHBHXZVDATIHKUHIGWUZWQD"
+        },
+        "best_by_crib_p2_12": {
+          "crib_matches": 13,
+          "scores": {
+            "fwd_en_bigram": -7.93910159183133,
+            "rev_en_bigram": -7.927389461250428,
+            "german_bigram": -8.072236345544455,
+            "telegraph_coord": 1.0,
+            "lang_agnostic_struct": 2.5641715198125343
+          },
+          "meta": {
+            "alphabet": "STD",
+            "mode": "beau",
+            "period": 11,
+            "key": "LBGDEGKUKCG"
+          },
+          "plaintext": "XAWMKSNGEVMAAOPTYFTJGBAKLNORTHESOTNNHLQSLUKOHRHEIGRLARMITGHWTFTXERQINRFBVKOWDBCJKVEHMESMEHGJAWIUT"
+        },
+        "best_by_rev_en": {
+          "crib_matches": 13,
+          "scores": {
+            "fwd_en_bigram": -7.93910159183133,
+            "rev_en_bigram": -7.927389461250428,
+            "german_bigram": -8.072236345544455,
+            "telegraph_coord": 1.0,
+            "lang_agnostic_struct": 2.5641715198125343
+          },
+          "meta": {
+            "alphabet": "STD",
+            "mode": "beau",
+            "period": 11,
+            "key": "LBGDEGKUKCG"
+          },
+          "plaintext": "XAWMKSNGEVMAAOPTYFTJGBAKLNORTHESOTNNHLQSLUKOHRHEIGRLARMITGHWTFTXERQINRFBVKOWDBCJKVEHMESMEHGJAWIUT"
+        },
+        "best_by_german": {
+          "crib_matches": 17,
+          "scores": {
+            "fwd_en_bigram": -8.032282836192431,
+            "rev_en_bigram": -7.9378614899823905,
+            "german_bigram": -7.977599256520697,
+            "telegraph_coord": 3.5,
+            "lang_agnostic_struct": 3.384725531509305
+          },
+          "meta": {
+            "alphabet": "KRYPTOS",
+            "mode": "varbeau",
+            "period": 16,
+            "key": "KXUEILJOSKEXPUXA"
+          },
+          "plaintext": "OSUFDVHDNHSIERPXIDPNFPASYQORTHEASTKIFUDEVQLTHUWSWOZRIBEIUABGVASKYRLINCILCKBEGUWOTHTUTTJKQUMNHUAHR"
+        },
+        "best_by_telegraph": {
+          "crib_matches": 13,
+          "scores": {
+            "fwd_en_bigram": -9.552680475941033,
+            "rev_en_bigram": -9.645487170518587,
+            "german_bigram": -9.739023372673094,
+            "telegraph_coord": 7.480976394691188,
+            "lang_agnostic_struct": 2.056044227519643
+          },
+          "meta": {
+            "alphabet": "KRYPTOS",
+            "mode": "vig",
+            "period": 14,
+            "key": "BOYKKYKRDYOREY"
+          },
+          "plaintext": "WPXRUPXTPFJJWTWFGFBSWEAZLNCRNHEKSTOPGYIOOMXRCKZWWSQHUJDBAYUINDBMMRLPNJLARKWEDZIVZIXBABXUHNAQRXTSJ"
+        },
+        "best_by_lang_agnostic": {
+          "crib_matches": 8,
+          "scores": {
+            "fwd_en_bigram": -8.378010401304353,
+            "rev_en_bigram": -8.494275951841846,
+            "german_bigram": -8.722156634222102,
+            "telegraph_coord": 1.0,
+            "lang_agnostic_struct": 5.814474628806042
+          },
+          "meta": {
+            "alphabet": "STD",
+            "mode": "varbeau",
+            "period": 8,
+            "key": "AAQCCQMB"
+          },
+          "plaintext": "OBATWEJPGHKNDIAMIFRDYVXSVQGRTDSLSSEVYJCTJQIUGALAWAJLMBGEIAMKPVNOYPLVVCLGPKMIFALYTJSFKWWVHUQWGAOBR"
+        }
+      },
+      "physical_4x31_routes": {
+        "evaluated": 4836,
+        "max_crib": 24,
+        "max_crib_p2_12": 15,
+        "best_by_crib": {
+          "crib_matches": 24,
+          "scores": {
+            "fwd_en_bigram": -9.888794672850386,
+            "rev_en_bigram": -9.807418577911346,
+            "german_bigram": -10.254286375052537,
+            "telegraph_coord": 3.466145309821666,
+            "lang_agnostic_struct": 3.4042283032072063
+          },
+          "meta": {
+            "route": "4x31_col_cL_rU",
+            "alphabet": "KRYPTOS",
+            "mode": "vig",
+            "period": 26,
+            "key": "PFAMZNZVKKKGTNWMRFSXXIZENG"
+          },
+          "plaintext": "NMHFXFOBXMQMUGJQIYWVWEASTNORTHEASTZLZFEOKQPUYMSNDOTWWKBZMQVOKDVBERLINCLOCKYDKSBKSBCASGNSBQXGPCYNU"
+        },
+        "best_by_crib_p2_12": {
+          "crib_matches": 15,
+          "scores": {
+            "fwd_en_bigram": -9.408683602117337,
+            "rev_en_bigram": -9.453480838126186,
+            "german_bigram": -10.083171460492691,
+            "telegraph_coord": 4.744409390232596,
+            "lang_agnostic_struct": 2.204470051701613
+          },
+          "meta": {
+            "route": "4x31_row_rU_cL",
+            "alphabet": "STD",
+            "mode": "vig",
+            "period": 11,
+            "key": "ACHHQEJBNTE"
+          },
+          "plaintext": "VRMFJBGJJNZKXQMTYUHTRQHSTNOGTZEASTOLCAOJDXGVWYMCUHLCVHSILYUXUGTBEKGFNELOFKVMXBUYEBRHPCYJGILLYKSJE"
+        },
+        "best_by_rev_en": {
+          "crib_matches": 12,
+          "scores": {
+            "fwd_en_bigram": -7.875847031963295,
+            "rev_en_bigram": -7.657776731473475,
+            "german_bigram": -8.244993430590483,
+            "telegraph_coord": 1.0,
+            "lang_agnostic_struct": 2.633239519285702
+          },
+          "meta": {
+            "route": "4x31_row_rU_cR_snake",
+            "alphabet": "KRYPTOS",
+            "mode": "vig",
+            "period": 12,
+            "key": "GRQLKJETBKPI"
+          },
+          "plaintext": "HSICEOVLSUWXYCIZTBHVYGQEJEORTHEKITLLPNFIEDHUIARRGJRNILFEEFOTIYEISDYINPLOCKWUWMWBALYLUJRWGIGRGOOEH"
+        },
+        "best_by_german": {
+          "crib_matches": 7,
+          "scores": {
+            "fwd_en_bigram": -7.974717001670857,
+            "rev_en_bigram": -7.916447579405974,
+            "german_bigram": -7.900209955367567,
+            "telegraph_coord": 1.0,
+            "lang_agnostic_struct": 7.66635163146653
+          },
+          "meta": {
+            "route": "4x31_row_rU_cR_snake_inv",
+            "alphabet": "KRYPTOS",
+            "mode": "varbeau",
+            "period": 5,
+            "key": "ITTKR"
+          },
+          "plaintext": "IGERFDEZHVILNDDOBYZRZLRKTRPVTOEASNCIDDOOFBXSLCDDERHPRAOOTUUETERIQRLWRTCXKRMRRFBGTUCSCSZMGSGCZRRWC"
+        },
+        "best_by_telegraph": {
+          "crib_matches": 7,
+          "scores": {
+            "fwd_en_bigram": -9.50679784322816,
+            "rev_en_bigram": -9.551374181262998,
+            "german_bigram": -9.30212876777434,
+            "telegraph_coord": 11.580976394691188,
+            "lang_agnostic_struct": 1.4930281845930897
+          },
+          "meta": {
+            "route": "4x31_row_rU_cL",
+            "alphabet": "STD",
+            "mode": "vig",
+            "period": 5,
+            "key": "HQEAT"
+          },
+          "plaintext": "ODPMGYZGWNWUVXACMZINDEDUHNOGCHKDSTXLTMSZXUVZDTDFKSNNEADBXBBURZQOEHQDUSUCKLPYLXWMEBRQXIBJGRLCKOIDB"
+        },
+        "best_by_lang_agnostic": {
+          "crib_matches": 7,
+          "scores": {
+            "fwd_en_bigram": -7.974717001670857,
+            "rev_en_bigram": -7.916447579405974,
+            "german_bigram": -7.900209955367567,
+            "telegraph_coord": 1.0,
+            "lang_agnostic_struct": 7.66635163146653
+          },
+          "meta": {
+            "route": "4x31_row_rU_cR_snake_inv",
+            "alphabet": "KRYPTOS",
+            "mode": "varbeau",
+            "period": 5,
+            "key": "ITTKR"
+          },
+          "plaintext": "IGERFDEZHVILNDDOBYZRZLRKTRPVTOEASNCIDDOOFBXSLCDDERHPRAOOTUUETERIQRLWRTCXKRMRRFBGTUCSCSZMGSGCZRRWC"
+        }
+      },
+      "k3_analog_routes": {
+        "evaluated": 21684,
+        "max_crib": 24,
+        "max_crib_p2_12": 15,
+        "best_by_crib": {
+          "crib_matches": 24,
+          "scores": {
+            "fwd_en_bigram": -8.772114592332093,
+            "rev_en_bigram": -8.522279840901806,
+            "german_bigram": -8.578869650705844,
+            "telegraph_coord": 3.8444093902325953,
+            "lang_agnostic_struct": 3.717817398499286
+          },
+          "meta": {
+            "route": "k3_2rot_10x10ccw_7x14cw",
+            "alphabet": "STD",
+            "mode": "vig",
+            "period": 26,
+            "key": "TBBIOAQVAAAMBMTGNEOWIKBZNM"
+          },
+          "plaintext": "MRBVUWROSRPESPBEFCIDFEASTNORTHEASTAWCGTJMCTAXSVFLKOBCJSPFLUTRZUBERLINCLOCKKUOHXJXIWRKOBWTIPTSCXTI"
+        },
+        "best_by_crib_p2_12": {
+          "crib_matches": 15,
+          "scores": {
+            "fwd_en_bigram": -9.40804793801704,
+            "rev_en_bigram": -9.54581116493123,
+            "german_bigram": -9.911100597111734,
+            "telegraph_coord": 3.76988884228739,
+            "lang_agnostic_struct": 4.703253152825267
+          },
+          "meta": {
+            "route": "k3_2rot_5x20cw_10x10ccw_inv",
+            "alphabet": "KRYPTOS",
+            "mode": "beau",
+            "period": 12,
+            "key": "NSXCCQNYCCKR"
+          },
+          "plaintext": "QRRRYQIRNHKVYBPTZBCOYUPSTIORWHEWJMXFJFXDOFIQLFRIAIUBCXVBVOZFNPZBERIINCLUCKCTVQSSHOFAXKLNHKBVCPLJF"
+        },
+        "best_by_rev_en": {
+          "crib_matches": 13,
+          "scores": {
+            "fwd_en_bigram": -7.505394841437037,
+            "rev_en_bigram": -7.4631531050669295,
+            "german_bigram": -7.993174110556524,
+            "telegraph_coord": 1.0,
+            "lang_agnostic_struct": 2.7538904578600163
+          },
+          "meta": {
+            "route": "k3_2rot_4x25ccw_25x4cw",
+            "alphabet": "STD",
+            "mode": "varbeau",
+            "period": 21,
+            "key": "JLBTQJHCDGDENAAAAAAAA"
+          },
+          "plaintext": "POLSNCQEGOJOHHUAUEKCAAAXOEKRTXUASTHULBSOLIOMCPVTHSTVURTKSSOTWTQBURLINRBOCWNXLUDIAWINOMORFEAVPFIDE"
+        },
+        "best_by_german": {
+          "crib_matches": 12,
+          "scores": {
+            "fwd_en_bigram": -7.851611587144534,
+            "rev_en_bigram": -7.784329815396514,
+            "german_bigram": -7.528700527230301,
+            "telegraph_coord": 6.150254898862762,
+            "lang_agnostic_struct": 5.044976054287796
+          },
+          "meta": {
+            "route": "k3_1rot_4x25_ccw",
+            "alphabet": "STD",
+            "mode": "varbeau",
+            "period": 12,
+            "key": "JIWFBDOFLDBG"
+          },
+          "plaintext": "EISWXNZEAIALAEGEBESRNETZTNOYFLEAFOKVJWODVVESSEUHDTSKLXHSRKPOROOBERGFNALOSWCIUXBZIUSRISLPLEEOORRZP"
+        },
+        "best_by_telegraph": {
+          "crib_matches": 17,
+          "scores": {
+            "fwd_en_bigram": -9.496781621913422,
+            "rev_en_bigram": -9.446091032630214,
+            "german_bigram": -10.213320231658175,
+            "telegraph_coord": 12.516673015906974,
+            "lang_agnostic_struct": 2.5283225737744277
+          },
+          "meta": {
+            "route": "k3_1rot_5x20_cw_inv",
+            "alphabet": "KRYPTOS",
+            "mode": "vig",
+            "period": 17,
+            "key": "RJZDYVYWBRNYARJCK"
+          },
+          "plaintext": "QXSXQWPCPSYGULAIIGUYLEDSTNORTJJADTZCEENEXBKEXRZPJJKSMONXGXDRAOIBETLWNCLODKDGBFYXXTOBWNWOSXBBVUXQY"
+        },
+        "best_by_lang_agnostic": {
+          "crib_matches": 13,
+          "scores": {
+            "fwd_en_bigram": -8.086953103885804,
+            "rev_en_bigram": -8.450379943535003,
+            "german_bigram": -8.797640225746449,
+            "telegraph_coord": 1.0,
+            "lang_agnostic_struct": 8.95191822154355
+          },
+          "meta": {
+            "route": "k3_2rot_8x13ccw_13x8ccw_inv",
+            "alphabet": "KRYPTOS",
+            "mode": "beau",
+            "period": 20,
+            "key": "KHFHBYBREPUYKOKKKKKK"
+          },
+          "plaintext": "JOVDDPOROCIWENRBVVTCDEASUZNTTHEASTCKKKARRHRBYCNKJSCOVKQQKGHOFRTAERLIHUGWOUAVVTCOFRAJRYSELCGRNVKIO"
+        }
+      },
+      "columnar_w2_7_p2_12": {
+        "evaluated": 780384,
+        "max_crib": 17,
+        "max_crib_p2_12": 17,
+        "best_by_crib": {
+          "crib_matches": 17,
+          "scores": {
+            "fwd_en_bigram": -9.768390672436366,
+            "rev_en_bigram": -9.551345377300553,
+            "german_bigram": -9.435882858202026,
+            "telegraph_coord": 3.8444093902325953,
+            "lang_agnostic_struct": 1.132587261987167
+          },
+          "meta": {
+            "width": 7,
+            "col_order": [
+              2,
+              3,
+              0,
+              4,
+              5,
+              6,
+              1
+            ],
+            "direction": "dec",
+            "alphabet": "KRYPTOS",
+            "mode": "vig",
+            "period": 12,
+            "key": "BADVKADRDIPU"
+          },
+          "plaintext": "NPUCSBIMONHEZOPLKBRVNEWSTNOTSHEAITQESXXPFSUQHBQGYWWCFKCZGSDVVUIBEALINCLOGIJKTZZJDYRUBKXXUWZNLLKID"
+        },
+        "best_by_crib_p2_12": {
+          "crib_matches": 17,
+          "scores": {
+            "fwd_en_bigram": -9.768390672436366,
+            "rev_en_bigram": -9.551345377300553,
+            "german_bigram": -9.435882858202026,
+            "telegraph_coord": 3.8444093902325953,
+            "lang_agnostic_struct": 1.132587261987167
+          },
+          "meta": {
+            "width": 7,
+            "col_order": [
+              2,
+              3,
+              0,
+              4,
+              5,
+              6,
+              1
+            ],
+            "direction": "dec",
+            "alphabet": "KRYPTOS",
+            "mode": "vig",
+            "period": 12,
+            "key": "BADVKADRDIPU"
+          },
+          "plaintext": "NPUCSBIMONHEZOPLKBRVNEWSTNOTSHEAITQESXXPFSUQHBQGYWWCFKCZGSDVVUIBEALINCLOGIJKTZZJDYRUBKXXUWZNLLKID"
+        },
+        "best_by_rev_en": {
+          "crib_matches": 7,
+          "scores": {
+            "fwd_en_bigram": -7.180507928404289,
+            "rev_en_bigram": -7.341566354372393,
+            "german_bigram": -7.417265324995181,
+            "telegraph_coord": 1.0,
+            "lang_agnostic_struct": 3.7893262121859976
+          },
+          "meta": {
+            "width": 7,
+            "col_order": [
+              4,
+              0,
+              1,
+              2,
+              6,
+              5,
+              3
+            ],
+            "direction": "enc",
+            "alphabet": "KRYPTOS",
+            "mode": "varbeau",
+            "period": 5,
+            "key": "CJOAR"
+          },
+          "plaintext": "TAGRAIIVKOSSNHSHULBOIWQKKCOKIHKAXTAGWANKVROUJDPCMLSNBORCHETTHDYLCRKIHSLXZGLBELEHMESBVUFORRCORAOTZ"
+        },
+        "best_by_german": {
+          "crib_matches": 8,
+          "scores": {
+            "fwd_en_bigram": -7.491878628601827,
+            "rev_en_bigram": -7.610507870976901,
+            "german_bigram": -7.320055576662449,
+            "telegraph_coord": 5.195593260156442,
+            "lang_agnostic_struct": 4.121330767501663
+          },
+          "meta": {
+            "width": 7,
+            "col_order": [
+              3,
+              5,
+              0,
+              2,
+              6,
+              4,
+              1
+            ],
+            "direction": "dec",
+            "alphabet": "STD",
+            "mode": "vig",
+            "period": 7,
+            "key": "FASKCEN"
+          },
+          "plaintext": "MDAEKKVIIARXHNBGMADEJFKSHNBVNUHKIXANHHEUXSJUENESOOAIEBBARUBWIHLOERXXNCLKSKVRINCTBRMGEACRHMGLRLIAL"
+        },
+        "best_by_telegraph": {
+          "crib_matches": 11,
+          "scores": {
+            "fwd_en_bigram": -9.34819355904084,
+            "rev_en_bigram": -9.500212444787087,
+            "german_bigram": -9.312460998385848,
+            "telegraph_coord": 10.68601293273004,
+            "lang_agnostic_struct": 2.2487212041485067
+          },
+          "meta": {
+            "width": 3,
+            "col_order": [
+              1,
+              2,
+              0
+            ],
+            "direction": "enc",
+            "alphabet": "KRYPTOS",
+            "mode": "vig",
+            "period": 11,
+            "key": "RNIBLACKDYK"
+          },
+          "plaintext": "AYJGIBZLDZKTERXBKLDGDYPSEYAYTHEAKTQYWUJMQCTTNRVLGDSIXRTETEVNNFEWPRWUNCLOGPPTWOGEIZHXNCQMYQDBXHXKL"
+        },
+        "best_by_lang_agnostic": {
+          "crib_matches": 11,
+          "scores": {
+            "fwd_en_bigram": -8.475193109853373,
+            "rev_en_bigram": -8.636246069766708,
+            "german_bigram": -8.206965749099497,
+            "telegraph_coord": 2.695593260156442,
+            "lang_agnostic_struct": 6.87191036134326
+          },
+          "meta": {
+            "width": 5,
+            "col_order": [
+              1,
+              3,
+              2,
+              4,
+              0
+            ],
+            "direction": "dec",
+            "alphabet": "KRYPTOS",
+            "mode": "varbeau",
+            "period": 10,
+            "key": "RKRDFDKIDU"
+          },
+          "plaintext": "ROAACCBOVDZKUROHRUEALUASQNOKTHEXRTHZOHGXHGKEBDHFPZVUBWJXLNDGVBLJELSIJAVOMIIULDHURIEACNFTHBBBBTVEB"
+        }
+      },
+      "columnar_w2_6_std_vig_matched": {
+        "evaluated": 19184,
+        "max_crib": 16,
+        "max_crib_p2_12": 16,
+        "best_by_crib": {
+          "crib_matches": 16,
+          "scores": {
+            "fwd_en_bigram": -8.687880724763469,
+            "rev_en_bigram": -9.005169445864036,
+            "german_bigram": -8.652139858741453,
+            "telegraph_coord": 3.6502548988627623,
+            "lang_agnostic_struct": 3.801485388974808
+          },
+          "meta": {
+            "width": 5,
+            "col_order": [
+              1,
+              4,
+              3,
+              2,
+              0
+            ],
+            "direction": "dec",
+            "alphabet": "STD",
+            "mode": "vig",
+            "period": 12,
+            "key": "CBAILJHXGQBA"
+          },
+          "plaintext": "INWKLQULDPWKLPLLGWLUDEASTBOFTHWASUPIMOZHVXOCLUGTUMUMIRZKFWSKSAZBHRLIECTONKOWABNWESVDUBFYXKTEXKPRZ"
+        },
+        "best_by_crib_p2_12": {
+          "crib_matches": 16,
+          "scores": {
+            "fwd_en_bigram": -8.687880724763469,
+            "rev_en_bigram": -9.005169445864036,
+            "german_bigram": -8.652139858741453,
+            "telegraph_coord": 3.6502548988627623,
+            "lang_agnostic_struct": 3.801485388974808
+          },
+          "meta": {
+            "width": 5,
+            "col_order": [
+              1,
+              4,
+              3,
+              2,
+              0
+            ],
+            "direction": "dec",
+            "alphabet": "STD",
+            "mode": "vig",
+            "period": 12,
+            "key": "CBAILJHXGQBA"
+          },
+          "plaintext": "INWKLQULDPWKLPLLGWLUDEASTBOFTHWASUPIMOZHVXOCLUGTUMUMIRZKFWSKSAZBHRLIECTONKOWABNWESVDUBFYXKTEXKPRZ"
+        },
+        "best_by_rev_en": {
+          "crib_matches": 7,
+          "scores": {
+            "fwd_en_bigram": -7.971898859547217,
+            "rev_en_bigram": -7.454511790213597,
+            "german_bigram": -8.780116679438034,
+            "telegraph_coord": 1.0,
+            "lang_agnostic_struct": 3.09907483178424
+          },
+          "meta": {
+            "width": 6,
+            "col_order": [
+              0,
+              1,
+              5,
+              2,
+              4,
+              3
+            ],
+            "direction": "dec",
+            "alphabet": "STD",
+            "mode": "vig",
+            "period": 6,
+            "key": "ADACTB"
+          },
+          "plaintext": "OCAHWRBYTACNKYJBASRTKGAVUCLETSOIUIGPXODSMROSIFWIGNASRPHNWYDRUMISNRLONCKDBKFIRJSDBAGYOHNYEYLPYPAVI"
+        },
+        "best_by_german": {
+          "crib_matches": 6,
+          "scores": {
+            "fwd_en_bigram": -7.90646056056923,
+            "rev_en_bigram": -7.692438522074898,
+            "german_bigram": -7.612727170780582,
+            "telegraph_coord": 1.0,
+            "lang_agnostic_struct": 1.8707203523349851
+          },
+          "meta": {
+            "width": 6,
+            "col_order": [
+              0,
+              4,
+              3,
+              5,
+              2,
+              1
+            ],
+            "direction": "enc",
+            "alphabet": "STD",
+            "mode": "vig",
+            "period": 6,
+            "key": "CGIHGC"
+          },
+          "plaintext": "MRTUPEUMONHTNTATLSSCDKIHXEORTBABUKBJDJKLEHYHEZDSIIDYLLRKRECNDEVNUIEIOJMOCNAUNUREWUIQZKCMMYBZLDRES"
+        },
+        "best_by_telegraph": {
+          "crib_matches": 8,
+          "scores": {
+            "fwd_en_bigram": -8.972042742903472,
+            "rev_en_bigram": -9.176308949880596,
+            "german_bigram": -9.536026202393554,
+            "telegraph_coord": 8.59984010996883,
+            "lang_agnostic_struct": 2.7400851850482426
+          },
+          "meta": {
+            "width": 4,
+            "col_order": [
+              0,
+              1,
+              2,
+              3
+            ],
+            "direction": "dec",
+            "alphabet": "STD",
+            "mode": "vig",
+            "period": 4,
+            "key": "EZEG"
+          },
+          "plaintext": "KRWEXRPQGQFANSGXQOHEKHQTTLZRKTENCTWDDPSWQUEXHXJCXUBAORXEKTJOHKUBERLOBTRUXTPOXFPYSLIEBAVWHABUNXLLR"
+        },
+        "best_by_lang_agnostic": {
+          "crib_matches": 14,
+          "scores": {
+            "fwd_en_bigram": -7.813205477121867,
+            "rev_en_bigram": -7.6646659926994145,
+            "german_bigram": -7.930590505743753,
+            "telegraph_coord": 3.200254898862762,
+            "lang_agnostic_struct": 6.206732051196614
+          },
+          "meta": {
+            "width": 6,
+            "col_order": [
+              2,
+              5,
+              1,
+              0,
+              4,
+              3
+            ],
+            "direction": "enc",
+            "alphabet": "STD",
+            "mode": "vig",
+            "period": 12,
+            "key": "SABONDJAJPDH"
+          },
+          "plaintext": "SGNIDPHEKTYMETJQBIWREENSTIORXALASZPUYKSENAWTBIDNWXANIDNSNFKOXZHMERLICCLCHKVKMATHTCEENPREXGRNDRGNS"
+        }
+      }
+    }
+  },
+  "part_a_reversed_k4_std_cribs": {
+    "label": "K4_reversed_std_cribs",
+    "families": {
+      "single_periodic_p1_26": {
+        "evaluated": 156,
+        "max_crib": 23,
+        "max_crib_p2_12": 12,
+        "best_by_crib": {
+          "crib_matches": 23,
+          "scores": {
+            "fwd_en_bigram": -9.632064387314545,
+            "rev_en_bigram": -9.283486699599855,
+            "german_bigram": -9.811125810128194,
+            "telegraph_coord": 4.744409390232596,
+            "lang_agnostic_struct": 1.7598599622635256
+          },
+          "meta": {
+            "alphabet": "STD",
+            "mode": "beau",
+            "period": 26,
+            "key": "NDMAZPQGAAATWBRVERBEXBWCIS"
+          },
+          "plaintext": "WDKQVVQMTGQNOYPMLUCUUVASTNORTHEASTZVNLABJSKGRVEBADJIJLUKQXANEHMBERLINCLOCKLXMRMYEPLXPVGTUFZNXEUQN"
+        },
+        "best_by_crib_p2_12": {
+          "crib_matches": 12,
+          "scores": {
+            "fwd_en_bigram": -8.819902222555857,
+            "rev_en_bigram": -8.912047174074026,
+            "german_bigram": -8.875058699369866,
+            "telegraph_coord": 1.0,
+            "lang_agnostic_struct": 3.6593406757503204
+          },
+          "meta": {
+            "alphabet": "STD",
+            "mode": "vig",
+            "period": 12,
+            "key": "THLRAMRFECFC"
+          },
+          "plaintext": "YTRTEIJPDSFEPWRSTLIFZERIWYOVTHEKULWDUBLJIRDGGHOYDSOTEGBLFQLRDMDBSYPINNLOCKAOWPKAEJJQIEJQGCGJQPFZV"
+        },
+        "best_by_rev_en": {
+          "crib_matches": 4,
+          "scores": {
+            "fwd_en_bigram": -8.124699973781723,
+            "rev_en_bigram": -8.027034903890705,
+            "german_bigram": -8.793781706782676,
+            "telegraph_coord": 2.2455932601564417,
+            "lang_agnostic_struct": 3.074650087370656
+          },
+          "meta": {
+            "alphabet": "STD",
+            "mode": "varbeau",
+            "period": 2,
+            "key": "EI"
+          },
+          "plaintext": "VIGSICECLCOOMLGRXFDSHOASTNDUXBZXCVFNRQAIMLYTORXIAHDSIAWYNAUBABSAWSKVVXUYZZPNAJFNMTSAFTYPKWBWYZOJS"
+        },
+        "best_by_german": {
+          "crib_matches": 11,
+          "scores": {
+            "fwd_en_bigram": -8.56622334587008,
+            "rev_en_bigram": -8.449732760660563,
+            "german_bigram": -8.115607118406116,
+            "telegraph_coord": 3.5,
+            "lang_agnostic_struct": 2.886542508992452
+          },
+          "meta": {
+            "alphabet": "KRYPTOS",
+            "mode": "beau",
+            "period": 10,
+            "key": "ADTRARTBBF"
+          },
+          "plaintext": "SPURVSWGQLAWILXEKDCFWWARTIOJTBEAYBZIENEOMKCDAEKREGBDNURAHYHBDSZURRLIACGJBKJIAKKKMNZUZDCQUACOCKANZ"
+        },
+        "best_by_telegraph": {
+          "crib_matches": 13,
+          "scores": {
+            "fwd_en_bigram": -9.277320797997362,
+            "rev_en_bigram": -9.193737630908045,
+            "german_bigram": -9.521230252266383,
+            "telegraph_coord": 7.9658930080149615,
+            "lang_agnostic_struct": 2.1026195699853973
+          },
+          "meta": {
+            "alphabet": "STD",
+            "mode": "varbeau",
+            "period": 14,
+            "key": "AOHLUGAJEHEIPF"
+          },
+          "plaintext": "ROJVYAADLBOOXICXAITQDPARTNORTHCASTBORPAIXIUZRUNGWIDRIAHVJGXEQZOBWRKVGUQECCFLWKFMMTDXBZBSAUXXYYOJD"
+        },
+        "best_by_lang_agnostic": {
+          "crib_matches": 11,
+          "scores": {
+            "fwd_en_bigram": -9.449614338318328,
+            "rev_en_bigram": -9.40818505184187,
+            "german_bigram": -9.47164271406833,
+            "telegraph_coord": 6.130976394691189,
+            "lang_agnostic_struct": 5.614116435066852
+          },
+          "meta": {
+            "alphabet": "KRYPTOS",
+            "mode": "vig",
+            "period": 11,
+            "key": "ITBNPIKREUY"
+          },
+          "plaintext": "FPRABSAQPKXXEYJGIXXIIEBVUNVPTPEBKTTTKFBAHZKIEFVHQDZZKETOFXRRBTTUEXXINDLOVKSLUNTTVHJSASKFXRJFMFKAQ"
+        }
+      },
+      "physical_4x31_routes": {
+        "evaluated": 4836,
+        "max_crib": 24,
+        "max_crib_p2_12": 14,
+        "best_by_crib": {
+          "crib_matches": 24,
+          "scores": {
+            "fwd_en_bigram": -9.325545457966163,
+            "rev_en_bigram": -9.326840241091677,
+            "german_bigram": -9.09657736329174,
+            "telegraph_coord": 2.695593260156442,
+            "lang_agnostic_struct": 2.8394789670612264
+          },
+          "meta": {
+            "route": "4x31_col_cR_rU_snake_inv",
+            "alphabet": "STD",
+            "mode": "beau",
+            "period": 26,
+            "key": "JWIRDDCNAAAVERVZTJZZYPUAGC"
+          },
+          "plaintext": "BQEHPPFCZVZEJEPGXTHACEASTNORTHEASTYZGHKZNYITIPKWLIHCZTMMFKDDXDYBERLINCLOCKELOKTEEHKUUNZNHJILCQMPI"
+        },
+        "best_by_crib_p2_12": {
+          "crib_matches": 14,
+          "scores": {
+            "fwd_en_bigram": -9.243002585141346,
+            "rev_en_bigram": -9.293243956495177,
+            "german_bigram": -9.348974176640953,
+            "telegraph_coord": 3.3944093902325956,
+            "lang_agnostic_struct": 4.069725770358554
+          },
+          "meta": {
+            "route": "4x31_col_cR_rD_snake",
+            "alphabet": "STD",
+            "mode": "beau",
+            "period": 12,
+            "key": "NBEDGAHHBFTL"
+          },
+          "plaintext": "DAUPFIUFBHBBWNPMLHNTFMASQNORHIBASAEVTQMTKIGPXZQBZQFTHBZCFIALMALUERLCRCLACKKXWXMRTLMLXMIJGSQUOLPGH"
+        },
+        "best_by_rev_en": {
+          "crib_matches": 5,
+          "scores": {
+            "fwd_en_bigram": -7.970642045424961,
+            "rev_en_bigram": -7.856562092749682,
+            "german_bigram": -7.875615599466616,
+            "telegraph_coord": 2.695593260156442,
+            "lang_agnostic_struct": 4.57913571458485
+          },
+          "meta": {
+            "route": "4x31_col_cL_rU",
+            "alphabet": "KRYPTOS",
+            "mode": "beau",
+            "period": 3,
+            "key": "FTG"
+          },
+          "plaintext": "ZMYNEMEISCAMMWZMIMJQGECKUGXKTPIHTTKWTWCKAIWOHUOGATPSNKTXJUXGLDDXHRZXHADUHKCAACLKLEZDETADWOSETATOF"
+        },
+        "best_by_german": {
+          "crib_matches": 18,
+          "scores": {
+            "fwd_en_bigram": -8.180813266009801,
+            "rev_en_bigram": -8.26882653293235,
+            "german_bigram": -7.738099616822345,
+            "telegraph_coord": 1.0,
+            "lang_agnostic_struct": 1.3965097232957309
+          },
+          "meta": {
+            "route": "4x31_diag_inv",
+            "alphabet": "STD",
+            "mode": "vig",
+            "period": 17,
+            "key": "TAMPIKAZJEPWNQIJN"
+          },
+          "plaintext": "MFGSJQKBLEUDTZEMAUAIUOASTNORTIGASTVCSFCTTLNBETOSACGGEEBLINRIXWPBECLUNCLOCPTZWSOONJKAGVKFBDROVONMS"
+        },
+        "best_by_telegraph": {
+          "crib_matches": 11,
+          "scores": {
+            "fwd_en_bigram": -9.274818604492026,
+            "rev_en_bigram": -9.397309292621085,
+            "german_bigram": -9.925317670187836,
+            "telegraph_coord": 10.794409390232595,
+            "lang_agnostic_struct": 0.8817517106393835
+          },
+          "meta": {
+            "route": "4x31_col_cL_rD_snake_inv",
+            "alphabet": "KRYPTOS",
+            "mode": "vig",
+            "period": 10,
+            "key": "MERRGABEMF"
+          },
+          "plaintext": "JSQKHHZYWFAIYPCOEZPUOUOPDNOCTVJUQTGKPDBXFIVELVKTWOFHDNAWXBYIORTGERRIVCLOCFFEQBOUBOXZPZWUCLZRHJKXW"
+        },
+        "best_by_lang_agnostic": {
+          "crib_matches": 8,
+          "scores": {
+            "fwd_en_bigram": -8.868115298307835,
+            "rev_en_bigram": -8.732266433042305,
+            "german_bigram": -9.025221256651902,
+            "telegraph_coord": 2.456556268725776,
+            "lang_agnostic_struct": 8.526100251064772
+          },
+          "meta": {
+            "route": "4x31_antidiag_inv",
+            "alphabet": "STD",
+            "mode": "vig",
+            "period": 7,
+            "key": "EDJDCEF"
+          },
+          "plaintext": "WHROMCGKCNOOJNPNHBXPGEFSMRBRGQUHSAXGRFRQEWHNIHMPEOWRHBSAUQQHBTXCELLZNSDYCYDRKCPNPQGRFRRKLRHLDQGGQ"
+        }
+      },
+      "k3_analog_routes": {
+        "evaluated": 21684,
+        "max_crib": 24,
+        "max_crib_p2_12": 15,
+        "best_by_crib": {
+          "crib_matches": 24,
+          "scores": {
+            "fwd_en_bigram": -9.23547823626464,
+            "rev_en_bigram": -9.283285479218682,
+            "german_bigram": -9.20123805699452,
+            "telegraph_coord": 5.700254898862762,
+            "lang_agnostic_struct": 3.6036336703290717
+          },
+          "meta": {
+            "route": "k3_1rot_9x11_cw",
+            "alphabet": "KRYPTOS",
+            "mode": "beau",
+            "period": 26,
+            "key": "HSNLOHZJKKKJNYVIBGJKHLEMAP"
+          },
+          "plaintext": "RXSWOUYPZUMWPFHINSMHGEASTNORTHEASTLKOZZXZKCWOZCWHNDEDENECDKCVYNBERLINCLOCKQFVNMSOVNBNUWJOYVYJXSKJ"
+        },
+        "best_by_crib_p2_12": {
+          "crib_matches": 15,
+          "scores": {
+            "fwd_en_bigram": -9.40804793801704,
+            "rev_en_bigram": -9.54581116493123,
+            "german_bigram": -9.911100597111734,
+            "telegraph_coord": 3.76988884228739,
+            "lang_agnostic_struct": 4.703253152825267
+          },
+          "meta": {
+            "route": "k3_2rot_5x20cw_10x10cw_inv",
+            "alphabet": "KRYPTOS",
+            "mode": "beau",
+            "period": 12,
+            "key": "NSXCCQNYCCKR"
+          },
+          "plaintext": "QRRRYQIRNHKVYBPTZBCOYUPSTIORWHEWJMXFJFXDOFIQLFRIAIUBCXVBVOZFNPZBERIINCLUCKCTVQSSHOFAXKLNHKBVCPLJF"
+        },
+        "best_by_rev_en": {
+          "crib_matches": 8,
+          "scores": {
+            "fwd_en_bigram": -7.606295613488236,
+            "rev_en_bigram": -7.4801824160360315,
+            "german_bigram": -7.771732663229498,
+            "telegraph_coord": 1.0,
+            "lang_agnostic_struct": 5.0683656231421015
+          },
+          "meta": {
+            "route": "k3_2rot_10x10ccw_10x10cw",
+            "alphabet": "KRYPTOS",
+            "mode": "beau",
+            "period": 7,
+            "key": "RMBKPRB"
+          },
+          "plaintext": "OISAUIICNGENSLRYTEZRCRAYQCERTHEVXUYROYPVAHOLLHSBHYPLUWNLSDAVOVGKMKUINOKEZKMSRHSBGHLZEHGUNHERIVROG"
+        },
+        "best_by_german": {
+          "crib_matches": 16,
+          "scores": {
+            "fwd_en_bigram": -7.528104720975042,
+            "rev_en_bigram": -7.66272414531818,
+            "german_bigram": -7.594204999755998,
+            "telegraph_coord": 1.0,
+            "lang_agnostic_struct": 3.4797917079620846
+          },
+          "meta": {
+            "route": "k3_2rot_4x25ccw_25x4cw_inv",
+            "alphabet": "STD",
+            "mode": "vig",
+            "period": 22,
+            "key": "DPBMGTLLOQRZAAAAAAATDP"
+          },
+          "plaintext": "CKLHNCENZLOOIWAIDULRGENZONTRTHEASTQTWTOSSRDYOAPPEDGARGKCFILOSBLBERLINILRLPHBJDKEUAUHURDTANIHRGZSS"
+        },
+        "best_by_telegraph": {
+          "crib_matches": 17,
+          "scores": {
+            "fwd_en_bigram": -9.496781621913422,
+            "rev_en_bigram": -9.446091032630214,
+            "german_bigram": -10.213320231658175,
+            "telegraph_coord": 12.516673015906974,
+            "lang_agnostic_struct": 2.5283225737744277
+          },
+          "meta": {
+            "route": "k3_1rot_5x20_ccw_inv",
+            "alphabet": "KRYPTOS",
+            "mode": "vig",
+            "period": 17,
+            "key": "RJZDYVYWBRNYARJCK"
+          },
+          "plaintext": "QXSXQWPCPSYGULAIIGUYLEDSTNORTJJADTZCEENEXBKEXRZPJJKSMONXGXDRAOIBETLWNCLODKDGBFYXXTOBWNWOSXBBVUXQY"
+        },
+        "best_by_lang_agnostic": {
+          "crib_matches": 17,
+          "scores": {
+            "fwd_en_bigram": -9.149661496249403,
+            "rev_en_bigram": -9.148365996898093,
+            "german_bigram": -8.762336325880668,
+            "telegraph_coord": 0.5967123287671232,
+            "lang_agnostic_struct": 9.175836922057755
+          },
+          "meta": {
+            "route": "k3_1rot_11x9_ccw",
+            "alphabet": "KRYPTOS",
+            "mode": "varbeau",
+            "period": 23,
+            "key": "YROBQVKSFWTKKKKKKAYHAET"
+          },
+          "plaintext": "JZTQQYOKRYZTFBLETRHRHRAUVOOWTHEASTYDZTRBYDZLBALKZRLGKSRDKAWSGFBBERLIRCLOZKLASFRNTQSROOBWGZTQBARZM"
+        }
+      },
+      "columnar_w2_7_p2_12": {
+        "evaluated": 780384,
+        "max_crib": 17,
+        "max_crib_p2_12": 17,
+        "best_by_crib": {
+          "crib_matches": 17,
+          "scores": {
+            "fwd_en_bigram": -9.526051359668381,
+            "rev_en_bigram": -9.646859287053644,
+            "german_bigram": -9.767899670302228,
+            "telegraph_coord": 3.5976567683464786,
+            "lang_agnostic_struct": 1.1834741620019298
+          },
+          "meta": {
+            "width": 7,
+            "col_order": [
+              1,
+              3,
+              0,
+              2,
+              5,
+              4,
+              6
+            ],
+            "direction": "enc",
+            "alphabet": "STD",
+            "mode": "varbeau",
+            "period": 12,
+            "key": "CFHHCACUZOHI"
+          },
+          "plaintext": "CMQDVNNTRGXJNZRRZPRQISAOTNORTUEASTBHLXXIDOEOSYCQMPXRXFWLTWRHPNHZVRHINCLOBKFHVSYHKZNJCIKTDDYKNDDAZ"
+        },
+        "best_by_crib_p2_12": {
+          "crib_matches": 17,
+          "scores": {
+            "fwd_en_bigram": -9.526051359668381,
+            "rev_en_bigram": -9.646859287053644,
+            "german_bigram": -9.767899670302228,
+            "telegraph_coord": 3.5976567683464786,
+            "lang_agnostic_struct": 1.1834741620019298
+          },
+          "meta": {
+            "width": 7,
+            "col_order": [
+              1,
+              3,
+              0,
+              2,
+              5,
+              4,
+              6
+            ],
+            "direction": "enc",
+            "alphabet": "STD",
+            "mode": "varbeau",
+            "period": 12,
+            "key": "CFHHCACUZOHI"
+          },
+          "plaintext": "CMQDVNNTRGXJNZRRZPRQISAOTNORTUEASTBHLXXIDOEOSYCQMPXRXFWLTWRHPNHZVRHINCLOBKFHVSYHKZNJCIKTDDYKNDDAZ"
+        },
+        "best_by_rev_en": {
+          "crib_matches": 8,
+          "scores": {
+            "fwd_en_bigram": -7.503850652786633,
+            "rev_en_bigram": -7.314737461303429,
+            "german_bigram": -7.341284469253081,
+            "telegraph_coord": 2.2455932601564417,
+            "lang_agnostic_struct": 2.730361289971556
+          },
+          "meta": {
+            "width": 7,
+            "col_order": [
+              2,
+              3,
+              4,
+              6,
+              0,
+              1,
+              5
+            ],
+            "direction": "dec",
+            "alphabet": "STD",
+            "mode": "varbeau",
+            "period": 7,
+            "key": "ADABAMI"
+          },
+          "plaintext": "QSRDTECJTAKTNTSTCUVXSQYKYPGRTUEAYTBWOULNSITIAEBAEOZUHFJHSEHXNAHSEULIGSKIKQWDMGLGGAWANOIAINARRDNDA"
+        },
+        "best_by_german": {
+          "crib_matches": 9,
+          "scores": {
+            "fwd_en_bigram": -7.387695950783302,
+            "rev_en_bigram": -7.343791942225242,
+            "german_bigram": -7.240035957654739,
+            "telegraph_coord": 1.0,
+            "lang_agnostic_struct": 4.81190130490812
+          },
+          "meta": {
+            "width": 7,
+            "col_order": [
+              2,
+              4,
+              5,
+              0,
+              1,
+              6,
+              3
+            ],
+            "direction": "enc",
+            "alphabet": "KRYPTOS",
+            "mode": "varbeau",
+            "period": 6,
+            "key": "EBYODU"
+          },
+          "plaintext": "QPSOSDEBVOSASCGMCAGISEAHYZIGODEAUQLRICHDIKFPEMHASAMETPNGCNKMIRNTJROJNKLOUKDIAIJEZEBUESOBAEVFISZCE"
+        },
+        "best_by_telegraph": {
+          "crib_matches": 13,
+          "scores": {
+            "fwd_en_bigram": -8.976049002057602,
+            "rev_en_bigram": -9.189094544669329,
+            "german_bigram": -9.402341941440762,
+            "telegraph_coord": 10.949840109968832,
+            "lang_agnostic_struct": 1.8102188992547188
+          },
+          "meta": {
+            "width": 6,
+            "col_order": [
+              0,
+              3,
+              1,
+              5,
+              2,
+              4
+            ],
+            "direction": "enc",
+            "alphabet": "STD",
+            "mode": "varbeau",
+            "period": 11,
+            "key": "EGKDNSECNDB"
+          },
+          "plaintext": "VGSCCNRWJVXKBLEKGOWWJNRGTNFKTHYKSEANNSHMNMTURXPOBMKZXWGHGCWXIFUBEDLINCLOOBWRSPOEXRCXYGEJXKAVDOSIX"
+        },
+        "best_by_lang_agnostic": {
+          "crib_matches": 6,
+          "scores": {
+            "fwd_en_bigram": -8.821517389059148,
+            "rev_en_bigram": -8.814405624827257,
+            "german_bigram": -8.243516277424575,
+            "telegraph_coord": 2.695593260156442,
+            "lang_agnostic_struct": 8.971180413383376
+          },
+          "meta": {
+            "width": 5,
+            "col_order": [
+              2,
+              3,
+              4,
+              1,
+              0
+            ],
+            "direction": "dec",
+            "alphabet": "STD",
+            "mode": "vig",
+            "period": 6,
+            "key": "ABADDC"
+          },
+          "plaintext": "BRRHTZQZDXCRCFIFTIWCLQBIUNORMJSRACHZSTZGIIHLTRDSTZHKHRWFRDSXOOIMWVQCYHLOCMERSHBRROQDSJLUKOBEZFGMW"
+        }
+      },
+      "columnar_w2_6_std_vig_matched": {
+        "evaluated": 19184,
+        "max_crib": 15,
+        "max_crib_p2_12": 15,
+        "best_by_crib": {
+          "crib_matches": 15,
+          "scores": {
+            "fwd_en_bigram": -8.508379205465102,
+            "rev_en_bigram": -8.57270534726638,
+            "german_bigram": -8.699633104747946,
+            "telegraph_coord": 7.030976394691189,
+            "lang_agnostic_struct": 4.885934228860069
+          },
+          "meta": {
+            "width": 6,
+            "col_order": [
+              3,
+              0,
+              2,
+              1,
+              4,
+              5
+            ],
+            "direction": "dec",
+            "alphabet": "STD",
+            "mode": "vig",
+            "period": 10,
+            "key": "CGRJBFBNWE"
+          },
+          "plaintext": "RTWIJGWMFWEIIBEXMFOALEASCNHRTHEMFLPPVDEWOBTAHPUTTOBBAFELTHPTXNUBEJLJOCUOCKIDAEXKRXKBUNZPJXNMFAHJX"
+        },
+        "best_by_crib_p2_12": {
+          "crib_matches": 15,
+          "scores": {
+            "fwd_en_bigram": -8.508379205465102,
+            "rev_en_bigram": -8.57270534726638,
+            "german_bigram": -8.699633104747946,
+            "telegraph_coord": 7.030976394691189,
+            "lang_agnostic_struct": 4.885934228860069
+          },
+          "meta": {
+            "width": 6,
+            "col_order": [
+              3,
+              0,
+              2,
+              1,
+              4,
+              5
+            ],
+            "direction": "dec",
+            "alphabet": "STD",
+            "mode": "vig",
+            "period": 10,
+            "key": "CGRJBFBNWE"
+          },
+          "plaintext": "RTWIJGWMFWEIIBEXMFOALEASCNHRTHEMFLPPVDEWOBTAHPUTTOBBAFELTHPTXNUBEJLJOCUOCKIDAEXKRXKBUNZPJXNMFAHJX"
+        },
+        "best_by_rev_en": {
+          "crib_matches": 7,
+          "scores": {
+            "fwd_en_bigram": -7.914331775747585,
+            "rev_en_bigram": -7.659097154229118,
+            "german_bigram": -8.702588544872016,
+            "telegraph_coord": 1.0,
+            "lang_agnostic_struct": 2.9064947820329166
+          },
+          "meta": {
+            "width": 6,
+            "col_order": [
+              2,
+              1,
+              0,
+              4,
+              5,
+              3
+            ],
+            "direction": "enc",
+            "alphabet": "STD",
+            "mode": "vig",
+            "period": 5,
+            "key": "DFIFG"
+          },
+          "plaintext": "ZCUYTVRCUDLMDDORVMYECKAGTNOFMZIJJVCWKNIOTNOBPYWPJYHOOOVFOWLMNRGBERBPFNCYSNNHLTNIYFMEAJISEEPNHAFEM"
+        },
+        "best_by_german": {
+          "crib_matches": 8,
+          "scores": {
+            "fwd_en_bigram": -7.952789090288253,
+            "rev_en_bigram": -7.95364634567158,
+            "german_bigram": -7.669024498282313,
+            "telegraph_coord": 3.995593260156442,
+            "lang_agnostic_struct": 2.2168443102627116
+          },
+          "meta": {
+            "width": 5,
+            "col_order": [
+              3,
+              2,
+              4,
+              1,
+              0
+            ],
+            "direction": "dec",
+            "alphabet": "STD",
+            "mode": "vig",
+            "period": 6,
+            "key": "BSAHBC"
+          },
+          "plaintext": "AAKKVZPLATERFKIBVUJLLMJCTWOITJRAFTJZRHUCKILPTNFRTIHGSIVOROFXNXPBYVPGDDNOMKENUZIARKERRSLGWOANISIMV"
+        },
+        "best_by_telegraph": {
+          "crib_matches": 13,
+          "scores": {
+            "fwd_en_bigram": -8.57452319653595,
+            "rev_en_bigram": -8.680673098460938,
+            "german_bigram": -8.858066372144965,
+            "telegraph_coord": 8.350254898862762,
+            "lang_agnostic_struct": 1.3008499671355267
+          },
+          "meta": {
+            "width": 6,
+            "col_order": [
+              0,
+              3,
+              2,
+              4,
+              1,
+              5
+            ],
+            "direction": "enc",
+            "alphabet": "STD",
+            "mode": "vig",
+            "period": 11,
+            "key": "JIQDEBJPFGI"
+          },
+          "plaintext": "ISSWLUEFRMOXNLYTNBFEAEESTHORGQGBJTZMAVXNVUDGIDSRQDBERNTZLONOPNZBESLVUCLHCKLNFIXVLQFOVOZVRKDHMAJZW"
+        },
+        "best_by_lang_agnostic": {
+          "crib_matches": 6,
+          "scores": {
+            "fwd_en_bigram": -8.821517389059148,
+            "rev_en_bigram": -8.814405624827257,
+            "german_bigram": -8.243516277424575,
+            "telegraph_coord": 2.695593260156442,
+            "lang_agnostic_struct": 8.971180413383376
+          },
+          "meta": {
+            "width": 5,
+            "col_order": [
+              2,
+              3,
+              4,
+              1,
+              0
+            ],
+            "direction": "dec",
+            "alphabet": "STD",
+            "mode": "vig",
+            "period": 6,
+            "key": "ABADDC"
+          },
+          "plaintext": "BRRHTZQZDXCRCFIFTIWCLQBIUNORMJSRACHZSTZGIIHLTRDSTZHKHRWFRDSXOOIMWVQCYHLOCMERSHBRROQDSJLUKOBEZFGMW"
+        }
+      }
+    }
+  },
+  "part_a_reversed_k4_mirror_cribs": {
+    "label": "K4_reversed_mirror_cribs",
+    "families": {
+      "single_periodic_p1_26": {
+        "evaluated": 156,
+        "max_crib": 23,
+        "max_crib_p2_12": 13,
+        "best_by_crib": {
+          "crib_matches": 23,
+          "scores": {
+            "fwd_en_bigram": -9.495606392679834,
+            "rev_en_bigram": -9.41256461953728,
+            "german_bigram": -9.056155880859437,
+            "telegraph_coord": 3.6502548988627623,
+            "lang_agnostic_struct": 1.996448362796626
+          },
+          "meta": {
+            "alphabet": "STD",
+            "mode": "vig",
+            "period": 26,
+            "key": "OKGLKYUMAAAZAKCGYYCDCZLANR"
+          },
+          "plaintext": "DQWZUWGIHUKHITADVZXHBHLKCOLCNILREBBFNJWQGXWNIGRBLZMTQIMFZUWHWTOTSAEHTRONTSAFJKNVCAEUHZUHGPXESLMDM"
+        },
+        "best_by_crib_p2_12": {
+          "crib_matches": 13,
+          "scores": {
+            "fwd_en_bigram": -7.943976572329828,
+            "rev_en_bigram": -8.000845898826155,
+            "german_bigram": -8.169933316336904,
+            "telegraph_coord": 1.0,
+            "lang_agnostic_struct": 2.5739201394107734
+          },
+          "meta": {
+            "alphabet": "STD",
+            "mode": "beau",
+            "period": 11,
+            "key": "KUKGEDGBLGC"
+          },
+          "plaintext": "TUIWAJGHEMSEMHEVKJCBDWOKVBFRNIQREXTFTWHGTIMRALRGIEHRHOKULSQLHNNTOSEHTRONLKABGJTFYTPOAAMVEGNSKMWAX"
+        },
+        "best_by_rev_en": {
+          "crib_matches": 13,
+          "scores": {
+            "fwd_en_bigram": -7.943976572329828,
+            "rev_en_bigram": -8.000845898826155,
+            "german_bigram": -8.169933316336904,
+            "telegraph_coord": 1.0,
+            "lang_agnostic_struct": 2.5739201394107734
+          },
+          "meta": {
+            "alphabet": "STD",
+            "mode": "beau",
+            "period": 11,
+            "key": "KUKGEDGBLGC"
+          },
+          "plaintext": "TUIWAJGHEMSEMHEVKJCBDWOKVBFRNIQREXTFTWHGTIMRALRGIEHRHOKULSQLHNNTOSEHTRONLKABGJTFYTPOAAMVEGNSKMWAX"
+        },
+        "best_by_german": {
+          "crib_matches": 17,
+          "scores": {
+            "fwd_en_bigram": -7.968227558458762,
+            "rev_en_bigram": -8.066268260600111,
+            "german_bigram": -7.818554803330406,
+            "telegraph_coord": 3.5,
+            "lang_agnostic_struct": 3.034725531509305
+          },
+          "meta": {
+            "alphabet": "KRYPTOS",
+            "mode": "varbeau",
+            "period": 16,
+            "key": "KAXUPXEKSOJLIEUX"
+          },
+          "plaintext": "RHAUHNMUQKJTTUTHTOWUGEBKCLICNILRYKSAVGBAUIEBIRZOWSWUHTLQVEDUFIKTSAEHTROQYSAPFNPDIXPREISHNDHVDFUSO"
+        },
+        "best_by_telegraph": {
+          "crib_matches": 13,
+          "scores": {
+            "fwd_en_bigram": -9.6713319672433,
+            "rev_en_bigram": -9.560224296372471,
+            "german_bigram": -10.022252621652466,
+            "telegraph_coord": 7.480976394691188,
+            "lang_agnostic_struct": 2.461253526940294
+          },
+          "meta": {
+            "alphabet": "KRYPTOS",
+            "mode": "vig",
+            "period": 14,
+            "key": "EROYDRKYKKYOBY"
+          },
+          "plaintext": "JSTXRQANHUXBABXIZVIZDEWKRALJNPLRMMBDNIUYABDJUHQSWWZKCRXMOOIYGPOTSKEHNRCNLZAEWSBFGFWTWJJFPTXPURXPW"
+        },
+        "best_by_lang_agnostic": {
+          "crib_matches": 17,
+          "scores": {
+            "fwd_en_bigram": -8.986072158051481,
+            "rev_en_bigram": -8.945911970848996,
+            "german_bigram": -9.428325648490457,
+            "telegraph_coord": 1.0,
+            "lang_agnostic_struct": 4.9932022542582715
+          },
+          "meta": {
+            "alphabet": "KRYPTOS",
+            "mode": "vig",
+            "period": 17,
+            "key": "WYIRMUKRABCEYKYYO"
+          },
+          "plaintext": "TOQZNKAQAGLYGDAHZRWECUYKYOLCNYVRKHEDTHOFICHCLOYAUWQPCLOYUSNWIUQTSXEHTRONTSLEJKZRGLPTPQNZFGPOQQMZQ"
+        }
+      },
+      "physical_4x31_routes": {
+        "evaluated": 4836,
+        "max_crib": 24,
+        "max_crib_p2_12": 15,
+        "best_by_crib": {
+          "crib_matches": 24,
+          "scores": {
+            "fwd_en_bigram": -9.001286596030447,
+            "rev_en_bigram": -9.146164707606491,
+            "german_bigram": -9.352612432998512,
+            "telegraph_coord": 0.9254794520547944,
+            "lang_agnostic_struct": 2.474608245238795
+          },
+          "meta": {
+            "route": "4x31_diag_inv",
+            "alphabet": "STD",
+            "mode": "beau",
+            "period": 26,
+            "key": "DICDHZFHAAAHMKYOZTLQDRTCUK"
+          },
+          "plaintext": "YDKWQZVHGSRIGVMTMGLWUVJKCOLCNILREBMYWNCHFEDOSBCJLRBLZSMKPMPQZPPTSAEHTRONTSAEPOAYCEPQMTQJKWLWERISX"
+        },
+        "best_by_crib_p2_12": {
+          "crib_matches": 15,
+          "scores": {
+            "fwd_en_bigram": -9.467015513605165,
+            "rev_en_bigram": -9.422218277596315,
+            "german_bigram": -10.088643686110718,
+            "telegraph_coord": 3.8444093902325953,
+            "lang_agnostic_struct": 2.1409981449063222
+          },
+          "meta": {
+            "route": "4x31_row_rU_cL_inv",
+            "alphabet": "STD",
+            "mode": "vig",
+            "period": 11,
+            "key": "NBJEQHHCAET"
+          },
+          "plaintext": "EJSKYLLIGJYCPHRBEYUBXMVKFOLENFGKEBTGUXUYLISHVCLHUCMYWVGXDJOACLOTSAEZTGONTSHQRTHUYTMQXKZNJJGBJFMRV"
+        },
+        "best_by_rev_en": {
+          "crib_matches": 13,
+          "scores": {
+            "fwd_en_bigram": -7.930601577474623,
+            "rev_en_bigram": -7.768551675499808,
+            "german_bigram": -7.820436646619284,
+            "telegraph_coord": 1.0,
+            "lang_agnostic_struct": 1.9018585349777852
+          },
+          "meta": {
+            "route": "4x31_diag_inv",
+            "alphabet": "KRYPTOS",
+            "mode": "varbeau",
+            "period": 20,
+            "key": "KKKQPAEKJMACPAPCKKKK"
+          },
+          "plaintext": "FFSBTHEAEAWBJDUONNAUJWKKCTLGNHTXEQBMEUKDTKWSADNIOCEBHRWGSNQRBLLZXASHPRONPSAEFWDKAZSDAFERDCIHXOTLO"
+        },
+        "best_by_german": {
+          "crib_matches": 17,
+          "scores": {
+            "fwd_en_bigram": -7.968227558458762,
+            "rev_en_bigram": -8.066268260600111,
+            "german_bigram": -7.818554803330406,
+            "telegraph_coord": 3.5,
+            "lang_agnostic_struct": 3.034725531509305
+          },
+          "meta": {
+            "route": "4x31_row_rD_cL",
+            "alphabet": "KRYPTOS",
+            "mode": "varbeau",
+            "period": 16,
+            "key": "KAXUPXEKSOJLIEUX"
+          },
+          "plaintext": "RHAUHNMUQKJTTUTHTOWUGEBKCLICNILRYKSAVGBAUIEBIRZOWSWUHTLQVEDUFIKTSAEHTROQYSAPFNPDIXPREISHNDHVDFUSO"
+        },
+        "best_by_telegraph": {
+          "crib_matches": 21,
+          "scores": {
+            "fwd_en_bigram": -10.083086136927273,
+            "rev_en_bigram": -10.061775387840036,
+            "german_bigram": -10.338087989172383,
+            "telegraph_coord": 11.54984010996883,
+            "lang_agnostic_struct": 1.6416130394037063
+          },
+          "meta": {
+            "route": "4x31_col_cL_rU_inv",
+            "alphabet": "STD",
+            "mode": "varbeau",
+            "period": 25,
+            "key": "EUMCHDZXNAAAAZVQNXTXGEUML"
+          },
+          "plaintext": "FAGQJXGDPXDKZSTVJADXFWDFZOLCNILREBBAEUJYJXTYQVFCUWXTQSXWRKDRWFOTSAEHTRONTSAQPZPHXITXSSWSFKLSYEIUV"
+        },
+        "best_by_lang_agnostic": {
+          "crib_matches": 18,
+          "scores": {
+            "fwd_en_bigram": -9.500180150887159,
+            "rev_en_bigram": -9.534568871970354,
+            "german_bigram": -8.952789260987306,
+            "telegraph_coord": 0.9254794520547944,
+            "lang_agnostic_struct": 8.720079397994287
+          },
+          "meta": {
+            "route": "4x31_antidiag",
+            "alphabet": "STD",
+            "mode": "vig",
+            "period": 18,
+            "key": "MSUHAJMLFILJDBFFSY"
+          },
+          "plaintext": "YKHTNBFNNGEJYUJFBVFBCNMKCOLPUJLOEBSSVEYNGJZSZTZBPYUJFBZBCBJRTROTSAYHFRONTSAEUUFWDNJRNZRLCKDMTKFEU"
+        }
+      },
+      "k3_analog_routes": {
+        "evaluated": 21684,
+        "max_crib": 24,
+        "max_crib_p2_12": 15,
+        "best_by_crib": {
+          "crib_matches": 24,
+          "scores": {
+            "fwd_en_bigram": -9.15959754900818,
+            "rev_en_bigram": -9.051390592137173,
+            "german_bigram": -9.10870134033084,
+            "telegraph_coord": 5.700254898862762,
+            "lang_agnostic_struct": 4.202300412980694
+          },
+          "meta": {
+            "route": "k3_1rot_9x11_ccw",
+            "alphabet": "KRYPTOS",
+            "mode": "beau",
+            "period": 26,
+            "key": "JGBIVYNJKKKJZHOLNSHPAMELHK"
+          },
+          "plaintext": "JKSXJYVYOJWUNBNVOSMNVFQKCOLCNILREBNYVCKDCENEDEDNHWCZOWCKZXZZOKLTSAEHTRONTSAEGHMSNIHFPWMUZPYUOWSXR"
+        },
+        "best_by_crib_p2_12": {
+          "crib_matches": 15,
+          "scores": {
+            "fwd_en_bigram": -8.697493480815744,
+            "rev_en_bigram": -8.994258417193826,
+            "german_bigram": -9.137625443429659,
+            "telegraph_coord": 1.0,
+            "lang_agnostic_struct": 2.802197210349732
+          },
+          "meta": {
+            "route": "k3_2rot_9x11cw_11x9cw",
+            "alphabet": "STD",
+            "mode": "varbeau",
+            "period": 12,
+            "key": "RNLMRNUEYQVB"
+          },
+          "plaintext": "NHZNBEOSVEBLWYMEFYCJZRNTCEGCHCLREBNTFGHFHFDUWKZLQMHMKWEKNTDBNVYRSAEHTJONQSAWNHEDVJEDUVRTYHUYCAXBI"
+        },
+        "best_by_rev_en": {
+          "crib_matches": 15,
+          "scores": {
+            "fwd_en_bigram": -7.53898002324308,
+            "rev_en_bigram": -7.34312106066628,
+            "german_bigram": -7.882188941297849,
+            "telegraph_coord": 1.0,
+            "lang_agnostic_struct": 2.254540088711082
+          },
+          "meta": {
+            "route": "k3_1rot_10x10_ccw_inv",
+            "alphabet": "STD",
+            "mode": "vig",
+            "period": 19,
+            "key": "AAAAJXMABJIMJMOSASG"
+          },
+          "plaintext": "HBNSRLAZTIYPIEIETSEAOFPKCOTCXULZEIHIDAIKOLHWYDONVSLCHWECSKCURJUGSKEHXRYNTSAEBFTUSOTKPAXNOVACWODTN"
+        },
+        "best_by_german": {
+          "crib_matches": 13,
+          "scores": {
+            "fwd_en_bigram": -7.390158618160981,
+            "rev_en_bigram": -7.441589680109705,
+            "german_bigram": -7.263709756923301,
+            "telegraph_coord": 1.0,
+            "lang_agnostic_struct": 5.532443731496013
+          },
+          "meta": {
+            "route": "k3_2rot_8x13ccw_7x14cw_inv",
+            "alphabet": "KRYPTOS",
+            "mode": "beau",
+            "period": 13,
+            "key": "RHFRRHCRGFKDH"
+          },
+          "plaintext": "ISIRSPCUYSOJASWBOWDCTKBEOTYCNIRREBHEKATEGUSOGSDRKRGVUNGSFZSDEAATSAOSQRKFHSAEFTNRSGRGNRCTNOLNDMEAO"
+        },
+        "best_by_telegraph": {
+          "crib_matches": 15,
+          "scores": {
+            "fwd_en_bigram": -9.052415546359137,
+            "rev_en_bigram": -9.080079522306248,
+            "german_bigram": -9.59106464999706,
+            "telegraph_coord": 14.015893008014961,
+            "lang_agnostic_struct": 2.2778711892364005
+          },
+          "meta": {
+            "route": "k3_2rot_5x20ccw_10x10ccw_inv",
+            "alphabet": "KRYPTOS",
+            "mode": "vig",
+            "period": 19,
+            "key": "KKKKTWTIKSGGHOOEMKQ"
+          },
+          "plaintext": "WZFFGSWEVLAKSOXICUGHGXKKCFLCZWLRMBNBQAIBJHJXYMSIXXFUQXAAPGMNTRNTEKEHBAOKTSAEWBZSIXBYBYSNHKXSTIDFT"
+        },
+        "best_by_lang_agnostic": {
+          "crib_matches": 17,
+          "scores": {
+            "fwd_en_bigram": -9.171693566966937,
+            "rev_en_bigram": -9.188596666696585,
+            "german_bigram": -8.50469924352167,
+            "telegraph_coord": 0.5967123287671232,
+            "lang_agnostic_struct": 10.8611357905698
+          },
+          "meta": {
+            "route": "k3_1rot_11x9_cw",
+            "alphabet": "KRYPTOS",
+            "mode": "varbeau",
+            "period": 23,
+            "key": "QBORYTEAHYAKKKKKKTWFSKV"
+          },
+          "plaintext": "MZRABQTZGWBOORSQTNRFSALKZOLCRILREBBFGSWAKDRSKGLRZKLABLZDYBRTZDYTSAEHTWOOVUARHRHRTELBFTZYRKOYQQTZJ"
+        }
+      },
+      "columnar_w2_7_p2_12": {
+        "evaluated": 780384,
+        "max_crib": 17,
+        "max_crib_p2_12": 17,
+        "best_by_crib": {
+          "crib_matches": 17,
+          "scores": {
+            "fwd_en_bigram": -9.365742362338834,
+            "rev_en_bigram": -9.626301780789806,
+            "german_bigram": -9.248613665396297,
+            "telegraph_coord": 3.8444093902325953,
+            "lang_agnostic_struct": 1.1539768250317248
+          },
+          "meta": {
+            "width": 7,
+            "col_order": [
+              4,
+              6,
+              0,
+              1,
+              5,
+              2,
+              3
+            ],
+            "direction": "dec",
+            "alphabet": "KRYPTOS",
+            "mode": "vig",
+            "period": 12,
+            "key": "BUPIDRDAKVDA"
+          },
+          "plaintext": "DIKLLNZWUXXKBURYDJZZTKJIGOLCNILAEBIUVVDSGZCKFCWWYGQBHQUSFPXXSEQTIAEHSTONTSWENVRBKLPOZEHNOMIBSCUPN"
+        },
+        "best_by_crib_p2_12": {
+          "crib_matches": 17,
+          "scores": {
+            "fwd_en_bigram": -9.365742362338834,
+            "rev_en_bigram": -9.626301780789806,
+            "german_bigram": -9.248613665396297,
+            "telegraph_coord": 3.8444093902325953,
+            "lang_agnostic_struct": 1.1539768250317248
+          },
+          "meta": {
+            "width": 7,
+            "col_order": [
+              4,
+              6,
+              0,
+              1,
+              5,
+              2,
+              3
+            ],
+            "direction": "dec",
+            "alphabet": "KRYPTOS",
+            "mode": "vig",
+            "period": 12,
+            "key": "BUPIDRDAKVDA"
+          },
+          "plaintext": "DIKLLNZWUXXKBURYDJZZTKJIGOLCNILAEBIUVVDSGZCKFCWWYGQBHQUSFPXXSEQTIAEHSTONTSWENVRBKLPOZEHNOMIBSCUPN"
+        },
+        "best_by_rev_en": {
+          "crib_matches": 7,
+          "scores": {
+            "fwd_en_bigram": -7.5554806392387475,
+            "rev_en_bigram": -7.145278190981916,
+            "german_bigram": -8.132233035381264,
+            "telegraph_coord": 5.850254898862762,
+            "lang_agnostic_struct": 2.208202015409025
+          },
+          "meta": {
+            "width": 6,
+            "col_order": [
+              0,
+              1,
+              5,
+              2,
+              4,
+              3
+            ],
+            "direction": "enc",
+            "alphabet": "KRYPTOS",
+            "mode": "beau",
+            "period": 5,
+            "key": "PEBRR"
+          },
+          "plaintext": "YTNYXAMGTUSXFNNOSRSLPZOFDTLTBKLQPSHOETILVOTRAUOPNMIYXYZSECEVYQNSSMETTWUVTJAWLEVHPEGEHEMRERWOOIDID"
+        },
+        "best_by_german": {
+          "crib_matches": 11,
+          "scores": {
+            "fwd_en_bigram": -7.852194554287228,
+            "rev_en_bigram": -7.878846998048649,
+            "german_bigram": -7.412656156507249,
+            "telegraph_coord": 1.0,
+            "lang_agnostic_struct": 2.890018515193678
+          },
+          "meta": {
+            "width": 7,
+            "col_order": [
+              1,
+              3,
+              4,
+              0,
+              2,
+              5,
+              6
+            ],
+            "direction": "enc",
+            "alphabet": "KRYPTOS",
+            "mode": "varbeau",
+            "period": 9,
+            "key": "TAYIYCKDP"
+          },
+          "plaintext": "EUMFSYLCCDRDSWCKBSATMKSVRZLTMIHHEAHCRKNSILROFLEHDRZSTEFFEDSCVZPTRYEHTROMTSUTCITEICFAVFNMMGRRAMZIX"
+        },
+        "best_by_telegraph": {
+          "crib_matches": 4,
+          "scores": {
+            "fwd_en_bigram": -7.883795794632824,
+            "rev_en_bigram": -7.76564517571907,
+            "german_bigram": -8.539101337937431,
+            "telegraph_coord": 10.7,
+            "lang_agnostic_struct": 3.1744641668739346
+          },
+          "meta": {
+            "width": 7,
+            "col_order": [
+              5,
+              3,
+              2,
+              4,
+              0,
+              6,
+              1
+            ],
+            "direction": "dec",
+            "alphabet": "STD",
+            "mode": "beau",
+            "period": 4,
+            "key": "JFED"
+          },
+          "plaintext": "ANLBPOOLIMVSJPOSOMUBOMKOMWUMNYGEQBTKDSUDPAQPICIDNNHYDGKCRRRHKYDTPXUTPAYMNQATBSUDENYSSEWERXQOVCSNG"
+        },
+        "best_by_lang_agnostic": {
+          "crib_matches": 9,
+          "scores": {
+            "fwd_en_bigram": -8.474958890831816,
+            "rev_en_bigram": -8.407937549459032,
+            "german_bigram": -8.517491625174989,
+            "telegraph_coord": 1.0,
+            "lang_agnostic_struct": 9.604745988676
+          },
+          "meta": {
+            "width": 3,
+            "col_order": [
+              0,
+              1,
+              2
+            ],
+            "direction": "enc",
+            "alphabet": "KRYPTOS",
+            "mode": "varbeau",
+            "period": 7,
+            "key": "ARTKKCM"
+          },
+          "plaintext": "BREUIZLQTVVNYZYLRKSIIGHAVFLCIIYROJPYRHTKSTETFIIKVSFXQTIERYRFOKOFRGUHVROETZTETTETAZIBESTRQKKVAZOUL"
+        }
+      },
+      "columnar_w2_6_std_vig_matched": {
+        "evaluated": 19184,
+        "max_crib": 16,
+        "max_crib_p2_12": 16,
+        "best_by_crib": {
+          "crib_matches": 16,
+          "scores": {
+            "fwd_en_bigram": -8.957251884095712,
+            "rev_en_bigram": -8.667812572802221,
+            "german_bigram": -8.81471713905573,
+            "telegraph_coord": 3.6502548988627623,
+            "lang_agnostic_struct": 3.6930700267249468
+          },
+          "meta": {
+            "width": 5,
+            "col_order": [
+              1,
+              4,
+              3,
+              2,
+              0
+            ],
+            "direction": "dec",
+            "alphabet": "STD",
+            "mode": "vig",
+            "period": 12,
+            "key": "CABQGXHJLIAB"
+          },
+          "plaintext": "ZRPKXETKXYFBUDVSEWNBAWOKNOTCEILRHBZASKSWFKZRIMUMUTGULCOXVHZOMIPUSAWHTFOBTSAEDULWGLLPLKWPDLUQLKWNI"
+        },
+        "best_by_crib_p2_12": {
+          "crib_matches": 16,
+          "scores": {
+            "fwd_en_bigram": -8.957251884095712,
+            "rev_en_bigram": -8.667812572802221,
+            "german_bigram": -8.81471713905573,
+            "telegraph_coord": 3.6502548988627623,
+            "lang_agnostic_struct": 3.6930700267249468
+          },
+          "meta": {
+            "width": 5,
+            "col_order": [
+              1,
+              4,
+              3,
+              2,
+              0
+            ],
+            "direction": "dec",
+            "alphabet": "STD",
+            "mode": "vig",
+            "period": 12,
+            "key": "CABQGXHJLIAB"
+          },
+          "plaintext": "ZRPKXETKXYFBUDVSEWNBAWOKNOTCEILRHBZASKSWFKZRIMUMUTGULCOXVHZOMIPUSAWHTFOBTSAEDULWGLLPLKWPDLUQLKWNI"
+        },
+        "best_by_rev_en": {
+          "crib_matches": 9,
+          "scores": {
+            "fwd_en_bigram": -7.56204891149486,
+            "rev_en_bigram": -7.62818260890473,
+            "german_bigram": -7.6449524306962875,
+            "telegraph_coord": 1.0,
+            "lang_agnostic_struct": 4.038685257845296
+          },
+          "meta": {
+            "width": 6,
+            "col_order": [
+              1,
+              2,
+              5,
+              4,
+              3,
+              0
+            ],
+            "direction": "dec",
+            "alphabet": "STD",
+            "mode": "vig",
+            "period": 6,
+            "key": "AQTOFF"
+          },
+          "plaintext": "IBAERTLKEWUIOMGSUWSURZFABOKDZILENBNDUKDCNRHERCLVGRWHEDOEMDNYXUGXLPOQTROGUSAIRFRNANOEKMCNJOBTWRNVO"
+        },
+        "best_by_german": {
+          "crib_matches": 9,
+          "scores": {
+            "fwd_en_bigram": -7.56204891149486,
+            "rev_en_bigram": -7.62818260890473,
+            "german_bigram": -7.6449524306962875,
+            "telegraph_coord": 1.0,
+            "lang_agnostic_struct": 4.038685257845296
+          },
+          "meta": {
+            "width": 6,
+            "col_order": [
+              1,
+              2,
+              5,
+              4,
+              3,
+              0
+            ],
+            "direction": "dec",
+            "alphabet": "STD",
+            "mode": "vig",
+            "period": 6,
+            "key": "AQTOFF"
+          },
+          "plaintext": "IBAERTLKEWUIOMGSUWSURZFABOKDZILENBNDUKDCNRHERCLVGRWHEDOEMDNYXUGXLPOQTROGUSAIRFRNANOEKMCNJOBTWRNVO"
+        },
+        "best_by_telegraph": {
+          "crib_matches": 10,
+          "scores": {
+            "fwd_en_bigram": -9.723200059482226,
+            "rev_en_bigram": -9.536663769638428,
+            "german_bigram": -9.442630646995658,
+            "telegraph_coord": 8.341372460069756,
+            "lang_agnostic_struct": 2.865399173773008
+          },
+          "meta": {
+            "width": 3,
+            "col_order": [
+              2,
+              0,
+              1
+            ],
+            "direction": "enc",
+            "alphabet": "STD",
+            "mode": "vig",
+            "period": 6,
+            "key": "JNNJFG"
+          },
+          "plaintext": "THUXXRUXMKTZNQXRUMAGBBMKCOVJPILOEBVOZWMXKGMAARPDNXFJRMXCIWWFSUKIJUVHXUOENSGGWCZYGQZKHGFELLNSBCBIB"
+        },
+        "best_by_lang_agnostic": {
+          "crib_matches": 6,
+          "scores": {
+            "fwd_en_bigram": -9.283562379351846,
+            "rev_en_bigram": -8.999918618446843,
+            "german_bigram": -9.875495639847244,
+            "telegraph_coord": 5.910533480675245,
+            "lang_agnostic_struct": 8.287384674705237
+          },
+          "meta": {
+            "width": 4,
+            "col_order": [
+              0,
+              2,
+              3,
+              1
+            ],
+            "direction": "enc",
+            "alphabet": "STD",
+            "mode": "vig",
+            "period": 2,
+            "key": "MI"
+          },
+          "plaintext": "FWVAHVDLMFWCKWXOGJJOWTUMCUOCQRKRJTKMHRGICYEDPGIPYCIYXCYEDXODOCELGFEXTKVGPSIMRPUXHFWVXRGKHCDJPDZGF"
+        }
+      }
+    }
+  },
+  "part_b_english_free_sa": {
+    "wide_columnar_full_crib": {
+      "lang_agnostic_struct": {
+        "total_score": 33.2246,
+        "crib_matches": 18,
+        "profile_score": 9.5764,
+        "holdout_hits": null,
+        "order": [
+          5,
+          4,
+          10,
+          9,
+          11,
+          12,
+          2,
+          3,
+          8,
+          0,
+          7,
+          1,
+          6
+        ],
+        "key": "YJGNQDMRBVNND",
+        "plaintext": "VTYXQLOPMWVTQVUEYRYIMEASXNOZTHEHSTAVOFPBXTQVOYIMVOFGHBQVLRQGXUJBNRLUNCLOCOWSGPMYNJYUFSUSYJPYLDVVL",
+        "all_scores": {
+          "fwd_en_bigram": -9.547986185862863,
+          "rev_en_bigram": -9.397842015951746,
+          "german_bigram": -10.783338267604686,
+          "telegraph_coord": 3.6502548988627623,
+          "lang_agnostic_struct": 9.576361517926419
+        },
+        "width": 13,
+        "period": 13,
+        "alphabet": "STD"
+      },
+      "rev_en_bigram": {
+        "total_score": 17.7837,
+        "crib_matches": 17,
+        "profile_score": -7.2861,
+        "holdout_hits": null,
+        "order": [
+          3,
+          8,
+          2,
+          10,
+          6,
+          12,
+          9,
+          4,
+          7,
+          0,
+          11,
+          1,
+          5
+        ],
+        "key": "ECBFSHKBPNJCR",
+        "plaintext": "EACNDAGADMEHPNKAVQNKEEASTNNRTHEASTMSTROASKIIWSKHSTLIHTKCTFOEOTGJNRLINCUTQPHEIOMFTFRNWUYEPUOIOCNLG",
+        "all_scores": {
+          "fwd_en_bigram": -7.396906710571714,
+          "rev_en_bigram": -7.28605137162557,
+          "german_bigram": -7.645950602484824,
+          "telegraph_coord": 1.0,
+          "lang_agnostic_struct": 4.521626770716995
+        },
+        "width": 13,
+        "period": 13,
+        "alphabet": "KRYPTOS"
+      },
+      "german_bigram": {
+        "total_score": 18.3261,
+        "crib_matches": 17,
+        "profile_score": -7.1957,
+        "holdout_hits": null,
+        "order": [
+          3,
+          12,
+          10,
+          6,
+          7,
+          2,
+          9,
+          8,
+          5,
+          0,
+          11,
+          1,
+          4
+        ],
+        "key": "ECOFKYJVINCCU",
+        "plaintext": "EAMNUURWRMBHMNKZVAGELEASTNNRIHULSTYSPRKASRIEDTDSSZLVHTECKSTDUTZJGRLINCLGCKHHIEMFRFAKEBMEPUDIORNRR",
+        "all_scores": {
+          "fwd_en_bigram": -7.481548368549644,
+          "rev_en_bigram": -7.775609131893581,
+          "german_bigram": -7.195657034754507,
+          "telegraph_coord": 1.0,
+          "lang_agnostic_struct": 2.485824146141455
+        },
+        "width": 13,
+        "period": 13,
+        "alphabet": "KRYPTOS"
+      },
+      "telegraph_coord": {
+        "total_score": 31.985,
+        "crib_matches": 19,
+        "profile_score": 7.7444,
+        "holdout_hits": null,
+        "order": [
+          10,
+          8,
+          6,
+          13,
+          11,
+          4,
+          3,
+          0,
+          7,
+          9,
+          2,
+          1,
+          5,
+          12
+        ],
+        "key": "KERZLCKTSGTBJE",
+        "plaintext": "WZLUHROSZURULRAIXAGSLEASTNOSTHEASTIPBIVEUJJGYFGLFNIJWODEKNZRPFBEECLMNCLOVKIOBIYLRXLCUXFKZFWBKLQXE",
+        "all_scores": {
+          "fwd_en_bigram": -9.346584161326929,
+          "rev_en_bigram": -9.06347037633178,
+          "german_bigram": -9.032726856819613,
+          "telegraph_coord": 7.744409390232595,
+          "lang_agnostic_struct": 1.590659469534379
+        },
+        "width": 14,
+        "period": 14,
+        "alphabet": "KRYPTOS"
+      }
+    },
+    "weltzeituhr_24col_full_crib": {
+      "lang_agnostic_struct": {
+        "total_score": 34.724,
+        "crib_matches": 18,
+        "profile_score": 11.8831,
+        "holdout_hits": null,
+        "order": [
+          13,
+          5,
+          21,
+          22,
+          23,
+          12,
+          11,
+          1,
+          19,
+          8,
+          10,
+          7,
+          2,
+          4,
+          17,
+          3,
+          18,
+          0,
+          9,
+          16,
+          15,
+          14,
+          20,
+          6
+        ],
+        "key": "AAWIGFPQAZIF",
+        "plaintext": "SOJDLWWLBHMJKUJJVJSSLPOSTNORTREASTGFQRUHMQDTSRWBFLQRZITKTJOYTKTBPRLINCLPGKOUUDOUUUUSWDYYUKURULWUR",
+        "all_scores": {
+          "fwd_en_bigram": -9.346726489042148,
+          "rev_en_bigram": -9.270708113160506,
+          "german_bigram": -9.340787640437528,
+          "telegraph_coord": 1.0,
+          "lang_agnostic_struct": 11.883111027831081
+        },
+        "width": 24,
+        "period": 12,
+        "alphabet": "STD"
+      },
+      "rev_en_bigram": {
+        "total_score": 22.1669,
+        "crib_matches": 18,
+        "profile_score": -6.8055,
+        "holdout_hits": null,
+        "order": [
+          3,
+          5,
+          2,
+          21,
+          1,
+          12,
+          20,
+          18,
+          7,
+          16,
+          15,
+          11,
+          8,
+          19,
+          17,
+          6,
+          14,
+          4,
+          0,
+          9,
+          23,
+          10,
+          22,
+          13
+        ],
+        "key": "EACTXPASSQLA",
+        "plaintext": "NOIMEMWJWSALCBDERFOPZEASLNORTHEASTHTOSONTCVAHYOTFLRTDYTDLICIETNBEVWINGOFCKURNTEIFRJDPUSGNOPRIMRGN",
+        "all_scores": {
+          "fwd_en_bigram": -7.173304599420272,
+          "rev_en_bigram": -6.805514318180603,
+          "german_bigram": -7.513983002984911,
+          "telegraph_coord": 1.0,
+          "lang_agnostic_struct": 3.2902175915314698
+        },
+        "width": 24,
+        "period": 12,
+        "alphabet": "STD"
+      },
+      "german_bigram": {
+        "total_score": 18.1948,
+        "crib_matches": 17,
+        "profile_score": -7.2175,
+        "holdout_hits": null,
+        "order": [
+          6,
+          5,
+          7,
+          22,
+          14,
+          10,
+          18,
+          20,
+          11,
+          15,
+          9,
+          19,
+          13,
+          0,
+          17,
+          3,
+          2,
+          21,
+          23,
+          12,
+          16,
+          8,
+          1,
+          4
+        ],
+        "key": "CKUBJLUTCYRI",
+        "plaintext": "IODCITGNBIGNWOLNDUSTSEASTNOLTHEAUTOLUVZUTCTNATNFFLILMSRKSLSIPWBBHRLINGSEJKPRDMFARNISTPKOACFEOYZUM",
+        "all_scores": {
+          "fwd_en_bigram": -7.565483596202866,
+          "rev_en_bigram": -7.4958172550627555,
+          "german_bigram": -7.217540051905218,
+          "telegraph_coord": 1.0,
+          "lang_agnostic_struct": 3.6606826096090623
+        },
+        "width": 24,
+        "period": 12,
+        "alphabet": "KRYPTOS"
+      },
+      "telegraph_coord": {
+        "total_score": 34.0247,
+        "crib_matches": 18,
+        "profile_score": 15.6105,
+        "holdout_hits": null,
+        "order": [
+          23,
+          5,
+          8,
+          18,
+          2,
+          16,
+          10,
+          9,
+          15,
+          17,
+          13,
+          11,
+          6,
+          7,
+          3,
+          21,
+          14,
+          20,
+          0,
+          1,
+          12,
+          19,
+          4,
+          22
+        ],
+        "key": "GAEBXCKSAXUL",
+        "plaintext": "LOCANGKPLIYARONERUEJBEAATNORTHEASTZIAKLJTCLYWVXOZLEUWWMINSLXODFLERMINWQOUKPZZFSRUXMSTXCJNCFSIXJRL",
+        "all_scores": {
+          "fwd_en_bigram": -8.664963780232563,
+          "rev_en_bigram": -8.836509732768118,
+          "german_bigram": -8.824018392248385,
+          "telegraph_coord": 15.610533480675244,
+          "lang_agnostic_struct": 1.6279928570638964
+        },
+        "width": 24,
+        "period": 12,
+        "alphabet": "STD"
+      }
+    },
+    "holdout_berlin_to_ene": {
+      "lang_agnostic_struct": {
+        "total_score": 21.8551,
+        "crib_matches": 9,
+        "profile_score": 12.854,
+        "holdout_hits": 1,
+        "order": [
+          17,
+          7,
+          3,
+          6,
+          9,
+          18,
+          1,
+          15,
+          12,
+          11,
+          20,
+          10,
+          14,
+          23,
+          5,
+          19,
+          0,
+          21,
+          2,
+          4,
+          22,
+          13,
+          16,
+          8
+        ],
+        "key": "SNICMDNS",
+        "plaintext": "NBJVVYOTJYOSCOBJWSCSZPVOYXHEGPDAEGWMEWAADXIPNQWAXQBSOSNVVVLUPCYBEZLINCLQCKYXXXXCQQWAYXXCXXOBQDUBZ",
+        "all_scores": {
+          "fwd_en_bigram": -9.960089117712139,
+          "rev_en_bigram": -10.028098519773454,
+          "german_bigram": -10.715890417273219,
+          "telegraph_coord": 6.166673015906974,
+          "lang_agnostic_struct": 12.854008417376463
+        },
+        "kind": "weltzeituhr",
+        "width": 24,
+        "period": 8
+      },
+      "rev_en_bigram": {
+        "total_score": 5.1387,
+        "crib_matches": 9,
+        "profile_score": -7.3935,
+        "holdout_hits": 2,
+        "order": [
+          4,
+          9,
+          7,
+          12,
+          11,
+          13,
+          10,
+          6,
+          1,
+          8,
+          2,
+          3,
+          5,
+          0
+        ],
+        "key": "ARUZKDQ",
+        "plaintext": "AMSEEAGOKURHCDURFLRFKLWMTDIGEJLAADDIHNTWODKFVYHHTFYAFASACRQUKRUBERLINCAWCKEEVBCHAINTROMDNREWCYAEM",
+        "all_scores": {
+          "fwd_en_bigram": -7.430740848773624,
+          "rev_en_bigram": -7.393547186395516,
+          "german_bigram": -7.807566060205188,
+          "telegraph_coord": 3.5,
+          "lang_agnostic_struct": 3.8474028990639155
+        },
+        "kind": "columnar",
+        "width": 14,
+        "period": 7
+      },
+      "german_bigram": {
+        "total_score": 10.273,
+        "crib_matches": 11,
+        "profile_score": -7.0378,
+        "holdout_hits": 1,
+        "order": [
+          9,
+          19,
+          23,
+          4,
+          12,
+          21,
+          22,
+          18,
+          15,
+          17,
+          13,
+          20,
+          1,
+          6,
+          16,
+          0,
+          5,
+          14,
+          7,
+          11,
+          10,
+          8,
+          2,
+          3
+        ],
+        "key": "HKSAJGIV",
+        "plaintext": "ARZUSZDGEVAWSRATHEWLLACWLIHRNERXLGBEHABAGGSTFMIUTJNKEGRAGFNTROQBERLINCLOCKIDZEUFNKOEBTZUDAFDTNOLK",
+        "all_scores": {
+          "fwd_en_bigram": -7.837309399110742,
+          "rev_en_bigram": -7.783787198188533,
+          "german_bigram": -7.0378289826173015,
+          "telegraph_coord": 1.0,
+          "lang_agnostic_struct": 3.1753350188775054
+        },
+        "kind": "weltzeituhr",
+        "width": 24,
+        "period": 8
+      },
+      "telegraph_coord": {
+        "total_score": 23.1597,
+        "crib_matches": 9,
+        "profile_score": 21.4659,
+        "holdout_hits": 1,
+        "order": [
+          14,
+          16,
+          5,
+          10,
+          15,
+          7,
+          0,
+          22,
+          1,
+          6,
+          20,
+          18,
+          3,
+          4,
+          17,
+          23,
+          21,
+          2,
+          8,
+          13,
+          12,
+          11,
+          19,
+          9
+        ],
+        "key": "ICXXAGIE",
+        "plaintext": "GGRXLIGHTVZEROXNXIJVBFTDIHQRSENVIEHVPLIVCOVWWNKOTWOZNXOVSSWYJEHBERLINCLWCFNFURHYCXHDGXMWCUWJIXMFJ",
+        "all_scores": {
+          "fwd_en_bigram": -9.23223581796028,
+          "rev_en_bigram": -9.397269541253678,
+          "german_bigram": -9.715328239503465,
+          "telegraph_coord": 21.46589300801496,
+          "lang_agnostic_struct": 2.88457277663408
+        },
+        "kind": "weltzeituhr",
+        "width": 24,
+        "period": 8
+      }
+    },
+    "matched_benchmark_k4": {
+      "col_w12_p10_lang_agnostic": {
+        "total_score": 24.9671,
+        "crib_matches": 15,
+        "profile_score": 3.7956,
+        "holdout_hits": null,
+        "order": [
+          11,
+          9,
+          1,
+          8,
+          10,
+          5,
+          0,
+          6,
+          4,
+          2,
+          7,
+          3
+        ],
+        "key": "EDSBAOQCAL",
+        "plaintext": "SFSTPVKHVVOLIEWMFOWRMEAATNQSTHEAYTOWTZDTPPVHPXDPKLGHUDFSBZWJHCHBZWLINHPLCKXMPXNJCLYWDDDPPOUESKSAS",
+        "all_scores": {
+          "fwd_en_bigram": -8.79646443398474,
+          "rev_en_bigram": -8.995183298435284,
+          "german_bigram": -8.975218728490372,
+          "telegraph_coord": 2.5661453098216658,
+          "lang_agnostic_struct": 3.795608332118133
+        }
+      },
+      "col_w12_p10_rev_en": {
+        "total_score": 8.8855,
+        "crib_matches": 14,
+        "profile_score": -8.0191,
+        "holdout_hits": null,
+        "order": [
+          8,
+          0,
+          4,
+          11,
+          10,
+          7,
+          6,
+          2,
+          3,
+          9,
+          5,
+          1
+        ],
+        "key": "FSMYBHJCBW",
+        "plaintext": "BCORECRONONYVCVOSASWWECSTNZRAHEAYISICCMXRQYGQWNPAOAUTIKDLISRNKPBKDLXNDLOCCMYISCDSFGMKKPNULDECVILZ",
+        "all_scores": {
+          "fwd_en_bigram": -7.954278734543623,
+          "rev_en_bigram": -8.019091503817917,
+          "german_bigram": -8.463725084150257,
+          "telegraph_coord": 1.0,
+          "lang_agnostic_struct": 2.5985771257836463
+        }
+      },
+      "col_w12_p10_german": {
+        "total_score": 8.9967,
+        "crib_matches": 13,
+        "profile_score": -7.7505,
+        "holdout_hits": null,
+        "order": [
+          8,
+          7,
+          10,
+          11,
+          2,
+          1,
+          0,
+          6,
+          9,
+          3,
+          5,
+          4
+        ],
+        "key": "ERSYAFAKBW",
+        "plaintext": "SSAMUEAWNTEEISSRASVLXENSTNOWTHEDSVBLJISHARVNROBFJISTSIFWUCVVHTBBCFBINDBWCBQSAKMSTOTIDUSJQLUUWRRFI",
+        "all_scores": {
+          "fwd_en_bigram": -7.584975971100801,
+          "rev_en_bigram": -7.578971580316433,
+          "german_bigram": -7.750547556445005,
+          "telegraph_coord": 1.0,
+          "lang_agnostic_struct": 5.945497426462198
+        }
+      },
+      "col_w12_p10_telegraph": {
+        "total_score": 24.2836,
+        "crib_matches": 14,
+        "profile_score": 7.2969,
+        "holdout_hits": null,
+        "order": [
+          0,
+          7,
+          9,
+          2,
+          1,
+          6,
+          5,
+          4,
+          10,
+          11,
+          8,
+          3
+        ],
+        "key": "OLVIRDBDPC",
+        "plaintext": "AHVMJXPEUDBZGGZXVQDSOQAOTQORTHEAITCDQTCCZZJTRTSAFRZZKDTPFCXIAFLUKRYLVJLOCKTXMAKJGGKPXGROJGIXMNYQF",
+        "all_scores": {
+          "fwd_en_bigram": -10.113093911059515,
+          "rev_en_bigram": -10.034628489394384,
+          "german_bigram": -9.91959785159756,
+          "telegraph_coord": 7.296866805650092,
+          "lang_agnostic_struct": 2.4521972103497323
+        }
+      },
+      "w24_p12_lang_agnostic": {
+        "total_score": 30.1604,
+        "crib_matches": 17,
+        "profile_score": 7.1699,
+        "holdout_hits": null,
+        "order": [
+          13,
+          12,
+          0,
+          2,
+          23,
+          7,
+          20,
+          18,
+          19,
+          3,
+          1,
+          17,
+          21,
+          14,
+          11,
+          9,
+          4,
+          10,
+          5,
+          22,
+          15,
+          16,
+          8,
+          6
+        ],
+        "key": "AJHZGDARAWGF",
+        "plaintext": "SSHLLLWKBVVAFFEIOROULMASTNORTHEBSTKLKHMTLLNISNMBFEPUZATETNUKMSBBETLINCCPGZIXUUEJUKEPKBWKXZKLULNUR",
+        "all_scores": {
+          "fwd_en_bigram": -8.43776635734875,
+          "rev_en_bigram": -8.430773399704298,
+          "german_bigram": -8.129971584384228,
+          "telegraph_coord": 2.2455932601564417,
+          "lang_agnostic_struct": 7.1698898281916135
+        }
+      },
+      "holdout_w10_p7_lang_agnostic": {
+        "total_score": 16.7644,
+        "crib_matches": 10,
+        "profile_score": 2.7145,
+        "holdout_hits": 1,
+        "order": [
+          6,
+          9,
+          4,
+          3,
+          5,
+          1,
+          2,
+          0,
+          8,
+          7
+        ],
+        "key": "SMTMUTG",
+        "plaintext": "UOPBHZIPLBNZUAEXIIZSZRTRTWRURPWYHZFAFBQYRFVGYGALXWKBMUCYWYPZMKJBERLINCLWCKWGIIYMYGANXNNFAITEHXFCO",
+        "all_scores": {
+          "fwd_en_bigram": -9.26180936414583,
+          "rev_en_bigram": -9.201386516288014,
+          "german_bigram": -9.675433333968224,
+          "telegraph_coord": 4.2944093902325955,
+          "lang_agnostic_struct": 2.7144746288060424
+        }
+      },
+      "holdout_w24_p8_german": {
+        "total_score": 6.0521,
+        "crib_matches": 8,
+        "profile_score": -6.9913,
+        "holdout_hits": 0,
+        "order": [
+          15,
+          18,
+          10,
+          20,
+          8,
+          13,
+          16,
+          14,
+          2,
+          6,
+          17,
+          4,
+          21,
+          3,
+          12,
+          5,
+          9,
+          22,
+          0,
+          11,
+          19,
+          1,
+          23,
+          7
+        ],
+        "key": "SILAGYUK",
+        "plaintext": "TTJWAUOESPUUZTHEPDDLVDXEAKDEMVPGYYFRERCDARKTMSFAVNLTCHERBMEKGLTBIRLINCLTCSRENINAERJDEIOARUEDOMGNZ",
+        "all_scores": {
+          "fwd_en_bigram": -7.320388724724764,
+          "rev_en_bigram": -7.4078614746376275,
+          "german_bigram": -6.991317793857196,
+          "telegraph_coord": 1.0,
+          "lang_agnostic_struct": 4.114070113604285
+        }
+      }
+    }
+  },
+  "part_c_significance_vs_100_shuffles_matched": {
+    "partA_single_max_crib_p2_12": {
+      "observed": 13.0,
+      "null_mean": 13.26,
+      "null_std": 0.7194,
+      "z_score": -0.361,
+      "empirical_p": 0.9109
+    },
+    "partA_single_rev_en": {
+      "observed": -7.9274,
+      "null_mean": -8.0973,
+      "null_std": 0.1588,
+      "z_score": 1.07,
+      "empirical_p": 0.1188
+    },
+    "partA_single_german": {
+      "observed": -7.9776,
+      "null_mean": -8.1952,
+      "null_std": 0.1714,
+      "z_score": 1.27,
+      "empirical_p": 0.1089
+    },
+    "partA_single_telegraph": {
+      "observed": 7.481,
+      "null_mean": 8.6888,
+      "null_std": 1.0657,
+      "z_score": -1.133,
+      "empirical_p": 0.8812
+    },
+    "partA_single_lang_agnostic": {
+      "observed": 5.8145,
+      "null_mean": 5.7139,
+      "null_std": 0.8747,
+      "z_score": 0.115,
+      "empirical_p": 0.4059
+    },
+    "partA_4x31_max_crib_p2_12": {
+      "observed": 15.0,
+      "null_mean": 14.81,
+      "null_std": 0.662,
+      "z_score": 0.287,
+      "empirical_p": 0.6733
+    },
+    "partA_4x31_rev_en": {
+      "observed": -7.6578,
+      "null_mean": -7.6627,
+      "null_std": 0.1586,
+      "z_score": 0.031,
+      "empirical_p": 0.4158
+    },
+    "partA_4x31_german": {
+      "observed": -7.9002,
+      "null_mean": -7.7916,
+      "null_std": 0.1224,
+      "z_score": -0.888,
+      "empirical_p": 0.8119
+    },
+    "partA_k3_max_crib_p2_12": {
+      "observed": 15.0,
+      "null_mean": 15.64,
+      "null_std": 0.5226,
+      "z_score": -1.225,
+      "empirical_p": 1.0
+    },
+    "partA_k3_rev_en": {
+      "observed": -7.4632,
+      "null_mean": -7.5384,
+      "null_std": 0.1281,
+      "z_score": 0.587,
+      "empirical_p": 0.3267
+    },
+    "partA_k3_german": {
+      "observed": -7.5287,
+      "null_mean": -7.6337,
+      "null_std": 0.1157,
+      "z_score": 0.907,
+      "empirical_p": 0.1881
+    },
+    "partA_col_w26_max_crib": {
+      "observed": 16.0,
+      "null_mean": 15.61,
+      "null_std": 0.634,
+      "z_score": 0.615,
+      "empirical_p": 0.5446
+    },
+    "partA_col_w26_rev_en": {
+      "observed": -7.4545,
+      "null_mean": -7.5363,
+      "null_std": 0.1301,
+      "z_score": 0.629,
+      "empirical_p": 0.2376
+    },
+    "partA_col_w26_german": {
+      "observed": -7.6127,
+      "null_mean": -7.622,
+      "null_std": 0.1313,
+      "z_score": 0.07,
+      "empirical_p": 0.4059
+    },
+    "partA_col_w26_telegraph": {
+      "observed": 8.5998,
+      "null_mean": 7.2291,
+      "null_std": 1.2146,
+      "z_score": 1.129,
+      "empirical_p": 0.099
+    },
+    "partA_col_w26_lang_agnostic": {
+      "observed": 6.2067,
+      "null_mean": 5.9075,
+      "null_std": 1.0691,
+      "z_score": 0.28,
+      "empirical_p": 0.297
+    },
+    "partB_col_w12_lang_agnostic_prof": {
+      "observed": 3.7956,
+      "null_mean": 4.9196,
+      "null_std": 2.1428,
+      "z_score": -0.525,
+      "empirical_p": 0.6535
+    },
+    "partB_col_w12_lang_agnostic_crib": {
+      "observed": 15.0,
+      "null_mean": 15.19,
+      "null_std": 1.2119,
+      "z_score": -0.157,
+      "empirical_p": 0.7228
+    },
+    "partB_col_w12_rev_en_prof": {
+      "observed": -8.0191,
+      "null_mean": -7.6669,
+      "null_std": 0.2971,
+      "z_score": -1.186,
+      "empirical_p": 0.9109
+    },
+    "partB_col_w12_german_prof": {
+      "observed": -7.7505,
+      "null_mean": -7.7757,
+      "null_std": 0.3276,
+      "z_score": 0.077,
+      "empirical_p": 0.495
+    },
+    "partB_col_w12_telegraph_prof": {
+      "observed": 7.2969,
+      "null_mean": 7.1527,
+      "null_std": 2.1903,
+      "z_score": 0.066,
+      "empirical_p": 0.5248
+    },
+    "partB_w24_lang_agnostic_prof": {
+      "observed": 7.1699,
+      "null_mean": 8.3654,
+      "null_std": 2.5536,
+      "z_score": -0.468,
+      "empirical_p": 0.7228
+    },
+    "partB_w24_lang_agnostic_crib": {
+      "observed": 17.0,
+      "null_mean": 16.84,
+      "null_std": 1.4335,
+      "z_score": 0.112,
+      "empirical_p": 0.5941
+    },
+    "partB_holdout_w10_ene_hits": {
+      "observed": 1.0,
+      "null_mean": 0.48,
+      "null_std": 0.7175,
+      "z_score": 0.725,
+      "empirical_p": 0.3861
+    },
+    "partB_holdout_w24_ene_hits": {
+      "observed": 0.0,
+      "null_mean": 0.41,
+      "null_std": 0.6046,
+      "z_score": -0.678,
+      "empirical_p": 1.0
+    }
+  }
+}

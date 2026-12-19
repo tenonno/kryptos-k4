@@ -1,0 +1,741 @@
+{
+  "audited_at_utc": "2026-12-06T23:43:53.307252+00:00",
+  "solver_audit": {
+    "corpus_audit": {
+      "splits_book_counts": {
+        "TRAIN_EN": 6,
+        "POWER_EN": 6,
+        "CONFIRM_EN_UNLIKE": 4
+      },
+      "internal_pg_id_overlaps": [],
+      "internal_author_overlaps": [],
+      "overlap_with_prior_pd_corpus_rk_pg_ids": [
+        36,
+        76,
+        84,
+        120,
+        205,
+        219,
+        1228,
+        1342,
+        1404,
+        1661,
+        2701
+      ],
+      "overlap_with_prior_pd_count": 11,
+      "overlap_with_our_audit_pg_ids": [
+        1260,
+        3300,
+        34901
+      ],
+      "overlap_with_our_audit_count": 3,
+      "clustering_note": "POWER_EN draws 2,000 passages from 6 books (~333/book) and CONFIRM_EN_UNLIKE draws 1,000 passages from 4 books (~250/book) without work-cluster CIs. Our independent 24-author cluster-bootstrapped benchmark confirms ~99-100% direct power."
+    },
+    "freeze_check": {
+      "spec_sha256_matches_frozen": true,
+      "frozen_at_jst": "2026-12-07T08:36:19.492009+09:00",
+      "real_k4_evaluated_at_jst": "2026-12-07T08:36:31.500846+09:00",
+      "frozen_strictly_before_k4_eval": true,
+      "stage2_timestamp_matches_eval": true,
+      "stage3_after_stage2": true
+    },
+    "k4_implied_key_verification": {
+      "verified_models_count": 8,
+      "mismatches": [],
+      "all_8_exact_match": true
+    },
+    "stage2_k4_shuffle_calibration": {
+      "n_samples": 5000,
+      "p_rank": 0.88282,
+      "p_holdout": 0.39112,
+      "p_joint_secondary": 0.70106,
+      "t_rank_stats": {
+        "mean": -3.68214,
+        "std": 1.303,
+        "p05": -5.69553,
+        "p50": -3.7535,
+        "p95": -1.39875,
+        "p99": -0.43072,
+        "max": 1.06619
+      },
+      "t_holdout_stats": {
+        "mean": -6.59991,
+        "std": 1.83127,
+        "p05": -9.49701,
+        "p50": -6.6495,
+        "p95": -3.42252,
+        "p99": -2.1781,
+        "max": -0.15677
+      },
+      "t_joint_stats": {
+        "mean": -4.6394,
+        "std": 0.89699,
+        "p05": -5.98871,
+        "p50": -4.71643,
+        "p95": -3.05756,
+        "p99": -2.28629,
+        "max": -0.42351
+      }
+    },
+    "stage3_extension_a_summary": {
+      "num_models": 208,
+      "elapsed_sec": 0.747,
+      "planted_power": {
+        "n_pos": 1000,
+        "model_recovery_acc_from_bc11": 0.991,
+        "pos_t_rank_stats": {
+          "mean": 1.60652,
+          "std": 0.53248,
+          "p05": 0.66367,
+          "p50": 1.66186,
+          "p95": 2.36672,
+          "p99": 2.53804,
+          "max": 2.84304
+        },
+        "pos_t_holdout_stats": {
+          "mean": 1.60829,
+          "std": 0.92416,
+          "p05": 0.73185,
+          "p50": 1.72209,
+          "p95": 2.38466,
+          "p99": 2.63341,
+          "max": 2.92066
+        },
+        "vs_k4_shuffle": {
+          "t_rank": {
+            "auc": 0.9958,
+            "thr_alpha05": 0.30884,
+            "tpr_alpha05": 0.976,
+            "thr_alpha01": 0.64976,
+            "tpr_alpha01": 0.953
+          },
+          "t_holdout": {
+            "auc": 0.99564,
+            "thr_alpha05": -3.50984,
+            "tpr_alpha05": 0.992,
+            "thr_alpha01": -2.6564,
+            "tpr_alpha01": 0.991
+          },
+          "t_joint": {
+            "auc": 1.0,
+            "thr_alpha05": -1.75492,
+            "tpr_alpha05": 1.0,
+            "thr_alpha01": -1.28157,
+            "tpr_alpha01": 1.0
+          },
+          "two_stage_both_gt_q99": {
+            "thr_rank_q99": 0.64976,
+            "thr_holdout_q99": -2.6564,
+            "pos_tpr": 0.953,
+            "ctrl_fpr": 0.0
+          }
+        },
+        "vs_en_reversed": {
+          "t_rank": {
+            "auc": 0.9889,
+            "thr_alpha05": 0.67406,
+            "tpr_alpha05": 0.948,
+            "thr_alpha01": 1.04078,
+            "tpr_alpha01": 0.867
+          },
+          "t_holdout": {
+            "auc": 0.99352,
+            "thr_alpha05": -0.72538,
+            "tpr_alpha05": 0.99,
+            "thr_alpha01": 0.22238,
+            "tpr_alpha01": 0.977
+          }
+        }
+      },
+      "k4_result": {
+        "top_model": "STD/vig/d2",
+        "implied_key_bc": "KSWIJEIMPLY",
+        "implied_key_ene": "ZJXABAWWEAIYX",
+        "obs_t_rank_bits": -1.87675,
+        "obs_t_holdout_bits": -6.91824,
+        "obs_t_joint_secondary_bits": -3.03631,
+        "top5_by_bc": [
+          {
+            "model": "STD/vig/d2",
+            "llr4_bc_bits": -1.87675,
+            "llr4_ene_bits": -6.91824,
+            "implied_key_bc": "KSWIJEIMPLY",
+            "implied_key_ene": "ZJXABAWWEAIYX"
+          },
+          {
+            "model": "KRY/beau/d12",
+            "llr4_bc_bits": -2.09925,
+            "llr4_ene_bits": -8.82442,
+            "implied_key_bc": "IRMRAEITOKH",
+            "implied_key_ene": "EFUHRGMNUFUKX"
+          },
+          {
+            "model": "KRY/beau/d6",
+            "llr4_bc_bits": -2.2336,
+            "llr4_ene_bits": -4.60968,
+            "implied_key_bc": "UAXAGLUDESQ",
+            "implied_key_ene": "LMRQANXZRMRST"
+          },
+          {
+            "model": "STD/vig/d6",
+            "llr4_bc_bits": -2.35059,
+            "llr4_ene_bits": -6.10927,
+            "implied_key_bc": "GOSEFAEILHU",
+            "implied_key_ene": "VFTWXWSSAWEUT"
+          },
+          {
+            "model": "STD/beau/d2",
+            "llr4_bc_bits": -2.49896,
+            "llr4_ene_bits": -5.24852,
+            "implied_key_bc": "MAEEZEMIRPS",
+            "implied_key_ene": "HJHMBCEISIIIJ"
+          }
+        ],
+        "calibration": {
+          "ctrl_k4_shuffle": {
+            "n": 2000,
+            "p_rank": 0.90555,
+            "p_holdout": 0.54723,
+            "p_joint_secondary": 0.64568,
+            "t_rank_stats": {
+              "mean": -0.9383,
+              "std": 0.71124,
+              "p05": -2.04308,
+              "p50": -0.97053,
+              "p95": 0.30884,
+              "p99": 0.64976,
+              "max": 1.22544
+            },
+            "t_holdout_stats": {
+              "mean": -6.625,
+              "std": 1.77254,
+              "p05": -9.36095,
+              "p50": -6.71514,
+              "p95": -3.50984,
+              "p99": -2.6564,
+              "max": -0.10411
+            }
+          },
+          "ctrl_en_reversed": {
+            "n": 1000,
+            "p_rank": 0.96404,
+            "p_holdout": 0.73926
+          },
+          "ctrl_en_unigram_iid": {
+            "n": 1000,
+            "p_rank": 0.94505,
+            "p_holdout": 0.68132
+          },
+          "ctrl_periodic_kw": {
+            "n": 1000,
+            "p_rank": 0.996,
+            "p_holdout": 0.97403
+          }
+        },
+        "survived_frozen_global_test": false,
+        "independent_confirmation": null
+      }
+    },
+    "stage3_extension_b_summary": {
+      "num_models": 736,
+      "num_unique_maps": 92,
+      "stratified_by_order": {
+        "rk_then_trans_only_368": {
+          "num_models": 384,
+          "planted_two_stage_both_gt_q99_tpr": 0.8975,
+          "planted_t_rank_auc": {
+            "auc": 0.99386,
+            "thr_alpha05": 0.41668,
+            "tpr_alpha05": 0.9775,
+            "thr_alpha01": 0.9506,
+            "tpr_alpha01": 0.9025
+          },
+          "k4_top_model": {
+            "model_id": 145,
+            "route_label": "ragged_4_31x3/col_tb_rl/fwd|rk_then_trans|fwd",
+            "order": "rk_then_trans",
+            "variant": "STD/beau",
+            "llr4_bc_bits": -0.65791,
+            "llr4_ene_bits": -6.3939,
+            "llr4_joint24_bits": -3.76491,
+            "implied_key_bc_sorted": "LSBOARIMGYV",
+            "implied_key_ene_sorted": "YRATCKLJHLQAN"
+          },
+          "k4_p_rank_vs_shuf": 0.51149,
+          "k4_p_holdout_vs_shuf": 0.42458,
+          "k4_p_joint_secondary_vs_shuf": 0.96603,
+          "shuf_t_rank_stats": {
+            "mean": -0.6004,
+            "std": 0.65089,
+            "p05": -1.64605,
+            "p50": -0.64082,
+            "p95": 0.41668,
+            "p99": 0.9506,
+            "max": 1.5518
+          }
+        },
+        "trans_then_rk_only_368": {
+          "num_models": 352,
+          "planted_two_stage_both_gt_q99_tpr": 0.4125,
+          "planted_t_rank_auc": {
+            "auc": 0.88028,
+            "thr_alpha05": 0.78364,
+            "tpr_alpha05": 0.5925,
+            "thr_alpha01": 0.93421,
+            "tpr_alpha01": 0.4425
+          },
+          "k4_top_model": {
+            "model_id": 722,
+            "route_label": "k3_plain_window/last97/inv|trans_then_rk|fwd",
+            "order": "trans_then_rk",
+            "variant": "STD/var",
+            "llr4_bc_bits": 0.6906,
+            "llr4_ene_bits": -4.03466,
+            "llr4_joint24_bits": -1.86892,
+            "implied_key_bc_sorted": "ONDSTOYWGLO",
+            "implied_key_ene_sorted": "GMKKBJDYLLJQN"
+          },
+          "k4_p_rank_vs_shuf": 0.11489,
+          "k4_p_holdout_vs_shuf": 0.8981,
+          "k4_p_joint_secondary_vs_shuf": 0.95704,
+          "shuf_t_rank_stats": {
+            "mean": 0.45715,
+            "std": 0.18913,
+            "p05": 0.17233,
+            "p50": 0.43945,
+            "p95": 0.78364,
+            "p99": 0.93421,
+            "max": 1.19871
+          }
+        }
+      },
+      "elapsed_sec": 1.833,
+      "trans_then_rk_fragmentation": {
+        "bc11_mean_runs": 6.455,
+        "bc11_mean_run_len": 2.89,
+        "ene13_mean_runs": 7.182,
+        "ene13_mean_run_len": 3.922
+      },
+      "planted_power": {
+        "n_pos_per_order": 400,
+        "rk_then_trans": {
+          "model_recovery_acc_from_bc11": 0.9275,
+          "vs_k4_shuffle_t_rank": {
+            "auc": 0.97954,
+            "thr_alpha05": 0.80973,
+            "tpr_alpha05": 0.9325,
+            "thr_alpha01": 1.05358,
+            "tpr_alpha01": 0.8475
+          },
+          "vs_k4_shuffle_t_holdout": {
+            "auc": 0.97501,
+            "thr_alpha05": -0.10317,
+            "tpr_alpha05": 0.955,
+            "thr_alpha01": 0.26163,
+            "tpr_alpha01": 0.94
+          },
+          "vs_k4_shuffle_t_joint": {
+            "auc": 0.99996,
+            "thr_alpha05": 0.31619,
+            "tpr_alpha05": 1.0,
+            "thr_alpha01": 0.44338,
+            "tpr_alpha01": 1.0
+          },
+          "two_stage_both_gt_q99_tpr": 0.8275
+        },
+        "trans_then_rk": {
+          "model_recovery_acc_from_bc11": 0.6475,
+          "vs_k4_shuffle_t_rank": {
+            "auc": 0.87564,
+            "thr_alpha05": 0.80973,
+            "tpr_alpha05": 0.5825,
+            "thr_alpha01": 1.05358,
+            "tpr_alpha01": 0.385
+          },
+          "vs_k4_shuffle_t_holdout": {
+            "auc": 0.87711,
+            "thr_alpha05": -0.10317,
+            "tpr_alpha05": 0.7675,
+            "thr_alpha01": 0.26163,
+            "tpr_alpha01": 0.72
+          },
+          "vs_k4_shuffle_t_joint": {
+            "auc": 0.98806,
+            "thr_alpha05": 0.31619,
+            "tpr_alpha05": 0.945,
+            "thr_alpha01": 0.44338,
+            "tpr_alpha01": 0.88
+          },
+          "two_stage_both_gt_q99_tpr": 0.3575
+        },
+        "shuffle_two_stage_q99_thresholds": {
+          "thr_rank_q99": 1.05358,
+          "thr_holdout_q99": 0.26163,
+          "ctrl_fpr": 0.0
+        }
+      },
+      "k4_result": {
+        "top_model": {
+          "model_id": 722,
+          "route_label": "k3_plain_window/last97/inv|trans_then_rk|fwd",
+          "order": "trans_then_rk",
+          "variant": "STD/var",
+          "llr4_bc_bits": 0.6906,
+          "llr4_ene_bits": -4.03466,
+          "llr4_joint24_bits": -1.86892,
+          "implied_key_bc_sorted": "ONDSTOYWGLO",
+          "implied_key_ene_sorted": "GMKKBJDYLLJQN"
+        },
+        "top5_by_bc": [
+          {
+            "model_id": 722,
+            "route_label": "k3_plain_window/last97/inv|trans_then_rk|fwd",
+            "order": "trans_then_rk",
+            "variant": "STD/var",
+            "llr4_bc_bits": 0.6906,
+            "llr4_ene_bits": -4.03466,
+            "llr4_joint24_bits": -1.86892,
+            "implied_key_bc_sorted": "ONDSTOYWGLO",
+            "implied_key_ene_sorted": "GMKKBJDYLLJQN"
+          },
+          {
+            "model_id": 194,
+            "route_label": "ragged_4_31x3/col_tb_rl/inv|trans_then_rk|fwd",
+            "order": "trans_then_rk",
+            "variant": "STD/var",
+            "llr4_bc_bits": 0.32892,
+            "llr4_ene_bits": -0.99901,
+            "llr4_joint24_bits": -0.39038,
+            "implied_key_bc_sorted": "HHHEDFDINYU",
+            "implied_key_ene_sorted": "FLIWGIBXDFZRM"
+          },
+          {
+            "model_id": 202,
+            "route_label": "ragged_4_31x3/col_tb_rl/inv|trans_then_rk|rev",
+            "order": "trans_then_rk",
+            "variant": "STD/var",
+            "llr4_bc_bits": 0.32892,
+            "llr4_ene_bits": -0.99901,
+            "llr4_joint24_bits": -0.39038,
+            "implied_key_bc_sorted": "UYNIDFDEHHH",
+            "implied_key_ene_sorted": "MRZFDXBIGWILF"
+          },
+          {
+            "model_id": 257,
+            "route_label": "ragged_4_31x3/col_bt_rl/inv|trans_then_rk|fwd",
+            "order": "trans_then_rk",
+            "variant": "STD/beau",
+            "llr4_bc_bits": 0.24914,
+            "llr4_ene_bits": -0.69156,
+            "llr4_joint24_bits": -0.2604,
+            "implied_key_bc_sorted": "SSIUFLNIUCN",
+            "implied_key_ene_sorted": "QMOFMOGUFPKSO"
+          },
+          {
+            "model_id": 265,
+            "route_label": "ragged_4_31x3/col_bt_rl/inv|trans_then_rk|rev",
+            "order": "trans_then_rk",
+            "variant": "STD/beau",
+            "llr4_bc_bits": 0.24914,
+            "llr4_ene_bits": -0.69156,
+            "llr4_joint24_bits": -0.2604,
+            "implied_key_bc_sorted": "NCUINLFUISS",
+            "implied_key_ene_sorted": "OSKPFUGOMFOMQ"
+          }
+        ],
+        "obs_t_rank_bits": 0.6906,
+        "obs_t_holdout_bits": -4.03466,
+        "obs_t_joint_secondary_bits": -0.18774,
+        "calibration": {
+          "ctrl_k4_shuffle": {
+            "n": 1000,
+            "p_rank": 0.12687,
+            "p_holdout": 0.86414,
+            "p_joint_secondary": 0.95704,
+            "t_rank_stats": {
+              "mean": 0.46791,
+              "std": 0.20488,
+              "p05": 0.17233,
+              "p50": 0.44333,
+              "p95": 0.80973,
+              "p99": 1.05358,
+              "max": 1.5518
+            },
+            "t_holdout_stats": {
+              "mean": -1.91718,
+              "std": 1.88562,
+              "p05": -6.18168,
+              "p50": -1.23796,
+              "p95": -0.10317,
+              "p99": 0.26163,
+              "max": 0.65509
+            }
+          },
+          "ctrl_en_reversed": {
+            "n": 400,
+            "p_rank": 0.96509,
+            "p_holdout": 0.99751
+          },
+          "ctrl_periodic_kw": {
+            "n": 400,
+            "p_rank": 0.70823,
+            "p_holdout": 0.9601
+          }
+        },
+        "survived_frozen_global_test": false,
+        "independent_confirmation": null
+      }
+    },
+    "verdict_items": [
+      "PASS (Freeze & Leakage): SPEC.md SHA-256 matches protocol_frozen.json; frozen_at_jst (08:36:19) precedes Stage 2 K4 evaluation (08:36:31) and Stage 3 (08:38:32).",
+      "PASS (Internal Corpus Disjointness): 0 PG-ID and 0 author overlap across TRAIN_EN (6), POWER_EN (6), CONFIRM_EN_UNLIKE (4).",
+      "PASS (Exact Implied Key Math): All 8 K4 implied key streams (including neg_beau = -K_beau mod 26) independently recomputed with 0 mismatches.",
+      "PASS (Cross-Worker Reproducibility): Solver Stage 2 K4 p_rank=0.8828 (4-gram, 6-book LM) closely matches our independent audit M=6 FWER p=0.8800 (3-gram, 8-author disjoint LM).",
+      "NOTE (Prior Corpus Reuse): 11 of 16 PG IDs in solver overlap with earlier pd_corpus_rk; benign for book-free LM training/power (pd_corpus_rk only did direct matching), whereas our audit benchmark has 0/56 overlap.",
+      "CRITIQUE (Exclusion Strength on trans_then_rk): Extension B trans_then_rk achieves only 41.2% power (58.8% FNR; 35.7% pooled). Executive Verdict phrasing '棄却された' overstates exclusion strength for trans_then_rk (properly caveated in Limitations #2 as underpowered).",
+      "GAP (Autokey Decoy): Solver tested periodic English keywords (AUC=0.848) but omitted plaintext-autokey decoys, which our audit proves yield 100% raw FPR and 50% post-filter FPR (100% for primer L>=11)."
+    ]
+  },
+  "sources_audit": {
+    "part_a_stream_count": 11,
+    "part_a_eval_arithmetic_all_exact": true,
+    "part_a_all_positive_controls_passed": true,
+    "part_a_max_bc_across_all_streams": 6,
+    "part_a_min_p_bc_across_all_streams": 0.4112,
+    "part_a_eval_checks": [
+      {
+        "stream_id": "cia_ike_1959_alpha",
+        "chars": 1791,
+        "expected_evals": 20340,
+        "reported_evals": 20340,
+        "evals_and_hist_exact_match": true,
+        "bc_exact_11": 0,
+        "max_bc": 5,
+        "p_max_bc": 0.4112,
+        "pos_recovery": "12/12 (strict_top1=12)"
+      },
+      {
+        "stream_id": "cia_ike_1959_sanborn_x",
+        "chars": 1811,
+        "expected_evals": 20580,
+        "reported_evals": 20580,
+        "evals_and_hist_exact_match": true,
+        "bc_exact_11": 0,
+        "max_bc": 4,
+        "p_max_bc": 0.992,
+        "pos_recovery": "12/12 (strict_top1=12)"
+      },
+      {
+        "stream_id": "cia_jfk_1961_alpha",
+        "chars": 2326,
+        "expected_evals": 26760,
+        "reported_evals": 26760,
+        "evals_and_hist_exact_match": true,
+        "bc_exact_11": 0,
+        "max_bc": 5,
+        "p_max_bc": 0.4451,
+        "pos_recovery": "12/12 (strict_top1=11)"
+      },
+      {
+        "stream_id": "cia_jfk_1961_sanborn_x",
+        "chars": 2346,
+        "expected_evals": 27000,
+        "reported_evals": 27000,
+        "evals_and_hist_exact_match": true,
+        "bc_exact_11": 0,
+        "max_bc": 5,
+        "p_max_bc": 0.4591,
+        "pos_recovery": "12/12 (strict_top1=11)"
+      },
+      {
+        "stream_id": "carter_toronto_1923_alpha",
+        "chars": 273429,
+        "expected_evals": 3279996,
+        "reported_evals": 3279996,
+        "evals_and_hist_exact_match": true,
+        "bc_exact_11": 0,
+        "max_bc": 6,
+        "p_max_bc": 0.7665,
+        "pos_recovery": "12/12 (strict_top1=10)"
+      },
+      {
+        "stream_id": "carter_toronto_1923_sanborn_x",
+        "chars": 275570,
+        "expected_evals": 3305688,
+        "reported_evals": 3305688,
+        "evals_and_hist_exact_match": true,
+        "bc_exact_11": 0,
+        "max_bc": 6,
+        "p_max_bc": 0.7824,
+        "pos_recovery": "12/12 (strict_top1=11)"
+      },
+      {
+        "stream_id": "carter_toronto_1923_raw",
+        "chars": 287513,
+        "expected_evals": 3449004,
+        "reported_evals": 3449004,
+        "evals_and_hist_exact_match": true,
+        "bc_exact_11": 0,
+        "max_bc": 6,
+        "p_max_bc": 0.7784,
+        "pos_recovery": "12/12 (strict_top1=12)"
+      },
+      {
+        "stream_id": "carter_doran_1923_sanborn_x",
+        "chars": 263811,
+        "expected_evals": 3164580,
+        "reported_evals": 3164580,
+        "evals_and_hist_exact_match": true,
+        "bc_exact_11": 0,
+        "max_bc": 6,
+        "p_max_bc": 0.7725,
+        "pos_recovery": "12/12 (strict_top1=11)"
+      },
+      {
+        "stream_id": "carter_doran_1923_sanborn_num",
+        "chars": 264217,
+        "expected_evals": 3169452,
+        "reported_evals": 3169452,
+        "evals_and_hist_exact_match": true,
+        "bc_exact_11": 0,
+        "max_bc": 6,
+        "p_max_bc": 0.7545,
+        "pos_recovery": "12/12 (strict_top1=12)"
+      },
+      {
+        "stream_id": "carter_doran_1923_sanborn_xnum",
+        "chars": 266358,
+        "expected_evals": 3195144,
+        "reported_evals": 3195144,
+        "evals_and_hist_exact_match": true,
+        "bc_exact_11": 0,
+        "max_bc": 6,
+        "p_max_bc": 0.7705,
+        "pos_recovery": "12/12 (strict_top1=12)"
+      },
+      {
+        "stream_id": "carter_doran_1923_alpha_ref",
+        "chars": 261680,
+        "expected_evals": 3139008,
+        "reported_evals": 3139008,
+        "evals_and_hist_exact_match": true,
+        "bc_exact_11": 0,
+        "max_bc": 6,
+        "p_max_bc": 0.7585,
+        "pos_recovery": "12/12 (strict_top1=12)"
+      }
+    ],
+    "part_b_1indel_stream_count": 6,
+    "part_b_1indel_max_bc_overall": 6,
+    "part_b_1indel_min_p_overall": 0.8756,
+    "part_b_1indel_checks": [
+      {
+        "stream_id": "cia_ike_1959_alpha",
+        "bc_1indel_11": 0,
+        "max_bc_1indel": 5,
+        "p_max_bc_1indel": 0.8756
+      },
+      {
+        "stream_id": "cia_jfk_1961_alpha",
+        "bc_1indel_11": 0,
+        "max_bc_1indel": 5,
+        "p_max_bc_1indel": 0.9403
+      },
+      {
+        "stream_id": "carter_toronto_1923_alpha",
+        "bc_1indel_11": 0,
+        "max_bc_1indel": 6,
+        "p_max_bc_1indel": 0.99
+      },
+      {
+        "stream_id": "carter_doran_1923_alpha_ref",
+        "bc_1indel_11": 0,
+        "max_bc_1indel": 6,
+        "p_max_bc_1indel": 0.99
+      },
+      {
+        "stream_id": "carter_doran_1923_sanborn_x",
+        "bc_1indel_11": 0,
+        "max_bc_1indel": 6,
+        "p_max_bc_1indel": 0.99
+      },
+      {
+        "stream_id": "carter_doran_1923_sanborn_xnum",
+        "bc_1indel_11": 0,
+        "max_bc_1indel": 6,
+        "p_max_bc_1indel": 0.99
+      }
+    ],
+    "part_b_cross_edition_targets": {
+      "toronto_1923_alpha_clean": {
+        "total": 120,
+        "exact_bc_11": 117,
+        "exact_bc_ge9": 118,
+        "exact_ene_13_given_bc_ge9": 104,
+        "indel1_bc_11": 117,
+        "indel1_bc_ge10": 118,
+        "indel1_ene_gap_pm3_ge12": 105,
+        "rate_exact_bc_11": 0.975,
+        "rate_exact_bc_ge9": 0.9833,
+        "rate_exact_full_24_approx": 0.8667,
+        "rate_indel1_bc_11": 0.975,
+        "rate_indel1_bc_ge10": 0.9833,
+        "rate_indel1_ene_gap_pm3_ge12": 0.875
+      },
+      "ignca_1923_raw_alpha": {
+        "total": 120,
+        "exact_bc_11": 92,
+        "exact_bc_ge9": 109,
+        "exact_ene_13_given_bc_ge9": 46,
+        "indel1_bc_11": 92,
+        "indel1_bc_ge10": 109,
+        "indel1_ene_gap_pm3_ge12": 76,
+        "rate_exact_bc_11": 0.7667,
+        "rate_exact_bc_ge9": 0.9083,
+        "rate_exact_full_24_approx": 0.3833,
+        "rate_indel1_bc_11": 0.7667,
+        "rate_indel1_bc_ge10": 0.9083,
+        "rate_indel1_ene_gap_pm3_ge12": 0.6333
+      },
+      "doran_1923_sanborn_x_period": {
+        "total": 120,
+        "exact_bc_11": 109,
+        "exact_bc_ge9": 115,
+        "exact_ene_13_given_bc_ge9": 65,
+        "indel1_bc_11": 120,
+        "indel1_bc_ge10": 120,
+        "indel1_ene_gap_pm3_ge12": 97,
+        "rate_exact_bc_11": 0.9083,
+        "rate_exact_bc_ge9": 0.9583,
+        "rate_exact_full_24_approx": 0.5417,
+        "rate_indel1_bc_11": 1.0,
+        "rate_indel1_bc_ge10": 1.0,
+        "rate_indel1_ene_gap_pm3_ge12": 0.8083
+      },
+      "doran_1923_sanborn_spelled_nums": {
+        "total": 120,
+        "exact_bc_11": 120,
+        "exact_bc_ge9": 120,
+        "exact_ene_13_given_bc_ge9": 109,
+        "indel1_bc_11": 120,
+        "indel1_bc_ge10": 120,
+        "indel1_ene_gap_pm3_ge12": 108,
+        "rate_exact_bc_11": 1.0,
+        "rate_exact_bc_ge9": 1.0,
+        "rate_exact_full_24_approx": 0.9083,
+        "rate_indel1_bc_11": 1.0,
+        "rate_indel1_bc_ge10": 1.0,
+        "rate_indel1_ene_gap_pm3_ge12": 0.9
+      }
+    },
+    "duplicate_normalized_stream_hashes": [],
+    "verdict_items": [
+      "PASS (Eval Arithmetic): All 11 Part A streams match exact (chars - 96) * 12 evaluations; all 11x12=132 disjoint positive controls passed.",
+      "PASS (Provenance & Zero Duplicates): All streams are pre-1990 PD / US gov documents with SHA-256 hashes and 0 duplicate normalized streams; Carter 3rd scan and Sanborn-X/num variants are transparently NOT claimed as new books.",
+      "PASS (Multiple Testing): Minimum per-stream p_max_bc across 11 streams is 0.4112 (Part A) and 0.8756 (Part B); zero nominal or FWER-corrected hits.",
+      "PASS (Exact Contradiction Logic): Observing max_bc_1indel = 6/11 across all 6 streams mathematically contradicts any contiguous alignment with <=1 indel AND <=4 single-char substitutions inside BERLINCLOCK (11 - 4 = 7 > 6).",
+      "VERIFIED (IGNCA 1-Indel Nuance): On IGNCA raw djvu.txt, exact_bc_11 == indel1_bc_11 == 92/120 (76.7%) and exact_bc_ge9 == indel1_bc_ge10 == 109/120 (90.8%) because IGNCA errors within 11-char windows are mostly letter substitutions rather than isolated 1-char indels, while 1-indel + gap 42±3 DID boost ENE recovery from 46/120 (38.3%) to 76/120 (63.3%). On sanborn_x_period, 1-indel boosted exact BC from 109/120 (90.8%) to 120/120 (100.0%).",
+      "NOTE (Scope): Exclusions strictly apply to the 11 tested streams under fixed 12 modes (contiguous ± 1-indel), not to arbitrary transpositions or untested books — properly stated in Section 7 of sources/REPORT.md."
+    ]
+  }
+}

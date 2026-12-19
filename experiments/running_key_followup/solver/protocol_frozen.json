@@ -1,0 +1,78 @@
+{
+  "frozen_at_jst": "2026-12-07T08:36:19.492009+09:00",
+  "spec_sha256": "952a610182df7c8da47bcf3286558238d8035309b4286cb3b200854140fcd136",
+  "corpus_splits": {
+    "TRAIN_EN": {
+      "num_books": 6,
+      "total_chars": 3891197,
+      "split_sha256": "0c5f3691dbe6a3ad21832a06916dc1e6083f7f1906d09e14b54e9ad7c6bd77c8"
+    },
+    "POWER_EN": {
+      "num_books": 6,
+      "total_chars": 2323457,
+      "split_sha256": "9a1f128bb7732a92bcc9ee55bf4ec08bc51dc88e1cf6972323cbd224ef8e5edb"
+    },
+    "CONFIRM_EN_UNLIKE": {
+      "num_books": 4,
+      "total_chars": 3395685,
+      "split_sha256": "4077efbec22c67c28a673fcd60a87a03251cf4a7b9724c3b0f77823534dace18"
+    }
+  },
+  "lm_config": {
+    "type": "HierarchicalDirichletCharNGramLM",
+    "train_split": "TRAIN_EN",
+    "order": 4,
+    "alpha1": 0.5,
+    "lam2": 1.0,
+    "lam3": 2.0,
+    "lam4": 4.0,
+    "primary_unit": "bits/char LLR vs uniform (log2(P) + log2(26))"
+  },
+  "identity_family": [
+    "STD/vig",
+    "STD/beau",
+    "STD/var",
+    "STD/neg_beau",
+    "KRY/vig",
+    "KRY/beau",
+    "KRY/var",
+    "KRY/neg_beau"
+  ],
+  "ranking_crib": {
+    "name": "BERLINCLOCK",
+    "start": 63,
+    "end": 74,
+    "len": 11
+  },
+  "holdout_crib": {
+    "name": "EASTNORTHEAST",
+    "start": 21,
+    "end": 34,
+    "len": 13
+  },
+  "abstention_policy": {
+    "cross_segment_bc_to_ene": "100% abstention (13/13) under unknown running text",
+    "intra_segment_causal_taus": [
+      0.2,
+      0.35,
+      0.5
+    ]
+  },
+  "survival_rule": {
+    "p_rank_max": 0.01,
+    "p_holdout_max": 0.01,
+    "primary_null": "ctrl_k4_shuffle",
+    "confirmation_if_survived": "independent LM implementation trained on CONFIRM_EN_UNLIKE"
+  },
+  "seeds": {
+    "SEED_POWER_IDENT": 2026120701,
+    "SEED_CTRL_IDENT": 2026120702,
+    "SEED_UNLIKE_ROBUST": 2026120709,
+    "SEED_POWER_EXT_A": 2026120703,
+    "SEED_CTRL_EXT_A": 2026120704,
+    "SEED_POWER_EXT_B": 2026120705,
+    "SEED_CTRL_EXT_B": 2026120706
+  },
+  "real_k4_evaluated": true,
+  "real_k4_evaluated_at_jst": "2026-12-07T08:36:31.500846+09:00"
+}

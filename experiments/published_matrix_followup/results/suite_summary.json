@@ -1,0 +1,6955 @@
+{
+  "completed_at_utc": "2026-12-07T01:12:02.912238+00:00",
+  "total_compute_sec": 242.69,
+  "protocol_frozen_at_utc": "2026-12-07T01:07:08.135927+00:00",
+  "known_alphabet_benchmark": [
+    {
+      "alphabet": "STD",
+      "mode": "direct_hill",
+      "affine": false,
+      "align": 0,
+      "n_eqs": 24,
+      "invertible_mod2": 0,
+      "invertible_mod13": 0,
+      "invertible_z26": 0
+    },
+    {
+      "alphabet": "STD",
+      "mode": "direct_hill",
+      "affine": false,
+      "align": 1,
+      "n_eqs": 24,
+      "invertible_mod2": 0,
+      "invertible_mod13": 0,
+      "invertible_z26": 0
+    },
+    {
+      "alphabet": "STD",
+      "mode": "direct_hill",
+      "affine": true,
+      "align": 0,
+      "n_eqs": 24,
+      "invertible_mod2": 0,
+      "invertible_mod13": 0,
+      "invertible_z26": 0
+    },
+    {
+      "alphabet": "STD",
+      "mode": "direct_hill",
+      "affine": true,
+      "align": 1,
+      "n_eqs": 24,
+      "invertible_mod2": 0,
+      "invertible_mod13": 0,
+      "invertible_z26": 0
+    },
+    {
+      "alphabet": "STD",
+      "mode": "hill_cbc",
+      "affine": false,
+      "align": 0,
+      "n_eqs": 24,
+      "invertible_mod2": 0,
+      "invertible_mod13": 0,
+      "invertible_z26": 0
+    },
+    {
+      "alphabet": "STD",
+      "mode": "hill_cbc",
+      "affine": false,
+      "align": 1,
+      "n_eqs": 24,
+      "invertible_mod2": 0,
+      "invertible_mod13": 0,
+      "invertible_z26": 0
+    },
+    {
+      "alphabet": "STD",
+      "mode": "hill_cbc",
+      "affine": true,
+      "align": 0,
+      "n_eqs": 24,
+      "invertible_mod2": 0,
+      "invertible_mod13": 0,
+      "invertible_z26": 0
+    },
+    {
+      "alphabet": "STD",
+      "mode": "hill_cbc",
+      "affine": true,
+      "align": 1,
+      "n_eqs": 24,
+      "invertible_mod2": 0,
+      "invertible_mod13": 0,
+      "invertible_z26": 0
+    },
+    {
+      "alphabet": "KRYPTOS",
+      "mode": "direct_hill",
+      "affine": false,
+      "align": 0,
+      "n_eqs": 24,
+      "invertible_mod2": 0,
+      "invertible_mod13": 0,
+      "invertible_z26": 0
+    },
+    {
+      "alphabet": "KRYPTOS",
+      "mode": "direct_hill",
+      "affine": false,
+      "align": 1,
+      "n_eqs": 24,
+      "invertible_mod2": 0,
+      "invertible_mod13": 0,
+      "invertible_z26": 0
+    },
+    {
+      "alphabet": "KRYPTOS",
+      "mode": "direct_hill",
+      "affine": true,
+      "align": 0,
+      "n_eqs": 24,
+      "invertible_mod2": 0,
+      "invertible_mod13": 0,
+      "invertible_z26": 0
+    },
+    {
+      "alphabet": "KRYPTOS",
+      "mode": "direct_hill",
+      "affine": true,
+      "align": 1,
+      "n_eqs": 24,
+      "invertible_mod2": 0,
+      "invertible_mod13": 0,
+      "invertible_z26": 0
+    },
+    {
+      "alphabet": "KRYPTOS",
+      "mode": "hill_cbc",
+      "affine": false,
+      "align": 0,
+      "n_eqs": 24,
+      "invertible_mod2": 0,
+      "invertible_mod13": 0,
+      "invertible_z26": 0
+    },
+    {
+      "alphabet": "KRYPTOS",
+      "mode": "hill_cbc",
+      "affine": false,
+      "align": 1,
+      "n_eqs": 24,
+      "invertible_mod2": 0,
+      "invertible_mod13": 0,
+      "invertible_z26": 0
+    },
+    {
+      "alphabet": "KRYPTOS",
+      "mode": "hill_cbc",
+      "affine": true,
+      "align": 0,
+      "n_eqs": 24,
+      "invertible_mod2": 0,
+      "invertible_mod13": 0,
+      "invertible_z26": 0
+    },
+    {
+      "alphabet": "KRYPTOS",
+      "mode": "hill_cbc",
+      "affine": true,
+      "align": 1,
+      "n_eqs": 24,
+      "invertible_mod2": 0,
+      "invertible_mod13": 0,
+      "invertible_z26": 0
+    },
+    {
+      "alphabet": "HILL",
+      "mode": "direct_hill",
+      "affine": false,
+      "align": 0,
+      "n_eqs": 24,
+      "invertible_mod2": 0,
+      "invertible_mod13": 0,
+      "invertible_z26": 0
+    },
+    {
+      "alphabet": "HILL",
+      "mode": "direct_hill",
+      "affine": false,
+      "align": 1,
+      "n_eqs": 24,
+      "invertible_mod2": 0,
+      "invertible_mod13": 0,
+      "invertible_z26": 0
+    },
+    {
+      "alphabet": "HILL",
+      "mode": "direct_hill",
+      "affine": true,
+      "align": 0,
+      "n_eqs": 24,
+      "invertible_mod2": 0,
+      "invertible_mod13": 0,
+      "invertible_z26": 0
+    },
+    {
+      "alphabet": "HILL",
+      "mode": "direct_hill",
+      "affine": true,
+      "align": 1,
+      "n_eqs": 24,
+      "invertible_mod2": 0,
+      "invertible_mod13": 0,
+      "invertible_z26": 0
+    },
+    {
+      "alphabet": "HILL",
+      "mode": "hill_cbc",
+      "affine": false,
+      "align": 0,
+      "n_eqs": 24,
+      "invertible_mod2": 0,
+      "invertible_mod13": 0,
+      "invertible_z26": 0
+    },
+    {
+      "alphabet": "HILL",
+      "mode": "hill_cbc",
+      "affine": false,
+      "align": 1,
+      "n_eqs": 24,
+      "invertible_mod2": 0,
+      "invertible_mod13": 0,
+      "invertible_z26": 0
+    },
+    {
+      "alphabet": "HILL",
+      "mode": "hill_cbc",
+      "affine": true,
+      "align": 0,
+      "n_eqs": 24,
+      "invertible_mod2": 0,
+      "invertible_mod13": 0,
+      "invertible_z26": 0
+    },
+    {
+      "alphabet": "HILL",
+      "mode": "hill_cbc",
+      "affine": true,
+      "align": 1,
+      "n_eqs": 24,
+      "invertible_mod2": 0,
+      "invertible_mod13": 0,
+      "invertible_z26": 0
+    }
+  ],
+  "real_k4_settings": {
+    "direct_linear_align0": {
+      "setting_id": "direct_linear_align0",
+      "target_label": "REAL_K4",
+      "cbc": false,
+      "affine": false,
+      "align": 0,
+      "elapsed_sec": 17.42,
+      "n_touched_letters_24cribs": 22,
+      "mod2_bc_only": {
+        "n_eqs": 11,
+        "n_classes": 6,
+        "n_sat_classes": 6,
+        "n_unsat_linear": 0,
+        "n_unsat_balance": 0,
+        "total_balanced_assignments_summed": 34317,
+        "mean_forced_bits_in_sat_classes": 1.83,
+        "classes": [
+          {
+            "A2": [
+              [
+                0,
+                1
+              ],
+              [
+                1,
+                0
+              ]
+            ],
+            "b2": [
+              0,
+              0
+            ],
+            "status": "SAT_MOD2",
+            "rank": 10,
+            "nullity": 16,
+            "balanced_count": 4232,
+            "n_forced_0": 0,
+            "n_forced_1": 0,
+            "n_free_bits": 26,
+            "forced_0_letters": "",
+            "forced_1_letters": ""
+          },
+          {
+            "A2": [
+              [
+                0,
+                1
+              ],
+              [
+                1,
+                1
+              ]
+            ],
+            "b2": [
+              0,
+              0
+            ],
+            "status": "SAT_MOD2",
+            "rank": 11,
+            "nullity": 15,
+            "balanced_count": 3666,
+            "n_forced_0": 4,
+            "n_forced_1": 0,
+            "n_free_bits": 22,
+            "forced_0_letters": "EMNP",
+            "forced_1_letters": ""
+          },
+          {
+            "A2": [
+              [
+                1,
+                0
+              ],
+              [
+                0,
+                1
+              ]
+            ],
+            "b2": [
+              0,
+              0
+            ],
+            "status": "SAT_MOD2",
+            "rank": 10,
+            "nullity": 16,
+            "balanced_count": 6428,
+            "n_forced_0": 0,
+            "n_forced_1": 0,
+            "n_free_bits": 26,
+            "forced_0_letters": "",
+            "forced_1_letters": ""
+          },
+          {
+            "A2": [
+              [
+                1,
+                0
+              ],
+              [
+                1,
+                1
+              ]
+            ],
+            "b2": [
+              0,
+              0
+            ],
+            "status": "SAT_MOD2",
+            "rank": 11,
+            "nullity": 15,
+            "balanced_count": 3147,
+            "n_forced_0": 5,
+            "n_forced_1": 0,
+            "n_free_bits": 21,
+            "forced_0_letters": "CMNPT",
+            "forced_1_letters": ""
+          },
+          {
+            "A2": [
+              [
+                1,
+                1
+              ],
+              [
+                0,
+                1
+              ]
+            ],
+            "b2": [
+              0,
+              0
+            ],
+            "status": "SAT_MOD2",
+            "rank": 10,
+            "nullity": 16,
+            "balanced_count": 8692,
+            "n_forced_0": 0,
+            "n_forced_1": 0,
+            "n_free_bits": 26,
+            "forced_0_letters": "",
+            "forced_1_letters": ""
+          },
+          {
+            "A2": [
+              [
+                1,
+                1
+              ],
+              [
+                1,
+                0
+              ]
+            ],
+            "b2": [
+              0,
+              0
+            ],
+            "status": "SAT_MOD2",
+            "rank": 10,
+            "nullity": 16,
+            "balanced_count": 8152,
+            "n_forced_0": 2,
+            "n_forced_1": 0,
+            "n_free_bits": 24,
+            "forced_0_letters": "CT",
+            "forced_1_letters": ""
+          }
+        ]
+      },
+      "mod2_full_24cribs": {
+        "n_eqs": 24,
+        "n_classes": 6,
+        "n_sat_classes": 0,
+        "n_unsat_linear": 0,
+        "n_unsat_balance": 6,
+        "total_balanced_assignments_summed": 0,
+        "mean_forced_bits_in_sat_classes": null,
+        "classes": [
+          {
+            "A2": [
+              [
+                0,
+                1
+              ],
+              [
+                1,
+                0
+              ]
+            ],
+            "b2": [
+              0,
+              0
+            ],
+            "status": "UNSAT_BALANCE",
+            "rank": 20,
+            "nullity": 6,
+            "balanced_count": 0,
+            "n_forced_0": 0,
+            "n_forced_1": 0,
+            "n_free_bits": 0
+          },
+          {
+            "A2": [
+              [
+                0,
+                1
+              ],
+              [
+                1,
+                1
+              ]
+            ],
+            "b2": [
+              0,
+              0
+            ],
+            "status": "UNSAT_BALANCE",
+            "rank": 21,
+            "nullity": 5,
+            "balanced_count": 0,
+            "n_forced_0": 0,
+            "n_forced_1": 0,
+            "n_free_bits": 0
+          },
+          {
+            "A2": [
+              [
+                1,
+                0
+              ],
+              [
+                0,
+                1
+              ]
+            ],
+            "b2": [
+              0,
+              0
+            ],
+            "status": "UNSAT_BALANCE",
+            "rank": 20,
+            "nullity": 6,
+            "balanced_count": 0,
+            "n_forced_0": 0,
+            "n_forced_1": 0,
+            "n_free_bits": 0
+          },
+          {
+            "A2": [
+              [
+                1,
+                0
+              ],
+              [
+                1,
+                1
+              ]
+            ],
+            "b2": [
+              0,
+              0
+            ],
+            "status": "UNSAT_BALANCE",
+            "rank": 21,
+            "nullity": 5,
+            "balanced_count": 0,
+            "n_forced_0": 0,
+            "n_forced_1": 0,
+            "n_free_bits": 0
+          },
+          {
+            "A2": [
+              [
+                1,
+                1
+              ],
+              [
+                0,
+                1
+              ]
+            ],
+            "b2": [
+              0,
+              0
+            ],
+            "status": "UNSAT_BALANCE",
+            "rank": 21,
+            "nullity": 5,
+            "balanced_count": 0,
+            "n_forced_0": 0,
+            "n_forced_1": 0,
+            "n_free_bits": 0
+          },
+          {
+            "A2": [
+              [
+                1,
+                1
+              ],
+              [
+                1,
+                0
+              ]
+            ],
+            "b2": [
+              0,
+              0
+            ],
+            "status": "UNSAT_BALANCE",
+            "rank": 20,
+            "nullity": 6,
+            "balanced_count": 0,
+            "n_forced_0": 0,
+            "n_forced_1": 0,
+            "n_free_bits": 0
+          }
+        ]
+      },
+      "mod13_and_coupled_z26": {
+        "total_gl2_mod13_matrices": 26208,
+        "exact_coverage_fraction": 1.0,
+        "unresolved_high_nullity_matrices": 0,
+        "rank_histogram": {
+          "20": 37,
+          "21": 4012,
+          "22": 22159
+        },
+        "d_eff_histogram": {
+          "0": 22159,
+          "1": 4012,
+          "2": 37
+        },
+        "mod13_status_counts": {
+          "UNSAT_MULT2": 4049,
+          "UNSAT_MULT2_TRIVIAL": 22159
+        },
+        "sat_mod13_marginal_matrices": 0,
+        "sat_mod13_but_unsat_coupled_matrices": 0,
+        "sat_coupled_z26_witnesses_found": 0,
+        "coupled_witnesses_sample": []
+      }
+    },
+    "direct_linear_align1": {
+      "setting_id": "direct_linear_align1",
+      "target_label": "REAL_K4",
+      "cbc": false,
+      "affine": false,
+      "align": 1,
+      "elapsed_sec": 16.97,
+      "n_touched_letters_24cribs": 22,
+      "mod2_bc_only": {
+        "n_eqs": 11,
+        "n_classes": 6,
+        "n_sat_classes": 6,
+        "n_unsat_linear": 0,
+        "n_unsat_balance": 0,
+        "total_balanced_assignments_summed": 31360,
+        "mean_forced_bits_in_sat_classes": 1.17,
+        "classes": [
+          {
+            "A2": [
+              [
+                0,
+                1
+              ],
+              [
+                1,
+                0
+              ]
+            ],
+            "b2": [
+              0,
+              0
+            ],
+            "status": "SAT_MOD2",
+            "rank": 11,
+            "nullity": 15,
+            "balanced_count": 3172,
+            "n_forced_0": 0,
+            "n_forced_1": 0,
+            "n_free_bits": 26,
+            "forced_0_letters": "",
+            "forced_1_letters": ""
+          },
+          {
+            "A2": [
+              [
+                0,
+                1
+              ],
+              [
+                1,
+                1
+              ]
+            ],
+            "b2": [
+              0,
+              0
+            ],
+            "status": "SAT_MOD2",
+            "rank": 11,
+            "nullity": 15,
+            "balanced_count": 4108,
+            "n_forced_0": 1,
+            "n_forced_1": 0,
+            "n_free_bits": 25,
+            "forced_0_letters": "N",
+            "forced_1_letters": ""
+          },
+          {
+            "A2": [
+              [
+                1,
+                0
+              ],
+              [
+                0,
+                1
+              ]
+            ],
+            "b2": [
+              0,
+              0
+            ],
+            "status": "SAT_MOD2",
+            "rank": 10,
+            "nullity": 16,
+            "balanced_count": 6428,
+            "n_forced_0": 0,
+            "n_forced_1": 0,
+            "n_free_bits": 26,
+            "forced_0_letters": "",
+            "forced_1_letters": ""
+          },
+          {
+            "A2": [
+              [
+                1,
+                0
+              ],
+              [
+                1,
+                1
+              ]
+            ],
+            "b2": [
+              0,
+              0
+            ],
+            "status": "SAT_MOD2",
+            "rank": 10,
+            "nullity": 16,
+            "balanced_count": 9374,
+            "n_forced_0": 2,
+            "n_forced_1": 0,
+            "n_free_bits": 24,
+            "forced_0_letters": "BN",
+            "forced_1_letters": ""
+          },
+          {
+            "A2": [
+              [
+                1,
+                1
+              ],
+              [
+                0,
+                1
+              ]
+            ],
+            "b2": [
+              0,
+              0
+            ],
+            "status": "SAT_MOD2",
+            "rank": 11,
+            "nullity": 15,
+            "balanced_count": 4314,
+            "n_forced_0": 2,
+            "n_forced_1": 0,
+            "n_free_bits": 24,
+            "forced_0_letters": "IW",
+            "forced_1_letters": ""
+          },
+          {
+            "A2": [
+              [
+                1,
+                1
+              ],
+              [
+                1,
+                0
+              ]
+            ],
+            "b2": [
+              0,
+              0
+            ],
+            "status": "SAT_MOD2",
+            "rank": 11,
+            "nullity": 15,
+            "balanced_count": 3964,
+            "n_forced_0": 2,
+            "n_forced_1": 0,
+            "n_free_bits": 24,
+            "forced_0_letters": "IW",
+            "forced_1_letters": ""
+          }
+        ]
+      },
+      "mod2_full_24cribs": {
+        "n_eqs": 24,
+        "n_classes": 6,
+        "n_sat_classes": 0,
+        "n_unsat_linear": 0,
+        "n_unsat_balance": 6,
+        "total_balanced_assignments_summed": 0,
+        "mean_forced_bits_in_sat_classes": null,
+        "classes": [
+          {
+            "A2": [
+              [
+                0,
+                1
+              ],
+              [
+                1,
+                0
+              ]
+            ],
+            "b2": [
+              0,
+              0
+            ],
+            "status": "UNSAT_BALANCE",
+            "rank": 19,
+            "nullity": 7,
+            "balanced_count": 0,
+            "n_forced_0": 0,
+            "n_forced_1": 0,
+            "n_free_bits": 0
+          },
+          {
+            "A2": [
+              [
+                0,
+                1
+              ],
+              [
+                1,
+                1
+              ]
+            ],
+            "b2": [
+              0,
+              0
+            ],
+            "status": "UNSAT_BALANCE",
+            "rank": 22,
+            "nullity": 4,
+            "balanced_count": 0,
+            "n_forced_0": 0,
+            "n_forced_1": 0,
+            "n_free_bits": 0
+          },
+          {
+            "A2": [
+              [
+                1,
+                0
+              ],
+              [
+                0,
+                1
+              ]
+            ],
+            "b2": [
+              0,
+              0
+            ],
+            "status": "UNSAT_BALANCE",
+            "rank": 20,
+            "nullity": 6,
+            "balanced_count": 0,
+            "n_forced_0": 0,
+            "n_forced_1": 0,
+            "n_free_bits": 0
+          },
+          {
+            "A2": [
+              [
+                1,
+                0
+              ],
+              [
+                1,
+                1
+              ]
+            ],
+            "b2": [
+              0,
+              0
+            ],
+            "status": "UNSAT_BALANCE",
+            "rank": 21,
+            "nullity": 5,
+            "balanced_count": 0,
+            "n_forced_0": 0,
+            "n_forced_1": 0,
+            "n_free_bits": 0
+          },
+          {
+            "A2": [
+              [
+                1,
+                1
+              ],
+              [
+                0,
+                1
+              ]
+            ],
+            "b2": [
+              0,
+              0
+            ],
+            "status": "UNSAT_BALANCE",
+            "rank": 22,
+            "nullity": 4,
+            "balanced_count": 0,
+            "n_forced_0": 0,
+            "n_forced_1": 0,
+            "n_free_bits": 0
+          },
+          {
+            "A2": [
+              [
+                1,
+                1
+              ],
+              [
+                1,
+                0
+              ]
+            ],
+            "b2": [
+              0,
+              0
+            ],
+            "status": "UNSAT_BALANCE",
+            "rank": 20,
+            "nullity": 6,
+            "balanced_count": 0,
+            "n_forced_0": 0,
+            "n_forced_1": 0,
+            "n_free_bits": 0
+          }
+        ]
+      },
+      "mod13_and_coupled_z26": {
+        "total_gl2_mod13_matrices": 26208,
+        "exact_coverage_fraction": 1.0,
+        "unresolved_high_nullity_matrices": 0,
+        "rank_histogram": {
+          "19": 12,
+          "20": 1872,
+          "21": 2013,
+          "22": 22311
+        },
+        "d_eff_histogram": {
+          "0": 22311,
+          "1": 2013,
+          "2": 1872,
+          "3": 12
+        },
+        "mod13_status_counts": {
+          "UNSAT_MULT2": 3897,
+          "UNSAT_MULT2_TRIVIAL": 22311
+        },
+        "sat_mod13_marginal_matrices": 0,
+        "sat_mod13_but_unsat_coupled_matrices": 0,
+        "sat_coupled_z26_witnesses_found": 0,
+        "coupled_witnesses_sample": []
+      }
+    },
+    "direct_affine_align0": {
+      "setting_id": "direct_affine_align0",
+      "target_label": "REAL_K4",
+      "cbc": false,
+      "affine": true,
+      "align": 0,
+      "elapsed_sec": 20.95,
+      "n_touched_letters_24cribs": 22,
+      "mod2_bc_only": {
+        "n_eqs": 11,
+        "n_classes": 24,
+        "n_sat_classes": 16,
+        "n_unsat_linear": 8,
+        "n_unsat_balance": 0,
+        "total_balanced_assignments_summed": 105428,
+        "mean_forced_bits_in_sat_classes": 2.5,
+        "classes": [
+          {
+            "A2": [
+              [
+                0,
+                1
+              ],
+              [
+                1,
+                0
+              ]
+            ],
+            "b2": [
+              0,
+              0
+            ],
+            "status": "SAT_MOD2",
+            "rank": 10,
+            "nullity": 16,
+            "balanced_count": 4232,
+            "n_forced_0": 0,
+            "n_forced_1": 0,
+            "n_free_bits": 26,
+            "forced_0_letters": "",
+            "forced_1_letters": ""
+          },
+          {
+            "A2": [
+              [
+                0,
+                1
+              ],
+              [
+                1,
+                0
+              ]
+            ],
+            "b2": [
+              0,
+              1
+            ],
+            "status": "UNSAT_LINEAR",
+            "rank": 0,
+            "nullity": 26,
+            "balanced_count": 0,
+            "n_forced_0": 0,
+            "n_forced_1": 0,
+            "n_free_bits": 0,
+            "unsat_cert_positions": [
+              63
+            ],
+            "unsat_cert_size": 1
+          },
+          {
+            "A2": [
+              [
+                0,
+                1
+              ],
+              [
+                1,
+                0
+              ]
+            ],
+            "b2": [
+              1,
+              0
+            ],
+            "status": "SAT_MOD2",
+            "rank": 10,
+            "nullity": 16,
+            "balanced_count": 10384,
+            "n_forced_0": 0,
+            "n_forced_1": 0,
+            "n_free_bits": 26,
+            "forced_0_letters": "",
+            "forced_1_letters": ""
+          },
+          {
+            "A2": [
+              [
+                0,
+                1
+              ],
+              [
+                1,
+                0
+              ]
+            ],
+            "b2": [
+              1,
+              1
+            ],
+            "status": "UNSAT_LINEAR",
+            "rank": 0,
+            "nullity": 26,
+            "balanced_count": 0,
+            "n_forced_0": 0,
+            "n_forced_1": 0,
+            "n_free_bits": 0,
+            "unsat_cert_positions": [
+              63
+            ],
+            "unsat_cert_size": 1
+          },
+          {
+            "A2": [
+              [
+                0,
+                1
+              ],
+              [
+                1,
+                1
+              ]
+            ],
+            "b2": [
+              0,
+              0
+            ],
+            "status": "SAT_MOD2",
+            "rank": 11,
+            "nullity": 15,
+            "balanced_count": 3666,
+            "n_forced_0": 4,
+            "n_forced_1": 0,
+            "n_free_bits": 22,
+            "forced_0_letters": "EMNP",
+            "forced_1_letters": ""
+          },
+          {
+            "A2": [
+              [
+                0,
+                1
+              ],
+              [
+                1,
+                1
+              ]
+            ],
+            "b2": [
+              0,
+              1
+            ],
+            "status": "SAT_MOD2",
+            "rank": 11,
+            "nullity": 15,
+            "balanced_count": 3666,
+            "n_forced_0": 0,
+            "n_forced_1": 4,
+            "n_free_bits": 22,
+            "forced_0_letters": "",
+            "forced_1_letters": "EMNP"
+          },
+          {
+            "A2": [
+              [
+                0,
+                1
+              ],
+              [
+                1,
+                1
+              ]
+            ],
+            "b2": [
+              1,
+              0
+            ],
+            "status": "SAT_MOD2",
+            "rank": 11,
+            "nullity": 15,
+            "balanced_count": 5764,
+            "n_forced_0": 2,
+            "n_forced_1": 2,
+            "n_free_bits": 22,
+            "forced_0_letters": "NP",
+            "forced_1_letters": "EM"
+          },
+          {
+            "A2": [
+              [
+                0,
+                1
+              ],
+              [
+                1,
+                1
+              ]
+            ],
+            "b2": [
+              1,
+              1
+            ],
+            "status": "SAT_MOD2",
+            "rank": 11,
+            "nullity": 15,
+            "balanced_count": 5764,
+            "n_forced_0": 2,
+            "n_forced_1": 2,
+            "n_free_bits": 22,
+            "forced_0_letters": "EM",
+            "forced_1_letters": "NP"
+          },
+          {
+            "A2": [
+              [
+                1,
+                0
+              ],
+              [
+                0,
+                1
+              ]
+            ],
+            "b2": [
+              0,
+              0
+            ],
+            "status": "SAT_MOD2",
+            "rank": 10,
+            "nullity": 16,
+            "balanced_count": 6428,
+            "n_forced_0": 0,
+            "n_forced_1": 0,
+            "n_free_bits": 26,
+            "forced_0_letters": "",
+            "forced_1_letters": ""
+          },
+          {
+            "A2": [
+              [
+                1,
+                0
+              ],
+              [
+                0,
+                1
+              ]
+            ],
+            "b2": [
+              0,
+              1
+            ],
+            "status": "UNSAT_LINEAR",
+            "rank": 10,
+            "nullity": 16,
+            "balanced_count": 0,
+            "n_forced_0": 0,
+            "n_forced_1": 0,
+            "n_free_bits": 0,
+            "unsat_cert_positions": [
+              73
+            ],
+            "unsat_cert_size": 1
+          },
+          {
+            "A2": [
+              [
+                1,
+                0
+              ],
+              [
+                0,
+                1
+              ]
+            ],
+            "b2": [
+              1,
+              0
+            ],
+            "status": "SAT_MOD2",
+            "rank": 10,
+            "nullity": 16,
+            "balanced_count": 12672,
+            "n_forced_0": 0,
+            "n_forced_1": 0,
+            "n_free_bits": 26,
+            "forced_0_letters": "",
+            "forced_1_letters": ""
+          },
+          {
+            "A2": [
+              [
+                1,
+                0
+              ],
+              [
+                0,
+                1
+              ]
+            ],
+            "b2": [
+              1,
+              1
+            ],
+            "status": "UNSAT_LINEAR",
+            "rank": 10,
+            "nullity": 16,
+            "balanced_count": 0,
+            "n_forced_0": 0,
+            "n_forced_1": 0,
+            "n_free_bits": 0,
+            "unsat_cert_positions": [
+              73
+            ],
+            "unsat_cert_size": 1
+          },
+          {
+            "A2": [
+              [
+                1,
+                0
+              ],
+              [
+                1,
+                1
+              ]
+            ],
+            "b2": [
+              0,
+              0
+            ],
+            "status": "SAT_MOD2",
+            "rank": 11,
+            "nullity": 15,
+            "balanced_count": 3147,
+            "n_forced_0": 5,
+            "n_forced_1": 0,
+            "n_free_bits": 21,
+            "forced_0_letters": "CMNPT",
+            "forced_1_letters": ""
+          },
+          {
+            "A2": [
+              [
+                1,
+                0
+              ],
+              [
+                1,
+                1
+              ]
+            ],
+            "b2": [
+              0,
+              1
+            ],
+            "status": "SAT_MOD2",
+            "rank": 11,
+            "nullity": 15,
+            "balanced_count": 3147,
+            "n_forced_0": 0,
+            "n_forced_1": 5,
+            "n_free_bits": 21,
+            "forced_0_letters": "",
+            "forced_1_letters": "CMNPT"
+          },
+          {
+            "A2": [
+              [
+                1,
+                0
+              ],
+              [
+                1,
+                1
+              ]
+            ],
+            "b2": [
+              1,
+              0
+            ],
+            "status": "SAT_MOD2",
+            "rank": 11,
+            "nullity": 15,
+            "balanced_count": 6435,
+            "n_forced_0": 3,
+            "n_forced_1": 2,
+            "n_free_bits": 21,
+            "forced_0_letters": "MNP",
+            "forced_1_letters": "CT"
+          },
+          {
+            "A2": [
+              [
+                1,
+                0
+              ],
+              [
+                1,
+                1
+              ]
+            ],
+            "b2": [
+              1,
+              1
+            ],
+            "status": "SAT_MOD2",
+            "rank": 11,
+            "nullity": 15,
+            "balanced_count": 6435,
+            "n_forced_0": 2,
+            "n_forced_1": 3,
+            "n_free_bits": 21,
+            "forced_0_letters": "CT",
+            "forced_1_letters": "MNP"
+          },
+          {
+            "A2": [
+              [
+                1,
+                1
+              ],
+              [
+                0,
+                1
+              ]
+            ],
+            "b2": [
+              0,
+              0
+            ],
+            "status": "SAT_MOD2",
+            "rank": 10,
+            "nullity": 16,
+            "balanced_count": 8692,
+            "n_forced_0": 0,
+            "n_forced_1": 0,
+            "n_free_bits": 26,
+            "forced_0_letters": "",
+            "forced_1_letters": ""
+          },
+          {
+            "A2": [
+              [
+                1,
+                1
+              ],
+              [
+                0,
+                1
+              ]
+            ],
+            "b2": [
+              0,
+              1
+            ],
+            "status": "UNSAT_LINEAR",
+            "rank": 10,
+            "nullity": 16,
+            "balanced_count": 0,
+            "n_forced_0": 0,
+            "n_forced_1": 0,
+            "n_free_bits": 0,
+            "unsat_cert_positions": [
+              73
+            ],
+            "unsat_cert_size": 1
+          },
+          {
+            "A2": [
+              [
+                1,
+                1
+              ],
+              [
+                0,
+                1
+              ]
+            ],
+            "b2": [
+              1,
+              0
+            ],
+            "status": "SAT_MOD2",
+            "rank": 10,
+            "nullity": 16,
+            "balanced_count": 8692,
+            "n_forced_0": 0,
+            "n_forced_1": 0,
+            "n_free_bits": 26,
+            "forced_0_letters": "",
+            "forced_1_letters": ""
+          },
+          {
+            "A2": [
+              [
+                1,
+                1
+              ],
+              [
+                0,
+                1
+              ]
+            ],
+            "b2": [
+              1,
+              1
+            ],
+            "status": "UNSAT_LINEAR",
+            "rank": 10,
+            "nullity": 16,
+            "balanced_count": 0,
+            "n_forced_0": 0,
+            "n_forced_1": 0,
+            "n_free_bits": 0,
+            "unsat_cert_positions": [
+              73
+            ],
+            "unsat_cert_size": 1
+          },
+          {
+            "A2": [
+              [
+                1,
+                1
+              ],
+              [
+                1,
+                0
+              ]
+            ],
+            "b2": [
+              0,
+              0
+            ],
+            "status": "SAT_MOD2",
+            "rank": 10,
+            "nullity": 16,
+            "balanced_count": 8152,
+            "n_forced_0": 2,
+            "n_forced_1": 0,
+            "n_free_bits": 24,
+            "forced_0_letters": "CT",
+            "forced_1_letters": ""
+          },
+          {
+            "A2": [
+              [
+                1,
+                1
+              ],
+              [
+                1,
+                0
+              ]
+            ],
+            "b2": [
+              0,
+              1
+            ],
+            "status": "UNSAT_LINEAR",
+            "rank": 0,
+            "nullity": 26,
+            "balanced_count": 0,
+            "n_forced_0": 0,
+            "n_forced_1": 0,
+            "n_free_bits": 0,
+            "unsat_cert_positions": [
+              63
+            ],
+            "unsat_cert_size": 1
+          },
+          {
+            "A2": [
+              [
+                1,
+                1
+              ],
+              [
+                1,
+                0
+              ]
+            ],
+            "b2": [
+              1,
+              0
+            ],
+            "status": "SAT_MOD2",
+            "rank": 10,
+            "nullity": 16,
+            "balanced_count": 8152,
+            "n_forced_0": 0,
+            "n_forced_1": 2,
+            "n_free_bits": 24,
+            "forced_0_letters": "",
+            "forced_1_letters": "CT"
+          },
+          {
+            "A2": [
+              [
+                1,
+                1
+              ],
+              [
+                1,
+                0
+              ]
+            ],
+            "b2": [
+              1,
+              1
+            ],
+            "status": "UNSAT_LINEAR",
+            "rank": 0,
+            "nullity": 26,
+            "balanced_count": 0,
+            "n_forced_0": 0,
+            "n_forced_1": 0,
+            "n_free_bits": 0,
+            "unsat_cert_positions": [
+              63
+            ],
+            "unsat_cert_size": 1
+          }
+        ]
+      },
+      "mod2_full_24cribs": {
+        "n_eqs": 24,
+        "n_classes": 24,
+        "n_sat_classes": 0,
+        "n_unsat_linear": 14,
+        "n_unsat_balance": 10,
+        "total_balanced_assignments_summed": 0,
+        "mean_forced_bits_in_sat_classes": null,
+        "classes": [
+          {
+            "A2": [
+              [
+                0,
+                1
+              ],
+              [
+                1,
+                0
+              ]
+            ],
+            "b2": [
+              0,
+              0
+            ],
+            "status": "UNSAT_BALANCE",
+            "rank": 20,
+            "nullity": 6,
+            "balanced_count": 0,
+            "n_forced_0": 0,
+            "n_forced_1": 0,
+            "n_free_bits": 0
+          },
+          {
+            "A2": [
+              [
+                0,
+                1
+              ],
+              [
+                1,
+                0
+              ]
+            ],
+            "b2": [
+              0,
+              1
+            ],
+            "status": "UNSAT_LINEAR",
+            "rank": 12,
+            "nullity": 14,
+            "balanced_count": 0,
+            "n_forced_0": 0,
+            "n_forced_1": 0,
+            "n_free_bits": 0,
+            "unsat_cert_positions": [
+              63
+            ],
+            "unsat_cert_size": 1
+          },
+          {
+            "A2": [
+              [
+                0,
+                1
+              ],
+              [
+                1,
+                0
+              ]
+            ],
+            "b2": [
+              1,
+              0
+            ],
+            "status": "UNSAT_LINEAR",
+            "rank": 11,
+            "nullity": 15,
+            "balanced_count": 0,
+            "n_forced_0": 0,
+            "n_forced_1": 0,
+            "n_free_bits": 0,
+            "unsat_cert_positions": [
+              32
+            ],
+            "unsat_cert_size": 1
+          },
+          {
+            "A2": [
+              [
+                0,
+                1
+              ],
+              [
+                1,
+                0
+              ]
+            ],
+            "b2": [
+              1,
+              1
+            ],
+            "status": "UNSAT_LINEAR",
+            "rank": 11,
+            "nullity": 15,
+            "balanced_count": 0,
+            "n_forced_0": 0,
+            "n_forced_1": 0,
+            "n_free_bits": 0,
+            "unsat_cert_positions": [
+              32
+            ],
+            "unsat_cert_size": 1
+          },
+          {
+            "A2": [
+              [
+                0,
+                1
+              ],
+              [
+                1,
+                1
+              ]
+            ],
+            "b2": [
+              0,
+              0
+            ],
+            "status": "UNSAT_BALANCE",
+            "rank": 21,
+            "nullity": 5,
+            "balanced_count": 0,
+            "n_forced_0": 0,
+            "n_forced_1": 0,
+            "n_free_bits": 0
+          },
+          {
+            "A2": [
+              [
+                0,
+                1
+              ],
+              [
+                1,
+                1
+              ]
+            ],
+            "b2": [
+              0,
+              1
+            ],
+            "status": "UNSAT_BALANCE",
+            "rank": 21,
+            "nullity": 5,
+            "balanced_count": 0,
+            "n_forced_0": 0,
+            "n_forced_1": 0,
+            "n_free_bits": 0
+          },
+          {
+            "A2": [
+              [
+                0,
+                1
+              ],
+              [
+                1,
+                1
+              ]
+            ],
+            "b2": [
+              1,
+              0
+            ],
+            "status": "UNSAT_LINEAR",
+            "rank": 11,
+            "nullity": 15,
+            "balanced_count": 0,
+            "n_forced_0": 0,
+            "n_forced_1": 0,
+            "n_free_bits": 0,
+            "unsat_cert_positions": [
+              32
+            ],
+            "unsat_cert_size": 1
+          },
+          {
+            "A2": [
+              [
+                0,
+                1
+              ],
+              [
+                1,
+                1
+              ]
+            ],
+            "b2": [
+              1,
+              1
+            ],
+            "status": "UNSAT_LINEAR",
+            "rank": 11,
+            "nullity": 15,
+            "balanced_count": 0,
+            "n_forced_0": 0,
+            "n_forced_1": 0,
+            "n_free_bits": 0,
+            "unsat_cert_positions": [
+              32
+            ],
+            "unsat_cert_size": 1
+          },
+          {
+            "A2": [
+              [
+                1,
+                0
+              ],
+              [
+                0,
+                1
+              ]
+            ],
+            "b2": [
+              0,
+              0
+            ],
+            "status": "UNSAT_BALANCE",
+            "rank": 20,
+            "nullity": 6,
+            "balanced_count": 0,
+            "n_forced_0": 0,
+            "n_forced_1": 0,
+            "n_free_bits": 0
+          },
+          {
+            "A2": [
+              [
+                1,
+                0
+              ],
+              [
+                0,
+                1
+              ]
+            ],
+            "b2": [
+              0,
+              1
+            ],
+            "status": "UNSAT_LINEAR",
+            "rank": 20,
+            "nullity": 6,
+            "balanced_count": 0,
+            "n_forced_0": 0,
+            "n_forced_1": 0,
+            "n_free_bits": 0,
+            "unsat_cert_positions": [
+              73
+            ],
+            "unsat_cert_size": 1
+          },
+          {
+            "A2": [
+              [
+                1,
+                0
+              ],
+              [
+                0,
+                1
+              ]
+            ],
+            "b2": [
+              1,
+              0
+            ],
+            "status": "UNSAT_LINEAR",
+            "rank": 11,
+            "nullity": 15,
+            "balanced_count": 0,
+            "n_forced_0": 0,
+            "n_forced_1": 0,
+            "n_free_bits": 0,
+            "unsat_cert_positions": [
+              32
+            ],
+            "unsat_cert_size": 1
+          },
+          {
+            "A2": [
+              [
+                1,
+                0
+              ],
+              [
+                0,
+                1
+              ]
+            ],
+            "b2": [
+              1,
+              1
+            ],
+            "status": "UNSAT_LINEAR",
+            "rank": 11,
+            "nullity": 15,
+            "balanced_count": 0,
+            "n_forced_0": 0,
+            "n_forced_1": 0,
+            "n_free_bits": 0,
+            "unsat_cert_positions": [
+              32
+            ],
+            "unsat_cert_size": 1
+          },
+          {
+            "A2": [
+              [
+                1,
+                0
+              ],
+              [
+                1,
+                1
+              ]
+            ],
+            "b2": [
+              0,
+              0
+            ],
+            "status": "UNSAT_BALANCE",
+            "rank": 21,
+            "nullity": 5,
+            "balanced_count": 0,
+            "n_forced_0": 0,
+            "n_forced_1": 0,
+            "n_free_bits": 0
+          },
+          {
+            "A2": [
+              [
+                1,
+                0
+              ],
+              [
+                1,
+                1
+              ]
+            ],
+            "b2": [
+              0,
+              1
+            ],
+            "status": "UNSAT_BALANCE",
+            "rank": 21,
+            "nullity": 5,
+            "balanced_count": 0,
+            "n_forced_0": 0,
+            "n_forced_1": 0,
+            "n_free_bits": 0
+          },
+          {
+            "A2": [
+              [
+                1,
+                0
+              ],
+              [
+                1,
+                1
+              ]
+            ],
+            "b2": [
+              1,
+              0
+            ],
+            "status": "UNSAT_LINEAR",
+            "rank": 11,
+            "nullity": 15,
+            "balanced_count": 0,
+            "n_forced_0": 0,
+            "n_forced_1": 0,
+            "n_free_bits": 0,
+            "unsat_cert_positions": [
+              32
+            ],
+            "unsat_cert_size": 1
+          },
+          {
+            "A2": [
+              [
+                1,
+                0
+              ],
+              [
+                1,
+                1
+              ]
+            ],
+            "b2": [
+              1,
+              1
+            ],
+            "status": "UNSAT_LINEAR",
+            "rank": 11,
+            "nullity": 15,
+            "balanced_count": 0,
+            "n_forced_0": 0,
+            "n_forced_1": 0,
+            "n_free_bits": 0,
+            "unsat_cert_positions": [
+              32
+            ],
+            "unsat_cert_size": 1
+          },
+          {
+            "A2": [
+              [
+                1,
+                1
+              ],
+              [
+                0,
+                1
+              ]
+            ],
+            "b2": [
+              0,
+              0
+            ],
+            "status": "UNSAT_BALANCE",
+            "rank": 21,
+            "nullity": 5,
+            "balanced_count": 0,
+            "n_forced_0": 0,
+            "n_forced_1": 0,
+            "n_free_bits": 0
+          },
+          {
+            "A2": [
+              [
+                1,
+                1
+              ],
+              [
+                0,
+                1
+              ]
+            ],
+            "b2": [
+              0,
+              1
+            ],
+            "status": "UNSAT_LINEAR",
+            "rank": 21,
+            "nullity": 5,
+            "balanced_count": 0,
+            "n_forced_0": 0,
+            "n_forced_1": 0,
+            "n_free_bits": 0,
+            "unsat_cert_positions": [
+              22,
+              24,
+              25,
+              27,
+              31,
+              32,
+              33,
+              66,
+              68,
+              69,
+              72
+            ],
+            "unsat_cert_size": 11
+          },
+          {
+            "A2": [
+              [
+                1,
+                1
+              ],
+              [
+                0,
+                1
+              ]
+            ],
+            "b2": [
+              1,
+              0
+            ],
+            "status": "UNSAT_BALANCE",
+            "rank": 21,
+            "nullity": 5,
+            "balanced_count": 0,
+            "n_forced_0": 0,
+            "n_forced_1": 0,
+            "n_free_bits": 0
+          },
+          {
+            "A2": [
+              [
+                1,
+                1
+              ],
+              [
+                0,
+                1
+              ]
+            ],
+            "b2": [
+              1,
+              1
+            ],
+            "status": "UNSAT_LINEAR",
+            "rank": 21,
+            "nullity": 5,
+            "balanced_count": 0,
+            "n_forced_0": 0,
+            "n_forced_1": 0,
+            "n_free_bits": 0,
+            "unsat_cert_positions": [
+              22,
+              24,
+              25,
+              27,
+              31,
+              32,
+              33,
+              66,
+              68,
+              69,
+              72
+            ],
+            "unsat_cert_size": 11
+          },
+          {
+            "A2": [
+              [
+                1,
+                1
+              ],
+              [
+                1,
+                0
+              ]
+            ],
+            "b2": [
+              0,
+              0
+            ],
+            "status": "UNSAT_BALANCE",
+            "rank": 20,
+            "nullity": 6,
+            "balanced_count": 0,
+            "n_forced_0": 0,
+            "n_forced_1": 0,
+            "n_free_bits": 0
+          },
+          {
+            "A2": [
+              [
+                1,
+                1
+              ],
+              [
+                1,
+                0
+              ]
+            ],
+            "b2": [
+              0,
+              1
+            ],
+            "status": "UNSAT_LINEAR",
+            "rank": 12,
+            "nullity": 14,
+            "balanced_count": 0,
+            "n_forced_0": 0,
+            "n_forced_1": 0,
+            "n_free_bits": 0,
+            "unsat_cert_positions": [
+              63
+            ],
+            "unsat_cert_size": 1
+          },
+          {
+            "A2": [
+              [
+                1,
+                1
+              ],
+              [
+                1,
+                0
+              ]
+            ],
+            "b2": [
+              1,
+              0
+            ],
+            "status": "UNSAT_BALANCE",
+            "rank": 20,
+            "nullity": 6,
+            "balanced_count": 0,
+            "n_forced_0": 0,
+            "n_forced_1": 0,
+            "n_free_bits": 0
+          },
+          {
+            "A2": [
+              [
+                1,
+                1
+              ],
+              [
+                1,
+                0
+              ]
+            ],
+            "b2": [
+              1,
+              1
+            ],
+            "status": "UNSAT_LINEAR",
+            "rank": 12,
+            "nullity": 14,
+            "balanced_count": 0,
+            "n_forced_0": 0,
+            "n_forced_1": 0,
+            "n_free_bits": 0,
+            "unsat_cert_positions": [
+              63
+            ],
+            "unsat_cert_size": 1
+          }
+        ]
+      },
+      "mod13_and_coupled_z26": {
+        "total_gl2_mod13_matrices": 26208,
+        "exact_coverage_fraction": 1.0,
+        "unresolved_high_nullity_matrices": 0,
+        "rank_histogram": {
+          "21": 17,
+          "22": 4044,
+          "23": 22147
+        },
+        "d_eff_histogram": {
+          "0": 22147,
+          "1": 4044,
+          "2": 17
+        },
+        "mod13_status_counts": {
+          "UNSAT_MULT2": 4061,
+          "UNSAT_MULT2_TRIVIAL": 22147
+        },
+        "sat_mod13_marginal_matrices": 0,
+        "sat_mod13_but_unsat_coupled_matrices": 0,
+        "sat_coupled_z26_witnesses_found": 0,
+        "coupled_witnesses_sample": []
+      }
+    },
+    "direct_affine_align1": {
+      "setting_id": "direct_affine_align1",
+      "target_label": "REAL_K4",
+      "cbc": false,
+      "affine": true,
+      "align": 1,
+      "elapsed_sec": 21.02,
+      "n_touched_letters_24cribs": 22,
+      "mod2_bc_only": {
+        "n_eqs": 11,
+        "n_classes": 24,
+        "n_sat_classes": 20,
+        "n_unsat_linear": 4,
+        "n_unsat_balance": 0,
+        "total_balanced_assignments_summed": 121660,
+        "mean_forced_bits_in_sat_classes": 1.2,
+        "classes": [
+          {
+            "A2": [
+              [
+                0,
+                1
+              ],
+              [
+                1,
+                0
+              ]
+            ],
+            "b2": [
+              0,
+              0
+            ],
+            "status": "SAT_MOD2",
+            "rank": 11,
+            "nullity": 15,
+            "balanced_count": 3172,
+            "n_forced_0": 0,
+            "n_forced_1": 0,
+            "n_free_bits": 26,
+            "forced_0_letters": "",
+            "forced_1_letters": ""
+          },
+          {
+            "A2": [
+              [
+                0,
+                1
+              ],
+              [
+                1,
+                0
+              ]
+            ],
+            "b2": [
+              0,
+              1
+            ],
+            "status": "SAT_MOD2",
+            "rank": 11,
+            "nullity": 15,
+            "balanced_count": 4652,
+            "n_forced_0": 0,
+            "n_forced_1": 0,
+            "n_free_bits": 26,
+            "forced_0_letters": "",
+            "forced_1_letters": ""
+          },
+          {
+            "A2": [
+              [
+                0,
+                1
+              ],
+              [
+                1,
+                0
+              ]
+            ],
+            "b2": [
+              1,
+              0
+            ],
+            "status": "SAT_MOD2",
+            "rank": 11,
+            "nullity": 15,
+            "balanced_count": 5952,
+            "n_forced_0": 0,
+            "n_forced_1": 0,
+            "n_free_bits": 26,
+            "forced_0_letters": "",
+            "forced_1_letters": ""
+          },
+          {
+            "A2": [
+              [
+                0,
+                1
+              ],
+              [
+                1,
+                0
+              ]
+            ],
+            "b2": [
+              1,
+              1
+            ],
+            "status": "SAT_MOD2",
+            "rank": 11,
+            "nullity": 15,
+            "balanced_count": 8064,
+            "n_forced_0": 0,
+            "n_forced_1": 0,
+            "n_free_bits": 26,
+            "forced_0_letters": "",
+            "forced_1_letters": ""
+          },
+          {
+            "A2": [
+              [
+                0,
+                1
+              ],
+              [
+                1,
+                1
+              ]
+            ],
+            "b2": [
+              0,
+              0
+            ],
+            "status": "SAT_MOD2",
+            "rank": 11,
+            "nullity": 15,
+            "balanced_count": 4108,
+            "n_forced_0": 1,
+            "n_forced_1": 0,
+            "n_free_bits": 25,
+            "forced_0_letters": "N",
+            "forced_1_letters": ""
+          },
+          {
+            "A2": [
+              [
+                0,
+                1
+              ],
+              [
+                1,
+                1
+              ]
+            ],
+            "b2": [
+              0,
+              1
+            ],
+            "status": "SAT_MOD2",
+            "rank": 11,
+            "nullity": 15,
+            "balanced_count": 4108,
+            "n_forced_0": 0,
+            "n_forced_1": 1,
+            "n_free_bits": 25,
+            "forced_0_letters": "",
+            "forced_1_letters": "N"
+          },
+          {
+            "A2": [
+              [
+                0,
+                1
+              ],
+              [
+                1,
+                1
+              ]
+            ],
+            "b2": [
+              1,
+              0
+            ],
+            "status": "SAT_MOD2",
+            "rank": 11,
+            "nullity": 15,
+            "balanced_count": 6864,
+            "n_forced_0": 1,
+            "n_forced_1": 0,
+            "n_free_bits": 25,
+            "forced_0_letters": "N",
+            "forced_1_letters": ""
+          },
+          {
+            "A2": [
+              [
+                0,
+                1
+              ],
+              [
+                1,
+                1
+              ]
+            ],
+            "b2": [
+              1,
+              1
+            ],
+            "status": "SAT_MOD2",
+            "rank": 11,
+            "nullity": 15,
+            "balanced_count": 6864,
+            "n_forced_0": 0,
+            "n_forced_1": 1,
+            "n_free_bits": 25,
+            "forced_0_letters": "",
+            "forced_1_letters": "N"
+          },
+          {
+            "A2": [
+              [
+                1,
+                0
+              ],
+              [
+                0,
+                1
+              ]
+            ],
+            "b2": [
+              0,
+              0
+            ],
+            "status": "SAT_MOD2",
+            "rank": 10,
+            "nullity": 16,
+            "balanced_count": 6428,
+            "n_forced_0": 0,
+            "n_forced_1": 0,
+            "n_free_bits": 26,
+            "forced_0_letters": "",
+            "forced_1_letters": ""
+          },
+          {
+            "A2": [
+              [
+                1,
+                0
+              ],
+              [
+                0,
+                1
+              ]
+            ],
+            "b2": [
+              0,
+              1
+            ],
+            "status": "SAT_MOD2",
+            "rank": 10,
+            "nullity": 16,
+            "balanced_count": 12672,
+            "n_forced_0": 0,
+            "n_forced_1": 0,
+            "n_free_bits": 26,
+            "forced_0_letters": "",
+            "forced_1_letters": ""
+          },
+          {
+            "A2": [
+              [
+                1,
+                0
+              ],
+              [
+                0,
+                1
+              ]
+            ],
+            "b2": [
+              1,
+              0
+            ],
+            "status": "UNSAT_LINEAR",
+            "rank": 10,
+            "nullity": 16,
+            "balanced_count": 0,
+            "n_forced_0": 0,
+            "n_forced_1": 0,
+            "n_free_bits": 0,
+            "unsat_cert_positions": [
+              73
+            ],
+            "unsat_cert_size": 1
+          },
+          {
+            "A2": [
+              [
+                1,
+                0
+              ],
+              [
+                0,
+                1
+              ]
+            ],
+            "b2": [
+              1,
+              1
+            ],
+            "status": "UNSAT_LINEAR",
+            "rank": 10,
+            "nullity": 16,
+            "balanced_count": 0,
+            "n_forced_0": 0,
+            "n_forced_1": 0,
+            "n_free_bits": 0,
+            "unsat_cert_positions": [
+              73
+            ],
+            "unsat_cert_size": 1
+          },
+          {
+            "A2": [
+              [
+                1,
+                0
+              ],
+              [
+                1,
+                1
+              ]
+            ],
+            "b2": [
+              0,
+              0
+            ],
+            "status": "SAT_MOD2",
+            "rank": 10,
+            "nullity": 16,
+            "balanced_count": 9374,
+            "n_forced_0": 2,
+            "n_forced_1": 0,
+            "n_free_bits": 24,
+            "forced_0_letters": "BN",
+            "forced_1_letters": ""
+          },
+          {
+            "A2": [
+              [
+                1,
+                0
+              ],
+              [
+                1,
+                1
+              ]
+            ],
+            "b2": [
+              0,
+              1
+            ],
+            "status": "SAT_MOD2",
+            "rank": 10,
+            "nullity": 16,
+            "balanced_count": 9374,
+            "n_forced_0": 0,
+            "n_forced_1": 2,
+            "n_free_bits": 24,
+            "forced_0_letters": "",
+            "forced_1_letters": "BN"
+          },
+          {
+            "A2": [
+              [
+                1,
+                0
+              ],
+              [
+                1,
+                1
+              ]
+            ],
+            "b2": [
+              1,
+              0
+            ],
+            "status": "UNSAT_LINEAR",
+            "rank": 10,
+            "nullity": 16,
+            "balanced_count": 0,
+            "n_forced_0": 0,
+            "n_forced_1": 0,
+            "n_free_bits": 0,
+            "unsat_cert_positions": [
+              73
+            ],
+            "unsat_cert_size": 1
+          },
+          {
+            "A2": [
+              [
+                1,
+                0
+              ],
+              [
+                1,
+                1
+              ]
+            ],
+            "b2": [
+              1,
+              1
+            ],
+            "status": "UNSAT_LINEAR",
+            "rank": 10,
+            "nullity": 16,
+            "balanced_count": 0,
+            "n_forced_0": 0,
+            "n_forced_1": 0,
+            "n_free_bits": 0,
+            "unsat_cert_positions": [
+              73
+            ],
+            "unsat_cert_size": 1
+          },
+          {
+            "A2": [
+              [
+                1,
+                1
+              ],
+              [
+                0,
+                1
+              ]
+            ],
+            "b2": [
+              0,
+              0
+            ],
+            "status": "SAT_MOD2",
+            "rank": 11,
+            "nullity": 15,
+            "balanced_count": 4314,
+            "n_forced_0": 2,
+            "n_forced_1": 0,
+            "n_free_bits": 24,
+            "forced_0_letters": "IW",
+            "forced_1_letters": ""
+          },
+          {
+            "A2": [
+              [
+                1,
+                1
+              ],
+              [
+                0,
+                1
+              ]
+            ],
+            "b2": [
+              0,
+              1
+            ],
+            "status": "SAT_MOD2",
+            "rank": 11,
+            "nullity": 15,
+            "balanced_count": 6006,
+            "n_forced_0": 2,
+            "n_forced_1": 0,
+            "n_free_bits": 24,
+            "forced_0_letters": "IW",
+            "forced_1_letters": ""
+          },
+          {
+            "A2": [
+              [
+                1,
+                1
+              ],
+              [
+                0,
+                1
+              ]
+            ],
+            "b2": [
+              1,
+              0
+            ],
+            "status": "SAT_MOD2",
+            "rank": 11,
+            "nullity": 15,
+            "balanced_count": 4314,
+            "n_forced_0": 0,
+            "n_forced_1": 2,
+            "n_free_bits": 24,
+            "forced_0_letters": "",
+            "forced_1_letters": "IW"
+          },
+          {
+            "A2": [
+              [
+                1,
+                1
+              ],
+              [
+                0,
+                1
+              ]
+            ],
+            "b2": [
+              1,
+              1
+            ],
+            "status": "SAT_MOD2",
+            "rank": 11,
+            "nullity": 15,
+            "balanced_count": 6006,
+            "n_forced_0": 0,
+            "n_forced_1": 2,
+            "n_free_bits": 24,
+            "forced_0_letters": "",
+            "forced_1_letters": "IW"
+          },
+          {
+            "A2": [
+              [
+                1,
+                1
+              ],
+              [
+                1,
+                0
+              ]
+            ],
+            "b2": [
+              0,
+              0
+            ],
+            "status": "SAT_MOD2",
+            "rank": 11,
+            "nullity": 15,
+            "balanced_count": 3964,
+            "n_forced_0": 2,
+            "n_forced_1": 0,
+            "n_free_bits": 24,
+            "forced_0_letters": "IW",
+            "forced_1_letters": ""
+          },
+          {
+            "A2": [
+              [
+                1,
+                1
+              ],
+              [
+                1,
+                0
+              ]
+            ],
+            "b2": [
+              0,
+              1
+            ],
+            "status": "SAT_MOD2",
+            "rank": 11,
+            "nullity": 15,
+            "balanced_count": 5730,
+            "n_forced_0": 2,
+            "n_forced_1": 0,
+            "n_free_bits": 24,
+            "forced_0_letters": "IW",
+            "forced_1_letters": ""
+          },
+          {
+            "A2": [
+              [
+                1,
+                1
+              ],
+              [
+                1,
+                0
+              ]
+            ],
+            "b2": [
+              1,
+              0
+            ],
+            "status": "SAT_MOD2",
+            "rank": 11,
+            "nullity": 15,
+            "balanced_count": 3964,
+            "n_forced_0": 0,
+            "n_forced_1": 2,
+            "n_free_bits": 24,
+            "forced_0_letters": "",
+            "forced_1_letters": "IW"
+          },
+          {
+            "A2": [
+              [
+                1,
+                1
+              ],
+              [
+                1,
+                0
+              ]
+            ],
+            "b2": [
+              1,
+              1
+            ],
+            "status": "SAT_MOD2",
+            "rank": 11,
+            "nullity": 15,
+            "balanced_count": 5730,
+            "n_forced_0": 0,
+            "n_forced_1": 2,
+            "n_free_bits": 24,
+            "forced_0_letters": "",
+            "forced_1_letters": "IW"
+          }
+        ]
+      },
+      "mod2_full_24cribs": {
+        "n_eqs": 24,
+        "n_classes": 24,
+        "n_sat_classes": 0,
+        "n_unsat_linear": 14,
+        "n_unsat_balance": 10,
+        "total_balanced_assignments_summed": 0,
+        "mean_forced_bits_in_sat_classes": null,
+        "classes": [
+          {
+            "A2": [
+              [
+                0,
+                1
+              ],
+              [
+                1,
+                0
+              ]
+            ],
+            "b2": [
+              0,
+              0
+            ],
+            "status": "UNSAT_BALANCE",
+            "rank": 19,
+            "nullity": 7,
+            "balanced_count": 0,
+            "n_forced_0": 0,
+            "n_forced_1": 0,
+            "n_free_bits": 0
+          },
+          {
+            "A2": [
+              [
+                0,
+                1
+              ],
+              [
+                1,
+                0
+              ]
+            ],
+            "b2": [
+              0,
+              1
+            ],
+            "status": "UNSAT_LINEAR",
+            "rank": 17,
+            "nullity": 9,
+            "balanced_count": 0,
+            "n_forced_0": 0,
+            "n_forced_1": 0,
+            "n_free_bits": 0,
+            "unsat_cert_positions": [
+              28,
+              33,
+              71
+            ],
+            "unsat_cert_size": 3
+          },
+          {
+            "A2": [
+              [
+                0,
+                1
+              ],
+              [
+                1,
+                0
+              ]
+            ],
+            "b2": [
+              1,
+              0
+            ],
+            "status": "UNSAT_LINEAR",
+            "rank": 6,
+            "nullity": 20,
+            "balanced_count": 0,
+            "n_forced_0": 0,
+            "n_forced_1": 0,
+            "n_free_bits": 0,
+            "unsat_cert_positions": [
+              27
+            ],
+            "unsat_cert_size": 1
+          },
+          {
+            "A2": [
+              [
+                0,
+                1
+              ],
+              [
+                1,
+                0
+              ]
+            ],
+            "b2": [
+              1,
+              1
+            ],
+            "status": "UNSAT_LINEAR",
+            "rank": 6,
+            "nullity": 20,
+            "balanced_count": 0,
+            "n_forced_0": 0,
+            "n_forced_1": 0,
+            "n_free_bits": 0,
+            "unsat_cert_positions": [
+              27
+            ],
+            "unsat_cert_size": 1
+          },
+          {
+            "A2": [
+              [
+                0,
+                1
+              ],
+              [
+                1,
+                1
+              ]
+            ],
+            "b2": [
+              0,
+              0
+            ],
+            "status": "UNSAT_BALANCE",
+            "rank": 22,
+            "nullity": 4,
+            "balanced_count": 0,
+            "n_forced_0": 0,
+            "n_forced_1": 0,
+            "n_free_bits": 0
+          },
+          {
+            "A2": [
+              [
+                0,
+                1
+              ],
+              [
+                1,
+                1
+              ]
+            ],
+            "b2": [
+              0,
+              1
+            ],
+            "status": "UNSAT_BALANCE",
+            "rank": 22,
+            "nullity": 4,
+            "balanced_count": 0,
+            "n_forced_0": 0,
+            "n_forced_1": 0,
+            "n_free_bits": 0
+          },
+          {
+            "A2": [
+              [
+                0,
+                1
+              ],
+              [
+                1,
+                1
+              ]
+            ],
+            "b2": [
+              1,
+              0
+            ],
+            "status": "UNSAT_LINEAR",
+            "rank": 6,
+            "nullity": 20,
+            "balanced_count": 0,
+            "n_forced_0": 0,
+            "n_forced_1": 0,
+            "n_free_bits": 0,
+            "unsat_cert_positions": [
+              27
+            ],
+            "unsat_cert_size": 1
+          },
+          {
+            "A2": [
+              [
+                0,
+                1
+              ],
+              [
+                1,
+                1
+              ]
+            ],
+            "b2": [
+              1,
+              1
+            ],
+            "status": "UNSAT_LINEAR",
+            "rank": 6,
+            "nullity": 20,
+            "balanced_count": 0,
+            "n_forced_0": 0,
+            "n_forced_1": 0,
+            "n_free_bits": 0,
+            "unsat_cert_positions": [
+              27
+            ],
+            "unsat_cert_size": 1
+          },
+          {
+            "A2": [
+              [
+                1,
+                0
+              ],
+              [
+                0,
+                1
+              ]
+            ],
+            "b2": [
+              0,
+              0
+            ],
+            "status": "UNSAT_BALANCE",
+            "rank": 20,
+            "nullity": 6,
+            "balanced_count": 0,
+            "n_forced_0": 0,
+            "n_forced_1": 0,
+            "n_free_bits": 0
+          },
+          {
+            "A2": [
+              [
+                1,
+                0
+              ],
+              [
+                0,
+                1
+              ]
+            ],
+            "b2": [
+              0,
+              1
+            ],
+            "status": "UNSAT_LINEAR",
+            "rank": 11,
+            "nullity": 15,
+            "balanced_count": 0,
+            "n_forced_0": 0,
+            "n_forced_1": 0,
+            "n_free_bits": 0,
+            "unsat_cert_positions": [
+              32
+            ],
+            "unsat_cert_size": 1
+          },
+          {
+            "A2": [
+              [
+                1,
+                0
+              ],
+              [
+                0,
+                1
+              ]
+            ],
+            "b2": [
+              1,
+              0
+            ],
+            "status": "UNSAT_LINEAR",
+            "rank": 20,
+            "nullity": 6,
+            "balanced_count": 0,
+            "n_forced_0": 0,
+            "n_forced_1": 0,
+            "n_free_bits": 0,
+            "unsat_cert_positions": [
+              73
+            ],
+            "unsat_cert_size": 1
+          },
+          {
+            "A2": [
+              [
+                1,
+                0
+              ],
+              [
+                0,
+                1
+              ]
+            ],
+            "b2": [
+              1,
+              1
+            ],
+            "status": "UNSAT_LINEAR",
+            "rank": 11,
+            "nullity": 15,
+            "balanced_count": 0,
+            "n_forced_0": 0,
+            "n_forced_1": 0,
+            "n_free_bits": 0,
+            "unsat_cert_positions": [
+              32
+            ],
+            "unsat_cert_size": 1
+          },
+          {
+            "A2": [
+              [
+                1,
+                0
+              ],
+              [
+                1,
+                1
+              ]
+            ],
+            "b2": [
+              0,
+              0
+            ],
+            "status": "UNSAT_BALANCE",
+            "rank": 21,
+            "nullity": 5,
+            "balanced_count": 0,
+            "n_forced_0": 0,
+            "n_forced_1": 0,
+            "n_free_bits": 0
+          },
+          {
+            "A2": [
+              [
+                1,
+                0
+              ],
+              [
+                1,
+                1
+              ]
+            ],
+            "b2": [
+              0,
+              1
+            ],
+            "status": "UNSAT_BALANCE",
+            "rank": 21,
+            "nullity": 5,
+            "balanced_count": 0,
+            "n_forced_0": 0,
+            "n_forced_1": 0,
+            "n_free_bits": 0
+          },
+          {
+            "A2": [
+              [
+                1,
+                0
+              ],
+              [
+                1,
+                1
+              ]
+            ],
+            "b2": [
+              1,
+              0
+            ],
+            "status": "UNSAT_LINEAR",
+            "rank": 21,
+            "nullity": 5,
+            "balanced_count": 0,
+            "n_forced_0": 0,
+            "n_forced_1": 0,
+            "n_free_bits": 0,
+            "unsat_cert_positions": [
+              73
+            ],
+            "unsat_cert_size": 1
+          },
+          {
+            "A2": [
+              [
+                1,
+                0
+              ],
+              [
+                1,
+                1
+              ]
+            ],
+            "b2": [
+              1,
+              1
+            ],
+            "status": "UNSAT_LINEAR",
+            "rank": 21,
+            "nullity": 5,
+            "balanced_count": 0,
+            "n_forced_0": 0,
+            "n_forced_1": 0,
+            "n_free_bits": 0,
+            "unsat_cert_positions": [
+              73
+            ],
+            "unsat_cert_size": 1
+          },
+          {
+            "A2": [
+              [
+                1,
+                1
+              ],
+              [
+                0,
+                1
+              ]
+            ],
+            "b2": [
+              0,
+              0
+            ],
+            "status": "UNSAT_BALANCE",
+            "rank": 22,
+            "nullity": 4,
+            "balanced_count": 0,
+            "n_forced_0": 0,
+            "n_forced_1": 0,
+            "n_free_bits": 0
+          },
+          {
+            "A2": [
+              [
+                1,
+                1
+              ],
+              [
+                0,
+                1
+              ]
+            ],
+            "b2": [
+              0,
+              1
+            ],
+            "status": "UNSAT_LINEAR",
+            "rank": 11,
+            "nullity": 15,
+            "balanced_count": 0,
+            "n_forced_0": 0,
+            "n_forced_1": 0,
+            "n_free_bits": 0,
+            "unsat_cert_positions": [
+              32
+            ],
+            "unsat_cert_size": 1
+          },
+          {
+            "A2": [
+              [
+                1,
+                1
+              ],
+              [
+                0,
+                1
+              ]
+            ],
+            "b2": [
+              1,
+              0
+            ],
+            "status": "UNSAT_BALANCE",
+            "rank": 22,
+            "nullity": 4,
+            "balanced_count": 0,
+            "n_forced_0": 0,
+            "n_forced_1": 0,
+            "n_free_bits": 0
+          },
+          {
+            "A2": [
+              [
+                1,
+                1
+              ],
+              [
+                0,
+                1
+              ]
+            ],
+            "b2": [
+              1,
+              1
+            ],
+            "status": "UNSAT_LINEAR",
+            "rank": 11,
+            "nullity": 15,
+            "balanced_count": 0,
+            "n_forced_0": 0,
+            "n_forced_1": 0,
+            "n_free_bits": 0,
+            "unsat_cert_positions": [
+              32
+            ],
+            "unsat_cert_size": 1
+          },
+          {
+            "A2": [
+              [
+                1,
+                1
+              ],
+              [
+                1,
+                0
+              ]
+            ],
+            "b2": [
+              0,
+              0
+            ],
+            "status": "UNSAT_BALANCE",
+            "rank": 20,
+            "nullity": 6,
+            "balanced_count": 0,
+            "n_forced_0": 0,
+            "n_forced_1": 0,
+            "n_free_bits": 0
+          },
+          {
+            "A2": [
+              [
+                1,
+                1
+              ],
+              [
+                1,
+                0
+              ]
+            ],
+            "b2": [
+              0,
+              1
+            ],
+            "status": "UNSAT_LINEAR",
+            "rank": 18,
+            "nullity": 8,
+            "balanced_count": 0,
+            "n_forced_0": 0,
+            "n_forced_1": 0,
+            "n_free_bits": 0,
+            "unsat_cert_positions": [
+              22,
+              23,
+              27,
+              28,
+              31,
+              32,
+              33,
+              65,
+              71
+            ],
+            "unsat_cert_size": 9
+          },
+          {
+            "A2": [
+              [
+                1,
+                1
+              ],
+              [
+                1,
+                0
+              ]
+            ],
+            "b2": [
+              1,
+              0
+            ],
+            "status": "UNSAT_BALANCE",
+            "rank": 20,
+            "nullity": 6,
+            "balanced_count": 0,
+            "n_forced_0": 0,
+            "n_forced_1": 0,
+            "n_free_bits": 0
+          },
+          {
+            "A2": [
+              [
+                1,
+                1
+              ],
+              [
+                1,
+                0
+              ]
+            ],
+            "b2": [
+              1,
+              1
+            ],
+            "status": "UNSAT_LINEAR",
+            "rank": 18,
+            "nullity": 8,
+            "balanced_count": 0,
+            "n_forced_0": 0,
+            "n_forced_1": 0,
+            "n_free_bits": 0,
+            "unsat_cert_positions": [
+              22,
+              23,
+              27,
+              28,
+              31,
+              32,
+              33,
+              65,
+              71
+            ],
+            "unsat_cert_size": 9
+          }
+        ]
+      },
+      "mod13_and_coupled_z26": {
+        "total_gl2_mod13_matrices": 26208,
+        "exact_coverage_fraction": 1.0,
+        "unresolved_high_nullity_matrices": 0,
+        "rank_histogram": {
+          "20": 1,
+          "21": 1881,
+          "22": 2086,
+          "23": 22240
+        },
+        "d_eff_histogram": {
+          "0": 22240,
+          "1": 2086,
+          "2": 1881,
+          "3": 1
+        },
+        "mod13_status_counts": {
+          "UNSAT_MULT2": 3968,
+          "UNSAT_MULT2_TRIVIAL": 22240
+        },
+        "sat_mod13_marginal_matrices": 0,
+        "sat_mod13_but_unsat_coupled_matrices": 0,
+        "sat_coupled_z26_witnesses_found": 0,
+        "coupled_witnesses_sample": []
+      }
+    },
+    "cbc_linear_align0": {
+      "setting_id": "cbc_linear_align0",
+      "target_label": "REAL_K4",
+      "cbc": true,
+      "affine": false,
+      "align": 0,
+      "elapsed_sec": 21.44,
+      "n_touched_letters_24cribs": 22,
+      "mod2_bc_only": {
+        "n_eqs": 11,
+        "n_classes": 6,
+        "n_sat_classes": 6,
+        "n_unsat_linear": 0,
+        "n_unsat_balance": 0,
+        "total_balanced_assignments_summed": 27455,
+        "mean_forced_bits_in_sat_classes": 1.67,
+        "classes": [
+          {
+            "A2": [
+              [
+                0,
+                1
+              ],
+              [
+                1,
+                0
+              ]
+            ],
+            "b2": [
+              0,
+              0
+            ],
+            "status": "SAT_MOD2",
+            "rank": 11,
+            "nullity": 15,
+            "balanced_count": 4492,
+            "n_forced_0": 3,
+            "n_forced_1": 0,
+            "n_free_bits": 23,
+            "forced_0_letters": "CFY",
+            "forced_1_letters": ""
+          },
+          {
+            "A2": [
+              [
+                0,
+                1
+              ],
+              [
+                1,
+                1
+              ]
+            ],
+            "b2": [
+              0,
+              0
+            ],
+            "status": "SAT_MOD2",
+            "rank": 11,
+            "nullity": 15,
+            "balanced_count": 3313,
+            "n_forced_0": 0,
+            "n_forced_1": 0,
+            "n_free_bits": 26,
+            "forced_0_letters": "",
+            "forced_1_letters": ""
+          },
+          {
+            "A2": [
+              [
+                1,
+                0
+              ],
+              [
+                0,
+                1
+              ]
+            ],
+            "b2": [
+              0,
+              0
+            ],
+            "status": "SAT_MOD2",
+            "rank": 11,
+            "nullity": 15,
+            "balanced_count": 5544,
+            "n_forced_0": 1,
+            "n_forced_1": 0,
+            "n_free_bits": 25,
+            "forced_0_letters": "F",
+            "forced_1_letters": ""
+          },
+          {
+            "A2": [
+              [
+                1,
+                0
+              ],
+              [
+                1,
+                1
+              ]
+            ],
+            "b2": [
+              0,
+              0
+            ],
+            "status": "SAT_MOD2",
+            "rank": 11,
+            "nullity": 15,
+            "balanced_count": 4434,
+            "n_forced_0": 2,
+            "n_forced_1": 0,
+            "n_free_bits": 24,
+            "forced_0_letters": "IO",
+            "forced_1_letters": ""
+          },
+          {
+            "A2": [
+              [
+                1,
+                1
+              ],
+              [
+                0,
+                1
+              ]
+            ],
+            "b2": [
+              0,
+              0
+            ],
+            "status": "SAT_MOD2",
+            "rank": 11,
+            "nullity": 15,
+            "balanced_count": 5050,
+            "n_forced_0": 1,
+            "n_forced_1": 0,
+            "n_free_bits": 25,
+            "forced_0_letters": "F",
+            "forced_1_letters": ""
+          },
+          {
+            "A2": [
+              [
+                1,
+                1
+              ],
+              [
+                1,
+                0
+              ]
+            ],
+            "b2": [
+              0,
+              0
+            ],
+            "status": "SAT_MOD2",
+            "rank": 11,
+            "nullity": 15,
+            "balanced_count": 4622,
+            "n_forced_0": 3,
+            "n_forced_1": 0,
+            "n_free_bits": 23,
+            "forced_0_letters": "CFZ",
+            "forced_1_letters": ""
+          }
+        ]
+      },
+      "mod2_full_24cribs": {
+        "n_eqs": 24,
+        "n_classes": 6,
+        "n_sat_classes": 0,
+        "n_unsat_linear": 0,
+        "n_unsat_balance": 6,
+        "total_balanced_assignments_summed": 0,
+        "mean_forced_bits_in_sat_classes": null,
+        "classes": [
+          {
+            "A2": [
+              [
+                0,
+                1
+              ],
+              [
+                1,
+                0
+              ]
+            ],
+            "b2": [
+              0,
+              0
+            ],
+            "status": "UNSAT_BALANCE",
+            "rank": 22,
+            "nullity": 4,
+            "balanced_count": 0,
+            "n_forced_0": 0,
+            "n_forced_1": 0,
+            "n_free_bits": 0
+          },
+          {
+            "A2": [
+              [
+                0,
+                1
+              ],
+              [
+                1,
+                1
+              ]
+            ],
+            "b2": [
+              0,
+              0
+            ],
+            "status": "UNSAT_BALANCE",
+            "rank": 22,
+            "nullity": 4,
+            "balanced_count": 0,
+            "n_forced_0": 0,
+            "n_forced_1": 0,
+            "n_free_bits": 0
+          },
+          {
+            "A2": [
+              [
+                1,
+                0
+              ],
+              [
+                0,
+                1
+              ]
+            ],
+            "b2": [
+              0,
+              0
+            ],
+            "status": "UNSAT_BALANCE",
+            "rank": 22,
+            "nullity": 4,
+            "balanced_count": 0,
+            "n_forced_0": 0,
+            "n_forced_1": 0,
+            "n_free_bits": 0
+          },
+          {
+            "A2": [
+              [
+                1,
+                0
+              ],
+              [
+                1,
+                1
+              ]
+            ],
+            "b2": [
+              0,
+              0
+            ],
+            "status": "UNSAT_BALANCE",
+            "rank": 22,
+            "nullity": 4,
+            "balanced_count": 0,
+            "n_forced_0": 0,
+            "n_forced_1": 0,
+            "n_free_bits": 0
+          },
+          {
+            "A2": [
+              [
+                1,
+                1
+              ],
+              [
+                0,
+                1
+              ]
+            ],
+            "b2": [
+              0,
+              0
+            ],
+            "status": "UNSAT_BALANCE",
+            "rank": 21,
+            "nullity": 5,
+            "balanced_count": 0,
+            "n_forced_0": 0,
+            "n_forced_1": 0,
+            "n_free_bits": 0
+          },
+          {
+            "A2": [
+              [
+                1,
+                1
+              ],
+              [
+                1,
+                0
+              ]
+            ],
+            "b2": [
+              0,
+              0
+            ],
+            "status": "UNSAT_BALANCE",
+            "rank": 21,
+            "nullity": 5,
+            "balanced_count": 0,
+            "n_forced_0": 0,
+            "n_forced_1": 0,
+            "n_free_bits": 0
+          }
+        ]
+      },
+      "mod13_and_coupled_z26": {
+        "total_gl2_mod13_matrices": 26208,
+        "exact_coverage_fraction": 1.0,
+        "unresolved_high_nullity_matrices": 0,
+        "rank_histogram": {
+          "21": 177,
+          "22": 26031
+        },
+        "d_eff_histogram": {
+          "0": 26031,
+          "1": 177
+        },
+        "mod13_status_counts": {
+          "UNSAT_MULT2_TRIVIAL": 26031,
+          "UNSAT_MULT2": 177
+        },
+        "sat_mod13_marginal_matrices": 0,
+        "sat_mod13_but_unsat_coupled_matrices": 0,
+        "sat_coupled_z26_witnesses_found": 0,
+        "coupled_witnesses_sample": []
+      }
+    },
+    "cbc_linear_align1": {
+      "setting_id": "cbc_linear_align1",
+      "target_label": "REAL_K4",
+      "cbc": true,
+      "affine": false,
+      "align": 1,
+      "elapsed_sec": 21.4,
+      "n_touched_letters_24cribs": 22,
+      "mod2_bc_only": {
+        "n_eqs": 11,
+        "n_classes": 6,
+        "n_sat_classes": 6,
+        "n_unsat_linear": 0,
+        "n_unsat_balance": 0,
+        "total_balanced_assignments_summed": 27832,
+        "mean_forced_bits_in_sat_classes": 0.5,
+        "classes": [
+          {
+            "A2": [
+              [
+                0,
+                1
+              ],
+              [
+                1,
+                0
+              ]
+            ],
+            "b2": [
+              0,
+              0
+            ],
+            "status": "SAT_MOD2",
+            "rank": 11,
+            "nullity": 15,
+            "balanced_count": 4802,
+            "n_forced_0": 0,
+            "n_forced_1": 0,
+            "n_free_bits": 26,
+            "forced_0_letters": "",
+            "forced_1_letters": ""
+          },
+          {
+            "A2": [
+              [
+                0,
+                1
+              ],
+              [
+                1,
+                1
+              ]
+            ],
+            "b2": [
+              0,
+              0
+            ],
+            "status": "SAT_MOD2",
+            "rank": 11,
+            "nullity": 15,
+            "balanced_count": 5086,
+            "n_forced_0": 1,
+            "n_forced_1": 0,
+            "n_free_bits": 25,
+            "forced_0_letters": "R",
+            "forced_1_letters": ""
+          },
+          {
+            "A2": [
+              [
+                1,
+                0
+              ],
+              [
+                0,
+                1
+              ]
+            ],
+            "b2": [
+              0,
+              0
+            ],
+            "status": "SAT_MOD2",
+            "rank": 11,
+            "nullity": 15,
+            "balanced_count": 5544,
+            "n_forced_0": 1,
+            "n_forced_1": 0,
+            "n_free_bits": 25,
+            "forced_0_letters": "F",
+            "forced_1_letters": ""
+          },
+          {
+            "A2": [
+              [
+                1,
+                0
+              ],
+              [
+                1,
+                1
+              ]
+            ],
+            "b2": [
+              0,
+              0
+            ],
+            "status": "SAT_MOD2",
+            "rank": 11,
+            "nullity": 15,
+            "balanced_count": 3014,
+            "n_forced_0": 1,
+            "n_forced_1": 0,
+            "n_free_bits": 25,
+            "forced_0_letters": "F",
+            "forced_1_letters": ""
+          },
+          {
+            "A2": [
+              [
+                1,
+                1
+              ],
+              [
+                0,
+                1
+              ]
+            ],
+            "b2": [
+              0,
+              0
+            ],
+            "status": "SAT_MOD2",
+            "rank": 11,
+            "nullity": 15,
+            "balanced_count": 5039,
+            "n_forced_0": 0,
+            "n_forced_1": 0,
+            "n_free_bits": 26,
+            "forced_0_letters": "",
+            "forced_1_letters": ""
+          },
+          {
+            "A2": [
+              [
+                1,
+                1
+              ],
+              [
+                1,
+                0
+              ]
+            ],
+            "b2": [
+              0,
+              0
+            ],
+            "status": "SAT_MOD2",
+            "rank": 11,
+            "nullity": 15,
+            "balanced_count": 4347,
+            "n_forced_0": 0,
+            "n_forced_1": 0,
+            "n_free_bits": 26,
+            "forced_0_letters": "",
+            "forced_1_letters": ""
+          }
+        ]
+      },
+      "mod2_full_24cribs": {
+        "n_eqs": 24,
+        "n_classes": 6,
+        "n_sat_classes": 1,
+        "n_unsat_linear": 0,
+        "n_unsat_balance": 5,
+        "total_balanced_assignments_summed": 1,
+        "mean_forced_bits_in_sat_classes": 26.0,
+        "classes": [
+          {
+            "A2": [
+              [
+                0,
+                1
+              ],
+              [
+                1,
+                0
+              ]
+            ],
+            "b2": [
+              0,
+              0
+            ],
+            "status": "UNSAT_BALANCE",
+            "rank": 21,
+            "nullity": 5,
+            "balanced_count": 0,
+            "n_forced_0": 0,
+            "n_forced_1": 0,
+            "n_free_bits": 0
+          },
+          {
+            "A2": [
+              [
+                0,
+                1
+              ],
+              [
+                1,
+                1
+              ]
+            ],
+            "b2": [
+              0,
+              0
+            ],
+            "status": "UNSAT_BALANCE",
+            "rank": 22,
+            "nullity": 4,
+            "balanced_count": 0,
+            "n_forced_0": 0,
+            "n_forced_1": 0,
+            "n_free_bits": 0
+          },
+          {
+            "A2": [
+              [
+                1,
+                0
+              ],
+              [
+                0,
+                1
+              ]
+            ],
+            "b2": [
+              0,
+              0
+            ],
+            "status": "UNSAT_BALANCE",
+            "rank": 22,
+            "nullity": 4,
+            "balanced_count": 0,
+            "n_forced_0": 0,
+            "n_forced_1": 0,
+            "n_free_bits": 0
+          },
+          {
+            "A2": [
+              [
+                1,
+                0
+              ],
+              [
+                1,
+                1
+              ]
+            ],
+            "b2": [
+              0,
+              0
+            ],
+            "status": "SAT_MOD2",
+            "rank": 21,
+            "nullity": 5,
+            "balanced_count": 1,
+            "n_forced_0": 13,
+            "n_forced_1": 13,
+            "n_free_bits": 0,
+            "forced_0_letters": "DFGHJKRSTUWXZ",
+            "forced_1_letters": "ABCEILMNOPQVY"
+          },
+          {
+            "A2": [
+              [
+                1,
+                1
+              ],
+              [
+                0,
+                1
+              ]
+            ],
+            "b2": [
+              0,
+              0
+            ],
+            "status": "UNSAT_BALANCE",
+            "rank": 22,
+            "nullity": 4,
+            "balanced_count": 0,
+            "n_forced_0": 0,
+            "n_forced_1": 0,
+            "n_free_bits": 0
+          },
+          {
+            "A2": [
+              [
+                1,
+                1
+              ],
+              [
+                1,
+                0
+              ]
+            ],
+            "b2": [
+              0,
+              0
+            ],
+            "status": "UNSAT_BALANCE",
+            "rank": 21,
+            "nullity": 5,
+            "balanced_count": 0,
+            "n_forced_0": 0,
+            "n_forced_1": 0,
+            "n_free_bits": 0
+          }
+        ]
+      },
+      "mod13_and_coupled_z26": {
+        "total_gl2_mod13_matrices": 26208,
+        "exact_coverage_fraction": 1.0,
+        "unresolved_high_nullity_matrices": 0,
+        "rank_histogram": {
+          "20": 1,
+          "21": 318,
+          "22": 25889
+        },
+        "d_eff_histogram": {
+          "0": 25889,
+          "1": 318,
+          "2": 1
+        },
+        "mod13_status_counts": {
+          "UNSAT_MULT2_TRIVIAL": 25889,
+          "UNSAT_MULT2": 319
+        },
+        "sat_mod13_marginal_matrices": 0,
+        "sat_mod13_but_unsat_coupled_matrices": 0,
+        "sat_coupled_z26_witnesses_found": 0,
+        "coupled_witnesses_sample": []
+      }
+    },
+    "cbc_affine_align0": {
+      "setting_id": "cbc_affine_align0",
+      "target_label": "REAL_K4",
+      "cbc": true,
+      "affine": true,
+      "align": 0,
+      "elapsed_sec": 21.26,
+      "n_touched_letters_24cribs": 22,
+      "mod2_bc_only": {
+        "n_eqs": 11,
+        "n_classes": 24,
+        "n_sat_classes": 24,
+        "n_unsat_linear": 0,
+        "n_unsat_balance": 0,
+        "total_balanced_assignments_summed": 115412,
+        "mean_forced_bits_in_sat_classes": 1.67,
+        "classes": [
+          {
+            "A2": [
+              [
+                0,
+                1
+              ],
+              [
+                1,
+                0
+              ]
+            ],
+            "b2": [
+              0,
+              0
+            ],
+            "status": "SAT_MOD2",
+            "rank": 11,
+            "nullity": 15,
+            "balanced_count": 4492,
+            "n_forced_0": 3,
+            "n_forced_1": 0,
+            "n_free_bits": 23,
+            "forced_0_letters": "CFY",
+            "forced_1_letters": ""
+          },
+          {
+            "A2": [
+              [
+                0,
+                1
+              ],
+              [
+                1,
+                0
+              ]
+            ],
+            "b2": [
+              0,
+              1
+            ],
+            "status": "SAT_MOD2",
+            "rank": 11,
+            "nullity": 15,
+            "balanced_count": 4500,
+            "n_forced_0": 0,
+            "n_forced_1": 3,
+            "n_free_bits": 23,
+            "forced_0_letters": "",
+            "forced_1_letters": "CFY"
+          },
+          {
+            "A2": [
+              [
+                0,
+                1
+              ],
+              [
+                1,
+                0
+              ]
+            ],
+            "b2": [
+              1,
+              0
+            ],
+            "status": "SAT_MOD2",
+            "rank": 11,
+            "nullity": 15,
+            "balanced_count": 4500,
+            "n_forced_0": 3,
+            "n_forced_1": 0,
+            "n_free_bits": 23,
+            "forced_0_letters": "CFY",
+            "forced_1_letters": ""
+          },
+          {
+            "A2": [
+              [
+                0,
+                1
+              ],
+              [
+                1,
+                0
+              ]
+            ],
+            "b2": [
+              1,
+              1
+            ],
+            "status": "SAT_MOD2",
+            "rank": 11,
+            "nullity": 15,
+            "balanced_count": 4492,
+            "n_forced_0": 0,
+            "n_forced_1": 3,
+            "n_free_bits": 23,
+            "forced_0_letters": "",
+            "forced_1_letters": "CFY"
+          },
+          {
+            "A2": [
+              [
+                0,
+                1
+              ],
+              [
+                1,
+                1
+              ]
+            ],
+            "b2": [
+              0,
+              0
+            ],
+            "status": "SAT_MOD2",
+            "rank": 11,
+            "nullity": 15,
+            "balanced_count": 3313,
+            "n_forced_0": 0,
+            "n_forced_1": 0,
+            "n_free_bits": 26,
+            "forced_0_letters": "",
+            "forced_1_letters": ""
+          },
+          {
+            "A2": [
+              [
+                0,
+                1
+              ],
+              [
+                1,
+                1
+              ]
+            ],
+            "b2": [
+              0,
+              1
+            ],
+            "status": "SAT_MOD2",
+            "rank": 11,
+            "nullity": 15,
+            "balanced_count": 5775,
+            "n_forced_0": 0,
+            "n_forced_1": 0,
+            "n_free_bits": 26,
+            "forced_0_letters": "",
+            "forced_1_letters": ""
+          },
+          {
+            "A2": [
+              [
+                0,
+                1
+              ],
+              [
+                1,
+                1
+              ]
+            ],
+            "b2": [
+              1,
+              0
+            ],
+            "status": "SAT_MOD2",
+            "rank": 11,
+            "nullity": 15,
+            "balanced_count": 3313,
+            "n_forced_0": 0,
+            "n_forced_1": 0,
+            "n_free_bits": 26,
+            "forced_0_letters": "",
+            "forced_1_letters": ""
+          },
+          {
+            "A2": [
+              [
+                0,
+                1
+              ],
+              [
+                1,
+                1
+              ]
+            ],
+            "b2": [
+              1,
+              1
+            ],
+            "status": "SAT_MOD2",
+            "rank": 11,
+            "nullity": 15,
+            "balanced_count": 5775,
+            "n_forced_0": 0,
+            "n_forced_1": 0,
+            "n_free_bits": 26,
+            "forced_0_letters": "",
+            "forced_1_letters": ""
+          },
+          {
+            "A2": [
+              [
+                1,
+                0
+              ],
+              [
+                0,
+                1
+              ]
+            ],
+            "b2": [
+              0,
+              0
+            ],
+            "status": "SAT_MOD2",
+            "rank": 11,
+            "nullity": 15,
+            "balanced_count": 5544,
+            "n_forced_0": 1,
+            "n_forced_1": 0,
+            "n_free_bits": 25,
+            "forced_0_letters": "F",
+            "forced_1_letters": ""
+          },
+          {
+            "A2": [
+              [
+                1,
+                0
+              ],
+              [
+                0,
+                1
+              ]
+            ],
+            "b2": [
+              0,
+              1
+            ],
+            "status": "SAT_MOD2",
+            "rank": 11,
+            "nullity": 15,
+            "balanced_count": 4532,
+            "n_forced_0": 0,
+            "n_forced_1": 1,
+            "n_free_bits": 25,
+            "forced_0_letters": "",
+            "forced_1_letters": "F"
+          },
+          {
+            "A2": [
+              [
+                1,
+                0
+              ],
+              [
+                0,
+                1
+              ]
+            ],
+            "b2": [
+              1,
+              0
+            ],
+            "status": "SAT_MOD2",
+            "rank": 11,
+            "nullity": 15,
+            "balanced_count": 4532,
+            "n_forced_0": 1,
+            "n_forced_1": 0,
+            "n_free_bits": 25,
+            "forced_0_letters": "F",
+            "forced_1_letters": ""
+          },
+          {
+            "A2": [
+              [
+                1,
+                0
+              ],
+              [
+                0,
+                1
+              ]
+            ],
+            "b2": [
+              1,
+              1
+            ],
+            "status": "SAT_MOD2",
+            "rank": 11,
+            "nullity": 15,
+            "balanced_count": 5544,
+            "n_forced_0": 0,
+            "n_forced_1": 1,
+            "n_free_bits": 25,
+            "forced_0_letters": "",
+            "forced_1_letters": "F"
+          },
+          {
+            "A2": [
+              [
+                1,
+                0
+              ],
+              [
+                1,
+                1
+              ]
+            ],
+            "b2": [
+              0,
+              0
+            ],
+            "status": "SAT_MOD2",
+            "rank": 11,
+            "nullity": 15,
+            "balanced_count": 4434,
+            "n_forced_0": 2,
+            "n_forced_1": 0,
+            "n_free_bits": 24,
+            "forced_0_letters": "IO",
+            "forced_1_letters": ""
+          },
+          {
+            "A2": [
+              [
+                1,
+                0
+              ],
+              [
+                1,
+                1
+              ]
+            ],
+            "b2": [
+              0,
+              1
+            ],
+            "status": "SAT_MOD2",
+            "rank": 11,
+            "nullity": 15,
+            "balanced_count": 5434,
+            "n_forced_0": 0,
+            "n_forced_1": 2,
+            "n_free_bits": 24,
+            "forced_0_letters": "",
+            "forced_1_letters": "IO"
+          },
+          {
+            "A2": [
+              [
+                1,
+                0
+              ],
+              [
+                1,
+                1
+              ]
+            ],
+            "b2": [
+              1,
+              0
+            ],
+            "status": "SAT_MOD2",
+            "rank": 11,
+            "nullity": 15,
+            "balanced_count": 4434,
+            "n_forced_0": 0,
+            "n_forced_1": 2,
+            "n_free_bits": 24,
+            "forced_0_letters": "",
+            "forced_1_letters": "IO"
+          },
+          {
+            "A2": [
+              [
+                1,
+                0
+              ],
+              [
+                1,
+                1
+              ]
+            ],
+            "b2": [
+              1,
+              1
+            ],
+            "status": "SAT_MOD2",
+            "rank": 11,
+            "nullity": 15,
+            "balanced_count": 5434,
+            "n_forced_0": 2,
+            "n_forced_1": 0,
+            "n_free_bits": 24,
+            "forced_0_letters": "IO",
+            "forced_1_letters": ""
+          },
+          {
+            "A2": [
+              [
+                1,
+                1
+              ],
+              [
+                0,
+                1
+              ]
+            ],
+            "b2": [
+              0,
+              0
+            ],
+            "status": "SAT_MOD2",
+            "rank": 11,
+            "nullity": 15,
+            "balanced_count": 5050,
+            "n_forced_0": 1,
+            "n_forced_1": 0,
+            "n_free_bits": 25,
+            "forced_0_letters": "F",
+            "forced_1_letters": ""
+          },
+          {
+            "A2": [
+              [
+                1,
+                1
+              ],
+              [
+                0,
+                1
+              ]
+            ],
+            "b2": [
+              0,
+              1
+            ],
+            "status": "SAT_MOD2",
+            "rank": 11,
+            "nullity": 15,
+            "balanced_count": 5050,
+            "n_forced_0": 0,
+            "n_forced_1": 1,
+            "n_free_bits": 25,
+            "forced_0_letters": "",
+            "forced_1_letters": "F"
+          },
+          {
+            "A2": [
+              [
+                1,
+                1
+              ],
+              [
+                0,
+                1
+              ]
+            ],
+            "b2": [
+              1,
+              0
+            ],
+            "status": "SAT_MOD2",
+            "rank": 11,
+            "nullity": 15,
+            "balanced_count": 4818,
+            "n_forced_0": 1,
+            "n_forced_1": 0,
+            "n_free_bits": 25,
+            "forced_0_letters": "F",
+            "forced_1_letters": ""
+          },
+          {
+            "A2": [
+              [
+                1,
+                1
+              ],
+              [
+                0,
+                1
+              ]
+            ],
+            "b2": [
+              1,
+              1
+            ],
+            "status": "SAT_MOD2",
+            "rank": 11,
+            "nullity": 15,
+            "balanced_count": 4818,
+            "n_forced_0": 0,
+            "n_forced_1": 1,
+            "n_free_bits": 25,
+            "forced_0_letters": "",
+            "forced_1_letters": "F"
+          },
+          {
+            "A2": [
+              [
+                1,
+                1
+              ],
+              [
+                1,
+                0
+              ]
+            ],
+            "b2": [
+              0,
+              0
+            ],
+            "status": "SAT_MOD2",
+            "rank": 11,
+            "nullity": 15,
+            "balanced_count": 4622,
+            "n_forced_0": 3,
+            "n_forced_1": 0,
+            "n_free_bits": 23,
+            "forced_0_letters": "CFZ",
+            "forced_1_letters": ""
+          },
+          {
+            "A2": [
+              [
+                1,
+                1
+              ],
+              [
+                1,
+                0
+              ]
+            ],
+            "b2": [
+              0,
+              1
+            ],
+            "status": "SAT_MOD2",
+            "rank": 11,
+            "nullity": 15,
+            "balanced_count": 4622,
+            "n_forced_0": 0,
+            "n_forced_1": 3,
+            "n_free_bits": 23,
+            "forced_0_letters": "",
+            "forced_1_letters": "CFZ"
+          },
+          {
+            "A2": [
+              [
+                1,
+                1
+              ],
+              [
+                1,
+                0
+              ]
+            ],
+            "b2": [
+              1,
+              0
+            ],
+            "status": "SAT_MOD2",
+            "rank": 11,
+            "nullity": 15,
+            "balanced_count": 5192,
+            "n_forced_0": 2,
+            "n_forced_1": 1,
+            "n_free_bits": 23,
+            "forced_0_letters": "CF",
+            "forced_1_letters": "Z"
+          },
+          {
+            "A2": [
+              [
+                1,
+                1
+              ],
+              [
+                1,
+                0
+              ]
+            ],
+            "b2": [
+              1,
+              1
+            ],
+            "status": "SAT_MOD2",
+            "rank": 11,
+            "nullity": 15,
+            "balanced_count": 5192,
+            "n_forced_0": 1,
+            "n_forced_1": 2,
+            "n_free_bits": 23,
+            "forced_0_letters": "Z",
+            "forced_1_letters": "CF"
+          }
+        ]
+      },
+      "mod2_full_24cribs": {
+        "n_eqs": 24,
+        "n_classes": 24,
+        "n_sat_classes": 0,
+        "n_unsat_linear": 12,
+        "n_unsat_balance": 12,
+        "total_balanced_assignments_summed": 0,
+        "mean_forced_bits_in_sat_classes": null,
+        "classes": [
+          {
+            "A2": [
+              [
+                0,
+                1
+              ],
+              [
+                1,
+                0
+              ]
+            ],
+            "b2": [
+              0,
+              0
+            ],
+            "status": "UNSAT_BALANCE",
+            "rank": 22,
+            "nullity": 4,
+            "balanced_count": 0,
+            "n_forced_0": 0,
+            "n_forced_1": 0,
+            "n_free_bits": 0
+          },
+          {
+            "A2": [
+              [
+                0,
+                1
+              ],
+              [
+                1,
+                0
+              ]
+            ],
+            "b2": [
+              0,
+              1
+            ],
+            "status": "UNSAT_LINEAR",
+            "rank": 22,
+            "nullity": 4,
+            "balanced_count": 0,
+            "n_forced_0": 0,
+            "n_forced_1": 0,
+            "n_free_bits": 0,
+            "unsat_cert_positions": [
+              21,
+              22,
+              23,
+              26,
+              27,
+              31,
+              32,
+              33,
+              64,
+              68,
+              69,
+              70,
+              71,
+              72
+            ],
+            "unsat_cert_size": 14
+          },
+          {
+            "A2": [
+              [
+                0,
+                1
+              ],
+              [
+                1,
+                0
+              ]
+            ],
+            "b2": [
+              1,
+              0
+            ],
+            "status": "UNSAT_LINEAR",
+            "rank": 22,
+            "nullity": 4,
+            "balanced_count": 0,
+            "n_forced_0": 0,
+            "n_forced_1": 0,
+            "n_free_bits": 0,
+            "unsat_cert_positions": [
+              21,
+              22,
+              23,
+              26,
+              27,
+              31,
+              32,
+              33,
+              64,
+              68,
+              69,
+              70,
+              71,
+              72
+            ],
+            "unsat_cert_size": 14
+          },
+          {
+            "A2": [
+              [
+                0,
+                1
+              ],
+              [
+                1,
+                0
+              ]
+            ],
+            "b2": [
+              1,
+              1
+            ],
+            "status": "UNSAT_BALANCE",
+            "rank": 22,
+            "nullity": 4,
+            "balanced_count": 0,
+            "n_forced_0": 0,
+            "n_forced_1": 0,
+            "n_free_bits": 0
+          },
+          {
+            "A2": [
+              [
+                0,
+                1
+              ],
+              [
+                1,
+                1
+              ]
+            ],
+            "b2": [
+              0,
+              0
+            ],
+            "status": "UNSAT_BALANCE",
+            "rank": 22,
+            "nullity": 4,
+            "balanced_count": 0,
+            "n_forced_0": 0,
+            "n_forced_1": 0,
+            "n_free_bits": 0
+          },
+          {
+            "A2": [
+              [
+                0,
+                1
+              ],
+              [
+                1,
+                1
+              ]
+            ],
+            "b2": [
+              0,
+              1
+            ],
+            "status": "UNSAT_LINEAR",
+            "rank": 16,
+            "nullity": 10,
+            "balanced_count": 0,
+            "n_forced_0": 0,
+            "n_forced_1": 0,
+            "n_free_bits": 0,
+            "unsat_cert_positions": [
+              21,
+              22,
+              24,
+              28,
+              31,
+              32,
+              33,
+              63,
+              64,
+              65,
+              66
+            ],
+            "unsat_cert_size": 11
+          },
+          {
+            "A2": [
+              [
+                0,
+                1
+              ],
+              [
+                1,
+                1
+              ]
+            ],
+            "b2": [
+              1,
+              0
+            ],
+            "status": "UNSAT_BALANCE",
+            "rank": 22,
+            "nullity": 4,
+            "balanced_count": 0,
+            "n_forced_0": 0,
+            "n_forced_1": 0,
+            "n_free_bits": 0
+          },
+          {
+            "A2": [
+              [
+                0,
+                1
+              ],
+              [
+                1,
+                1
+              ]
+            ],
+            "b2": [
+              1,
+              1
+            ],
+            "status": "UNSAT_LINEAR",
+            "rank": 16,
+            "nullity": 10,
+            "balanced_count": 0,
+            "n_forced_0": 0,
+            "n_forced_1": 0,
+            "n_free_bits": 0,
+            "unsat_cert_positions": [
+              21,
+              22,
+              24,
+              28,
+              31,
+              32,
+              33,
+              63,
+              64,
+              65,
+              66
+            ],
+            "unsat_cert_size": 11
+          },
+          {
+            "A2": [
+              [
+                1,
+                0
+              ],
+              [
+                0,
+                1
+              ]
+            ],
+            "b2": [
+              0,
+              0
+            ],
+            "status": "UNSAT_BALANCE",
+            "rank": 22,
+            "nullity": 4,
+            "balanced_count": 0,
+            "n_forced_0": 0,
+            "n_forced_1": 0,
+            "n_free_bits": 0
+          },
+          {
+            "A2": [
+              [
+                1,
+                0
+              ],
+              [
+                0,
+                1
+              ]
+            ],
+            "b2": [
+              0,
+              1
+            ],
+            "status": "UNSAT_LINEAR",
+            "rank": 22,
+            "nullity": 4,
+            "balanced_count": 0,
+            "n_forced_0": 0,
+            "n_forced_1": 0,
+            "n_free_bits": 0,
+            "unsat_cert_positions": [
+              21,
+              25,
+              26,
+              64,
+              65,
+              66,
+              69,
+              70,
+              71,
+              72
+            ],
+            "unsat_cert_size": 10
+          },
+          {
+            "A2": [
+              [
+                1,
+                0
+              ],
+              [
+                0,
+                1
+              ]
+            ],
+            "b2": [
+              1,
+              0
+            ],
+            "status": "UNSAT_LINEAR",
+            "rank": 22,
+            "nullity": 4,
+            "balanced_count": 0,
+            "n_forced_0": 0,
+            "n_forced_1": 0,
+            "n_free_bits": 0,
+            "unsat_cert_positions": [
+              21,
+              25,
+              26,
+              64,
+              65,
+              66,
+              69,
+              70,
+              71,
+              72
+            ],
+            "unsat_cert_size": 10
+          },
+          {
+            "A2": [
+              [
+                1,
+                0
+              ],
+              [
+                0,
+                1
+              ]
+            ],
+            "b2": [
+              1,
+              1
+            ],
+            "status": "UNSAT_BALANCE",
+            "rank": 22,
+            "nullity": 4,
+            "balanced_count": 0,
+            "n_forced_0": 0,
+            "n_forced_1": 0,
+            "n_free_bits": 0
+          },
+          {
+            "A2": [
+              [
+                1,
+                0
+              ],
+              [
+                1,
+                1
+              ]
+            ],
+            "b2": [
+              0,
+              0
+            ],
+            "status": "UNSAT_BALANCE",
+            "rank": 22,
+            "nullity": 4,
+            "balanced_count": 0,
+            "n_forced_0": 0,
+            "n_forced_1": 0,
+            "n_free_bits": 0
+          },
+          {
+            "A2": [
+              [
+                1,
+                0
+              ],
+              [
+                1,
+                1
+              ]
+            ],
+            "b2": [
+              0,
+              1
+            ],
+            "status": "UNSAT_LINEAR",
+            "rank": 18,
+            "nullity": 8,
+            "balanced_count": 0,
+            "n_forced_0": 0,
+            "n_forced_1": 0,
+            "n_free_bits": 0,
+            "unsat_cert_positions": [
+              25,
+              28,
+              68
+            ],
+            "unsat_cert_size": 3
+          },
+          {
+            "A2": [
+              [
+                1,
+                0
+              ],
+              [
+                1,
+                1
+              ]
+            ],
+            "b2": [
+              1,
+              0
+            ],
+            "status": "UNSAT_BALANCE",
+            "rank": 22,
+            "nullity": 4,
+            "balanced_count": 0,
+            "n_forced_0": 0,
+            "n_forced_1": 0,
+            "n_free_bits": 0
+          },
+          {
+            "A2": [
+              [
+                1,
+                0
+              ],
+              [
+                1,
+                1
+              ]
+            ],
+            "b2": [
+              1,
+              1
+            ],
+            "status": "UNSAT_LINEAR",
+            "rank": 18,
+            "nullity": 8,
+            "balanced_count": 0,
+            "n_forced_0": 0,
+            "n_forced_1": 0,
+            "n_free_bits": 0,
+            "unsat_cert_positions": [
+              25,
+              28,
+              68
+            ],
+            "unsat_cert_size": 3
+          },
+          {
+            "A2": [
+              [
+                1,
+                1
+              ],
+              [
+                0,
+                1
+              ]
+            ],
+            "b2": [
+              0,
+              0
+            ],
+            "status": "UNSAT_BALANCE",
+            "rank": 21,
+            "nullity": 5,
+            "balanced_count": 0,
+            "n_forced_0": 0,
+            "n_forced_1": 0,
+            "n_free_bits": 0
+          },
+          {
+            "A2": [
+              [
+                1,
+                1
+              ],
+              [
+                0,
+                1
+              ]
+            ],
+            "b2": [
+              0,
+              1
+            ],
+            "status": "UNSAT_BALANCE",
+            "rank": 21,
+            "nullity": 5,
+            "balanced_count": 0,
+            "n_forced_0": 0,
+            "n_forced_1": 0,
+            "n_free_bits": 0
+          },
+          {
+            "A2": [
+              [
+                1,
+                1
+              ],
+              [
+                0,
+                1
+              ]
+            ],
+            "b2": [
+              1,
+              0
+            ],
+            "status": "UNSAT_LINEAR",
+            "rank": 21,
+            "nullity": 5,
+            "balanced_count": 0,
+            "n_forced_0": 0,
+            "n_forced_1": 0,
+            "n_free_bits": 0,
+            "unsat_cert_positions": [
+              24,
+              25,
+              26,
+              27,
+              30,
+              32,
+              33,
+              63,
+              64,
+              65,
+              66,
+              68,
+              71
+            ],
+            "unsat_cert_size": 13
+          },
+          {
+            "A2": [
+              [
+                1,
+                1
+              ],
+              [
+                0,
+                1
+              ]
+            ],
+            "b2": [
+              1,
+              1
+            ],
+            "status": "UNSAT_LINEAR",
+            "rank": 21,
+            "nullity": 5,
+            "balanced_count": 0,
+            "n_forced_0": 0,
+            "n_forced_1": 0,
+            "n_free_bits": 0,
+            "unsat_cert_positions": [
+              24,
+              25,
+              26,
+              27,
+              30,
+              32,
+              33,
+              63,
+              64,
+              65,
+              66,
+              68,
+              71
+            ],
+            "unsat_cert_size": 13
+          },
+          {
+            "A2": [
+              [
+                1,
+                1
+              ],
+              [
+                1,
+                0
+              ]
+            ],
+            "b2": [
+              0,
+              0
+            ],
+            "status": "UNSAT_BALANCE",
+            "rank": 21,
+            "nullity": 5,
+            "balanced_count": 0,
+            "n_forced_0": 0,
+            "n_forced_1": 0,
+            "n_free_bits": 0
+          },
+          {
+            "A2": [
+              [
+                1,
+                1
+              ],
+              [
+                1,
+                0
+              ]
+            ],
+            "b2": [
+              0,
+              1
+            ],
+            "status": "UNSAT_BALANCE",
+            "rank": 21,
+            "nullity": 5,
+            "balanced_count": 0,
+            "n_forced_0": 0,
+            "n_forced_1": 0,
+            "n_free_bits": 0
+          },
+          {
+            "A2": [
+              [
+                1,
+                1
+              ],
+              [
+                1,
+                0
+              ]
+            ],
+            "b2": [
+              1,
+              0
+            ],
+            "status": "UNSAT_LINEAR",
+            "rank": 21,
+            "nullity": 5,
+            "balanced_count": 0,
+            "n_forced_0": 0,
+            "n_forced_1": 0,
+            "n_free_bits": 0,
+            "unsat_cert_positions": [
+              21,
+              22,
+              31,
+              32,
+              33,
+              63,
+              64,
+              65,
+              69,
+              70,
+              72
+            ],
+            "unsat_cert_size": 11
+          },
+          {
+            "A2": [
+              [
+                1,
+                1
+              ],
+              [
+                1,
+                0
+              ]
+            ],
+            "b2": [
+              1,
+              1
+            ],
+            "status": "UNSAT_LINEAR",
+            "rank": 21,
+            "nullity": 5,
+            "balanced_count": 0,
+            "n_forced_0": 0,
+            "n_forced_1": 0,
+            "n_free_bits": 0,
+            "unsat_cert_positions": [
+              21,
+              22,
+              31,
+              32,
+              33,
+              63,
+              64,
+              65,
+              69,
+              70,
+              72
+            ],
+            "unsat_cert_size": 11
+          }
+        ]
+      },
+      "mod13_and_coupled_z26": {
+        "total_gl2_mod13_matrices": 26208,
+        "exact_coverage_fraction": 1.0,
+        "unresolved_high_nullity_matrices": 0,
+        "rank_histogram": {
+          "22": 153,
+          "23": 26055
+        },
+        "d_eff_histogram": {
+          "0": 26055,
+          "1": 153
+        },
+        "mod13_status_counts": {
+          "UNSAT_MULT2_TRIVIAL": 26055,
+          "UNSAT_MULT2": 153
+        },
+        "sat_mod13_marginal_matrices": 0,
+        "sat_mod13_but_unsat_coupled_matrices": 0,
+        "sat_coupled_z26_witnesses_found": 0,
+        "coupled_witnesses_sample": []
+      }
+    },
+    "cbc_affine_align1": {
+      "setting_id": "cbc_affine_align1",
+      "target_label": "REAL_K4",
+      "cbc": true,
+      "affine": true,
+      "align": 1,
+      "elapsed_sec": 21.13,
+      "n_touched_letters_24cribs": 22,
+      "mod2_bc_only": {
+        "n_eqs": 11,
+        "n_classes": 24,
+        "n_sat_classes": 24,
+        "n_unsat_linear": 0,
+        "n_unsat_balance": 0,
+        "total_balanced_assignments_summed": 118604,
+        "mean_forced_bits_in_sat_classes": 0.5,
+        "classes": [
+          {
+            "A2": [
+              [
+                0,
+                1
+              ],
+              [
+                1,
+                0
+              ]
+            ],
+            "b2": [
+              0,
+              0
+            ],
+            "status": "SAT_MOD2",
+            "rank": 11,
+            "nullity": 15,
+            "balanced_count": 4802,
+            "n_forced_0": 0,
+            "n_forced_1": 0,
+            "n_free_bits": 26,
+            "forced_0_letters": "",
+            "forced_1_letters": ""
+          },
+          {
+            "A2": [
+              [
+                0,
+                1
+              ],
+              [
+                1,
+                0
+              ]
+            ],
+            "b2": [
+              0,
+              1
+            ],
+            "status": "SAT_MOD2",
+            "rank": 11,
+            "nullity": 15,
+            "balanced_count": 5400,
+            "n_forced_0": 0,
+            "n_forced_1": 0,
+            "n_free_bits": 26,
+            "forced_0_letters": "",
+            "forced_1_letters": ""
+          },
+          {
+            "A2": [
+              [
+                0,
+                1
+              ],
+              [
+                1,
+                0
+              ]
+            ],
+            "b2": [
+              1,
+              0
+            ],
+            "status": "SAT_MOD2",
+            "rank": 11,
+            "nullity": 15,
+            "balanced_count": 5400,
+            "n_forced_0": 0,
+            "n_forced_1": 0,
+            "n_free_bits": 26,
+            "forced_0_letters": "",
+            "forced_1_letters": ""
+          },
+          {
+            "A2": [
+              [
+                0,
+                1
+              ],
+              [
+                1,
+                0
+              ]
+            ],
+            "b2": [
+              1,
+              1
+            ],
+            "status": "SAT_MOD2",
+            "rank": 11,
+            "nullity": 15,
+            "balanced_count": 4802,
+            "n_forced_0": 0,
+            "n_forced_1": 0,
+            "n_free_bits": 26,
+            "forced_0_letters": "",
+            "forced_1_letters": ""
+          },
+          {
+            "A2": [
+              [
+                0,
+                1
+              ],
+              [
+                1,
+                1
+              ]
+            ],
+            "b2": [
+              0,
+              0
+            ],
+            "status": "SAT_MOD2",
+            "rank": 11,
+            "nullity": 15,
+            "balanced_count": 5086,
+            "n_forced_0": 1,
+            "n_forced_1": 0,
+            "n_free_bits": 25,
+            "forced_0_letters": "R",
+            "forced_1_letters": ""
+          },
+          {
+            "A2": [
+              [
+                0,
+                1
+              ],
+              [
+                1,
+                1
+              ]
+            ],
+            "b2": [
+              0,
+              1
+            ],
+            "status": "SAT_MOD2",
+            "rank": 11,
+            "nullity": 15,
+            "balanced_count": 5236,
+            "n_forced_0": 0,
+            "n_forced_1": 1,
+            "n_free_bits": 25,
+            "forced_0_letters": "",
+            "forced_1_letters": "R"
+          },
+          {
+            "A2": [
+              [
+                0,
+                1
+              ],
+              [
+                1,
+                1
+              ]
+            ],
+            "b2": [
+              1,
+              0
+            ],
+            "status": "SAT_MOD2",
+            "rank": 11,
+            "nullity": 15,
+            "balanced_count": 5086,
+            "n_forced_0": 0,
+            "n_forced_1": 1,
+            "n_free_bits": 25,
+            "forced_0_letters": "",
+            "forced_1_letters": "R"
+          },
+          {
+            "A2": [
+              [
+                0,
+                1
+              ],
+              [
+                1,
+                1
+              ]
+            ],
+            "b2": [
+              1,
+              1
+            ],
+            "status": "SAT_MOD2",
+            "rank": 11,
+            "nullity": 15,
+            "balanced_count": 5236,
+            "n_forced_0": 1,
+            "n_forced_1": 0,
+            "n_free_bits": 25,
+            "forced_0_letters": "R",
+            "forced_1_letters": ""
+          },
+          {
+            "A2": [
+              [
+                1,
+                0
+              ],
+              [
+                0,
+                1
+              ]
+            ],
+            "b2": [
+              0,
+              0
+            ],
+            "status": "SAT_MOD2",
+            "rank": 11,
+            "nullity": 15,
+            "balanced_count": 5544,
+            "n_forced_0": 1,
+            "n_forced_1": 0,
+            "n_free_bits": 25,
+            "forced_0_letters": "F",
+            "forced_1_letters": ""
+          },
+          {
+            "A2": [
+              [
+                1,
+                0
+              ],
+              [
+                0,
+                1
+              ]
+            ],
+            "b2": [
+              0,
+              1
+            ],
+            "status": "SAT_MOD2",
+            "rank": 11,
+            "nullity": 15,
+            "balanced_count": 4532,
+            "n_forced_0": 1,
+            "n_forced_1": 0,
+            "n_free_bits": 25,
+            "forced_0_letters": "F",
+            "forced_1_letters": ""
+          },
+          {
+            "A2": [
+              [
+                1,
+                0
+              ],
+              [
+                0,
+                1
+              ]
+            ],
+            "b2": [
+              1,
+              0
+            ],
+            "status": "SAT_MOD2",
+            "rank": 11,
+            "nullity": 15,
+            "balanced_count": 4532,
+            "n_forced_0": 0,
+            "n_forced_1": 1,
+            "n_free_bits": 25,
+            "forced_0_letters": "",
+            "forced_1_letters": "F"
+          },
+          {
+            "A2": [
+              [
+                1,
+                0
+              ],
+              [
+                0,
+                1
+              ]
+            ],
+            "b2": [
+              1,
+              1
+            ],
+            "status": "SAT_MOD2",
+            "rank": 11,
+            "nullity": 15,
+            "balanced_count": 5544,
+            "n_forced_0": 0,
+            "n_forced_1": 1,
+            "n_free_bits": 25,
+            "forced_0_letters": "",
+            "forced_1_letters": "F"
+          },
+          {
+            "A2": [
+              [
+                1,
+                0
+              ],
+              [
+                1,
+                1
+              ]
+            ],
+            "b2": [
+              0,
+              0
+            ],
+            "status": "SAT_MOD2",
+            "rank": 11,
+            "nullity": 15,
+            "balanced_count": 3014,
+            "n_forced_0": 1,
+            "n_forced_1": 0,
+            "n_free_bits": 25,
+            "forced_0_letters": "F",
+            "forced_1_letters": ""
+          },
+          {
+            "A2": [
+              [
+                1,
+                0
+              ],
+              [
+                1,
+                1
+              ]
+            ],
+            "b2": [
+              0,
+              1
+            ],
+            "status": "SAT_MOD2",
+            "rank": 11,
+            "nullity": 15,
+            "balanced_count": 5060,
+            "n_forced_0": 1,
+            "n_forced_1": 0,
+            "n_free_bits": 25,
+            "forced_0_letters": "F",
+            "forced_1_letters": ""
+          },
+          {
+            "A2": [
+              [
+                1,
+                0
+              ],
+              [
+                1,
+                1
+              ]
+            ],
+            "b2": [
+              1,
+              0
+            ],
+            "status": "SAT_MOD2",
+            "rank": 11,
+            "nullity": 15,
+            "balanced_count": 3014,
+            "n_forced_0": 0,
+            "n_forced_1": 1,
+            "n_free_bits": 25,
+            "forced_0_letters": "",
+            "forced_1_letters": "F"
+          },
+          {
+            "A2": [
+              [
+                1,
+                0
+              ],
+              [
+                1,
+                1
+              ]
+            ],
+            "b2": [
+              1,
+              1
+            ],
+            "status": "SAT_MOD2",
+            "rank": 11,
+            "nullity": 15,
+            "balanced_count": 5060,
+            "n_forced_0": 0,
+            "n_forced_1": 1,
+            "n_free_bits": 25,
+            "forced_0_letters": "",
+            "forced_1_letters": "F"
+          },
+          {
+            "A2": [
+              [
+                1,
+                1
+              ],
+              [
+                0,
+                1
+              ]
+            ],
+            "b2": [
+              0,
+              0
+            ],
+            "status": "SAT_MOD2",
+            "rank": 11,
+            "nullity": 15,
+            "balanced_count": 5039,
+            "n_forced_0": 0,
+            "n_forced_1": 0,
+            "n_free_bits": 26,
+            "forced_0_letters": "",
+            "forced_1_letters": ""
+          },
+          {
+            "A2": [
+              [
+                1,
+                1
+              ],
+              [
+                0,
+                1
+              ]
+            ],
+            "b2": [
+              0,
+              1
+            ],
+            "status": "SAT_MOD2",
+            "rank": 11,
+            "nullity": 15,
+            "balanced_count": 5039,
+            "n_forced_0": 0,
+            "n_forced_1": 0,
+            "n_free_bits": 26,
+            "forced_0_letters": "",
+            "forced_1_letters": ""
+          },
+          {
+            "A2": [
+              [
+                1,
+                1
+              ],
+              [
+                0,
+                1
+              ]
+            ],
+            "b2": [
+              1,
+              0
+            ],
+            "status": "SAT_MOD2",
+            "rank": 11,
+            "nullity": 15,
+            "balanced_count": 5291,
+            "n_forced_0": 0,
+            "n_forced_1": 0,
+            "n_free_bits": 26,
+            "forced_0_letters": "",
+            "forced_1_letters": ""
+          },
+          {
+            "A2": [
+              [
+                1,
+                1
+              ],
+              [
+                0,
+                1
+              ]
+            ],
+            "b2": [
+              1,
+              1
+            ],
+            "status": "SAT_MOD2",
+            "rank": 11,
+            "nullity": 15,
+            "balanced_count": 5291,
+            "n_forced_0": 0,
+            "n_forced_1": 0,
+            "n_free_bits": 26,
+            "forced_0_letters": "",
+            "forced_1_letters": ""
+          },
+          {
+            "A2": [
+              [
+                1,
+                1
+              ],
+              [
+                1,
+                0
+              ]
+            ],
+            "b2": [
+              0,
+              0
+            ],
+            "status": "SAT_MOD2",
+            "rank": 11,
+            "nullity": 15,
+            "balanced_count": 4347,
+            "n_forced_0": 0,
+            "n_forced_1": 0,
+            "n_free_bits": 26,
+            "forced_0_letters": "",
+            "forced_1_letters": ""
+          },
+          {
+            "A2": [
+              [
+                1,
+                1
+              ],
+              [
+                1,
+                0
+              ]
+            ],
+            "b2": [
+              0,
+              1
+            ],
+            "status": "SAT_MOD2",
+            "rank": 11,
+            "nullity": 15,
+            "balanced_count": 4347,
+            "n_forced_0": 0,
+            "n_forced_1": 0,
+            "n_free_bits": 26,
+            "forced_0_letters": "",
+            "forced_1_letters": ""
+          },
+          {
+            "A2": [
+              [
+                1,
+                1
+              ],
+              [
+                1,
+                0
+              ]
+            ],
+            "b2": [
+              1,
+              0
+            ],
+            "status": "SAT_MOD2",
+            "rank": 11,
+            "nullity": 15,
+            "balanced_count": 5951,
+            "n_forced_0": 0,
+            "n_forced_1": 0,
+            "n_free_bits": 26,
+            "forced_0_letters": "",
+            "forced_1_letters": ""
+          },
+          {
+            "A2": [
+              [
+                1,
+                1
+              ],
+              [
+                1,
+                0
+              ]
+            ],
+            "b2": [
+              1,
+              1
+            ],
+            "status": "SAT_MOD2",
+            "rank": 11,
+            "nullity": 15,
+            "balanced_count": 5951,
+            "n_forced_0": 0,
+            "n_forced_1": 0,
+            "n_free_bits": 26,
+            "forced_0_letters": "",
+            "forced_1_letters": ""
+          }
+        ]
+      },
+      "mod2_full_24cribs": {
+        "n_eqs": 24,
+        "n_classes": 24,
+        "n_sat_classes": 2,
+        "n_unsat_linear": 12,
+        "n_unsat_balance": 10,
+        "total_balanced_assignments_summed": 2,
+        "mean_forced_bits_in_sat_classes": 26.0,
+        "classes": [
+          {
+            "A2": [
+              [
+                0,
+                1
+              ],
+              [
+                1,
+                0
+              ]
+            ],
+            "b2": [
+              0,
+              0
+            ],
+            "status": "UNSAT_BALANCE",
+            "rank": 21,
+            "nullity": 5,
+            "balanced_count": 0,
+            "n_forced_0": 0,
+            "n_forced_1": 0,
+            "n_free_bits": 0
+          },
+          {
+            "A2": [
+              [
+                0,
+                1
+              ],
+              [
+                1,
+                0
+              ]
+            ],
+            "b2": [
+              0,
+              1
+            ],
+            "status": "UNSAT_LINEAR",
+            "rank": 21,
+            "nullity": 5,
+            "balanced_count": 0,
+            "n_forced_0": 0,
+            "n_forced_1": 0,
+            "n_free_bits": 0,
+            "unsat_cert_positions": [
+              24,
+              25,
+              26,
+              27,
+              28,
+              68,
+              70,
+              71
+            ],
+            "unsat_cert_size": 8
+          },
+          {
+            "A2": [
+              [
+                0,
+                1
+              ],
+              [
+                1,
+                0
+              ]
+            ],
+            "b2": [
+              1,
+              0
+            ],
+            "status": "UNSAT_LINEAR",
+            "rank": 21,
+            "nullity": 5,
+            "balanced_count": 0,
+            "n_forced_0": 0,
+            "n_forced_1": 0,
+            "n_free_bits": 0,
+            "unsat_cert_positions": [
+              24,
+              25,
+              26,
+              27,
+              28,
+              68,
+              70,
+              71
+            ],
+            "unsat_cert_size": 8
+          },
+          {
+            "A2": [
+              [
+                0,
+                1
+              ],
+              [
+                1,
+                0
+              ]
+            ],
+            "b2": [
+              1,
+              1
+            ],
+            "status": "UNSAT_BALANCE",
+            "rank": 21,
+            "nullity": 5,
+            "balanced_count": 0,
+            "n_forced_0": 0,
+            "n_forced_1": 0,
+            "n_free_bits": 0
+          },
+          {
+            "A2": [
+              [
+                0,
+                1
+              ],
+              [
+                1,
+                1
+              ]
+            ],
+            "b2": [
+              0,
+              0
+            ],
+            "status": "UNSAT_BALANCE",
+            "rank": 22,
+            "nullity": 4,
+            "balanced_count": 0,
+            "n_forced_0": 0,
+            "n_forced_1": 0,
+            "n_free_bits": 0
+          },
+          {
+            "A2": [
+              [
+                0,
+                1
+              ],
+              [
+                1,
+                1
+              ]
+            ],
+            "b2": [
+              0,
+              1
+            ],
+            "status": "UNSAT_LINEAR",
+            "rank": 22,
+            "nullity": 4,
+            "balanced_count": 0,
+            "n_forced_0": 0,
+            "n_forced_1": 0,
+            "n_free_bits": 0,
+            "unsat_cert_positions": [
+              21,
+              25,
+              26,
+              27,
+              30,
+              32,
+              33,
+              63,
+              66,
+              69,
+              72
+            ],
+            "unsat_cert_size": 11
+          },
+          {
+            "A2": [
+              [
+                0,
+                1
+              ],
+              [
+                1,
+                1
+              ]
+            ],
+            "b2": [
+              1,
+              0
+            ],
+            "status": "UNSAT_BALANCE",
+            "rank": 22,
+            "nullity": 4,
+            "balanced_count": 0,
+            "n_forced_0": 0,
+            "n_forced_1": 0,
+            "n_free_bits": 0
+          },
+          {
+            "A2": [
+              [
+                0,
+                1
+              ],
+              [
+                1,
+                1
+              ]
+            ],
+            "b2": [
+              1,
+              1
+            ],
+            "status": "UNSAT_LINEAR",
+            "rank": 22,
+            "nullity": 4,
+            "balanced_count": 0,
+            "n_forced_0": 0,
+            "n_forced_1": 0,
+            "n_free_bits": 0,
+            "unsat_cert_positions": [
+              21,
+              25,
+              26,
+              27,
+              30,
+              32,
+              33,
+              63,
+              66,
+              69,
+              72
+            ],
+            "unsat_cert_size": 11
+          },
+          {
+            "A2": [
+              [
+                1,
+                0
+              ],
+              [
+                0,
+                1
+              ]
+            ],
+            "b2": [
+              0,
+              0
+            ],
+            "status": "UNSAT_BALANCE",
+            "rank": 22,
+            "nullity": 4,
+            "balanced_count": 0,
+            "n_forced_0": 0,
+            "n_forced_1": 0,
+            "n_free_bits": 0
+          },
+          {
+            "A2": [
+              [
+                1,
+                0
+              ],
+              [
+                0,
+                1
+              ]
+            ],
+            "b2": [
+              0,
+              1
+            ],
+            "status": "UNSAT_LINEAR",
+            "rank": 22,
+            "nullity": 4,
+            "balanced_count": 0,
+            "n_forced_0": 0,
+            "n_forced_1": 0,
+            "n_free_bits": 0,
+            "unsat_cert_positions": [
+              21,
+              25,
+              26,
+              64,
+              65,
+              66,
+              69,
+              70,
+              71,
+              72
+            ],
+            "unsat_cert_size": 10
+          },
+          {
+            "A2": [
+              [
+                1,
+                0
+              ],
+              [
+                0,
+                1
+              ]
+            ],
+            "b2": [
+              1,
+              0
+            ],
+            "status": "UNSAT_LINEAR",
+            "rank": 22,
+            "nullity": 4,
+            "balanced_count": 0,
+            "n_forced_0": 0,
+            "n_forced_1": 0,
+            "n_free_bits": 0,
+            "unsat_cert_positions": [
+              21,
+              25,
+              26,
+              64,
+              65,
+              66,
+              69,
+              70,
+              71,
+              72
+            ],
+            "unsat_cert_size": 10
+          },
+          {
+            "A2": [
+              [
+                1,
+                0
+              ],
+              [
+                0,
+                1
+              ]
+            ],
+            "b2": [
+              1,
+              1
+            ],
+            "status": "UNSAT_BALANCE",
+            "rank": 22,
+            "nullity": 4,
+            "balanced_count": 0,
+            "n_forced_0": 0,
+            "n_forced_1": 0,
+            "n_free_bits": 0
+          },
+          {
+            "A2": [
+              [
+                1,
+                0
+              ],
+              [
+                1,
+                1
+              ]
+            ],
+            "b2": [
+              0,
+              0
+            ],
+            "status": "SAT_MOD2",
+            "rank": 21,
+            "nullity": 5,
+            "balanced_count": 1,
+            "n_forced_0": 13,
+            "n_forced_1": 13,
+            "n_free_bits": 0,
+            "forced_0_letters": "DFGHJKRSTUWXZ",
+            "forced_1_letters": "ABCEILMNOPQVY"
+          },
+          {
+            "A2": [
+              [
+                1,
+                0
+              ],
+              [
+                1,
+                1
+              ]
+            ],
+            "b2": [
+              0,
+              1
+            ],
+            "status": "UNSAT_LINEAR",
+            "rank": 16,
+            "nullity": 10,
+            "balanced_count": 0,
+            "n_forced_0": 0,
+            "n_forced_1": 0,
+            "n_free_bits": 0,
+            "unsat_cert_positions": [
+              23,
+              24,
+              30,
+              32,
+              33,
+              63,
+              64,
+              65,
+              66
+            ],
+            "unsat_cert_size": 9
+          },
+          {
+            "A2": [
+              [
+                1,
+                0
+              ],
+              [
+                1,
+                1
+              ]
+            ],
+            "b2": [
+              1,
+              0
+            ],
+            "status": "SAT_MOD2",
+            "rank": 21,
+            "nullity": 5,
+            "balanced_count": 1,
+            "n_forced_0": 13,
+            "n_forced_1": 13,
+            "n_free_bits": 0,
+            "forced_0_letters": "ABCEILMNOPQVY",
+            "forced_1_letters": "DFGHJKRSTUWXZ"
+          },
+          {
+            "A2": [
+              [
+                1,
+                0
+              ],
+              [
+                1,
+                1
+              ]
+            ],
+            "b2": [
+              1,
+              1
+            ],
+            "status": "UNSAT_LINEAR",
+            "rank": 16,
+            "nullity": 10,
+            "balanced_count": 0,
+            "n_forced_0": 0,
+            "n_forced_1": 0,
+            "n_free_bits": 0,
+            "unsat_cert_positions": [
+              23,
+              24,
+              30,
+              32,
+              33,
+              63,
+              64,
+              65,
+              66
+            ],
+            "unsat_cert_size": 9
+          },
+          {
+            "A2": [
+              [
+                1,
+                1
+              ],
+              [
+                0,
+                1
+              ]
+            ],
+            "b2": [
+              0,
+              0
+            ],
+            "status": "UNSAT_BALANCE",
+            "rank": 22,
+            "nullity": 4,
+            "balanced_count": 0,
+            "n_forced_0": 0,
+            "n_forced_1": 0,
+            "n_free_bits": 0
+          },
+          {
+            "A2": [
+              [
+                1,
+                1
+              ],
+              [
+                0,
+                1
+              ]
+            ],
+            "b2": [
+              0,
+              1
+            ],
+            "status": "UNSAT_BALANCE",
+            "rank": 22,
+            "nullity": 4,
+            "balanced_count": 0,
+            "n_forced_0": 0,
+            "n_forced_1": 0,
+            "n_free_bits": 0
+          },
+          {
+            "A2": [
+              [
+                1,
+                1
+              ],
+              [
+                0,
+                1
+              ]
+            ],
+            "b2": [
+              1,
+              0
+            ],
+            "status": "UNSAT_LINEAR",
+            "rank": 22,
+            "nullity": 4,
+            "balanced_count": 0,
+            "n_forced_0": 0,
+            "n_forced_1": 0,
+            "n_free_bits": 0,
+            "unsat_cert_positions": [
+              22,
+              24,
+              27,
+              28,
+              31,
+              33,
+              65,
+              69,
+              71,
+              72,
+              73
+            ],
+            "unsat_cert_size": 11
+          },
+          {
+            "A2": [
+              [
+                1,
+                1
+              ],
+              [
+                0,
+                1
+              ]
+            ],
+            "b2": [
+              1,
+              1
+            ],
+            "status": "UNSAT_LINEAR",
+            "rank": 22,
+            "nullity": 4,
+            "balanced_count": 0,
+            "n_forced_0": 0,
+            "n_forced_1": 0,
+            "n_free_bits": 0,
+            "unsat_cert_positions": [
+              22,
+              24,
+              27,
+              28,
+              31,
+              33,
+              65,
+              69,
+              71,
+              72,
+              73
+            ],
+            "unsat_cert_size": 11
+          },
+          {
+            "A2": [
+              [
+                1,
+                1
+              ],
+              [
+                1,
+                0
+              ]
+            ],
+            "b2": [
+              0,
+              0
+            ],
+            "status": "UNSAT_BALANCE",
+            "rank": 21,
+            "nullity": 5,
+            "balanced_count": 0,
+            "n_forced_0": 0,
+            "n_forced_1": 0,
+            "n_free_bits": 0
+          },
+          {
+            "A2": [
+              [
+                1,
+                1
+              ],
+              [
+                1,
+                0
+              ]
+            ],
+            "b2": [
+              0,
+              1
+            ],
+            "status": "UNSAT_BALANCE",
+            "rank": 21,
+            "nullity": 5,
+            "balanced_count": 0,
+            "n_forced_0": 0,
+            "n_forced_1": 0,
+            "n_free_bits": 0
+          },
+          {
+            "A2": [
+              [
+                1,
+                1
+              ],
+              [
+                1,
+                0
+              ]
+            ],
+            "b2": [
+              1,
+              0
+            ],
+            "status": "UNSAT_LINEAR",
+            "rank": 20,
+            "nullity": 6,
+            "balanced_count": 0,
+            "n_forced_0": 0,
+            "n_forced_1": 0,
+            "n_free_bits": 0,
+            "unsat_cert_positions": [
+              26,
+              28,
+              30,
+              63,
+              64,
+              65,
+              66,
+              70,
+              71
+            ],
+            "unsat_cert_size": 9
+          },
+          {
+            "A2": [
+              [
+                1,
+                1
+              ],
+              [
+                1,
+                0
+              ]
+            ],
+            "b2": [
+              1,
+              1
+            ],
+            "status": "UNSAT_LINEAR",
+            "rank": 20,
+            "nullity": 6,
+            "balanced_count": 0,
+            "n_forced_0": 0,
+            "n_forced_1": 0,
+            "n_free_bits": 0,
+            "unsat_cert_positions": [
+              26,
+              28,
+              30,
+              63,
+              64,
+              65,
+              66,
+              70,
+              71
+            ],
+            "unsat_cert_size": 9
+          }
+        ]
+      },
+      "mod13_and_coupled_z26": {
+        "total_gl2_mod13_matrices": 26208,
+        "exact_coverage_fraction": 1.0,
+        "unresolved_high_nullity_matrices": 0,
+        "rank_histogram": {
+          "22": 321,
+          "23": 25887
+        },
+        "d_eff_histogram": {
+          "0": 25887,
+          "1": 321
+        },
+        "mod13_status_counts": {
+          "UNSAT_MULT2_TRIVIAL": 25887,
+          "UNSAT_MULT2": 321
+        },
+        "sat_mod13_marginal_matrices": 0,
+        "sat_mod13_but_unsat_coupled_matrices": 0,
+        "sat_coupled_z26_witnesses_found": 0,
+        "coupled_witnesses_sample": []
+      }
+    }
+  },
+  "matched_shuffles_summary": {
+    "direct_affine_align0": {
+      "n_shuffles": 10,
+      "mean_mod2_sat_bc": 20.3,
+      "mean_mod2_sat_24": 2.1,
+      "shuffles_with_any_mod2_sat_24": 6,
+      "mean_mod13_sat_marginal": 0.1,
+      "shuffles_with_any_mod13_sat": 1,
+      "total_coupled_z26_witnesses_across_10_shuffles": 0,
+      "shuffles_with_any_coupled_z26": 0,
+      "total_unresolved_matrices": 0
+    },
+    "direct_affine_align1": {
+      "n_shuffles": 10,
+      "mean_mod2_sat_bc": 21.0,
+      "mean_mod2_sat_24": 2.7,
+      "shuffles_with_any_mod2_sat_24": 8,
+      "mean_mod13_sat_marginal": 0.3,
+      "shuffles_with_any_mod13_sat": 2,
+      "total_coupled_z26_witnesses_across_10_shuffles": 0,
+      "shuffles_with_any_coupled_z26": 0,
+      "total_unresolved_matrices": 0
+    }
+  }
+}

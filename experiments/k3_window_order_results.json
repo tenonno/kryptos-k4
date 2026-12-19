@@ -1,0 +1,97 @@
+{
+  "routes": 366,
+  "periods": {
+    "1": {
+      "settings": 2928,
+      "train_exact": 0,
+      "joint": 0,
+      "coverage_on_joint": {}
+    },
+    "2": {
+      "settings": 2928,
+      "train_exact": 0,
+      "joint": 0,
+      "coverage_on_joint": {}
+    },
+    "3": {
+      "settings": 2928,
+      "train_exact": 0,
+      "joint": 0,
+      "coverage_on_joint": {}
+    },
+    "4": {
+      "settings": 2928,
+      "train_exact": 0,
+      "joint": 0,
+      "coverage_on_joint": {}
+    },
+    "5": {
+      "settings": 2928,
+      "train_exact": 0,
+      "joint": 0,
+      "coverage_on_joint": {}
+    },
+    "6": {
+      "settings": 2928,
+      "train_exact": 0,
+      "joint": 0,
+      "coverage_on_joint": {}
+    },
+    "7": {
+      "settings": 2928,
+      "train_exact": 0,
+      "joint": 0,
+      "coverage_on_joint": {}
+    },
+    "8": {
+      "settings": 2928,
+      "train_exact": 0,
+      "joint": 0,
+      "coverage_on_joint": {}
+    },
+    "9": {
+      "settings": 2928,
+      "train_exact": 2,
+      "joint": 0,
+      "coverage_on_joint": {}
+    },
+    "10": {
+      "settings": 2928,
+      "train_exact": 77,
+      "joint": 0,
+      "coverage_on_joint": {}
+    }
+  },
+  "shortest": 9,
+  "heldout": {
+    "shortest": {
+      "predictions": 2,
+      "coverage_range": [
+        13,
+        13
+      ],
+      "best_fully_correct_coverage": 0,
+      "max_positional_matches": 2,
+      "shuffled_at_least": 9999,
+      "trials": 9999
+    },
+    "all": {
+      "predictions": 79,
+      "coverage_range": [
+        13,
+        13
+      ],
+      "best_fully_correct_coverage": 0,
+      "max_positional_matches": 3,
+      "shuffled_at_least": 9999,
+      "trials": 9999
+    }
+  },
+  "fixed": {
+    "settings": 8784,
+    "exact": 0,
+    "best": 5,
+    "predictions": 1,
+    "max_holdout": 1
+  }
+}

@@ -1,0 +1,78 @@
+{
+  "part_a": {
+    "part": "A: Large Slot-B Null/Slippage (-29..+29) & General Bijection",
+    "elapsed_sec": 0.58,
+    "periodic_24_hits": [],
+    "best_periodic": {
+      "score": 19,
+      "cv": 1,
+      "desc": "delta=-29 KRY beau p=18"
+    },
+    "arbitrary_bijection_p_le_9_zero_conflict_count": 46,
+    "arbitrary_bijection_samples": [
+      {
+        "delta": -29,
+        "p": 6,
+        "repeat_matches": 0
+      },
+      {
+        "delta": -28,
+        "p": 8,
+        "repeat_matches": 0
+      },
+      {
+        "delta": -25,
+        "p": 8,
+        "repeat_matches": 0
+      },
+      {
+        "delta": -24,
+        "p": 8,
+        "repeat_matches": 0
+      },
+      {
+        "delta": -23,
+        "p": 6,
+        "repeat_matches": 0
+      },
+      {
+        "delta": -23,
+        "p": 8,
+        "repeat_matches": 0
+      },
+      {
+        "delta": -22,
+        "p": 8,
+        "repeat_matches": 1
+      },
+      {
+        "delta": -20,
+        "p": 8,
+        "repeat_matches": 0
+      }
+    ],
+    "autokey_internal_hits": []
+  },
+  "part_b": {
+    "part": "B: 2-Stage (60 Keywords x 6 Modes) + Inner Berlin Clock",
+    "elapsed_sec": 6.36,
+    "total_configs": 9348480,
+    "best_red_yellow_mask": {
+      "score": 9,
+      "desc": "Outer=KRY/var/BRANDENBURG + Inner=RY_vig_ph23"
+    },
+    "best_ticking_clock": {
+      "score": 9,
+      "desc": "Outer=STD/vig/POINT + Inner=Tick_total_on_dt1m_00:00_beau"
+    }
+  },
+  "part_c": {
+    "part": "C: Analog Clock Hand Angles & Mixed-Radix Gear Keystreams",
+    "elapsed_sec": 1.48,
+    "total_configs": 1330560,
+    "best": {
+      "score": 14,
+      "desc": "rel_hand_angle dt=10m start=03:07 STD vig p=7"
+    }
+  }
+}

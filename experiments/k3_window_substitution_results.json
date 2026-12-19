@@ -1,0 +1,45 @@
+{
+  "families": {
+    "single": {
+      "settings": 366,
+      "train_exact": 1,
+      "joint_exact": 0,
+      "coverage_on_train": {
+        "4": 1
+      },
+      "coverage_on_joint": {}
+    },
+    "alternate_output": {
+      "settings": 366,
+      "train_exact": 7,
+      "joint_exact": 0,
+      "coverage_on_train": {
+        "3": 1,
+        "2": 5,
+        "1": 1
+      },
+      "coverage_on_joint": {}
+    },
+    "alternate_source": {
+      "settings": 366,
+      "train_exact": 27,
+      "joint_exact": 0,
+      "coverage_on_train": {
+        "3": 5,
+        "6": 1,
+        "2": 6,
+        "4": 4,
+        "1": 9,
+        "0": 1,
+        "5": 1
+      },
+      "coverage_on_joint": {}
+    }
+  },
+  "survivor_examples": {},
+  "shuffle_trials": 9999,
+  "shuffles_with_any_joint": 0,
+  "shuffles_with_at_least_observed_count": 9999,
+  "best_forced_among_joint": 0,
+  "shuffles_with_at_least_observed_forced": 9999
+}

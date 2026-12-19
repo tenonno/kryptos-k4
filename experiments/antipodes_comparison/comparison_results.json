@@ -1,0 +1,252 @@
+{
+  "layouts": {
+    "Kryptos_1990": {
+      "row_lens": [
+        4,
+        31,
+        31,
+        31
+      ],
+      "row_breaks": [
+        4,
+        35,
+        66
+      ],
+      "col_starts": [
+        27,
+        0,
+        0,
+        0
+      ],
+      "k4_segments": [
+        "OBKR",
+        "UOXOGHULBSOLIFBBWFLRVQQPRNGKSSO",
+        "TWTQSJQSSEKZZWATJKLUDIAWINFBNYP",
+        "VTTMZFPKWGDKZXTJCDIGKUHUAUEKCAR"
+      ]
+    },
+    "Antipodes_Copy1_1997": {
+      "row_lens": [
+        3,
+        34,
+        35,
+        25
+      ],
+      "row_breaks": [
+        3,
+        37,
+        72
+      ],
+      "col_starts": [
+        31,
+        0,
+        0,
+        0
+      ],
+      "k4_segments": [
+        "OBK",
+        "RUOXOGHULBSOLIFBBWFLRVQQPRNGKSSOTW",
+        "TQSJQSSEKZZWATJKLUDIAWINFBNYPVTTMZF",
+        "PKWGDKZXTJCDIGKUHUAUEKCAR"
+      ]
+    },
+    "Antipodes_Copy2_1997": {
+      "row_lens": [
+        14,
+        34,
+        34,
+        15
+      ],
+      "row_breaks": [
+        14,
+        48,
+        82
+      ],
+      "col_starts": [
+        20,
+        0,
+        0,
+        0
+      ],
+      "k4_segments": [
+        "OBKRUOXOGHULBS",
+        "OLIFBBWFLRVQQPRNGKSSOTWTQSJQSSEKZZ",
+        "WATJKLUDIAWINFBNYPVTTMZFPKWGDKZXTJ",
+        "CDIGKUHUAUEKCAR"
+      ]
+    }
+  },
+  "antipodes_full_rows_read": {
+    "copy1": [
+      "EUHEECDMRIPFEIMEHNLSSTTRTVDOHW?OBK",
+      "RUOXOGHULBSOLIFBBWFLRVQQPRNGKSSOTW",
+      "TQSJQSSEKZZWATJKLUDIAWINFBNYPVTTMZF",
+      "PKWGDKZXTJCDIGKUHUAUEKCAR EMUFPHZL"
+    ],
+    "copy2": [
+      "FEIMEHNLSSTTRTVDOHW?OBKRUOXOGHULBS",
+      "OLIFBBWFLRVQQPRNGKSSOTWTQSJQSSEKZZ",
+      "WATJKLUDIAWINFBNYPVTTMZFPKWGDKZXTJ",
+      "CDIGKUHUAUEKCAREMUFPHZLRFAXYUSDJKZ"
+    ]
+  },
+  "crib_placement": {
+    "Kryptos_1990": {
+      "row_breaks": [
+        4,
+        35,
+        66
+      ],
+      "ene_rows": [
+        1
+      ],
+      "bc_rows": [
+        2,
+        3
+      ],
+      "bc_counts_by_row": {
+        "2": 3,
+        "3": 8
+      }
+    },
+    "Antipodes_Copy1_1997": {
+      "row_breaks": [
+        3,
+        37,
+        72
+      ],
+      "ene_rows": [
+        1
+      ],
+      "bc_rows": [
+        2,
+        3
+      ],
+      "bc_counts_by_row": {
+        "2": 9,
+        "3": 2
+      }
+    },
+    "Antipodes_Copy2_1997": {
+      "row_breaks": [
+        14,
+        48,
+        82
+      ],
+      "ene_rows": [
+        1
+      ],
+      "bc_rows": [
+        2
+      ],
+      "bc_counts_by_row": {
+        "2": 11
+      }
+    }
+  },
+  "neighbor_graph_overlap": {
+    "left": {
+      "edges_kryptos": 93,
+      "edges_c1": 93,
+      "edges_c2": 93,
+      "shared_k_c1": 90,
+      "shared_k_c2": 90,
+      "shared_c1_c2": 90,
+      "shared_all3": 87
+    },
+    "up": {
+      "edges_kryptos": 66,
+      "edges_c1": 62,
+      "edges_c2": 63,
+      "shared_k_c1": 0,
+      "shared_k_c2": 0,
+      "shared_c1_c2": 37,
+      "shared_all3": 0
+    },
+    "up_left": {
+      "edges_kryptos": 63,
+      "edges_c1": 60,
+      "edges_c2": 60,
+      "shared_k_c1": 0,
+      "shared_k_c2": 0,
+      "shared_c1_c2": 35,
+      "shared_all3": 0
+    },
+    "up_right": {
+      "edges_kryptos": 64,
+      "edges_c1": 61,
+      "edges_c2": 62,
+      "shared_k_c1": 0,
+      "shared_k_c2": 0,
+      "shared_c1_c2": 35,
+      "shared_all3": 0
+    }
+  },
+  "row_phase_comparison": {
+    "Kryptos_1990": {
+      "min_period_any_phase": {
+        "STD_Vigenere": null,
+        "STD_Beaufort": null,
+        "KRYPTOS_Vigenere": null,
+        "KRYPTOS_Beaufort": null
+      },
+      "min_period_zero_phase": {
+        "STD_Vigenere": null,
+        "STD_Beaufort": null,
+        "KRYPTOS_Vigenere": null,
+        "KRYPTOS_Beaufort": null
+      }
+    },
+    "Antipodes_Copy1_1997": {
+      "min_period_any_phase": {
+        "STD_Vigenere": null,
+        "STD_Beaufort": null,
+        "KRYPTOS_Vigenere": null,
+        "KRYPTOS_Beaufort": null
+      },
+      "min_period_zero_phase": {
+        "STD_Vigenere": null,
+        "STD_Beaufort": null,
+        "KRYPTOS_Vigenere": null,
+        "KRYPTOS_Beaufort": null
+      }
+    },
+    "Antipodes_Copy2_1997": {
+      "min_period_any_phase": {
+        "STD_Vigenere": null,
+        "STD_Beaufort": null,
+        "KRYPTOS_Vigenere": null,
+        "KRYPTOS_Beaufort": null
+      },
+      "min_period_zero_phase": {
+        "STD_Vigenere": null,
+        "STD_Beaufort": null,
+        "KRYPTOS_Vigenere": null,
+        "KRYPTOS_Beaufort": null
+      }
+    }
+  },
+  "vertical_coincidence": {
+    "Kryptos_1990": {
+      "n_vertical_pairs": 66,
+      "k4_matches": 4,
+      "k4_rate": 0.06061,
+      "ctrl_mean_matches": 2.438,
+      "empirical_p_ge": 0.22278
+    },
+    "Antipodes_Copy1_1997": {
+      "n_vertical_pairs": 62,
+      "k4_matches": 3,
+      "k4_rate": 0.04839,
+      "ctrl_mean_matches": 2.274,
+      "empirical_p_ge": 0.41059
+    },
+    "Antipodes_Copy2_1997": {
+      "n_vertical_pairs": 63,
+      "k4_matches": 3,
+      "k4_rate": 0.04762,
+      "ctrl_mean_matches": 2.251,
+      "empirical_p_ge": 0.3966
+    }
+  }
+}

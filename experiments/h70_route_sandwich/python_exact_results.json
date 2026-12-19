@@ -1,0 +1,314 @@
+{
+  "positive_families": {
+    "passed": 6,
+    "total": 6,
+    "cases": [
+      {
+        "case": "F1a_phys_noninv_fwd",
+        "route": "ragged_4_31x3/col_tb_lr/fwd",
+        "cfg": "STD(Vig)->KRY(Beau)",
+        "p1": 5,
+        "p2": 7,
+        "solutions": 1,
+        "verified": true
+      },
+      {
+        "case": "F1b_phys_noninv_inv",
+        "route": "ragged_4_31x3/col_tb_lr/inv",
+        "cfg": "STD(Vig)->KRY(Beau)",
+        "p1": 5,
+        "p2": 7,
+        "solutions": 1,
+        "verified": true
+      },
+      {
+        "case": "F2a_k3_noninv_fwd",
+        "route": "k3_cipher_window/first97/fwd",
+        "cfg": "KRY(Beau)->STD(Vig)",
+        "p1": 6,
+        "p2": 11,
+        "solutions": 676,
+        "verified": true
+      },
+      {
+        "case": "F2b_k3_noninv_inv",
+        "route": "k3_cipher_window/first97/inv",
+        "cfg": "KRY(Beau)->STD(Vig)",
+        "p1": 6,
+        "p2": 11,
+        "solutions": 1,
+        "verified": true
+      },
+      {
+        "case": "F3_snake_beau_beau",
+        "route": "ragged_4_31x3/col_snake_lr/fwd",
+        "cfg": "KRY(Beau)->STD(Beau)",
+        "p1": 8,
+        "p2": 5,
+        "solutions": 1,
+        "verified": true
+      },
+      {
+        "case": "F4_identity_h70",
+        "route": "ragged_4_31x3/identity/fwd",
+        "cfg": "STD(Vig)->KRY(Vig)",
+        "p1": 9,
+        "p2": 4,
+        "solutions": 1,
+        "verified": true
+      }
+    ]
+  },
+  "k4_p2_12": {
+    "total_canonical": 23232,
+    "total_h70_18": 52272,
+    "joint_feasible_canonical": 16,
+    "joint_feasible_18": 42,
+    "bc_only_feasible_canonical": 13592,
+    "min_p_sum_joint": 23,
+    "survivors": [
+      {
+        "route": "k3_plain_window/last97/inv",
+        "cfg": "STD(Beau)->KRY(Vig)",
+        "mult_18": 2,
+        "p1": 11,
+        "p2": 12,
+        "p_sum": 23,
+        "total_solutions": 1,
+        "free_vars": 0,
+        "cyclomatic_number": 2
+      },
+      {
+        "route": "ragged_4_31x3/row_lr_bt/inv",
+        "cfg": "KRY(Beau)->STD(Beau)",
+        "mult_18": 1,
+        "p1": 11,
+        "p2": 12,
+        "p_sum": 23,
+        "total_solutions": 1,
+        "free_vars": 0,
+        "cyclomatic_number": 2
+      },
+      {
+        "route": "ragged_4_31x3/row_rl_tb/fwd",
+        "cfg": "KRY(Beau)->STD(Vig)",
+        "mult_18": 2,
+        "p1": 11,
+        "p2": 12,
+        "p_sum": 23,
+        "total_solutions": 1,
+        "free_vars": 0,
+        "cyclomatic_number": 2
+      },
+      {
+        "route": "ragged_4_31x3/col_snake_rl/fwd",
+        "cfg": "KRY(Vig)->STD(Vig)",
+        "mult_18": 4,
+        "p1": 11,
+        "p2": 12,
+        "p_sum": 23,
+        "total_solutions": 26,
+        "free_vars": 0,
+        "cyclomatic_number": 3
+      },
+      {
+        "route": "k3_plain_window/first97/fwd",
+        "cfg": "STD(Vig)->KRY(Vig)",
+        "mult_18": 4,
+        "p1": 12,
+        "p2": 12,
+        "p_sum": 24,
+        "total_solutions": 1,
+        "free_vars": 0,
+        "cyclomatic_number": 2
+      },
+      {
+        "route": "k3_plain_window/first97/fwd",
+        "cfg": "STD(Beau)->KRY(Vig)",
+        "mult_18": 2,
+        "p1": 12,
+        "p2": 12,
+        "p_sum": 24,
+        "total_solutions": 1,
+        "free_vars": 0,
+        "cyclomatic_number": 2
+      },
+      {
+        "route": "k3_plain_window/last97/inv",
+        "cfg": "KRY(Vig)->STD(Vig)",
+        "mult_18": 4,
+        "p1": 12,
+        "p2": 12,
+        "p_sum": 24,
+        "total_solutions": 1,
+        "free_vars": 0,
+        "cyclomatic_number": 1
+      },
+      {
+        "route": "k3_plain_window/last97/inv",
+        "cfg": "KRY(Beau)->STD(Vig)",
+        "mult_18": 2,
+        "p1": 12,
+        "p2": 12,
+        "p_sum": 24,
+        "total_solutions": 1,
+        "free_vars": 0,
+        "cyclomatic_number": 1
+      },
+      {
+        "route": "k3_plain_window/last97/inv",
+        "cfg": "KRY(Beau)->STD(Beau)",
+        "mult_18": 1,
+        "p1": 12,
+        "p2": 12,
+        "p_sum": 24,
+        "total_solutions": 1,
+        "free_vars": 0,
+        "cyclomatic_number": 1
+      },
+      {
+        "route": "k3_plain_window/first97/fwd",
+        "cfg": "KRY(Vig)->STD(Vig)",
+        "mult_18": 4,
+        "p1": 12,
+        "p2": 12,
+        "p_sum": 24,
+        "total_solutions": 2,
+        "free_vars": 0,
+        "cyclomatic_number": 2
+      },
+      {
+        "route": "k3_plain_window/last97/inv",
+        "cfg": "STD(Beau)->KRY(Vig)",
+        "mult_18": 2,
+        "p1": 12,
+        "p2": 12,
+        "p_sum": 24,
+        "total_solutions": 2,
+        "free_vars": 0,
+        "cyclomatic_number": 1
+      },
+      {
+        "route": "k3_plain_window/last97/inv",
+        "cfg": "KRY(Vig)->STD(Beau)",
+        "mult_18": 2,
+        "p1": 12,
+        "p2": 12,
+        "p_sum": 24,
+        "total_solutions": 2,
+        "free_vars": 0,
+        "cyclomatic_number": 1
+      },
+      {
+        "route": "k3_plain_window/last97/inv",
+        "cfg": "STD(Vig)->KRY(Vig)",
+        "mult_18": 4,
+        "p1": 12,
+        "p2": 12,
+        "p_sum": 24,
+        "total_solutions": 3,
+        "free_vars": 0,
+        "cyclomatic_number": 1
+      },
+      {
+        "route": "k3_plain_window/first97/fwd",
+        "cfg": "KRY(Beau)->STD(Vig)",
+        "mult_18": 2,
+        "p1": 12,
+        "p2": 12,
+        "p_sum": 24,
+        "total_solutions": 4,
+        "free_vars": 0,
+        "cyclomatic_number": 2
+      },
+      {
+        "route": "ragged_4_31x3/row_rl_tb/fwd",
+        "cfg": "KRY(Vig)->STD(Vig)",
+        "mult_18": 4,
+        "p1": 12,
+        "p2": 12,
+        "p_sum": 24,
+        "total_solutions": 26,
+        "free_vars": 0,
+        "cyclomatic_number": 2
+      },
+      {
+        "route": "ragged_4_31x3/col_tb_rl/fwd",
+        "cfg": "STD(Vig)->KRY(Beau)",
+        "mult_18": 2,
+        "p1": 12,
+        "p2": 12,
+        "p_sum": 24,
+        "total_solutions": 416,
+        "free_vars": 0,
+        "cyclomatic_number": 8
+      }
+    ],
+    "elapsed_sec": 1.842
+  },
+  "k4_p2_16": {
+    "total_canonical": 43200,
+    "total_h70_18": 97200,
+    "joint_feasible_canonical": 3225,
+    "joint_feasible_18": 7289,
+    "bc_only_feasible_canonical": 31908,
+    "min_p_sum_joint": 22,
+    "joint_by_p_sum": {
+      "22": 1,
+      "23": 27,
+      "24": 217,
+      "25": 414,
+      "26": 415,
+      "27": 542,
+      "28": 475,
+      "29": 479,
+      "30": 342,
+      "31": 202,
+      "32": 111
+    },
+    "elapsed_sec": 4.937
+  },
+  "representative_p12": {
+    "route": "k3_plain_window/last97/inv",
+    "cfg": "STD(Beau)->KRY(Vig)",
+    "mult_18": 2,
+    "p1": 11,
+    "p2": 12,
+    "p_sum": 23,
+    "total_solutions": 1,
+    "free_vars": 0,
+    "cyclomatic_number": 2,
+    "k1_shifts": [
+      10,
+      20,
+      17,
+      0,
+      21,
+      6,
+      9,
+      22,
+      13,
+      4,
+      19
+    ],
+    "k2_shifts": [
+      19,
+      20,
+      9,
+      4,
+      25,
+      3,
+      2,
+      1,
+      14,
+      7,
+      1,
+      14
+    ],
+    "plaintext_97": "HQGEKWDZPJAFSMRRFYVAWEASTNORTHEASTEHUZDWRNPKOBVGWYVAEONRVPWCSQBBERLINCLOCKFHYTSZBKTNBEHKXGKJACKBC",
+    "forward_reencryption_exact": true,
+    "ioc": 0.03823,
+    "chi2_english": 286.08
+  },
+  "total_elapsed_sec": 6.897
+}

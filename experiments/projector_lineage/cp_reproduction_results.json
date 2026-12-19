@@ -1,0 +1,88 @@
+{
+  "alphabet_verification": {
+    "std_32_len": 32,
+    "std_32_tail": "ФХЦЧШЩЪЫЬЭЮЯ",
+    "interior_32_keyword": "ТЕНЬ",
+    "interior_32_tail": "УФХШЦЧЩЪЫЭЮЯ",
+    "unusual_order_verified": true,
+    "key_word": "МЕДУЗА",
+    "key_shifts_std32": [
+      12,
+      5,
+      4,
+      19,
+      7,
+      0
+    ],
+    "corr_row_starts_verified": true,
+    "cipher_family_classification": "Quagmire II (ordinary std-32 PT rank + ordinary std-32 periodic key rank -> keyed cyclic interior row)"
+  },
+  "transcript_metrics": {
+    "upper_ct_len_excl_medusa": 566,
+    "lower_ct_len": 567,
+    "total_ct_len_excl_medusa": 1133,
+    "latin_homoglyphs_normalized": {
+      "T": 33,
+      "E": 31,
+      "M": 36,
+      "X": 45,
+      "A": 32,
+      "H": 25,
+      "B": 28,
+      "C": 46,
+      "P": 59,
+      "O": 38
+    },
+    "anomalies": [
+      "upper_row_14: contains embedded Latin 'MEDUSA'"
+    ]
+  },
+  "published_beginning_verification": {
+    "start_panel": "upper_ct[0]",
+    "phase": 0,
+    "exact_74char_match": true,
+    "roundtrip_reencrypt_ok": true,
+    "short_snippet_40ch": "ВЫСОЧАЙЪИМИСКУССТВОМВТАЙНОЙРАЗВЕДКЕСПИТА",
+    "acknowledged_sculpture_typos": [
+      "ВЫСОЧАЙЪИМ (Ъ instead of Ш)",
+      "СПИТАЕТСЯ (П instead of Ч)"
+    ]
+  },
+  "phase_discontinuity_verification": {
+    "pre_window": "full_ct[710:770]",
+    "post_window": "full_ct[786:886]",
+    "pre_phase_scores": {
+      "0": 5,
+      "1": 0,
+      "2": 0,
+      "3": 1,
+      "4": 0,
+      "5": 0
+    },
+    "post_phase_scores": {
+      "0": 0,
+      "1": 0,
+      "2": 1,
+      "3": 12,
+      "4": 0,
+      "5": 0
+    },
+    "best_pre_phase": 0,
+    "best_post_phase": 3,
+    "inferred_phase_shift_mod6": 3,
+    "matches_corr_3_mod_6": true,
+    "source_vs_inference_note": "Observed: phase changes by +3 mod 6 around positions 777..780. Inserted 3 null placeholders are a decryption alignment device; actual missing count could be 3, 9, 15, ... (3 mod 6) or a phase reset. Do NOT infer an analogous deletion in K4."
+  },
+  "heldout_part2_verification": {
+    "lower_panel_start_idx": 566,
+    "lower_panel_start_36ch_phase0": "ИСТОЧНИКИИНФОРМАЦИИОЖИДАЕТЗЧЯЧИТЕЛЬН",
+    "part2_witness_words_found": {
+      "САХАРОВ": true,
+      "ДОКЛАД": false,
+      "АМЕРИКАН": true,
+      "СОВЕТСК": true
+    },
+    "heldout_40ch_roundtrip_ok": true,
+    "heldout_40ch_snippet": "АНТЮСОВЕТСКОГООБРАЩЕНИЯКЗАПАДУИЕГОИСПОЛЬ"
+  }
+}

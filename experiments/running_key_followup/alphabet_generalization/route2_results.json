@@ -1,0 +1,108 @@
+{
+  "protocol_ref": "experiments/running_key_followup/alphabet_generalization/PROTOCOL.md",
+  "max_threads": 2,
+  "oracle_6letter": {
+    "alphabet_size": 6,
+    "unique_canon_tables_L0_to_3": 81,
+    "std_table_alias_prior_mass": 0.217479,
+    "exact_prior_sum": 1.0,
+    "exact_marginal_lik": 0.480558,
+    "is_20k_est": 0.480181,
+    "is_20k_se": 0.001747,
+    "passed": true
+  },
+  "tier_a_exact_short_prefix_L0_to_3": {
+    "catalog_meta": {
+      "total_prefixes_enumerated": 16277,
+      "unique_canon_tables": 14950,
+      "std_table_alias_count": 10,
+      "std_table_prior_mass": 0.062048,
+      "max_alias_count": 10
+    },
+    "k4_prefix_weighted": {
+      "n_hypotheses": 1166100,
+      "ess": 21.234,
+      "posterior_mass_captured_pass2": 0.999783,
+      "bayes_mix_key_ll_ene": -3.81331,
+      "bc_only_per_letter_ene_bits": 4.8899,
+      "bc_only_per_letter_ene_map_hits": 1,
+      "unranked_joint24_max_ll": -2.94312
+    },
+    "k4_table_uniform": {
+      "n_hypotheses": 1166100,
+      "ess": 65.619,
+      "posterior_mass_captured_pass2": 0.999668,
+      "bayes_mix_key_ll_ene": -3.66038,
+      "bc_only_per_letter_ene_bits": 4.8166,
+      "bc_only_per_letter_ene_map_hits": 1,
+      "unranked_joint24_max_ll": -2.94312
+    },
+    "matched_null_100_prefix_weighted": {
+      "p_bayes_mix": 0.4257,
+      "p_per_letter_bits_le": 0.6733,
+      "p_j24": 0.3267,
+      "null_bits_mean": 4.8594,
+      "null_mix_q99": -3.3351
+    },
+    "elapsed_sec": 34.98
+  },
+  "tier_b_long_prefix_IS_L4_to_12": {
+    "n_prior_draws_per_rep": 100000,
+    "hypotheses_per_rep": 7800000,
+    "k4_repA": {
+      "n_hypotheses": 7800000,
+      "ess": 35.721,
+      "posterior_mass_captured_pass2": 0.999011,
+      "bayes_mix_key_ll_ene": -3.60227,
+      "bc_only_per_letter_ene_bits": 4.7521,
+      "bc_only_per_letter_ene_map_hits": 0,
+      "unranked_joint24_max_ll": -2.77946
+    },
+    "k4_repB": {
+      "n_hypotheses": 7800000,
+      "ess": 62.165,
+      "posterior_mass_captured_pass2": 0.998984,
+      "bayes_mix_key_ll_ene": -3.44687,
+      "bc_only_per_letter_ene_bits": 4.6936,
+      "bc_only_per_letter_ene_map_hits": 1,
+      "unranked_joint24_max_ll": -2.69799
+    },
+    "replicate_abs_diff_bayes_mix": 0.1554,
+    "replicate_abs_diff_ene_bits": 0.0585,
+    "matched_null_30": {
+      "p_bayes_mix_repA": 0.4839,
+      "p_per_letter_bits_le_repA": 0.5484,
+      "p_j24_repA": 0.3548,
+      "null_bits_mean": 4.757,
+      "null_mix_q95": -3.3684,
+      "null_mix_max": -3.3501
+    },
+    "unlisted_positive_power": {
+      "unlisted_single_words": {
+        "n_trials": 20,
+        "tpr_at_null95": 0.2,
+        "tpr_at_null_max": 0.2,
+        "mean_ene_bits": 4.6991,
+        "mean_ess": 67.07
+      },
+      "unlisted_two_word_phrases": {
+        "n_trials": 20,
+        "tpr_at_null95": 0.2,
+        "tpr_at_null_max": 0.15,
+        "mean_ene_bits": 4.7249,
+        "mean_ess": 38.02
+      }
+    },
+    "elapsed_sec": 227.1
+  },
+  "cost_accounting": {
+    "computational_wall_sec": 263.53,
+    "computational_threads": 2,
+    "hand_operation_cost_per_97char_msg": {
+      "alphabet_construction_writes": 26,
+      "alphabet_dedup_checks": "10-20 for 1-2 word keyword",
+      "tableau_lookups": 97,
+      "ciphertext_writes": 97
+    }
+  }
+}

@@ -1,0 +1,760 @@
+{
+  "seed": 20836,
+  "exact": {
+    "groups": [
+      43,
+      30
+    ],
+    "frequency": [
+      "252139583318456908829162927/6330847953984072435642726000",
+      "57936434809837094843314301009/422056530265604829042848400000",
+      "574093510397695790522519989703/2532339181593628974257090400000",
+      "1209937015855045997040715894219/5064678363187257948514180800000",
+      "913972701493741458634386378067/5064678363187257948514180800000",
+      "19521904202200409496128748521/187580680118046590685710400000",
+      "2651973711586572505909408717/55655806188870966467188800000",
+      "7504810069855784346553569043/422056530265604829042848400000",
+      "6975872283914810049005471411/1266169590796814487128545200000",
+      "95726080134838985008975669/66640504778779709848870800000",
+      "47408161985439462776367809/148961128329036998485711200000",
+      "152819038818046037935600213/2532339181593628974257090400000",
+      "2769218002419026297286467/281371020177069886028565600000",
+      "813349416763727583361/587277175694255327981700000",
+      "80416921897115910577/477439513875118584890100000",
+      "50952598903503528991/2877658160901851107110330000",
+      "45209770238154717571/28137102017706988602856560000",
+      "317814402783569450813/2532339181593628974257090400000",
+      "32420461759354147/3860273142673214899782150000",
+      "83524487614767767/174644081489215791328075200000",
+      "5536749890325739/241175160151774188024484800000",
+      "4643810827383509/5064678363187257948514180800000",
+      "50513660929187/1688226121062419316171393600000",
+      "328099681157/422056530265604829042848400000",
+      "16740421/1082196231450268792417560000",
+      "43177/194990311973021404039200000",
+      "9521/4689517002951164767142760000",
+      "1/111655166736932494455780000",
+      "0"
+    ],
+    "fractions": {
+      "exactly4": "913972701493741458634386378067/5064678363187257948514180800000",
+      "consecutive": "2796248447359770707755181321/60776140358247095382170169600000",
+      "span7": "4333385927052241183999545767/60776140358247095382170169600000",
+      "observed": "218065561928315760365963/61764370282771438396514400000",
+      "given4": "2796248447359770707755181321/10967672417924897503612636536804",
+      "span7_given4": "4333385927052241183999545767/10967672417924897503612636536804"
+    },
+    "rates": {
+      "exactly4": 0.18046016665875073,
+      "consecutive": 4.600898363859873e-05,
+      "span7": 7.130077529617619e-05,
+      "observed": 3.5306044719627456e-06,
+      "given4": 0.00025495368030775174,
+      "span7_given4": 0.00039510533884746764
+    },
+    "details": [
+      {
+        "positions": [
+          4,
+          5,
+          6,
+          7
+        ],
+        "consecutive": true,
+        "span7": true,
+        "probability": "0"
+      },
+      {
+        "positions": [
+          4,
+          5,
+          6,
+          9
+        ],
+        "consecutive": false,
+        "span7": true,
+        "probability": "0"
+      },
+      {
+        "positions": [
+          4,
+          5,
+          7,
+          9
+        ],
+        "consecutive": false,
+        "span7": true,
+        "probability": "4037787152495236723224437/180881370113830641018363600000"
+      },
+      {
+        "positions": [
+          4,
+          6,
+          7,
+          9
+        ],
+        "consecutive": false,
+        "span7": true,
+        "probability": "0"
+      },
+      {
+        "positions": [
+          5,
+          6,
+          7,
+          9
+        ],
+        "consecutive": true,
+        "span7": true,
+        "probability": "0"
+      },
+      {
+        "positions": [
+          6,
+          7,
+          9,
+          13
+        ],
+        "consecutive": true,
+        "span7": false,
+        "probability": "0"
+      },
+      {
+        "positions": [
+          7,
+          9,
+          13,
+          14
+        ],
+        "consecutive": true,
+        "span7": false,
+        "probability": "0"
+      },
+      {
+        "positions": [
+          9,
+          13,
+          14,
+          15
+        ],
+        "consecutive": true,
+        "span7": true,
+        "probability": "0"
+      },
+      {
+        "positions": [
+          13,
+          14,
+          15,
+          16
+        ],
+        "consecutive": true,
+        "span7": true,
+        "probability": "0"
+      },
+      {
+        "positions": [
+          13,
+          14,
+          15,
+          18
+        ],
+        "consecutive": false,
+        "span7": true,
+        "probability": "0"
+      },
+      {
+        "positions": [
+          13,
+          14,
+          16,
+          18
+        ],
+        "consecutive": false,
+        "span7": true,
+        "probability": "0"
+      },
+      {
+        "positions": [
+          13,
+          15,
+          16,
+          18
+        ],
+        "consecutive": false,
+        "span7": true,
+        "probability": "0"
+      },
+      {
+        "positions": [
+          14,
+          15,
+          16,
+          18
+        ],
+        "consecutive": true,
+        "span7": true,
+        "probability": "0"
+      },
+      {
+        "positions": [
+          15,
+          16,
+          18,
+          36
+        ],
+        "consecutive": true,
+        "span7": false,
+        "probability": "0"
+      },
+      {
+        "positions": [
+          16,
+          18,
+          36,
+          40
+        ],
+        "consecutive": true,
+        "span7": false,
+        "probability": "0"
+      },
+      {
+        "positions": [
+          18,
+          36,
+          40,
+          41
+        ],
+        "consecutive": true,
+        "span7": false,
+        "probability": "7313696115968409577/2947527971685207270360000"
+      },
+      {
+        "positions": [
+          36,
+          40,
+          41,
+          42
+        ],
+        "consecutive": true,
+        "span7": true,
+        "probability": "218065561928315760365963/61764370282771438396514400000"
+      },
+      {
+        "positions": [
+          40,
+          41,
+          42,
+          43
+        ],
+        "consecutive": true,
+        "span7": true,
+        "probability": "0"
+      },
+      {
+        "positions": [
+          40,
+          41,
+          42,
+          45
+        ],
+        "consecutive": false,
+        "span7": true,
+        "probability": "3012871395684311051993231/920850611488592354275305600000"
+      },
+      {
+        "positions": [
+          40,
+          41,
+          43,
+          45
+        ],
+        "consecutive": false,
+        "span7": true,
+        "probability": "0"
+      },
+      {
+        "positions": [
+          40,
+          42,
+          43,
+          45
+        ],
+        "consecutive": false,
+        "span7": true,
+        "probability": "0"
+      },
+      {
+        "positions": [
+          41,
+          42,
+          43,
+          45
+        ],
+        "consecutive": true,
+        "span7": true,
+        "probability": "0"
+      },
+      {
+        "positions": [
+          42,
+          43,
+          45,
+          49
+        ],
+        "consecutive": true,
+        "span7": false,
+        "probability": "0"
+      },
+      {
+        "positions": [
+          43,
+          45,
+          49,
+          50
+        ],
+        "consecutive": true,
+        "span7": false,
+        "probability": "0"
+      },
+      {
+        "positions": [
+          45,
+          49,
+          50,
+          51
+        ],
+        "consecutive": true,
+        "span7": true,
+        "probability": "347374036381832220043589/123528740565542876793028800000"
+      },
+      {
+        "positions": [
+          49,
+          50,
+          51,
+          52
+        ],
+        "consecutive": true,
+        "span7": true,
+        "probability": "0"
+      },
+      {
+        "positions": [
+          49,
+          50,
+          51,
+          54
+        ],
+        "consecutive": false,
+        "span7": true,
+        "probability": "919411232532366621562577/422056530265604829042848400000"
+      },
+      {
+        "positions": [
+          49,
+          50,
+          52,
+          54
+        ],
+        "consecutive": false,
+        "span7": true,
+        "probability": "0"
+      },
+      {
+        "positions": [
+          49,
+          51,
+          52,
+          54
+        ],
+        "consecutive": false,
+        "span7": true,
+        "probability": "0"
+      },
+      {
+        "positions": [
+          50,
+          51,
+          52,
+          54
+        ],
+        "consecutive": true,
+        "span7": true,
+        "probability": "0"
+      },
+      {
+        "positions": [
+          51,
+          52,
+          54,
+          58
+        ],
+        "consecutive": true,
+        "span7": false,
+        "probability": "0"
+      },
+      {
+        "positions": [
+          52,
+          54,
+          58,
+          59
+        ],
+        "consecutive": true,
+        "span7": false,
+        "probability": "0"
+      },
+      {
+        "positions": [
+          54,
+          58,
+          59,
+          60
+        ],
+        "consecutive": true,
+        "span7": true,
+        "probability": "602670791310004184975929/61390040765906156951687040000"
+      },
+      {
+        "positions": [
+          58,
+          59,
+          60,
+          61
+        ],
+        "consecutive": true,
+        "span7": true,
+        "probability": "1316274488250870552711449/122780081531812313903374080000"
+      },
+      {
+        "positions": [
+          58,
+          59,
+          60,
+          63
+        ],
+        "consecutive": false,
+        "span7": true,
+        "probability": "0"
+      },
+      {
+        "positions": [
+          58,
+          59,
+          61,
+          63
+        ],
+        "consecutive": false,
+        "span7": true,
+        "probability": "0"
+      },
+      {
+        "positions": [
+          58,
+          60,
+          61,
+          63
+        ],
+        "consecutive": false,
+        "span7": true,
+        "probability": "0"
+      },
+      {
+        "positions": [
+          59,
+          60,
+          61,
+          63
+        ],
+        "consecutive": true,
+        "span7": true,
+        "probability": "0"
+      },
+      {
+        "positions": [
+          60,
+          61,
+          63,
+          76
+        ],
+        "consecutive": true,
+        "span7": false,
+        "probability": "0"
+      },
+      {
+        "positions": [
+          61,
+          63,
+          76,
+          77
+        ],
+        "consecutive": true,
+        "span7": false,
+        "probability": "0"
+      },
+      {
+        "positions": [
+          63,
+          76,
+          77,
+          78
+        ],
+        "consecutive": true,
+        "span7": false,
+        "probability": "0"
+      },
+      {
+        "positions": [
+          76,
+          77,
+          78,
+          79
+        ],
+        "consecutive": true,
+        "span7": true,
+        "probability": "27637680842865141359257/1660187400520298715640575000"
+      },
+      {
+        "positions": [
+          76,
+          77,
+          78,
+          81
+        ],
+        "consecutive": false,
+        "span7": true,
+        "probability": "0"
+      },
+      {
+        "positions": [
+          76,
+          77,
+          79,
+          81
+        ],
+        "consecutive": false,
+        "span7": true,
+        "probability": "0"
+      },
+      {
+        "positions": [
+          76,
+          78,
+          79,
+          81
+        ],
+        "consecutive": false,
+        "span7": true,
+        "probability": "0"
+      },
+      {
+        "positions": [
+          77,
+          78,
+          79,
+          81
+        ],
+        "consecutive": true,
+        "span7": true,
+        "probability": "0"
+      },
+      {
+        "positions": [
+          78,
+          79,
+          81,
+          85
+        ],
+        "consecutive": true,
+        "span7": false,
+        "probability": "0"
+      },
+      {
+        "positions": [
+          79,
+          81,
+          85,
+          86
+        ],
+        "consecutive": true,
+        "span7": false,
+        "probability": "0"
+      },
+      {
+        "positions": [
+          81,
+          85,
+          86,
+          87
+        ],
+        "consecutive": true,
+        "span7": true,
+        "probability": "0"
+      },
+      {
+        "positions": [
+          85,
+          86,
+          87,
+          88
+        ],
+        "consecutive": true,
+        "span7": true,
+        "probability": "0"
+      },
+      {
+        "positions": [
+          85,
+          86,
+          87,
+          90
+        ],
+        "consecutive": false,
+        "span7": true,
+        "probability": "0"
+      },
+      {
+        "positions": [
+          85,
+          86,
+          88,
+          90
+        ],
+        "consecutive": false,
+        "span7": true,
+        "probability": "0"
+      },
+      {
+        "positions": [
+          85,
+          87,
+          88,
+          90
+        ],
+        "consecutive": false,
+        "span7": true,
+        "probability": "0"
+      },
+      {
+        "positions": [
+          86,
+          87,
+          88,
+          90
+        ],
+        "consecutive": true,
+        "span7": true,
+        "probability": "0"
+      },
+      {
+        "positions": [
+          87,
+          88,
+          90,
+          94
+        ],
+        "consecutive": true,
+        "span7": false,
+        "probability": "0"
+      },
+      {
+        "positions": [
+          88,
+          90,
+          94,
+          95
+        ],
+        "consecutive": true,
+        "span7": false,
+        "probability": "0"
+      },
+      {
+        "positions": [
+          90,
+          94,
+          95,
+          96
+        ],
+        "consecutive": true,
+        "span7": true,
+        "probability": "0"
+      },
+      {
+        "positions": [
+          94,
+          95,
+          96,
+          97
+        ],
+        "consecutive": true,
+        "span7": true,
+        "probability": "0"
+      }
+    ]
+  },
+  "labels": [
+    "n",
+    "exactly4",
+    "consecutive",
+    "span7",
+    "observed"
+  ],
+  "actual_and_shuffled": [
+    1000000,
+    180365,
+    54,
+    84,
+    6
+  ],
+  "calibration": {
+    "small9": [
+      [
+        7168,
+        1212,
+        0,
+        0,
+        0
+      ],
+      [
+        7168,
+        1148,
+        0,
+        0,
+        0
+      ]
+    ],
+    "all9": [
+      [
+        7168,
+        1212,
+        0,
+        0,
+        0
+      ],
+      [
+        7168,
+        1156,
+        1,
+        0,
+        0
+      ]
+    ],
+    "fixed16": [
+      [
+        7168,
+        1033,
+        1,
+        0,
+        0
+      ],
+      [
+        7168,
+        1108,
+        1,
+        1,
+        0
+      ]
+    ]
+  }
+}

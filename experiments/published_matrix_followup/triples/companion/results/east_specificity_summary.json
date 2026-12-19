@@ -1,0 +1,1442 @@
+{
+  "completed_at_utc": "2026-12-07T01:26:38.263860+00:00",
+  "total_compute_sec": 128.07,
+  "metric_delta_sat": {
+    "per_align": {
+      "0": {
+        "k4_full_sat": 80,
+        "within_k4_18win_rank": {
+          "EAST1_21_24": {
+            "val": 652,
+            "rank_of_18": 2,
+            "tied_or_higher": 2
+          },
+          "EAST2_30_33": {
+            "val": 516,
+            "rank_of_18": 9,
+            "tied_or_higher": 9
+          },
+          "all_18_sorted_top5": [
+            [
+              691,
+              "25_28"
+            ],
+            [
+              652,
+              "21_24"
+            ],
+            [
+              634,
+              "24_27"
+            ],
+            [
+              631,
+              "22_25"
+            ],
+            [
+              583,
+              "65_68"
+            ]
+          ]
+        },
+        "within_k4_21pairs_rank": {
+          "EAST1_EAST2_pair": {
+            "val": 910,
+            "rank_of_21": 13,
+            "tied_or_higher": 13
+          },
+          "all_21_sorted_top5": [
+            [
+              1136,
+              "25_28__30_33"
+            ],
+            [
+              1107,
+              "24_27__30_33"
+            ],
+            [
+              1026,
+              "25_28__29_32"
+            ],
+            [
+              1008,
+              "26_29__30_33"
+            ],
+            [
+              1001,
+              "24_27__29_32"
+            ]
+          ]
+        },
+        "vs_50_shuffles_same_position": {
+          "EAST1": {
+            "obs": 652,
+            "shuf_median": 420.5,
+            "shuf_mean": 430.58,
+            "shuf_sd": 172.5567,
+            "z_score": 1.283,
+            "ge_count": "5/50",
+            "p_emp": 0.1176,
+            "mc_se": 0.0451
+          },
+          "EAST2": {
+            "obs": 516,
+            "shuf_median": 330.5,
+            "shuf_mean": 376.52,
+            "shuf_sd": 198.7385,
+            "z_score": 0.702,
+            "ge_count": "12/50",
+            "p_emp": 0.2549,
+            "mc_se": 0.061
+          },
+          "EAST_pair": {
+            "obs": 910,
+            "shuf_median": 860.5,
+            "shuf_mean": 855.86,
+            "shuf_sd": 147.6738,
+            "z_score": 0.367,
+            "ge_count": "18/50",
+            "p_emp": 0.3725,
+            "mc_se": 0.0677
+          }
+        },
+        "vs_50_shuffles_max_over_positions": {
+          "max_EAST1_EAST2_vs_shuf_max18": {
+            "obs": 652,
+            "shuf_median": 562.0,
+            "shuf_mean": 542.08,
+            "shuf_sd": 183.6398,
+            "z_score": 0.599,
+            "ge_count": "13/50",
+            "p_emp": 0.2745,
+            "mc_se": 0.0625
+          },
+          "EAST_pair_vs_shuf_max21": {
+            "obs": 910,
+            "shuf_median": 1008.5,
+            "shuf_mean": 994.7,
+            "shuf_sd": 119.8409,
+            "z_score": -0.707,
+            "ge_count": "36/50",
+            "p_emp": 0.7255,
+            "mc_se": 0.0625
+          }
+        }
+      },
+      "1": {
+        "k4_full_sat": 131,
+        "within_k4_18win_rank": {
+          "EAST1_21_24": {
+            "val": 498,
+            "rank_of_18": 3,
+            "tied_or_higher": 3
+          },
+          "EAST2_30_33": {
+            "val": 583,
+            "rank_of_18": 1,
+            "tied_or_higher": 1
+          },
+          "all_18_sorted_top5": [
+            [
+              583,
+              "30_33"
+            ],
+            [
+              537,
+              "22_25"
+            ],
+            [
+              498,
+              "21_24"
+            ],
+            [
+              481,
+              "23_26"
+            ],
+            [
+              452,
+              "29_32"
+            ]
+          ]
+        },
+        "within_k4_21pairs_rank": {
+          "EAST1_EAST2_pair": {
+            "val": 878,
+            "rank_of_21": 8,
+            "tied_or_higher": 8
+          },
+          "all_21_sorted_top5": [
+            [
+              1005,
+              "25_28__30_33"
+            ],
+            [
+              983,
+              "24_27__30_33"
+            ],
+            [
+              967,
+              "26_29__30_33"
+            ],
+            [
+              939,
+              "25_28__29_32"
+            ],
+            [
+              930,
+              "23_26__30_33"
+            ]
+          ]
+        },
+        "vs_50_shuffles_same_position": {
+          "EAST1": {
+            "obs": 498,
+            "shuf_median": 362.0,
+            "shuf_mean": 384.64,
+            "shuf_sd": 185.56,
+            "z_score": 0.611,
+            "ge_count": "14/50",
+            "p_emp": 0.2941,
+            "mc_se": 0.0638
+          },
+          "EAST2": {
+            "obs": 583,
+            "shuf_median": 362.0,
+            "shuf_mean": 409.48,
+            "shuf_sd": 184.35,
+            "z_score": 0.941,
+            "ge_count": "10/50",
+            "p_emp": 0.2157,
+            "mc_se": 0.0576
+          },
+          "EAST_pair": {
+            "obs": 878,
+            "shuf_median": 825.5,
+            "shuf_mean": 819.24,
+            "shuf_sd": 176.1483,
+            "z_score": 0.334,
+            "ge_count": "21/50",
+            "p_emp": 0.4314,
+            "mc_se": 0.0694
+          }
+        },
+        "vs_50_shuffles_max_over_positions": {
+          "max_EAST1_EAST2_vs_shuf_max18": {
+            "obs": 583,
+            "shuf_median": 568.0,
+            "shuf_mean": 559.04,
+            "shuf_sd": 180.0849,
+            "z_score": 0.133,
+            "ge_count": "23/50",
+            "p_emp": 0.4706,
+            "mc_se": 0.0699
+          },
+          "EAST_pair_vs_shuf_max21": {
+            "obs": 878,
+            "shuf_median": 994.5,
+            "shuf_mean": 987.52,
+            "shuf_sd": 120.1173,
+            "z_score": -0.912,
+            "ge_count": "39/50",
+            "p_emp": 0.7843,
+            "mc_se": 0.0576
+          }
+        }
+      },
+      "2": {
+        "k4_full_sat": 128,
+        "within_k4_18win_rank": {
+          "EAST1_21_24": {
+            "val": 300,
+            "rank_of_18": 11,
+            "tied_or_higher": 11
+          },
+          "EAST2_30_33": {
+            "val": 424,
+            "rank_of_18": 5,
+            "tied_or_higher": 5
+          },
+          "all_18_sorted_top5": [
+            [
+              592,
+              "25_28"
+            ],
+            [
+              551,
+              "24_27"
+            ],
+            [
+              517,
+              "26_29"
+            ],
+            [
+              500,
+              "23_26"
+            ],
+            [
+              424,
+              "30_33"
+            ]
+          ]
+        },
+        "within_k4_21pairs_rank": {
+          "EAST1_EAST2_pair": {
+            "val": 738,
+            "rank_of_21": 15,
+            "tied_or_higher": 16
+          },
+          "all_21_sorted_top5": [
+            [
+              972,
+              "24_27__30_33"
+            ],
+            [
+              960,
+              "25_28__30_33"
+            ],
+            [
+              935,
+              "26_29__30_33"
+            ],
+            [
+              926,
+              "25_28__29_32"
+            ],
+            [
+              924,
+              "24_27__29_32"
+            ]
+          ]
+        },
+        "vs_50_shuffles_same_position": {
+          "EAST1": {
+            "obs": 300,
+            "shuf_median": 378.5,
+            "shuf_mean": 406.9,
+            "shuf_sd": 164.8837,
+            "z_score": -0.648,
+            "ge_count": "37/50",
+            "p_emp": 0.7451,
+            "mc_se": 0.061
+          },
+          "EAST2": {
+            "obs": 424,
+            "shuf_median": 339.0,
+            "shuf_mean": 365.28,
+            "shuf_sd": 168.8929,
+            "z_score": 0.348,
+            "ge_count": "17/50",
+            "p_emp": 0.3529,
+            "mc_se": 0.0669
+          },
+          "EAST_pair": {
+            "obs": 738,
+            "shuf_median": 838.5,
+            "shuf_mean": 823.62,
+            "shuf_sd": 153.0118,
+            "z_score": -0.56,
+            "ge_count": "36/50",
+            "p_emp": 0.7255,
+            "mc_se": 0.0625
+          }
+        },
+        "vs_50_shuffles_max_over_positions": {
+          "max_EAST1_EAST2_vs_shuf_max18": {
+            "obs": 424,
+            "shuf_median": 562.5,
+            "shuf_mean": 555.94,
+            "shuf_sd": 174.2897,
+            "z_score": -0.757,
+            "ge_count": "38/50",
+            "p_emp": 0.7647,
+            "mc_se": 0.0594
+          },
+          "EAST_pair_vs_shuf_max21": {
+            "obs": 738,
+            "shuf_median": 1014.5,
+            "shuf_mean": 993.92,
+            "shuf_sd": 118.1251,
+            "z_score": -2.167,
+            "ge_count": "48/50",
+            "p_emp": 0.9608,
+            "mc_se": 0.0272
+          }
+        }
+      }
+    },
+    "offset_controlled": {
+      "mean_across_3_offsets_within_k4_18win": {
+        "EAST1_rank_of_18": 6,
+        "EAST1_mean": 483.3333,
+        "EAST2_rank_of_18": 4,
+        "EAST2_mean": 507.6667,
+        "top5_windows": [
+          [
+            572.0,
+            "25_28"
+          ],
+          [
+            545.6667,
+            "24_27"
+          ],
+          [
+            518.3333,
+            "22_25"
+          ],
+          [
+            507.6667,
+            "30_33"
+          ],
+          [
+            507.3333,
+            "23_26"
+          ]
+        ]
+      },
+      "mean_across_3_offsets_within_k4_21pairs": {
+        "EAST_pair_rank_of_21": 11,
+        "EAST_pair_mean": 842.0,
+        "top5_pairs": [
+          [
+            1033.6667,
+            "25_28__30_33"
+          ],
+          [
+            1020.6667,
+            "24_27__30_33"
+          ],
+          [
+            970.0,
+            "26_29__30_33"
+          ],
+          [
+            963.6667,
+            "25_28__29_32"
+          ],
+          [
+            940.0,
+            "24_27__29_32"
+          ]
+        ]
+      },
+      "max_over_offsets_and_EAST12_vs_shuf_max_EAST12": {
+        "k4_obs": 652.0,
+        "shuf_median": 528.5,
+        "ge_count": "14/50",
+        "p_emp": 0.2941
+      },
+      "max_over_offsets_and_EAST12_vs_shuf_max_all_18x3": {
+        "k4_obs": 652.0,
+        "shuf_median": 638.5,
+        "ge_count": "23/50",
+        "p_emp": 0.4706
+      }
+    }
+  },
+  "metric_log2_sat_ratio": {
+    "per_align": {
+      "0": {
+        "k4_full_sat": 80,
+        "within_k4_18win_rank": {
+          "EAST1_21_24": {
+            "val": 3.1778,
+            "rank_of_18": 2,
+            "tied_or_higher": 2
+          },
+          "EAST2_30_33": {
+            "val": 2.8817,
+            "rank_of_18": 9,
+            "tied_or_higher": 9
+          },
+          "all_18_sorted_top5": [
+            [
+              3.2526,
+              "25_28"
+            ],
+            [
+              3.1778,
+              "21_24"
+            ],
+            [
+              3.1419,
+              "24_27"
+            ],
+            [
+              3.1359,
+              "22_25"
+            ],
+            [
+              3.0352,
+              "65_68"
+            ]
+          ]
+        },
+        "within_k4_21pairs_rank": {
+          "EAST1_EAST2_pair": {
+            "val": 3.6129,
+            "rank_of_21": 13,
+            "tied_or_higher": 13
+          },
+          "all_21_sorted_top5": [
+            [
+              3.9093,
+              "25_28__30_33"
+            ],
+            [
+              3.8745,
+              "24_27__30_33"
+            ],
+            [
+              3.7726,
+              "25_28__29_32"
+            ],
+            [
+              3.7489,
+              "26_29__30_33"
+            ],
+            [
+              3.7396,
+              "24_27__29_32"
+            ]
+          ]
+        },
+        "vs_50_shuffles_same_position": {
+          "EAST1": {
+            "obs": 3.1778,
+            "shuf_median": 2.7043,
+            "shuf_mean": 2.7823,
+            "shuf_sd": 0.7127,
+            "z_score": 0.555,
+            "ge_count": "15/50",
+            "p_emp": 0.3137,
+            "mc_se": 0.065
+          },
+          "EAST2": {
+            "obs": 2.8817,
+            "shuf_median": 2.5758,
+            "shuf_mean": 2.5669,
+            "shuf_sd": 0.7355,
+            "z_score": 0.428,
+            "ge_count": "13/50",
+            "p_emp": 0.2745,
+            "mc_se": 0.0625
+          },
+          "EAST_pair": {
+            "obs": 3.6129,
+            "shuf_median": 3.7847,
+            "shuf_mean": 3.7753,
+            "shuf_sd": 1.0685,
+            "z_score": -0.152,
+            "ge_count": "27/50",
+            "p_emp": 0.549,
+            "mc_se": 0.0697
+          }
+        },
+        "vs_50_shuffles_max_over_positions": {
+          "max_EAST1_EAST2_vs_shuf_max18": {
+            "obs": 3.1778,
+            "shuf_median": 3.0176,
+            "shuf_mean": 3.0994,
+            "shuf_sd": 0.6629,
+            "z_score": 0.118,
+            "ge_count": "20/50",
+            "p_emp": 0.4118,
+            "mc_se": 0.0689
+          },
+          "EAST_pair_vs_shuf_max21": {
+            "obs": 3.6129,
+            "shuf_median": 3.8982,
+            "shuf_mean": 3.9871,
+            "shuf_sd": 1.12,
+            "z_score": -0.334,
+            "ge_count": "29/50",
+            "p_emp": 0.5882,
+            "mc_se": 0.0689
+          }
+        }
+      },
+      "1": {
+        "k4_full_sat": 131,
+        "within_k4_18win_rank": {
+          "EAST1_21_24": {
+            "val": 2.2548,
+            "rank_of_18": 3,
+            "tied_or_higher": 3
+          },
+          "EAST2_30_33": {
+            "val": 2.4374,
+            "rank_of_18": 1,
+            "tied_or_higher": 1
+          },
+          "all_18_sorted_top5": [
+            [
+              2.4374,
+              "30_33"
+            ],
+            [
+              2.3415,
+              "22_25"
+            ],
+            [
+              2.2548,
+              "21_24"
+            ],
+            [
+              2.2153,
+              "23_26"
+            ],
+            [
+              2.1454,
+              "29_32"
+            ]
+          ]
+        },
+        "within_k4_21pairs_rank": {
+          "EAST1_EAST2_pair": {
+            "val": 2.9357,
+            "rank_of_21": 8,
+            "tied_or_higher": 8
+          },
+          "all_21_sorted_top5": [
+            [
+              3.1066,
+              "25_28__30_33"
+            ],
+            [
+              3.0784,
+              "24_27__30_33"
+            ],
+            [
+              3.0576,
+              "26_29__30_33"
+            ],
+            [
+              3.0203,
+              "25_28__29_32"
+            ],
+            [
+              3.0082,
+              "23_26__30_33"
+            ]
+          ]
+        },
+        "vs_50_shuffles_same_position": {
+          "EAST1": {
+            "obs": 2.2548,
+            "shuf_median": 2.5695,
+            "shuf_mean": 2.6251,
+            "shuf_sd": 0.8751,
+            "z_score": -0.423,
+            "ge_count": "36/50",
+            "p_emp": 0.7255,
+            "mc_se": 0.0625
+          },
+          "EAST2": {
+            "obs": 2.4374,
+            "shuf_median": 2.6948,
+            "shuf_mean": 2.7104,
+            "shuf_sd": 0.8914,
+            "z_score": -0.306,
+            "ge_count": "30/50",
+            "p_emp": 0.6078,
+            "mc_se": 0.0684
+          },
+          "EAST_pair": {
+            "obs": 2.9357,
+            "shuf_median": 3.5236,
+            "shuf_mean": 3.7028,
+            "shuf_sd": 1.2522,
+            "z_score": -0.613,
+            "ge_count": "36/50",
+            "p_emp": 0.7255,
+            "mc_se": 0.0625
+          }
+        },
+        "vs_50_shuffles_max_over_positions": {
+          "max_EAST1_EAST2_vs_shuf_max18": {
+            "obs": 2.4374,
+            "shuf_median": 3.1064,
+            "shuf_mean": 3.1411,
+            "shuf_sd": 0.8603,
+            "z_score": -0.818,
+            "ge_count": "41/50",
+            "p_emp": 0.8235,
+            "mc_se": 0.0534
+          },
+          "EAST_pair_vs_shuf_max21": {
+            "obs": 2.9357,
+            "shuf_median": 3.6737,
+            "shuf_mean": 3.9731,
+            "shuf_sd": 1.3181,
+            "z_score": -0.787,
+            "ge_count": "41/50",
+            "p_emp": 0.8235,
+            "mc_se": 0.0534
+          }
+        }
+      },
+      "2": {
+        "k4_full_sat": 128,
+        "within_k4_18win_rank": {
+          "EAST1_21_24": {
+            "val": 1.7336,
+            "rank_of_18": 11,
+            "tied_or_higher": 11
+          },
+          "EAST2_30_33": {
+            "val": 2.0999,
+            "rank_of_18": 5,
+            "tied_or_higher": 5
+          },
+          "all_18_sorted_top5": [
+            [
+              2.4826,
+              "25_28"
+            ],
+            [
+              2.3982,
+              "24_27"
+            ],
+            [
+              2.3242,
+              "26_29"
+            ],
+            [
+              2.2857,
+              "23_26"
+            ],
+            [
+              2.0999,
+              "30_33"
+            ]
+          ]
+        },
+        "within_k4_21pairs_rank": {
+          "EAST1_EAST2_pair": {
+            "val": 2.7487,
+            "rank_of_21": 15,
+            "tied_or_higher": 16
+          },
+          "all_21_sorted_top5": [
+            [
+              3.0934,
+              "24_27__30_33"
+            ],
+            [
+              3.0776,
+              "25_28__30_33"
+            ],
+            [
+              3.0441,
+              "26_29__30_33"
+            ],
+            [
+              3.0318,
+              "25_28__29_32"
+            ],
+            [
+              3.0291,
+              "24_27__29_32"
+            ]
+          ]
+        },
+        "vs_50_shuffles_same_position": {
+          "EAST1": {
+            "obs": 1.7336,
+            "shuf_median": 2.6315,
+            "shuf_mean": 2.6989,
+            "shuf_sd": 0.6977,
+            "z_score": -1.384,
+            "ge_count": "45/50",
+            "p_emp": 0.902,
+            "mc_se": 0.0416
+          },
+          "EAST2": {
+            "obs": 2.0999,
+            "shuf_median": 2.4016,
+            "shuf_mean": 2.5554,
+            "shuf_sd": 0.7169,
+            "z_score": -0.635,
+            "ge_count": "38/50",
+            "p_emp": 0.7647,
+            "mc_se": 0.0594
+          },
+          "EAST_pair": {
+            "obs": 2.7487,
+            "shuf_median": 3.6,
+            "shuf_mean": 3.6975,
+            "shuf_sd": 1.0108,
+            "z_score": -0.939,
+            "ge_count": "41/50",
+            "p_emp": 0.8235,
+            "mc_se": 0.0534
+          }
+        },
+        "vs_50_shuffles_max_over_positions": {
+          "max_EAST1_EAST2_vs_shuf_max18": {
+            "obs": 2.0999,
+            "shuf_median": 3.0482,
+            "shuf_mean": 3.1261,
+            "shuf_sd": 0.6352,
+            "z_score": -1.616,
+            "ge_count": "47/50",
+            "p_emp": 0.9412,
+            "mc_se": 0.0329
+          },
+          "EAST_pair_vs_shuf_max21": {
+            "obs": 2.7487,
+            "shuf_median": 3.8212,
+            "shuf_mean": 3.961,
+            "shuf_sd": 1.0517,
+            "z_score": -1.153,
+            "ge_count": "43/50",
+            "p_emp": 0.8627,
+            "mc_se": 0.0482
+          }
+        }
+      }
+    },
+    "offset_controlled": {
+      "mean_across_3_offsets_within_k4_18win": {
+        "EAST1_rank_of_18": 7,
+        "EAST1_mean": 2.3887,
+        "EAST2_rank_of_18": 5,
+        "EAST2_mean": 2.473,
+        "top5_windows": [
+          [
+            2.611,
+            "25_28"
+          ],
+          [
+            2.5618,
+            "24_27"
+          ],
+          [
+            2.4925,
+            "22_25"
+          ],
+          [
+            2.4806,
+            "23_26"
+          ],
+          [
+            2.473,
+            "30_33"
+          ]
+        ]
+      },
+      "mean_across_3_offsets_within_k4_21pairs": {
+        "EAST_pair_rank_of_21": 11,
+        "EAST_pair_mean": 3.0991,
+        "top5_pairs": [
+          [
+            3.3645,
+            "25_28__30_33"
+          ],
+          [
+            3.3488,
+            "24_27__30_33"
+          ],
+          [
+            3.2835,
+            "26_29__30_33"
+          ],
+          [
+            3.2749,
+            "25_28__29_32"
+          ],
+          [
+            3.2428,
+            "24_27__29_32"
+          ]
+        ]
+      },
+      "max_over_offsets_and_EAST12_vs_shuf_max_EAST12": {
+        "k4_obs": 3.1778,
+        "shuf_median": 3.0021,
+        "ge_count": "22/50",
+        "p_emp": 0.451
+      },
+      "max_over_offsets_and_EAST12_vs_shuf_max_all_18x3": {
+        "k4_obs": 3.1778,
+        "shuf_median": 3.3316,
+        "ge_count": "30/50",
+        "p_emp": 0.6078
+      }
+    }
+  },
+  "metric_log2_bal_ratio": {
+    "per_align": {
+      "0": {
+        "k4_full_sat": 80,
+        "within_k4_18win_rank": {
+          "EAST1_21_24": {
+            "val": 4.7248,
+            "rank_of_18": 6,
+            "tied_or_higher": 6
+          },
+          "EAST2_30_33": {
+            "val": 4.8176,
+            "rank_of_18": 1,
+            "tied_or_higher": 1
+          },
+          "all_18_sorted_top5": [
+            [
+              4.8176,
+              "30_33"
+            ],
+            [
+              4.767,
+              "22_25"
+            ],
+            [
+              4.7659,
+              "26_29"
+            ],
+            [
+              4.7572,
+              "28_31"
+            ],
+            [
+              4.7469,
+              "27_30"
+            ]
+          ]
+        },
+        "within_k4_21pairs_rank": {
+          "EAST1_EAST2_pair": {
+            "val": 8.8668,
+            "rank_of_21": 21,
+            "tied_or_higher": 21
+          },
+          "all_21_sorted_top5": [
+            [
+              9.0784,
+              "26_29__30_33"
+            ],
+            [
+              9.078,
+              "24_27__29_32"
+            ],
+            [
+              9.0689,
+              "21_24__26_29"
+            ],
+            [
+              9.0672,
+              "24_27__28_31"
+            ],
+            [
+              9.0542,
+              "21_24__25_28"
+            ]
+          ]
+        },
+        "vs_50_shuffles_same_position": {
+          "EAST1": {
+            "obs": 4.7248,
+            "shuf_median": 4.0529,
+            "shuf_mean": 4.1032,
+            "shuf_sd": 0.6673,
+            "z_score": 0.932,
+            "ge_count": "4/50",
+            "p_emp": 0.098,
+            "mc_se": 0.0416
+          },
+          "EAST2": {
+            "obs": 4.8176,
+            "shuf_median": 4.0002,
+            "shuf_mean": 4.0882,
+            "shuf_sd": 0.7384,
+            "z_score": 0.988,
+            "ge_count": "5/50",
+            "p_emp": 0.1176,
+            "mc_se": 0.0451
+          },
+          "EAST_pair": {
+            "obs": 8.8668,
+            "shuf_median": 8.1038,
+            "shuf_mean": 8.1239,
+            "shuf_sd": 0.7345,
+            "z_score": 1.011,
+            "ge_count": "5/50",
+            "p_emp": 0.1176,
+            "mc_se": 0.0451
+          }
+        },
+        "vs_50_shuffles_max_over_positions": {
+          "max_EAST1_EAST2_vs_shuf_max18": {
+            "obs": 4.8176,
+            "shuf_median": 4.2958,
+            "shuf_mean": 4.435,
+            "shuf_sd": 0.6124,
+            "z_score": 0.625,
+            "ge_count": "7/50",
+            "p_emp": 0.1569,
+            "mc_se": 0.0509
+          },
+          "EAST_pair_vs_shuf_max21": {
+            "obs": 8.8668,
+            "shuf_median": 8.2352,
+            "shuf_mean": 8.3162,
+            "shuf_sd": 0.7079,
+            "z_score": 0.778,
+            "ge_count": "8/50",
+            "p_emp": 0.1765,
+            "mc_se": 0.0534
+          }
+        }
+      },
+      "1": {
+        "k4_full_sat": 131,
+        "within_k4_18win_rank": {
+          "EAST1_21_24": {
+            "val": 3.7249,
+            "rank_of_18": 13,
+            "tied_or_higher": 13
+          },
+          "EAST2_30_33": {
+            "val": 3.9445,
+            "rank_of_18": 4,
+            "tied_or_higher": 4
+          },
+          "all_18_sorted_top5": [
+            [
+              4.109,
+              "66_69"
+            ],
+            [
+              4.0689,
+              "27_30"
+            ],
+            [
+              4.0559,
+              "67_70"
+            ],
+            [
+              3.9445,
+              "30_33"
+            ],
+            [
+              3.9229,
+              "64_67"
+            ]
+          ]
+        },
+        "within_k4_21pairs_rank": {
+          "EAST1_EAST2_pair": {
+            "val": 8.0229,
+            "rank_of_21": 4,
+            "tied_or_higher": 4
+          },
+          "all_21_sorted_top5": [
+            [
+              8.0437,
+              "22_25__30_33"
+            ],
+            [
+              8.0373,
+              "22_25__27_30"
+            ],
+            [
+              8.0275,
+              "21_24__27_30"
+            ],
+            [
+              8.0229,
+              "21_24__30_33"
+            ],
+            [
+              7.9972,
+              "22_25__29_32"
+            ]
+          ]
+        },
+        "vs_50_shuffles_same_position": {
+          "EAST1": {
+            "obs": 3.7249,
+            "shuf_median": 4.2211,
+            "shuf_mean": 4.3436,
+            "shuf_sd": 1.2225,
+            "z_score": -0.506,
+            "ge_count": "41/50",
+            "p_emp": 0.8235,
+            "mc_se": 0.0534
+          },
+          "EAST2": {
+            "obs": 3.9445,
+            "shuf_median": 4.2079,
+            "shuf_mean": 4.3631,
+            "shuf_sd": 1.3009,
+            "z_score": -0.322,
+            "ge_count": "34/50",
+            "p_emp": 0.6863,
+            "mc_se": 0.065
+          },
+          "EAST_pair": {
+            "obs": 8.0229,
+            "shuf_median": 8.2754,
+            "shuf_mean": 8.377,
+            "shuf_sd": 1.2868,
+            "z_score": -0.275,
+            "ge_count": "33/50",
+            "p_emp": 0.6667,
+            "mc_se": 0.066
+          }
+        },
+        "vs_50_shuffles_max_over_positions": {
+          "max_EAST1_EAST2_vs_shuf_max18": {
+            "obs": 3.9445,
+            "shuf_median": 4.3977,
+            "shuf_mean": 4.6283,
+            "shuf_sd": 1.2048,
+            "z_score": -0.568,
+            "ge_count": "45/50",
+            "p_emp": 0.902,
+            "mc_se": 0.0416
+          },
+          "EAST_pair_vs_shuf_max21": {
+            "obs": 8.0229,
+            "shuf_median": 8.3977,
+            "shuf_mean": 8.5544,
+            "shuf_sd": 1.2901,
+            "z_score": -0.412,
+            "ge_count": "38/50",
+            "p_emp": 0.7647,
+            "mc_se": 0.0594
+          }
+        }
+      },
+      "2": {
+        "k4_full_sat": 128,
+        "within_k4_18win_rank": {
+          "EAST1_21_24": {
+            "val": 3.5856,
+            "rank_of_18": 12,
+            "tied_or_higher": 12
+          },
+          "EAST2_30_33": {
+            "val": 3.8277,
+            "rank_of_18": 5,
+            "tied_or_higher": 5
+          },
+          "all_18_sorted_top5": [
+            [
+              4.0711,
+              "29_32"
+            ],
+            [
+              3.9393,
+              "27_30"
+            ],
+            [
+              3.8794,
+              "66_69"
+            ],
+            [
+              3.8424,
+              "28_31"
+            ],
+            [
+              3.8277,
+              "30_33"
+            ]
+          ]
+        },
+        "within_k4_21pairs_rank": {
+          "EAST1_EAST2_pair": {
+            "val": 7.7923,
+            "rank_of_21": 4,
+            "tied_or_higher": 4
+          },
+          "all_21_sorted_top5": [
+            [
+              7.8636,
+              "22_25__27_30"
+            ],
+            [
+              7.8406,
+              "22_25__30_33"
+            ],
+            [
+              7.832,
+              "22_25__29_32"
+            ],
+            [
+              7.7923,
+              "21_24__30_33"
+            ],
+            [
+              7.7871,
+              "21_24__29_32"
+            ]
+          ]
+        },
+        "vs_50_shuffles_same_position": {
+          "EAST1": {
+            "obs": 3.5856,
+            "shuf_median": 4.0792,
+            "shuf_mean": 4.0883,
+            "shuf_sd": 0.4851,
+            "z_score": -1.036,
+            "ge_count": "43/50",
+            "p_emp": 0.8627,
+            "mc_se": 0.0482
+          },
+          "EAST2": {
+            "obs": 3.8277,
+            "shuf_median": 4.0593,
+            "shuf_mean": 4.0707,
+            "shuf_sd": 0.422,
+            "z_score": -0.576,
+            "ge_count": "36/50",
+            "p_emp": 0.7255,
+            "mc_se": 0.0625
+          },
+          "EAST_pair": {
+            "obs": 7.7923,
+            "shuf_median": 8.099,
+            "shuf_mean": 8.0949,
+            "shuf_sd": 0.4813,
+            "z_score": -0.629,
+            "ge_count": "39/50",
+            "p_emp": 0.7843,
+            "mc_se": 0.0576
+          }
+        },
+        "vs_50_shuffles_max_over_positions": {
+          "max_EAST1_EAST2_vs_shuf_max18": {
+            "obs": 3.8277,
+            "shuf_median": 4.2493,
+            "shuf_mean": 4.3413,
+            "shuf_sd": 0.3428,
+            "z_score": -1.498,
+            "ge_count": "50/50",
+            "p_emp": 1.0,
+            "mc_se": 0.0
+          },
+          "EAST_pair_vs_shuf_max21": {
+            "obs": 7.7923,
+            "shuf_median": 8.2392,
+            "shuf_mean": 8.2374,
+            "shuf_sd": 0.4367,
+            "z_score": -1.019,
+            "ge_count": "44/50",
+            "p_emp": 0.8824,
+            "mc_se": 0.0451
+          }
+        }
+      }
+    },
+    "offset_controlled": {
+      "mean_across_3_offsets_within_k4_18win": {
+        "EAST1_rank_of_18": 11,
+        "EAST1_mean": 4.0118,
+        "EAST2_rank_of_18": 4,
+        "EAST2_mean": 4.1966,
+        "top5_windows": [
+          [
+            4.2517,
+            "27_30"
+          ],
+          [
+            4.2323,
+            "66_69"
+          ],
+          [
+            4.229,
+            "29_32"
+          ],
+          [
+            4.1966,
+            "30_33"
+          ],
+          [
+            4.1488,
+            "28_31"
+          ]
+        ]
+      },
+      "mean_across_3_offsets_within_k4_21pairs": {
+        "EAST_pair_rank_of_21": 6,
+        "EAST_pair_mean": 8.2273,
+        "top5_pairs": [
+          [
+            8.3015,
+            "22_25__27_30"
+          ],
+          [
+            8.2679,
+            "22_25__30_33"
+          ],
+          [
+            8.2555,
+            "22_25__29_32"
+          ],
+          [
+            8.2538,
+            "21_24__27_30"
+          ],
+          [
+            8.243,
+            "26_29__30_33"
+          ]
+        ]
+      },
+      "max_over_offsets_and_EAST12_vs_shuf_max_EAST12": {
+        "k4_obs": 4.8176,
+        "shuf_median": 4.5044,
+        "ge_count": "12/50",
+        "p_emp": 0.2549
+      },
+      "max_over_offsets_and_EAST12_vs_shuf_max_all_18x3": {
+        "k4_obs": 4.8176,
+        "shuf_median": 4.6237,
+        "ge_count": "16/50",
+        "p_emp": 0.3333
+      }
+    }
+  },
+  "repeated_plaintext_control": {
+    "on_k4_ct_repeated_4gram_n20": {
+      "0": {
+        "mean_full_sat": 109.75,
+        "mean_d_e1": 635.8,
+        "mean_d_e2": 348.95,
+        "mean_d_both": 906.0,
+        "mean_d_mid": 521.35,
+        "mean_l2_e1": 3.002,
+        "mean_l2_e2": 2.23,
+        "mean_l2_both": 3.468,
+        "mean_l2_mid": 2.752
+      },
+      "1": {
+        "mean_full_sat": 98.2,
+        "mean_d_e1": 559.65,
+        "mean_d_e2": 387.65,
+        "mean_d_both": 869.5,
+        "mean_d_mid": 357.05,
+        "mean_l2_e1": 2.886,
+        "mean_l2_e2": 2.388,
+        "mean_l2_both": 3.463,
+        "mean_l2_mid": 2.323
+      },
+      "2": {
+        "mean_full_sat": 100.55,
+        "mean_d_e1": 494.4,
+        "mean_d_e2": 442.25,
+        "mean_d_both": 871.65,
+        "mean_d_mid": 489.95,
+        "mean_l2_e1": 2.722,
+        "mean_l2_e2": 2.563,
+        "mean_l2_both": 3.483,
+        "mean_l2_mid": 2.726
+      }
+    },
+    "on_k4_ct_nonrepeating_n20": {
+      "0": {
+        "mean_full_sat": 181.4,
+        "mean_d_e1": 617.9,
+        "mean_d_e2": 277.3,
+        "mean_d_both": 834.35,
+        "mean_d_mid": 600.6,
+        "mean_l2_e1": 2.228,
+        "mean_l2_e2": 1.36,
+        "mean_l2_both": 2.598,
+        "mean_l2_mid": 2.212
+      },
+      "1": {
+        "mean_full_sat": 159.25,
+        "mean_d_e1": 500.85,
+        "mean_d_e2": 326.6,
+        "mean_d_both": 808.45,
+        "mean_d_mid": 464.55,
+        "mean_l2_e1": 2.102,
+        "mean_l2_e2": 1.618,
+        "mean_l2_both": 2.692,
+        "mean_l2_mid": 2.037
+      },
+      "2": {
+        "mean_full_sat": 176.6,
+        "mean_d_e1": 447.8,
+        "mean_d_e2": 366.2,
+        "mean_d_both": 795.6,
+        "mean_d_mid": 540.2,
+        "mean_l2_e1": 1.94,
+        "mean_l2_e2": 1.715,
+        "mean_l2_both": 2.635,
+        "mean_l2_mid": 2.179
+      }
+    },
+    "on_shuffles_repeated_4gram_n10": {
+      "0": {
+        "mean_full_sat": 111.5,
+        "mean_d_e1": 506.5,
+        "mean_d_e2": 383.2,
+        "mean_d_both": 844.9,
+        "mean_d_mid": 351.1,
+        "mean_l2_e1": 2.808,
+        "mean_l2_e2": 2.455,
+        "mean_l2_both": 3.575,
+        "mean_l2_mid": 2.264
+      },
+      "1": {
+        "mean_full_sat": 109.8,
+        "mean_d_e1": 448.9,
+        "mean_d_e2": 391.6,
+        "mean_d_both": 821.1,
+        "mean_d_mid": 348.3,
+        "mean_l2_e1": 2.87,
+        "mean_l2_e2": 2.777,
+        "mean_l2_both": 3.802,
+        "mean_l2_mid": 2.605
+      },
+      "2": {
+        "mean_full_sat": 117.5,
+        "mean_d_e1": 470.7,
+        "mean_d_e2": 390.8,
+        "mean_d_both": 846.1,
+        "mean_d_mid": 434.5,
+        "mean_l2_e1": 2.681,
+        "mean_l2_e2": 2.503,
+        "mean_l2_both": 3.562,
+        "mean_l2_mid": 2.577
+      }
+    },
+    "on_shuffles_nonrepeating_n10": {
+      "0": {
+        "mean_full_sat": 169.2,
+        "mean_d_e1": 454.0,
+        "mean_d_e2": 325.5,
+        "mean_d_both": 787.2,
+        "mean_d_mid": 413.2,
+        "mean_l2_e1": 2.265,
+        "mean_l2_e2": 1.849,
+        "mean_l2_both": 2.97,
+        "mean_l2_mid": 2.142
+      },
+      "1": {
+        "mean_full_sat": 150.9,
+        "mean_d_e1": 464.1,
+        "mean_d_e2": 350.5,
+        "mean_d_both": 780.0,
+        "mean_d_mid": 442.6,
+        "mean_l2_e1": 2.342,
+        "mean_l2_e2": 2.058,
+        "mean_l2_both": 3.083,
+        "mean_l2_mid": 2.324
+      },
+      "2": {
+        "mean_full_sat": 171.7,
+        "mean_d_e1": 478.8,
+        "mean_d_e2": 336.6,
+        "mean_d_both": 791.9,
+        "mean_d_mid": 475.2,
+        "mean_l2_e1": 2.135,
+        "mean_l2_e2": 1.748,
+        "mean_l2_both": 2.807,
+        "mean_l2_mid": 2.185
+      }
+    }
+  }
+}

@@ -1,0 +1,1514 @@
+{
+  "experiment": "w_split_pad_reuse",
+  "source_reference": "Guillaume Lethuillier, Why the W Matters (https://glthr.com/kryptos-k4-why-the-w-matters)",
+  "w_split": {
+    "w_positions_1b": [
+      21,
+      37,
+      49,
+      59,
+      75
+    ],
+    "segments_1b": [
+      {
+        "seg_id": 1,
+        "start_1b": 1,
+        "end_1b": 20,
+        "length": 20,
+        "stream": "A"
+      },
+      {
+        "seg_id": 2,
+        "start_1b": 22,
+        "end_1b": 36,
+        "length": 15,
+        "stream": "B"
+      },
+      {
+        "seg_id": 3,
+        "start_1b": 38,
+        "end_1b": 48,
+        "length": 11,
+        "stream": "A"
+      },
+      {
+        "seg_id": 4,
+        "start_1b": 50,
+        "end_1b": 58,
+        "length": 9,
+        "stream": "B"
+      },
+      {
+        "seg_id": 5,
+        "start_1b": 60,
+        "end_1b": 74,
+        "length": 15,
+        "stream": "A"
+      },
+      {
+        "seg_id": 6,
+        "start_1b": 76,
+        "end_1b": 97,
+        "length": 22,
+        "stream": "B"
+      }
+    ],
+    "stream_a_indices_1b": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      38,
+      39,
+      40,
+      41,
+      42,
+      43,
+      44,
+      45,
+      46,
+      47,
+      48,
+      60,
+      61,
+      62,
+      63,
+      64,
+      65,
+      66,
+      67,
+      68,
+      69,
+      70,
+      71,
+      72,
+      73,
+      74
+    ],
+    "stream_b_indices_1b": [
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35,
+      36,
+      50,
+      51,
+      52,
+      53,
+      54,
+      55,
+      56,
+      57,
+      58,
+      76,
+      77,
+      78,
+      79,
+      80,
+      81,
+      82,
+      83,
+      84,
+      85,
+      86,
+      87,
+      88,
+      89,
+      90,
+      91,
+      92,
+      93,
+      94,
+      95,
+      96,
+      97
+    ],
+    "stream_a_ct": "OBKRUOXOGHULBSOLIFBBTQSJQSSEKZZINFBNYPVTTMZFPK",
+    "stream_b_ct": "FLRVQQPRNGKSSOTATJKLUDIAGDKZXTJCDIGKUHUAUEKCAR",
+    "stream_a_sorted_freq_profile": [
+      5,
+      4,
+      4,
+      3,
+      3,
+      3,
+      3,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "stream_b_sorted_freq_profile": [
+      5,
+      4,
+      4,
+      3,
+      3,
+      3,
+      3,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "equal_sorted_freq_profiles": true,
+    "distinct_letters_a": 22,
+    "distinct_letters_b": 22,
+    "caveat": "Equal sorted frequency profiles alone do NOT imply running-pad reuse."
+  },
+  "position_map_comparison_vs_95_fold": {
+    "same_ordinal": {
+      "full_pairs_total": 46,
+      "full_duplicate_with_95_fold": 0,
+      "full_novel_vs_95_fold": 46,
+      "bc_conditional_pairs": [
+        [
+          64,
+          87
+        ],
+        [
+          65,
+          88
+        ],
+        [
+          66,
+          89
+        ],
+        [
+          67,
+          90
+        ],
+        [
+          68,
+          91
+        ],
+        [
+          69,
+          92
+        ],
+        [
+          70,
+          93
+        ],
+        [
+          71,
+          94
+        ],
+        [
+          72,
+          95
+        ],
+        [
+          73,
+          96
+        ],
+        [
+          74,
+          97
+        ]
+      ],
+      "bc_conditional_duplicate_with_95_fold": 0,
+      "bc_conditional_novel_vs_95_fold": 11,
+      "bc_predicted_coords_in_ene": 0,
+      "bc_predicted_coords_outside_ene": 11,
+      "ene_free_unpredicted_slots": 13,
+      "wholly_duplicate_position_and_law": false
+    },
+    "reversed_ordinal": {
+      "full_pairs_total": 46,
+      "full_duplicate_with_95_fold": 15,
+      "full_novel_vs_95_fold": 31,
+      "bc_conditional_pairs": [
+        [
+          64,
+          32
+        ],
+        [
+          65,
+          31
+        ],
+        [
+          66,
+          30
+        ],
+        [
+          67,
+          29
+        ],
+        [
+          68,
+          28
+        ],
+        [
+          69,
+          27
+        ],
+        [
+          70,
+          26
+        ],
+        [
+          71,
+          25
+        ],
+        [
+          72,
+          24
+        ],
+        [
+          73,
+          23
+        ],
+        [
+          74,
+          22
+        ]
+      ],
+      "bc_conditional_duplicate_with_95_fold": 11,
+      "bc_conditional_novel_vs_95_fold": 0,
+      "bc_predicted_coords_in_ene": 11,
+      "bc_predicted_coords_outside_ene": 0,
+      "ene_free_unpredicted_slots": 2,
+      "wholly_duplicate_position_and_law": false
+    }
+  },
+  "planted_validation": {
+    "all_8_passed": true,
+    "checks": [
+      {
+        "config": "same_ordinal|STD|vig",
+        "planted_partner_match": "11/11",
+        "variant_equiv_verified": true,
+        "negative_control_hits": "0/11",
+        "passed": true
+      },
+      {
+        "config": "same_ordinal|STD|beau",
+        "planted_partner_match": "11/11",
+        "variant_equiv_verified": null,
+        "negative_control_hits": "0/11",
+        "passed": true
+      },
+      {
+        "config": "same_ordinal|KRY|vig",
+        "planted_partner_match": "11/11",
+        "variant_equiv_verified": true,
+        "negative_control_hits": "0/11",
+        "passed": true
+      },
+      {
+        "config": "same_ordinal|KRY|beau",
+        "planted_partner_match": "11/11",
+        "variant_equiv_verified": null,
+        "negative_control_hits": "0/11",
+        "passed": true
+      },
+      {
+        "config": "reversed_ordinal|STD|vig",
+        "planted_partner_match": "11/11",
+        "variant_equiv_verified": true,
+        "negative_control_hits": "0/11",
+        "passed": true
+      },
+      {
+        "config": "reversed_ordinal|STD|beau",
+        "planted_partner_match": "11/11",
+        "variant_equiv_verified": null,
+        "negative_control_hits": "0/11",
+        "passed": true
+      },
+      {
+        "config": "reversed_ordinal|KRY|vig",
+        "planted_partner_match": "11/11",
+        "variant_equiv_verified": true,
+        "negative_control_hits": "0/11",
+        "passed": true
+      },
+      {
+        "config": "reversed_ordinal|KRY|beau",
+        "planted_partner_match": "11/11",
+        "variant_equiv_verified": null,
+        "negative_control_hits": "0/11",
+        "passed": true
+      }
+    ]
+  },
+  "k4_cancellation_results": {
+    "same_ordinal|STD|vig": {
+      "alphabet": "STD",
+      "mode": "vig",
+      "predicted_positions_1b": [
+        87,
+        88,
+        89,
+        90,
+        91,
+        92,
+        93,
+        94,
+        95,
+        96,
+        97
+      ],
+      "frozen_predicted_string": "YAJKPOUWLNR",
+      "n_predicted_total": 11,
+      "n_ene_covered": 0,
+      "n_ene_free_slots": 13,
+      "n_ca_equals_cb_tautologies": 0,
+      "ene_hits": null,
+      "ene_hit_details": [],
+      "rows": [
+        {
+          "bc_pos_1b": 64,
+          "bc_pt": "B",
+          "bc_ct": "N",
+          "partner_pos_1b": 87,
+          "partner_ct": "K",
+          "predicted_partner_pt": "Y",
+          "in_ene_window": false,
+          "ca_equals_cb_tautology": false
+        },
+        {
+          "bc_pos_1b": 65,
+          "bc_pt": "E",
+          "bc_ct": "Y",
+          "partner_pos_1b": 88,
+          "partner_ct": "U",
+          "predicted_partner_pt": "A",
+          "in_ene_window": false,
+          "ca_equals_cb_tautology": false
+        },
+        {
+          "bc_pos_1b": 66,
+          "bc_pt": "R",
+          "bc_ct": "P",
+          "partner_pos_1b": 89,
+          "partner_ct": "H",
+          "predicted_partner_pt": "J",
+          "in_ene_window": false,
+          "ca_equals_cb_tautology": false
+        },
+        {
+          "bc_pos_1b": 67,
+          "bc_pt": "L",
+          "bc_ct": "V",
+          "partner_pos_1b": 90,
+          "partner_ct": "U",
+          "predicted_partner_pt": "K",
+          "in_ene_window": false,
+          "ca_equals_cb_tautology": false
+        },
+        {
+          "bc_pos_1b": 68,
+          "bc_pt": "I",
+          "bc_ct": "T",
+          "partner_pos_1b": 91,
+          "partner_ct": "A",
+          "predicted_partner_pt": "P",
+          "in_ene_window": false,
+          "ca_equals_cb_tautology": false
+        },
+        {
+          "bc_pos_1b": 69,
+          "bc_pt": "N",
+          "bc_ct": "T",
+          "partner_pos_1b": 92,
+          "partner_ct": "U",
+          "predicted_partner_pt": "O",
+          "in_ene_window": false,
+          "ca_equals_cb_tautology": false
+        },
+        {
+          "bc_pos_1b": 70,
+          "bc_pt": "C",
+          "bc_ct": "M",
+          "partner_pos_1b": 93,
+          "partner_ct": "E",
+          "predicted_partner_pt": "U",
+          "in_ene_window": false,
+          "ca_equals_cb_tautology": false
+        },
+        {
+          "bc_pos_1b": 71,
+          "bc_pt": "L",
+          "bc_ct": "Z",
+          "partner_pos_1b": 94,
+          "partner_ct": "K",
+          "predicted_partner_pt": "W",
+          "in_ene_window": false,
+          "ca_equals_cb_tautology": false
+        },
+        {
+          "bc_pos_1b": 72,
+          "bc_pt": "O",
+          "bc_ct": "F",
+          "partner_pos_1b": 95,
+          "partner_ct": "C",
+          "predicted_partner_pt": "L",
+          "in_ene_window": false,
+          "ca_equals_cb_tautology": false
+        },
+        {
+          "bc_pos_1b": 73,
+          "bc_pt": "C",
+          "bc_ct": "P",
+          "partner_pos_1b": 96,
+          "partner_ct": "A",
+          "predicted_partner_pt": "N",
+          "in_ene_window": false,
+          "ca_equals_cb_tautology": false
+        },
+        {
+          "bc_pos_1b": 74,
+          "bc_pt": "K",
+          "bc_ct": "K",
+          "partner_pos_1b": 97,
+          "partner_ct": "R",
+          "predicted_partner_pt": "R",
+          "in_ene_window": false,
+          "ca_equals_cb_tautology": false
+        }
+      ]
+    },
+    "same_ordinal|STD|beau": {
+      "alphabet": "STD",
+      "mode": "beau",
+      "predicted_positions_1b": [
+        87,
+        88,
+        89,
+        90,
+        91,
+        92,
+        93,
+        94,
+        95,
+        96,
+        97
+      ],
+      "frozen_predicted_string": "EIZMBMKARRD",
+      "n_predicted_total": 11,
+      "n_ene_covered": 0,
+      "n_ene_free_slots": 13,
+      "n_ca_equals_cb_tautologies": 0,
+      "ene_hits": null,
+      "ene_hit_details": [],
+      "rows": [
+        {
+          "bc_pos_1b": 64,
+          "bc_pt": "B",
+          "bc_ct": "N",
+          "partner_pos_1b": 87,
+          "partner_ct": "K",
+          "predicted_partner_pt": "E",
+          "in_ene_window": false,
+          "ca_equals_cb_tautology": false
+        },
+        {
+          "bc_pos_1b": 65,
+          "bc_pt": "E",
+          "bc_ct": "Y",
+          "partner_pos_1b": 88,
+          "partner_ct": "U",
+          "predicted_partner_pt": "I",
+          "in_ene_window": false,
+          "ca_equals_cb_tautology": false
+        },
+        {
+          "bc_pos_1b": 66,
+          "bc_pt": "R",
+          "bc_ct": "P",
+          "partner_pos_1b": 89,
+          "partner_ct": "H",
+          "predicted_partner_pt": "Z",
+          "in_ene_window": false,
+          "ca_equals_cb_tautology": false
+        },
+        {
+          "bc_pos_1b": 67,
+          "bc_pt": "L",
+          "bc_ct": "V",
+          "partner_pos_1b": 90,
+          "partner_ct": "U",
+          "predicted_partner_pt": "M",
+          "in_ene_window": false,
+          "ca_equals_cb_tautology": false
+        },
+        {
+          "bc_pos_1b": 68,
+          "bc_pt": "I",
+          "bc_ct": "T",
+          "partner_pos_1b": 91,
+          "partner_ct": "A",
+          "predicted_partner_pt": "B",
+          "in_ene_window": false,
+          "ca_equals_cb_tautology": false
+        },
+        {
+          "bc_pos_1b": 69,
+          "bc_pt": "N",
+          "bc_ct": "T",
+          "partner_pos_1b": 92,
+          "partner_ct": "U",
+          "predicted_partner_pt": "M",
+          "in_ene_window": false,
+          "ca_equals_cb_tautology": false
+        },
+        {
+          "bc_pos_1b": 70,
+          "bc_pt": "C",
+          "bc_ct": "M",
+          "partner_pos_1b": 93,
+          "partner_ct": "E",
+          "predicted_partner_pt": "K",
+          "in_ene_window": false,
+          "ca_equals_cb_tautology": false
+        },
+        {
+          "bc_pos_1b": 71,
+          "bc_pt": "L",
+          "bc_ct": "Z",
+          "partner_pos_1b": 94,
+          "partner_ct": "K",
+          "predicted_partner_pt": "A",
+          "in_ene_window": false,
+          "ca_equals_cb_tautology": false
+        },
+        {
+          "bc_pos_1b": 72,
+          "bc_pt": "O",
+          "bc_ct": "F",
+          "partner_pos_1b": 95,
+          "partner_ct": "C",
+          "predicted_partner_pt": "R",
+          "in_ene_window": false,
+          "ca_equals_cb_tautology": false
+        },
+        {
+          "bc_pos_1b": 73,
+          "bc_pt": "C",
+          "bc_ct": "P",
+          "partner_pos_1b": 96,
+          "partner_ct": "A",
+          "predicted_partner_pt": "R",
+          "in_ene_window": false,
+          "ca_equals_cb_tautology": false
+        },
+        {
+          "bc_pos_1b": 74,
+          "bc_pt": "K",
+          "bc_ct": "K",
+          "partner_pos_1b": 97,
+          "partner_ct": "R",
+          "predicted_partner_pt": "D",
+          "in_ene_window": false,
+          "ca_equals_cb_tautology": false
+        }
+      ]
+    },
+    "same_ordinal|KRY|vig": {
+      "alphabet": "KRY",
+      "mode": "vig",
+      "predicted_positions_1b": [
+        87,
+        88,
+        89,
+        90,
+        91,
+        92,
+        93,
+        94,
+        95,
+        96,
+        97
+      ],
+      "frozen_predicted_string": "ITFJMDYMYGR",
+      "n_predicted_total": 11,
+      "n_ene_covered": 0,
+      "n_ene_free_slots": 13,
+      "n_ca_equals_cb_tautologies": 0,
+      "ene_hits": null,
+      "ene_hit_details": [],
+      "rows": [
+        {
+          "bc_pos_1b": 64,
+          "bc_pt": "B",
+          "bc_ct": "N",
+          "partner_pos_1b": 87,
+          "partner_ct": "K",
+          "predicted_partner_pt": "I",
+          "in_ene_window": false,
+          "ca_equals_cb_tautology": false
+        },
+        {
+          "bc_pos_1b": 65,
+          "bc_pt": "E",
+          "bc_ct": "Y",
+          "partner_pos_1b": 88,
+          "partner_ct": "U",
+          "predicted_partner_pt": "T",
+          "in_ene_window": false,
+          "ca_equals_cb_tautology": false
+        },
+        {
+          "bc_pos_1b": 66,
+          "bc_pt": "R",
+          "bc_ct": "P",
+          "partner_pos_1b": 89,
+          "partner_ct": "H",
+          "predicted_partner_pt": "F",
+          "in_ene_window": false,
+          "ca_equals_cb_tautology": false
+        },
+        {
+          "bc_pos_1b": 67,
+          "bc_pt": "L",
+          "bc_ct": "V",
+          "partner_pos_1b": 90,
+          "partner_ct": "U",
+          "predicted_partner_pt": "J",
+          "in_ene_window": false,
+          "ca_equals_cb_tautology": false
+        },
+        {
+          "bc_pos_1b": 68,
+          "bc_pt": "I",
+          "bc_ct": "T",
+          "partner_pos_1b": 91,
+          "partner_ct": "A",
+          "predicted_partner_pt": "M",
+          "in_ene_window": false,
+          "ca_equals_cb_tautology": false
+        },
+        {
+          "bc_pos_1b": 69,
+          "bc_pt": "N",
+          "bc_ct": "T",
+          "partner_pos_1b": 92,
+          "partner_ct": "U",
+          "predicted_partner_pt": "D",
+          "in_ene_window": false,
+          "ca_equals_cb_tautology": false
+        },
+        {
+          "bc_pos_1b": 70,
+          "bc_pt": "C",
+          "bc_ct": "M",
+          "partner_pos_1b": 93,
+          "partner_ct": "E",
+          "predicted_partner_pt": "Y",
+          "in_ene_window": false,
+          "ca_equals_cb_tautology": false
+        },
+        {
+          "bc_pos_1b": 71,
+          "bc_pt": "L",
+          "bc_ct": "Z",
+          "partner_pos_1b": 94,
+          "partner_ct": "K",
+          "predicted_partner_pt": "M",
+          "in_ene_window": false,
+          "ca_equals_cb_tautology": false
+        },
+        {
+          "bc_pos_1b": 72,
+          "bc_pt": "O",
+          "bc_ct": "F",
+          "partner_pos_1b": 95,
+          "partner_ct": "C",
+          "predicted_partner_pt": "Y",
+          "in_ene_window": false,
+          "ca_equals_cb_tautology": false
+        },
+        {
+          "bc_pos_1b": 73,
+          "bc_pt": "C",
+          "bc_ct": "P",
+          "partner_pos_1b": 96,
+          "partner_ct": "A",
+          "predicted_partner_pt": "G",
+          "in_ene_window": false,
+          "ca_equals_cb_tautology": false
+        },
+        {
+          "bc_pos_1b": 74,
+          "bc_pt": "K",
+          "bc_ct": "K",
+          "partner_pos_1b": 97,
+          "partner_ct": "R",
+          "predicted_partner_pt": "R",
+          "in_ene_window": false,
+          "ca_equals_cb_tautology": false
+        }
+      ]
+    },
+    "same_ordinal|KRY|beau": {
+      "alphabet": "KRY",
+      "mode": "beau",
+      "predicted_positions_1b": [
+        87,
+        88,
+        89,
+        90,
+        91,
+        92,
+        93,
+        94,
+        95,
+        96,
+        97
+      ],
+      "frozen_predicted_string": "RMJMFYJJBOZ",
+      "n_predicted_total": 11,
+      "n_ene_covered": 0,
+      "n_ene_free_slots": 13,
+      "n_ca_equals_cb_tautologies": 0,
+      "ene_hits": null,
+      "ene_hit_details": [],
+      "rows": [
+        {
+          "bc_pos_1b": 64,
+          "bc_pt": "B",
+          "bc_ct": "N",
+          "partner_pos_1b": 87,
+          "partner_ct": "K",
+          "predicted_partner_pt": "R",
+          "in_ene_window": false,
+          "ca_equals_cb_tautology": false
+        },
+        {
+          "bc_pos_1b": 65,
+          "bc_pt": "E",
+          "bc_ct": "Y",
+          "partner_pos_1b": 88,
+          "partner_ct": "U",
+          "predicted_partner_pt": "M",
+          "in_ene_window": false,
+          "ca_equals_cb_tautology": false
+        },
+        {
+          "bc_pos_1b": 66,
+          "bc_pt": "R",
+          "bc_ct": "P",
+          "partner_pos_1b": 89,
+          "partner_ct": "H",
+          "predicted_partner_pt": "J",
+          "in_ene_window": false,
+          "ca_equals_cb_tautology": false
+        },
+        {
+          "bc_pos_1b": 67,
+          "bc_pt": "L",
+          "bc_ct": "V",
+          "partner_pos_1b": 90,
+          "partner_ct": "U",
+          "predicted_partner_pt": "M",
+          "in_ene_window": false,
+          "ca_equals_cb_tautology": false
+        },
+        {
+          "bc_pos_1b": 68,
+          "bc_pt": "I",
+          "bc_ct": "T",
+          "partner_pos_1b": 91,
+          "partner_ct": "A",
+          "predicted_partner_pt": "F",
+          "in_ene_window": false,
+          "ca_equals_cb_tautology": false
+        },
+        {
+          "bc_pos_1b": 69,
+          "bc_pt": "N",
+          "bc_ct": "T",
+          "partner_pos_1b": 92,
+          "partner_ct": "U",
+          "predicted_partner_pt": "Y",
+          "in_ene_window": false,
+          "ca_equals_cb_tautology": false
+        },
+        {
+          "bc_pos_1b": 70,
+          "bc_pt": "C",
+          "bc_ct": "M",
+          "partner_pos_1b": 93,
+          "partner_ct": "E",
+          "predicted_partner_pt": "J",
+          "in_ene_window": false,
+          "ca_equals_cb_tautology": false
+        },
+        {
+          "bc_pos_1b": 71,
+          "bc_pt": "L",
+          "bc_ct": "Z",
+          "partner_pos_1b": 94,
+          "partner_ct": "K",
+          "predicted_partner_pt": "J",
+          "in_ene_window": false,
+          "ca_equals_cb_tautology": false
+        },
+        {
+          "bc_pos_1b": 72,
+          "bc_pt": "O",
+          "bc_ct": "F",
+          "partner_pos_1b": 95,
+          "partner_ct": "C",
+          "predicted_partner_pt": "B",
+          "in_ene_window": false,
+          "ca_equals_cb_tautology": false
+        },
+        {
+          "bc_pos_1b": 73,
+          "bc_pt": "C",
+          "bc_ct": "P",
+          "partner_pos_1b": 96,
+          "partner_ct": "A",
+          "predicted_partner_pt": "O",
+          "in_ene_window": false,
+          "ca_equals_cb_tautology": false
+        },
+        {
+          "bc_pos_1b": 74,
+          "bc_pt": "K",
+          "bc_ct": "K",
+          "partner_pos_1b": 97,
+          "partner_ct": "R",
+          "predicted_partner_pt": "Z",
+          "in_ene_window": false,
+          "ca_equals_cb_tautology": false
+        }
+      ]
+    },
+    "reversed_ordinal|STD|vig": {
+      "alphabet": "STD",
+      "mode": "vig",
+      "predicted_positions_1b": [
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32
+      ],
+      "frozen_predicted_string": "FYAHGKEHPMY",
+      "n_predicted_total": 11,
+      "n_ene_covered": 11,
+      "n_ene_free_slots": 2,
+      "n_ca_equals_cb_tautologies": 0,
+      "ene_hits": 0,
+      "ene_hit_details": [],
+      "rows": [
+        {
+          "bc_pos_1b": 74,
+          "bc_pt": "K",
+          "bc_ct": "K",
+          "partner_pos_1b": 22,
+          "partner_ct": "F",
+          "predicted_partner_pt": "F",
+          "in_ene_window": true,
+          "ca_equals_cb_tautology": false
+        },
+        {
+          "bc_pos_1b": 73,
+          "bc_pt": "C",
+          "bc_ct": "P",
+          "partner_pos_1b": 23,
+          "partner_ct": "L",
+          "predicted_partner_pt": "Y",
+          "in_ene_window": true,
+          "ca_equals_cb_tautology": false
+        },
+        {
+          "bc_pos_1b": 72,
+          "bc_pt": "O",
+          "bc_ct": "F",
+          "partner_pos_1b": 24,
+          "partner_ct": "R",
+          "predicted_partner_pt": "A",
+          "in_ene_window": true,
+          "ca_equals_cb_tautology": false
+        },
+        {
+          "bc_pos_1b": 71,
+          "bc_pt": "L",
+          "bc_ct": "Z",
+          "partner_pos_1b": 25,
+          "partner_ct": "V",
+          "predicted_partner_pt": "H",
+          "in_ene_window": true,
+          "ca_equals_cb_tautology": false
+        },
+        {
+          "bc_pos_1b": 70,
+          "bc_pt": "C",
+          "bc_ct": "M",
+          "partner_pos_1b": 26,
+          "partner_ct": "Q",
+          "predicted_partner_pt": "G",
+          "in_ene_window": true,
+          "ca_equals_cb_tautology": false
+        },
+        {
+          "bc_pos_1b": 69,
+          "bc_pt": "N",
+          "bc_ct": "T",
+          "partner_pos_1b": 27,
+          "partner_ct": "Q",
+          "predicted_partner_pt": "K",
+          "in_ene_window": true,
+          "ca_equals_cb_tautology": false
+        },
+        {
+          "bc_pos_1b": 68,
+          "bc_pt": "I",
+          "bc_ct": "T",
+          "partner_pos_1b": 28,
+          "partner_ct": "P",
+          "predicted_partner_pt": "E",
+          "in_ene_window": true,
+          "ca_equals_cb_tautology": false
+        },
+        {
+          "bc_pos_1b": 67,
+          "bc_pt": "L",
+          "bc_ct": "V",
+          "partner_pos_1b": 29,
+          "partner_ct": "R",
+          "predicted_partner_pt": "H",
+          "in_ene_window": true,
+          "ca_equals_cb_tautology": false
+        },
+        {
+          "bc_pos_1b": 66,
+          "bc_pt": "R",
+          "bc_ct": "P",
+          "partner_pos_1b": 30,
+          "partner_ct": "N",
+          "predicted_partner_pt": "P",
+          "in_ene_window": true,
+          "ca_equals_cb_tautology": false
+        },
+        {
+          "bc_pos_1b": 65,
+          "bc_pt": "E",
+          "bc_ct": "Y",
+          "partner_pos_1b": 31,
+          "partner_ct": "G",
+          "predicted_partner_pt": "M",
+          "in_ene_window": true,
+          "ca_equals_cb_tautology": false
+        },
+        {
+          "bc_pos_1b": 64,
+          "bc_pt": "B",
+          "bc_ct": "N",
+          "partner_pos_1b": 32,
+          "partner_ct": "K",
+          "predicted_partner_pt": "Y",
+          "in_ene_window": true,
+          "ca_equals_cb_tautology": false
+        }
+      ]
+    },
+    "reversed_ordinal|STD|beau": {
+      "alphabet": "STD",
+      "mode": "beau",
+      "predicted_positions_1b": [
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32
+      ],
+      "frozen_predicted_string": "PGCPYQMPTWE",
+      "n_predicted_total": 11,
+      "n_ene_covered": 11,
+      "n_ene_free_slots": 2,
+      "n_ca_equals_cb_tautologies": 0,
+      "ene_hits": 0,
+      "ene_hit_details": [],
+      "rows": [
+        {
+          "bc_pos_1b": 74,
+          "bc_pt": "K",
+          "bc_ct": "K",
+          "partner_pos_1b": 22,
+          "partner_ct": "F",
+          "predicted_partner_pt": "P",
+          "in_ene_window": true,
+          "ca_equals_cb_tautology": false
+        },
+        {
+          "bc_pos_1b": 73,
+          "bc_pt": "C",
+          "bc_ct": "P",
+          "partner_pos_1b": 23,
+          "partner_ct": "L",
+          "predicted_partner_pt": "G",
+          "in_ene_window": true,
+          "ca_equals_cb_tautology": false
+        },
+        {
+          "bc_pos_1b": 72,
+          "bc_pt": "O",
+          "bc_ct": "F",
+          "partner_pos_1b": 24,
+          "partner_ct": "R",
+          "predicted_partner_pt": "C",
+          "in_ene_window": true,
+          "ca_equals_cb_tautology": false
+        },
+        {
+          "bc_pos_1b": 71,
+          "bc_pt": "L",
+          "bc_ct": "Z",
+          "partner_pos_1b": 25,
+          "partner_ct": "V",
+          "predicted_partner_pt": "P",
+          "in_ene_window": true,
+          "ca_equals_cb_tautology": false
+        },
+        {
+          "bc_pos_1b": 70,
+          "bc_pt": "C",
+          "bc_ct": "M",
+          "partner_pos_1b": 26,
+          "partner_ct": "Q",
+          "predicted_partner_pt": "Y",
+          "in_ene_window": true,
+          "ca_equals_cb_tautology": false
+        },
+        {
+          "bc_pos_1b": 69,
+          "bc_pt": "N",
+          "bc_ct": "T",
+          "partner_pos_1b": 27,
+          "partner_ct": "Q",
+          "predicted_partner_pt": "Q",
+          "in_ene_window": true,
+          "ca_equals_cb_tautology": false
+        },
+        {
+          "bc_pos_1b": 68,
+          "bc_pt": "I",
+          "bc_ct": "T",
+          "partner_pos_1b": 28,
+          "partner_ct": "P",
+          "predicted_partner_pt": "M",
+          "in_ene_window": true,
+          "ca_equals_cb_tautology": false
+        },
+        {
+          "bc_pos_1b": 67,
+          "bc_pt": "L",
+          "bc_ct": "V",
+          "partner_pos_1b": 29,
+          "partner_ct": "R",
+          "predicted_partner_pt": "P",
+          "in_ene_window": true,
+          "ca_equals_cb_tautology": false
+        },
+        {
+          "bc_pos_1b": 66,
+          "bc_pt": "R",
+          "bc_ct": "P",
+          "partner_pos_1b": 30,
+          "partner_ct": "N",
+          "predicted_partner_pt": "T",
+          "in_ene_window": true,
+          "ca_equals_cb_tautology": false
+        },
+        {
+          "bc_pos_1b": 65,
+          "bc_pt": "E",
+          "bc_ct": "Y",
+          "partner_pos_1b": 31,
+          "partner_ct": "G",
+          "predicted_partner_pt": "W",
+          "in_ene_window": true,
+          "ca_equals_cb_tautology": false
+        },
+        {
+          "bc_pos_1b": 64,
+          "bc_pt": "B",
+          "bc_ct": "N",
+          "partner_pos_1b": 32,
+          "partner_ct": "K",
+          "predicted_partner_pt": "E",
+          "in_ene_window": true,
+          "ca_equals_cb_tautology": false
+        }
+      ]
+    },
+    "reversed_ordinal|KRY|vig": {
+      "alphabet": "KRY",
+      "mode": "vig",
+      "predicted_positions_1b": [
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32
+      ],
+      "frozen_predicted_string": "FWQHECHVLVI",
+      "n_predicted_total": 11,
+      "n_ene_covered": 11,
+      "n_ene_free_slots": 2,
+      "n_ca_equals_cb_tautologies": 0,
+      "ene_hits": 0,
+      "ene_hit_details": [],
+      "rows": [
+        {
+          "bc_pos_1b": 74,
+          "bc_pt": "K",
+          "bc_ct": "K",
+          "partner_pos_1b": 22,
+          "partner_ct": "F",
+          "predicted_partner_pt": "F",
+          "in_ene_window": true,
+          "ca_equals_cb_tautology": false
+        },
+        {
+          "bc_pos_1b": 73,
+          "bc_pt": "C",
+          "bc_ct": "P",
+          "partner_pos_1b": 23,
+          "partner_ct": "L",
+          "predicted_partner_pt": "W",
+          "in_ene_window": true,
+          "ca_equals_cb_tautology": false
+        },
+        {
+          "bc_pos_1b": 72,
+          "bc_pt": "O",
+          "bc_ct": "F",
+          "partner_pos_1b": 24,
+          "partner_ct": "R",
+          "predicted_partner_pt": "Q",
+          "in_ene_window": true,
+          "ca_equals_cb_tautology": false
+        },
+        {
+          "bc_pos_1b": 71,
+          "bc_pt": "L",
+          "bc_ct": "Z",
+          "partner_pos_1b": 25,
+          "partner_ct": "V",
+          "predicted_partner_pt": "H",
+          "in_ene_window": true,
+          "ca_equals_cb_tautology": false
+        },
+        {
+          "bc_pos_1b": 70,
+          "bc_pt": "C",
+          "bc_ct": "M",
+          "partner_pos_1b": 26,
+          "partner_ct": "Q",
+          "predicted_partner_pt": "E",
+          "in_ene_window": true,
+          "ca_equals_cb_tautology": false
+        },
+        {
+          "bc_pos_1b": 69,
+          "bc_pt": "N",
+          "bc_ct": "T",
+          "partner_pos_1b": 27,
+          "partner_ct": "Q",
+          "predicted_partner_pt": "C",
+          "in_ene_window": true,
+          "ca_equals_cb_tautology": false
+        },
+        {
+          "bc_pos_1b": 68,
+          "bc_pt": "I",
+          "bc_ct": "T",
+          "partner_pos_1b": 28,
+          "partner_ct": "P",
+          "predicted_partner_pt": "H",
+          "in_ene_window": true,
+          "ca_equals_cb_tautology": false
+        },
+        {
+          "bc_pos_1b": 67,
+          "bc_pt": "L",
+          "bc_ct": "V",
+          "partner_pos_1b": 29,
+          "partner_ct": "R",
+          "predicted_partner_pt": "V",
+          "in_ene_window": true,
+          "ca_equals_cb_tautology": false
+        },
+        {
+          "bc_pos_1b": 66,
+          "bc_pt": "R",
+          "bc_ct": "P",
+          "partner_pos_1b": 30,
+          "partner_ct": "N",
+          "predicted_partner_pt": "L",
+          "in_ene_window": true,
+          "ca_equals_cb_tautology": false
+        },
+        {
+          "bc_pos_1b": 65,
+          "bc_pt": "E",
+          "bc_ct": "Y",
+          "partner_pos_1b": 31,
+          "partner_ct": "G",
+          "predicted_partner_pt": "V",
+          "in_ene_window": true,
+          "ca_equals_cb_tautology": false
+        },
+        {
+          "bc_pos_1b": 64,
+          "bc_pt": "B",
+          "bc_ct": "N",
+          "partner_pos_1b": 32,
+          "partner_ct": "K",
+          "predicted_partner_pt": "I",
+          "in_ene_window": true,
+          "ca_equals_cb_tautology": false
+        }
+      ]
+    },
+    "reversed_ordinal|KRY|beau": {
+      "alphabet": "KRY",
+      "mode": "beau",
+      "predicted_positions_1b": [
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32
+      ],
+      "frozen_predicted_string": "HUJQAPJFEKR",
+      "n_predicted_total": 11,
+      "n_ene_covered": 11,
+      "n_ene_free_slots": 2,
+      "n_ca_equals_cb_tautologies": 0,
+      "ene_hits": 0,
+      "ene_hit_details": [],
+      "rows": [
+        {
+          "bc_pos_1b": 74,
+          "bc_pt": "K",
+          "bc_ct": "K",
+          "partner_pos_1b": 22,
+          "partner_ct": "F",
+          "predicted_partner_pt": "H",
+          "in_ene_window": true,
+          "ca_equals_cb_tautology": false
+        },
+        {
+          "bc_pos_1b": 73,
+          "bc_pt": "C",
+          "bc_ct": "P",
+          "partner_pos_1b": 23,
+          "partner_ct": "L",
+          "predicted_partner_pt": "U",
+          "in_ene_window": true,
+          "ca_equals_cb_tautology": false
+        },
+        {
+          "bc_pos_1b": 72,
+          "bc_pt": "O",
+          "bc_ct": "F",
+          "partner_pos_1b": 24,
+          "partner_ct": "R",
+          "predicted_partner_pt": "J",
+          "in_ene_window": true,
+          "ca_equals_cb_tautology": false
+        },
+        {
+          "bc_pos_1b": 71,
+          "bc_pt": "L",
+          "bc_ct": "Z",
+          "partner_pos_1b": 25,
+          "partner_ct": "V",
+          "predicted_partner_pt": "Q",
+          "in_ene_window": true,
+          "ca_equals_cb_tautology": false
+        },
+        {
+          "bc_pos_1b": 70,
+          "bc_pt": "C",
+          "bc_ct": "M",
+          "partner_pos_1b": 26,
+          "partner_ct": "Q",
+          "predicted_partner_pt": "A",
+          "in_ene_window": true,
+          "ca_equals_cb_tautology": false
+        },
+        {
+          "bc_pos_1b": 69,
+          "bc_pt": "N",
+          "bc_ct": "T",
+          "partner_pos_1b": 27,
+          "partner_ct": "Q",
+          "predicted_partner_pt": "P",
+          "in_ene_window": true,
+          "ca_equals_cb_tautology": false
+        },
+        {
+          "bc_pos_1b": 68,
+          "bc_pt": "I",
+          "bc_ct": "T",
+          "partner_pos_1b": 28,
+          "partner_ct": "P",
+          "predicted_partner_pt": "J",
+          "in_ene_window": true,
+          "ca_equals_cb_tautology": false
+        },
+        {
+          "bc_pos_1b": 67,
+          "bc_pt": "L",
+          "bc_ct": "V",
+          "partner_pos_1b": 29,
+          "partner_ct": "R",
+          "predicted_partner_pt": "F",
+          "in_ene_window": true,
+          "ca_equals_cb_tautology": false
+        },
+        {
+          "bc_pos_1b": 66,
+          "bc_pt": "R",
+          "bc_ct": "P",
+          "partner_pos_1b": 30,
+          "partner_ct": "N",
+          "predicted_partner_pt": "E",
+          "in_ene_window": true,
+          "ca_equals_cb_tautology": false
+        },
+        {
+          "bc_pos_1b": 65,
+          "bc_pt": "E",
+          "bc_ct": "Y",
+          "partner_pos_1b": 31,
+          "partner_ct": "G",
+          "predicted_partner_pt": "K",
+          "in_ene_window": true,
+          "ca_equals_cb_tautology": false
+        },
+        {
+          "bc_pos_1b": 64,
+          "bc_pt": "B",
+          "bc_ct": "N",
+          "partner_pos_1b": 32,
+          "partner_ct": "K",
+          "predicted_partner_pt": "R",
+          "in_ene_window": true,
+          "ca_equals_cb_tautology": false
+        }
+      ]
+    }
+  },
+  "matched_null_reversed_ordinal": {
+    "null_model": "B=9,999 permutations preserving the 5 W positions and each 46-letter stream's exact multiset (and equal sorted frequency profiles).",
+    "seed": 2026120777,
+    "per_config": {
+      "STD|vig": {
+        "observed_hits_of_11": 0,
+        "null_exceedances": 9999,
+        "null_total": 9999,
+        "p_single": 1.0,
+        "null_mean_hits": 0.4294
+      },
+      "STD|beau": {
+        "observed_hits_of_11": 0,
+        "null_exceedances": 9999,
+        "null_total": 9999,
+        "p_single": 1.0,
+        "null_mean_hits": 0.4515
+      },
+      "KRY|vig": {
+        "observed_hits_of_11": 0,
+        "null_exceedances": 9999,
+        "null_total": 9999,
+        "p_single": 1.0,
+        "null_mean_hits": 0.4229
+      },
+      "KRY|beau": {
+        "observed_hits_of_11": 0,
+        "null_exceedances": 9999,
+        "null_total": 9999,
+        "p_single": 1.0,
+        "null_mean_hits": 0.435
+      }
+    },
+    "family_max_hits_obs": 0,
+    "family_max_null_exceedances": 9999,
+    "family_max_null_total": 9999,
+    "family_max_p_fwer": 1.0
+  },
+  "confirmed_unknown_letters_recovered": 0,
+  "conclusion": "Falsified on the testable reversed_ordinal pairing (0/11 ENE hits across all 4 configs, matched-null family p_FWER=1.0) and untestable/unconfirmed on same_ordinal (0/13 ENE coverage; all 11 predicted letters land in the unconfirmed unknown tail 87..97 and yield 0 confirmed unknown letters)."
+}

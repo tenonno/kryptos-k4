@@ -1,0 +1,639 @@
+{
+  "experiment": "w_rectangle_affine_bound",
+  "fixed_geometry": "Published W-Rectangle only: 1-based p -> 96 - p for p in 1..95; center p=48 self-paired; tail p=96..97 uncovered.",
+  "model": "P_p = a*C_p + b*C_{96-p} + d (mod 26), a,b,d in 0..25 (incl. zero divisors), alpha in {STD, KRY}.",
+  "total_triples_checked": 35152,
+  "total_bc_exact_fits": 0,
+  "ene_predictions_emitted": 0,
+  "unknown_plaintext_recovered": 0,
+  "planted_verification": {
+    "all_passed": true,
+    "checks": [
+      {
+        "case": "planted_invertible_STD",
+        "params_abd": [
+          3,
+          2,
+          11
+        ],
+        "det_mod_26": 5,
+        "encrypt_mode": "Direct forward encryption of arbitrary 97-char PT (contains both ENE & BC)",
+        "bf_matches_crt": true,
+        "bc_exact_solutions": [
+          [
+            3,
+            2,
+            11
+          ]
+        ],
+        "frozen_ene_prediction": "EASTNORTHEAST",
+        "ene_match": "13/13",
+        "passed": true
+      },
+      {
+        "case": "planted_singular_even_KRY",
+        "alphabet": "KRY",
+        "params_abd": [
+          2,
+          4,
+          7
+        ],
+        "det_mod_26": 14,
+        "encrypt_mode": "CT-generated planted PT (singular / zero-divisor pair map)",
+        "bf_matches_crt": true,
+        "true_triple_recovered": true,
+        "n_exact_solutions_on_11_bc": 1,
+        "ene_match_planted_pt": "13/13",
+        "passed": true
+      },
+      {
+        "case": "planted_singular_mult13_STD",
+        "alphabet": "STD",
+        "params_abd": [
+          13,
+          0,
+          5
+        ],
+        "det_mod_26": 13,
+        "encrypt_mode": "CT-generated planted PT (singular / zero-divisor pair map)",
+        "bf_matches_crt": true,
+        "true_triple_recovered": true,
+        "n_exact_solutions_on_11_bc": 1,
+        "ene_match_planted_pt": "13/13",
+        "passed": true
+      }
+    ]
+  },
+  "k4_results": {
+    "STD": {
+      "bc_rows": [
+        {
+          "p_1b": 64,
+          "partner_1b": 32,
+          "P_p": "B",
+          "C_p": "N",
+          "C_partner": "K",
+          "P_idx": 1,
+          "C_p_idx": 13,
+          "C_partner_idx": 10
+        },
+        {
+          "p_1b": 65,
+          "partner_1b": 31,
+          "P_p": "E",
+          "C_p": "Y",
+          "C_partner": "G",
+          "P_idx": 4,
+          "C_p_idx": 24,
+          "C_partner_idx": 6
+        },
+        {
+          "p_1b": 66,
+          "partner_1b": 30,
+          "P_p": "R",
+          "C_p": "P",
+          "C_partner": "N",
+          "P_idx": 17,
+          "C_p_idx": 15,
+          "C_partner_idx": 13
+        },
+        {
+          "p_1b": 67,
+          "partner_1b": 29,
+          "P_p": "L",
+          "C_p": "V",
+          "C_partner": "R",
+          "P_idx": 11,
+          "C_p_idx": 21,
+          "C_partner_idx": 17
+        },
+        {
+          "p_1b": 68,
+          "partner_1b": 28,
+          "P_p": "I",
+          "C_p": "T",
+          "C_partner": "P",
+          "P_idx": 8,
+          "C_p_idx": 19,
+          "C_partner_idx": 15
+        },
+        {
+          "p_1b": 69,
+          "partner_1b": 27,
+          "P_p": "N",
+          "C_p": "T",
+          "C_partner": "Q",
+          "P_idx": 13,
+          "C_p_idx": 19,
+          "C_partner_idx": 16
+        },
+        {
+          "p_1b": 70,
+          "partner_1b": 26,
+          "P_p": "C",
+          "C_p": "M",
+          "C_partner": "Q",
+          "P_idx": 2,
+          "C_p_idx": 12,
+          "C_partner_idx": 16
+        },
+        {
+          "p_1b": 71,
+          "partner_1b": 25,
+          "P_p": "L",
+          "C_p": "Z",
+          "C_partner": "V",
+          "P_idx": 11,
+          "C_p_idx": 25,
+          "C_partner_idx": 21
+        },
+        {
+          "p_1b": 72,
+          "partner_1b": 24,
+          "P_p": "O",
+          "C_p": "F",
+          "C_partner": "R",
+          "P_idx": 14,
+          "C_p_idx": 5,
+          "C_partner_idx": 17
+        },
+        {
+          "p_1b": 73,
+          "partner_1b": 23,
+          "P_p": "C",
+          "C_p": "P",
+          "C_partner": "L",
+          "P_idx": 2,
+          "C_p_idx": 15,
+          "C_partner_idx": 11
+        },
+        {
+          "p_1b": 74,
+          "partner_1b": 22,
+          "P_p": "K",
+          "C_p": "K",
+          "C_partner": "F",
+          "P_idx": 10,
+          "C_p_idx": 10,
+          "C_partner_idx": 5
+        }
+      ],
+      "bruteforce_mod26": {
+        "mod": 26,
+        "triples_checked": 17576,
+        "exact_solutions": [],
+        "exact_count": 0,
+        "max_bc_hits": 4,
+        "best_example_abd": [
+          3,
+          5,
+          6
+        ]
+      },
+      "bruteforce_mod2": {
+        "mod": 2,
+        "triples_checked": 8,
+        "exact_solutions": [],
+        "exact_count": 0,
+        "max_bc_hits": 8,
+        "best_example_abd": [
+          1,
+          0,
+          0
+        ]
+      },
+      "bruteforce_mod13": {
+        "mod": 13,
+        "triples_checked": 2197,
+        "exact_solutions": [],
+        "exact_count": 0,
+        "max_bc_hits": 5,
+        "best_example_abd": [
+          3,
+          5,
+          6
+        ]
+      },
+      "crt_matches_bruteforce": true,
+      "minimal_conflicting_subsets_and_certificates": {
+        "mod_2": {
+          "unsat": true,
+          "minimal_subset_size": 2,
+          "minimal_positions_1b": [
+            66,
+            68
+          ],
+          "linear_certificate": {
+            "modulus": 2,
+            "positions_1b": [
+              66,
+              68
+            ],
+            "partners_1b": [
+              30,
+              28
+            ],
+            "weights_lambda": [
+              1,
+              1
+            ],
+            "check_sum_lambda_Cp_mod_m": 0,
+            "check_sum_lambda_Cq_mod_m": 0,
+            "check_sum_lambda_1_mod_m": 0,
+            "check_sum_lambda_Pp_mod_m": 1,
+            "terms": [
+              {
+                "lambda": 1,
+                "p_1b": 66,
+                "partner_1b": 30,
+                "P_p": "R",
+                "P_idx": 17,
+                "C_p": "P",
+                "C_p_idx": 15,
+                "C_partner": "N",
+                "C_partner_idx": 13
+              },
+              {
+                "lambda": 1,
+                "p_1b": 68,
+                "partner_1b": 28,
+                "P_p": "I",
+                "P_idx": 8,
+                "C_p": "T",
+                "C_p_idx": 19,
+                "C_partner": "P",
+                "C_partner_idx": 15
+              }
+            ]
+          }
+        },
+        "mod_13": {
+          "unsat": true,
+          "minimal_subset_size": 3,
+          "minimal_positions_1b": [
+            64,
+            65,
+            71
+          ],
+          "linear_certificate": {
+            "modulus": 13,
+            "positions_1b": [
+              64,
+              65,
+              71
+            ],
+            "partners_1b": [
+              32,
+              31,
+              25
+            ],
+            "weights_lambda": [
+              1,
+              1,
+              11
+            ],
+            "check_sum_lambda_Cp_mod_m": 0,
+            "check_sum_lambda_Cq_mod_m": 0,
+            "check_sum_lambda_1_mod_m": 0,
+            "check_sum_lambda_Pp_mod_m": 9,
+            "terms": [
+              {
+                "lambda": 1,
+                "p_1b": 64,
+                "partner_1b": 32,
+                "P_p": "B",
+                "P_idx": 1,
+                "C_p": "N",
+                "C_p_idx": 13,
+                "C_partner": "K",
+                "C_partner_idx": 10
+              },
+              {
+                "lambda": 1,
+                "p_1b": 65,
+                "partner_1b": 31,
+                "P_p": "E",
+                "P_idx": 4,
+                "C_p": "Y",
+                "C_p_idx": 24,
+                "C_partner": "G",
+                "C_partner_idx": 6
+              },
+              {
+                "lambda": 11,
+                "p_1b": 71,
+                "partner_1b": 25,
+                "P_p": "L",
+                "P_idx": 11,
+                "C_p": "Z",
+                "C_p_idx": 25,
+                "C_partner": "V",
+                "C_partner_idx": 21
+              }
+            ]
+          }
+        },
+        "mod_26": {
+          "unsat": true,
+          "minimal_subset_size": 2,
+          "minimal_positions_1b": [
+            66,
+            68
+          ],
+          "linear_certificate": null
+        }
+      }
+    },
+    "KRY": {
+      "bc_rows": [
+        {
+          "p_1b": 64,
+          "partner_1b": 32,
+          "P_p": "B",
+          "C_p": "N",
+          "C_partner": "K",
+          "P_idx": 8,
+          "C_p_idx": 19,
+          "C_partner_idx": 0
+        },
+        {
+          "p_1b": 65,
+          "partner_1b": 31,
+          "P_p": "E",
+          "C_p": "Y",
+          "C_partner": "G",
+          "P_idx": 11,
+          "C_p_idx": 2,
+          "C_partner_idx": 13
+        },
+        {
+          "p_1b": 66,
+          "partner_1b": 30,
+          "P_p": "R",
+          "C_p": "P",
+          "C_partner": "N",
+          "P_idx": 1,
+          "C_p_idx": 3,
+          "C_partner_idx": 19
+        },
+        {
+          "p_1b": 67,
+          "partner_1b": 29,
+          "P_p": "L",
+          "C_p": "V",
+          "C_partner": "R",
+          "P_idx": 17,
+          "C_p_idx": 22,
+          "C_partner_idx": 1
+        },
+        {
+          "p_1b": 68,
+          "partner_1b": 28,
+          "P_p": "I",
+          "C_p": "T",
+          "C_partner": "P",
+          "P_idx": 15,
+          "C_p_idx": 4,
+          "C_partner_idx": 3
+        },
+        {
+          "p_1b": 69,
+          "partner_1b": 27,
+          "P_p": "N",
+          "C_p": "T",
+          "C_partner": "Q",
+          "P_idx": 19,
+          "C_p_idx": 4,
+          "C_partner_idx": 20
+        },
+        {
+          "p_1b": 70,
+          "partner_1b": 26,
+          "P_p": "C",
+          "C_p": "M",
+          "C_partner": "Q",
+          "P_idx": 9,
+          "C_p_idx": 18,
+          "C_partner_idx": 20
+        },
+        {
+          "p_1b": 71,
+          "partner_1b": 25,
+          "P_p": "L",
+          "C_p": "Z",
+          "C_partner": "V",
+          "P_idx": 17,
+          "C_p_idx": 25,
+          "C_partner_idx": 22
+        },
+        {
+          "p_1b": 72,
+          "partner_1b": 24,
+          "P_p": "O",
+          "C_p": "F",
+          "C_partner": "R",
+          "P_idx": 5,
+          "C_p_idx": 12,
+          "C_partner_idx": 1
+        },
+        {
+          "p_1b": 73,
+          "partner_1b": 23,
+          "P_p": "C",
+          "C_p": "P",
+          "C_partner": "L",
+          "P_idx": 9,
+          "C_p_idx": 3,
+          "C_partner_idx": 17
+        },
+        {
+          "p_1b": 74,
+          "partner_1b": 22,
+          "P_p": "K",
+          "C_p": "K",
+          "C_partner": "F",
+          "P_idx": 0,
+          "C_p_idx": 0,
+          "C_partner_idx": 12
+        }
+      ],
+      "bruteforce_mod26": {
+        "mod": 26,
+        "triples_checked": 17576,
+        "exact_solutions": [],
+        "exact_count": 0,
+        "max_bc_hits": 4,
+        "best_example_abd": [
+          6,
+          14,
+          1
+        ]
+      },
+      "bruteforce_mod2": {
+        "mod": 2,
+        "triples_checked": 8,
+        "exact_solutions": [],
+        "exact_count": 0,
+        "max_bc_hits": 9,
+        "best_example_abd": [
+          0,
+          0,
+          1
+        ]
+      },
+      "bruteforce_mod13": {
+        "mod": 13,
+        "triples_checked": 2197,
+        "exact_solutions": [],
+        "exact_count": 0,
+        "max_bc_hits": 5,
+        "best_example_abd": [
+          6,
+          1,
+          1
+        ]
+      },
+      "crt_matches_bruteforce": true,
+      "minimal_conflicting_subsets_and_certificates": {
+        "mod_2": {
+          "unsat": true,
+          "minimal_subset_size": 2,
+          "minimal_positions_1b": [
+            64,
+            71
+          ],
+          "linear_certificate": {
+            "modulus": 2,
+            "positions_1b": [
+              64,
+              71
+            ],
+            "partners_1b": [
+              32,
+              25
+            ],
+            "weights_lambda": [
+              1,
+              1
+            ],
+            "check_sum_lambda_Cp_mod_m": 0,
+            "check_sum_lambda_Cq_mod_m": 0,
+            "check_sum_lambda_1_mod_m": 0,
+            "check_sum_lambda_Pp_mod_m": 1,
+            "terms": [
+              {
+                "lambda": 1,
+                "p_1b": 64,
+                "partner_1b": 32,
+                "P_p": "B",
+                "P_idx": 8,
+                "C_p": "N",
+                "C_p_idx": 19,
+                "C_partner": "K",
+                "C_partner_idx": 0
+              },
+              {
+                "lambda": 1,
+                "p_1b": 71,
+                "partner_1b": 25,
+                "P_p": "L",
+                "P_idx": 17,
+                "C_p": "Z",
+                "C_p_idx": 25,
+                "C_partner": "V",
+                "C_partner_idx": 22
+              }
+            ]
+          }
+        },
+        "mod_13": {
+          "unsat": true,
+          "minimal_subset_size": 3,
+          "minimal_positions_1b": [
+            64,
+            66,
+            72
+          ],
+          "linear_certificate": {
+            "modulus": 13,
+            "positions_1b": [
+              64,
+              66,
+              72
+            ],
+            "partners_1b": [
+              32,
+              30,
+              24
+            ],
+            "weights_lambda": [
+              1,
+              8,
+              4
+            ],
+            "check_sum_lambda_Cp_mod_m": 0,
+            "check_sum_lambda_Cq_mod_m": 0,
+            "check_sum_lambda_1_mod_m": 0,
+            "check_sum_lambda_Pp_mod_m": 10,
+            "terms": [
+              {
+                "lambda": 1,
+                "p_1b": 64,
+                "partner_1b": 32,
+                "P_p": "B",
+                "P_idx": 8,
+                "C_p": "N",
+                "C_p_idx": 19,
+                "C_partner": "K",
+                "C_partner_idx": 0
+              },
+              {
+                "lambda": 8,
+                "p_1b": 66,
+                "partner_1b": 30,
+                "P_p": "R",
+                "P_idx": 1,
+                "C_p": "P",
+                "C_p_idx": 3,
+                "C_partner": "N",
+                "C_partner_idx": 19
+              },
+              {
+                "lambda": 4,
+                "p_1b": 72,
+                "partner_1b": 24,
+                "P_p": "O",
+                "P_idx": 5,
+                "C_p": "F",
+                "C_p_idx": 12,
+                "C_partner": "R",
+                "C_partner_idx": 1
+              }
+            ]
+          }
+        },
+        "mod_26": {
+          "unsat": true,
+          "minimal_subset_size": 2,
+          "minimal_positions_1b": [
+            64,
+            71
+          ],
+          "linear_certificate": null
+        }
+      }
+    }
+  },
+  "prior_work_mapping": {
+    "folding_mirror_A1_1": {
+      "path": "experiments/wave_next_4/exp_a_folding_mirror.py",
+      "scope": "Invertible 2x2 affine pair maps (det coprime to 26) using BOTH cribs (ENE + BC) simultaneously.",
+      "distinction": "This closeout is strictly stronger: uses BERLINCLOCK ALONE (never touching ENE), includes ALL singular & zero-divisor weights (a,b in 0..25), and serves as a valid necessary test ruling out EVERY asymmetric 2x2 affine pair map (invertible OR singular) at the oriented BC side."
+    },
+    "w_rectangle_partner_prediction": {
+      "path": "experiments/w_rectangle_partner_prediction/REPORT.md",
+      "scope": "8 sign combinations (a,b in {+1,-1}) x 26 shifts = 208 triples (0.59% of 35,152).",
+      "distinction": "This closeout extends from 208 triples to all 35,152 triples in Z_26."
+    }
+  }
+}

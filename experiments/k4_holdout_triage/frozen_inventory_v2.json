@@ -1,0 +1,99 @@
+{
+  "version": "v2_corrected_7_study_replay",
+  "preserves_v1_files": [
+    "frozen_inventory.json",
+    "triage_results.json"
+  ],
+  "purpose": "Corrected retrospective triage of archived K4 out-of-fit holdout/forward-prediction studies (NOT prospective discovery). Promotes h70_bc_predictive_power to S7 after correcting the v1 factual error that omitted its real K4_PUBLIC evaluation.",
+  "comparison_rule": {
+    "null_model": "Shared B=999 composition-preserving random permutations of K4_CIPHERTEXT (seed=2026120799, bit-for-bit identical shuffle sequence to v1).",
+    "per_study_p": "Explicitly report BOTH raw null exceedances `k / 999` and plus-one empirical tail `p_m(K4) = (k + 1) / 1000`.",
+    "family_wise_calibration": "Primary: Exact exchangeable pooled-rank Westfall-Young min-p over all N = B + 1 = 1000 symmetric observations {K4, shuf_1..shuf_999}: p_pool(i, m) = #{j in 0..999 : S_m(j) >= S_m(i)} / 1000, T_pool(i) = min_m p_pool(i, m), p_FWER = (1 + #{b in 1..999 : T_pool(b) <= T_pool(0)}) / 1000. Cross-checked against brute-force O(N^2) reference loop, pure-null /1000, and v1 LOO /999.",
+    "tie_distinction": "Strictly separate deterministic tie-breaking (fixed lexicographic/catalog order, zero peeking at held-out answer) from archive tie-max over tied training winners.",
+    "lead_nomination_criterion": "Nominate at most one concrete reproducible lead ONLY if family-wise calibrated p_FWER <= 0.05 under strict deterministic tie-breaking with verified planted positive power; otherwise explicitly nominate NONE."
+  },
+  "eligible_studies_replayed_on_999_shuffles": [
+    {
+      "id": "S1_sculpture_tableau_alignment",
+      "source": "experiments/sculpture_tableau_alignment/independent_audit.py",
+      "direction": "BC (11) -> ENE (13)",
+      "tie_rule": "Corrected strict deterministic tie rule: (BC desc, fixed config ID asc) across all 318 configs.",
+      "coverage": "13/13"
+    },
+    {
+      "id": "S2_k3_word_holdout",
+      "source": "experiments/k3_word_holdout.py",
+      "direction": "BC (11) -> ENE (13)",
+      "tie_rule": "Both strict deterministic tie-break (first sorted index among BC ties) and original archive max_holdout across all tied BC winners.",
+      "coverage": "13/13"
+    },
+    {
+      "id": "S3_panel_berlin_prediction",
+      "source": "experiments/panel_berlin_prediction.py",
+      "direction": "BC (11) -> ENE (13)",
+      "tie_rule": "Both strict deterministic tie-break (first winner per family) and original archive max_matches across tied BC winners (4 families, 33 panel routes).",
+      "coverage": "13/13 (except free_lag31 partial)"
+    },
+    {
+      "id": "S4_panel_neighbor_holdout",
+      "source": "experiments/panel_neighbor_holdout.py",
+      "direction": "BC (11) -> ENE (13)",
+      "tie_rule": "Exact BC fit -> best_all_forced_correct coverage across 8 neighbor-feedback families x 390 settings.",
+      "coverage": "variable (forced positions on exact BC survivors)"
+    },
+    {
+      "id": "S5_east_repeat_lineage",
+      "source": "experiments/east_repeat/lineage_prediction.py",
+      "direction": "BC (11) -> EAST_repeat (8)",
+      "tie_rule": "Strict deterministic tie-break (BC desc, catalog order asc) across 234 K1/K2 + K3-restricted models.",
+      "coverage": "8/8"
+    },
+    {
+      "id": "S6_k3_window_order_fixed_and_shortest",
+      "source": "experiments/k3_window_order.py",
+      "direction": "BC (11) -> ENE (13)",
+      "tie_rule": "Fixed K1/K2 keys (8,784 settings, strict deterministic tie-break & max_holdout) + shortest exact periodic p=1..10.",
+      "coverage": "13/13"
+    },
+    {
+      "id": "S7_h70_bc_predictive",
+      "source": "experiments/h70_bc_predictive_power/predict_blind.py",
+      "direction": "BC (11) -> ENE (13)",
+      "tie_rule": "Pre-registered deterministic BC-only ranking key (round(H_root_bits, 9), p1 + p2, cfg.idx, p1, p2) across 30 canonical two-layer periodic cipher configs x p1,p2 in 2..12; top-1 non-abstaining ENE exact hit count.",
+      "coverage": "variable (13/13 on Real K4; abstains on uniform marginals)",
+      "v2_note": "Promoted from v1 D1 after correcting factual error: K4_PUBLIC was evaluated (STD(Vig)->KRY(Vig) p=(2,9), YWEUIDVTEGZMY, 1/13 exact hit)."
+    }
+  ],
+  "descriptive_only_excluded_studies": [
+    {
+      "id": "D2_panel_two_neighbors",
+      "source": "experiments/panel_two_neighbors_results.json",
+      "reason": "Computationally unaffordable for 999 full-pipeline replays (5,624,320 settings/replicate across CC/CP/PC/PP).",
+      "observed_summary": "0 exact BC fits across 5,624,320 settings; 52 distinct tied predictions total (CC:9, CP:2, PC:1, PP:40), max_holdout=3/13 (in PP); 4,074/9,999 shuffles >= 3/13 -> plus-one p=(4074+1)/10000=0.4075 (noise). [v2 corrected from v1's incomplete 2/13 across 12 ties]"
+    },
+    {
+      "id": "D3_k3_window_autokey_and_substitution",
+      "source": "experiments/k3_window_autokey_results.json & k3_window_substitution_results.json",
+      "reason": "Heavy per-replicate cost / 0 joint exact survivors across all lags and modes.",
+      "observed_summary": "Autokey CT (43,920 settings): 0 train fits, 0 joint exact; Autokey PT (43,920 settings): 0 joint exact, 119 distinct lag-9/10 ties, max_matches=3/13; Substitution (1,098 settings): 0 joint exact (0/9,999 shuffles with any joint survivor)."
+    },
+    {
+      "id": "D4_q3_sealed_suffix",
+      "source": "experiments/q3_sealed_suffix/REPORT.md",
+      "reason": "Incomparable metric & target: uses all 24 official cribs + 50 unknown training chars to score English bigrams on unknown suffix 75..97 (no ground-truth answer).",
+      "observed_summary": "31/50 matched full-pipeline shuffles >= K4 (-9.09783), plus-one p=(31+1)/51=0.6275 (noise)."
+    },
+    {
+      "id": "D5_panel_recurrence_prediction",
+      "source": "experiments/panel_recurrence_prediction/REPORT.md",
+      "reason": "0 feasible predictions on Real K4 (0/120 settings feasible on EASTNORTHEAST alone; exact UNSAT).",
+      "observed_summary": "0 predictions to score."
+    },
+    {
+      "id": "D6_myszkowski_autokey",
+      "source": "experiments/myszkowski_autokey/REPORT.md",
+      "reason": "Computationally unaffordable for 999 full-pipeline replays (6,508,080 coupled evals/replicate).",
+      "observed_summary": "max_BC=6/11 -> untouched ENE <= 2/13, 0/24 exact; 0 survivors on w=7..16 unknown-primer CT-Autokey."
+    }
+  ]
+}

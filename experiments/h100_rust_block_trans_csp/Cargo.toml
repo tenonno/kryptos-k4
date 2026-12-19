@@ -1,0 +1,9 @@
+[package]
+name = "h100_rust_block_trans_csp"
+version = "0.1.0"
+edition = "2021"
+
+[profile.release]
+opt-level = 3
+lto = true
+codegen-units = 1

@@ -1,0 +1,3214 @@
+{
+  "small_mfs_oracle": {
+    "A": 6,
+    "p": 3,
+    "N": 8,
+    "all_exact_match": true,
+    "trials": [
+      {
+        "trial": 0,
+        "d_m1": 1,
+        "bf_m1": 1,
+        "d_m2": 1,
+        "bf_m2": 1
+      },
+      {
+        "trial": 1,
+        "d_m1": 3,
+        "bf_m1": 3,
+        "d_m2": 3,
+        "bf_m2": 3
+      },
+      {
+        "trial": 2,
+        "d_m1": 1,
+        "bf_m1": 1,
+        "d_m2": 2,
+        "bf_m2": 2
+      },
+      {
+        "trial": 3,
+        "d_m1": 2,
+        "bf_m1": 2,
+        "d_m2": 2,
+        "bf_m2": 2
+      }
+    ]
+  },
+  "planted_1_error_tests": {
+    "planted_1_error_noslip_pos25": {
+      "d_star_m2": 1,
+      "planted_pos_in_minimal_sets": true,
+      "m2_single_ct_sub_rescues": 1,
+      "witness_reencrypt_ok": true
+    },
+    "planted_1_error_slip_d3_pos67": {
+      "d_star_m2": 1,
+      "planted_pos_in_minimal_sets": true,
+      "witness_reencrypt_ok": true
+    }
+  },
+  "k4_p6_noslip": {
+    "break_interval_1b": "no_slip (b=1 or b>=75)",
+    "is_noslip": true,
+    "m1": {
+      "min_remove": 2,
+      "mfs_size": 22,
+      "independent_lower_bound_disjoint_pairs": 2,
+      "n_minimal_removal_sets": 4,
+      "example_removed_1b": [
+        25,
+        32
+      ],
+      "all_conflict_pairs_1b": [
+        "(25:T->V, 67:L->V, r=0)",
+        "(32:A->K, 74:K->K, r=1)"
+      ],
+      "disjoint_certificate_pairs_1b": [
+        "(25:T->V, 67:L->V, r=0)",
+        "(32:A->K, 74:K->K, r=1)"
+      ]
+    },
+    "m2": {
+      "min_remove": 6,
+      "mfs_size": 18,
+      "m1_lower_bound": 2,
+      "m1_disjoint_pair_lower_bound": 2,
+      "n_minimal_removal_sets": 168,
+      "example_minimal_sets_1b": [
+        [
+          22,
+          23,
+          25,
+          26,
+          28,
+          32
+        ],
+        [
+          22,
+          23,
+          25,
+          26,
+          28,
+          74
+        ],
+        [
+          22,
+          24,
+          25,
+          26,
+          28,
+          32
+        ],
+        [
+          22,
+          24,
+          25,
+          26,
+          28,
+          74
+        ],
+        [
+          22,
+          24,
+          25,
+          28,
+          32,
+          68
+        ]
+      ],
+      "witness": {
+        "removed_1b": [
+          22,
+          23,
+          25,
+          26,
+          28,
+          32
+        ],
+        "retained_count": 18,
+        "k_residues_norm": [
+          15,
+          12,
+          7,
+          6,
+          25,
+          0
+        ],
+        "n_mapped_ct_symbols": 13,
+        "reencrypt_verified_on_retained": true
+      }
+    },
+    "m2_disjoint_iis_lower_bound": 4,
+    "m2_disjoint_iis_sets_1b": [
+      [
+        25,
+        67
+      ],
+      [
+        32,
+        74
+      ],
+      [
+        28,
+        33,
+        34,
+        66,
+        69,
+        72
+      ],
+      [
+        22,
+        24,
+        29,
+        30,
+        64,
+        71
+      ]
+    ],
+    "single_letter_substitutions": {
+      "tested_ct_edits": 600,
+      "tested_pt_edits": 600,
+      "m1_ct_rescues": 0,
+      "m2_ct_rescues": 0,
+      "m1_pt_rescues": 0,
+      "m2_pt_rescues": 0,
+      "m2_examples": []
+    }
+  },
+  "k4_p6_d3_summary": {
+    "min_d_star_M1_across_all_breaks": 1,
+    "min_d_star_M2_across_all_breaks": 5,
+    "best_M2_break_interval_1b": "b=24",
+    "total_single_letter_sub_rescues_M1_across_all_24_configs": 48,
+    "total_single_letter_sub_rescues_M2_across_all_24_configs": 0
+  },
+  "k4_p6_d3_all_23_intervals": [
+    {
+      "break_interval_1b": "b=23",
+      "is_noslip": false,
+      "m1": {
+        "min_remove": 3,
+        "mfs_size": 21,
+        "independent_lower_bound_disjoint_pairs": 3,
+        "n_minimal_removal_sets": 8,
+        "example_removed_1b": [
+          22,
+          25,
+          32
+        ],
+        "all_conflict_pairs_1b": [
+          "(22:E->F, 31:E->G, r=3)",
+          "(25:T->V, 67:L->V, r=3)",
+          "(32:A->K, 74:K->K, r=4)"
+        ],
+        "disjoint_certificate_pairs_1b": [
+          "(22:E->F, 31:E->G, r=3)",
+          "(25:T->V, 67:L->V, r=3)",
+          "(32:A->K, 74:K->K, r=4)"
+        ]
+      },
+      "m2": {
+        "min_remove": 6,
+        "mfs_size": 18,
+        "m1_lower_bound": 3,
+        "m1_disjoint_pair_lower_bound": 3,
+        "n_minimal_removal_sets": 49,
+        "example_minimal_sets_1b": [
+          [
+            22,
+            23,
+            25,
+            26,
+            28,
+            32
+          ],
+          [
+            22,
+            23,
+            25,
+            26,
+            28,
+            74
+          ],
+          [
+            22,
+            24,
+            25,
+            26,
+            28,
+            32
+          ],
+          [
+            22,
+            24,
+            25,
+            26,
+            28,
+            74
+          ],
+          [
+            22,
+            24,
+            25,
+            28,
+            32,
+            68
+          ]
+        ],
+        "witness": {
+          "removed_1b": [
+            22,
+            23,
+            25,
+            26,
+            28,
+            32
+          ],
+          "retained_count": 18,
+          "k_residues_norm": [
+            6,
+            25,
+            0,
+            15,
+            12,
+            7
+          ],
+          "n_mapped_ct_symbols": 13,
+          "reencrypt_verified_on_retained": true
+        }
+      },
+      "m2_disjoint_iis_lower_bound": 4,
+      "m2_disjoint_iis_sets_1b": [
+        [
+          22,
+          31
+        ],
+        [
+          25,
+          67
+        ],
+        [
+          32,
+          74
+        ],
+        [
+          28,
+          33,
+          34,
+          66,
+          69,
+          72
+        ]
+      ],
+      "single_letter_substitutions": {
+        "tested_ct_edits": 600,
+        "tested_pt_edits": 600,
+        "m1_ct_rescues": 0,
+        "m2_ct_rescues": 0,
+        "m1_pt_rescues": 0,
+        "m2_pt_rescues": 0,
+        "m2_examples": []
+      }
+    },
+    {
+      "break_interval_1b": "b=24",
+      "is_noslip": false,
+      "m1": {
+        "min_remove": 3,
+        "mfs_size": 21,
+        "independent_lower_bound_disjoint_pairs": 3,
+        "n_minimal_removal_sets": 4,
+        "example_removed_1b": [
+          22,
+          25,
+          32
+        ],
+        "all_conflict_pairs_1b": [
+          "(22:E->F, 31:E->G, r=3)",
+          "(23:A->L, 32:A->K, r=4)",
+          "(25:T->V, 67:L->V, r=3)",
+          "(32:A->K, 74:K->K, r=4)"
+        ],
+        "disjoint_certificate_pairs_1b": [
+          "(22:E->F, 31:E->G, r=3)",
+          "(23:A->L, 32:A->K, r=4)",
+          "(25:T->V, 67:L->V, r=3)"
+        ]
+      },
+      "m2": {
+        "min_remove": 5,
+        "mfs_size": 19,
+        "m1_lower_bound": 3,
+        "m1_disjoint_pair_lower_bound": 3,
+        "n_minimal_removal_sets": 1,
+        "example_minimal_sets_1b": [
+          [
+            22,
+            25,
+            26,
+            28,
+            32
+          ]
+        ],
+        "witness": {
+          "removed_1b": [
+            22,
+            25,
+            26,
+            28,
+            32
+          ],
+          "retained_count": 19,
+          "k_residues_norm": [
+            20,
+            13,
+            14,
+            3,
+            0,
+            21
+          ],
+          "n_mapped_ct_symbols": 14,
+          "reencrypt_verified_on_retained": true
+        }
+      },
+      "m2_disjoint_iis_lower_bound": 4,
+      "m2_disjoint_iis_sets_1b": [
+        [
+          22,
+          31
+        ],
+        [
+          23,
+          32
+        ],
+        [
+          25,
+          67
+        ],
+        [
+          28,
+          33,
+          34,
+          66,
+          69,
+          72
+        ]
+      ],
+      "single_letter_substitutions": {
+        "tested_ct_edits": 600,
+        "tested_pt_edits": 600,
+        "m1_ct_rescues": 0,
+        "m2_ct_rescues": 0,
+        "m1_pt_rescues": 0,
+        "m2_pt_rescues": 0,
+        "m2_examples": []
+      }
+    },
+    {
+      "break_interval_1b": "b=25",
+      "is_noslip": false,
+      "m1": {
+        "min_remove": 4,
+        "mfs_size": 20,
+        "independent_lower_bound_disjoint_pairs": 4,
+        "n_minimal_removal_sets": 8,
+        "example_removed_1b": [
+          22,
+          24,
+          25,
+          32
+        ],
+        "all_conflict_pairs_1b": [
+          "(22:E->F, 31:E->G, r=3)",
+          "(23:A->L, 32:A->K, r=4)",
+          "(24:S->R, 33:S->S, r=5)",
+          "(25:T->V, 67:L->V, r=3)",
+          "(32:A->K, 74:K->K, r=4)"
+        ],
+        "disjoint_certificate_pairs_1b": [
+          "(22:E->F, 31:E->G, r=3)",
+          "(23:A->L, 32:A->K, r=4)",
+          "(24:S->R, 33:S->S, r=5)",
+          "(25:T->V, 67:L->V, r=3)"
+        ]
+      },
+      "m2": {
+        "min_remove": 6,
+        "mfs_size": 18,
+        "m1_lower_bound": 4,
+        "m1_disjoint_pair_lower_bound": 4,
+        "n_minimal_removal_sets": 4,
+        "example_minimal_sets_1b": [
+          [
+            22,
+            24,
+            25,
+            26,
+            28,
+            32
+          ],
+          [
+            22,
+            25,
+            26,
+            28,
+            32,
+            33
+          ],
+          [
+            22,
+            25,
+            28,
+            32,
+            33,
+            68
+          ],
+          [
+            22,
+            25,
+            28,
+            32,
+            33,
+            69
+          ]
+        ],
+        "witness": {
+          "removed_1b": [
+            22,
+            24,
+            25,
+            26,
+            28,
+            32
+          ],
+          "retained_count": 18,
+          "k_residues_norm": [
+            20,
+            0,
+            14,
+            3,
+            0,
+            21
+          ],
+          "n_mapped_ct_symbols": 14,
+          "reencrypt_verified_on_retained": true
+        }
+      },
+      "m2_disjoint_iis_lower_bound": 6,
+      "m2_disjoint_iis_sets_1b": [
+        [
+          22,
+          31
+        ],
+        [
+          23,
+          32
+        ],
+        [
+          24,
+          33
+        ],
+        [
+          25,
+          67
+        ],
+        [
+          28,
+          30,
+          64,
+          66
+        ],
+        [
+          26,
+          27,
+          68,
+          69
+        ]
+      ],
+      "single_letter_substitutions": {
+        "tested_ct_edits": 600,
+        "tested_pt_edits": 600,
+        "m1_ct_rescues": 0,
+        "m2_ct_rescues": 0,
+        "m1_pt_rescues": 0,
+        "m2_pt_rescues": 0,
+        "m2_examples": []
+      }
+    },
+    {
+      "break_interval_1b": "b=26",
+      "is_noslip": false,
+      "m1": {
+        "min_remove": 4,
+        "mfs_size": 20,
+        "independent_lower_bound_disjoint_pairs": 4,
+        "n_minimal_removal_sets": 8,
+        "example_removed_1b": [
+          22,
+          24,
+          25,
+          32
+        ],
+        "all_conflict_pairs_1b": [
+          "(22:E->F, 31:E->G, r=3)",
+          "(23:A->L, 32:A->K, r=4)",
+          "(24:S->R, 33:S->S, r=5)",
+          "(25:T->V, 34:T->S, r=0)",
+          "(32:A->K, 74:K->K, r=4)"
+        ],
+        "disjoint_certificate_pairs_1b": [
+          "(22:E->F, 31:E->G, r=3)",
+          "(23:A->L, 32:A->K, r=4)",
+          "(24:S->R, 33:S->S, r=5)",
+          "(25:T->V, 34:T->S, r=0)"
+        ]
+      },
+      "m2": {
+        "min_remove": 6,
+        "mfs_size": 18,
+        "m1_lower_bound": 4,
+        "m1_disjoint_pair_lower_bound": 4,
+        "n_minimal_removal_sets": 4,
+        "example_minimal_sets_1b": [
+          [
+            22,
+            24,
+            25,
+            26,
+            28,
+            32
+          ],
+          [
+            22,
+            25,
+            26,
+            28,
+            32,
+            33
+          ],
+          [
+            22,
+            25,
+            28,
+            32,
+            33,
+            68
+          ],
+          [
+            22,
+            25,
+            28,
+            32,
+            33,
+            69
+          ]
+        ],
+        "witness": {
+          "removed_1b": [
+            22,
+            24,
+            25,
+            26,
+            28,
+            32
+          ],
+          "retained_count": 18,
+          "k_residues_norm": [
+            20,
+            0,
+            14,
+            3,
+            0,
+            21
+          ],
+          "n_mapped_ct_symbols": 14,
+          "reencrypt_verified_on_retained": true
+        }
+      },
+      "m2_disjoint_iis_lower_bound": 6,
+      "m2_disjoint_iis_sets_1b": [
+        [
+          22,
+          31
+        ],
+        [
+          23,
+          32
+        ],
+        [
+          24,
+          33
+        ],
+        [
+          25,
+          34
+        ],
+        [
+          28,
+          30,
+          64,
+          66
+        ],
+        [
+          26,
+          27,
+          68,
+          69
+        ]
+      ],
+      "single_letter_substitutions": {
+        "tested_ct_edits": 600,
+        "tested_pt_edits": 600,
+        "m1_ct_rescues": 0,
+        "m2_ct_rescues": 0,
+        "m1_pt_rescues": 0,
+        "m2_pt_rescues": 0,
+        "m2_examples": []
+      }
+    },
+    {
+      "break_interval_1b": "b=27",
+      "is_noslip": false,
+      "m1": {
+        "min_remove": 4,
+        "mfs_size": 20,
+        "independent_lower_bound_disjoint_pairs": 4,
+        "n_minimal_removal_sets": 8,
+        "example_removed_1b": [
+          22,
+          24,
+          25,
+          32
+        ],
+        "all_conflict_pairs_1b": [
+          "(22:E->F, 31:E->G, r=3)",
+          "(23:A->L, 32:A->K, r=4)",
+          "(24:S->R, 33:S->S, r=5)",
+          "(25:T->V, 34:T->S, r=0)",
+          "(32:A->K, 74:K->K, r=4)"
+        ],
+        "disjoint_certificate_pairs_1b": [
+          "(22:E->F, 31:E->G, r=3)",
+          "(23:A->L, 32:A->K, r=4)",
+          "(24:S->R, 33:S->S, r=5)",
+          "(25:T->V, 34:T->S, r=0)"
+        ]
+      },
+      "m2": {
+        "min_remove": 6,
+        "mfs_size": 18,
+        "m1_lower_bound": 4,
+        "m1_disjoint_pair_lower_bound": 4,
+        "n_minimal_removal_sets": 4,
+        "example_minimal_sets_1b": [
+          [
+            22,
+            24,
+            25,
+            26,
+            28,
+            32
+          ],
+          [
+            22,
+            24,
+            25,
+            27,
+            28,
+            32
+          ],
+          [
+            22,
+            25,
+            26,
+            28,
+            32,
+            33
+          ],
+          [
+            22,
+            25,
+            27,
+            28,
+            32,
+            33
+          ]
+        ],
+        "witness": {
+          "removed_1b": [
+            22,
+            24,
+            25,
+            26,
+            28,
+            32
+          ],
+          "retained_count": 18,
+          "k_residues_norm": [
+            20,
+            0,
+            14,
+            3,
+            0,
+            21
+          ],
+          "n_mapped_ct_symbols": 14,
+          "reencrypt_verified_on_retained": true
+        }
+      },
+      "m2_disjoint_iis_lower_bound": 5,
+      "m2_disjoint_iis_sets_1b": [
+        [
+          22,
+          31
+        ],
+        [
+          23,
+          32
+        ],
+        [
+          24,
+          33
+        ],
+        [
+          25,
+          34
+        ],
+        [
+          28,
+          30,
+          64,
+          66
+        ]
+      ],
+      "single_letter_substitutions": {
+        "tested_ct_edits": 600,
+        "tested_pt_edits": 600,
+        "m1_ct_rescues": 0,
+        "m2_ct_rescues": 0,
+        "m1_pt_rescues": 0,
+        "m2_pt_rescues": 0,
+        "m2_examples": []
+      }
+    },
+    {
+      "break_interval_1b": "b=28",
+      "is_noslip": false,
+      "m1": {
+        "min_remove": 5,
+        "mfs_size": 19,
+        "independent_lower_bound_disjoint_pairs": 5,
+        "n_minimal_removal_sets": 16,
+        "example_removed_1b": [
+          22,
+          24,
+          25,
+          27,
+          32
+        ],
+        "all_conflict_pairs_1b": [
+          "(22:E->F, 31:E->G, r=3)",
+          "(23:A->L, 32:A->K, r=4)",
+          "(24:S->R, 33:S->S, r=5)",
+          "(25:T->V, 34:T->S, r=0)",
+          "(27:O->Q, 72:O->F, r=2)",
+          "(32:A->K, 74:K->K, r=4)"
+        ],
+        "disjoint_certificate_pairs_1b": [
+          "(22:E->F, 31:E->G, r=3)",
+          "(23:A->L, 32:A->K, r=4)",
+          "(24:S->R, 33:S->S, r=5)",
+          "(25:T->V, 34:T->S, r=0)",
+          "(27:O->Q, 72:O->F, r=2)"
+        ]
+      },
+      "m2": {
+        "min_remove": 6,
+        "mfs_size": 18,
+        "m1_lower_bound": 5,
+        "m1_disjoint_pair_lower_bound": 5,
+        "n_minimal_removal_sets": 2,
+        "example_minimal_sets_1b": [
+          [
+            22,
+            24,
+            25,
+            27,
+            28,
+            32
+          ],
+          [
+            22,
+            25,
+            27,
+            28,
+            32,
+            33
+          ]
+        ],
+        "witness": {
+          "removed_1b": [
+            22,
+            24,
+            25,
+            27,
+            28,
+            32
+          ],
+          "retained_count": 18,
+          "k_residues_norm": [
+            20,
+            5,
+            14,
+            3,
+            0,
+            21
+          ],
+          "n_mapped_ct_symbols": 14,
+          "reencrypt_verified_on_retained": true
+        }
+      },
+      "m2_disjoint_iis_lower_bound": 6,
+      "m2_disjoint_iis_sets_1b": [
+        [
+          22,
+          31
+        ],
+        [
+          23,
+          32
+        ],
+        [
+          24,
+          33
+        ],
+        [
+          25,
+          34
+        ],
+        [
+          27,
+          72
+        ],
+        [
+          28,
+          30,
+          64,
+          66
+        ]
+      ],
+      "single_letter_substitutions": {
+        "tested_ct_edits": 600,
+        "tested_pt_edits": 600,
+        "m1_ct_rescues": 0,
+        "m2_ct_rescues": 0,
+        "m1_pt_rescues": 0,
+        "m2_pt_rescues": 0,
+        "m2_examples": []
+      }
+    },
+    {
+      "break_interval_1b": "b=29",
+      "is_noslip": false,
+      "m1": {
+        "min_remove": 6,
+        "mfs_size": 18,
+        "independent_lower_bound_disjoint_pairs": 6,
+        "n_minimal_removal_sets": 32,
+        "example_removed_1b": [
+          22,
+          24,
+          25,
+          27,
+          28,
+          32
+        ],
+        "all_conflict_pairs_1b": [
+          "(22:E->F, 31:E->G, r=3)",
+          "(23:A->L, 32:A->K, r=4)",
+          "(24:S->R, 33:S->S, r=5)",
+          "(25:T->V, 34:T->S, r=0)",
+          "(27:O->Q, 72:O->F, r=2)",
+          "(28:R->P, 73:C->P, r=3)",
+          "(32:A->K, 74:K->K, r=4)"
+        ],
+        "disjoint_certificate_pairs_1b": [
+          "(22:E->F, 31:E->G, r=3)",
+          "(23:A->L, 32:A->K, r=4)",
+          "(24:S->R, 33:S->S, r=5)",
+          "(25:T->V, 34:T->S, r=0)",
+          "(27:O->Q, 72:O->F, r=2)",
+          "(28:R->P, 73:C->P, r=3)"
+        ]
+      },
+      "m2": {
+        "min_remove": 6,
+        "mfs_size": 18,
+        "m1_lower_bound": 6,
+        "m1_disjoint_pair_lower_bound": 6,
+        "n_minimal_removal_sets": 4,
+        "example_minimal_sets_1b": [
+          [
+            22,
+            24,
+            25,
+            27,
+            28,
+            32
+          ],
+          [
+            22,
+            24,
+            25,
+            27,
+            32,
+            73
+          ],
+          [
+            22,
+            25,
+            27,
+            28,
+            32,
+            33
+          ],
+          [
+            22,
+            25,
+            27,
+            32,
+            33,
+            73
+          ]
+        ],
+        "witness": {
+          "removed_1b": [
+            22,
+            24,
+            25,
+            27,
+            28,
+            32
+          ],
+          "retained_count": 18,
+          "k_residues_norm": [
+            20,
+            5,
+            14,
+            3,
+            0,
+            21
+          ],
+          "n_mapped_ct_symbols": 14,
+          "reencrypt_verified_on_retained": true
+        }
+      },
+      "m2_disjoint_iis_lower_bound": 6,
+      "m2_disjoint_iis_sets_1b": [
+        [
+          22,
+          31
+        ],
+        [
+          23,
+          32
+        ],
+        [
+          24,
+          33
+        ],
+        [
+          25,
+          34
+        ],
+        [
+          27,
+          72
+        ],
+        [
+          28,
+          73
+        ]
+      ],
+      "single_letter_substitutions": {
+        "tested_ct_edits": 600,
+        "tested_pt_edits": 600,
+        "m1_ct_rescues": 0,
+        "m2_ct_rescues": 0,
+        "m1_pt_rescues": 0,
+        "m2_pt_rescues": 0,
+        "m2_examples": []
+      }
+    },
+    {
+      "break_interval_1b": "b=30",
+      "is_noslip": false,
+      "m1": {
+        "min_remove": 6,
+        "mfs_size": 18,
+        "independent_lower_bound_disjoint_pairs": 6,
+        "n_minimal_removal_sets": 32,
+        "example_removed_1b": [
+          22,
+          24,
+          25,
+          27,
+          28,
+          32
+        ],
+        "all_conflict_pairs_1b": [
+          "(22:E->F, 31:E->G, r=3)",
+          "(23:A->L, 32:A->K, r=4)",
+          "(24:S->R, 33:S->S, r=5)",
+          "(25:T->V, 34:T->S, r=0)",
+          "(27:O->Q, 72:O->F, r=2)",
+          "(28:R->P, 73:C->P, r=3)",
+          "(32:A->K, 74:K->K, r=4)"
+        ],
+        "disjoint_certificate_pairs_1b": [
+          "(22:E->F, 31:E->G, r=3)",
+          "(23:A->L, 32:A->K, r=4)",
+          "(24:S->R, 33:S->S, r=5)",
+          "(25:T->V, 34:T->S, r=0)",
+          "(27:O->Q, 72:O->F, r=2)",
+          "(28:R->P, 73:C->P, r=3)"
+        ]
+      },
+      "m2": {
+        "min_remove": 6,
+        "mfs_size": 18,
+        "m1_lower_bound": 6,
+        "m1_disjoint_pair_lower_bound": 6,
+        "n_minimal_removal_sets": 2,
+        "example_minimal_sets_1b": [
+          [
+            22,
+            24,
+            25,
+            27,
+            28,
+            32
+          ],
+          [
+            22,
+            24,
+            25,
+            27,
+            32,
+            73
+          ]
+        ],
+        "witness": {
+          "removed_1b": [
+            22,
+            24,
+            25,
+            27,
+            28,
+            32
+          ],
+          "retained_count": 18,
+          "k_residues_norm": [
+            20,
+            5,
+            14,
+            3,
+            0,
+            21
+          ],
+          "n_mapped_ct_symbols": 14,
+          "reencrypt_verified_on_retained": true
+        }
+      },
+      "m2_disjoint_iis_lower_bound": 6,
+      "m2_disjoint_iis_sets_1b": [
+        [
+          22,
+          31
+        ],
+        [
+          23,
+          32
+        ],
+        [
+          24,
+          33
+        ],
+        [
+          25,
+          34
+        ],
+        [
+          27,
+          72
+        ],
+        [
+          28,
+          73
+        ]
+      ],
+      "single_letter_substitutions": {
+        "tested_ct_edits": 600,
+        "tested_pt_edits": 600,
+        "m1_ct_rescues": 0,
+        "m2_ct_rescues": 0,
+        "m1_pt_rescues": 0,
+        "m2_pt_rescues": 0,
+        "m2_examples": []
+      }
+    },
+    {
+      "break_interval_1b": "b=31",
+      "is_noslip": false,
+      "m1": {
+        "min_remove": 6,
+        "mfs_size": 18,
+        "independent_lower_bound_disjoint_pairs": 6,
+        "n_minimal_removal_sets": 32,
+        "example_removed_1b": [
+          22,
+          24,
+          25,
+          27,
+          28,
+          32
+        ],
+        "all_conflict_pairs_1b": [
+          "(22:E->F, 31:E->G, r=3)",
+          "(23:A->L, 32:A->K, r=4)",
+          "(24:S->R, 33:S->S, r=5)",
+          "(25:T->V, 34:T->S, r=0)",
+          "(27:O->Q, 72:O->F, r=2)",
+          "(28:R->P, 73:C->P, r=3)",
+          "(32:A->K, 74:K->K, r=4)"
+        ],
+        "disjoint_certificate_pairs_1b": [
+          "(22:E->F, 31:E->G, r=3)",
+          "(23:A->L, 32:A->K, r=4)",
+          "(24:S->R, 33:S->S, r=5)",
+          "(25:T->V, 34:T->S, r=0)",
+          "(27:O->Q, 72:O->F, r=2)",
+          "(28:R->P, 73:C->P, r=3)"
+        ]
+      },
+      "m2": {
+        "min_remove": 7,
+        "mfs_size": 17,
+        "m1_lower_bound": 6,
+        "m1_disjoint_pair_lower_bound": 6,
+        "n_minimal_removal_sets": 48,
+        "example_minimal_sets_1b": [
+          [
+            22,
+            24,
+            25,
+            27,
+            28,
+            30,
+            32
+          ],
+          [
+            22,
+            24,
+            25,
+            27,
+            28,
+            32,
+            33
+          ],
+          [
+            22,
+            24,
+            25,
+            27,
+            28,
+            32,
+            34
+          ],
+          [
+            22,
+            24,
+            25,
+            27,
+            28,
+            32,
+            64
+          ],
+          [
+            22,
+            24,
+            25,
+            27,
+            30,
+            32,
+            73
+          ]
+        ],
+        "witness": {
+          "removed_1b": [
+            22,
+            24,
+            25,
+            27,
+            28,
+            30,
+            32
+          ],
+          "retained_count": 17,
+          "k_residues_norm": [
+            20,
+            1,
+            11,
+            0,
+            0,
+            21
+          ],
+          "n_mapped_ct_symbols": 14,
+          "reencrypt_verified_on_retained": true
+        }
+      },
+      "m2_disjoint_iis_lower_bound": 6,
+      "m2_disjoint_iis_sets_1b": [
+        [
+          22,
+          31
+        ],
+        [
+          23,
+          32
+        ],
+        [
+          24,
+          33
+        ],
+        [
+          25,
+          34
+        ],
+        [
+          27,
+          72
+        ],
+        [
+          28,
+          73
+        ]
+      ],
+      "single_letter_substitutions": {
+        "tested_ct_edits": 600,
+        "tested_pt_edits": 600,
+        "m1_ct_rescues": 0,
+        "m2_ct_rescues": 0,
+        "m1_pt_rescues": 0,
+        "m2_pt_rescues": 0,
+        "m2_examples": []
+      }
+    },
+    {
+      "break_interval_1b": "b=32",
+      "is_noslip": false,
+      "m1": {
+        "min_remove": 5,
+        "mfs_size": 19,
+        "independent_lower_bound_disjoint_pairs": 5,
+        "n_minimal_removal_sets": 16,
+        "example_removed_1b": [
+          24,
+          25,
+          27,
+          28,
+          32
+        ],
+        "all_conflict_pairs_1b": [
+          "(23:A->L, 32:A->K, r=4)",
+          "(24:S->R, 33:S->S, r=5)",
+          "(25:T->V, 34:T->S, r=0)",
+          "(27:O->Q, 72:O->F, r=2)",
+          "(28:R->P, 73:C->P, r=3)",
+          "(32:A->K, 74:K->K, r=4)"
+        ],
+        "disjoint_certificate_pairs_1b": [
+          "(23:A->L, 32:A->K, r=4)",
+          "(24:S->R, 33:S->S, r=5)",
+          "(25:T->V, 34:T->S, r=0)",
+          "(27:O->Q, 72:O->F, r=2)",
+          "(28:R->P, 73:C->P, r=3)"
+        ]
+      },
+      "m2": {
+        "min_remove": 6,
+        "mfs_size": 18,
+        "m1_lower_bound": 5,
+        "m1_disjoint_pair_lower_bound": 5,
+        "n_minimal_removal_sets": 16,
+        "example_minimal_sets_1b": [
+          [
+            24,
+            25,
+            28,
+            30,
+            32,
+            72
+          ],
+          [
+            24,
+            25,
+            28,
+            32,
+            33,
+            72
+          ],
+          [
+            24,
+            25,
+            28,
+            32,
+            34,
+            72
+          ],
+          [
+            24,
+            25,
+            28,
+            32,
+            64,
+            72
+          ],
+          [
+            24,
+            25,
+            30,
+            32,
+            72,
+            73
+          ]
+        ],
+        "witness": {
+          "removed_1b": [
+            24,
+            25,
+            28,
+            30,
+            32,
+            72
+          ],
+          "retained_count": 18,
+          "k_residues_norm": [
+            20,
+            12,
+            11,
+            0,
+            0,
+            21
+          ],
+          "n_mapped_ct_symbols": 14,
+          "reencrypt_verified_on_retained": true
+        }
+      },
+      "m2_disjoint_iis_lower_bound": 5,
+      "m2_disjoint_iis_sets_1b": [
+        [
+          23,
+          32
+        ],
+        [
+          24,
+          33
+        ],
+        [
+          25,
+          34
+        ],
+        [
+          27,
+          72
+        ],
+        [
+          28,
+          73
+        ]
+      ],
+      "single_letter_substitutions": {
+        "tested_ct_edits": 600,
+        "tested_pt_edits": 600,
+        "m1_ct_rescues": 0,
+        "m2_ct_rescues": 0,
+        "m1_pt_rescues": 0,
+        "m2_pt_rescues": 0,
+        "m2_examples": []
+      }
+    },
+    {
+      "break_interval_1b": "b=33",
+      "is_noslip": false,
+      "m1": {
+        "min_remove": 4,
+        "mfs_size": 20,
+        "independent_lower_bound_disjoint_pairs": 4,
+        "n_minimal_removal_sets": 16,
+        "example_removed_1b": [
+          24,
+          25,
+          27,
+          28
+        ],
+        "all_conflict_pairs_1b": [
+          "(24:S->R, 33:S->S, r=5)",
+          "(25:T->V, 34:T->S, r=0)",
+          "(27:O->Q, 72:O->F, r=2)",
+          "(28:R->P, 73:C->P, r=3)"
+        ],
+        "disjoint_certificate_pairs_1b": [
+          "(24:S->R, 33:S->S, r=5)",
+          "(25:T->V, 34:T->S, r=0)",
+          "(27:O->Q, 72:O->F, r=2)",
+          "(28:R->P, 73:C->P, r=3)"
+        ]
+      },
+      "m2": {
+        "min_remove": 6,
+        "mfs_size": 18,
+        "m1_lower_bound": 4,
+        "m1_disjoint_pair_lower_bound": 4,
+        "n_minimal_removal_sets": 123,
+        "example_minimal_sets_1b": [
+          [
+            22,
+            23,
+            24,
+            34,
+            72,
+            73
+          ],
+          [
+            22,
+            24,
+            25,
+            27,
+            28,
+            33
+          ],
+          [
+            22,
+            24,
+            25,
+            27,
+            28,
+            34
+          ],
+          [
+            22,
+            24,
+            25,
+            27,
+            28,
+            64
+          ],
+          [
+            22,
+            24,
+            25,
+            27,
+            33,
+            73
+          ]
+        ],
+        "witness": {
+          "removed_1b": [
+            22,
+            23,
+            24,
+            34,
+            72,
+            73
+          ],
+          "retained_count": 18,
+          "k_residues_norm": [
+            0,
+            9,
+            8,
+            8,
+            25,
+            20
+          ],
+          "n_mapped_ct_symbols": 12,
+          "reencrypt_verified_on_retained": true
+        }
+      },
+      "m2_disjoint_iis_lower_bound": 4,
+      "m2_disjoint_iis_sets_1b": [
+        [
+          24,
+          33
+        ],
+        [
+          25,
+          34
+        ],
+        [
+          27,
+          72
+        ],
+        [
+          28,
+          73
+        ]
+      ],
+      "single_letter_substitutions": {
+        "tested_ct_edits": 600,
+        "tested_pt_edits": 600,
+        "m1_ct_rescues": 0,
+        "m2_ct_rescues": 0,
+        "m1_pt_rescues": 0,
+        "m2_pt_rescues": 0,
+        "m2_examples": []
+      }
+    },
+    {
+      "break_interval_1b": "b=34",
+      "is_noslip": false,
+      "m1": {
+        "min_remove": 3,
+        "mfs_size": 21,
+        "independent_lower_bound_disjoint_pairs": 3,
+        "n_minimal_removal_sets": 8,
+        "example_removed_1b": [
+          25,
+          27,
+          28
+        ],
+        "all_conflict_pairs_1b": [
+          "(25:T->V, 34:T->S, r=0)",
+          "(27:O->Q, 72:O->F, r=2)",
+          "(28:R->P, 73:C->P, r=3)"
+        ],
+        "disjoint_certificate_pairs_1b": [
+          "(25:T->V, 34:T->S, r=0)",
+          "(27:O->Q, 72:O->F, r=2)",
+          "(28:R->P, 73:C->P, r=3)"
+        ]
+      },
+      "m2": {
+        "min_remove": 5,
+        "mfs_size": 19,
+        "m1_lower_bound": 3,
+        "m1_disjoint_pair_lower_bound": 3,
+        "n_minimal_removal_sets": 5,
+        "example_minimal_sets_1b": [
+          [
+            23,
+            24,
+            34,
+            72,
+            73
+          ],
+          [
+            24,
+            27,
+            28,
+            34,
+            66
+          ],
+          [
+            24,
+            27,
+            28,
+            34,
+            72
+          ],
+          [
+            24,
+            27,
+            28,
+            34,
+            73
+          ],
+          [
+            24,
+            28,
+            34,
+            66,
+            72
+          ]
+        ],
+        "witness": {
+          "removed_1b": [
+            23,
+            24,
+            34,
+            72,
+            73
+          ],
+          "retained_count": 19,
+          "k_residues_norm": [
+            18,
+            1,
+            0,
+            0,
+            17,
+            12
+          ],
+          "n_mapped_ct_symbols": 13,
+          "reencrypt_verified_on_retained": true
+        }
+      },
+      "m2_disjoint_iis_lower_bound": 4,
+      "m2_disjoint_iis_sets_1b": [
+        [
+          25,
+          34
+        ],
+        [
+          27,
+          72
+        ],
+        [
+          28,
+          73
+        ],
+        [
+          24,
+          29,
+          68,
+          69
+        ]
+      ],
+      "single_letter_substitutions": {
+        "tested_ct_edits": 600,
+        "tested_pt_edits": 600,
+        "m1_ct_rescues": 0,
+        "m2_ct_rescues": 0,
+        "m1_pt_rescues": 0,
+        "m2_pt_rescues": 0,
+        "m2_examples": []
+      }
+    },
+    {
+      "break_interval_1b": "b=35..64",
+      "is_noslip": false,
+      "m1": {
+        "min_remove": 2,
+        "mfs_size": 22,
+        "independent_lower_bound_disjoint_pairs": 2,
+        "n_minimal_removal_sets": 4,
+        "example_removed_1b": [
+          27,
+          28
+        ],
+        "all_conflict_pairs_1b": [
+          "(27:O->Q, 72:O->F, r=2)",
+          "(28:R->P, 73:C->P, r=3)"
+        ],
+        "disjoint_certificate_pairs_1b": [
+          "(27:O->Q, 72:O->F, r=2)",
+          "(28:R->P, 73:C->P, r=3)"
+        ]
+      },
+      "m2": {
+        "min_remove": 5,
+        "mfs_size": 19,
+        "m1_lower_bound": 2,
+        "m1_disjoint_pair_lower_bound": 2,
+        "n_minimal_removal_sets": 8,
+        "example_minimal_sets_1b": [
+          [
+            23,
+            24,
+            34,
+            72,
+            73
+          ],
+          [
+            24,
+            27,
+            28,
+            34,
+            66
+          ],
+          [
+            24,
+            27,
+            28,
+            34,
+            72
+          ],
+          [
+            24,
+            27,
+            28,
+            34,
+            73
+          ],
+          [
+            24,
+            28,
+            34,
+            66,
+            72
+          ]
+        ],
+        "witness": {
+          "removed_1b": [
+            23,
+            24,
+            34,
+            72,
+            73
+          ],
+          "retained_count": 19,
+          "k_residues_norm": [
+            18,
+            1,
+            0,
+            0,
+            17,
+            12
+          ],
+          "n_mapped_ct_symbols": 13,
+          "reencrypt_verified_on_retained": true
+        }
+      },
+      "m2_disjoint_iis_lower_bound": 4,
+      "m2_disjoint_iis_sets_1b": [
+        [
+          27,
+          72
+        ],
+        [
+          28,
+          73
+        ],
+        [
+          25,
+          34,
+          64,
+          67
+        ],
+        [
+          24,
+          29,
+          68,
+          69
+        ]
+      ],
+      "single_letter_substitutions": {
+        "tested_ct_edits": 600,
+        "tested_pt_edits": 600,
+        "m1_ct_rescues": 0,
+        "m2_ct_rescues": 0,
+        "m1_pt_rescues": 0,
+        "m2_pt_rescues": 0,
+        "m2_examples": []
+      }
+    },
+    {
+      "break_interval_1b": "b=65",
+      "is_noslip": false,
+      "m1": {
+        "min_remove": 2,
+        "mfs_size": 22,
+        "independent_lower_bound_disjoint_pairs": 2,
+        "n_minimal_removal_sets": 4,
+        "example_removed_1b": [
+          27,
+          28
+        ],
+        "all_conflict_pairs_1b": [
+          "(27:O->Q, 72:O->F, r=2)",
+          "(28:R->P, 73:C->P, r=3)"
+        ],
+        "disjoint_certificate_pairs_1b": [
+          "(27:O->Q, 72:O->F, r=2)",
+          "(28:R->P, 73:C->P, r=3)"
+        ]
+      },
+      "m2": {
+        "min_remove": 5,
+        "mfs_size": 19,
+        "m1_lower_bound": 2,
+        "m1_disjoint_pair_lower_bound": 2,
+        "n_minimal_removal_sets": 12,
+        "example_minimal_sets_1b": [
+          [
+            24,
+            28,
+            32,
+            66,
+            72
+          ],
+          [
+            24,
+            32,
+            33,
+            72,
+            73
+          ],
+          [
+            24,
+            32,
+            66,
+            72,
+            73
+          ],
+          [
+            24,
+            66,
+            72,
+            73,
+            74
+          ],
+          [
+            28,
+            29,
+            32,
+            66,
+            72
+          ]
+        ],
+        "witness": {
+          "removed_1b": [
+            24,
+            28,
+            32,
+            66,
+            72
+          ],
+          "retained_count": 19,
+          "k_residues_norm": [
+            18,
+            2,
+            1,
+            0,
+            25,
+            20
+          ],
+          "n_mapped_ct_symbols": 14,
+          "reencrypt_verified_on_retained": true
+        }
+      },
+      "m2_disjoint_iis_lower_bound": 3,
+      "m2_disjoint_iis_sets_1b": [
+        [
+          27,
+          72
+        ],
+        [
+          28,
+          73
+        ],
+        [
+          29,
+          30,
+          33,
+          34,
+          64,
+          66,
+          68,
+          69
+        ]
+      ],
+      "single_letter_substitutions": {
+        "tested_ct_edits": 600,
+        "tested_pt_edits": 600,
+        "m1_ct_rescues": 0,
+        "m2_ct_rescues": 0,
+        "m1_pt_rescues": 0,
+        "m2_pt_rescues": 0,
+        "m2_examples": []
+      }
+    },
+    {
+      "break_interval_1b": "b=66",
+      "is_noslip": false,
+      "m1": {
+        "min_remove": 2,
+        "mfs_size": 22,
+        "independent_lower_bound_disjoint_pairs": 2,
+        "n_minimal_removal_sets": 4,
+        "example_removed_1b": [
+          27,
+          28
+        ],
+        "all_conflict_pairs_1b": [
+          "(27:O->Q, 72:O->F, r=2)",
+          "(28:R->P, 73:C->P, r=3)"
+        ],
+        "disjoint_certificate_pairs_1b": [
+          "(27:O->Q, 72:O->F, r=2)",
+          "(28:R->P, 73:C->P, r=3)"
+        ]
+      },
+      "m2": {
+        "min_remove": 5,
+        "mfs_size": 19,
+        "m1_lower_bound": 2,
+        "m1_disjoint_pair_lower_bound": 2,
+        "n_minimal_removal_sets": 12,
+        "example_minimal_sets_1b": [
+          [
+            24,
+            28,
+            32,
+            66,
+            72
+          ],
+          [
+            24,
+            32,
+            33,
+            72,
+            73
+          ],
+          [
+            24,
+            32,
+            66,
+            72,
+            73
+          ],
+          [
+            24,
+            66,
+            72,
+            73,
+            74
+          ],
+          [
+            27,
+            28,
+            34,
+            66,
+            68
+          ]
+        ],
+        "witness": {
+          "removed_1b": [
+            24,
+            28,
+            32,
+            66,
+            72
+          ],
+          "retained_count": 19,
+          "k_residues_norm": [
+            18,
+            2,
+            1,
+            0,
+            25,
+            20
+          ],
+          "n_mapped_ct_symbols": 14,
+          "reencrypt_verified_on_retained": true
+        }
+      },
+      "m2_disjoint_iis_lower_bound": 3,
+      "m2_disjoint_iis_sets_1b": [
+        [
+          27,
+          72
+        ],
+        [
+          28,
+          73
+        ],
+        [
+          29,
+          30,
+          33,
+          34,
+          64,
+          66,
+          68,
+          69
+        ]
+      ],
+      "single_letter_substitutions": {
+        "tested_ct_edits": 600,
+        "tested_pt_edits": 600,
+        "m1_ct_rescues": 0,
+        "m2_ct_rescues": 0,
+        "m1_pt_rescues": 0,
+        "m2_pt_rescues": 0,
+        "m2_examples": []
+      }
+    },
+    {
+      "break_interval_1b": "b=67",
+      "is_noslip": false,
+      "m1": {
+        "min_remove": 2,
+        "mfs_size": 22,
+        "independent_lower_bound_disjoint_pairs": 2,
+        "n_minimal_removal_sets": 4,
+        "example_removed_1b": [
+          27,
+          28
+        ],
+        "all_conflict_pairs_1b": [
+          "(27:O->Q, 72:O->F, r=2)",
+          "(28:R->P, 73:C->P, r=3)"
+        ],
+        "disjoint_certificate_pairs_1b": [
+          "(27:O->Q, 72:O->F, r=2)",
+          "(28:R->P, 73:C->P, r=3)"
+        ]
+      },
+      "m2": {
+        "min_remove": 5,
+        "mfs_size": 19,
+        "m1_lower_bound": 2,
+        "m1_disjoint_pair_lower_bound": 2,
+        "n_minimal_removal_sets": 30,
+        "example_minimal_sets_1b": [
+          [
+            24,
+            27,
+            30,
+            33,
+            73
+          ],
+          [
+            24,
+            27,
+            30,
+            34,
+            73
+          ],
+          [
+            24,
+            27,
+            30,
+            72,
+            73
+          ],
+          [
+            24,
+            27,
+            33,
+            64,
+            73
+          ],
+          [
+            24,
+            27,
+            34,
+            64,
+            73
+          ]
+        ],
+        "witness": {
+          "removed_1b": [
+            24,
+            27,
+            30,
+            33,
+            73
+          ],
+          "retained_count": 19,
+          "k_residues_norm": [
+            18,
+            15,
+            16,
+            0,
+            5,
+            0
+          ],
+          "n_mapped_ct_symbols": 14,
+          "reencrypt_verified_on_retained": true
+        }
+      },
+      "m2_disjoint_iis_lower_bound": 4,
+      "m2_disjoint_iis_sets_1b": [
+        [
+          27,
+          72
+        ],
+        [
+          28,
+          73
+        ],
+        [
+          30,
+          64,
+          66,
+          67
+        ],
+        [
+          24,
+          29,
+          68,
+          69
+        ]
+      ],
+      "single_letter_substitutions": {
+        "tested_ct_edits": 600,
+        "tested_pt_edits": 600,
+        "m1_ct_rescues": 0,
+        "m2_ct_rescues": 0,
+        "m1_pt_rescues": 0,
+        "m2_pt_rescues": 0,
+        "m2_examples": []
+      }
+    },
+    {
+      "break_interval_1b": "b=68",
+      "is_noslip": false,
+      "m1": {
+        "min_remove": 3,
+        "mfs_size": 21,
+        "independent_lower_bound_disjoint_pairs": 3,
+        "n_minimal_removal_sets": 8,
+        "example_removed_1b": [
+          25,
+          27,
+          28
+        ],
+        "all_conflict_pairs_1b": [
+          "(25:T->V, 67:L->V, r=0)",
+          "(27:O->Q, 72:O->F, r=2)",
+          "(28:R->P, 73:C->P, r=3)"
+        ],
+        "disjoint_certificate_pairs_1b": [
+          "(25:T->V, 67:L->V, r=0)",
+          "(27:O->Q, 72:O->F, r=2)",
+          "(28:R->P, 73:C->P, r=3)"
+        ]
+      },
+      "m2": {
+        "min_remove": 6,
+        "mfs_size": 18,
+        "m1_lower_bound": 3,
+        "m1_disjoint_pair_lower_bound": 3,
+        "n_minimal_removal_sets": 350,
+        "example_minimal_sets_1b": [
+          [
+            22,
+            24,
+            25,
+            27,
+            28,
+            30
+          ],
+          [
+            22,
+            24,
+            25,
+            27,
+            28,
+            64
+          ],
+          [
+            22,
+            24,
+            25,
+            27,
+            28,
+            66
+          ],
+          [
+            22,
+            24,
+            25,
+            27,
+            28,
+            73
+          ],
+          [
+            22,
+            24,
+            25,
+            27,
+            66,
+            73
+          ]
+        ],
+        "witness": {
+          "removed_1b": [
+            22,
+            24,
+            25,
+            27,
+            28,
+            30
+          ],
+          "retained_count": 18,
+          "k_residues_norm": [
+            3,
+            10,
+            11,
+            10,
+            0,
+            21
+          ],
+          "n_mapped_ct_symbols": 14,
+          "reencrypt_verified_on_retained": true
+        }
+      },
+      "m2_disjoint_iis_lower_bound": 4,
+      "m2_disjoint_iis_sets_1b": [
+        [
+          25,
+          67
+        ],
+        [
+          27,
+          72
+        ],
+        [
+          28,
+          73
+        ],
+        [
+          24,
+          29,
+          68,
+          69
+        ]
+      ],
+      "single_letter_substitutions": {
+        "tested_ct_edits": 600,
+        "tested_pt_edits": 600,
+        "m1_ct_rescues": 0,
+        "m2_ct_rescues": 0,
+        "m1_pt_rescues": 0,
+        "m2_pt_rescues": 0,
+        "m2_examples": []
+      }
+    },
+    {
+      "break_interval_1b": "b=69",
+      "is_noslip": false,
+      "m1": {
+        "min_remove": 3,
+        "mfs_size": 21,
+        "independent_lower_bound_disjoint_pairs": 3,
+        "n_minimal_removal_sets": 8,
+        "example_removed_1b": [
+          25,
+          27,
+          28
+        ],
+        "all_conflict_pairs_1b": [
+          "(25:T->V, 67:L->V, r=0)",
+          "(27:O->Q, 72:O->F, r=2)",
+          "(28:R->P, 73:C->P, r=3)"
+        ],
+        "disjoint_certificate_pairs_1b": [
+          "(25:T->V, 67:L->V, r=0)",
+          "(27:O->Q, 72:O->F, r=2)",
+          "(28:R->P, 73:C->P, r=3)"
+        ]
+      },
+      "m2": {
+        "min_remove": 6,
+        "mfs_size": 18,
+        "m1_lower_bound": 3,
+        "m1_disjoint_pair_lower_bound": 3,
+        "n_minimal_removal_sets": 186,
+        "example_minimal_sets_1b": [
+          [
+            22,
+            24,
+            25,
+            27,
+            28,
+            64
+          ],
+          [
+            22,
+            24,
+            25,
+            27,
+            30,
+            73
+          ],
+          [
+            22,
+            24,
+            25,
+            27,
+            64,
+            73
+          ],
+          [
+            22,
+            24,
+            27,
+            28,
+            64,
+            67
+          ],
+          [
+            22,
+            24,
+            27,
+            30,
+            67,
+            73
+          ]
+        ],
+        "witness": {
+          "removed_1b": [
+            22,
+            24,
+            25,
+            27,
+            28,
+            64
+          ],
+          "retained_count": 18,
+          "k_residues_norm": [
+            3,
+            10,
+            21,
+            20,
+            0,
+            5
+          ],
+          "n_mapped_ct_symbols": 14,
+          "reencrypt_verified_on_retained": true
+        }
+      },
+      "m2_disjoint_iis_lower_bound": 4,
+      "m2_disjoint_iis_sets_1b": [
+        [
+          25,
+          67
+        ],
+        [
+          27,
+          72
+        ],
+        [
+          28,
+          73
+        ],
+        [
+          30,
+          32,
+          34,
+          64,
+          65,
+          68,
+          69,
+          74
+        ]
+      ],
+      "single_letter_substitutions": {
+        "tested_ct_edits": 600,
+        "tested_pt_edits": 600,
+        "m1_ct_rescues": 0,
+        "m2_ct_rescues": 0,
+        "m1_pt_rescues": 0,
+        "m2_pt_rescues": 0,
+        "m2_examples": []
+      }
+    },
+    {
+      "break_interval_1b": "b=70",
+      "is_noslip": false,
+      "m1": {
+        "min_remove": 3,
+        "mfs_size": 21,
+        "independent_lower_bound_disjoint_pairs": 3,
+        "n_minimal_removal_sets": 8,
+        "example_removed_1b": [
+          25,
+          27,
+          28
+        ],
+        "all_conflict_pairs_1b": [
+          "(25:T->V, 67:L->V, r=0)",
+          "(27:O->Q, 72:O->F, r=2)",
+          "(28:R->P, 73:C->P, r=3)"
+        ],
+        "disjoint_certificate_pairs_1b": [
+          "(25:T->V, 67:L->V, r=0)",
+          "(27:O->Q, 72:O->F, r=2)",
+          "(28:R->P, 73:C->P, r=3)"
+        ]
+      },
+      "m2": {
+        "min_remove": 6,
+        "mfs_size": 18,
+        "m1_lower_bound": 3,
+        "m1_disjoint_pair_lower_bound": 3,
+        "n_minimal_removal_sets": 106,
+        "example_minimal_sets_1b": [
+          [
+            22,
+            25,
+            27,
+            30,
+            68,
+            73
+          ],
+          [
+            22,
+            25,
+            27,
+            64,
+            68,
+            73
+          ],
+          [
+            22,
+            27,
+            30,
+            67,
+            68,
+            73
+          ],
+          [
+            22,
+            27,
+            64,
+            67,
+            68,
+            73
+          ],
+          [
+            24,
+            25,
+            30,
+            68,
+            72,
+            73
+          ]
+        ],
+        "witness": {
+          "removed_1b": [
+            22,
+            25,
+            27,
+            30,
+            68,
+            73
+          ],
+          "retained_count": 18,
+          "k_residues_norm": [
+            1,
+            10,
+            2,
+            1,
+            0,
+            1
+          ],
+          "n_mapped_ct_symbols": 14,
+          "reencrypt_verified_on_retained": true
+        }
+      },
+      "m2_disjoint_iis_lower_bound": 5,
+      "m2_disjoint_iis_sets_1b": [
+        [
+          25,
+          67
+        ],
+        [
+          27,
+          72
+        ],
+        [
+          28,
+          73
+        ],
+        [
+          26,
+          33,
+          68,
+          69
+        ],
+        [
+          23,
+          24,
+          29,
+          30,
+          34,
+          64
+        ]
+      ],
+      "single_letter_substitutions": {
+        "tested_ct_edits": 600,
+        "tested_pt_edits": 600,
+        "m1_ct_rescues": 0,
+        "m2_ct_rescues": 0,
+        "m1_pt_rescues": 0,
+        "m2_pt_rescues": 0,
+        "m2_examples": []
+      }
+    },
+    {
+      "break_interval_1b": "b=71",
+      "is_noslip": false,
+      "m1": {
+        "min_remove": 3,
+        "mfs_size": 21,
+        "independent_lower_bound_disjoint_pairs": 3,
+        "n_minimal_removal_sets": 4,
+        "example_removed_1b": [
+          25,
+          27,
+          73
+        ],
+        "all_conflict_pairs_1b": [
+          "(25:T->V, 67:L->V, r=0)",
+          "(27:O->Q, 72:O->F, r=2)",
+          "(28:R->P, 73:C->P, r=3)",
+          "(70:C->M, 73:C->P, r=3)"
+        ],
+        "disjoint_certificate_pairs_1b": [
+          "(25:T->V, 67:L->V, r=0)",
+          "(27:O->Q, 72:O->F, r=2)",
+          "(28:R->P, 73:C->P, r=3)"
+        ]
+      },
+      "m2": {
+        "min_remove": 6,
+        "mfs_size": 18,
+        "m1_lower_bound": 3,
+        "m1_disjoint_pair_lower_bound": 3,
+        "n_minimal_removal_sets": 44,
+        "example_minimal_sets_1b": [
+          [
+            22,
+            25,
+            27,
+            30,
+            68,
+            73
+          ],
+          [
+            22,
+            25,
+            27,
+            64,
+            68,
+            73
+          ],
+          [
+            22,
+            27,
+            30,
+            67,
+            68,
+            73
+          ],
+          [
+            22,
+            27,
+            64,
+            67,
+            68,
+            73
+          ],
+          [
+            25,
+            26,
+            28,
+            29,
+            72,
+            73
+          ]
+        ],
+        "witness": {
+          "removed_1b": [
+            22,
+            25,
+            27,
+            30,
+            68,
+            73
+          ],
+          "retained_count": 18,
+          "k_residues_norm": [
+            1,
+            10,
+            2,
+            1,
+            0,
+            1
+          ],
+          "n_mapped_ct_symbols": 14,
+          "reencrypt_verified_on_retained": true
+        }
+      },
+      "m2_disjoint_iis_lower_bound": 5,
+      "m2_disjoint_iis_sets_1b": [
+        [
+          25,
+          67
+        ],
+        [
+          27,
+          72
+        ],
+        [
+          28,
+          73
+        ],
+        [
+          26,
+          33,
+          68,
+          69
+        ],
+        [
+          23,
+          24,
+          29,
+          30,
+          34,
+          64
+        ]
+      ],
+      "single_letter_substitutions": {
+        "tested_ct_edits": 600,
+        "tested_pt_edits": 600,
+        "m1_ct_rescues": 0,
+        "m2_ct_rescues": 0,
+        "m1_pt_rescues": 0,
+        "m2_pt_rescues": 0,
+        "m2_examples": []
+      }
+    },
+    {
+      "break_interval_1b": "b=72",
+      "is_noslip": false,
+      "m1": {
+        "min_remove": 3,
+        "mfs_size": 21,
+        "independent_lower_bound_disjoint_pairs": 3,
+        "n_minimal_removal_sets": 4,
+        "example_removed_1b": [
+          25,
+          27,
+          73
+        ],
+        "all_conflict_pairs_1b": [
+          "(25:T->V, 67:L->V, r=0)",
+          "(27:O->Q, 72:O->F, r=2)",
+          "(28:R->P, 73:C->P, r=3)",
+          "(70:C->M, 73:C->P, r=3)"
+        ],
+        "disjoint_certificate_pairs_1b": [
+          "(25:T->V, 67:L->V, r=0)",
+          "(27:O->Q, 72:O->F, r=2)",
+          "(28:R->P, 73:C->P, r=3)"
+        ]
+      },
+      "m2": {
+        "min_remove": 6,
+        "mfs_size": 18,
+        "m1_lower_bound": 3,
+        "m1_disjoint_pair_lower_bound": 3,
+        "n_minimal_removal_sets": 44,
+        "example_minimal_sets_1b": [
+          [
+            22,
+            25,
+            27,
+            30,
+            68,
+            73
+          ],
+          [
+            22,
+            25,
+            27,
+            64,
+            68,
+            73
+          ],
+          [
+            22,
+            27,
+            30,
+            67,
+            68,
+            73
+          ],
+          [
+            22,
+            27,
+            64,
+            67,
+            68,
+            73
+          ],
+          [
+            25,
+            26,
+            28,
+            29,
+            72,
+            73
+          ]
+        ],
+        "witness": {
+          "removed_1b": [
+            22,
+            25,
+            27,
+            30,
+            68,
+            73
+          ],
+          "retained_count": 18,
+          "k_residues_norm": [
+            1,
+            10,
+            2,
+            1,
+            0,
+            1
+          ],
+          "n_mapped_ct_symbols": 14,
+          "reencrypt_verified_on_retained": true
+        }
+      },
+      "m2_disjoint_iis_lower_bound": 5,
+      "m2_disjoint_iis_sets_1b": [
+        [
+          25,
+          67
+        ],
+        [
+          27,
+          72
+        ],
+        [
+          28,
+          73
+        ],
+        [
+          26,
+          33,
+          68,
+          69
+        ],
+        [
+          23,
+          24,
+          29,
+          30,
+          34,
+          64
+        ]
+      ],
+      "single_letter_substitutions": {
+        "tested_ct_edits": 600,
+        "tested_pt_edits": 600,
+        "m1_ct_rescues": 0,
+        "m2_ct_rescues": 0,
+        "m1_pt_rescues": 0,
+        "m2_pt_rescues": 0,
+        "m2_examples": []
+      }
+    },
+    {
+      "break_interval_1b": "b=73",
+      "is_noslip": false,
+      "m1": {
+        "min_remove": 2,
+        "mfs_size": 22,
+        "independent_lower_bound_disjoint_pairs": 2,
+        "n_minimal_removal_sets": 2,
+        "example_removed_1b": [
+          25,
+          73
+        ],
+        "all_conflict_pairs_1b": [
+          "(25:T->V, 67:L->V, r=0)",
+          "(28:R->P, 73:C->P, r=3)",
+          "(70:C->M, 73:C->P, r=3)"
+        ],
+        "disjoint_certificate_pairs_1b": [
+          "(25:T->V, 67:L->V, r=0)",
+          "(28:R->P, 73:C->P, r=3)"
+        ]
+      },
+      "m2": {
+        "min_remove": 6,
+        "mfs_size": 18,
+        "m1_lower_bound": 2,
+        "m1_disjoint_pair_lower_bound": 2,
+        "n_minimal_removal_sets": 68,
+        "example_minimal_sets_1b": [
+          [
+            22,
+            25,
+            26,
+            28,
+            29,
+            73
+          ],
+          [
+            22,
+            25,
+            26,
+            29,
+            66,
+            73
+          ],
+          [
+            22,
+            25,
+            28,
+            34,
+            68,
+            73
+          ],
+          [
+            22,
+            25,
+            30,
+            33,
+            68,
+            73
+          ],
+          [
+            22,
+            25,
+            30,
+            34,
+            68,
+            73
+          ]
+        ],
+        "witness": {
+          "removed_1b": [
+            22,
+            25,
+            26,
+            28,
+            29,
+            73
+          ],
+          "retained_count": 18,
+          "k_residues_norm": [
+            3,
+            10,
+            5,
+            4,
+            0,
+            24
+          ],
+          "n_mapped_ct_symbols": 14,
+          "reencrypt_verified_on_retained": true
+        }
+      },
+      "m2_disjoint_iis_lower_bound": 4,
+      "m2_disjoint_iis_sets_1b": [
+        [
+          25,
+          67
+        ],
+        [
+          28,
+          73
+        ],
+        [
+          27,
+          29,
+          32,
+          68,
+          69,
+          74
+        ],
+        [
+          22,
+          30,
+          64,
+          72
+        ]
+      ],
+      "single_letter_substitutions": {
+        "tested_ct_edits": 600,
+        "tested_pt_edits": 600,
+        "m1_ct_rescues": 0,
+        "m2_ct_rescues": 0,
+        "m1_pt_rescues": 0,
+        "m2_pt_rescues": 0,
+        "m2_examples": []
+      }
+    },
+    {
+      "break_interval_1b": "b=74",
+      "is_noslip": false,
+      "m1": {
+        "min_remove": 1,
+        "mfs_size": 23,
+        "independent_lower_bound_disjoint_pairs": 1,
+        "n_minimal_removal_sets": 2,
+        "example_removed_1b": [
+          25
+        ],
+        "all_conflict_pairs_1b": [
+          "(25:T->V, 67:L->V, r=0)"
+        ],
+        "disjoint_certificate_pairs_1b": [
+          "(25:T->V, 67:L->V, r=0)"
+        ]
+      },
+      "m2": {
+        "min_remove": 5,
+        "mfs_size": 19,
+        "m1_lower_bound": 1,
+        "m1_disjoint_pair_lower_bound": 1,
+        "n_minimal_removal_sets": 8,
+        "example_minimal_sets_1b": [
+          [
+            22,
+            25,
+            26,
+            28,
+            29
+          ],
+          [
+            22,
+            30,
+            34,
+            67,
+            68
+          ],
+          [
+            22,
+            34,
+            64,
+            67,
+            68
+          ],
+          [
+            25,
+            26,
+            28,
+            29,
+            72
+          ],
+          [
+            28,
+            30,
+            34,
+            67,
+            68
+          ]
+        ],
+        "witness": {
+          "removed_1b": [
+            22,
+            25,
+            26,
+            28,
+            29
+          ],
+          "retained_count": 19,
+          "k_residues_norm": [
+            13,
+            10,
+            5,
+            4,
+            0,
+            24
+          ],
+          "n_mapped_ct_symbols": 14,
+          "reencrypt_verified_on_retained": true
+        }
+      },
+      "m2_disjoint_iis_lower_bound": 3,
+      "m2_disjoint_iis_sets_1b": [
+        [
+          25,
+          67
+        ],
+        [
+          28,
+          33,
+          34,
+          66,
+          69,
+          72
+        ],
+        [
+          22,
+          24,
+          29,
+          30,
+          64,
+          71
+        ]
+      ],
+      "single_letter_substitutions": {
+        "tested_ct_edits": 600,
+        "tested_pt_edits": 600,
+        "m1_ct_rescues": 46,
+        "m2_ct_rescues": 0,
+        "m1_pt_rescues": 2,
+        "m2_pt_rescues": 0,
+        "m2_examples": []
+      }
+    }
+  ],
+  "k4_physical_ct_deletion": {
+    "tested_deletions_x_phase_modes": 291,
+    "m1_rescues": 35,
+    "m2_rescues": 0
+  },
+  "k4_targeted_block_deletions": {
+    "p6_noslip": {
+      "delete_EAST1_22_25_only": {
+        "removed_count": 4,
+        "m1_feasible": false,
+        "m2_feasible": false
+      },
+      "delete_EAST2_31_34_only": {
+        "removed_count": 4,
+        "m1_feasible": false,
+        "m2_feasible": false
+      },
+      "delete_all_ENE_22_34": {
+        "removed_count": 13,
+        "m1_feasible": true,
+        "m2_feasible": true
+      },
+      "delete_all_BC_64_74": {
+        "removed_count": 11,
+        "m1_feasible": true,
+        "m2_feasible": true
+      }
+    },
+    "p6_d3_between_ENE_BC_b35_64": {
+      "delete_EAST1_22_25_only": {
+        "removed_count": 4,
+        "m1_feasible": false,
+        "m2_feasible": false
+      },
+      "delete_EAST2_31_34_only": {
+        "removed_count": 4,
+        "m1_feasible": false,
+        "m2_feasible": false
+      },
+      "delete_all_ENE_22_34": {
+        "removed_count": 13,
+        "m1_feasible": true,
+        "m2_feasible": true
+      },
+      "delete_all_BC_64_74": {
+        "removed_count": 11,
+        "m1_feasible": true,
+        "m2_feasible": true
+      }
+    }
+  },
+  "composition_shuffles_100": {
+    "p6_noslip_M1": {
+      "k4_value": 2,
+      "n_shuffles": 100,
+      "median": 1.0,
+      "q25_q75": [
+        0.0,
+        2.0
+      ],
+      "min_max": [
+        0,
+        5
+      ],
+      "hist": {
+        "0": 27,
+        "1": 40,
+        "2": 21,
+        "3": 8,
+        "4": 3,
+        "5": 1
+      },
+      "frac_null_le_1": 0.67,
+      "empirical_p_null_ge_k4": 0.3366
+    },
+    "p6_noslip_M2": {
+      "k4_value": 6,
+      "n_shuffles": 100,
+      "median": 4.0,
+      "q25_q75": [
+        3.0,
+        5.0
+      ],
+      "min_max": [
+        2,
+        7
+      ],
+      "hist": {
+        "2": 4,
+        "3": 33,
+        "4": 36,
+        "5": 14,
+        "6": 12,
+        "7": 1
+      },
+      "frac_null_le_1": 0.0,
+      "empirical_p_null_ge_k4": 0.1386
+    },
+    "p6_d3_min_over_breaks_M1": {
+      "k4_value": 1,
+      "n_shuffles": 100,
+      "median": 1.0,
+      "q25_q75": [
+        0.0,
+        1.0
+      ],
+      "min_max": [
+        0,
+        3
+      ],
+      "hist": {
+        "0": 29,
+        "1": 51,
+        "2": 17,
+        "3": 3
+      },
+      "frac_null_le_1": 0.8,
+      "empirical_p_null_ge_k4": 0.7129
+    },
+    "p6_d3_min_over_breaks_M2": {
+      "k4_value": 5,
+      "n_shuffles": 100,
+      "median": 4.0,
+      "q25_q75": [
+        3.0,
+        4.0
+      ],
+      "min_max": [
+        2,
+        6
+      ],
+      "hist": {
+        "2": 10,
+        "3": 37,
+        "4": 36,
+        "5": 13,
+        "6": 4
+      },
+      "frac_null_le_1": 0.0,
+      "empirical_p_null_ge_k4": 0.1782
+    }
+  },
+  "sourced_controls": {
+    "K1_sourced_control": {
+      "length": 63,
+      "exact_matches_under_KRYPTOS_PALIMPSEST": 63,
+      "d_star_true": 0,
+      "planted_1_ct_error_mismatched_1b_positions": [
+        11
+      ],
+      "planted_1_error_causes_phase_shift": false
+    },
+    "CP_documented_typo_control": {
+      "source": "CyrillicProjectorAnnouncement.html + cyrillic.html (verified in cp_reproduction_results.json)",
+      "pos8_1b_observed_typo": "Ъ (expected Ш in ВЫСОЧАЙШИМ)",
+      "pos36_1b_observed_typo": "С (expected Ч in СЧИТАЕТСЯ)",
+      "surrounding_72_chars_intact_at_phase_0": true,
+      "interpretation": "Documented Sanborn typos in Cyrillic Projector are isolated d*=1 local letter substitutions with 0 phase shift, contrasting with the localized +3 mod 6 phase break at 777..780."
+    }
+  },
+  "elapsed_seconds": 107.47
+}

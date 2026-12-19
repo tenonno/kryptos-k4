@@ -1,0 +1,53 @@
+{
+ "streams": {
+  "k123_initials": 163,
+  "k123_initials_noX": 157,
+  "k123_lastletters": 163
+ },
+ "fixed": {
+  "stats": {
+   "books": 3,
+   "windows": 195,
+   "configs_per_window": 552,
+   "hits": 0,
+   "elapsed_sec": 0.0,
+   "threads": 4
+  },
+  "hits": []
+ },
+ "symbolic": {
+  "k123_initials": {
+   "windows_per_map": 67,
+   "num_jobs": 276,
+   "threads": 2,
+   "max_nodes": 2000000,
+   "total_elapsed_sec": 0.0017,
+   "total_sat": 0,
+   "total_unsat": 18492,
+   "total_unknown": 0,
+   "total_nodes": 0
+  },
+  "k123_initials_noX": {
+   "windows_per_map": 61,
+   "num_jobs": 276,
+   "threads": 2,
+   "max_nodes": 2000000,
+   "total_elapsed_sec": 0.0015,
+   "total_sat": 0,
+   "total_unsat": 16836,
+   "total_unknown": 0,
+   "total_nodes": 0
+  },
+  "k123_lastletters": {
+   "windows_per_map": 67,
+   "num_jobs": 276,
+   "threads": 2,
+   "max_nodes": 2000000,
+   "total_elapsed_sec": 0.0014,
+   "total_sat": 0,
+   "total_unsat": 18492,
+   "total_unknown": 0,
+   "total_nodes": 0
+  }
+ }
+}

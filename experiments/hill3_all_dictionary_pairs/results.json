@@ -1,0 +1,273 @@
+{
+  "experiment": "hill3_all_dictionary_pairs",
+  "dataset_manifest_sha256": "b75dbdc3f85e9957",
+  "catalog_alphabets_sha256": "26e9577c5ebbe23f",
+  "threads_used": 4,
+  "total_elapsed_sec": 32.67,
+  "counts_accounting": {
+    "full_cartesian_product_x3_aligns": 53058222363,
+    "bucket_0_diagonal_shared_prior": 398967,
+    "bucket_1_kryptos_one_side_prior": 797928,
+    "bucket_2_sculpture78_x_dict_prior": 62219898,
+    "bucket_3_new_non_sculpture_dict_x_dict": 52994805570,
+    "sum_check_matches_full_cartesian": true
+  },
+  "oracles": [
+    {
+      "label": "oracle_k4",
+      "subset_size": 60,
+      "settings_checked": 10800,
+      "bf_gf2": 1,
+      "sig_gf2": 1,
+      "bf_inv_z26": 0,
+      "sig_inv_z26": 0,
+      "discrepancies": 0,
+      "passed": true
+    },
+    {
+      "label": "oracle_planted_1",
+      "subset_size": 60,
+      "settings_checked": 10800,
+      "bf_gf2": 5,
+      "sig_gf2": 5,
+      "bf_inv_z26": 1,
+      "sig_inv_z26": 1,
+      "discrepancies": 0,
+      "passed": true
+    }
+  ],
+  "prior_bucket_exact_crosscheck": {
+    "expected_sculpture_x_dict_gf2": 10862,
+    "observed_sculpture_x_dict_gf2": 10862,
+    "matched_exact": true
+  },
+  "blind_planted_positives": {
+    "n_planted": 6,
+    "recovered_count": 6,
+    "mean_witness_pairs_in_53B": 1.0,
+    "mean_distinct_plaintexts": 1.0,
+    "cases": [
+      {
+        "case_id": 1,
+        "align": 0,
+        "true_pt_rep_word": "PARKING",
+        "true_ct_rep_word": "OCEANARIA",
+        "elapsed_sec": 2.8541,
+        "gf2_survivors_in_53B": 36232873,
+        "gf13_r0_survivors_in_53B": 4130,
+        "witness_pairs_in_53B": 1,
+        "distinct_block_plaintexts": 1,
+        "hidden_defined_chars": 72,
+        "true_hidden_english_recovered": true
+      },
+      {
+        "case_id": 2,
+        "align": 1,
+        "true_pt_rep_word": "MIGRATORY",
+        "true_ct_rep_word": "MEALIER",
+        "elapsed_sec": 4.6751,
+        "gf2_survivors_in_53B": 65452848,
+        "gf13_r0_survivors_in_53B": 24589,
+        "witness_pairs_in_53B": 1,
+        "distinct_block_plaintexts": 1,
+        "hidden_defined_chars": 72,
+        "true_hidden_english_recovered": true
+      },
+      {
+        "case_id": 3,
+        "align": 2,
+        "true_pt_rep_word": "GRADATING",
+        "true_ct_rep_word": "SCRIPTWRITER",
+        "elapsed_sec": 3.7716,
+        "gf2_survivors_in_53B": 44392138,
+        "gf13_r0_survivors_in_53B": 92460,
+        "witness_pairs_in_53B": 1,
+        "distinct_block_plaintexts": 1,
+        "hidden_defined_chars": 69,
+        "true_hidden_english_recovered": true
+      },
+      {
+        "case_id": 4,
+        "align": 0,
+        "true_pt_rep_word": "BESTIARIES",
+        "true_ct_rep_word": "AUDITOR",
+        "elapsed_sec": 3.7644,
+        "gf2_survivors_in_53B": 45210147,
+        "gf13_r0_survivors_in_53B": 4595,
+        "witness_pairs_in_53B": 1,
+        "distinct_block_plaintexts": 1,
+        "hidden_defined_chars": 72,
+        "true_hidden_english_recovered": true
+      },
+      {
+        "case_id": 5,
+        "align": 1,
+        "true_pt_rep_word": "FUMIGATING",
+        "true_ct_rep_word": "KAISERIN",
+        "elapsed_sec": 5.5699,
+        "gf2_survivors_in_53B": 77052596,
+        "gf13_r0_survivors_in_53B": 26023,
+        "witness_pairs_in_53B": 1,
+        "distinct_block_plaintexts": 1,
+        "hidden_defined_chars": 72,
+        "true_hidden_english_recovered": true
+      },
+      {
+        "case_id": 6,
+        "align": 2,
+        "true_pt_rep_word": "LOVELILY",
+        "true_ct_rep_word": "STARFISHES",
+        "elapsed_sec": 1.5864,
+        "gf2_survivors_in_53B": 18088990,
+        "gf13_r0_survivors_in_53B": 2309,
+        "witness_pairs_in_53B": 1,
+        "distinct_block_plaintexts": 1,
+        "hidden_defined_chars": 69,
+        "true_hidden_english_recovered": true
+      }
+    ]
+  },
+  "k4_full_53B_sweep": {
+    "elapsed_sec": 0.9718,
+    "unique_ct_sigs": [
+      9498,
+      10796,
+      14920
+    ],
+    "unique_pt_sigs": [
+      6244,
+      6244,
+      6244
+    ],
+    "total": {
+      "gf2": 9798766,
+      "gf13_r0": 1613,
+      "gf13_all3": 0,
+      "inv_z26": 0
+    },
+    "buckets": {
+      "diagonal_shared": {
+        "gf2": 71,
+        "gf13_r0": 0,
+        "gf13_all3": 0,
+        "inv_z26": 0
+      },
+      "kryptos_one_side": {
+        "gf2": 65,
+        "gf13_r0": 0,
+        "gf13_all3": 0,
+        "inv_z26": 0
+      },
+      "sculpture_x_dict": {
+        "gf2": 10862,
+        "gf13_r0": 0,
+        "gf13_all3": 0,
+        "inv_z26": 0
+      },
+      "new_dict_x_dict": {
+        "gf2": 9787768,
+        "gf13_r0": 1613,
+        "gf13_all3": 0,
+        "inv_z26": 0
+      }
+    },
+    "verified_witnesses": []
+  },
+  "shuffle_negative_controls": {
+    "n_shuffles": 5,
+    "seed": 2026120795,
+    "mean_total_gf2": 17062338.4,
+    "total_gf13_r0_across_5": 11832,
+    "total_gf13_all3_across_5": 0,
+    "total_inv_z26_across_5": 0,
+    "shuffles": [
+      {
+        "shuffle_id": 1,
+        "elapsed_sec": 1.802,
+        "total": {
+          "gf2": 18613985,
+          "gf13_r0": 2884,
+          "gf13_all3": 0,
+          "inv_z26": 0
+        },
+        "new_dict_x_dict": {
+          "gf2": 18593226,
+          "gf13_r0": 2880,
+          "gf13_all3": 0,
+          "inv_z26": 0
+        },
+        "verified_witnesses": []
+      },
+      {
+        "shuffle_id": 2,
+        "elapsed_sec": 1.4224,
+        "total": {
+          "gf2": 13123691,
+          "gf13_r0": 1826,
+          "gf13_all3": 0,
+          "inv_z26": 0
+        },
+        "new_dict_x_dict": {
+          "gf2": 13105682,
+          "gf13_r0": 1823,
+          "gf13_all3": 0,
+          "inv_z26": 0
+        },
+        "verified_witnesses": []
+      },
+      {
+        "shuffle_id": 3,
+        "elapsed_sec": 1.5911,
+        "total": {
+          "gf2": 13682185,
+          "gf13_r0": 1696,
+          "gf13_all3": 0,
+          "inv_z26": 0
+        },
+        "new_dict_x_dict": {
+          "gf2": 13669073,
+          "gf13_r0": 1696,
+          "gf13_all3": 0,
+          "inv_z26": 0
+        },
+        "verified_witnesses": []
+      },
+      {
+        "shuffle_id": 4,
+        "elapsed_sec": 1.8646,
+        "total": {
+          "gf2": 20978421,
+          "gf13_r0": 3248,
+          "gf13_all3": 0,
+          "inv_z26": 0
+        },
+        "new_dict_x_dict": {
+          "gf2": 20958089,
+          "gf13_r0": 3242,
+          "gf13_all3": 0,
+          "inv_z26": 0
+        },
+        "verified_witnesses": []
+      },
+      {
+        "shuffle_id": 5,
+        "elapsed_sec": 1.8594,
+        "total": {
+          "gf2": 18913410,
+          "gf13_r0": 2178,
+          "gf13_all3": 0,
+          "inv_z26": 0
+        },
+        "new_dict_x_dict": {
+          "gf2": 18890039,
+          "gf13_r0": 2176,
+          "gf13_all3": 0,
+          "inv_z26": 0
+        },
+        "verified_witnesses": []
+      }
+    ]
+  },
+  "newly_recovered_k4_letters": 0,
+  "evidence": "exact"
+}

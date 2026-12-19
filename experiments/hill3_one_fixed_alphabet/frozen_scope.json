@@ -1,0 +1,17 @@
+{
+  "experiment": "hill3_one_fixed_alphabet",
+  "model": "Direct 3x3 invertible affine Hill with KRYPTOS fixed on one side and the other from the identical 132,989 frozen keyword-mixed alphabets (both PT_fixed_KRY and CT_fixed_KRY, all 3 alignments, partial blocks included; no transposition or tuning).",
+  "alphabets_sha256_matches_hill3_keyword_prediction": "26e9577c5ebbe23f",
+  "counts_accounting": {
+    "raw_total_settings": 797934,
+    "already_certified_skipped": 12,
+    "already_certified_breakdown": {
+      "KRY_KRY_both_roles_3_aligns": "6 raw settings (3 unique pairs) already certified ZERO in hill3_keyword_prediction and w1_hill3_trans_exact",
+      "KRY_STD_and_STD_KRY_3_aligns": "6 raw settings already certified ZERO in w1_hill3_trans_exact",
+      "H45_and_H73_note": "H45 probed only a small ~17-keyword subset; H73 used ENABLE1 only as outer Vig/Beau key with 3 shared Hill alphabets (0 overlap with distinct KRY+dict pairs). Only the 12 exact-certified (KRY,KRY)/(KRY,STD)/(STD,KRY) settings are skipped."
+    },
+    "newly_tested_settings": 797922,
+    "unknown_within_bounded_scope": 0,
+    "outside_bounded_scope": "Arbitrary 26! x 26! distinct letter permutations remain outside this bounded scope."
+  }
+}

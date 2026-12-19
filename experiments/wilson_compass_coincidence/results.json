@@ -1,0 +1,60 @@
+{
+  "v_position": 25,
+  "qq_positions": [
+    26,
+    27
+  ],
+  "nine": {
+    "planted": {
+      "immediately_after": true,
+      "either_neighbor": true,
+      "within_one": true,
+      "overlap_rose": true
+    },
+    "events": {
+      "immediately_after": {
+        "hits": 1,
+        "total": 89,
+        "fraction": "1/89",
+        "percent": 1.1236
+      },
+      "either_neighbor": {
+        "hits": 2,
+        "total": 89,
+        "fraction": "2/89",
+        "percent": 2.2472
+      },
+      "within_one": {
+        "hits": 3,
+        "total": 89,
+        "fraction": "3/89",
+        "percent": 3.3708
+      },
+      "overlap_rose": {
+        "hits": 12,
+        "total": 89,
+        "fraction": "12/89",
+        "percent": 13.4831
+      }
+    }
+  },
+  "thirteen": {
+    "planted": {
+      "either_matching_direction_within_one": true
+    },
+    "events": {
+      "either_matching_direction_within_one": {
+        "hits": 7,
+        "total": 85,
+        "fraction": "7/85",
+        "percent": 8.2353
+      }
+    }
+  },
+  "independent_eight_directions_and_after": {
+    "hits": 1,
+    "total": 712,
+    "fraction": "1/712",
+    "percent": 0.1404
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "w1": {
+    "part": "W1: Weltzeituhr 1969-1990 City Rings & Keywords (Direct + Unknown-T IoC)",
+    "elapsed_sec": 0.26,
+    "total_evals": 51975,
+    "best_direct": {
+      "score": 6,
+      "desc": "Ring_EN_CW[147] STD/vig"
+    },
+    "best_intermediate_ioc": {
+      "ioc": 0.05326,
+      "desc": "Ring_DE_CCW[191] KRY/beau",
+      "has_crib": false
+    }
+  },
+  "w2": {
+    "part": "W2: Weltzeituhr 24-Hour Rotating Dial & Timezone Offset Keystreams",
+    "elapsed_sec": 3.02,
+    "n_streams": 1344,
+    "total_evals": 72576,
+    "best": {
+      "score": 15,
+      "cv": 2,
+      "desc": "div6_h14_CW STD/beau/p=12"
+    }
+  },
+  "w3": {
+    "part": "W3: Weltzeituhr 24-Facet Cylinder Transpositions (Timezone/City-Alpha/Antipodal)",
+    "elapsed_sec": 6.16,
+    "n_perms": 848,
+    "total_evals": 122112,
+    "best_full": {
+      "score": 16,
+      "cv": 5,
+      "desc": "Cyl_start_CCW_orig9_col_down STD/beau/p=11/Sub->Tr"
+    },
+    "best_cv": {
+      "score": 11,
+      "cv": 6,
+      "desc": "Cyl_start_CCW_orig11_col_up_inv KRY/beau/p=3/Sub->Tr"
+    }
+  }
+}

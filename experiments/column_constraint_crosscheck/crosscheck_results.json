@@ -1,0 +1,1061 @@
+{
+  "meta": {
+    "total_elapsed_sec": 220.536,
+    "per_case_time_limit_ms": 120000,
+    "per_case_node_limit": 1000000000,
+    "max_cores": 1
+  },
+  "tiny_analog_verification": {
+    "total_bf_vs_sentinel_checks": 60,
+    "exact_agreements": 60,
+    "positive_witnesses_verified": 24,
+    "unsat_counterexamples_verified": 24,
+    "layer_swap_checks_count": 12,
+    "layer_swap_all_matched": true,
+    "layer_swap_unsat_count": 8,
+    "layer_swap_checks": [
+      {
+        "planted": {
+          "sub_on_ct": false,
+          "invert": false
+        },
+        "tested": {
+          "sub_on_ct": false,
+          "invert": true
+        },
+        "brute_force": "SAT",
+        "sentinel": "SAT",
+        "match": true
+      },
+      {
+        "planted": {
+          "sub_on_ct": false,
+          "invert": false
+        },
+        "tested": {
+          "sub_on_ct": true,
+          "invert": false
+        },
+        "brute_force": "UNSAT",
+        "sentinel": "UNSAT",
+        "match": true
+      },
+      {
+        "planted": {
+          "sub_on_ct": false,
+          "invert": false
+        },
+        "tested": {
+          "sub_on_ct": true,
+          "invert": true
+        },
+        "brute_force": "UNSAT",
+        "sentinel": "UNSAT",
+        "match": true
+      },
+      {
+        "planted": {
+          "sub_on_ct": true,
+          "invert": false
+        },
+        "tested": {
+          "sub_on_ct": false,
+          "invert": false
+        },
+        "brute_force": "UNSAT",
+        "sentinel": "UNSAT",
+        "match": true
+      },
+      {
+        "planted": {
+          "sub_on_ct": true,
+          "invert": false
+        },
+        "tested": {
+          "sub_on_ct": false,
+          "invert": true
+        },
+        "brute_force": "UNSAT",
+        "sentinel": "UNSAT",
+        "match": true
+      },
+      {
+        "planted": {
+          "sub_on_ct": true,
+          "invert": false
+        },
+        "tested": {
+          "sub_on_ct": true,
+          "invert": true
+        },
+        "brute_force": "SAT",
+        "sentinel": "SAT",
+        "match": true
+      },
+      {
+        "planted": {
+          "sub_on_ct": false,
+          "invert": true
+        },
+        "tested": {
+          "sub_on_ct": false,
+          "invert": false
+        },
+        "brute_force": "SAT",
+        "sentinel": "SAT",
+        "match": true
+      },
+      {
+        "planted": {
+          "sub_on_ct": false,
+          "invert": true
+        },
+        "tested": {
+          "sub_on_ct": true,
+          "invert": false
+        },
+        "brute_force": "UNSAT",
+        "sentinel": "UNSAT",
+        "match": true
+      },
+      {
+        "planted": {
+          "sub_on_ct": false,
+          "invert": true
+        },
+        "tested": {
+          "sub_on_ct": true,
+          "invert": true
+        },
+        "brute_force": "UNSAT",
+        "sentinel": "UNSAT",
+        "match": true
+      },
+      {
+        "planted": {
+          "sub_on_ct": true,
+          "invert": true
+        },
+        "tested": {
+          "sub_on_ct": false,
+          "invert": false
+        },
+        "brute_force": "UNSAT",
+        "sentinel": "UNSAT",
+        "match": true
+      },
+      {
+        "planted": {
+          "sub_on_ct": true,
+          "invert": true
+        },
+        "tested": {
+          "sub_on_ct": false,
+          "invert": true
+        },
+        "brute_force": "UNSAT",
+        "sentinel": "UNSAT",
+        "match": true
+      },
+      {
+        "planted": {
+          "sub_on_ct": true,
+          "invert": true
+        },
+        "tested": {
+          "sub_on_ct": true,
+          "invert": false
+        },
+        "brute_force": "SAT",
+        "sentinel": "SAT",
+        "match": true
+      }
+    ],
+    "details_count": 24
+  },
+  "distributions_by_case_kind": {
+    "positive_97": {
+      "SAT": 8,
+      "UNSAT": 0,
+      "UNKNOWN": 0
+    },
+    "null_shuffle_97": {
+      "SAT": 0,
+      "UNSAT": 7,
+      "UNKNOWN": 1
+    },
+    "real_k4": {
+      "SAT": 0,
+      "UNSAT": 7,
+      "UNKNOWN": 1
+    }
+  },
+  "distributions_by_invert": {
+    "invert_false": {
+      "positive_97": {
+        "SAT": 4,
+        "UNSAT": 0,
+        "UNKNOWN": 0
+      },
+      "null_shuffle_97": {
+        "SAT": 0,
+        "UNSAT": 4,
+        "UNKNOWN": 0
+      },
+      "real_k4": {
+        "SAT": 0,
+        "UNSAT": 4,
+        "UNKNOWN": 0
+      }
+    },
+    "invert_true": {
+      "positive_97": {
+        "SAT": 4,
+        "UNSAT": 0,
+        "UNKNOWN": 0
+      },
+      "null_shuffle_97": {
+        "SAT": 0,
+        "UNSAT": 3,
+        "UNKNOWN": 1
+      },
+      "real_k4": {
+        "SAT": 0,
+        "UNSAT": 3,
+        "UNKNOWN": 1
+      }
+    }
+  },
+  "large_97_results": [
+    {
+      "tuple_id": "W78_T1",
+      "params": {
+        "tuple_id": "W78_T1",
+        "w1": 7,
+        "w2": 8,
+        "alphabet": "KRYPTOS",
+        "mode": 0,
+        "mode_name": "vig",
+        "period": 6,
+        "sub_on_ct": false,
+        "invert": false
+      },
+      "planted_truth": {
+        "order_a": [
+          2,
+          3,
+          6,
+          1,
+          5,
+          4,
+          0
+        ],
+        "order_b": [
+          3,
+          2,
+          4,
+          1,
+          7,
+          5,
+          0,
+          6
+        ],
+        "key": "DCNZRE"
+      },
+      "cases": {
+        "positive_97": {
+          "status": "SAT",
+          "stop_reason": "witness_found",
+          "solutions": 1,
+          "outer_states": 686,
+          "nodes": 1370,
+          "elapsed_ms": 0,
+          "witness": {
+            "order_a": [
+              2,
+              3,
+              6,
+              1,
+              5,
+              4,
+              0
+            ],
+            "order_b": [
+              7,
+              2,
+              4,
+              6,
+              3,
+              5,
+              0,
+              1
+            ],
+            "key_nums": [
+              10,
+              9,
+              19,
+              25,
+              1,
+              11
+            ],
+            "key_str": "DCNZRE"
+          },
+          "witness_independently_verified": true
+        },
+        "null_shuffle_97": {
+          "status": "UNSAT",
+          "stop_reason": "exhausted",
+          "solutions": 0,
+          "outer_states": 3360,
+          "nodes": 8166,
+          "elapsed_ms": 0,
+          "witness": null,
+          "witness_independently_verified": null
+        },
+        "real_k4": {
+          "status": "UNSAT",
+          "stop_reason": "exhausted",
+          "solutions": 0,
+          "outer_states": 3360,
+          "nodes": 7261,
+          "elapsed_ms": 1,
+          "witness": null,
+          "witness_independently_verified": null
+        }
+      }
+    },
+    {
+      "tuple_id": "W78_T2",
+      "params": {
+        "tuple_id": "W78_T2",
+        "w1": 7,
+        "w2": 8,
+        "alphabet": "STD",
+        "mode": 1,
+        "mode_name": "beau",
+        "period": 7,
+        "sub_on_ct": true,
+        "invert": true
+      },
+      "planted_truth": {
+        "order_a": [
+          2,
+          3,
+          4,
+          0,
+          1,
+          6,
+          5
+        ],
+        "order_b": [
+          2,
+          6,
+          4,
+          7,
+          1,
+          3,
+          5,
+          0
+        ],
+        "key": "BWFZBKH"
+      },
+      "cases": {
+        "positive_97": {
+          "status": "SAT",
+          "stop_reason": "witness_found",
+          "solutions": 1,
+          "outer_states": 1730,
+          "nodes": 14133,
+          "elapsed_ms": 1,
+          "witness": {
+            "order_a": [
+              2,
+              3,
+              4,
+              0,
+              1,
+              6,
+              5
+            ],
+            "order_b": [
+              2,
+              6,
+              4,
+              7,
+              1,
+              3,
+              5,
+              0
+            ],
+            "key_nums": [
+              1,
+              22,
+              5,
+              25,
+              1,
+              0,
+              7
+            ],
+            "key_str": "BWFZBAH"
+          },
+          "witness_independently_verified": true
+        },
+        "null_shuffle_97": {
+          "status": "UNSAT",
+          "stop_reason": "exhausted",
+          "solutions": 0,
+          "outer_states": 5040,
+          "nodes": 37817,
+          "elapsed_ms": 3,
+          "witness": null,
+          "witness_independently_verified": null
+        },
+        "real_k4": {
+          "status": "UNSAT",
+          "stop_reason": "exhausted",
+          "solutions": 0,
+          "outer_states": 5040,
+          "nodes": 39085,
+          "elapsed_ms": 6,
+          "witness": null,
+          "witness_independently_verified": null
+        }
+      }
+    },
+    {
+      "tuple_id": "W89_T1",
+      "params": {
+        "tuple_id": "W89_T1",
+        "w1": 8,
+        "w2": 9,
+        "alphabet": "STD",
+        "mode": 0,
+        "mode_name": "vig",
+        "period": 7,
+        "sub_on_ct": true,
+        "invert": false
+      },
+      "planted_truth": {
+        "order_a": [
+          5,
+          4,
+          3,
+          7,
+          1,
+          0,
+          6,
+          2
+        ],
+        "order_b": [
+          2,
+          1,
+          0,
+          3,
+          4,
+          6,
+          8,
+          7,
+          5
+        ],
+        "key": "TADUWNR"
+      },
+      "cases": {
+        "positive_97": {
+          "status": "SAT",
+          "stop_reason": "witness_found",
+          "solutions": 1,
+          "outer_states": 16546,
+          "nodes": 127785,
+          "elapsed_ms": 12,
+          "witness": {
+            "order_a": [
+              5,
+              4,
+              3,
+              7,
+              1,
+              0,
+              6,
+              2
+            ],
+            "order_b": [
+              5,
+              1,
+              0,
+              3,
+              4,
+              6,
+              8,
+              2,
+              7
+            ],
+            "key_nums": [
+              19,
+              0,
+              3,
+              20,
+              22,
+              13,
+              17
+            ],
+            "key_str": "TADUWNR"
+          },
+          "witness_independently_verified": true
+        },
+        "null_shuffle_97": {
+          "status": "UNSAT",
+          "stop_reason": "exhausted",
+          "solutions": 0,
+          "outer_states": 39480,
+          "nodes": 345445,
+          "elapsed_ms": 42,
+          "witness": null,
+          "witness_independently_verified": null
+        },
+        "real_k4": {
+          "status": "UNSAT",
+          "stop_reason": "exhausted",
+          "solutions": 0,
+          "outer_states": 39480,
+          "nodes": 344691,
+          "elapsed_ms": 33,
+          "witness": null,
+          "witness_independently_verified": null
+        }
+      }
+    },
+    {
+      "tuple_id": "W89_T2",
+      "params": {
+        "tuple_id": "W89_T2",
+        "w1": 8,
+        "w2": 9,
+        "alphabet": "KRYPTOS",
+        "mode": 2,
+        "mode_name": "var",
+        "period": 6,
+        "sub_on_ct": false,
+        "invert": true
+      },
+      "planted_truth": {
+        "order_a": [
+          6,
+          1,
+          2,
+          5,
+          3,
+          4,
+          0,
+          7
+        ],
+        "order_b": [
+          0,
+          4,
+          7,
+          8,
+          2,
+          1,
+          5,
+          3,
+          6
+        ],
+        "key": "TTFXMO"
+      },
+      "cases": {
+        "positive_97": {
+          "status": "SAT",
+          "stop_reason": "witness_found",
+          "solutions": 1,
+          "outer_states": 31161,
+          "nodes": 1405394,
+          "elapsed_ms": 117,
+          "witness": {
+            "order_a": [
+              6,
+              1,
+              2,
+              5,
+              3,
+              4,
+              0,
+              7
+            ],
+            "order_b": [
+              0,
+              4,
+              7,
+              8,
+              2,
+              1,
+              5,
+              3,
+              6
+            ],
+            "key_nums": [
+              4,
+              4,
+              12,
+              24,
+              18,
+              5
+            ],
+            "key_str": "TTFXMO"
+          },
+          "witness_independently_verified": true
+        },
+        "null_shuffle_97": {
+          "status": "UNSAT",
+          "stop_reason": "exhausted",
+          "solutions": 0,
+          "outer_states": 40320,
+          "nodes": 1741473,
+          "elapsed_ms": 142,
+          "witness": null,
+          "witness_independently_verified": null
+        },
+        "real_k4": {
+          "status": "UNSAT",
+          "stop_reason": "exhausted",
+          "solutions": 0,
+          "outer_states": 40320,
+          "nodes": 1729851,
+          "elapsed_ms": 165,
+          "witness": null,
+          "witness_independently_verified": null
+        }
+      }
+    },
+    {
+      "tuple_id": "W910_T1",
+      "params": {
+        "tuple_id": "W910_T1",
+        "w1": 9,
+        "w2": 10,
+        "alphabet": "KRYPTOS",
+        "mode": 1,
+        "mode_name": "beau",
+        "period": 7,
+        "sub_on_ct": false,
+        "invert": false
+      },
+      "planted_truth": {
+        "order_a": [
+          2,
+          8,
+          0,
+          3,
+          6,
+          1,
+          4,
+          7,
+          5
+        ],
+        "order_b": [
+          4,
+          7,
+          1,
+          0,
+          8,
+          5,
+          9,
+          2,
+          3,
+          6
+        ],
+        "key": "BWAOENG"
+      },
+      "cases": {
+        "positive_97": {
+          "status": "SAT",
+          "stop_reason": "witness_found",
+          "solutions": 1,
+          "outer_states": 5274,
+          "nodes": 881777,
+          "elapsed_ms": 62,
+          "witness": {
+            "order_a": [
+              2,
+              8,
+              0,
+              3,
+              6,
+              1,
+              4,
+              7,
+              5
+            ],
+            "order_b": [
+              6,
+              8,
+              1,
+              0,
+              5,
+              7,
+              9,
+              2,
+              4,
+              3
+            ],
+            "key_nums": [
+              8,
+              23,
+              7,
+              5,
+              11,
+              19,
+              13
+            ],
+            "key_str": "BWAOENG"
+          },
+          "witness_independently_verified": true
+        },
+        "null_shuffle_97": {
+          "status": "UNSAT",
+          "stop_reason": "exhausted",
+          "solutions": 0,
+          "outer_states": 25704,
+          "nodes": 2650277,
+          "elapsed_ms": 191,
+          "witness": null,
+          "witness_independently_verified": null
+        },
+        "real_k4": {
+          "status": "UNSAT",
+          "stop_reason": "exhausted",
+          "solutions": 0,
+          "outer_states": 25704,
+          "nodes": 2633603,
+          "elapsed_ms": 197,
+          "witness": null,
+          "witness_independently_verified": null
+        }
+      }
+    },
+    {
+      "tuple_id": "W910_T2",
+      "params": {
+        "tuple_id": "W910_T2",
+        "w1": 9,
+        "w2": 10,
+        "alphabet": "STD",
+        "mode": 0,
+        "mode_name": "vig",
+        "period": 6,
+        "sub_on_ct": true,
+        "invert": true
+      },
+      "planted_truth": {
+        "order_a": [
+          4,
+          7,
+          6,
+          2,
+          8,
+          3,
+          5,
+          1,
+          0
+        ],
+        "order_b": [
+          1,
+          6,
+          3,
+          5,
+          9,
+          0,
+          4,
+          2,
+          7,
+          8
+        ],
+        "key": "XCWKZD"
+      },
+      "cases": {
+        "positive_97": {
+          "status": "SAT",
+          "stop_reason": "witness_found",
+          "solutions": 1,
+          "outer_states": 195474,
+          "nodes": 11416199,
+          "elapsed_ms": 859,
+          "witness": {
+            "order_a": [
+              4,
+              7,
+              6,
+              2,
+              8,
+              3,
+              5,
+              1,
+              0
+            ],
+            "order_b": [
+              1,
+              6,
+              3,
+              5,
+              9,
+              0,
+              4,
+              2,
+              7,
+              8
+            ],
+            "key_nums": [
+              23,
+              2,
+              22,
+              10,
+              25,
+              3
+            ],
+            "key_str": "XCWKZD"
+          },
+          "witness_independently_verified": true
+        },
+        "null_shuffle_97": {
+          "status": "UNSAT",
+          "stop_reason": "exhausted",
+          "solutions": 0,
+          "outer_states": 362880,
+          "nodes": 20648551,
+          "elapsed_ms": 1479,
+          "witness": null,
+          "witness_independently_verified": null
+        },
+        "real_k4": {
+          "status": "UNSAT",
+          "stop_reason": "exhausted",
+          "solutions": 0,
+          "outer_states": 362880,
+          "nodes": 21102361,
+          "elapsed_ms": 1508,
+          "witness": null,
+          "witness_independently_verified": null
+        }
+      }
+    },
+    {
+      "tuple_id": "W1011_T1",
+      "params": {
+        "tuple_id": "W1011_T1",
+        "w1": 10,
+        "w2": 11,
+        "alphabet": "STD",
+        "mode": 2,
+        "mode_name": "var",
+        "period": 8,
+        "sub_on_ct": true,
+        "invert": false
+      },
+      "planted_truth": {
+        "order_a": [
+          1,
+          3,
+          5,
+          4,
+          7,
+          6,
+          2,
+          0,
+          9,
+          8
+        ],
+        "order_b": [
+          3,
+          5,
+          1,
+          9,
+          2,
+          8,
+          7,
+          10,
+          6,
+          0,
+          4
+        ],
+        "key": "UQTMILAA"
+      },
+      "cases": {
+        "positive_97": {
+          "status": "SAT",
+          "stop_reason": "witness_found",
+          "solutions": 1,
+          "outer_states": 16430,
+          "nodes": 2220670,
+          "elapsed_ms": 285,
+          "witness": {
+            "order_a": [
+              1,
+              3,
+              5,
+              4,
+              7,
+              6,
+              2,
+              0,
+              9,
+              8
+            ],
+            "order_b": [
+              8,
+              7,
+              1,
+              9,
+              5,
+              4,
+              3,
+              10,
+              6,
+              2,
+              0
+            ],
+            "key_nums": [
+              20,
+              16,
+              19,
+              12,
+              8,
+              11,
+              0,
+              0
+            ],
+            "key_str": "UQTMILAA"
+          },
+          "witness_independently_verified": true
+        },
+        "null_shuffle_97": {
+          "status": "UNSAT",
+          "stop_reason": "exhausted",
+          "solutions": 0,
+          "outer_states": 31104,
+          "nodes": 3771275,
+          "elapsed_ms": 458,
+          "witness": null,
+          "witness_independently_verified": null
+        },
+        "real_k4": {
+          "status": "UNSAT",
+          "stop_reason": "exhausted",
+          "solutions": 0,
+          "outer_states": 31104,
+          "nodes": 3730753,
+          "elapsed_ms": 495,
+          "witness": null,
+          "witness_independently_verified": null
+        }
+      }
+    },
+    {
+      "tuple_id": "W1011_T2",
+      "params": {
+        "tuple_id": "W1011_T2",
+        "w1": 10,
+        "w2": 11,
+        "alphabet": "KRYPTOS",
+        "mode": 0,
+        "mode_name": "vig",
+        "period": 7,
+        "sub_on_ct": false,
+        "invert": true
+      },
+      "planted_truth": {
+        "order_a": [
+          7,
+          0,
+          2,
+          5,
+          4,
+          3,
+          6,
+          9,
+          1,
+          8
+        ],
+        "order_b": [
+          1,
+          10,
+          2,
+          7,
+          6,
+          5,
+          8,
+          3,
+          4,
+          9,
+          0
+        ],
+        "key": "SXTCRIW"
+      },
+      "cases": {
+        "positive_97": {
+          "status": "SAT",
+          "stop_reason": "witness_found",
+          "solutions": 1,
+          "outer_states": 2547635,
+          "nodes": 883431627,
+          "elapsed_ms": 67125,
+          "witness": {
+            "order_a": [
+              7,
+              0,
+              2,
+              5,
+              4,
+              3,
+              6,
+              9,
+              1,
+              8
+            ],
+            "order_b": [
+              1,
+              10,
+              2,
+              7,
+              6,
+              5,
+              8,
+              3,
+              4,
+              9,
+              0
+            ],
+            "key_nums": [
+              6,
+              24,
+              4,
+              9,
+              1,
+              15,
+              23
+            ],
+            "key_str": "SXTCRIW"
+          },
+          "witness_independently_verified": true
+        },
+        "null_shuffle_97": {
+          "status": "UNKNOWN",
+          "stop_reason": "node_limit",
+          "solutions": 0,
+          "outer_states": 3028039,
+          "nodes": 1000000000,
+          "elapsed_ms": 70701,
+          "witness": null,
+          "witness_independently_verified": null
+        },
+        "real_k4": {
+          "status": "UNKNOWN",
+          "stop_reason": "node_limit",
+          "solutions": 0,
+          "outer_states": 3013878,
+          "nodes": 1000000000,
+          "elapsed_ms": 75686,
+          "witness": null,
+          "witness_independently_verified": null
+        }
+      }
+    }
+  ]
+}

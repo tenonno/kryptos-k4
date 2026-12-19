@@ -1,0 +1,891 @@
+{
+  "protocol_ref": "experiments/running_key_followup/token_prior/PROTOCOL.md",
+  "max_threads": 2,
+  "small_alphabet_oracle": {
+    "alphabet_size": 4,
+    "seq_len": 5,
+    "enumerated_sequences": 1024,
+    "order0_total_prob": 1.0,
+    "order1_total_prob": 1.0,
+    "passed": true
+  },
+  "word_len_structural_analysis": {
+    "n_unique_variants_asserted": 15,
+    "k4_min_max_word_len_bc": 20,
+    "k4_min_max_word_len_ene": 20,
+    "k4_min_max_word_len_24": 20,
+    "k4_min_count_ge_15_in_24": 4,
+    "k4_min_count_ge_20_in_24": 2,
+    "per_work_empirical_comparison": {
+      "smith_tut": {
+        "total_words": 21523,
+        "book_max_word_len_clamped26": 18,
+        "frac_words_ge_15": 0.001254,
+        "frac_words_ge_20": 0.0,
+        "frac_24win_max_ge_k4_minmax24": 0.0,
+        "frac_24win_cnt_ge15_ge_k4_min": 0.0,
+        "frac_24win_cnt_ge20_ge_k4_min": 0.0,
+        "median_24win_max_len": 11,
+        "p99_24win_max_len": 16
+      },
+      "wells_worlds": {
+        "total_words": 60354,
+        "book_max_word_len_clamped26": 20,
+        "frac_words_ge_15": 0.000497,
+        "frac_words_ge_20": 3.3e-05,
+        "frac_24win_max_ge_k4_minmax24": 0.000797,
+        "frac_24win_cnt_ge15_ge_k4_min": 0.0,
+        "frac_24win_cnt_ge20_ge_k4_min": 0.0,
+        "median_24win_max_len": 10,
+        "p99_24win_max_len": 15
+      },
+      "stevenson_treasure": {
+        "total_words": 69089,
+        "book_max_word_len_clamped26": 16,
+        "frac_words_ge_15": 4.3e-05,
+        "frac_words_ge_20": 0.0,
+        "frac_24win_max_ge_k4_minmax24": 0.0,
+        "frac_24win_cnt_ge15_ge_k4_min": 0.0,
+        "frac_24win_cnt_ge20_ge_k4_min": 0.0,
+        "median_24win_max_len": 9,
+        "p99_24win_max_len": 13
+      },
+      "buchan_39steps": {
+        "total_words": 41329,
+        "book_max_word_len_clamped26": 24,
+        "frac_words_ge_15": 0.000218,
+        "frac_words_ge_20": 2.4e-05,
+        "frac_24win_max_ge_k4_minmax24": 0.000582,
+        "frac_24win_cnt_ge15_ge_k4_min": 0.0,
+        "frac_24win_cnt_ge20_ge_k4_min": 0.0,
+        "median_24win_max_len": 9,
+        "p99_24win_max_len": 14
+      }
+    },
+    "all_15_variants": [
+      {
+        "variant": "KRYPTOS/L-ADD-0based/vigenere",
+        "max_len_bc": 21,
+        "max_len_ene": 24,
+        "max_len_24": 24,
+        "count_ge_15_in_24": 8,
+        "count_ge_20_in_24": 4,
+        "lengths_bc": [
+          12,
+          18,
+          3,
+          6,
+          16,
+          12,
+          10,
+          9,
+          8,
+          21,
+          1
+        ],
+        "lengths_ene": [
+          2,
+          11,
+          22,
+          19,
+          2,
+          16,
+          3,
+          24,
+          6,
+          3,
+          20,
+          1,
+          3
+        ]
+      },
+      {
+        "variant": "KRYPTOS/L-ADD-0based/beaufort",
+        "max_len_bc": 24,
+        "max_len_ene": 26,
+        "max_len_24": 26,
+        "count_ge_15_in_24": 8,
+        "count_ge_20_in_24": 6,
+        "lengths_bc": [
+          2,
+          14,
+          5,
+          14,
+          20,
+          24,
+          2,
+          17,
+          18,
+          13,
+          1
+        ],
+        "lengths_ene": [
+          24,
+          25,
+          8,
+          1,
+          14,
+          26,
+          5,
+          6,
+          8,
+          25,
+          8,
+          13,
+          11
+        ]
+      },
+      {
+        "variant": "KRYPTOS/L-ADD-0based/variant",
+        "max_len_bc": 25,
+        "max_len_ene": 26,
+        "max_len_24": 26,
+        "count_ge_15_in_24": 14,
+        "count_ge_20_in_24": 9,
+        "lengths_bc": [
+          16,
+          10,
+          25,
+          22,
+          12,
+          16,
+          18,
+          19,
+          20,
+          7,
+          1
+        ],
+        "lengths_ene": [
+          26,
+          17,
+          6,
+          9,
+          26,
+          12,
+          25,
+          4,
+          22,
+          25,
+          8,
+          1,
+          25
+        ]
+      },
+      {
+        "variant": "KRYPTOS/L-ADD-1based/vigenere",
+        "max_len_bc": 26,
+        "max_len_ene": 26,
+        "max_len_24": 26,
+        "count_ge_15_in_24": 10,
+        "count_ge_20_in_24": 5,
+        "lengths_bc": [
+          11,
+          17,
+          2,
+          5,
+          15,
+          11,
+          9,
+          8,
+          7,
+          20,
+          26
+        ],
+        "lengths_ene": [
+          1,
+          10,
+          21,
+          18,
+          1,
+          15,
+          2,
+          23,
+          5,
+          2,
+          19,
+          26,
+          2
+        ]
+      },
+      {
+        "variant": "KRYPTOS/L-ADD-1based/beaufort",
+        "max_len_bc": 26,
+        "max_len_ene": 26,
+        "max_len_24": 26,
+        "count_ge_15_in_24": 10,
+        "count_ge_20_in_24": 7,
+        "lengths_bc": [
+          1,
+          13,
+          4,
+          13,
+          19,
+          23,
+          1,
+          16,
+          17,
+          12,
+          26
+        ],
+        "lengths_ene": [
+          23,
+          24,
+          7,
+          26,
+          13,
+          25,
+          4,
+          5,
+          7,
+          24,
+          7,
+          12,
+          10
+        ]
+      },
+      {
+        "variant": "KRYPTOS/L-ADD-1based/variant",
+        "max_len_bc": 26,
+        "max_len_ene": 26,
+        "max_len_24": 26,
+        "count_ge_15_in_24": 16,
+        "count_ge_20_in_24": 10,
+        "lengths_bc": [
+          15,
+          9,
+          24,
+          21,
+          11,
+          15,
+          17,
+          18,
+          19,
+          6,
+          26
+        ],
+        "lengths_ene": [
+          25,
+          16,
+          5,
+          8,
+          25,
+          11,
+          24,
+          3,
+          21,
+          24,
+          7,
+          26,
+          24
+        ]
+      },
+      {
+        "variant": "KRYPTOS/L-RANK-KRY/vigenere",
+        "max_len_bc": 25,
+        "max_len_ene": 25,
+        "max_len_24": 25,
+        "count_ge_15_in_24": 11,
+        "count_ge_20_in_24": 6,
+        "lengths_bc": [
+          5,
+          12,
+          25,
+          15,
+          9,
+          5,
+          3,
+          2,
+          1,
+          17,
+          11
+        ],
+        "lengths_ene": [
+          18,
+          4,
+          21,
+          13,
+          18,
+          9,
+          25,
+          23,
+          15,
+          25,
+          14,
+          11,
+          25
+        ]
+      },
+      {
+        "variant": "KRYPTOS/L-RANK-KRY/beaufort",
+        "max_len_bc": 23,
+        "max_len_ene": 26,
+        "max_len_24": 26,
+        "count_ge_15_in_24": 10,
+        "count_ge_20_in_24": 7,
+        "lengths_bc": [
+          18,
+          7,
+          20,
+          7,
+          14,
+          23,
+          18,
+          10,
+          12,
+          6,
+          11
+        ],
+        "lengths_ene": [
+          23,
+          24,
+          1,
+          11,
+          7,
+          26,
+          20,
+          15,
+          1,
+          24,
+          1,
+          6,
+          4
+        ]
+      },
+      {
+        "variant": "KRYPTOS/L-RANK-KRY/variant",
+        "max_len_bc": 24,
+        "max_len_ene": 26,
+        "max_len_24": 26,
+        "count_ge_15_in_24": 11,
+        "count_ge_20_in_24": 8,
+        "lengths_bc": [
+          9,
+          3,
+          24,
+          21,
+          5,
+          9,
+          12,
+          13,
+          14,
+          19,
+          11
+        ],
+        "lengths_ene": [
+          26,
+          10,
+          15,
+          2,
+          26,
+          5,
+          24,
+          16,
+          21,
+          24,
+          1,
+          11,
+          24
+        ]
+      },
+      {
+        "variant": "STD/L-ADD-0based/vigenere",
+        "max_len_bc": 25,
+        "max_len_ene": 26,
+        "max_len_24": 26,
+        "count_ge_15_in_24": 8,
+        "count_ge_20_in_24": 6,
+        "lengths_bc": [
+          13,
+          21,
+          25,
+          11,
+          12,
+          7,
+          11,
+          15,
+          18,
+          14,
+          1
+        ],
+        "lengths_ene": [
+          2,
+          12,
+          26,
+          3,
+          4,
+          3,
+          25,
+          25,
+          7,
+          3,
+          11,
+          1,
+          26
+        ]
+      },
+      {
+        "variant": "STD/L-ADD-0based/beaufort",
+        "max_len_bc": 21,
+        "max_len_ene": 21,
+        "max_len_24": 21,
+        "count_ge_15_in_24": 7,
+        "count_ge_20_in_24": 3,
+        "lengths_bc": [
+          15,
+          3,
+          7,
+          7,
+          2,
+          7,
+          15,
+          11,
+          20,
+          18,
+          21
+        ],
+        "lengths_ene": [
+          10,
+          12,
+          10,
+          15,
+          4,
+          5,
+          7,
+          11,
+          21,
+          11,
+          11,
+          11,
+          12
+        ]
+      },
+      {
+        "variant": "STD/L-ADD-0based/variant",
+        "max_len_bc": 21,
+        "max_len_ene": 26,
+        "max_len_24": 26,
+        "count_ge_15_in_24": 13,
+        "count_ge_20_in_24": 7,
+        "lengths_bc": [
+          15,
+          7,
+          3,
+          17,
+          16,
+          21,
+          17,
+          13,
+          10,
+          14,
+          1
+        ],
+        "lengths_ene": [
+          26,
+          16,
+          2,
+          25,
+          24,
+          25,
+          3,
+          3,
+          21,
+          25,
+          17,
+          1,
+          2
+        ]
+      },
+      {
+        "variant": "STD/L-ADD-1based/vigenere",
+        "max_len_bc": 26,
+        "max_len_ene": 26,
+        "max_len_24": 26,
+        "count_ge_15_in_24": 9,
+        "count_ge_20_in_24": 8,
+        "lengths_bc": [
+          12,
+          20,
+          24,
+          10,
+          11,
+          6,
+          10,
+          14,
+          17,
+          13,
+          26
+        ],
+        "lengths_ene": [
+          1,
+          11,
+          25,
+          2,
+          3,
+          2,
+          24,
+          24,
+          6,
+          2,
+          10,
+          26,
+          25
+        ]
+      },
+      {
+        "variant": "STD/L-ADD-1based/beaufort",
+        "max_len_bc": 20,
+        "max_len_ene": 20,
+        "max_len_24": 20,
+        "count_ge_15_in_24": 4,
+        "count_ge_20_in_24": 2,
+        "lengths_bc": [
+          14,
+          2,
+          6,
+          6,
+          1,
+          6,
+          14,
+          10,
+          19,
+          17,
+          20
+        ],
+        "lengths_ene": [
+          9,
+          11,
+          9,
+          14,
+          3,
+          4,
+          6,
+          10,
+          20,
+          10,
+          10,
+          10,
+          11
+        ]
+      },
+      {
+        "variant": "STD/L-ADD-1based/variant",
+        "max_len_bc": 26,
+        "max_len_ene": 26,
+        "max_len_24": 26,
+        "count_ge_15_in_24": 14,
+        "count_ge_20_in_24": 9,
+        "lengths_bc": [
+          14,
+          6,
+          2,
+          16,
+          15,
+          20,
+          16,
+          12,
+          9,
+          13,
+          26
+        ],
+        "lengths_ene": [
+          25,
+          15,
+          1,
+          24,
+          23,
+          24,
+          2,
+          2,
+          20,
+          24,
+          16,
+          26,
+          1
+        ]
+      }
+    ]
+  },
+  "k4_conditional_likelihoods": {
+    "word_initial": {
+      "order0": {
+        "observed": {
+          "bc_selected": {
+            "variant": "STD/beaufort/fwd",
+            "ll_bc": -3.57786,
+            "heldout_ll_ene": -4.57125,
+            "postfreeze_east1_ll": -4.39183,
+            "postfreeze_east2_ll": -5.11794
+          },
+          "joint24_max_ll": -3.78251,
+          "joint24_best_variant": "KRYPTOS/vigenere/fwd"
+        },
+        "null_500": {
+          "p_bc": 0.74052,
+          "p_heldout_ene": 0.84431,
+          "p_joint24": 0.82036,
+          "null_bc_mean": -3.4229,
+          "null_bc_q99": -2.8478,
+          "null_j24_mean": -3.5988,
+          "null_j24_q99": -3.169
+        }
+      },
+      "order1": {
+        "observed": {
+          "bc_selected": {
+            "variant": "STD/beaufort/rev",
+            "ll_bc": -3.4997,
+            "heldout_ll_ene": -4.65415,
+            "postfreeze_east1_ll": -4.48895,
+            "postfreeze_east2_ll": -4.88258
+          },
+          "joint24_max_ll": -3.81116,
+          "joint24_best_variant": "KRYPTOS/vigenere/rev"
+        },
+        "null_500": {
+          "p_bc": 0.60878,
+          "p_heldout_ene": 0.85828,
+          "p_joint24": 0.81038,
+          "null_bc_mean": -3.4307,
+          "null_bc_q99": -2.8755,
+          "null_j24_mean": -3.6263,
+          "null_j24_q99": -3.148
+        }
+      }
+    },
+    "word_final": {
+      "order0": {
+        "observed": {
+          "bc_selected": {
+            "variant": "STD/vigenere/fwd",
+            "ll_bc": -3.7446,
+            "heldout_ll_ene": -5.19811,
+            "postfreeze_east1_ll": -6.46834,
+            "postfreeze_east2_ll": -6.08223
+          },
+          "joint24_max_ll": -3.95049,
+          "joint24_best_variant": "KRYPTOS/vigenere/fwd"
+        },
+        "null_500": {
+          "p_bc": 0.30539,
+          "p_heldout_ene": 0.71856,
+          "p_joint24": 0.20758,
+          "null_bc_mean": -3.9412,
+          "null_bc_q99": -2.8143,
+          "null_j24_mean": -4.1994,
+          "null_j24_q99": -3.4149
+        }
+      },
+      "order1": {
+        "observed": {
+          "bc_selected": {
+            "variant": "STD/vigenere/fwd",
+            "ll_bc": -3.80732,
+            "heldout_ll_ene": -5.38772,
+            "postfreeze_east1_ll": -6.60843,
+            "postfreeze_east2_ll": -6.21101
+          },
+          "joint24_max_ll": -3.85846,
+          "joint24_best_variant": "KRYPTOS/vigenere/rev"
+        },
+        "null_500": {
+          "p_bc": 0.4012,
+          "p_heldout_ene": 0.89621,
+          "p_joint24": 0.19561,
+          "null_bc_mean": -3.8781,
+          "null_bc_q99": -2.7997,
+          "null_j24_mean": -4.1048,
+          "null_j24_q99": -3.3884
+        }
+      }
+    },
+    "word_len": {
+      "order0": {
+        "observed": {
+          "bc_selected": {
+            "variant": "KRYPTOS/L-RANK-KRY/vigenere/fwd",
+            "ll_bc": -4.92692,
+            "heldout_ll_ene": -9.0532,
+            "postfreeze_east1_ll": -7.74892,
+            "postfreeze_east2_ll": -9.50893
+          },
+          "joint24_max_ll": -4.86675,
+          "joint24_best_variant": "STD/L-ADD-1based/beaufort/fwd"
+        },
+        "null_500": {
+          "p_bc": 0.40719,
+          "p_heldout_ene": 0.94212,
+          "p_joint24": 0.03792,
+          "null_bc_mean": -5.1041,
+          "null_bc_q99": -3.2579,
+          "null_j24_mean": -5.7079,
+          "null_j24_q99": -4.5234
+        }
+      },
+      "order1": {
+        "observed": {
+          "bc_selected": {
+            "variant": "KRYPTOS/L-RANK-KRY/vigenere/rev",
+            "ll_bc": -4.23122,
+            "heldout_ll_ene": -6.52423,
+            "postfreeze_east1_ll": -7.03463,
+            "postfreeze_east2_ll": -7.78166
+          },
+          "joint24_max_ll": -4.21585,
+          "joint24_best_variant": "STD/L-ADD-1based/beaufort/fwd"
+        },
+        "null_500": {
+          "p_bc": 0.36128,
+          "p_heldout_ene": 0.98004,
+          "p_joint24": 0.05389,
+          "null_bc_mean": -4.3389,
+          "null_bc_q99": -3.1508,
+          "null_j24_mean": -4.6621,
+          "null_j24_q99": -3.9844
+        }
+      }
+    }
+  },
+  "positive_power_and_cross_rule_decoys": {
+    "word_initial": {
+      "n_trials": 400,
+      "pooled_tpr_bc_at_1pct_fpr": 0.71,
+      "pooled_tpr_j24_at_1pct_fpr": 0.9825,
+      "per_author_tpr_bc": {
+        "smith_tut": 0.77,
+        "wells_worlds": 0.72,
+        "stevenson_treasure": 0.61,
+        "buchan_39steps": 0.74
+      },
+      "per_author_tpr_j24": {
+        "smith_tut": 1.0,
+        "wells_worlds": 0.97,
+        "stevenson_treasure": 0.99,
+        "buchan_39steps": 0.97
+      },
+      "family_id_accuracy": 0.995,
+      "family_id_confusion": {
+        "word_initial": 398,
+        "word_final": 1,
+        "word_len": 0,
+        "contiguous_english": 1
+      }
+    },
+    "word_final": {
+      "n_trials": 400,
+      "pooled_tpr_bc_at_1pct_fpr": 0.83,
+      "pooled_tpr_j24_at_1pct_fpr": 1.0,
+      "per_author_tpr_bc": {
+        "smith_tut": 0.88,
+        "wells_worlds": 0.84,
+        "stevenson_treasure": 0.82,
+        "buchan_39steps": 0.78
+      },
+      "per_author_tpr_j24": {
+        "smith_tut": 1.0,
+        "wells_worlds": 1.0,
+        "stevenson_treasure": 1.0,
+        "buchan_39steps": 1.0
+      },
+      "family_id_accuracy": 0.97,
+      "family_id_confusion": {
+        "word_initial": 0,
+        "word_final": 388,
+        "word_len": 0,
+        "contiguous_english": 12
+      }
+    },
+    "word_len": {
+      "n_trials": 400,
+      "pooled_tpr_bc_at_1pct_fpr": 1.0,
+      "pooled_tpr_j24_at_1pct_fpr": 1.0,
+      "per_author_tpr_bc": {
+        "smith_tut": 1.0,
+        "wells_worlds": 1.0,
+        "stevenson_treasure": 1.0,
+        "buchan_39steps": 1.0
+      },
+      "per_author_tpr_j24": {
+        "smith_tut": 1.0,
+        "wells_worlds": 1.0,
+        "stevenson_treasure": 1.0,
+        "buchan_39steps": 1.0
+      },
+      "family_id_accuracy": 1.0,
+      "family_id_confusion": {
+        "word_initial": 0,
+        "word_final": 0,
+        "word_len": 400,
+        "contiguous_english": 0
+      }
+    },
+    "contiguous_english": {
+      "n_trials": 400,
+      "pooled_tpr_bc_at_1pct_fpr": null,
+      "pooled_tpr_j24_at_1pct_fpr": null,
+      "per_author_tpr_bc": null,
+      "per_author_tpr_j24": null,
+      "family_id_accuracy": 0.995,
+      "family_id_confusion": {
+        "word_initial": 2,
+        "word_final": 0,
+        "word_len": 0,
+        "contiguous_english": 398
+      }
+    }
+  },
+  "negative_controls_periodic_autokey": {
+    "periodic_p5_12": {
+      "n_trials": 100,
+      "fpr_bc_at_1pct_shuf_thresh": {
+        "word_initial": 0.02,
+        "word_final": 0.01,
+        "word_len": 0.05
+      },
+      "fpr_j24_at_1pct_shuf_thresh": {
+        "word_initial": 0.11,
+        "word_final": 0.09,
+        "word_len": 0.15
+      }
+    },
+    "autokey_primer5_10": {
+      "n_trials": 100,
+      "fpr_bc_at_1pct_shuf_thresh": {
+        "word_initial": 0.03,
+        "word_final": 0.0,
+        "word_len": 0.0
+      },
+      "fpr_j24_at_1pct_shuf_thresh": {
+        "word_initial": 0.03,
+        "word_final": 0.07,
+        "word_len": 0.01
+      }
+    }
+  },
+  "historical_normalization_sensitivity": {
+    "norm_default": {
+      "max_word_len_clamped26": 20,
+      "mean_tpr_j24_at_1pct_fpr": {
+        "word_initial": 0.95,
+        "word_final": 1.0,
+        "word_len": 1.0
+      }
+    },
+    "norm_split_apos_hyphen": {
+      "max_word_len_clamped26": 20,
+      "mean_tpr_j24_at_1pct_fpr": {
+        "word_initial": 0.95,
+        "word_final": 1.0,
+        "word_len": 1.0
+      }
+    },
+    "norm_spell_digits": {
+      "max_word_len_clamped26": 21,
+      "mean_tpr_j24_at_1pct_fpr": {
+        "word_initial": 0.99,
+        "word_final": 1.0,
+        "word_len": 1.0
+      }
+    }
+  },
+  "total_wall_sec": 3.12
+}

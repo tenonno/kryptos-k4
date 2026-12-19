@@ -1,0 +1,489 @@
+{
+  "seed": 15736,
+  "limit": 64,
+  "real": {
+    "main": {
+      "p8": {
+        "conflict": null,
+        "domains": {
+          "36": "I",
+          "39": "BDFGHIJMPQRSUVWXYZ",
+          "40": "CDFGJKLMNPQUVWXYZ",
+          "41": "ADFGJKLMNPQUVWXYZ",
+          "42": "N",
+          "43": "BDEFGHIJMPQRUVWXYZ",
+          "44": "T",
+          "45": "BDEFGHIJMOPQRSUVWXYZ",
+          "46": "DFGJKLMNPQTUVWXYZ"
+        },
+        "unresolved": [],
+        "witnesses": 38,
+        "max_trials": 1,
+        "early": {
+          "predicted": {
+            "42": "N",
+            "62": "E"
+          },
+          "held": 0,
+          "hits": 0
+        },
+        "opposite_positions": []
+      },
+      "p13": {
+        "conflict": "cell_parity",
+        "domains": {
+          "36": "",
+          "39": "",
+          "40": "",
+          "41": "",
+          "42": "",
+          "43": "",
+          "44": "",
+          "45": "",
+          "46": ""
+        },
+        "unresolved": [],
+        "witnesses": 0,
+        "max_trials": 0,
+        "early": {
+          "conflict": "cell_parity",
+          "predicted": {},
+          "held": 0,
+          "hits": 0
+        },
+        "opposite_positions": [
+          [
+            3,
+            94
+          ],
+          [
+            26,
+            39
+          ],
+          [
+            38,
+            51
+          ],
+          [
+            68,
+            81
+          ],
+          [
+            74,
+            87
+          ]
+        ]
+      },
+      "p16": {
+        "conflict": null,
+        "domains": {
+          "36": "I",
+          "39": "BDEFGHIJMOPQRSUVWXYZ",
+          "40": "ACDFGJKLMNPQTUVWXYZ",
+          "41": "ADFGJKLMNPQUVWXYZ",
+          "42": "N",
+          "43": "BDEFGHIJMPQRSUVWXYZ",
+          "44": "T",
+          "45": "BDEFGHIJMOPQRSUVWXYZ",
+          "46": "CDFGJKLMNPQTUVWXYZ"
+        },
+        "unresolved": [],
+        "witnesses": 44,
+        "max_trials": 1,
+        "early": {
+          "predicted": {
+            "42": "N"
+          },
+          "held": 0,
+          "hits": 0
+        },
+        "opposite_positions": []
+      },
+      "first": {
+        "conflict": null,
+        "domains": {
+          "36": "BDEFGHIJMOPQRSUVWXYZ",
+          "39": "BDEFGHIJMOPQRSUVWXYZ",
+          "40": "ACDFGJKLMNPQTUVWXYZ",
+          "41": "ACDFGJKLMNPQTUVWXYZ",
+          "42": "ACDFGJKLMNPQTUVWXYZ",
+          "43": "S",
+          "44": "T",
+          "45": "BDEFGHIJMOPQRSUVWXYZ",
+          "46": "ACDFGJKLMNPQTUVWXYZ"
+        },
+        "unresolved": [],
+        "witnesses": 46,
+        "max_trials": 1,
+        "early": {
+          "predicted": {
+            "43": "S",
+            "44": "T"
+          },
+          "held": 0,
+          "hits": 0
+        },
+        "opposite_positions": []
+      },
+      "second": {
+        "conflict": null,
+        "domains": {
+          "36": "BDEFGHIJMOPQRSUVWXYZ",
+          "39": "BDEFGHIJMOPQRSUVWXYZ",
+          "40": "ACDFGJKLMNPQTUVWXYZ",
+          "41": "ACDFGJKLMNPQTUVWXYZ",
+          "42": "ACDFGJKLMNPQTUVWXYZ",
+          "43": "BDEFGHIJMOPQRSUVWXYZ",
+          "44": "ACDFGJKLMNPQTUVWXYZ",
+          "45": "BDEFGHIJMOPQRSUVWXYZ",
+          "46": "ACDFGJKLMNPQTUVWXYZ"
+        },
+        "unresolved": [],
+        "witnesses": 50,
+        "max_trials": 1,
+        "early": {
+          "predicted": {
+            "14": "T"
+          },
+          "held": 0,
+          "hits": 0
+        },
+        "opposite_positions": []
+      },
+      "panel_pairs": {
+        "conflict": null,
+        "domains": {
+          "36": "BDEFGHIJMOPQRSUVWXYZ",
+          "39": "BDEFGHIJMOPQRSUVWXYZ",
+          "40": "ACDFGJKLMNPQTUVWXYZ",
+          "41": "ACDFGJKLMNPQTUVWXYZ",
+          "42": "ACDFGJKLMNPQTUVWXYZ",
+          "43": "BDEFGHIJMOPQRSUVWXYZ",
+          "44": "ACDFGJKLMNPQTUVWXYZ",
+          "45": "BDEFGHIJMOPQRSUVWXYZ",
+          "46": "ACDFGJKLMNPQTUVWXYZ"
+        },
+        "unresolved": [],
+        "witnesses": 45,
+        "max_trials": 1,
+        "early": {
+          "predicted": {},
+          "held": 0,
+          "hits": 0
+        },
+        "opposite_positions": []
+      },
+      "panel7": {
+        "conflict": "cell_parity",
+        "domains": {
+          "36": "",
+          "39": "",
+          "40": "",
+          "41": "",
+          "42": "",
+          "43": "",
+          "44": "",
+          "45": "",
+          "46": ""
+        },
+        "unresolved": [],
+        "witnesses": 0,
+        "max_trials": 0,
+        "early": {
+          "conflict": "cell_parity",
+          "predicted": {},
+          "held": 0,
+          "hits": 0
+        },
+        "opposite_positions": [
+          [
+            2,
+            19
+          ],
+          [
+            4,
+            97
+          ],
+          [
+            5,
+            88
+          ],
+          [
+            8,
+            15
+          ],
+          [
+            13,
+            20
+          ],
+          [
+            16,
+            23
+          ],
+          [
+            23,
+            54
+          ],
+          [
+            30,
+            61
+          ],
+          [
+            31,
+            86
+          ],
+          [
+            32,
+            87
+          ],
+          [
+            36,
+            81
+          ],
+          [
+            38,
+            69
+          ],
+          [
+            46,
+            53
+          ],
+          [
+            48,
+            79
+          ],
+          [
+            51,
+            68
+          ],
+          [
+            77,
+            84
+          ],
+          [
+            87,
+            94
+          ]
+        ]
+      },
+      "W": {
+        "conflict": "cell_parity",
+        "domains": {
+          "36": "",
+          "39": "",
+          "40": "",
+          "41": "",
+          "42": "",
+          "43": "",
+          "44": "",
+          "45": "",
+          "46": ""
+        },
+        "unresolved": [],
+        "witnesses": 0,
+        "max_trials": 0,
+        "early": {
+          "conflict": "cell_parity",
+          "predicted": {},
+          "held": 0,
+          "hits": 0
+        },
+        "opposite_positions": [
+          [
+            3,
+            78
+          ]
+        ]
+      }
+    },
+    "LANST": {
+      "p8": {
+        "conflict": "same_cell",
+        "domains": {
+          "36": "",
+          "39": "",
+          "45": "",
+          "46": ""
+        },
+        "unresolved": [],
+        "witnesses": 0,
+        "max_trials": 0
+      },
+      "p13": {
+        "conflict": "cell_parity",
+        "domains": {
+          "36": "",
+          "39": "",
+          "45": "",
+          "46": ""
+        },
+        "unresolved": [],
+        "witnesses": 0,
+        "max_trials": 0
+      },
+      "p16": {
+        "conflict": null,
+        "domains": {
+          "36": "I",
+          "39": "BDEFGHIJMOPQRSUVWXYZ",
+          "45": "BDEFGHIJMOPQRSUVWXYZ",
+          "46": "CDFGJKLMNPQTUVWXYZ"
+        },
+        "unresolved": [],
+        "witnesses": 32,
+        "max_trials": 1
+      },
+      "first": {
+        "conflict": null,
+        "domains": {
+          "36": "BDEFGHIJMOPQRSUVWXYZ",
+          "39": "BDEFGHIJMOPQRSUVWXYZ",
+          "45": "BDEFGHIJMOPQRSUVWXYZ",
+          "46": "ACDFGJKLMNPQTUVWXYZ"
+        },
+        "unresolved": [],
+        "witnesses": 37,
+        "max_trials": 1
+      },
+      "second": {
+        "conflict": null,
+        "domains": {
+          "36": "BDEFGHIJMOPQRSUVWXYZ",
+          "39": "BDEFGHIJMOPQRSUVWXYZ",
+          "45": "BDEFGHIJMOPQRSUVWXYZ",
+          "46": "ACDFGJKLMNPQTUVWXYZ"
+        },
+        "unresolved": [],
+        "witnesses": 37,
+        "max_trials": 1
+      },
+      "panel_pairs": {
+        "conflict": null,
+        "domains": {
+          "36": "BDEFGHIJMOPQRSUVWXYZ",
+          "39": "BDEFGHIJMOPQRSUVWXYZ",
+          "45": "BDEFGIJMOPQRSUVWXYZ",
+          "46": "ACDFGJKLMNPQTUVWXYZ"
+        },
+        "unresolved": [],
+        "witnesses": 37,
+        "max_trials": 1
+      },
+      "panel7": {
+        "conflict": "cell_parity",
+        "domains": {
+          "36": "",
+          "39": "",
+          "45": "",
+          "46": ""
+        },
+        "unresolved": [],
+        "witnesses": 0,
+        "max_trials": 0
+      },
+      "W": {
+        "conflict": "cell_parity",
+        "domains": {
+          "36": "",
+          "39": "",
+          "45": "",
+          "46": ""
+        },
+        "unresolved": [],
+        "witnesses": 0,
+        "max_trials": 0
+      }
+    },
+    "joint": {
+      "p8+first": {
+        "conflict": "same_cell",
+        "domains": {
+          "36": "",
+          "39": "",
+          "40": "",
+          "41": "",
+          "42": "",
+          "43": "",
+          "44": "",
+          "45": "",
+          "46": ""
+        },
+        "unresolved": [],
+        "witnesses": 0,
+        "max_trials": 0
+      },
+      "p13+first": {
+        "conflict": "cell_parity",
+        "domains": {
+          "36": "",
+          "39": "",
+          "40": "",
+          "41": "",
+          "42": "",
+          "43": "",
+          "44": "",
+          "45": "",
+          "46": ""
+        },
+        "unresolved": [],
+        "witnesses": 0,
+        "max_trials": 0
+      },
+      "p16+first": {
+        "conflict": null,
+        "domains": {
+          "36": "I",
+          "39": "BDEFGHIJMPQRSUVWXYZ",
+          "40": "ACDFGJKLMNPQTUVWXYZ",
+          "41": "ADFGJKLMNPQUVWXYZ",
+          "42": "N",
+          "43": "S",
+          "44": "T",
+          "45": "BDEFGHIJMOPQRSUVWXYZ",
+          "46": "CDFGJKLMNPQTUVWXYZ"
+        },
+        "unresolved": [],
+        "witnesses": 39,
+        "max_trials": 11
+      }
+    },
+    "joint_LANST": {
+      "p8+first": {
+        "conflict": "same_cell",
+        "domains": {
+          "36": "",
+          "39": "",
+          "45": "",
+          "46": ""
+        },
+        "unresolved": [],
+        "witnesses": 0,
+        "max_trials": 0
+      },
+      "p13+first": {
+        "conflict": "cell_parity",
+        "domains": {
+          "36": "",
+          "39": "",
+          "45": "",
+          "46": ""
+        },
+        "unresolved": [],
+        "witnesses": 0,
+        "max_trials": 0
+      },
+      "p16+first": {
+        "conflict": null,
+        "domains": {
+          "36": "I",
+          "39": "BDEFGHIJMPQRSUVWXYZ",
+          "45": "BDEFGHIJMOPQRSUVWXYZ",
+          "46": "CDFGJKLMNPQTUVWXYZ"
+        },
+        "unresolved": [],
+        "witnesses": 31,
+        "max_trials": 7
+      }
+    }
+  }
+}

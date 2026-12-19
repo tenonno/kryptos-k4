@@ -1,0 +1,48 @@
+{
+  "status": "PASS",
+  "num_pairs": 80,
+  "num_cases": 160,
+  "width_pair_counts": {
+    "7x8": 20,
+    "8x9": 20,
+    "9x10": 20,
+    "10x11": 20
+  },
+  "unique_plaintexts": 80,
+  "unique_routes": 80,
+  "unique_ciphertexts": 160,
+  "positives_with_unseen_key_slots": 12,
+  "hashes": {
+    "public_tsv": "ee2daaddca9cb95cdff65043ed62ee49678c64fafedf36c734c5dc38a3092a5e",
+    "truth_json": "69e3900ac4542ba299a3d32b4f5c697ecb9e6939aac2e81a55a69e96ffe410ec",
+    "trial_order_json": "b3ea24af280df66a7774a0fe97d2d57a322e39c4e5adac1a2b34bd507ac07642"
+  },
+  "plaintext_english_audit": {
+    "bg97_mean": -5.65284599025,
+    "bg97_range": [
+      -6.0839448,
+      -5.34758902
+    ],
+    "ioc97_mean": 0.062588595125,
+    "ioc97_range": [
+      0.05133162,
+      0.07667526
+    ],
+    "bg73_mean": -5.646000024125,
+    "bg73_range": [
+      -6.14051329,
+      -5.23793145
+    ],
+    "ioc73_mean": 0.063094559625,
+    "ioc73_range": [
+      0.05022831,
+      0.08713851
+    ],
+    "eng73_mean": 44.3431290825,
+    "eng73_range": [
+      36.65478424,
+      51.38226549
+    ],
+    "true_pass_fixed_eng73": 77
+  }
+}

@@ -1,0 +1,977 @@
+{
+  "elapsed_seconds": 85.27,
+  "n_texts": 13,
+  "total_cleaned_chars": 1485411,
+  "n_modes": 12,
+  "modes": [
+    "STD/vig/fwd",
+    "STD/vig/rev",
+    "STD/beau/fwd",
+    "STD/beau/rev",
+    "STD/var/fwd",
+    "STD/var/rev",
+    "KRY/vig/fwd",
+    "KRY/vig/rev",
+    "KRY/beau/fwd",
+    "KRY/beau/rev",
+    "KRY/var/fwd",
+    "KRY/var/rev"
+  ],
+  "n_shuffles": 100,
+  "failed_sources": [],
+  "synthetic_positive_controls": {
+    "carter_vol2_exact_KRY_vig_fwd": {
+      "source_id": "carter_vol2_doran_1927",
+      "true_offset_ene": 50021,
+      "best_exact_pair": 24,
+      "exact_pair_hits": [
+        {
+          "mode": "KRY/vig/fwd",
+          "offset": 50021
+        }
+      ],
+      "passed": true
+    },
+    "weltzeituhr_de_indel_shift_STD_beau_rev": {
+      "source_id": "weltzeituhr_de_ae",
+      "best_exact_pair": 17,
+      "best_win_pair": 20,
+      "best_indel_pair": 24,
+      "best_indel_hit": {
+        "score": 24,
+        "mode": "STD/beau/rev",
+        "offset_ene": 5763,
+        "delta": 41,
+        "ene_indel_score": 13,
+        "bc_indel_score": 11,
+        "text_ene_window": "ANEDAWTENIETRE",
+        "req_ene": "ANEDAWTENIETR",
+        "text_bc_window": "RUTHESNREFRE",
+        "req_bc": "RUTHESNEFRE"
+      },
+      "passed": true
+    }
+  },
+  "global_corpus_significance": {
+    "exact_delta42": {
+      "k4_obs": 8,
+      "null_mean": 8.82,
+      "null_std": 0.626,
+      "null_max": 11,
+      "p_empirical": 1.0
+    },
+    "fuzzy_delta39_45": {
+      "k4_obs": 9,
+      "null_mean": 9.34,
+      "null_std": 0.607,
+      "null_max": 11,
+      "p_empirical": 0.9604
+    },
+    "fuzzy_indel1_delta39_45": {
+      "k4_obs": 10,
+      "null_mean": 10.7,
+      "null_std": 0.644,
+      "null_max": 13,
+      "p_empirical": 1.0
+    }
+  },
+  "texts": [
+    {
+      "id": "carter_vol2_doran_1927",
+      "title": "Howard Carter, The Tomb of Tut-Ankh-Amen, Vol. II (1927, IA tomboftutankhame02cart)",
+      "category": "carter_vol2",
+      "lang": "EN",
+      "umlaut_mode": "N/A",
+      "url": "https://archive.org/download/tomboftutankhame02cart/tomboftutankhame02cart_djvu.txt",
+      "raw_bytes": 536755,
+      "raw_sha256": "c5862e1086add937f2359936d60415c8ca13d94ede918190129db2d2f7d3f755",
+      "cleaned_chars": 351185,
+      "cleaned_sha256": "4bbcb5dacadb6e6575409e15bb26188f5307ed3d2676fb83b20fc26abb731a75",
+      "k4_scan": {
+        "best_exact_pair": 8,
+        "best_win_pair": 9,
+        "best_indel_pair": 10,
+        "best_ene_ham": 6,
+        "best_bc_ham": 6,
+        "exact_ene_hits": [],
+        "exact_bc_hits": [],
+        "exact_pair_hits": [],
+        "best_win_hit": {
+          "score": 9,
+          "mode": "KRY/vig/rev",
+          "offset_ene": 340669,
+          "delta": 39,
+          "ene_score": 5,
+          "bc_score": 4,
+          "text_ene": "RDAMNIGNIDNED",
+          "req_ene": "RDUMRIYWOYNKY",
+          "text_bc": "ELFOSEIRESG",
+          "req_bc": "ELYOIECBAQK"
+        },
+        "best_indel_hit": {
+          "score": 10,
+          "mode": "KRY/vig/fwd",
+          "offset_ene": 176321,
+          "delta": 45,
+          "ene_indel_score": 5,
+          "bc_indel_score": 5,
+          "text_ene_window": "FPUBLICWORKSHE",
+          "req_ene": "RDUMRIYWOYNKY",
+          "text_bc_window": "EPROVINCEOFK",
+          "req_bc": "ELYOIECBAQK"
+        }
+      },
+      "significance": {
+        "exact_delta42": {
+          "k4_obs": 8,
+          "null_mean": 8.47,
+          "null_std": 0.611,
+          "null_max": 10,
+          "p_empirical": 0.9703
+        },
+        "fuzzy_delta39_45": {
+          "k4_obs": 9,
+          "null_mean": 9.07,
+          "null_std": 0.555,
+          "null_max": 10,
+          "p_empirical": 0.8812
+        },
+        "fuzzy_indel1_delta39_45": {
+          "k4_obs": 10,
+          "null_mean": 10.39,
+          "null_std": 0.65,
+          "null_max": 13,
+          "p_empirical": 0.9802
+        }
+      }
+    },
+    {
+      "id": "carter_vol2_ignca_1927",
+      "title": "Howard Carter, The Tomb of Tut-Ankh-Amen, Vol. II (1927, IA in.gov.ignca.17095)",
+      "category": "carter_vol2",
+      "lang": "EN",
+      "umlaut_mode": "N/A",
+      "url": "https://archive.org/download/in.gov.ignca.17095/17095_djvu.txt",
+      "raw_bytes": 531964,
+      "raw_sha256": "14a1f5b650fbb64a8cdd2c1161e9a2b0692fe7c5a2ab5a3124ee39c386f15548",
+      "cleaned_chars": 350196,
+      "cleaned_sha256": "f138dc691f43d8453732c8b85ca87329dc09cea1204326f57abe155855e20bf2",
+      "k4_scan": {
+        "best_exact_pair": 8,
+        "best_win_pair": 9,
+        "best_indel_pair": 10,
+        "best_ene_ham": 6,
+        "best_bc_ham": 6,
+        "exact_ene_hits": [],
+        "exact_bc_hits": [],
+        "exact_pair_hits": [],
+        "best_win_hit": {
+          "score": 9,
+          "mode": "KRY/vig/rev",
+          "offset_ene": 339219,
+          "delta": 39,
+          "ene_score": 5,
+          "bc_score": 4,
+          "text_ene": "RDAMNIGNIDNED",
+          "req_ene": "RDUMRIYWOYNKY",
+          "text_bc": "ELFOSEIRESG",
+          "req_bc": "ELYOIECBAQK"
+        },
+        "best_indel_hit": {
+          "score": 10,
+          "mode": "KRY/vig/fwd",
+          "offset_ene": 175522,
+          "delta": 44,
+          "ene_indel_score": 5,
+          "bc_indel_score": 5,
+          "text_ene_window": "FPUBLICWORKSHE",
+          "req_ene": "RDUMRIYWOYNKY",
+          "text_bc_window": "EPROVINCEOFK",
+          "req_bc": "ELYOIECBAQK"
+        }
+      },
+      "significance": {
+        "exact_delta42": {
+          "k4_obs": 8,
+          "null_mean": 8.45,
+          "null_std": 0.592,
+          "null_max": 10,
+          "p_empirical": 0.9802
+        },
+        "fuzzy_delta39_45": {
+          "k4_obs": 9,
+          "null_mean": 9.1,
+          "null_std": 0.577,
+          "null_max": 10,
+          "p_empirical": 0.8812
+        },
+        "fuzzy_indel1_delta39_45": {
+          "k4_obs": 10,
+          "null_mean": 10.39,
+          "null_std": 0.65,
+          "null_max": 13,
+          "p_empirical": 0.9604
+        }
+      }
+    },
+    {
+      "id": "carter_vol3_ignca_1933",
+      "title": "Howard Carter, The Tomb of Tut-Ankh-Amen, Vol. III (1933, IA in.gov.ignca.17096)",
+      "category": "carter_vol3",
+      "lang": "EN",
+      "umlaut_mode": "N/A",
+      "url": "https://archive.org/download/in.gov.ignca.17096/17096_djvu.txt",
+      "raw_bytes": 402654,
+      "raw_sha256": "fded5278288c04245eb26ae8cb43506771a0119a85a74cbe8cbc6038f36e0ee1",
+      "cleaned_chars": 262255,
+      "cleaned_sha256": "8dc2aaf37a45c2a9e40384a5781cf924428d19d20128d32f901ef70b16c11d18",
+      "k4_scan": {
+        "best_exact_pair": 8,
+        "best_win_pair": 8,
+        "best_indel_pair": 10,
+        "best_ene_ham": 5,
+        "best_bc_ham": 6,
+        "exact_ene_hits": [],
+        "exact_bc_hits": [],
+        "exact_pair_hits": [],
+        "best_win_hit": {
+          "score": 8,
+          "mode": "STD/beau/rev",
+          "offset_ene": 217800,
+          "delta": 42,
+          "ene_score": 4,
+          "bc_score": 4,
+          "text_ene": "TDNADEGNUPXES",
+          "req_ene": "JLJODEGKUKKKL",
+          "text_bc": "OITALNOITCU",
+          "req_bc": "OCGGBGOKTRU"
+        },
+        "best_indel_hit": {
+          "score": 10,
+          "mode": "KRY/vig/rev",
+          "offset_ene": 228743,
+          "delta": 45,
+          "ene_indel_score": 5,
+          "bc_indel_score": 5,
+          "text_ene_window": "RRAMOTYTSANYDH",
+          "req_ene": "RDUMRIYWOYNKY",
+          "text_bc_window": "ELBAVIECNOCN",
+          "req_bc": "ELYOIECBAQK"
+        }
+      },
+      "significance": {
+        "exact_delta42": {
+          "k4_obs": 8,
+          "null_mean": 8.3,
+          "null_std": 0.644,
+          "null_max": 11,
+          "p_empirical": 0.9604
+        },
+        "fuzzy_delta39_45": {
+          "k4_obs": 8,
+          "null_mean": 8.93,
+          "null_std": 0.624,
+          "null_max": 11,
+          "p_empirical": 1.0
+        },
+        "fuzzy_indel1_delta39_45": {
+          "k4_obs": 10,
+          "null_mean": 10.2,
+          "null_std": 0.696,
+          "null_max": 12,
+          "p_empirical": 0.8911
+        }
+      }
+    },
+    {
+      "id": "carter_vol3_dli_1933",
+      "title": "Howard Carter, The Tomb of Tut-Ankh-Amen, Vol. III (1933, IA in.ernet.dli.2015.106169)",
+      "category": "carter_vol3",
+      "lang": "EN",
+      "umlaut_mode": "N/A",
+      "url": "https://archive.org/download/in.ernet.dli.2015.106169/2015.106169.Tomb-Of-Tut-Ankh-Amen-Vol3_djvu.txt",
+      "raw_bytes": 395643,
+      "raw_sha256": "be40b5492041da23be3eb1a4f245ea9aefcccbc50f13ab84748dab052d17f7fe",
+      "cleaned_chars": 261099,
+      "cleaned_sha256": "a9e8884d8a328c617277e336ebe9416de832d4ced337a4e4b8bcfb5759140ca6",
+      "k4_scan": {
+        "best_exact_pair": 8,
+        "best_win_pair": 9,
+        "best_indel_pair": 10,
+        "best_ene_ham": 5,
+        "best_bc_ham": 6,
+        "exact_ene_hits": [],
+        "exact_bc_hits": [],
+        "exact_pair_hits": [],
+        "best_win_hit": {
+          "score": 9,
+          "mode": "KRY/vig/rev",
+          "offset_ene": 235768,
+          "delta": 43,
+          "ene_score": 4,
+          "bc_score": 5,
+          "text_ene": "RDRIIIDNADNII",
+          "req_ene": "RDUMRIYWOYNKY",
+          "text_bc": "ALPOTELBANO",
+          "req_bc": "ELYOIECBAQK"
+        },
+        "best_indel_hit": {
+          "score": 10,
+          "mode": "KRY/vig/rev",
+          "offset_ene": 227799,
+          "delta": 45,
+          "ene_indel_score": 5,
+          "bc_indel_score": 5,
+          "text_ene_window": "RRAMOTYTSANYDH",
+          "req_ene": "RDUMRIYWOYNKY",
+          "text_bc_window": "ELBAVIECNOCN",
+          "req_bc": "ELYOIECBAQK"
+        }
+      },
+      "significance": {
+        "exact_delta42": {
+          "k4_obs": 8,
+          "null_mean": 8.37,
+          "null_std": 0.691,
+          "null_max": 11,
+          "p_empirical": 0.9604
+        },
+        "fuzzy_delta39_45": {
+          "k4_obs": 9,
+          "null_mean": 9.01,
+          "null_std": 0.628,
+          "null_max": 11,
+          "p_empirical": 0.8317
+        },
+        "fuzzy_indel1_delta39_45": {
+          "k4_obs": 10,
+          "null_mean": 10.24,
+          "null_std": 0.653,
+          "null_max": 12,
+          "p_empirical": 0.9109
+        }
+      }
+    },
+    {
+      "id": "reagan_1987_brandenburg_gate",
+      "title": "Ronald Reagan, Remarks at the Brandenburg Gate (June 12, 1987, Reagan Library)",
+      "category": "berlin_coldwar_speech",
+      "lang": "EN",
+      "umlaut_mode": "N/A",
+      "url": "https://www.reaganlibrary.gov/archives/speech/remarks-east-west-relations-brandenburg-gate-west-berlin",
+      "raw_bytes": 61908,
+      "raw_sha256": "da283b08863b914ac5b18e39c73e8a8cced96ec2598575b4f82d89c727232e2c",
+      "cleaned_chars": 17202,
+      "cleaned_sha256": "2b226a3f8d7c6734712e691caad0e0e06f598c57ba4a33db1b4540e5e42b7557",
+      "k4_scan": {
+        "best_exact_pair": 7,
+        "best_win_pair": 8,
+        "best_indel_pair": 9,
+        "best_ene_ham": 5,
+        "best_bc_ham": 6,
+        "exact_ene_hits": [],
+        "exact_bc_hits": [],
+        "exact_pair_hits": [],
+        "best_win_hit": {
+          "score": 8,
+          "mode": "STD/vig/fwd",
+          "offset_ene": 59,
+          "delta": 40,
+          "ene_score": 4,
+          "bc_score": 4,
+          "text_ene": "BLACKCOLORCOL",
+          "req_ene": "BLZCDCYYGCKAZ",
+          "text_bc": "OUNDCOLORBA",
+          "req_bc": "MUYKLGKORNA"
+        },
+        "best_indel_hit": {
+          "score": 9,
+          "mode": "STD/vig/fwd",
+          "offset_ene": 59,
+          "delta": 39,
+          "ene_indel_score": 5,
+          "bc_indel_score": 4,
+          "text_ene_window": "BLACKCOLORCOLO",
+          "req_ene": "BLZCDCYYGCKAZ",
+          "text_bc_window": "ROUNDCOLORBA",
+          "req_bc": "MUYKLGKORNA"
+        }
+      },
+      "significance": {
+        "exact_delta42": {
+          "k4_obs": 7,
+          "null_mean": 7.36,
+          "null_std": 0.704,
+          "null_max": 9,
+          "p_empirical": 0.9208
+        },
+        "fuzzy_delta39_45": {
+          "k4_obs": 8,
+          "null_mean": 7.97,
+          "null_std": 0.611,
+          "null_max": 10,
+          "p_empirical": 0.8119
+        },
+        "fuzzy_indel1_delta39_45": {
+          "k4_obs": 9,
+          "null_mean": 9.31,
+          "null_std": 0.647,
+          "null_max": 11,
+          "p_empirical": 0.9505
+        }
+      }
+    },
+    {
+      "id": "jfk_1963_ich_bin_ein_berliner",
+      "title": "John F. Kennedy, Ich bin ein Berliner (June 26, 1963, Wikisource)",
+      "category": "berlin_coldwar_speech",
+      "lang": "EN",
+      "umlaut_mode": "N/A",
+      "url": "https://en.wikisource.org/w/api.php?action=query&titles=Ich%20bin%20ein%20Berliner&prop=extracts&explaintext=1&redirects=1&format=json",
+      "raw_bytes": 3720,
+      "raw_sha256": "8ee104c76bf94e772bdedfba50670a4d24a44c996b9b23d0e97cc5a8eaed2c3b",
+      "cleaned_chars": 2825,
+      "cleaned_sha256": "14c3336b237422cd852b92b2c30dab23814509ed98491bf74b1359754110c622",
+      "k4_scan": {
+        "best_exact_pair": 6,
+        "best_win_pair": 7,
+        "best_indel_pair": 9,
+        "best_ene_ham": 4,
+        "best_bc_ham": 5,
+        "exact_ene_hits": [],
+        "exact_bc_hits": [],
+        "exact_pair_hits": [],
+        "best_win_hit": {
+          "score": 7,
+          "mode": "STD/beau/rev",
+          "offset_ene": 1270,
+          "delta": 43,
+          "ene_score": 2,
+          "bc_score": 5,
+          "text_ene": "TASONEKATEWEE",
+          "req_ene": "JLJODEGKUKKKL",
+          "text_bc": "OCEHTFOSERU",
+          "req_bc": "OCGGBGOKTRU"
+        },
+        "best_indel_hit": {
+          "score": 9,
+          "mode": "KRY/vig/rev",
+          "offset_ene": 857,
+          "delta": 45,
+          "ene_indel_score": 4,
+          "bc_indel_score": 5,
+          "text_ene_window": "SNAMREGFONOITA",
+          "req_ene": "RDUMRIYWOYNKY",
+          "text_bc_window": "EYNIECIOHCEE",
+          "req_bc": "ELYOIECBAQK"
+        }
+      },
+      "significance": {
+        "exact_delta42": {
+          "k4_obs": 6,
+          "null_mean": 6.65,
+          "null_std": 0.672,
+          "null_max": 8,
+          "p_empirical": 0.9901
+        },
+        "fuzzy_delta39_45": {
+          "k4_obs": 7,
+          "null_mean": 7.23,
+          "null_std": 0.633,
+          "null_max": 9,
+          "p_empirical": 0.9109
+        },
+        "fuzzy_indel1_delta39_45": {
+          "k4_obs": 9,
+          "null_mean": 8.57,
+          "null_std": 0.655,
+          "null_max": 10,
+          "p_empirical": 0.5248
+        }
+      }
+    },
+    {
+      "id": "berlin_declaration_1945",
+      "title": "Berlin Declaration (June 5, 1945, Four-Power Official Text, Wikisource)",
+      "category": "berlin_coldwar_official",
+      "lang": "EN",
+      "umlaut_mode": "N/A",
+      "url": "https://en.wikisource.org/w/api.php?action=query&titles=Berlin%20Declaration%20%281945%29&prop=extracts&explaintext=1&redirects=1&format=json",
+      "raw_bytes": 13816,
+      "raw_sha256": "cd7e3b30b965846278186980f26df587b82f827342a3809b933f095c46e50036",
+      "cleaned_chars": 11079,
+      "cleaned_sha256": "d9192a05b9ea43f296da49f175f1755f089969e44357f874e2eeac0c32931ea8",
+      "k4_scan": {
+        "best_exact_pair": 7,
+        "best_win_pair": 8,
+        "best_indel_pair": 9,
+        "best_ene_ham": 5,
+        "best_bc_ham": 6,
+        "exact_ene_hits": [],
+        "exact_bc_hits": [],
+        "exact_pair_hits": [],
+        "best_win_hit": {
+          "score": 8,
+          "mode": "STD/vig/fwd",
+          "offset_ene": 3482,
+          "delta": 41,
+          "ene_score": 2,
+          "bc_score": 6,
+          "text_ene": "LLIEDREPRESEN",
+          "req_ene": "BLZCDCYYGCKAZ",
+          "text_bc": "ANYKINDORNA",
+          "req_bc": "MUYKLGKORNA"
+        },
+        "best_indel_hit": {
+          "score": 9,
+          "mode": "KRY/vig/fwd",
+          "offset_ene": 242,
+          "delta": 45,
+          "ene_indel_score": 4,
+          "bc_indel_score": 5,
+          "text_ene_window": "EDFORCESONLAND",
+          "req_ene": "RDUMRIYWOYNKY",
+          "text_bc_window": "ELYDEFEATEDA",
+          "req_bc": "ELYOIECBAQK"
+        }
+      },
+      "significance": {
+        "exact_delta42": {
+          "k4_obs": 7,
+          "null_mean": 7.15,
+          "null_std": 0.642,
+          "null_max": 9,
+          "p_empirical": 0.8812
+        },
+        "fuzzy_delta39_45": {
+          "k4_obs": 8,
+          "null_mean": 7.82,
+          "null_std": 0.575,
+          "null_max": 9,
+          "p_empirical": 0.7327
+        },
+        "fuzzy_indel1_delta39_45": {
+          "k4_obs": 9,
+          "null_mean": 9.13,
+          "null_std": 0.706,
+          "null_max": 11,
+          "p_empirical": 0.8317
+        }
+      }
+    },
+    {
+      "id": "weltzeituhr_en",
+      "title": "World Clock (Alexanderplatz) — English Reference Text",
+      "category": "weltzeituhr",
+      "lang": "EN",
+      "umlaut_mode": "N/A",
+      "url": "https://en.wikipedia.org/w/api.php?action=query&titles=World%20Clock%20%28Alexanderplatz%29&prop=extracts&explaintext=1&redirects=1&format=json",
+      "raw_bytes": 5768,
+      "raw_sha256": "98573b564cd50460588e26cc0fff78c4a1450bcc780e7a4e671c4db83a7c45fd",
+      "cleaned_chars": 4283,
+      "cleaned_sha256": "73cf9ed1f18722a7403fbf71c244fe2d95b7ce66468404e8053fcd80bdf33a56",
+      "k4_scan": {
+        "best_exact_pair": 7,
+        "best_win_pair": 8,
+        "best_indel_pair": 9,
+        "best_ene_ham": 4,
+        "best_bc_ham": 5,
+        "exact_ene_hits": [],
+        "exact_bc_hits": [],
+        "exact_pair_hits": [],
+        "best_win_hit": {
+          "score": 8,
+          "mode": "KRY/beau/rev",
+          "offset_ene": 2401,
+          "delta": 44,
+          "ene_score": 4,
+          "bc_score": 4,
+          "text_ene": "MLAOTATAAMLAD",
+          "req_ene": "WXAKGZTOAXAFD",
+          "text_bc": "RGNINELELPM",
+          "req_bc": "RGTGNWRJLFK"
+        },
+        "best_indel_hit": {
+          "score": 9,
+          "mode": "STD/vig/fwd",
+          "offset_ene": 5,
+          "delta": 41,
+          "ene_indel_score": 4,
+          "bc_indel_score": 5,
+          "text_ene_window": "RLDCLOCKGERMAN",
+          "req_ene": "BLZCDCYYGCKAZ",
+          "text_bc_window": "TUALSOKNOWNA",
+          "req_bc": "MUYKLGKORNA"
+        }
+      },
+      "significance": {
+        "exact_delta42": {
+          "k4_obs": 7,
+          "null_mean": 6.84,
+          "null_std": 0.813,
+          "null_max": 10,
+          "p_empirical": 0.6535
+        },
+        "fuzzy_delta39_45": {
+          "k4_obs": 8,
+          "null_mean": 7.53,
+          "null_std": 0.688,
+          "null_max": 10,
+          "p_empirical": 0.4554
+        },
+        "fuzzy_indel1_delta39_45": {
+          "k4_obs": 9,
+          "null_mean": 8.71,
+          "null_std": 0.729,
+          "null_max": 11,
+          "p_empirical": 0.5842
+        }
+      }
+    },
+    {
+      "id": "weltzeituhr_de_ae",
+      "title": "Weltzeituhr (Alexanderplatz) — German Reference Text [AE/OE/UE/SS]",
+      "category": "weltzeituhr",
+      "lang": "DE",
+      "umlaut_mode": "AE/OE/UE/SS",
+      "url": "https://de.wikipedia.org/w/api.php?action=query&titles=Weltzeituhr%20%28Alexanderplatz%29&prop=extracts&explaintext=1&redirects=1&format=json",
+      "raw_bytes": 8416,
+      "raw_sha256": "c5925e79fc6f484f316fa9a46326c646f70b982a09a1c254810200745a040162",
+      "cleaned_chars": 6339,
+      "cleaned_sha256": "b1c99d83ba779a17e6e9dbdab5730e4d73f0cd03eac0c917f2fb83dcd2a6c5df",
+      "k4_scan": {
+        "best_exact_pair": 7,
+        "best_win_pair": 7,
+        "best_indel_pair": 8,
+        "best_ene_ham": 5,
+        "best_bc_ham": 5,
+        "exact_ene_hits": [],
+        "exact_bc_hits": [],
+        "exact_pair_hits": [],
+        "best_win_hit": {
+          "score": 7,
+          "mode": "KRY/vig/fwd",
+          "offset_ene": 2609,
+          "delta": 41,
+          "ene_score": 3,
+          "bc_score": 4,
+          "text_ene": "RDESIGNERUNDU",
+          "req_ene": "RDUMRIYWOYNKY",
+          "text_bc": "EUNDVERMARK",
+          "req_bc": "ELYOIECBAQK"
+        },
+        "best_indel_hit": {
+          "score": 8,
+          "mode": "STD/beau/fwd",
+          "offset_ene": 2075,
+          "delta": 41,
+          "ene_indel_score": 4,
+          "bc_indel_score": 4,
+          "text_ene_window": "GWURDEAUSKOSTE",
+          "req_ene": "JLJODEGKUKKKL",
+          "text_bc_window": "SCHENOKTOBER",
+          "req_bc": "OCGGBGOKTRU"
+        }
+      },
+      "significance": {
+        "exact_delta42": {
+          "k4_obs": 7,
+          "null_mean": 6.95,
+          "null_std": 0.702,
+          "null_max": 9,
+          "p_empirical": 0.7426
+        },
+        "fuzzy_delta39_45": {
+          "k4_obs": 7,
+          "null_mean": 7.74,
+          "null_std": 0.676,
+          "null_max": 10,
+          "p_empirical": 0.9901
+        },
+        "fuzzy_indel1_delta39_45": {
+          "k4_obs": 8,
+          "null_mean": 8.94,
+          "null_std": 0.776,
+          "null_max": 11,
+          "p_empirical": 0.9802
+        }
+      }
+    },
+    {
+      "id": "weltzeituhr_de_simple",
+      "title": "Weltzeituhr (Alexanderplatz) — German Reference Text [A/O/U/S]",
+      "category": "weltzeituhr",
+      "lang": "DE",
+      "umlaut_mode": "A/O/U/S",
+      "url": "https://de.wikipedia.org/w/api.php?action=query&titles=Weltzeituhr%20%28Alexanderplatz%29&prop=extracts&explaintext=1&redirects=1&format=json",
+      "raw_bytes": 8416,
+      "raw_sha256": "c5925e79fc6f484f316fa9a46326c646f70b982a09a1c254810200745a040162",
+      "cleaned_chars": 6258,
+      "cleaned_sha256": "2cd8a875387fe83414695ecf17c1073378cd279f724d2dfdec091257f778b875",
+      "k4_scan": {
+        "best_exact_pair": 7,
+        "best_win_pair": 7,
+        "best_indel_pair": 8,
+        "best_ene_ham": 5,
+        "best_bc_ham": 5,
+        "exact_ene_hits": [],
+        "exact_bc_hits": [],
+        "exact_pair_hits": [],
+        "best_win_hit": {
+          "score": 7,
+          "mode": "KRY/vig/fwd",
+          "offset_ene": 2567,
+          "delta": 41,
+          "ene_score": 3,
+          "bc_score": 4,
+          "text_ene": "RDESIGNERUNDU",
+          "req_ene": "RDUMRIYWOYNKY",
+          "text_bc": "EUNDVERMARK",
+          "req_bc": "ELYOIECBAQK"
+        },
+        "best_indel_hit": {
+          "score": 8,
+          "mode": "STD/beau/fwd",
+          "offset_ene": 2046,
+          "delta": 40,
+          "ene_indel_score": 4,
+          "bc_indel_score": 4,
+          "text_ene_window": "GWURDEAUSKOSTE",
+          "req_ene": "JLJODEGKUKKKL",
+          "text_bc_window": "SCHENOKTOBER",
+          "req_bc": "OCGGBGOKTRU"
+        }
+      },
+      "significance": {
+        "exact_delta42": {
+          "k4_obs": 7,
+          "null_mean": 6.95,
+          "null_std": 0.687,
+          "null_max": 9,
+          "p_empirical": 0.7723
+        },
+        "fuzzy_delta39_45": {
+          "k4_obs": 7,
+          "null_mean": 7.74,
+          "null_std": 0.676,
+          "null_max": 10,
+          "p_empirical": 0.9901
+        },
+        "fuzzy_indel1_delta39_45": {
+          "k4_obs": 8,
+          "null_mean": 8.97,
+          "null_std": 0.745,
+          "null_max": 11,
+          "p_empirical": 0.9901
+        }
+      }
+    },
+    {
+      "id": "berlin_wall_fall_1989_en",
+      "title": "Fall of the Berlin Wall (1989) — English Reference Text",
+      "category": "berlin_1989",
+      "lang": "EN",
+      "umlaut_mode": "N/A",
+      "url": "https://en.wikipedia.org/w/api.php?action=query&titles=Fall%20of%20the%20Berlin%20Wall&prop=extracts&explaintext=1&redirects=1&format=json",
+      "raw_bytes": 27962,
+      "raw_sha256": "c331cb4390b8d9dde9966138183c551f0b3562c277ca0f9aed2a92a3252d104f",
+      "cleaned_chars": 21746,
+      "cleaned_sha256": "5403d15178ce3b48d081dc8438afb119a68f5934f94ca213730588bcde18719e",
+      "k4_scan": {
+        "best_exact_pair": 8,
+        "best_win_pair": 8,
+        "best_indel_pair": 9,
+        "best_ene_ham": 5,
+        "best_bc_ham": 5,
+        "exact_ene_hits": [],
+        "exact_bc_hits": [],
+        "exact_pair_hits": [],
+        "best_win_hit": {
+          "score": 8,
+          "mode": "KRY/vig/fwd",
+          "offset_ene": 16598,
+          "delta": 43,
+          "ene_score": 5,
+          "bc_score": 3,
+          "text_ene": "HELMRICKDANKO",
+          "req_ene": "RDUMRIYWOYNKY",
+          "text_bc": "EHASBEENARE",
+          "req_bc": "ELYOIECBAQK"
+        },
+        "best_indel_hit": {
+          "score": 9,
+          "mode": "KRY/vig/fwd",
+          "offset_ene": 1614,
+          "delta": 41,
+          "ene_indel_score": 4,
+          "bc_indel_score": 5,
+          "text_ene_window": "EDBERLINBEINGA",
+          "req_ene": "RDUMRIYWOYNKY",
+          "text_bc_window": "ESLEFTINBACK",
+          "req_bc": "ELYOIECBAQK"
+        }
+      },
+      "significance": {
+        "exact_delta42": {
+          "k4_obs": 8,
+          "null_mean": 7.47,
+          "null_std": 0.594,
+          "null_max": 9,
+          "p_empirical": 0.4455
+        },
+        "fuzzy_delta39_45": {
+          "k4_obs": 8,
+          "null_mean": 8.11,
+          "null_std": 0.584,
+          "null_max": 10,
+          "p_empirical": 0.901
+        },
+        "fuzzy_indel1_delta39_45": {
+          "k4_obs": 9,
+          "null_mean": 9.39,
+          "null_std": 0.665,
+          "null_max": 11,
+          "p_empirical": 0.9406
+        }
+      }
+    },
+    {
+      "id": "berliner_mauer_1989_de_ae",
+      "title": "Berliner Mauer / Mauerfall (1989) — German Reference Text [AE/OE/UE/SS]",
+      "category": "berlin_1989",
+      "lang": "DE",
+      "umlaut_mode": "AE/OE/UE/SS",
+      "url": "https://de.wikipedia.org/w/api.php?action=query&titles=Mauerfall&prop=extracts&explaintext=1&redirects=1&format=json",
+      "raw_bytes": 127272,
+      "raw_sha256": "95d22b5ab095ea36e31d1123879368a1f19f13374ad44f8cef8fb596371e1d08",
+      "cleaned_chars": 96224,
+      "cleaned_sha256": "d364a1ed6a375a63b39d21f3116318c00ee7d7793d7011b64343ae85da666141",
+      "k4_scan": {
+        "best_exact_pair": 7,
+        "best_win_pair": 8,
+        "best_indel_pair": 9,
+        "best_ene_ham": 5,
+        "best_bc_ham": 6,
+        "exact_ene_hits": [],
+        "exact_bc_hits": [],
+        "exact_pair_hits": [],
+        "best_win_hit": {
+          "score": 8,
+          "mode": "STD/vig/fwd",
+          "offset_ene": 84919,
+          "delta": 45,
+          "ene_score": 4,
+          "bc_score": 4,
+          "text_ene": "BRUCHSTUECKEN",
+          "req_ene": "BLZCDCYYGCKAZ",
+          "text_bc": "NUNDUNTERNA",
+          "req_bc": "MUYKLGKORNA"
+        },
+        "best_indel_hit": {
+          "score": 9,
+          "mode": "STD/beau/fwd",
+          "offset_ene": 73286,
+          "delta": 41,
+          "ene_indel_score": 5,
+          "bc_indel_score": 4,
+          "text_ene_window": "RLINODERAUFDEM",
+          "req_ene": "JLJODEGKUKKKL",
+          "text_bc_window": "EDDRGRENZTRU",
+          "req_bc": "OCGGBGOKTRU"
+        }
+      },
+      "significance": {
+        "exact_delta42": {
+          "k4_obs": 7,
+          "null_mean": 7.96,
+          "null_std": 0.737,
+          "null_max": 10,
+          "p_empirical": 1.0
+        },
+        "fuzzy_delta39_45": {
+          "k4_obs": 8,
+          "null_mean": 8.63,
+          "null_std": 0.58,
+          "null_max": 10,
+          "p_empirical": 0.9901
+        },
+        "fuzzy_indel1_delta39_45": {
+          "k4_obs": 9,
+          "null_mean": 9.86,
+          "null_std": 0.725,
+          "null_max": 12,
+          "p_empirical": 1.0
+        }
+      }
+    },
+    {
+      "id": "berliner_mauer_1989_de_simple",
+      "title": "Berliner Mauer / Mauerfall (1989) — German Reference Text [A/O/U/S]",
+      "category": "berlin_1989",
+      "lang": "DE",
+      "umlaut_mode": "A/O/U/S",
+      "url": "https://de.wikipedia.org/w/api.php?action=query&titles=Mauerfall&prop=extracts&explaintext=1&redirects=1&format=json",
+      "raw_bytes": 127272,
+      "raw_sha256": "95d22b5ab095ea36e31d1123879368a1f19f13374ad44f8cef8fb596371e1d08",
+      "cleaned_chars": 94720,
+      "cleaned_sha256": "c751ec6a02ad3d1396ee0abe853fa1108e745593a1ba8e2d4fb5df6d0e7ce24f",
+      "k4_scan": {
+        "best_exact_pair": 7,
+        "best_win_pair": 8,
+        "best_indel_pair": 9,
+        "best_ene_ham": 5,
+        "best_bc_ham": 6,
+        "exact_ene_hits": [],
+        "exact_bc_hits": [],
+        "exact_pair_hits": [],
+        "best_win_hit": {
+          "score": 8,
+          "mode": "STD/beau/fwd",
+          "offset_ene": 31192,
+          "delta": 39,
+          "ene_score": 5,
+          "bc_score": 3,
+          "text_ene": "RLESDEGAULLEF",
+          "req_ene": "JLJODEGKUKKKL",
+          "text_bc": "NKONFLIKTSU",
+          "req_bc": "OCGGBGOKTRU"
+        },
+        "best_indel_hit": {
+          "score": 9,
+          "mode": "STD/vig/fwd",
+          "offset_ene": 91705,
+          "delta": 42,
+          "ene_indel_score": 4,
+          "bc_indel_score": 5,
+          "text_ene_window": "ALENACHGEBAUTZ",
+          "req_ene": "BLZCDCYYGCKAZ",
+          "text_bc_window": "RUCKEBERNAUE",
+          "req_bc": "MUYKLGKORNA"
+        }
+      },
+      "significance": {
+        "exact_delta42": {
+          "k4_obs": 7,
+          "null_mean": 7.99,
+          "null_std": 0.674,
+          "null_max": 10,
+          "p_empirical": 1.0
+        },
+        "fuzzy_delta39_45": {
+          "k4_obs": 8,
+          "null_mean": 8.65,
+          "null_std": 0.642,
+          "null_max": 11,
+          "p_empirical": 0.9901
+        },
+        "fuzzy_indel1_delta39_45": {
+          "k4_obs": 9,
+          "null_mean": 9.9,
+          "null_std": 0.745,
+          "null_max": 11,
+          "p_empirical": 0.9901
+        }
+      }
+    }
+  ]
+}

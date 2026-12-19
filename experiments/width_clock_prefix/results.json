@@ -1,0 +1,471 @@
+{
+  "cases": {
+    "real": {
+      "pa_free": {
+        "phrases": [
+          "A",
+          "AND A",
+          "WAS A",
+          "I FOUND A",
+          "A NEW",
+          "X",
+          "MY",
+          "IN",
+          "OF",
+          "IN ... S"
+        ],
+        "last": "ACDFGJKLMNPQTUVWXYZ"
+      },
+      "pa_first": {
+        "phrases": [
+          "A",
+          "AND A",
+          "I FOUND A",
+          "A NEW",
+          "X",
+          "MY",
+          "IN",
+          "OF",
+          "IN ... S"
+        ],
+        "last": "ACDFGJKLMNPQTUVWXYZ"
+      },
+      "pa_second": {
+        "phrases": [
+          "A",
+          "AND A",
+          "WAS A",
+          "I FOUND A",
+          "A NEW",
+          "X",
+          "MY"
+        ],
+        "last": "ACDFGJKLMNPQTUVWXYZ"
+      },
+      "pa_joint": {
+        "phrases": [
+          "A",
+          "AND A",
+          "I FOUND A",
+          "A NEW",
+          "X",
+          "MY"
+        ],
+        "last": "ACDFGJKLMNPQTUVWXYZ"
+      },
+      "na_free": {
+        "phrases": [
+          "A",
+          "AND A",
+          "WAS A",
+          "IT WAS A",
+          "X IT WAS A",
+          "I MADE A",
+          "I FOUND A",
+          "A NEW",
+          "X",
+          "MY",
+          "OUR",
+          "HIS",
+          "THIS",
+          "THAT",
+          "AT",
+          "IN",
+          "OF",
+          "X ... X",
+          "IN ... S"
+        ],
+        "last": "ABCDEFGHIJKLMNPQRSTUVWXYZ"
+      },
+      "na_first": {
+        "phrases": [
+          "A",
+          "AND A",
+          "I MADE A",
+          "I FOUND A",
+          "A NEW",
+          "X",
+          "MY",
+          "OUR",
+          "HIS",
+          "THIS",
+          "THAT",
+          "AT",
+          "IN",
+          "OF",
+          "X ... X",
+          "IN ... S"
+        ],
+        "last": "ABCDEFGHIJKLMNPQRSTUVWXYZ"
+      },
+      "na_second": {
+        "phrases": [
+          "A",
+          "AND A",
+          "WAS A",
+          "I FOUND A",
+          "A NEW",
+          "X",
+          "MY",
+          "OUR",
+          "HIS",
+          "THIS",
+          "THAT",
+          "AT",
+          "X ... X"
+        ],
+        "last": "ABCDEFGHIJKLMNPQRSTUVWXYZ"
+      },
+      "na_joint": {
+        "phrases": [
+          "A",
+          "AND A",
+          "I FOUND A",
+          "A NEW",
+          "X",
+          "MY",
+          "OUR",
+          "HIS",
+          "THIS",
+          "THAT",
+          "AT",
+          "X ... X"
+        ],
+        "last": "ABCDEFGHIJKLMNPQRSTUVWXYZ"
+      }
+    },
+    "shuffle_real": {
+      "pa_free": {
+        "phrases": [
+          "A",
+          "AND A",
+          "WAS A",
+          "I FOUND A",
+          "A NEW",
+          "X",
+          "MY",
+          "IN",
+          "OF",
+          "IN ... S"
+        ],
+        "last": "ACDFGJKLMNPQTUVWXYZ"
+      },
+      "pa_first": {
+        "phrases": [
+          "A",
+          "AND A",
+          "I FOUND A",
+          "A NEW",
+          "X",
+          "MY",
+          "IN",
+          "OF",
+          "IN ... S"
+        ],
+        "last": "ACDFGJKLMNPQTUVWXYZ"
+      },
+      "pa_second": {
+        "phrases": [],
+        "last": ""
+      },
+      "pa_joint": {
+        "phrases": [],
+        "last": ""
+      },
+      "na_free": {
+        "phrases": [
+          "A",
+          "AND A",
+          "WAS A",
+          "IT WAS A",
+          "X IT WAS A",
+          "I MADE A",
+          "I FOUND A",
+          "A NEW",
+          "X",
+          "MY",
+          "OUR",
+          "HIS",
+          "THIS",
+          "THAT",
+          "AT",
+          "IN",
+          "OF",
+          "X ... X",
+          "IN ... S"
+        ],
+        "last": "ABCDEFGHIJKLMNPQRSTUVWXYZ"
+      },
+      "na_first": {
+        "phrases": [
+          "A",
+          "AND A",
+          "I MADE A",
+          "I FOUND A",
+          "A NEW",
+          "X",
+          "MY",
+          "OUR",
+          "HIS",
+          "THIS",
+          "THAT",
+          "AT",
+          "IN",
+          "OF",
+          "X ... X",
+          "IN ... S"
+        ],
+        "last": "ABCDEFGHIJKLMNPQRSTUVWXYZ"
+      },
+      "na_second": {
+        "phrases": [],
+        "last": ""
+      },
+      "na_joint": {
+        "phrases": [],
+        "last": ""
+      }
+    },
+    "plant9": {
+      "pa_free": {
+        "phrases": [
+          "A",
+          "X",
+          "MY",
+          "AT",
+          "OF"
+        ],
+        "last": "ABDFGHJLMNPQRSTUVWXYZ"
+      },
+      "pa_first": {
+        "phrases": [
+          "A",
+          "X",
+          "MY",
+          "AT",
+          "OF"
+        ],
+        "last": "ABDFGHJLMNPQRSTUVWXYZ"
+      },
+      "pa_second": {
+        "phrases": [
+          "A",
+          "X",
+          "MY",
+          "AT"
+        ],
+        "last": "ABDFGHJLMNPQRSTUVWXYZ"
+      },
+      "pa_joint": {
+        "phrases": [
+          "A",
+          "X",
+          "MY",
+          "AT"
+        ],
+        "last": "ABDFGHJLMNPQRSTUVWXYZ"
+      },
+      "na_free": {
+        "phrases": [
+          "A",
+          "AND A",
+          "WAS A",
+          "IT WAS A",
+          "X IT WAS A",
+          "I MADE A",
+          "I FOUND A",
+          "A NEW",
+          "X",
+          "MY",
+          "OUR",
+          "HIS",
+          "THIS",
+          "THAT",
+          "AT",
+          "IN",
+          "OF",
+          "X ... X",
+          "IN ... S"
+        ],
+        "last": "ABCDEFGHIJKLMNPQRSTUVWXYZ"
+      },
+      "na_first": {
+        "phrases": [
+          "A",
+          "AND A",
+          "I MADE A",
+          "I FOUND A",
+          "A NEW",
+          "X",
+          "MY",
+          "OUR",
+          "HIS",
+          "THIS",
+          "THAT",
+          "AT",
+          "IN",
+          "OF",
+          "X ... X",
+          "IN ... S"
+        ],
+        "last": "ABCDEFGHIJKLMNPQRSTUVWXYZ"
+      },
+      "na_second": {
+        "phrases": [
+          "A",
+          "AND A",
+          "WAS A",
+          "I FOUND A",
+          "A NEW",
+          "X",
+          "MY",
+          "OUR",
+          "HIS",
+          "THIS",
+          "THAT",
+          "AT",
+          "X ... X"
+        ],
+        "last": "ABDEFGHIJKLMNPQRSTUVWXYZ"
+      },
+      "na_joint": {
+        "phrases": [
+          "A",
+          "AND A",
+          "I FOUND A",
+          "A NEW",
+          "X",
+          "MY",
+          "OUR",
+          "HIS",
+          "THIS",
+          "THAT",
+          "AT",
+          "X ... X"
+        ],
+        "last": "ABDEFGHIJKLMNPQRSTUVWXYZ"
+      }
+    },
+    "shuffle_plant9": {
+      "pa_free": {
+        "phrases": [
+          "A",
+          "X",
+          "MY",
+          "AT",
+          "OF"
+        ],
+        "last": "ABDFGHJLMNPQRSTUVWXYZ"
+      },
+      "pa_first": {
+        "phrases": [
+          "A",
+          "X",
+          "MY",
+          "AT",
+          "OF"
+        ],
+        "last": "ABDFGHJLMNPQRSTUVWXYZ"
+      },
+      "pa_second": {
+        "phrases": [
+          "A",
+          "X",
+          "MY",
+          "AT"
+        ],
+        "last": "ABDFGHJLMNPQRSTUVWXYZ"
+      },
+      "pa_joint": {
+        "phrases": [
+          "A",
+          "X",
+          "MY",
+          "AT"
+        ],
+        "last": "ABDFGHJLMNPQRSTUVWXYZ"
+      },
+      "na_free": {
+        "phrases": [
+          "A",
+          "AND A",
+          "WAS A",
+          "IT WAS A",
+          "X IT WAS A",
+          "I MADE A",
+          "I FOUND A",
+          "A NEW",
+          "X",
+          "MY",
+          "OUR",
+          "HIS",
+          "THIS",
+          "THAT",
+          "AT",
+          "IN",
+          "OF",
+          "X ... X",
+          "IN ... S"
+        ],
+        "last": "ABCDEFGHIJKLMNPQRSTUVWXYZ"
+      },
+      "na_first": {
+        "phrases": [
+          "A",
+          "AND A",
+          "I MADE A",
+          "I FOUND A",
+          "A NEW",
+          "X",
+          "MY",
+          "OUR",
+          "HIS",
+          "THIS",
+          "THAT",
+          "AT",
+          "IN",
+          "OF",
+          "X ... X",
+          "IN ... S"
+        ],
+        "last": "ABCDEFGHIJKLMNPQRSTUVWXYZ"
+      },
+      "na_second": {
+        "phrases": [
+          "A",
+          "AND A",
+          "WAS A",
+          "A NEW",
+          "X",
+          "MY",
+          "OUR",
+          "HIS",
+          "THIS",
+          "THAT",
+          "AT",
+          "X ... X"
+        ],
+        "last": "ABDEFGHIJKLMNPQRSTUVWXYZ"
+      },
+      "na_joint": {
+        "phrases": [
+          "A",
+          "AND A",
+          "A NEW",
+          "X",
+          "MY",
+          "OUR",
+          "HIS",
+          "THIS",
+          "THAT",
+          "AT",
+          "X ... X"
+        ],
+        "last": "ABDEFGHIJKLMNPQRSTUVWXYZ"
+      }
+    }
+  },
+  "n": 1440,
+  "ok": 872,
+  "excluded": 568
+}

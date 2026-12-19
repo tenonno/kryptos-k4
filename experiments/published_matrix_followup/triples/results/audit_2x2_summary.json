@@ -1,0 +1,206 @@
+{
+  "verified_at_utc": "2026-12-07T01:16:39.211339+00:00",
+  "group_arithmetic": {
+    "6_factorial": 720,
+    "GL2_Z2": 6,
+    "GL2_Z3": 48,
+    "GL2_Z6_crt_and_bruteforce": 288,
+    "GL2_Z13": 26208,
+    "GL2_Z26": 157248,
+    "GL3_Z2": 168,
+    "GL3_Z13": 9726417792,
+    "GL3_Z26": 1634038189056,
+    "all_verified": true
+  },
+  "independent_2x2_parity_certificates_k4": {
+    "total_classes_verified": 48,
+    "unsat_linear_verified": 28,
+    "unsat_balance_verified": 20,
+    "all_48_independently_verified": true
+  },
+  "sample_certificates": [
+    {
+      "align": 0,
+      "A2": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          0
+        ]
+      ],
+      "b2": [
+        0,
+        0
+      ],
+      "type": "UNSAT_BALANCE",
+      "rank": 20,
+      "achievable_weights": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26
+      ],
+      "weight_13_excluded": true
+    },
+    {
+      "align": 0,
+      "A2": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          0
+        ]
+      ],
+      "b2": [
+        0,
+        1
+      ],
+      "type": "UNSAT_LINEAR",
+      "cert_positions": [
+        63
+      ],
+      "cert_verified_xor_0_eq_1": true
+    },
+    {
+      "align": 0,
+      "A2": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          0
+        ]
+      ],
+      "b2": [
+        1,
+        0
+      ],
+      "type": "UNSAT_LINEAR",
+      "cert_positions": [
+        32
+      ],
+      "cert_verified_xor_0_eq_1": true
+    },
+    {
+      "align": 0,
+      "A2": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          0
+        ]
+      ],
+      "b2": [
+        1,
+        1
+      ],
+      "type": "UNSAT_LINEAR",
+      "cert_positions": [
+        32
+      ],
+      "cert_verified_xor_0_eq_1": true
+    },
+    {
+      "align": 0,
+      "A2": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "b2": [
+        0,
+        0
+      ],
+      "type": "UNSAT_BALANCE",
+      "rank": 21,
+      "achievable_weights": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "weight_13_excluded": true
+    },
+    {
+      "align": 0,
+      "A2": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "b2": [
+        0,
+        1
+      ],
+      "type": "UNSAT_BALANCE",
+      "rank": 21,
+      "achievable_weights": [
+        21,
+        22,
+        23,
+        24,
+        25,
+        26
+      ],
+      "weight_13_excluded": true
+    }
+  ],
+  "all_48_certificates_saved_separately": true,
+  "blind_2x2_positive_controls": [
+    {
+      "label": "blind_pos_linear_align0",
+      "affine": false,
+      "align": 0,
+      "elapsed_sec": 16.16,
+      "total_gl2_13_scanned_blind": 26208,
+      "unresolved_matrices": 0,
+      "verified_coupled_witnesses": 1,
+      "distinct_A_mod26_recovered": 1,
+      "exact_planted_A_mod26_recovered_blind": true,
+      "conditioning_notes": "K4 crib positions (21..33, 63..73), identity unpaired boundary char, pi recovered up to affine/scaling gauge"
+    },
+    {
+      "label": "blind_pos_affine_align1",
+      "affine": true,
+      "align": 1,
+      "elapsed_sec": 15.97,
+      "total_gl2_13_scanned_blind": 26208,
+      "unresolved_matrices": 0,
+      "verified_coupled_witnesses": 2,
+      "distinct_A_mod26_recovered": 1,
+      "exact_planted_A_mod26_recovered_blind": true,
+      "conditioning_notes": "K4 crib positions (21..33, 63..73), identity unpaired boundary char, pi recovered up to affine/scaling gauge"
+    }
+  ]
+}

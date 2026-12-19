@@ -1,0 +1,47 @@
+{
+  "timestamp_jst": "2026-12-07T08:44:07.854855+09:00",
+  "elapsed_sec": 0.471,
+  "small_alphabet_oracle": {
+    "alphabet_size": 4,
+    "sequence_length": 8,
+    "brute_force_states": 65536,
+    "order1_max_log2_err": 2.6645352591003757e-15,
+    "order1_max_posterior_err": 1.1102230246251565e-16,
+    "order2_max_log2_err": 2.6645352591003757e-15,
+    "order2_max_posterior_err": 7.771561172376096e-16,
+    "all_passed": true
+  },
+  "english_mixing_stationarity": {
+    "order1_fit_sec": 0.028,
+    "order2_fit_sec": 0.36,
+    "order1_mixing_linf_g1_g2_g3_g5_g10_g20": [
+      0.970133268609,
+      0.10269847348,
+      0.042332727507,
+      0.002854827371,
+      1.3723097e-05,
+      3.11e-10
+    ],
+    "order2_g_mix_1e12": 32,
+    "order2_mixing_linf_g1_g2_g3_g5_g10_g20": [
+      0.998917052524,
+      0.684294435363,
+      0.277410361657,
+      0.048893729971,
+      0.000410021406,
+      2.05508e-07
+    ],
+    "long_gap_30_marginal_vs_reset_diff": {
+      "order1": 4.796163466380676e-14,
+      "order2": 7.786393751985088e-11
+    },
+    "sanity_T_gap_E": {
+      "order1_gain_bits": 0.67994,
+      "order2_gain_bits": 1.0987,
+      "order1_top_mid_char": "H",
+      "order1_p_H": 0.74406,
+      "order2_top_mid_char": "H",
+      "order2_p_H": 0.78188
+    }
+  }
+}

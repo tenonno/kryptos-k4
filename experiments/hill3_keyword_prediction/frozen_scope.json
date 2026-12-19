@@ -1,0 +1,41 @@
+{
+  "experiment": "hill3_keyword_prediction",
+  "prior_overlap_audit": {
+    "goal_campaign_20261207_w1_hill3_trans_exact": "Only tested {STD, KRYPTOS} x {STD, KRYPTOS} (4 fixed pairs) x 20,860 transpositions; did NOT cover dictionary keyword-mixed alphabets.",
+    "published_matrix_followup_triples": "Only tested 20 Kryptos-related fixed/keyword alphabets (60 conditions) + monomial matrices; did NOT cover the 132,989 dictionary keyword-mixed alphabets.",
+    "registry_H45_and_H73": "H45 tested only 285 keyed-alphabet pairs (~17 keywords); H73 used ENABLE1 only as outer Vig/Beau key with 3 fixed Hill alphabets (STD/KRY/HILL).",
+    "status": "NOT fully covered (>99.98% of dictionary keyword-mixed alphabet space was open)."
+  },
+  "alphabet_space": {
+    "sources": [
+      "data/enable1_4_16.txt",
+      "documented K1-K3/sculpture words"
+    ],
+    "rule": "k4.ciphers.make_keyed_alphabet (keyword prefix deduped + unused A-Z in order)",
+    "deduped_unique_alphabets": 132989,
+    "alphabets_sha256": "26e9577c5ebbe23f",
+    "no_global_arbitrary_alphabet_closure_claim": true
+  },
+  "cipher_model": {
+    "form": "Decryption-direction 3x3 affine Hill: pi(P_i) = A_{r,0}*pi(C_0) + A_{r,1}*pi(C_1) + A_{r,2}*pi(C_2) + b_r (mod 26)",
+    "alignments": [
+      0,
+      1,
+      2
+    ],
+    "invertibility_required": "det(A) != 0 (mod 2) and det(A) != 0 (mod 13)",
+    "partial_blocks_included": true,
+    "leftover_boundary_policy": "Positions outside complete 3-char blocks for given align are unmapped (all 24 cribs fall inside complete 3-char blocks for all 3 alignments)."
+  },
+  "bc_only_prediction_rule": {
+    "no_arbitrary_completion": "NEVER turn an arbitrary completed matrix into a prediction.",
+    "forced_coordinate_definition": "An ENE coordinate P_i is uniquely forced for (alpha, align) iff EVERY invertible (A, b) consistent with all 11 BC equations produces the exact same P_i mod 26 (i.e. invariant mod 2 and mod 13 across all invertible BC-consistent solutions); otherwise ABSTAIN.",
+    "distinction": "Explicitly distinguish within-alphabet forced ENE coordinates vs across-all-BC-survivors forced coordinates."
+  },
+  "controls": {
+    "planted_english_positives": 12,
+    "matched_composition_preserving_shuffles": 20,
+    "shuffle_seed": 2026120755,
+    "planted_seed": 2026120756
+  }
+}

@@ -1,0 +1,46 @@
+[
+  {
+    "name": "Exp 39: Full-Stream Fractionation (3x3x3 & 2x13) x Global Transposition",
+    "elapsed_sec": 0.05,
+    "synthetic_roundtrip": "PASSED",
+    "total_evals": 146328,
+    "best": {
+      "matches": 7,
+      "ioc": 0.06765,
+      "meta": "frac2x13_stack/PALIMPSEST/w5_10432/sh=20",
+      "sample": "BXJOBRYPYSVTJPEBLPZUREETTRTRTRUURTUEUUAIVWOYVKFSUCOAOITBHGTTEREEERRUUERRRTETEDXPVKYSPTBHICRQSPQUT"
+    }
+  },
+  {
+    "name": "Exp 40: Pure Sculpture Self-Contained 2-Stage (K3/KW Trans x K0-K3 Text)",
+    "elapsed_sec": 0.94,
+    "total_evals": 7319520,
+    "best": {
+      "matches": 8,
+      "ioc": 0.03651,
+      "meta": "STD/beau/rotCW_7x14+K123_PT_rev@110/sh=23",
+      "sample": "XNPHYNAZSQTRQDGVJWVGRHCSANWRTOKAJDWGVLPJOWFCAMCUIONOISZNARFRJZVQIEBINJYRCELPULQHZFOFLZPUSWLOPBAVN"
+    }
+  },
+  {
+    "name": "Exp 41: Left-Panel Physical (row, col) x Right-Tableau 2D Coupling",
+    "elapsed_sec": 0.12,
+    "total_evals": 524576,
+    "best": {
+      "matches": 8,
+      "ioc": 0.03823,
+      "meta": "phys2D/STD/vbeau/a=10,b=22,d=18",
+      "sample": "IRWZCSXKYVERDQIBUNFBSXZBBSOJHZOOSOGLKDWUHKIEMOZVOODPMJOTUIAIJXPXERXRNCLNTKSYRUFZRDSPQKKQZIKAGIWQD"
+    }
+  },
+  {
+    "name": "Exp 42: Keyed-Alphabet Quagmire III Autokey (PT/CT, fwd/rev) x Trans",
+    "elapsed_sec": 0.36,
+    "total_evals": 1650480,
+    "best": {
+      "matches": 8,
+      "total_pairs": 24,
+      "meta": "CT_auto/STD/rotCW_7x14/rev/vbeau/L=13"
+    }
+  }
+]

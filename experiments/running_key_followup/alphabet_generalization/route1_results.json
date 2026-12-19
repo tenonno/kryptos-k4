@@ -1,0 +1,158 @@
+{
+  "protocol_ref": "experiments/running_key_followup/alphabet_generalization/PROTOCOL.md",
+  "searched_catalog": "dict_4000_same_alpha",
+  "thresholds_1pct_fpr": {
+    "bayes_mix": -3.1888,
+    "j24": -2.6926
+  },
+  "bins": {
+    "bin1_same_table_alias": {
+      "n_trials": 40,
+      "mean_full_cyclic_hamming": 0.0,
+      "median_full_cyclic_hamming": 0.0,
+      "mean_crib_func_dist_24": 0.0,
+      "bc_top1_recall": 0.475,
+      "bc_top10_recall": 0.7,
+      "bc_top50_recall": 0.825,
+      "bc_mean_post_mass_nearest": 0.36767,
+      "heldout_ene_bayes_mix_tpr": 0.8,
+      "heldout_ene_bayes_mix_ci95": [
+        0.6524,
+        0.895
+      ],
+      "retro_j24_tpr": 0.825,
+      "retro_j24_ci95": [
+        0.6805,
+        0.9125
+      ],
+      "retro_j24_nearest_id_rate": 0.975
+    },
+    "bin2_adjacent_swap": {
+      "n_trials": 40,
+      "mean_full_cyclic_hamming": 2.0,
+      "median_full_cyclic_hamming": 2.0,
+      "mean_crib_func_dist_24": 4.28,
+      "bc_top1_recall": 0.1,
+      "bc_top10_recall": 0.275,
+      "bc_top50_recall": 0.325,
+      "bc_mean_post_mass_nearest": 0.09008,
+      "heldout_ene_bayes_mix_tpr": 0.125,
+      "heldout_ene_bayes_mix_ci95": [
+        0.0546,
+        0.2611
+      ],
+      "retro_j24_tpr": 0.15,
+      "retro_j24_ci95": [
+        0.0706,
+        0.2907
+      ],
+      "retro_j24_nearest_id_rate": 0.475
+    },
+    "bin3_prefix_edit_1": {
+      "n_trials": 40,
+      "mean_full_cyclic_hamming": 5.22,
+      "median_full_cyclic_hamming": 5.0,
+      "mean_crib_func_dist_24": 10.75,
+      "bc_top1_recall": 0.025,
+      "bc_top10_recall": 0.05,
+      "bc_top50_recall": 0.075,
+      "bc_mean_post_mass_nearest": 0.01579,
+      "heldout_ene_bayes_mix_tpr": 0.175,
+      "heldout_ene_bayes_mix_ci95": [
+        0.0875,
+        0.3195
+      ],
+      "retro_j24_tpr": 0.2,
+      "retro_j24_ci95": [
+        0.105,
+        0.3476
+      ],
+      "retro_j24_nearest_id_rate": 0.2
+    },
+    "bin4_withheld_english_word": {
+      "n_trials": 40,
+      "mean_full_cyclic_hamming": 6.75,
+      "median_full_cyclic_hamming": 7.0,
+      "mean_crib_func_dist_24": 14.68,
+      "bc_top1_recall": 0.0,
+      "bc_top10_recall": 0.0,
+      "bc_top50_recall": 0.05,
+      "bc_mean_post_mass_nearest": 0.00034,
+      "heldout_ene_bayes_mix_tpr": 0.025,
+      "heldout_ene_bayes_mix_ci95": [
+        0.0044,
+        0.1288
+      ],
+      "retro_j24_tpr": 0.0,
+      "retro_j24_ci95": [
+        0.0,
+        0.0876
+      ],
+      "retro_j24_nearest_id_rate": 0.025
+    },
+    "bin4b_withheld_sculpture_family": {
+      "n_trials": 40,
+      "mean_full_cyclic_hamming": 6.92,
+      "median_full_cyclic_hamming": 7.0,
+      "mean_crib_func_dist_24": 14.9,
+      "bc_top1_recall": 0.0,
+      "bc_top10_recall": 0.0,
+      "bc_top50_recall": 0.0,
+      "bc_mean_post_mass_nearest": 2e-05,
+      "heldout_ene_bayes_mix_tpr": 0.025,
+      "heldout_ene_bayes_mix_ci95": [
+        0.0044,
+        0.1288
+      ],
+      "retro_j24_tpr": 0.025,
+      "retro_j24_ci95": [
+        0.0044,
+        0.1288
+      ],
+      "retro_j24_nearest_id_rate": 0.0
+    },
+    "bin5_two_word_keyphrase": {
+      "n_trials": 40,
+      "mean_full_cyclic_hamming": 8.4,
+      "median_full_cyclic_hamming": 9.0,
+      "mean_crib_func_dist_24": 16.77,
+      "bc_top1_recall": 0.0,
+      "bc_top10_recall": 0.0,
+      "bc_top50_recall": 0.025,
+      "bc_mean_post_mass_nearest": 0.00013,
+      "heldout_ene_bayes_mix_tpr": 0.0,
+      "heldout_ene_bayes_mix_ci95": [
+        0.0,
+        0.0876
+      ],
+      "retro_j24_tpr": 0.0,
+      "retro_j24_ci95": [
+        0.0,
+        0.0876
+      ],
+      "retro_j24_nearest_id_rate": 0.0
+    },
+    "bin6_random_permutation": {
+      "n_trials": 40,
+      "mean_full_cyclic_hamming": 18.68,
+      "median_full_cyclic_hamming": 19.0,
+      "mean_crib_func_dist_24": 19.85,
+      "bc_top1_recall": 0.0,
+      "bc_top10_recall": 0.0,
+      "bc_top50_recall": 0.025,
+      "bc_mean_post_mass_nearest": 0.00044,
+      "heldout_ene_bayes_mix_tpr": 0.0,
+      "heldout_ene_bayes_mix_ci95": [
+        0.0,
+        0.0876
+      ],
+      "retro_j24_tpr": 0.0,
+      "retro_j24_ci95": [
+        0.0,
+        0.0876
+      ],
+      "retro_j24_nearest_id_rate": 0.0
+    }
+  },
+  "elapsed_sec": 34.47
+}

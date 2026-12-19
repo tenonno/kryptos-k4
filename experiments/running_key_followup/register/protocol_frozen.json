@@ -1,0 +1,58 @@
+{
+  "protocol_version": "1.0",
+  "frozen_at_utc": "2026-12-07T00:28:29.473730+00:00",
+  "registers": [
+    "literary",
+    "expedition_nav",
+    "technical_inst"
+  ],
+  "natural_factorial_trials": 288,
+  "artificial_coord_sensitivity_trials": 48,
+  "total_anonymous_trials": 336,
+  "lm_info": {
+    "lm_path": "experiments\\running_key_followup\\register\\lm_registers.npz",
+    "lm_sha256": "e3e5153354213000e9d45ed2e503e8af98b2653630775575200eddf184ac2bb0",
+    "per_register": {
+      "literary": {
+        "train_works": 6,
+        "train_chars": 4625011,
+        "internal_stationary_entropy_h1_bits": 3.6071
+      },
+      "expedition_nav": {
+        "train_works": 4,
+        "train_chars": 3703764,
+        "internal_stationary_entropy_h1_bits": 3.5889
+      },
+      "technical_inst": {
+        "train_works": 4,
+        "train_chars": 2301390,
+        "internal_stationary_entropy_h1_bits": 3.527
+      }
+    },
+    "pairwise_kl_bits_per_char": {
+      "literary": {
+        "literary": 0.0,
+        "expedition_nav": 0.03611,
+        "technical_inst": 0.09338
+      },
+      "expedition_nav": {
+        "literary": 0.03223,
+        "expedition_nav": 0.0,
+        "technical_inst": 0.04606
+      },
+      "technical_inst": {
+        "literary": 0.08295,
+        "expedition_nav": 0.04548,
+        "technical_inst": 0.0
+      }
+    }
+  },
+  "k4_matched_shuffles": 30,
+  "frozen_hashes_sha256": {
+    "corpus_manifest_json": "979ec95708e9587e110d1695a5667995ae6db4417466aca5270dae0d72933f43",
+    "generate_and_freeze_py": "d0f1243aba44a91a4e74250f09e1e460ceaa0dee94cd08997c41bd5e2c0238a2",
+    "lm_registers_npz": "e3e5153354213000e9d45ed2e503e8af98b2653630775575200eddf184ac2bb0",
+    "public_bc_only_tsv": "944c40c97ad8484e3928825697c15a8335ab99f78eb4ee1d6fcacf522f100a21",
+    "truth_json": "eafe789cf6e0bb51a97ce005dde00ce112a5fc67951a2f20b3b68d84247040e4"
+  }
+}

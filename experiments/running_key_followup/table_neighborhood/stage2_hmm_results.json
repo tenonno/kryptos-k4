@@ -1,0 +1,101 @@
+{
+  "protocol_ref": "experiments/running_key_followup/table_neighborhood/PROTOCOL.md",
+  "max_threads": 2,
+  "oracle_4letter_hmm": {
+    "alphabet_size": 4,
+    "seq_len": 5,
+    "hmm_log_marg": -9.9196280499,
+    "bf_log_marg": -9.9196280499,
+    "max_post_diff": 5.551115123125783e-17,
+    "passed": true
+  },
+  "stage2a_dict200_hmm97_benchmark": {
+    "clean": {
+      "n_trials": 20,
+      "bc_top100_screen_recall": 1.0,
+      "hmm97_exact_table_mode_delta_rec": 0.75,
+      "hmm97_tpr_at_null95": 0.6,
+      "hmm97_tpr_at_null_max": 0.5,
+      "hmm97_mean_bc_only_ene_bits": 3.1731,
+      "hmm97_mean_bc_only_ene_map_hits": 3.9
+    },
+    "one_swap_freq": {
+      "n_trials": 20,
+      "bc_top100_screen_recall": 1.0,
+      "hmm97_exact_table_mode_delta_rec": 0.45,
+      "hmm97_tpr_at_null95": 0.5,
+      "hmm97_tpr_at_null_max": 0.25,
+      "hmm97_mean_bc_only_ene_bits": 3.4624,
+      "hmm97_mean_bc_only_ene_map_hits": 3.5
+    }
+  },
+  "stage2b_k4_hmm97_application": {
+    "kryptos_center_nb_exhaustive": {
+      "observed": {
+        "k_screened": 2106,
+        "screen_hit_true": false,
+        "exact_rec_after_hmm97": false,
+        "log_z97_per_char": -3.58027,
+        "max_lp97_per_char": -3.5872,
+        "hmm97_bc_only_ene_bits": 4.6759,
+        "hmm97_bc_only_ene_map_hits": 1,
+        "top1_cand": {
+          "table_idx": 8,
+          "mode": "beaufort",
+          "delta": 1
+        }
+      },
+      "null_50": {
+        "p_log_z97": 0.8431,
+        "p_ene_bits_le": 0.8824,
+        "null_log_z97_mean": -3.5644,
+        "null_ene_bits_mean": 4.1386
+      }
+    },
+    "sculpture_centers_nb_top200": {
+      "observed": {
+        "k_screened": 200,
+        "screen_hit_true": false,
+        "exact_rec_after_hmm97": false,
+        "log_z97_per_char": -3.5524,
+        "max_lp97_per_char": -3.5657,
+        "hmm97_bc_only_ene_bits": 3.6194,
+        "hmm97_bc_only_ene_map_hits": 3,
+        "top1_cand": {
+          "table_idx": 1012,
+          "mode": "beaufort",
+          "delta": 12
+        }
+      },
+      "null_50": {
+        "p_log_z97": 0.549,
+        "p_ene_bits_le": 0.098,
+        "null_log_z97_mean": -3.54867,
+        "null_ene_bits_mean": 3.9857
+      }
+    },
+    "dict_200_centers_nb_top100": {
+      "observed": {
+        "k_screened": 100,
+        "screen_hit_true": false,
+        "exact_rec_after_hmm97": false,
+        "log_z97_per_char": -3.54163,
+        "max_lp97_per_char": -3.54579,
+        "hmm97_bc_only_ene_bits": 4.2013,
+        "hmm97_bc_only_ene_map_hits": 3,
+        "top1_cand": {
+          "table_idx": 3923,
+          "mode": "variant",
+          "delta": 0
+        }
+      },
+      "null_50": {
+        "p_log_z97": 0.1569,
+        "p_ene_bits_le": 0.8039,
+        "null_log_z97_mean": -3.55241,
+        "null_ene_bits_mean": 3.8991
+      }
+    }
+  },
+  "elapsed_sec": 251.16
+}

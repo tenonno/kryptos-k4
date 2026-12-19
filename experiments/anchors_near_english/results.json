@@ -1,0 +1,3042 @@
+{
+  "seed": 20443,
+  "first_column": 1,
+  "first_row": 0,
+  "first_pair": 1,
+  "direction": "forward",
+  "stone_start": 117,
+  "levels": [
+    36111500,
+    39270081
+  ],
+  "focus": [
+    36,
+    40,
+    41,
+    42,
+    43,
+    44,
+    45,
+    46,
+    78,
+    93,
+    94
+  ],
+  "groups": {
+    "single": {
+      "keys": 2,
+      "tables": 12454041600,
+      "truth": {
+        "index": 1,
+        "planted": {
+          "cipher_table": "ABCDEFGHIJKLMNOPQRSXUVWTYZ",
+          "initial": [
+            0,
+            17,
+            18,
+            5,
+            14,
+            1,
+            16,
+            21,
+            8
+          ],
+          "step": [
+            3,
+            5,
+            21,
+            1,
+            25,
+            1,
+            23,
+            3,
+            3
+          ],
+          "plain_table": "PFOVQKRWULHTMXSNICBJDGYZEA",
+          "plaintext": "SMAGNETICFIELDXTHEINFEASTNORTHEASTTHEREDANDTRANSMITTEDUNDERGRUUBERLINCLOCKWNLOCATIONXDOESLANGLEYK"
+        }
+      },
+      "tests": {
+        "real": {
+          "cipher": "OBKRUOXOGHULBSOLIFBBWFLRVQQPRNGKSSOTWTQSJQSSEKZZWATJKLUDIAWINFBNYPVTTMZFPKWGDKZXTJCDIGKUHUAUEKCAR",
+          "entries": [
+            {
+              "best": {
+                "cipher_table": "ABCDEFGHIJKLMNOPQRSXUVWTYZ",
+                "initial": [
+                  0,
+                  17,
+                  18,
+                  5,
+                  14,
+                  1,
+                  16,
+                  21,
+                  8
+                ],
+                "step": [
+                  3,
+                  5,
+                  21,
+                  1,
+                  25,
+                  1,
+                  23,
+                  3,
+                  3
+                ],
+                "plain_table": "JXOUDKRWZLHTQGSNICBMPVFYEA",
+                "plaintext": "SHBQRGUMEDEEVKQEHPVJSEASTNORTHEASTHRHQBLATSTHVLRQCCZJSOZPNSXNBXBERLINCLOCKBMYXWJCZBDPXJKTTFKHVENK",
+                "odd": "BJEHIDOZQRSPF",
+                "words": {
+                  "1": "ABCDEFGHIJRKLMNOPQSTUVWXYZ",
+                  "2": "AAABACADAEAFAGAHAIAJAKALAMANAOAPAQARLRJQASATAVAWAXAYAZBABCCDBDBEBFBGBHBIBJQSWGBKBLBMKRBOBPBQBRBTBUBVBWBXBYBZCBCCCECFCGCHCICJPKCKCLCMCNCOCPCQCRCSCTCUCVCWCXTJCYCZDADBDCDDDEDFDGDHDIDJDLDMDNDODPDQDRDSDTDUDVDWDXDYGKDZEAGHULEBECEDEEEFEGEHEICAEJELEMYPENEOEPEQERESETEUEVEWEXEYEZFAFBFCFDFEAUFFFGFHFIFJFKFLFMFNFOFPFQFRFSFTFUFVFWFXFYFZGAGBGCGDGEGFGGGIGJGLGMGNGOGPGQGRGSGTGUGVGWGXGYGZHAHBHCHDHEHFHGHHHIHJHKIFWTOTHLHMHNEKHOHPHQHRHSHTHVHWHXHYHZIBICIDIEIHIIIJIKILIMINIOIPIQIRISITIUIVIWIXIYIZJAJBJCJDJEJFKUJGJHJIJJJKJLJMKLJNJOJPJRJSJTJUJVJWJXJYJZKAKBKCKDKEKFKGKHKIKJKKKMKNKOKPKQKSKTKVKWKXKYKZLALBLCLDLELFVTLGLHLILJLKZFLLLMZZLNLOLPLQLSLTLULVLWLXLYLZMAMBMCMDMEMFMGMHMIMJMKMLMMMNMOMPMQMRMSMTMUMVMWNFTMMXMYMZNANBNCNDNENGNHNINJNKNLNMNNNONPNQNRNSNTNUNVNWNXNYNZOAOCODOEOFOGOHOIOJOKOMONQPOOOPOQOROSOUOVUDOWOXOYOZPAPBPCPDPEPFPGPHPIIAPJPLPMPNPOPPPQPRPSIGPTPUPVPWWAPXOLPYPZQAQBQCQDQEQFQGQHQIQJQKQLQMQNQOQQQRQTQUQVQWQXQYQZRAUORBRCRDRERFRGRHRIRJRKRLRMRORPRQRRRSRTRURVRWRXRYWFRZSAOBSBSCSDSESFSGSHSISJSKSLSSSMSNSOWISPSQSRSTSUSVSWSXSYRNSZTATBTCTDVQTETFTGTHTIHUTKTLTNTOTPTQTRTSTTTUTVTWTXTYTZUAUBUCXOUEUFUGUHUIUJUKUMUNUPUQURUSUTUUUVUWUXUYUZVAVBBBBSVCVDVEVFVGVHVIVJVKVLVMVNVOVPVRVSVUVVVWVXVYVZWBWCZXWDWEWHWJWKWLWMWNWOWPWQWRWSWUWVWWWXBNWYWZXAXBXCXDXEXFXGXHXIXJXKXLXMXNXPXQXRXSXTXUXVXWXXXYXZYAYBYCYDYEYFYGYHYIYJYKYLYMYNYOYQYRYSYTYUDKYVYWYXYYYZZAZBZCZDZEZGZHZIZJZKZLZMZNZOZPZQZRZSZTZUZVZWZY"
+                }
+              },
+              "value": -45100195,
+              "parts": [
+                -8169902,
+                -22703390,
+                -14226903
+              ],
+              "focus": "RLATSTHVXHV",
+              "ties": 1,
+              "nodes": 453997,
+              "bound": 32321761,
+              "index": 1
+            },
+            {
+              "best": {
+                "cipher_table": "ABCDEFGHIJKLMNOPQRSXUVWTYZ",
+                "initial": [
+                  0,
+                  17,
+                  18,
+                  5,
+                  10,
+                  1,
+                  16,
+                  21,
+                  8
+                ],
+                "step": [
+                  3,
+                  5,
+                  21,
+                  1,
+                  25,
+                  1,
+                  23,
+                  3,
+                  3
+                ],
+                "plain_table": "YUOAPKRJDLHTZGSNFCBVIMXQEW",
+                "plaintext": "SHBZHGAVEPEEMLZEHIMYSEASTNORTHEASTHRHZBLATSTHMLRZMCDYSODINBUNBUBERLINCLOCKBVUUJYCDBPIKYKTTXKHMONK",
+                "odd": "BYEPHIDOZRSXF",
+                "words": {
+                  "1": "ABCDEFGHIJRKLMNOPQSTUVWXYZ",
+                  "2": "AAABACADAEAFAGAHAIAJAKALAMANAOAPAQARLRJQASXOATAVAWAXAYAZBABCBDBEBFBGBHBIBJQSBKBLBMCDBOBPBQBRWIWGBTBUBVKRBWBXBYTJBZCBCCCECFCGPKCHCICJCKCLCMCNCOCPCQCRCSCTCUCVCWCXCYCZDADBDCDDDEDFDGDHDIDJDLDMDNDODPDQDRDSDTDUDVDWGKDXDYDZULEAEBECEDEEEFEGEHEIEJGHELYPEMENEOEPEQERESETEUEVEWEXEYEZFAFBFCFDFEFFFGFHFIFJFKFLFMFNFOFPFQFRFSFTFUFVFWFXFYFZGAGBGCGDGEGFGGGIGJGLGMGNGOGPGQGRGSGTGUGVGWGXGYGZHAHBUOHCIFHDHEHFEKHGHHHIHJOTHKHLHMHNHOHPHQWTHRHSHTHVHWHXHYHZIBICIGIDIEIAIHIIIJIKILIMINIOIPIQIRISITIUIVIWIXIYIZJAJBJCJDJEJFJGJHJIJJJKJLJMJNJOJPJRZXJSJTJUJVJWJXJYJZKAKBKCKDKEKFKGKHKIKJKKKMKNKOKPKQKSKTKVKWKXKYKZLALBLCLDVTLELFLGLHLIZFLJLKZZLLLMLNLOLPLQLSLTLULVLWLXLYLZMAMBMCMDMEBSMFMGMHMIMJMKMLMMMNMOMPMQBBMRMSNFTMMTMUMVMWMXMYMZNANBNCNDNENGNHNINJNKNLNMNNNONPNQNRNSNTUDNUNVNWNXNYNZOAOCODCAOEOFOGQPOHOIOJOKOMONOOOPOQOROSOUOVOWOXOYOZPAPBPCPDPEPFPGPHPIPJPLPMPNPOPPPQPRPSPTPUPVPWPXPYPZQAQBQCQDQEQFQGQHQIQJQKQLQMQNQOQQQRQTQUQVQWQXQYQZRARBRCRDRERFRGRHRIRJRKRLRMRORPRQRRRSRTRURVRWRXRYWFRZSAOBSBSCSDSESFSGSHSISJSKSLSSSMSNSOSPSQSRSTSUSVSWSXSYSZRNTATBTCTDTEVQTFTGTHTITKHUTLTNTOTPTQTRTSBNTTTUTVTWTXTYTZUAUBUCUEUFUGUHUIUJUKUMDKUNUPUQURUSUTUUUVUWUXUYUZVAVBVCVDVEVFVGVHVIVJVKVLVMVNVOVPVRVSVUVVVWVXVYVZWBWCWDWEWHWJWKWLWMWNWOWPWQWRWSWUWVWWWXWYWZXAXBXCXDXEXFXGXHXIXJAUXKXLXMXNXPXQXRXSXTXUXVXWXXXYXZYAYBYCYDYEYFYGYHYIYJKUYKYLYMYNYOYQYRKLYSYTYUYVYWYXYYYZZAZBZCOLZDZEZGZHZIZJZKWAZLZMZNZOZPZQZRZSZTZUZVZWZY"
+                }
+              },
+              "value": -43904268,
+              "parts": [
+                -10039395,
+                -20951672,
+                -12913201
+              ],
+              "focus": "RLATSTHMUHM",
+              "ties": 12,
+              "nodes": 6491,
+              "bound": 14704865,
+              "index": 2
+            }
+          ],
+          "decided": true,
+          "top": -43904268,
+          "index": 2,
+          "passes": [
+            0,
+            0
+          ]
+        },
+        "positive": {
+          "cipher": "ODRADZBLZEMLPHPYIJWQJFLRVQQPRNGKSSPBKRWDJUYSAOFHWZRMIRAKIJOCEVINYPVTTMZFPKLCPLJSRRMOBZMNKSDEPYCHR",
+          "entries": [
+            {
+              "best": {
+                "cipher_table": "ABCDEFGHIJKLMNOPQRSXUVWTYZ",
+                "initial": [
+                  0,
+                  17,
+                  18,
+                  5,
+                  14,
+                  1,
+                  16,
+                  21,
+                  8
+                ],
+                "step": [
+                  3,
+                  5,
+                  21,
+                  1,
+                  25,
+                  1,
+                  23,
+                  3,
+                  3
+                ],
+                "plain_table": "JFOQVKRWULHTPYSNICBXDGMZEA",
+                "plaintext": "SPAGNETICFIELDYTHEINFEASTNORTHEASTTHEREDANDTRANSPITTEDUNDERGRUUBERLINCLOCKWNLOCATIONYDOESLANGLEMK"
+              },
+              "value": 43399694,
+              "parts": [
+                5429054,
+                28490924,
+                9479716
+              ],
+              "focus": "HDANDTRAOGL",
+              "ties": 120,
+              "nodes": 55,
+              "bound": 72932913,
+              "index": 1
+            },
+            {
+              "best": {
+                "cipher_table": "ABCDEFGHIJKLMNOPQRSXUVWTYZ",
+                "initial": [
+                  0,
+                  17,
+                  18,
+                  5,
+                  10,
+                  1,
+                  16,
+                  21,
+                  8
+                ],
+                "step": [
+                  3,
+                  5,
+                  21,
+                  1,
+                  25,
+                  1,
+                  23,
+                  3,
+                  3
+                ],
+                "plain_table": "VJOAXKRYGLHTPDSNMCBQIFWZEU",
+                "plaintext": "SPUFQETMCJMELEDTHEMNJEASTNORTHEASTTHEREIANITRUNSPITTEIGNIEHFRGGBERLINCLOCKYNDOCUTMONDEOESLUNFLOWK"
+              },
+              "value": -22363134,
+              "parts": [
+                -9236731,
+                164932,
+                -13291335
+              ],
+              "focus": "HIANITRUOFL",
+              "ties": 6,
+              "nodes": 1070,
+              "bound": 34790966,
+              "index": 2
+            }
+          ],
+          "decided": true,
+          "top": 43399694,
+          "index": 1,
+          "passes": [
+            1,
+            1
+          ]
+        },
+        "shuffled": {
+          "cipher": "LEWUUINWSJLWTUDGAWJAKFLRVQQPRNGKSSOCUXOHBOFATBIRGKTKSTUBWKOCIZQNYPVTTMZFPKFGRSAIKBBSEUDDKLZOZQHJX",
+          "entries": [
+            {
+              "best": {
+                "cipher_table": "ABCDEFGHIJKLMNOPQRSXUVWTYZ",
+                "initial": [
+                  0,
+                  17,
+                  18,
+                  5,
+                  14,
+                  1,
+                  16,
+                  21,
+                  8
+                ],
+                "step": [
+                  3,
+                  5,
+                  21,
+                  1,
+                  25,
+                  1,
+                  23,
+                  3,
+                  3
+                ],
+                "plain_table": "FZODMKRJPLHTYUSNICBGQWVXEA",
+                "plaintext": "TUMNRJXZHRNLCJZGOTDAOEASTNORTHEASTHTPPIECLZGDYBEVZCLPFORPARWHYIBERLINCLOCKZGTLPNMFCGINGSSOWAKZDEJ"
+              },
+              "value": -49406272,
+              "parts": [
+                -15525226,
+                -13252333,
+                -20628713
+              ],
+              "focus": "TECLZGDYLKZ",
+              "ties": 6,
+              "nodes": 52428,
+              "bound": 69828147,
+              "index": 1
+            },
+            {
+              "best": {
+                "cipher_table": "ABCDEFGHIJKLMNOPQRSXUVWTYZ",
+                "initial": [
+                  0,
+                  17,
+                  18,
+                  5,
+                  10,
+                  1,
+                  16,
+                  21,
+                  8
+                ],
+                "step": [
+                  3,
+                  5,
+                  21,
+                  1,
+                  25,
+                  1,
+                  23,
+                  3,
+                  3
+                ],
+                "plain_table": "QXOAMKRJVLHTYUSNFCBDIZPWEG",
+                "plaintext": "TUMNHJWXHRNLCTXDOTAGOEASTNORTHEASTHTVVFEZLXDAYBEPKCLVQORVGHZHYFBERLINCLOCKXDNLVNMQCDFDDSSOZGKXJEJ"
+              },
+              "value": -47717706,
+              "parts": [
+                -11557786,
+                -20730254,
+                -15429666
+              ],
+              "focus": "TEZLXDAYLKX",
+              "ties": 1,
+              "nodes": 1481394,
+              "bound": 58904370,
+              "index": 2
+            }
+          ],
+          "decided": true,
+          "top": -47717706,
+          "index": 2,
+          "passes": [
+            0,
+            0
+          ]
+        }
+      }
+    },
+    "adjacent": {
+      "keys": 4,
+      "tables": 24908083200,
+      "truth": {
+        "index": 1,
+        "planted": {
+          "cipher_table": "ABCFEDGHIJKLMNOPQTURSVWXYZ",
+          "initial": [
+            0,
+            5,
+            4,
+            17,
+            0,
+            15,
+            22,
+            23,
+            20
+          ],
+          "step": [
+            25,
+            13,
+            25,
+            3,
+            25,
+            1,
+            25,
+            25,
+            13
+          ],
+          "plain_table": "GTSDYKEVWLZJHAMPFXRUBNOCIQ",
+          "plaintext": "SMAGNETICFIELDXTHEINFEASTNORTHEASTTHEREDANDTRANSMITTEDUNDERGRUUBERLINCLOCKWNLOCATIONXDOESLANGLEYK"
+        }
+      },
+      "tests": {
+        "real": {
+          "cipher": "OBKRUOXOGHULBSOLIFBBWFLRVQQPRNGKSSOTWTQSJQSSEKZZWATJKLUDIAWINFBNYPVTTMZFPKWGDKZXTJCDIGKUHUAUEKCAR",
+          "entries": [
+            {
+              "best": {
+                "cipher_table": "ABCFEDGHIJKLMNOPQTURSVWXYZ",
+                "initial": [
+                  0,
+                  5,
+                  4,
+                  17,
+                  0,
+                  15,
+                  22,
+                  23,
+                  20
+                ],
+                "step": [
+                  25,
+                  13,
+                  25,
+                  3,
+                  25,
+                  1,
+                  25,
+                  25,
+                  13
+                ],
+                "plain_table": "MTSFYKEPJLZVHADXGQRUBNOCIW",
+                "plaintext": "DOESRWTQHJMJPNIGHOFOBEASTNORTHEASTBZMHGQACSTZXPMGKCRRYIMZQSACHPBERLINCLOCKMQAAVJCRZZGXHKUVZAZXHTP",
+                "odd": "BMEYHIJOZRSDG",
+                "words": {
+                  "1": "ABCDEFGHIJKLMNORPQSTUVWXYZ",
+                  "2": "DKAAJQABACADAEAFAGAHAIAJAKALAMANAOAPLRAQARASATAVAWAXAYAZBABCWFBDBEBFBGBHBIBJBKBLBMBOBPBQBRBTBUBVBWBXBYOTBZCBCCCECFCGCHNFCICJPKCKCLCMCNCOCPTJCQCRCSCTCUCVCWCXCYCZDADBDCDDDEDFDGDHDIDJDLDMOBDNDODPDQDRDSDTDUDVDWDXGKDYDZEAEBECEDEEEFEGEHEIEJELEMENEOYPKREPEQERESETEUEVEWEXEYEZFAFBFCFDFEFFFGFHFIFJBBFKFLFMFNFOFPFQFRFSFTFUFVFWFXFYFZGAGBGCGDGEWAGFGGGIGJGLQSGMGNGOGPGQGRIGGSGTGUGVGWGXGYGZHAHBHCGHKUHDHEHFIFHGHHHIHJCAHKHLHMHNHOHPHQHRHSHTHVHWOLHXHYHZIBICUDIDIEIHIIIJIKILIMINIOIPIQIRISITIUIVIWIXIYIZJAJBJCJDJEJFJGJHJIJJJKJLJMJNJOJPJRJSJTJUJVJWJXJYJZKAKBKCKDKEKFKGKHKIKJKKKMKNKOKPKQKSKTKVKWKXKYKZLALBLCLDVTLELFLGLHLIZFLJLKLLLMLNLOLPLQLSLTLULVLWLXLYLZMAMBWTMCULMDMEMFMGMHMIWGMJMKMLMMMNMOMPMQMRMSMTTMMUMVMWMXMYMZNANBNCNDNENGNHNINJNKNLNMNNNONPNQNRNSNTNUNVNWNXNYNZOAOCODOEOFOGOHOIOJQPOKOMONOOOPOQOROSOUBNOVOWOXOYOZPAPBPCPDPEZZBSPFPGPHPIPJPLPMPNPOPPPQPRPSPTPUPVPWPXPYPZQAQBQCQDQEQFQGQHQIQJQKQLQMQNQOQQQRQTQUQVQWQXQYQZRARBRCRDRERFRGRHRIRJRKRLRMRORPRQUORRKLRSWIRTRURVRWRXRYRZSASBSCSDSESFSGSHSISJSKSSSLSMSNSOSPSQSRSTSUSVSWSXSYRNSZTATBTCTDVQTETFXOTGTHTITKTLTNTOTPTQTRTSTTTUTVTWTXTYTZUAUBUCUEUFUGUHUIUJUKUMUNHUUPUQURUSUTUUUVUWUXUYUZVAVBZXVCVDVEVFVGVHVIVJVKVLVMVNVOVPVRVSVUVVVWVXVYVZWBWCWDWEWHWJWKWLWMWNWOWPWQWRWSWUWVWWWXWYWZXAXBXCXDXEXFXGXHXIXJXKXLXMXNXPXQXRXSXTXUXVXWXXXYXZYAYBYCYDYEYFYGYHYIYJYKYLYMYNYOYQYRYSYTYUYVYWYXYYYZZAAUZBZCZDZEZGZHZIZJZKZLZMZNZOZPZQIAZRZSZTZUZVZWEKZYCD"
+                }
+              },
+              "value": -36061836,
+              "parts": [
+                -7669,
+                -27241839,
+                -8812328
+              ],
+              "focus": "ZQACSTZXAZX",
+              "ties": 2,
+              "nodes": 888970,
+              "bound": 83671518,
+              "index": 1
+            },
+            {
+              "best": {
+                "cipher_table": "ABCFEDGHIJKLMNOPQTURSVWXYZ",
+                "initial": [
+                  0,
+                  5,
+                  4,
+                  17,
+                  20,
+                  15,
+                  22,
+                  23,
+                  20
+                ],
+                "step": [
+                  25,
+                  13,
+                  25,
+                  3,
+                  25,
+                  1,
+                  25,
+                  25,
+                  13
+                ],
+                "plain_table": "FTSGIKEWPLYJHQDXVZRABNOCMU",
+                "plaintext": "DOESMUTZHPFPWTMVHOGOBEASTNORTHEASTBYFHVZACSTYXWFVJCRRIMFYZPQCHWBERLINCLOCKFZAQJPCRYYVNHKAJYQYXRTW",
+                "odd": "BFEHIPYORSDVM",
+                "words": {
+                  "1": "ABCDEFGHIJKLMNOPQSTUVWRXYZ",
+                  "2": "AAABJQACADAEAFAGAHHUAIAJAKALAMANDKAOLRAPAQARASATAVAWAXAYAZBAWFBCBDBEBFBGBHBIBJBKBLBMBOBPBQBRBTBUBVBWOTBXBYBZCBCCCECFCGNFCHCIPKCJCKCLCMCNCOTJCPCQCRCSCTCUCVCWCXCYCZDADBDCDDDEDFDGDHDIDJDLOBDMDNDODPDQDRDSDTDUDVDWGKDXDYDZEAEBECEDEEEFEGEHEIEJELEMENYPKREOEPEQERESETEUEVEWEXEYEZFAFBWTFCFDFEFFFGFHFIULFJFKFLFMFNFOFPFQFRWGFSFTFUFVFWFXFYFZGAGBGCGDGEGFBBGGGIGJGLGMGNGOGPGQGRGSGTGUGVGWGXGYGZHAHBHCKUHDHEHFIFGHHGHHHIHJHKHLHMHNHOHPHQHRHSHTHVHWHXHYHZIBICIDIEIHIIIJIKILIMINIOIPIQIRISITIUIVIWIXIYIZJAJBJCJDJEJFJGJHJIZXJJJKJLJMJNJOJPJRJSJTJUJVJWJXJYJZKAKBKCKDKEKFKGKHKIKJKKKMKNKOKPKQKSKTKVKWKXKYKZLALBLCLDLEVTLFLGLHLILJZFLKLLLMLNLOLPLQLSLTLULVLWLXLYLZMAUDMBMCMDMEMFMGMHMIMJMKMLMMMNMOUOOLMPMQMRMSMTMUTMMVMWMXMYMZNANBNCNDNENGNHNINJNKNLNMNNNONPNQNRNSNTNUNVNWNXNYNZOAOCODOEOFOGOHOIOJOKQPOMONOOOPOQOROSOUOVOWOXOYOZPAPBPCPDPEPFPGPHPIPJPLWIPMPNPOPPPQPRPSPTPUPVPWPXPYPZQAQBQCQDQEQFQGQHQIQJQKQLQMQNQOQQQRQTQUQVQWQXQYQZRARBRCRDREKLRFRGRHRIRJRKRLRMRORPCARQRRRSRTRURVRWRXRYRZSASBSCSDSESFSGSHSISJSKSLSMSNSOSSSPSQSRSTSUSVSWSXSYSZTATBTCRNTDTETFTGTHVQTITKTLTNTOTPTQTRTSTTTUXOTVTWTXTYTZUAUBUCUEUFUGUHUIUJUKUMUNUPUQURUSUTUUUVUWUXUYUZVAVBVCVDVEVFVGWAVHVIVJIGVKVLVMVNVOVPVRVSVUVVVWQSVXBNVYVZWBZZWCWDWEWHWJWKWLWMWNWOWPWQWRBSWSWUWVWWWXWYWZXAXBXCXDXEXFXGXHXIXJXKXLXMXNXPXQXRXSXTXUXVXWXXXYXZYAYBYCYDYEYFYGYHYIYJYKYLYMYNYOYQAUYRYSYTYUYVYWEKCDIAYXYYYZZAZBZCZDZEZGZHZIZJZKZLZMZNZOZPZQZRZSZTZUZVZWZY"
+                }
+              },
+              "value": -39371311,
+              "parts": [
+                -3205718,
+                -17856089,
+                -18309504
+              ],
+              "focus": "YZACSTYXQYX",
+              "ties": 1,
+              "nodes": 10999983,
+              "bound": 128826365,
+              "index": 2
+            },
+            {
+              "best": {
+                "cipher_table": "ABCDEHIFGJKLMNOPSRQTUVWXYZ",
+                "initial": [
+                  0,
+                  25,
+                  22,
+                  25,
+                  14,
+                  19,
+                  10,
+                  1,
+                  16
+                ],
+                "step": [
+                  7,
+                  25,
+                  11,
+                  1,
+                  25,
+                  25,
+                  21,
+                  5,
+                  3
+                ],
+                "plain_table": "SYWGDXENPUHCIZJLBFQKRTOMVA",
+                "plaintext": "JWJQETZZQVODYGOESJZDDEASTNORTHEASTVRRVDZAGSTWYXSQFXVHEDHOTJKNWKBERLINCLOCKBYMAGPXVIIVGSGCGPXWYVFX",
+                "odd": "BEWHIDOPRSJQV",
+                "words": {
+                  "1": "ABCDEFGHIJKLMNOPQSTUVWXRYZ",
+                  "2": "AAABACADAEAFJQAGAHAIAJAKALAMANAOAPAQLRARASATAVAWAXAYAZBABCBDBEBFBGBHBIBJBKBLBMBOBPBQBRBTBUBVBWBXBYBZWGCBCCCECFCGCHCIHUCJCKCLPKCMCNCOCPCQCRCSCTCUCVCWCXCYCZDADBDCDDDEWFDFDGUDDHDIDJDLDMDNDODPDQDRDSDTDUDVDWDXDYQSGKDZEAEBECEDEEEFEGEHEIEJELEMENEOEPYPEQUOERESETEUEVEWEXEYEZFAFBFCFDFEFFFGFHFIFJFKFLFMFNFOFPFQFRFSFTFUFVFWFXFYFZGAGBGCGDGEGFGGGIGJGLGMGNZXGOGPGQGRGSGTGUGVGWGXGYGZHAHBKLHCHDHEHFHGHHHIHJHKHLHMHNHOHPHQHRHSHTHVHWHXHYHZIBICIDIEIHIICDIJIKILIMINIOIPIQIRISITIUIVIWIXIYIZJAJBJCJDJEJFJGJHJIJJWIJKJLJMJNJOKRJPJRJSJTJUOBJVJWJXJYBNJZKAKBKCKDKEKFKGKHKIKJKKKMKNKOKPKQKSKTKVKWKXKYKZLALBLCLDLELFLGLHVTLILJLKLLLMZFLNLOLPLQLSLTLULVLWLXLYDKLZMAMBMCMDMEMFMGMHMIMJMKMLMMMNMOMPMQMRMSMTMUMVMWMXMYMZTMNANBNCNDNENGNHNINJNKNLNMNNNONPNQNRNSNTNFNUNVNWNXNYNZULOLOAOCODOEOFOGOHOIOJOKOMONQPOOIAOPOQOROSOUOVOWOXOYOZPAPBPCPDPEPFPGPHPIPJPLPMPNPOPPPQPRPSPTAUPUPVPWPXPYPZQAWAQBQCQDQEQFQGQHQIQJQKQLQMQNQOQQGHQRQTQUQVQWQXQYQZRARBRCRDRERFRGRHRIRJRKRLRMRORPRQRRWTRSRTRURVRWRXRYRZSASBKUSCSDIFSESFSGSHSISJSKSLSMSSSNSOSPSQSRSTSUSVSWSXSYSZTARNTBTCTDTETFVQTGTHTITKTLTNTOTPTQTRTSTTTUTVTWTXTYTZUAUBUCUEUFUGUHUIUJUKUMUNUPUQURUSUTUUUVUWUXUYUZVAVBCAIGVCVDVEVFVGVHVIVJVKVLOTVMVNVOVPVRVSVUVVVWVXVYVZWBWCWDWEWHWJWKWLWMWNWOWPWQWRWSWUWVWWWXWYEKWZXAXBXCXDXEXFXGXHXIXJXKXLXMXNXPXQXRXSZZXTXUTJXVXWXXXYXZYAYBYCYDYEBSYFYGYHYIYJYKYLYMYNYOYQYRYSYTYUYVYWYXYYYZZAZBBBZCZDZEZGZHZIZJZKZLZMZNZOZPZQZRZSZTZUZVZWZYXO"
+                }
+              },
+              "value": -52897218,
+              "parts": [
+                -14266552,
+                -23070937,
+                -15559729
+              ],
+              "focus": "RZAGSTWYAWY",
+              "ties": 1,
+              "nodes": 1119238,
+              "bound": 107135707,
+              "index": 3
+            },
+            {
+              "best": {
+                "cipher_table": "ABCDEHIFGJKLMNOPSRQTUVWXYZ",
+                "initial": [
+                  0,
+                  25,
+                  22,
+                  25,
+                  12,
+                  19,
+                  10,
+                  1,
+                  16
+                ],
+                "step": [
+                  7,
+                  25,
+                  11,
+                  1,
+                  25,
+                  25,
+                  21,
+                  5,
+                  3
+                ],
+                "plain_table": "SAFZWDENMPHCQXILBUJKRTOYVG",
+                "plaintext": "IFIJMTXXJVOWADOESIXWWEASTNORTHEASTVRRVWXAZSTFADSJKDVHEWHOTBKNFKBERLINCLOCKBAGGZMDVQQVDSZCZMDFASUD",
+                "odd": "BFEWHIMOQRSJV",
+                "words": {
+                  "1": "ABCRDEFGHIJKLMNOPQSTUVWXYZ",
+                  "2": "AAABACBSADAEAFAGAHAIAJAKALAMANAOAPAQLRARASATAVAWAXJQWGAYAZBABCBDBEBFBGBHWIBIBJBKBLBMBOBPBQBRBTBUBVBWBXBYBZCBCCCECFCGCHCICJCKPKCLCMCNCOCPCQCRCSCTCUCVCWCXCYHUCZDADBDCDDDEDFDGDHDIDJDLDMDNDODPDQDRZZDSDTTJDUDVDWDXGKDYDZEAEBECEDEEEFEGEHEIEJELEMENEOYPEPEQERESETEUEVEWEKEXEYEZFAFBFCFDFEFFFGFHFIFJFKFLFMFNFOFPFQFRFSFTFUFVFWFXFYFZGAGBDKGCGDGEGFGGGIGJGLGMGNGOGPGQGRGSGTGUGVGWGXGYGZHAKLHBHCHDHEHFHGHHHIHJHKHLHMHNHOHPHQHRHSHTHVHWHXHYHZIBICOBIDIEIHKRIIIJIKILIMINIOIPIQIRISITIUIVIWIXIYIZJAJBJCJDJEJFJGJHWAJIJJJKJLJMJNJOJPJRJSGHJTJUJVJWJXBNJYJZKAKBKCKDKEKFKGKHKIKJKKKMKNKOKPKQKSKTKVKWKXKYKZLALBLCLDLELFLGVTLHLILJLKLLZFLMLNLOLPLQLSLTLULVLWLXLYLZMAAUMBMCMDMEMFMGMHMIMJMKMLMMMNMOMPUOMQMRMSMTMUMVMWMXTMMYMZNFNANBNCNDNENGNHNINJNKNLNMNNNONPNQNRNSNTNUNVNWNXNYOLNZOAOCODOEOFOGOHOIOJOKOMQPONIAOOOPULOQOROSOUOVOWOXOYOZPAPBPCPDPEPFPGPHPIPJPLPMPNPOPPPQPRPSPTPUPVPWPXPYPZQAQBQCQDQEQFQGQHQIQJQKCDQLQMQNQOQQQRQTQUQVQWQXQYQZRARBRCRDRERFRGRHRIRJRKRLRMRORPRQRRWTRSRTRURVRWRXRYRZSASBSCSDIFSESFSGSHSISJSKSLSMSNSSCASOSPSQSRKUSTSUSVSWSXSYSZRNTATBTCTDTEVQTFTGTHTITKTLTNTOTPTQTRTSTTTUTVTWTXTYTZUAUBUCUEUFUGUHUIUJUKUMUNUPUQURUSUTUUUVUWUXUYIGUZVAVBVCVDVEVFVGVHVIVJVKVLOTVMVNVOVPVRVSVUVVVWVXVYVZWFWBWCUDWDWEWHWJWKWLWMWNWOWPWQWRWSWUWVQSWWWXWYWZXAXBXCXDXEXFXGXHXIXJXKXLXMXNXPXQXRXSXTXUBBXOXVXWXXXYXZYAYBYCYDYEYFYGYHYIYJYKYLYMYNYOYQYRYSYTYUYVYWYXYYYZZAZBZCZDZEZGZHZIZJZKZXZLZMZNZOZPZQZRZSZTZUZVZWZY"
+                }
+              },
+              "value": -42872101,
+              "parts": [
+                -10179627,
+                -27168487,
+                -5523987
+              ],
+              "focus": "RXAZSTFAGFA",
+              "ties": 12,
+              "nodes": 386300,
+              "bound": 94762644,
+              "index": 4
+            }
+          ],
+          "decided": true,
+          "top": -36061836,
+          "index": 1,
+          "passes": [
+            0,
+            0
+          ]
+        },
+        "positive": {
+          "cipher": "CRTTVVXVTPQJFCHWINWAUFLRVQQPRNGKSSVRCXGGJOVSMINBSRVUYKNABPMVIKNNYPVTTMZFPKEKBRLCVPOQJSSRQQFASEWFT",
+          "entries": [
+            {
+              "best": {
+                "cipher_table": "ABCFEDGHIJKLMNOPQTURSVWXYZ",
+                "initial": [
+                  0,
+                  5,
+                  4,
+                  17,
+                  0,
+                  15,
+                  22,
+                  23,
+                  20
+                ],
+                "step": [
+                  25,
+                  13,
+                  25,
+                  3,
+                  25,
+                  1,
+                  25,
+                  25,
+                  13
+                ],
+                "plain_table": "GTSDMKEJWLQVHAPXFYRUBNOCIZ",
+                "plaintext": "SPAGNETICFIELDYTHEINFEASTNORTHEASTTHEREDANDTRANSPITTEDUNDERGRUUBERLINCLOCKWNLOCATIONYDOESLANGLEMK"
+              },
+              "value": 43399694,
+              "parts": [
+                5429054,
+                28490924,
+                9479716
+              ],
+              "focus": "HDANDTRAOGL",
+              "ties": 120,
+              "nodes": 55,
+              "bound": 72932913,
+              "index": 1
+            },
+            {
+              "best": {
+                "cipher_table": "ABCFEDGHIJKLMNOPQTURSVWXYZ",
+                "initial": [
+                  0,
+                  5,
+                  4,
+                  17,
+                  20,
+                  15,
+                  22,
+                  23,
+                  20
+                ],
+                "step": [
+                  25,
+                  13,
+                  25,
+                  3,
+                  25,
+                  1,
+                  25,
+                  25,
+                  13
+                ],
+                "plain_table": "ZTSDIKEFWLQVHUPGJYRABNOCMX",
+                "plaintext": "SPUZTETMCJMELLYTHEMNJEASTNORTHEASTTHEREDANDTRUNSPITTEDANDEMZRAABERLINCLOCKWNGOCUTMONYLOESLUNZLHIK"
+              },
+              "value": -16965269,
+              "parts": [
+                -18976097,
+                21009464,
+                -18998636
+              ],
+              "focus": "HDANDTRUOZL",
+              "ties": 24,
+              "nodes": 557,
+              "bound": 55934359,
+              "index": 2
+            },
+            {
+              "best": {
+                "cipher_table": "ABCDEHIFGJKLMNOPSRQTUVWXYZ",
+                "initial": [
+                  0,
+                  25,
+                  22,
+                  25,
+                  14,
+                  19,
+                  10,
+                  1,
+                  16
+                ],
+                "step": [
+                  7,
+                  25,
+                  11,
+                  1,
+                  25,
+                  25,
+                  21,
+                  5,
+                  3
+                ],
+                "plain_table": "SYXUWMENJFHCIZGLBQDKRTOVPA",
+                "plaintext": "XDVRNXZRUJRXNLZQSRJUXEASTNORTHEASTMDSXRMAAMTHVKXIJNFPMVNQHWJSMMBERLINCLOCKPUTELZNWPYYCESPYLCGTDPN"
+              },
+              "value": -46513061,
+              "parts": [
+                -10341418,
+                -16799458,
+                -19372185
+              ],
+              "focus": "DMAAMTHVEGT",
+              "ties": 1,
+              "nodes": 991786,
+              "bound": 103114904,
+              "index": 3
+            },
+            {
+              "best": {
+                "cipher_table": "ABCDEHIFGJKLMNOPSRQTUVWXYZ",
+                "initial": [
+                  0,
+                  25,
+                  22,
+                  25,
+                  12,
+                  19,
+                  10,
+                  1,
+                  16
+                ],
+                "step": [
+                  7,
+                  25,
+                  11,
+                  1,
+                  25,
+                  25,
+                  21,
+                  5,
+                  3
+                ],
+                "plain_table": "SAGFWYENVZHCDJILBQPKRTOXUM",
+                "plaintext": "GPXRZGJRFVRGNQJQSRVFGEASTNORTHEASTYPSGRYAMYTHXKGDHNZUYXNQHEVSYYBERLINCLOCKUFXELJNWUAAJESUALCITRUN"
+              },
+              "value": -46768463,
+              "parts": [
+                -11949265,
+                -23449139,
+                -11370059
+              ],
+              "focus": "PYAMYTHXEIT",
+              "ties": 1,
+              "nodes": 1725401,
+              "bound": 97245581,
+              "index": 4
+            }
+          ],
+          "decided": true,
+          "top": 43399694,
+          "index": 1,
+          "passes": [
+            1,
+            1
+          ]
+        },
+        "shuffled": {
+          "cipher": "LEWUUINWSJLWTUDGAWJAKFLRVQQPRNGKSSOCUXOHBOFATBIRGKTKSTUBWKOCIZQNYPVTTMZFPKFGRSAIKBBSEUDDKLZOZQHJX",
+          "entries": [
+            {
+              "best": {
+                "cipher_table": "ABCFEDGHIJKLMNOPQTURSVWXYZ",
+                "initial": [
+                  0,
+                  5,
+                  4,
+                  17,
+                  0,
+                  15,
+                  22,
+                  23,
+                  20
+                ],
+                "step": [
+                  25,
+                  13,
+                  25,
+                  3,
+                  25,
+                  1,
+                  25,
+                  25,
+                  13
+                ],
+                "plain_table": "FTSGWKEUYLQDHAZXVPRJBNOCIM",
+                "plaintext": "DMRTRJPMFQJJCJXDWXDNYEASTNORTHEASTBNORZWKNDUCEVBFXCJSQIOITBURYOBERLINCLOCKUPTCHJVQLMHTUROWLLKNPQD"
+              },
+              "value": -46342929,
+              "parts": [
+                -4466029,
+                -20372332,
+                -21504568
+              ],
+              "focus": "NWKNDUCECKN",
+              "ties": 4,
+              "nodes": 757319,
+              "bound": 77265593,
+              "index": 1
+            },
+            {
+              "best": {
+                "cipher_table": "ABCFEDGHIJKLMNOPQTURSVWXYZ",
+                "initial": [
+                  0,
+                  5,
+                  4,
+                  17,
+                  20,
+                  15,
+                  22,
+                  23,
+                  20
+                ],
+                "step": [
+                  25,
+                  13,
+                  25,
+                  3,
+                  25,
+                  1,
+                  25,
+                  25,
+                  13
+                ],
+                "plain_table": "WTSFIKEUGLXZHYVPDMRABNOCQJ",
+                "plaintext": "ZJRTQAMJWXAACJPZIPZNGEASTNORTHEASTBNORVIZNZUCEDBWNCASXQOQTWURGOBERLINCLOCKUMUCHADXLJHUUROILLKNCXZ"
+              },
+              "value": -57640538,
+              "parts": [
+                -17041295,
+                -20731353,
+                -19867890
+              ],
+              "focus": "NIZNZUCECKN",
+              "ties": 2,
+              "nodes": 414433,
+              "bound": 80210257,
+              "index": 2
+            },
+            {
+              "best": {
+                "cipher_table": "ABCDEHIFGJKLMNOPSRQTUVWXYZ",
+                "initial": [
+                  0,
+                  25,
+                  22,
+                  25,
+                  14,
+                  19,
+                  10,
+                  1,
+                  16
+                ],
+                "step": [
+                  7,
+                  25,
+                  11,
+                  1,
+                  25,
+                  25,
+                  21,
+                  5,
+                  3
+                ],
+                "plain_table": "SPXZVYENWUHCIDGLBQJKRTOMFA",
+                "plaintext": "CYSTEDZTSXDLKNCZRZTZJEASTNORTHEASTFZJXSXQAQYQJIJVPYABGVWIYELSRHBERLINCLOCKPPCYVQOBCAOLKIBRNAMUPSC"
+              },
+              "value": -65034471,
+              "parts": [
+                -11880117,
+                -22742308,
+                -30412046
+              ],
+              "focus": "ZXQAQYQJYMU",
+              "ties": 1,
+              "nodes": 4667183,
+              "bound": 51247471,
+              "index": 3
+            },
+            {
+              "best": {
+                "cipher_table": "ABCDEHIFGJKLMNOPSRQTUVWXYZ",
+                "initial": [
+                  0,
+                  25,
+                  22,
+                  25,
+                  12,
+                  19,
+                  10,
+                  1,
+                  16
+                ],
+                "step": [
+                  7,
+                  25,
+                  11,
+                  1,
+                  25,
+                  25,
+                  21,
+                  5,
+                  3
+                ],
+                "plain_table": "SAZJYPENUDHCVMILBQGKRTOWFX",
+                "plaintext": "CPSTUMJTSZMLKDCJRJTJGEASTNORTHEASTFJGZSZKXQPQGVGYJPXBIYUVPULSRHBERLINCLOCKAAMPYQOBCXOQKVBRNXWDJSC"
+              },
+              "value": -42361101,
+              "parts": [
+                -17780722,
+                -15084147,
+                -9496232
+              ],
+              "focus": "JZKXQPQGPWD",
+              "ties": 1,
+              "nodes": 14421905,
+              "bound": 112013078,
+              "index": 4
+            }
+          ],
+          "decided": true,
+          "top": -42361101,
+          "index": 4,
+          "passes": [
+            0,
+            0
+          ]
+        }
+      }
+    },
+    "joint": {
+      "keys": 4,
+      "tables": 24908083200,
+      "truth": {
+        "index": 2,
+        "planted": {
+          "cipher_table": "QBCTEFGHILKJMNOPARSZUVWXYD",
+          "initial": [
+            0,
+            17,
+            8,
+            5,
+            20,
+            1,
+            16,
+            3,
+            24
+          ],
+          "step": [
+            3,
+            5,
+            15,
+            1,
+            1,
+            1,
+            23,
+            1,
+            1
+          ],
+          "plain_table": "OQIGZKRXYLDTHASUMCBWVNJFEP",
+          "plaintext": "SMAGNETICFIELDXTHEINFEASTNORTHEASTTHEREDANDTRANSMITTEDUNDERGRUUBERLINCLOCKWNLOCATIONXDOESLANGLEYK"
+        }
+      },
+      "tests": {
+        "real": {
+          "cipher": "OBKRUOXOGHULBSOLIFBBWFLRVQQPRNGKSSOTWTQSJQSSEKZZWATJKLUDIAWINFBNYPVTTMZFPKWGDKZXTJCDIGKUHUAUEKCAR",
+          "entries": [
+            {
+              "best": {
+                "cipher_table": "APCDEVIHGJKLMNOZQRSTUFWXYB",
+                "initial": [
+                  0,
+                  11,
+                  18,
+                  3,
+                  2,
+                  5,
+                  8,
+                  23,
+                  2
+                ],
+                "step": [
+                  11,
+                  3,
+                  17,
+                  13,
+                  25,
+                  1,
+                  13,
+                  19,
+                  1
+                ],
+                "plain_table": "ZKFMWDJNPGSAOUBLXCEYRQHTIV",
+                "plaintext": "BBEBEGLCJHJFGCPXXEMPHEASTNORTHEASTOBWHPLANSTINLXJMGBHWJZXTZQDBCBERLINCLOCKIDGTNWGBXBXLHVQGRDINSAG",
+                "odd": "BZEFHIWOJPRSX",
+                "words": {
+                  "1": "ABCDEFRGHIJKLMNOPQSTUVWXYZ",
+                  "2": "AAABACADAEAFAGAHAIAJAKALAMJQANAOAPAQLRARASATAVAWAXAYAZOBBABCBDBEBFBGBHBIBJBKBLBMBOBPBQBRBTBUBVBWBXBYBZCBCCBNCECFCGCHCICJCKCLPKCMCNCOCPCQCRCSCTCUCVCWCXCYCZDADBNFDCDDDEDFDGDHDIDJDLDMDNDODPDQDRDSDTDUDVDWDXDYDZEAGKKREBECEDEEUOEFEGEHEIEJELEMENEOEPYPEQERESETEUEVEWEXEYEZFAFBFCFDFEFFFGFHFIFJFKFLFMFNFOFPFQFRFSFTFUFVFWFXFYTJBSFZGAGBGCGDGEGFGGGIGJGLGMGNGOGPGQDKGRGSGTGUGVGWGXGYGZHAWFHBHCHDHEHFHGHHHIHJHKHLHMHNHOHPHQKUKLHRHSHTHVHWHXWGHYHZIBICIDIEIHIIIJEKIKILIMINIOIPIQIRISITIUIVIWIXIYIZJAULJBGHJCJDJEJFWAJGJHJIJJJKJLJMJNJOJPJRJSUDJTJUJVJWJXJYJZKAKBKCKDKEKFKGKHKIKJKKKMKNKOKPKQKSKTKVKWKXXOKYKZLALBLCVTLDLELFLGLHZFLILJLKLLLMLNLOLPZZLQLSLTLULVLWLXLYLZMAMBMCMDMEMFMGMHBBMIMJMKMLMMMNMOMPMQMRMSMTTMMUMVMWMXMYMZNANBNCNDNENGNHNINJNKNLNMNNZXNONPNQNROTNSNTNUNVNWNXNYNZOAOCODOEOFOGOHQPOIOJOKOMONOOOPOQOROSOUOVOWOXOYOZPAPBPCQSPDPEPFPGPHPIPJPLPMPNPOOLPPPQPRPSPTPUPVPWHUPXPYPZQAQBQCQDQEQFQGQHQIQJQKQLQMQNQOQQQRQTQUAUQVQWQXQYQZRARBRCRDRERFRGRHRIRJRKRLRMRORPRQRRCARSRTRURVRWRXRYRZSASBSCSDSESFSGSHSISJSSSKSLSMSNSOSPSQSRSTSUSVSWSXRNSYSZTATBTCVQTDTETFTGTHTITKTLTNTOTPTQTRTSTTTUTVTWTXTYTZUAUBUCUEUFUGUHUIUJUKUMUNUPUQURUSUTUUUVUWUXUYUZVAVBVCVDVEVFVGVHVIVJVKVLVMVNVOVPVRVSVUVVVWVXVYVZWBWCWDWTWEWHWJWKWLWMWNWOWPWQWRWSWUWVWWWXWYWZXACDXBXCIFXDXEXFXGXHXIIGXJXKXLXMXNXPXQIAXRXSXTXUXVXWXXXYXZYAYBYCYDYEYFYGYHYIYJYKYLYMYNYOYQYRYSYTYUYVYWYXYYYZZAZBZCZDZEZGZHZIZJZKZLZMZNZOWIZPZQZRZSZTZUZVZWZY"
+                }
+              },
+              "value": -23296681,
+              "parts": [
+                -8651798,
+                -9391952,
+                -5252931
+              ],
+              "focus": "BLANSTINTIN",
+              "ties": 32,
+              "nodes": 51097,
+              "bound": 52179254,
+              "index": 1
+            },
+            {
+              "best": {
+                "cipher_table": "QBCTEFGHILKJMNOPARSZUVWXYD",
+                "initial": [
+                  0,
+                  17,
+                  8,
+                  5,
+                  20,
+                  1,
+                  16,
+                  3,
+                  24
+                ],
+                "step": [
+                  3,
+                  5,
+                  15,
+                  1,
+                  1,
+                  1,
+                  23,
+                  1,
+                  1
+                ],
+                "plain_table": "OQIGPKRFYLMTHASDJCBUVNZXEW",
+                "plaintext": "SMIHOAFTYPEHNXHZPRNOMEASTNORTHEASTYIMBMLANSTINGSHCXMIRIPSKZQDZXBERLINCLOCKEUXQQHXMBHVGOKNAHKINEKK",
+                "odd": "BEPHIYOMRSVZJ",
+                "words": {
+                  "1": "ABCDEFGHIJRKLMNOPQSTUVWXYZ",
+                  "2": "AAABACADAEAFAGAHAIAJAKALAMJQANAOAPAQLRARASATAVAWAXAYAZBABCBDBEBFBGCDBHBIBJBKBLBMBOBPBQBRBTBUBVBWBXBYBZCBCCCECFCGCHCICJCKCLCMPKCNCOCPCQCRCSCTCUCVCWCXCYCZDADBDCDDDEDFDGDHDIDJDLDMDNDODPDQDRDSDTDUDVDWDXDYDZEAEBNFGKECEDEEEFEGEHULEIEJCAELEMENEOEPEQYPERESWGETEUEVEWEXEYEZFAFBFCFDFEFFFGFHFIFJFKFLFMFNFOFPFQXOFRFSFTFUFVFWFXFYFZGAGBGCGDGEGFGGGIGJGLGMGNGOGPGQZZGRGSGTGUGVGWGXGYGZWAHAHBHCHDHEHFHGAUHHHIHJHKHLHMHNHOHPHQHRHSHTHVOLHWHXHYHZIBICIDKRIEIHIIIJIKEKILUDIMKLINIOIPIQIRISITIUIVIWIXIYIZJAJBJCJDJEJFJGJHJIJJJKJLJMJNJOJPJRJSJTJUJVJWJXJYJZKAKBKCKDKEKFKGKHKIKJKKKMKNKOKPKQKSKTKVKWKXKYKZLALBLCLDLELFLGVTLHLILJLKLLZFLMLNLOLPLQLSLTLULVLWLXLYWTLZMAWFMBMCMDMEMFMGQSMHMIMJMKMLMMMNMOMPMQMRMSMTMUHUMVTMMWMXMYMZNANBNCNDNENGNHBBNINJNKNLNMNNNONPBSNQNRUONSNTNUNVNWNXNYNZOAKUOCODOEOFOGOHQPOIOJOKOMONOOOPOQOROSOUOVOWOXOYOZPAPBPCPDPEPFPGPHPIIFPJPLPMPNPOPPPQPRPSPTPUPVPWPXPYZXPZQAQBQCQDQEQFQGQHQIQJQKQLQMQNQOQQQRQTQUQVQWQXQYQZRARBRCRDRERFRGRHRIRJRKRLRMRORPRQRRRSRTRURVRWRXRYRZSASBSCSDIASEOBSFSGSHSISJSKSSSLSMSNSOSPSQSRSTSUSVSWSXSYRNSZTATBTCTDVQTETFTGTHTITKTLTNTOTPTQTRTSTTTUTVTWTXTYTZUAUBUCUEUFUGUHUIUJUKUMUNUPUQURUSUTUUUVUWUXUYUZVAIGVBVCVDVEVFVGVHVIVJVKVLVMVNVOVPVRVSVUVVVWVXVYVZWBWCWDWEWHWJWKWLWMWNWOWPWQWRWSWUWVWWWXWYWZXAXBBNXCXDXEXFXGXHXIXJXKXLTJXMXNXPDKXQXRXSXTXUXVXWXXXYXZYAYBYCYDYEYFYGOTYHYIYJYKYLYMGHYNYOYQYRYSYTYUYVYWYXYYYZZAZBZCZDZEZGZHZIZJZKZLZMZNZOWIZPZQZRZSZTZUZVZWZY"
+                }
+              },
+              "value": -62814109,
+              "parts": [
+                -17618663,
+                -19498527,
+                -25696919
+              ],
+              "focus": "ILANSTINQIN",
+              "ties": 12,
+              "nodes": 136806,
+              "bound": 2643145,
+              "index": 2
+            },
+            {
+              "best": {
+                "cipher_table": "QBCTWFGHIJKLMNOPARSZUVEXYD",
+                "initial": [
+                  0,
+                  17,
+                  8,
+                  5,
+                  16,
+                  1,
+                  16,
+                  3,
+                  24
+                ],
+                "step": [
+                  3,
+                  5,
+                  15,
+                  1,
+                  25,
+                  1,
+                  23,
+                  1,
+                  1
+                ],
+                "plain_table": "OQVGUKRFXLYTHJSPZCBMINWAED",
+                "plaintext": "SYVHUJFTXUESNGHEURNOBEASTNORTHEASTXVBBYLANSTINGSIKAXVXVUSKIQPWABERLINCLOCKRMCQQHAXBHIDOKNJHKINWKK",
+                "odd": "BEVHIUOXYRSWZ",
+                "words": {
+                  "1": "ABCDEFGHIJRKLMNOPQSTUVWXYZ",
+                  "2": "AABNABACADAEAFAGAHAIAJAKALJQAMANAOAPLRAQARASATTJAVAWAXWTAYAZWFBABCCDBDBEBFBGBHBIBJBKBLBMBOBPBQBRBTBUBVBWBXBYBZCBCCCECFCGCHCIPKCJCKCLCMCNDKCOCPCQCRCSCTCUCVCWCXCYCZDADBDCDDDEDFDGDHDIDJDLDMDNDODPDQDRDSDTDUDVDWDXGKDYDZEAEBECEDEEEFEGEHEIEJELEMENEOYPULEPEQERESETEUEVEWEXEYEZFAFBFCFDFEFFFGFHFIFJFKFLFMFNFOXOFPFQFRFSFTFUFVFWFXFYFZGAGBGCGDGEGFGGGIGJGLGMGNGOZZGPGQGRGSGTGUGVGWGXGYGZOLHAHBHCHDHEAUHFHGHHHIHJHKHLHMHNHOHPHQHRHSHTHVHWHXIGHYHZIBICIDIEWAIHIIEKIJIKWIILIMINIOIPIQIRISITIUIVIWIXIYIZJAJBJCJDJEJFJGJHJIJJJKJLJMJNJOJPJRJSJTJUJVJWJXJYJZKAKBKCKDKEKFKGKHKIKJKKKMKNKOKPKQKSKTKVKWKXKYKZLALBLCLDLELFVTLGLHLILJLKZFLLLMLNLOLPLQLSLTLULVLWLXLYLZMAMBMCMDMEMFMGMHMIMJMKMLMMMNMOMPMQMRMSMTMUMVMWMXMYTMMZNANBBSNCNDHUNENGNHNIBBNJNKNLNMNNNONPNQNRNSNTNUNVNWNXNYNZOAOCODOEKUOFOGOHOIOJOKQPOMONOOOPOQOROSOUOVOWOXOYOZPAPBPCPDPEPFPGPHPIPJPLPMPNPOPPPQPRNFPSPTPUPVPWPXPYPZQAQBZXQCQDQEQFQGQHQIQJQKQLQMQNQOQQQRQTQUQVQWQXQYQZRARBRCRDRERFRGRHWGRIRJRKRLRMRORPRQRRRSRTRURVRWRXRYRZSASBSCSDSESFIASGSHSISJSKSLSMSNSSSOSPSQSROBSTSUSVSWSXSYSZTARNTBTCTDTETFVQTGTHTITKTLTNTOTPTQTRTSTTTUTVTWTXTYTZUAUBUCUOUEUFUGUHUIUJUKIFUMUNUPUQURUSUTUUUVUWUXUYUZVAVBKRVCVDVEVFVGVHVIVJVKVLVMVNUDVOVPKLVRVSVUVVVWVXVYVZWBWCWDWECAWHWJWKWLWMWNWOWPWQWRWSWUWVWWWXWYWZXAXBXCXDXEXFXGXHXIXJXKXLXMXNXPXQXRXSGHOTXTXUXVXWXXXYXZYAYBYCYDYEYFYGYHQSYIYJYKYLYMYNYOYQYRYSYTYUYVYWYXYYYZZAZBZCZDZEZGZHZIZJZKZLZMZNZOZPZQZRZSZTZUZVZWZY"
+                }
+              },
+              "value": -60933242,
+              "parts": [
+                -21375263,
+                -13294064,
+                -26263915
+              ],
+              "focus": "VLANSTINQIN",
+              "ties": 12,
+              "nodes": 311739,
+              "bound": 13559978,
+              "index": 3
+            },
+            {
+              "best": {
+                "cipher_table": "QBCTEFGHIJKLMNOPYRSZUVWXAD",
+                "initial": [
+                  0,
+                  23,
+                  8,
+                  5,
+                  8,
+                  1,
+                  16,
+                  3,
+                  24
+                ],
+                "step": [
+                  3,
+                  3,
+                  15,
+                  1,
+                  25,
+                  1,
+                  23,
+                  1,
+                  1
+                ],
+                "plain_table": "OMIFYARGJLWTHDSKVCBUQNXZEP",
+                "plaintext": "SYIHHDGTJYQSNTHEYRNEWEASTNORTHEASTJIWQWLANSTINGSHNZJIJIWSDQMKXZBERLINCLOCKEUPMMHZJYHQGOANDQUINYDA",
+                "odd": "BEYHIJOWRSQXF",
+                "words": {
+                  "1": "RABCDEFGHIJKLMNOPQSTUVWXYZ",
+                  "2": "AAABACADAEAFAGAHAIAJAKALAMJQANAOAPAQLRARASATAVAWAXAYAZBABCBDBEBFBGBHBIBJBKBLBMBOBPBQBRBTBUBVBWBXBYBZCBCCCECFCGCHCICJCKCLCMCNPKCOCPCQCRCSCTCUCVCWCXCYCZDADBDCDDDEDFDGDHDIDJDLDMDNDODPDQDRDSDTDUDVDWDXDYDZEAEBECEDGKEEEFEGEHEIEJELEMENEOEPEQERESETEUYPEVEWWGEXEYEZFAFBFCFDFEFFFGFHFIFJFKFLFMFNFOFPFQFRFSFTFUFVFWFXFYFZGAGBGCGDGEGFGGGIGJGLGMGNGOGPGQGRGSGTGUGVZZXOGWGXGYGZHAHBHCHDHEUOOLHFHGHHHIHJHKHLHMWAHNHOHPHQHRHSHTHVHWHXHYHZIBICIDIEIHIIIJKRIKKLILIMINEKIOIPIQIRISITIUIVUDIWIXIYIZJAJBJCJDJEJFJGOTJHJIJJJKJLJMJNJOJPJRJSJTJUJVJWGHJXJYJZKAKBKCKDKEKFKGKHKIKJKKKMKNKOKPKQKSKTKVKWKXNFKYKZLALBLCLDLELFLGLHVTLILJLKLLLMZFLNLOLPLQLSLTLULVLWLXLYLZMAMBMCMDMEMFZXMGMHMIMJMKMLMMMNMOMPMQMRMSMTMUMVMWMXMYMZTMHUBBNANBNCNDNENGNHNINJNKNLNMNNNOBSNPNQNRNSNTNUKUNVNWNXNYNZOAOCODOEOFOGOHOIOJOKOMQPONOOOPOQOROSOUOVOWOXOYOZPAPBPCPDPEPFPGPHDKPIPJPLPMPNPOPPPQPRPSPTPUPVPWPXPYPZQAQBIGQCQDQEQFQGWIQHQIQJQKQLULQMAUQNQOQQQRQTQUQVQWQXQYQZRARBRCRDRERFRGRHRIRJRKRLRMRORPRQRRRSRTRURVRWRXIARYRZSASBSCSDSESFSGSHSISJSKSLSMSSSNSOSPSQOBSRSTSUSVSWSXSYSZRNTATBTCTDTEVQTFTGTHTITKTLTNTOTPTQTRTSTTTUTVTWTXTYTZUAUBUCUEUFUGUHUIUJUKUMUNUPUQURUSUTUUUVUWUXUYUZVAVBVCVDVEVFVGVHVIVJVKVLVMVNVOVPVRVSVUVVVWVXVYVZWBWCWFWDWEWHWJWKWLQSWMWNWOWPWTWQWRWSWUWVWWWXWYWZXAXBXCXDXEXFXGXHXIXJXKXLXMXNXPXQXRXSXTXUXVXWXXXYXZYAYBYCYDCAYEYFYGCDYHYIYJYKYLYMYNYOYQIFYRYSYTYUYVYWYXYYYZBNZAZBZCZDZEZGZHTJZIZJZKZLZMZNZOZPZQZRZSZTZUZVZWZY"
+                }
+              },
+              "value": -28465335,
+              "parts": [
+                -13364995,
+                -17684902,
+                2584562
+              ],
+              "focus": "ILANSTINMIN",
+              "ties": 12,
+              "nodes": 57734,
+              "bound": 79923202,
+              "index": 4
+            }
+          ],
+          "decided": true,
+          "top": -23296681,
+          "index": 1,
+          "passes": [
+            0,
+            0
+          ]
+        },
+        "positive": {
+          "cipher": "OHVIPDBFPQYVPFLYAXIWLFLRVQQPRNGKSSRNKROZJQOSICJZQBRMGNHAELGKEYZNYPVTTMZFPKRIJLLYRTKIVNKNQARKFYCZR",
+          "entries": [
+            {
+              "best": {
+                "cipher_table": "APCDEVIHGJKLMNOZQRSTUFWXYB",
+                "initial": [
+                  0,
+                  11,
+                  18,
+                  3,
+                  2,
+                  5,
+                  8,
+                  23,
+                  2
+                ],
+                "step": [
+                  11,
+                  3,
+                  17,
+                  13,
+                  25,
+                  1,
+                  13,
+                  19,
+                  1
+                ],
+                "plain_table": "UKWJPMDNVFSAOGBLXCEZRYHTIQ",
+                "plaintext": "BHGJQICIQMSHARMJSRSMAEASTNORTHEASTLVERDOANDTUQFXUWNCRDZTBVOQHCNBERLINCLOCKZJLIJMNIICLRHEPLAYLYSUF"
+              },
+              "value": -52489272,
+              "parts": [
+                -19834905,
+                -9474687,
+                -23179680
+              ],
+              "focus": "VOANDTUQILY",
+              "ties": 1,
+              "nodes": 235521,
+              "bound": 27617253,
+              "index": 1
+            },
+            {
+              "best": {
+                "cipher_table": "QBCTEFGHILKJMNOPARSZUVWXYD",
+                "initial": [
+                  0,
+                  17,
+                  8,
+                  5,
+                  20,
+                  1,
+                  16,
+                  3,
+                  24
+                ],
+                "step": [
+                  3,
+                  5,
+                  15,
+                  1,
+                  1,
+                  1,
+                  23,
+                  1,
+                  1
+                ],
+                "plain_table": "OJIGQKRYMLDTHASUPCBWVNXFEZ",
+                "plaintext": "SPAGNETICFIELDYTHEINFEASTNORTHEASTTHEREDANDTRANSPITTEDUNDERGRUUBERLINCLOCKWNLOCATIONYDOESLANGLEMK"
+              },
+              "value": 43399694,
+              "parts": [
+                5429054,
+                28490924,
+                9479716
+              ],
+              "focus": "HDANDTRAOGL",
+              "ties": 120,
+              "nodes": 55,
+              "bound": 72932913,
+              "index": 2
+            },
+            {
+              "best": {
+                "cipher_table": "QBCTWFGHIJKLMNOPARSZUVEXYD",
+                "initial": [
+                  0,
+                  17,
+                  8,
+                  5,
+                  16,
+                  1,
+                  16,
+                  3,
+                  24
+                ],
+                "step": [
+                  3,
+                  5,
+                  15,
+                  1,
+                  25,
+                  1,
+                  23,
+                  1,
+                  1
+                ],
+                "plain_table": "OQZMXKRFYLDTHUSGJCBVINWAEP",
+                "plaintext": "SJUMPETZCAZELJLTHEZMPEASTNORTHEASTTHEREDANDTRUVSJJTTEDGNZOWMEGGBERLINCLOCKVNQZVUTZONFROESLUNMLWYK"
+              },
+              "value": -29850897,
+              "parts": [
+                -15325620,
+                -734179,
+                -13791098
+              ],
+              "focus": "HDANDTRUZML",
+              "ties": 6,
+              "nodes": 494348,
+              "bound": 110077537,
+              "index": 3
+            },
+            {
+              "best": {
+                "cipher_table": "QBCTEFGHIJKLMNOPYRSZUVWXAD",
+                "initial": [
+                  0,
+                  23,
+                  8,
+                  5,
+                  8,
+                  1,
+                  16,
+                  3,
+                  24
+                ],
+                "step": [
+                  3,
+                  3,
+                  15,
+                  1,
+                  25,
+                  1,
+                  23,
+                  1,
+                  1
+                ],
+                "plain_table": "OJIYZARQWLDTHUSKFCBMVNXGEP",
+                "plaintext": "SDUYQETICGFELELYVEIMPEASTNORTHEASTTHEWEDANDTRUGSFETTEDKLDOZYRQKBERLINCLOCKMNLIMATIHNQSOESCULYJZWA"
+              },
+              "value": -30388316,
+              "parts": [
+                -11618770,
+                6826890,
+                -25596436
+              ],
+              "focus": "HDANDTRUIYJ",
+              "ties": 1,
+              "nodes": 215365,
+              "bound": 67930148,
+              "index": 4
+            }
+          ],
+          "decided": true,
+          "top": 43399694,
+          "index": 2,
+          "passes": [
+            1,
+            1
+          ]
+        },
+        "shuffled": {
+          "cipher": "LEWUUINWSJLWTUDGAWJAKFLRVQQPRNGKSSOCUXOHBOFATBIRGKTKSTUBWKOCIZQNYPVTTMZFPKFGRSAIKBBSEUDDKLZOZQHJX",
+          "entries": [
+            {
+              "best": {
+                "cipher_table": "APCDEVIHGJKLMNOZQRSTUFWXYB",
+                "initial": [
+                  0,
+                  11,
+                  18,
+                  3,
+                  2,
+                  5,
+                  8,
+                  23,
+                  2
+                ],
+                "step": [
+                  11,
+                  3,
+                  17,
+                  13,
+                  25,
+                  1,
+                  13,
+                  19,
+                  1
+                ],
+                "plain_table": "VKWGYXFNDUSAOJBLQCEMRPHTIZ",
+                "plaintext": "AMYCEKXZQITJGMTJSMJUSEASTNORTHEASTOTWVFYKXJXJHFEEJULYOFHFNECIDDBERLINCLOCKTXTXEJVYJGBKLDIVUZUJLRL"
+              },
+              "value": -46550363,
+              "parts": [
+                -12744810,
+                -16403995,
+                -17401558
+              ],
+              "focus": "TYKXJXJHXUJ",
+              "ties": 1,
+              "nodes": 2768596,
+              "bound": 71418766,
+              "index": 1
+            },
+            {
+              "best": {
+                "cipher_table": "QBCTEFGHILKJMNOPARSZUVWXYD",
+                "initial": [
+                  0,
+                  17,
+                  8,
+                  5,
+                  20,
+                  1,
+                  16,
+                  3,
+                  24
+                ],
+                "step": [
+                  3,
+                  5,
+                  15,
+                  1,
+                  1,
+                  1,
+                  23,
+                  1,
+                  1
+                ],
+                "plain_table": "OQIGPKRUXLVTHASYWCBMFNJDEZ",
+                "plaintext": "LASYOUDMFXAZDZDMHDKYEEASTNORTHEASTXQXHEEGLQLQHBHJTDLVOIRIZSNVVJBERLINCLOCKUMYLEDPOCKWCYVEIYZCTGOT"
+              },
+              "value": -31150360,
+              "parts": [
+                1299659,
+                -27026293,
+                -5423726
+              ],
+              "focus": "QEGLQLQHLCT",
+              "ties": 1,
+              "nodes": 268360,
+              "bound": 64050668,
+              "index": 2
+            },
+            {
+              "best": {
+                "cipher_table": "QBCTWFGHIJKLMNOPARSZUVEXYD",
+                "initial": [
+                  0,
+                  17,
+                  8,
+                  5,
+                  16,
+                  1,
+                  16,
+                  3,
+                  24
+                ],
+                "step": [
+                  3,
+                  5,
+                  15,
+                  1,
+                  25,
+                  1,
+                  23,
+                  1,
+                  1
+                ],
+                "plain_table": "OMJGPKRFYLXTHDSZWCBUINVAEQ",
+                "plaintext": "TKVZPFAMIRZFAKAUHKGZEEASTNORTHEASTYMYHEEZLMLMHBHVQALXOJRXQPNXXVBERLINCLOCKFULLEAPOCKYDZXEPZQCTMET"
+              },
+              "value": -44816118,
+              "parts": [
+                -29720865,
+                -19798559,
+                4703306
+              ],
+              "focus": "MEZLMLMHLCT",
+              "ties": 2,
+              "nodes": 63279,
+              "bound": 54987200,
+              "index": 3
+            },
+            {
+              "best": {
+                "cipher_table": "QBCTEFGHIJKLMNOPYRSZUVWXAD",
+                "initial": [
+                  0,
+                  23,
+                  8,
+                  5,
+                  8,
+                  1,
+                  16,
+                  3,
+                  24
+                ],
+                "step": [
+                  3,
+                  3,
+                  15,
+                  1,
+                  25,
+                  1,
+                  23,
+                  1,
+                  1
+                ],
+                "plain_table": "OGIPJARXULQTHFSKYCBVWNZMED",
+                "plaintext": "TXSKHXMVWRTDMFMVWMPNEEASTNORTHEASTUGUSEEMLGCGHZHZXMLQOIHIDHNQQZBERLINCLOCKXVCLRMJOPAYNKQEJKFCTLET"
+              },
+              "value": -46281388,
+              "parts": [
+                -18519608,
+                -19144537,
+                -8617243
+              ],
+              "focus": "GEMLGCGHLCT",
+              "ties": 2,
+              "nodes": 2260414,
+              "bound": 57531599,
+              "index": 4
+            }
+          ],
+          "decided": true,
+          "top": -31150360,
+          "index": 2,
+          "passes": [
+            0,
+            0
+          ]
+        }
+      }
+    },
+    "kryptos": {
+      "keys": 2,
+      "tables": 12454041600,
+      "truth": {
+        "index": 1,
+        "planted": {
+          "cipher_table": "RKPYTONABCDEFGHIJQZSLUVWXM",
+          "initial": [
+            0,
+            13,
+            18,
+            5,
+            0,
+            25,
+            16,
+            23,
+            24
+          ],
+          "step": [
+            3,
+            9,
+            21,
+            1,
+            7,
+            19,
+            23,
+            9,
+            25
+          ],
+          "plain_table": "ZYNHCEAIMXLBTJVSPQWRKOGFUD",
+          "plaintext": "SMAGNETICFIELDXTHEINFEASTNORTHEASTTHEREDANDTRANSMITTEDUNDERGRUUBERLINCLOCKWNLOCATIONXDOESLANGLEYK"
+        }
+      },
+      "tests": {
+        "real": {
+          "cipher": "OBKRUOXOGHULBSOLIFBBWFLRVQQPRNGKSSOTWTQSJQSSEKZZWATJKLUDIAWINFBNYPVTTMZFPKWGDKZXTJCDIGKUHUAUEKCAR",
+          "entries": [
+            {
+              "best": {
+                "cipher_table": "RKPYTONABCDEFGHIJQZSLUVWXM",
+                "initial": [
+                  0,
+                  13,
+                  18,
+                  5,
+                  0,
+                  25,
+                  16,
+                  23,
+                  24
+                ],
+                "step": [
+                  3,
+                  9,
+                  21,
+                  1,
+                  7,
+                  19,
+                  23,
+                  9,
+                  25
+                ],
+                "plain_table": "MXNHCEAIQDLBTZJSGUVRKOPWYF",
+                "plaintext": "EODOOAQQSBFINTZIDSNHSEASTNORTHEASTIDBIRLJKSTUTTFZYJSBXHOXPIAQZGBERLINCLOCKRMAAMIJSRBXNZAJAHPUTUMJ",
+                "odd": "BEXHIDZORSUFV",
+                "words": {
+                  "1": "ABCDEFGHIRJKLMNOPQSTUVWXYZ",
+                  "2": "DKAAABACADAEAFAGAHAIAJAKALAMANAOAPAQLRARASATAVAWAXAYAZBABCBDBEBFBGBHWTBIBJBKBLBMBOBPBQBRBTBUBVBWBXKLBYBZCBCCCECFCGCHCICJCKCLPKCMCNCOCPCQCRCSCTCUCVCWCXCYCZDADBDCDDDEDFDGDHDIDJDLDMDNDODPKRDQDRDSIFDTDUDVDWDXDYDZGKEAEBECEDEEEFEGEHEIEJELEMENOBEOEPYPEQERESETEUEVEWEXEYEZFAFBFCFDFEFFULFGFHFIFJFKFLFMFNFOFPFQFRFSFTFUFVFWFXBNFYFZGAGBGCGDGEGFGGGIGJGLGMGNGOGPGQGRGSGTGUGVGWGXGYGZHAHBHCHDHEHFHGHHHIHJHKHLUDAUHMHNHOHPHQHRHSHTHVHWWIHXHYOTHZIBICIDIEIHIIIJIKILIMINIOIPIQIRISITIUIVIWIXHUIYIZJAJBJCJDJEJFJGJQJHJIJJJKJLJMJNTJJOJPJRJSJTJUJVJWJXJYJZKAKBKCKDKEKFKGKHKIKJKKKMKNKOKPKQKSKTKVKWKXKYKZLALBLCLDLELFLGVTLHLILJLKLLZFLMLNLOLPLQLSLTLULVLWLXLYLZMAMBMCMDMEMFZXMGMHMIMJMKMLMMMNMOMPMQMRMSMTMUMVMWMXMYTMMZNANBNCBBNDNENGNHNINJNKNLNMNNNOBSNPNQNRNSNTNUUONVNWNXNYNZOAOCODOEOFOGOHOIOJOKOMQPONOOOPOQOROSOUOVOWOXOYOZPAPBPCPDPEPFPGPHPIPJPLPMPNPOPPPQPRPSPTPUPVPWPXPYPZQAQBQCQDQEQFQGQHQIQJQKQLQMXOQNQOQQQRQTQUQVQWNFQXCDQYQZRARBRCRDRERFRGQSWGRHRIRJRKRLRMRORPRQRRRSRTRURVGHRWRXWFRYRZSASBSCSDSESFSGSHSISJSKSLSSSMSNSOSPSQSRSTSUSVSWSXZZSYRNSZTATBTCTDVQTETFTGTHTITKTLTNTOTPTQTRTSTTTUTVTWTXTYTZUAUBUCUECAUFUGUHUIUJUKEKUMUNUPUQURUSUTUUUVUWUXUYUZVAVBVCVDVEVFVGVHVIVJVKVLVMVNVOVPVRVSVUVVVWVXVYVZWBWCWDWEWHWJWKWLWMWNWOWPWQWRWSWUWVWWWXWYWZXAXBXCXDXEXFXGXHXIXJXKXLXMIGXNIAXPXQXRXSXTXUXVXWXXXYXZYAYBYCYDYEYFYGYHYIYJYKYLYMYNYOYQYRYSYTYUYVYWYXYYYZKUZAZBZCZDZEZGZHOLZIZJZKZLZMZNZOZPZQZRZSZTZUZVZWWAZY"
+                }
+              },
+              "value": -74043945,
+              "parts": [
+                -24772507,
+                -30786537,
+                -18484901
+              ],
+              "focus": "DLJKSTUTAUT",
+              "ties": 18,
+              "nodes": 215778,
+              "bound": 22578215,
+              "index": 1
+            },
+            {
+              "best": {
+                "cipher_table": "RKPYTONABCDEFGHIJQZSLUVWXM",
+                "initial": [
+                  0,
+                  13,
+                  18,
+                  5,
+                  16,
+                  25,
+                  16,
+                  23,
+                  24
+                ],
+                "step": [
+                  3,
+                  9,
+                  21,
+                  1,
+                  7,
+                  19,
+                  23,
+                  9,
+                  25
+                ],
+                "plain_table": "FZNHCEXJQDLBTGVSAIURKOPYMW",
+                "plaintext": "EODOEXQQSBWJNPGJDSNHSEASTNORTHEASTJDBJRLMKSTITTWGQVSBZHOZPIXQGABERLINCLOCKRFAXFJVSRBZTGXVXHPITZFV",
+                "odd": "BEZHIJODGRSWU",
+                "words": {
+                  "1": "ABCDEFGHIJKLMNOPQSTUVRWXYZ",
+                  "2": "AABNABACADAEAFAGAHAIAJAKALAMANAOAPAQLRARASATAVDKAWAXAYAZBABCBDBEBFBGBHWTBIBJBKBLBMBOBPBQBRBTBUBVBWBXBYKLBZCBCCCECFCGCHCICJCKPKCLCMCNCOCPCQCRCSCTCUCVCWCXCYCZDADBDCDDDEDFDGDHDIDJDLDMDNDOKRDPDQDRIFDSDTDUDVDWDXDYGKDZEAEBECEDEEEFEGEHEIEJELEMOBENEOYPEPEQERESETUOEUEVEWEXEYEZFAFBFCFDFEZXFFFGFHFIFJFKFLFMFNFOFPFQFRFSFTFUFVFWFXFYFZGAGBGCGDOLGEGFGGGIGJGLWAGMGNGOGPGQGRKUGSGTGUGVGWGXGYGZHAHBHCHDHEHFHGHHUDAUHIHJHKHLHMHNHOHPHQHRHSHTHVHWHXHYHZIBICIDIEIHIIIJIKILIMINIOEKIPIQIRWIISITIUIVIWOTIXIYIZJAJBJCJDJEJFJGJHJIJJJKJLJMJNJOJPJRJSJTJUJVJWJXJYJZKAKBKCKDKEKFKGKHKIKJKKKMKNKOKPKQKSKTKVKWKXKYKZLALBLCLDLEVTLFLGLHLILJZFLKLLLMLNLOLPLQLSLTLULVLWLXLYLZMAMBMCMDMEMFJQMGMHMIMJMKMLMMMNMOMPMQMRMSMTMUMVMWTMMXMYMZNABBNBNCNDNENGNHNIBSNJNKNLNMNNNONPNQNRNSNTNUNVNWNXNYNZOAOCODOEOFOGOHOIOJOKQPOMONOOOPOQOROSOUOVOWOXOYOZPAPBPCPDPEPFPGPHPIPJPLPMPNPOPPPQPRPSPTPUPVPWPXPYPZQAQBNFQCQDQEQFQGQHQIQJQKXOQLQMQNQOQQQRQTQUQVQWCDQXQYQZWGRARBRCRDREQSRFRGRHRIRJRKRLRMRORPRQRRRSRTRUGHRVRWWFRXRYRZSASBSCSDSESFSGSHSISJSKSSSLSMSNSOSPSQSRSTSUSVSWSXSYRNSZTATBTCTDVQTETFTGTHTITKTLTNZZTOTPTQTRTSTTTUTVTWTXTYTZUAUBUCUEUFUGUHUIUJUKUMUNUPUQURUSUTUUUVUWUXUYUZVAVBVCVDVEVFVGVHVIVJVKVLTJVMVNVOVPHUVRVSVUVVVWVXVYVZWBWCWDULWEWHWJWKWLWMWNWOWPWQWRWSWUWVWWWXWYWZXAXBXCXDXEXFXGXHXIXJXKXLXMXNXPXQXRXSXTXUXVXWXXXYXZYAYBYCYDYEYFYGYHYIYJYKYLYMYNYOYQYRYSYTYUYVYWYXYYYZZAZBZCZDZECAZGZHZIZJZKZLZMZNZOIAZPZQZRIGZSZTZUZVZWZY"
+                }
+              },
+              "value": -45381163,
+              "parts": [
+                -14657213,
+                -25393782,
+                -5330168
+              ],
+              "focus": "DLMKSTITXIT",
+              "ties": 2,
+              "nodes": 4152386,
+              "bound": 81395452,
+              "index": 2
+            }
+          ],
+          "decided": true,
+          "top": -45381163,
+          "index": 2,
+          "passes": [
+            0,
+            0
+          ]
+        },
+        "positive": {
+          "cipher": "IUXKPTPTPRYZJNKMCPGAOFLRVQQPRNGKSSDXQJYBBMYSGUBBZJPGUZJQGJCOQWJNYPVTTMZFPKVIHJVWPBEKWDCLIMDKJMWBN",
+          "entries": [
+            {
+              "best": {
+                "cipher_table": "RKPYTONABCDEFGHIJQZSLUVWXM",
+                "initial": [
+                  0,
+                  13,
+                  18,
+                  5,
+                  0,
+                  25,
+                  16,
+                  23,
+                  24
+                ],
+                "step": [
+                  3,
+                  9,
+                  21,
+                  1,
+                  7,
+                  19,
+                  23,
+                  9,
+                  25
+                ],
+                "plain_table": "JMNHCEAIPYLBTQVSXZWRKOGFUD",
+                "plaintext": "SPAGNETICFIELDYTHEINFEASTNORTHEASTTHEREDANDTRANSPITTEDUNDERGRUUBERLINCLOCKWNLOCATIONYDOESLANGLEMK"
+              },
+              "value": 43399694,
+              "parts": [
+                5429054,
+                28490924,
+                9479716
+              ],
+              "focus": "HDANDTRAOGL",
+              "ties": 120,
+              "nodes": 55,
+              "bound": 72932913,
+              "index": 1
+            },
+            {
+              "best": {
+                "cipher_table": "RKPYTONABCDEFGHIJQZSLUVWXM",
+                "initial": [
+                  0,
+                  13,
+                  18,
+                  5,
+                  16,
+                  25,
+                  16,
+                  23,
+                  24
+                ],
+                "step": [
+                  3,
+                  9,
+                  21,
+                  1,
+                  7,
+                  19,
+                  23,
+                  9,
+                  25
+                ],
+                "plain_table": "FZNHCEXMPGLBTVYSAIWRKOQJUD",
+                "plaintext": "SPXQTETMCJMELGGTHEMNJEASTNORTHEASTTHEREDANDTRXNSPITTEDUNDEHQRUUBERLINCLOCKWNKOCXTMONGGOESLXNQLSZK"
+              },
+              "value": -36505878,
+              "parts": [
+                -28342264,
+                9287622,
+                -17451236
+              ],
+              "focus": "HDANDTRXOQL",
+              "ties": 6,
+              "nodes": 9889,
+              "bound": 30449477,
+              "index": 2
+            }
+          ],
+          "decided": true,
+          "top": 43399694,
+          "index": 1,
+          "passes": [
+            1,
+            1
+          ]
+        },
+        "shuffled": {
+          "cipher": "LEWUUINWSJLWTUDGAWJAKFLRVQQPRNGKSSOCUXOHBOFATBIRGKTKSTUBWKOCIZQNYPVTTMZFPKFGRSAIKBBSEUDDKLZOZQHJX",
+          "entries": [
+            {
+              "best": {
+                "cipher_table": "RKPYTONABCDEFGHIJQZSLUVWXM",
+                "initial": [
+                  0,
+                  13,
+                  18,
+                  5,
+                  0,
+                  25,
+                  16,
+                  23,
+                  24
+                ],
+                "step": [
+                  3,
+                  9,
+                  21,
+                  1,
+                  7,
+                  19,
+                  23,
+                  9,
+                  25
+                ],
+                "plain_table": "XDNHCEAIGQLBTZFSPUVRKOMWJY",
+                "plaintext": "KJEPOPPXOZJLJFVXDXLNREASTNORTHEASTIFQDIEAGGXLRQIHVFXHBHRQPSXURYBERLINCLOCKGXMJSJBIVKWLMODEFAJNMQT"
+              },
+              "value": -40458332,
+              "parts": [
+                -11688819,
+                -17253469,
+                -11516044
+              ],
+              "focus": "FEAGGXLRJJN",
+              "ties": 1,
+              "nodes": 916833,
+              "bound": 99933700,
+              "index": 1
+            },
+            {
+              "best": {
+                "cipher_table": "RKPYTONABCDEFGHIJQZSLUVWXM",
+                "initial": [
+                  0,
+                  13,
+                  18,
+                  5,
+                  16,
+                  25,
+                  16,
+                  23,
+                  24
+                ],
+                "step": [
+                  3,
+                  9,
+                  21,
+                  1,
+                  7,
+                  19,
+                  23,
+                  9,
+                  25
+                ],
+                "plain_table": "MQNHCEUFDWLBTVZSAIGRKOXPJY",
+                "plaintext": "KJEAEAAMOVJLJJGMQMLNREASTNORTHEASTFZWQFEADDMLRWFHNZMHBHRWAYMIRYBERLINCLOCKDMUJSJBFGKPKXOQEZUJNUWT"
+              },
+              "value": -49646554,
+              "parts": [
+                -20594564,
+                -21908457,
+                -7143533
+              ],
+              "focus": "ZEADDMLRJJN",
+              "ties": 2,
+              "nodes": 1060899,
+              "bound": 78997169,
+              "index": 2
+            }
+          ],
+          "decided": true,
+          "top": -40458332,
+          "index": 1,
+          "passes": [
+            0,
+            0
+          ]
+        }
+      }
+    },
+    "double": {
+      "keys": 102,
+      "tables": 635156121600,
+      "truth": {
+        "index": 87,
+        "planted": {
+          "cipher_table": "ABCDEVGHIJKLMNOPURSTQFWXYZ",
+          "initial": [
+            0,
+            13,
+            12,
+            5,
+            4,
+            9,
+            12,
+            9,
+            2
+          ],
+          "step": [
+            23,
+            21,
+            23,
+            11,
+            25,
+            1,
+            13,
+            17,
+            21
+          ],
+          "plain_table": "GLONMFSXBAHKDCWPQVZTEJIYRU",
+          "plaintext": "SMAGNETICFIELDXTHEINFEASTNORTHEASTTHEREDANDTRANSMITTEDUNDERGRUUBERLINCLOCKWNLOCATIONXDOESLANGLEYK"
+        }
+      },
+      "tests": {
+        "real": {
+          "cipher": "OBKRUOXOGHULBSOLIFBBWFLRVQQPRNGKSSOTWTQSJQSSEKZZWATJKLUDIAWINFBNYPVTTMZFPKWGDKZXTJCDIGKUHUAUEKCAR",
+          "queries": [
+            {
+              "level": 36111500,
+              "start": 1,
+              "tested": 102,
+              "simple": 102,
+              "upper": 170184989,
+              "nodes": 28,
+              "paths": 2
+            },
+            {
+              "level": 30000000,
+              "start": 1,
+              "tested": 102,
+              "simple": 102,
+              "upper": 170184989,
+              "nodes": 56,
+              "paths": 4
+            },
+            {
+              "level": 20000000,
+              "start": 1,
+              "tested": 102,
+              "simple": 102,
+              "upper": 170184989,
+              "nodes": 186,
+              "paths": 9
+            },
+            {
+              "level": 10000000,
+              "start": 1,
+              "tested": 102,
+              "simple": 102,
+              "upper": 170184989,
+              "nodes": 689,
+              "paths": 21
+            },
+            {
+              "level": 0,
+              "start": 1,
+              "tested": 102,
+              "simple": 102,
+              "upper": 170184989,
+              "nodes": 2777,
+              "paths": 45
+            },
+            {
+              "level": -10000000,
+              "start": 1,
+              "tested": 102,
+              "simple": 102,
+              "upper": 170184989,
+              "nodes": 15507,
+              "paths": 71
+            },
+            {
+              "level": -20000000,
+              "start": 1,
+              "tested": 102,
+              "simple": 102,
+              "upper": 170184989,
+              "nodes": 121461,
+              "paths": 88
+            },
+            {
+              "level": -30000000,
+              "start": 1,
+              "tested": 62,
+              "simple": 62,
+              "upper": 170184989,
+              "nodes": 639965,
+              "paths": 58,
+              "hit": 62,
+              "best": {
+                "cipher_table": "ABCDEFSHIJKLMNOXQRGTUVWPYZ",
+                "initial": [
+                  0,
+                  19,
+                  0,
+                  17,
+                  14,
+                  11,
+                  12,
+                  25,
+                  10
+                ],
+                "step": [
+                  19,
+                  21,
+                  23,
+                  13,
+                  25,
+                  15,
+                  11,
+                  5,
+                  3
+                ],
+                "plain_table": "OCSGZKYNDFBXITEJMLRUVWHQPA",
+                "plaintext": "EDBOYGGJDEYEQUEEZRJRSEASTNORTHEASTOOPVSJAQSTDUKERLXVIIBEOFEXTSABERLINCLOCKVCQFGSXVSZZTVTJFRADUPWA",
+                "odd": "BEZYHIDORSVPM",
+                "words": {
+                  "1": "RABCDEFGHIJKLMNOPQSTUVWXYZ",
+                  "2": "AABNABACADAEAFAGAHAIAJAKALAMANAOJQAPLRAQARASATAVAWAXAYAZBABCUDBDBEBFBGBHBIBJBKBLKRBMBOBPBQBRBTBUBVBWBXBYBZCBCCCECFCGCHCICJCKPKCLCMCNCOCPCQCRCSCTCUCVCWCXCYCZDADBDCDDGHDEDFDGDHDIDJDLDMDNDODPDQDRDSDTEKDUDVDWDXDYGKDZEAOBOLEBECEDEEEFEGEHEIEJELEMENYPEOEPEQERESWIETEUEVEWEXEYEZFAFBFCFDFEFFFGFHFIFJFKFLFMFNFOFPFQFRFSFTFUFVFWFXFYFZGAGBGCGDXOGEGFGGGIGJGLGMGNZXGOGPGQGRGSGTGUGVGWGXGYGZHAHBHCHDHEHFHGHHHIHJHKHLHMHNHOHPHQHRHSHTHVHWHXHYHZIBICIDIEKLIHIIIJIKILIMINIOIPIQIRISITIUIVIWIXIYIZJAJBJCHUJDJEJFJGJHJIJJJKJLJMJNBBJOJPJRJSJTJUJVJWJXJYJZKAZZKBKCKDKEKFKGKHKIKJKKKMKNKOKPKQKSKTKVKWKXKYKZLALBLCLDLELFLGVTLHLILJLKLLZFLMLNLOLPLQLSLTLULVLWLXLYLZMAMBMCMDMEMFMGMHMIMJMKMLMMMNMOMPMQMRMSMTMUMVMWMXMYMZTMNANBNCNDNENGNHNINJNKNLNMNNNONPNQNRNSNTNUNVNWNXNYNZOAOCODIAOEOFOGOHOIOJOKOMOTONOOQPOPOQOROSOUOVOWOXOYOZPAPBPCPDPEPFPGPHPIPJPLPMPNPOPPPQPRPSPTWTCAPUPVPWPXPYPZQAQBDKQCQDQEQFQGQHQIQJQKQLQMQNQOQQBSQRQTQUQVQWAUQXQYQZRARBRCRDRERFRGWARHRIRJRKRLRMRORPRQRRRSRTRURVRWRXRYRZWFSASBSCSDQSSESFSGSHSISJSKSLSMSSSNSOSPSQSRCDSTSUSVSWSXSYSZRNTATBTCTDTEVQTFTGTHTINFTKTLTNTOTPTQTRTSTTTUTVTWTXTYTZUAUBUCUEUFUGUHUIUJUKUMUNUPUQURUSUTUUUVUWWGUXUYUZVAVBVCVDVEVFVGVHVIVJVKVLVMKUVNVOVPVRVSVUVVVWVXVYVZWBWCWDWEWHWJWKWLWMWNWOWPWQWRWSWUWVWWWXWYWZXAXBXCXDXEXFXGXHXIXJXKXLXMXNXPXQXRXSXTXUXVTJXWXXXYXZYAYBYCYDULYEUOYFYGYHYIYJYKYLYMYNYOYQYRYSYTYUYVYWYXYYYZZAZBZCZDZEZGZHZIZJZKZLZMZNZOZPZQIFZRIGZSZTZUZVZWZY"
+                }
+              },
+              "value": -28979377,
+              "parts": [
+                -674122,
+                -18609618,
+                -9695637
+              ],
+              "focus": "OJAQSTDUFDU"
+            },
+            {
+              "level": -27407596,
+              "start": 63,
+              "tested": 40,
+              "simple": 40,
+              "upper": 158953778,
+              "nodes": 121056,
+              "paths": 39
+            }
+          ],
+          "decided": true,
+          "maximum_decided": true,
+          "passes": [
+            false,
+            false
+          ],
+          "index": 62,
+          "top": -27407597,
+          "optimum": {
+            "best": {
+              "cipher_table": "ABCDEFSHIJKLMNOXQRGTUVWPYZ",
+              "initial": [
+                0,
+                19,
+                0,
+                17,
+                14,
+                11,
+                12,
+                25,
+                10
+              ],
+              "step": [
+                19,
+                21,
+                23,
+                13,
+                25,
+                15,
+                11,
+                5,
+                3
+              ],
+              "plain_table": "OCSGJKYNDFBXITEZMLRUVWHQPA",
+              "plaintext": "EDBOYGGZDEYEQUEEJRZRSEASTNORTHEASTOOPVSZAQSTDUKERLXVIIBEOFEXTSABERLINCLOCKVCQFGSXVSJJTVTZFRADUPWA",
+              "odd": "BEJYHIDORSVPM",
+              "words": {
+                "1": "RABCDEFGHIJKLMNOPQSTUVWXYZ",
+                "2": "AABNABACADAEAFAGAHAIAJAKALAMANAOJQAPLRAQARASATAVAWAXAYAZBABCUDBDBEBFBGBHBIBJBKBLKRBMBOBPBQBRBTBUBVBWBXBYBZCBCCCECFCGCHCICJCKPKCLCMCNCOCPCQCRCSCTCUCVCWCXCYCZDADBDCDDGHDEDFDGDHDIDJDLDMDNDODPDQDRDSDTEKDUDVDWDXDYGKDZEAOBOLEBECEDEEEFEGEHEIEJELEMENYPEOEPEQERESWIETEUEVEWEXEYEZFAFBFCFDFEFFFGFHFIFJFKFLFMFNFOFPFQFRFSFTFUFVFWFXFYFZGAGBGCGDGEGFGGGIGJGLGMGNGOZXGPGQGRGSGTGUXOGVGWGXGYGZHAHBHCHDHEHFHGHHHIHJHKHLHMHNHOHPHQHRHSHTHVHWHXHYHZIBICIDIEKLIHIIIJIKILIMINIOIPIQIRISITIUIVIWIXIYIZJAJBJCJDJEJFJGJHJIJJJKJLJMJNJOIFJPIGJRJSJTJUJVJWJXJYJZKAZZKBKCKDKEKFKGKHKIKJKKKMKNKOKPKQKSKTKVKWKXKYKZLALBLCLDLELFLGVTLHLILJLKLLZFLMLNLOLPLQLSLTLULVLWLXLYLZMAMBMCMDMEMFMGMHMIMJMKMLMMMNMOMPMQMRMSMTMUMVMWMXMYMZTMNANBNCNDNENGNHNINJNKNLNMNNNONPNQNRNSNTNUNVNWNXNYNZOAOCODIAOEOFOGOHOIOJOKOMOTONOOQPOPOQOROSOUOVOWOXOYOZPAPBPCPDPEPFPGPHPIPJPLPMPNPOPPPQPRPSPTWTCAPUPVPWPXPYPZQAQBDKQCQDQEQFQGQHQIQJQKQLQMQNQOQQBSQRQTQUQVQWAUQXQYQZRARBRCRDRERFRGWARHRIRJRKRLRMRORPRQRRRSRTRURVRWRXRYRZWFSASBSCSDCDSESFSGSHSISJSKSLSMSSSNSOSPSQSRQSSTSUSVSWSXSYSZRNTATBTCTDTEVQTFTGTHTINFTKTLTNTOTPTQTRTSTTTUTVTWTXTYTZUAUBUCUEUFUGUHUIUJUKUMUNUPUQURUSUTUUUVUWWGUXUYUZVAVBVCVDVEVFVGVHVIVJVKVLVMKUVNVOVPVRVSVUVVVWVXVYVZWBWCWDWEWHWJWKWLWMWNWOWPWQWRWSWUWVWWWXWYWZXAXBXCXDXEXFXGXHXIXJXKXLXMXNXPXQXRXSXTXUXVTJXWXXXYXZYAYBYCYDULYEUOYFYGYHYIYJYKYLYMYNYOYQYRYSYTYUYVYWYXYYYZZAZBZCZDHUZEZGZHZIZJZKZLZMZNZOZPBBZQZRZSZTZUZVZWZY"
+              }
+            },
+            "value": -27407597,
+            "parts": [
+              -7382753,
+              -14533157,
+              -5491687
+            ],
+            "focus": "OZAQSTDUFDU",
+            "ties": 1,
+            "nodes": 891995,
+            "bound": 103825157
+          }
+        },
+        "positive": {
+          "cipher": "GRFVHDVVPCEDRPRSKRUGLFLRVQQPRNGKSSBXIRQJJUYSGQRDMFHSKPHMGNWPKGXNYPVTTMZFPKCSXTZYHFWOHHQTMKVSIMOUX",
+          "queries": [
+            {
+              "level": 36111500,
+              "start": 1,
+              "tested": 87,
+              "simple": 87,
+              "upper": 163803457,
+              "nodes": 114,
+              "paths": 3,
+              "hit": 87,
+              "best": {
+                "cipher_table": "ABCDEVGHIJKLMNOPURSTQFWXYZ",
+                "initial": [
+                  0,
+                  13,
+                  12,
+                  5,
+                  4,
+                  9,
+                  12,
+                  9,
+                  2
+                ],
+                "step": [
+                  23,
+                  21,
+                  23,
+                  11,
+                  25,
+                  1,
+                  13,
+                  17,
+                  21
+                ],
+                "plain_table": "GLONMFSPBAHKDCWJQVXTEZIYRU",
+                "plaintext": "SMAGNETICFIELDPTHEINFEASTNORTHEASTTHEREDANDTRANSMITTEDUNDERGRUUBERLINCLOCKWNLOCATIONPDOESLANGLEYK"
+              },
+              "value": 37226837,
+              "parts": [
+                5903218,
+                27549908,
+                3773711
+              ],
+              "focus": "HDANDTRAOGL"
+            },
+            {
+              "level": 39270081,
+              "start": 1,
+              "tested": 87,
+              "simple": 87,
+              "upper": 163803457,
+              "nodes": 79,
+              "paths": 1,
+              "hit": 87,
+              "best": {
+                "cipher_table": "ABCDEVGHIJKLMNOPURSTQFWXYZ",
+                "initial": [
+                  0,
+                  13,
+                  12,
+                  5,
+                  4,
+                  9,
+                  12,
+                  9,
+                  2
+                ],
+                "step": [
+                  23,
+                  21,
+                  23,
+                  11,
+                  25,
+                  1,
+                  13,
+                  17,
+                  21
+                ],
+                "plain_table": "GLONMFSYBAHKDCWPQVXTEZIJRU",
+                "plaintext": "SMAGNETICFIELDYTHEINFEASTNORTHEASTTHEREDANDTRANSMITTEDUNDERGRUUBERLINCLOCKWNLOCATIONYDOESLANGLEJK"
+              },
+              "value": 39599925,
+              "parts": [
+                7667297,
+                27549908,
+                4382720
+              ],
+              "focus": "HDANDTRAOGL"
+            },
+            {
+              "level": 43399695,
+              "start": 88,
+              "tested": 15,
+              "simple": 15,
+              "upper": 131711506,
+              "nodes": 37,
+              "paths": 1
+            }
+          ],
+          "decided": true,
+          "maximum_decided": true,
+          "passes": [
+            true,
+            true
+          ],
+          "index": 87,
+          "top": 43399694,
+          "optimum": {
+            "best": {
+              "cipher_table": "ABCDEVGHIJKLMNOPURSTQFWXYZ",
+              "initial": [
+                0,
+                13,
+                12,
+                5,
+                4,
+                9,
+                12,
+                9,
+                2
+              ],
+              "step": [
+                23,
+                21,
+                23,
+                11,
+                25,
+                1,
+                13,
+                17,
+                21
+              ],
+              "plain_table": "GLONPFSYBAHKDCWJQVXTEZIMRU",
+              "plaintext": "SPAGNETICFIELDYTHEINFEASTNORTHEASTTHEREDANDTRANSPITTEDUNDERGRUUBERLINCLOCKWNLOCATIONYDOESLANGLEMK"
+            },
+            "value": 43399694,
+            "parts": [
+              5429054,
+              28490924,
+              9479716
+            ],
+            "focus": "HDANDTRAOGL",
+            "ties": 120,
+            "nodes": 55,
+            "bound": 72932913
+          }
+        },
+        "shuffled": {
+          "cipher": "LEWUUINWSJLWTUDGAWJAKFLRVQQPRNGKSSOCUXOHBOFATBIRGKTKSTUBWKOCIZQNYPVTTMZFPKFGRSAIKBBSEUDDKLZOZQHJX",
+          "queries": [
+            {
+              "level": 36111500,
+              "start": 1,
+              "tested": 102,
+              "simple": 102,
+              "upper": 169526888,
+              "nodes": 28,
+              "paths": 2
+            },
+            {
+              "level": 30000000,
+              "start": 1,
+              "tested": 102,
+              "simple": 102,
+              "upper": 169526888,
+              "nodes": 136,
+              "paths": 8
+            },
+            {
+              "level": 20000000,
+              "start": 1,
+              "tested": 102,
+              "simple": 102,
+              "upper": 169526888,
+              "nodes": 466,
+              "paths": 23
+            },
+            {
+              "level": 10000000,
+              "start": 1,
+              "tested": 102,
+              "simple": 102,
+              "upper": 169526888,
+              "nodes": 1584,
+              "paths": 53
+            },
+            {
+              "level": 0,
+              "start": 1,
+              "tested": 102,
+              "simple": 102,
+              "upper": 169526888,
+              "nodes": 6213,
+              "paths": 82
+            },
+            {
+              "level": -10000000,
+              "start": 1,
+              "tested": 102,
+              "simple": 102,
+              "upper": 169526888,
+              "nodes": 26024,
+              "paths": 98
+            },
+            {
+              "level": -20000000,
+              "start": 1,
+              "tested": 102,
+              "simple": 102,
+              "upper": 169526888,
+              "nodes": 195826,
+              "paths": 100
+            },
+            {
+              "level": -30000000,
+              "start": 1,
+              "tested": 24,
+              "simple": 24,
+              "upper": 149968744,
+              "nodes": 121817,
+              "paths": 24,
+              "hit": 24,
+              "best": {
+                "cipher_table": "ABSDEFKHIJGLMNOPQRCTUVWXYZ",
+                "initial": [
+                  0,
+                  15,
+                  24,
+                  21,
+                  6,
+                  15,
+                  20,
+                  7,
+                  20
+                ],
+                "step": [
+                  9,
+                  5,
+                  19,
+                  5,
+                  21,
+                  11,
+                  7,
+                  15,
+                  3
+                ],
+                "plain_table": "EZBKPNSFGXHDWTRAOLQMVCIUYJ",
+                "plaintext": "DAYJRMMAGELNMMKXPJLZIEASTNORTHEASTRAHRQQAFXDTGVBOJZKYHQGRFWAYSPBERLINCLOCKDZJKBDRYMAOFMYVOTZMUJRD"
+              },
+              "value": -28922287,
+              "parts": [
+                -7185224,
+                -4322986,
+                -17414077
+              ],
+              "focus": "AQAFXDTGKMU"
+            },
+            {
+              "level": -28922286,
+              "start": 25,
+              "tested": 18,
+              "simple": 18,
+              "upper": 148224701,
+              "nodes": 417002,
+              "paths": 18,
+              "hit": 42,
+              "best": {
+                "cipher_table": "ABCDEVMHIJKLGNOPQRSTUFWXYZ",
+                "initial": [
+                  0,
+                  3,
+                  4,
+                  19,
+                  14,
+                  7,
+                  10,
+                  25,
+                  4
+                ],
+                "step": [
+                  17,
+                  15,
+                  3,
+                  17,
+                  25,
+                  1,
+                  13,
+                  19,
+                  1
+                ],
+                "plain_table": "HYUZGNDPSCOFIVJXRKMWETQLBA",
+                "plaintext": "FYMYDYZLJMWXCPTXSKYWHEASTNORTHEASTOTGIBBKZFZFESBIYPVUOQIHWDXBRDBERLINCLOCKWVFZRVBGWVJXVDQBFKKCZMV"
+              },
+              "value": -28847450,
+              "parts": [
+                -2629644,
+                -17417475,
+                -8800331
+              ],
+              "focus": "TBKZFZFEZKC"
+            },
+            {
+              "level": -28693932,
+              "start": 43,
+              "tested": 60,
+              "simple": 60,
+              "upper": 169526888,
+              "nodes": 333401,
+              "paths": 58
+            }
+          ],
+          "decided": true,
+          "maximum_decided": true,
+          "passes": [
+            false,
+            false
+          ],
+          "index": 42,
+          "top": -28693933,
+          "optimum": {
+            "best": {
+              "cipher_table": "ABCDEVMHIJKLGNOPQRSTUFWXYZ",
+              "initial": [
+                0,
+                3,
+                4,
+                19,
+                14,
+                7,
+                10,
+                25,
+                4
+              ],
+              "step": [
+                17,
+                15,
+                3,
+                17,
+                25,
+                1,
+                13,
+                19,
+                1
+              ],
+              "plain_table": "HYMVGNFDSCOPIZUXRKJWETQLBA",
+              "plaintext": "PYJYFYVLUJWXCDTXSKYWHEASTNORTHEASTOTGIBBKVPVPESBIYDZMOQIHWFXBRFBERLINCLOCKWZPVRZBGWZUXZFQBPKKCVJZ"
+            },
+            "value": -28693933,
+            "parts": [
+              -4740206,
+              -14818872,
+              -9134855
+            ],
+            "focus": "TBKVPVPEVKC",
+            "ties": 1,
+            "nodes": 3506872,
+            "bound": 107449149
+          }
+        }
+      }
+    },
+    "triple": {
+      "keys": 4124,
+      "tables": 25680233779200,
+      "truth": {
+        "index": 694,
+        "planted": {
+          "cipher_table": "APCDEVGFIJKLMNOBQRSTUHWXYZ",
+          "initial": [
+            0,
+            1,
+            4,
+            13,
+            8,
+            5,
+            8,
+            23,
+            14
+          ],
+          "step": [
+            11,
+            15,
+            19,
+            25,
+            25,
+            1,
+            13,
+            19,
+            19
+          ],
+          "plain_table": "GDYZHAFNXUSQJPBMOCIKRWETVL",
+          "plaintext": "SMAGNETICFIELDXTHEINFEASTNORTHEASTTHEREDANDTRANSMITTEDUNDERGRUUBERLINCLOCKWNLOCATIONXDOESLANGLEYK"
+        }
+      },
+      "tests": {
+        "real": {
+          "cipher": "OBKRUOXOGHULBSOLIFBBWFLRVQQPRNGKSSOTWTQSJQSSEKZZWATJKLUDIAWINFBNYPVTTMZFPKWGDKZXTJCDIGKUHUAUEKCAR",
+          "queries": [
+            {
+              "level": 36111500,
+              "start": 1,
+              "tested": 4124,
+              "simple": 4116,
+              "upper": 192941507,
+              "nodes": 2334,
+              "paths": 147
+            },
+            {
+              "level": 30000000,
+              "start": 1,
+              "tested": 4124,
+              "simple": 4120,
+              "upper": 192941507,
+              "nodes": 6229,
+              "paths": 347
+            },
+            {
+              "level": 20000000,
+              "start": 1,
+              "tested": 4124,
+              "simple": 4123,
+              "upper": 192941507,
+              "nodes": 22389,
+              "paths": 895
+            },
+            {
+              "level": 10000000,
+              "start": 1,
+              "tested": 4124,
+              "simple": 4124,
+              "upper": 192941507,
+              "nodes": 77943,
+              "paths": 1672
+            },
+            {
+              "level": 0,
+              "start": 1,
+              "tested": 4124,
+              "simple": 4124,
+              "upper": 192941507,
+              "nodes": 305902,
+              "paths": 2572
+            },
+            {
+              "level": -10000000,
+              "start": 1,
+              "tested": 4124,
+              "simple": 4124,
+              "upper": 192941507,
+              "nodes": 1559024,
+              "paths": 3327
+            },
+            {
+              "level": -20000000,
+              "start": 1,
+              "tested": 376,
+              "simple": 376,
+              "upper": 177539003,
+              "nodes": 689910,
+              "paths": 305,
+              "hit": 376,
+              "best": {
+                "cipher_table": "ABCFEDGHIJKLQVOPMRSTUNWXYZ",
+                "initial": [
+                  0,
+                  5,
+                  6,
+                  3,
+                  12,
+                  15,
+                  24,
+                  17,
+                  24
+                ],
+                "step": [
+                  17,
+                  11,
+                  25,
+                  3,
+                  25,
+                  1,
+                  5,
+                  25,
+                  19
+                ],
+                "plain_table": "SAOQVTBWZCXUGFILRYHJEKDNPM",
+                "plaintext": "IDVIZMMNZRVBKWPZHGJSHEASTNORTHEASTSRBDXQAJSTZQYPVJMGPDDGZTRFJHJBERLINCLOCKPTAFFIMGOZVQGQMWGCZQSAK",
+                "odd": "BEVHIZXOGRSDP",
+                "words": {
+                  "1": "ABCDEFGHIJRKLMNOPQSTUVWXYZ",
+                  "2": "AAABACADAEDKAFAGAHJQAIAJAKALAMANAOAPLRAQARASATAVAWAXAYAZBAWTBCBDBEBFBGBHBIBJBKBLBMBOBPBQBRBTBUBVBWBXBYBZCBCCCECFCGCHCICJCKCLPKCMCNCOCPCQCRCSCTCUCVCWCXCYCZDADBDCDDDEDFDGUDDHDIDJDLDMDNDODPDQDRDSDTDUDVDWDXDYDZEAGKEBECEDEEEFEGEHEIEJELEMENEOEPEQERYPESETEUEVEWEXEYEZFAFBFCFDFEFFFGFHZXFIFJFKFLFMFNFOFPFQFRFSFTFUFVFWFXFYFZGAAUGBGCGDGEGFGGGIGJGLGMGNGOGPKUGQGRGSGTGUGVGWGXGYGZHAHBHCWFHDIFHEHFHGHHHIHJHKHLHMHNHOHPHQHRHSHTHVHWHXHYHZIBOBICIDIEIHIIIJIKILIMINIOIPIQIRISITIUIVIWIXIYIZJABNJBJCJDJEJFNFJGJHJIJJJKJLJMJNJOJPBBJRJSJTJUJVJWJXJYJZKAKBKCKDKEKFKGKHKIKJKKKMKNKOKPKQKSKTKVKWBSKXKYKZLALBLCLDLELFLGLHVTLILJLKLLLMZFLNLOLPLQLSLTLULVLWLXLYLZMAMBMCMDMETJMFMGMHMIMJMKXOMLMMMNMOMPMQMRMSHUMTMUMVMWMXTMMYMZNANBNCNDNENGNHNINJNKNLNMNNNONPNQNRNSNTNUNVNWNXNYNZOAOCODOEOFOGOHOIOJOKOMONOOQPOPOQOROSOUOVOWCDOXOYOZKLPAPBPCPDPEPFPGPHPIPJPLPMPNPOPPWGPQPRPSPTPUOLPVPWPXPYPZQAQBQCQDQEQFQGQHQIQJQKQLQMQNQOQQQRQTQUQVQWQXQYQZRARBWIRCRDRERFRGRHRIRJRKRLRMRORPRQRRRSRTRURVRWCARXRYRZSASBSCSDSESFSGSHSISJSKSLSMOTSNSSSOSPSQSRSTSUSVSWSXSYSZTATBRNTCTDTETFTGVQTHTITKTLTNTOTPTQTRTSTTTUTVTWTXTYTZUAUBUCUEUFUGUHUIUJUKUMUNUPUQURUSUTUUUVUWUXUYULUZVAVBVCVDVEKRWAVFVGVHVIVJVKIGVLVMVNVOVPVRVSVUVVVWVXVYVZWBWCWDWEWHWJWKWLWMWNWOWPWQWRWSWUWVWWWXWYWZXAXBXCXDXEXFXGXHXIXJXKXLXMXNXPXQXRQSXSXTXUXVXWXXXYXZYAYBYCYDYEYFYGYHYIYJYKYLYMYNYOYQZZYRYSYTYUYVYWYXYYYZZAZBZCZDZEZGZHZIZJZKZLZMZNUOZOZPZQEKGHZRIAZSZTZUZVZWZY"
+                }
+              },
+              "value": -18308337,
+              "parts": [
+                706005,
+                -12532448,
+                -6481894
+              ],
+              "focus": "RQAJSTZQFZQ"
+            },
+            {
+              "level": -17908672,
+              "start": 377,
+              "tested": 919,
+              "simple": 919,
+              "upper": 181818419,
+              "nodes": 1289606,
+              "paths": 780,
+              "hit": 1295,
+              "best": {
+                "cipher_table": "ABKREFGHIJCLMZOPQDSTUVWXYN",
+                "initial": [
+                  0,
+                  25,
+                  22,
+                  5,
+                  2,
+                  11,
+                  16,
+                  11,
+                  10
+                ],
+                "step": [
+                  3,
+                  15,
+                  13,
+                  1,
+                  17,
+                  15,
+                  23,
+                  25,
+                  3
+                ],
+                "plain_table": "OAIUBWRNXLMTZKSYHCDPJGQVEF",
+                "plaintext": "SIREDUNUQBRIGFSEEDGEOEASTNORTHEASTROMZJLCVSTXKCBZCTXQZIRZYQTAOFBERLINCLOCKOPLAGJTXRXJNZWWLQAXKJGC",
+                "odd": "BEXHIMZODRSJQ",
+                "words": {
+                  "1": "ABRCDEFGHIJKLMNOPQSTUVWXYZ",
+                  "2": "AAABACADAEAFAGAHAIAJAKALAMANNFAOAPAQLRARASATAVAWAXAYAZBABCBDBEBFBGBHBIBJBKBLBMBOBPBQBRBTBUBVBWBXBYBZCBCCCEZZCFCGCHCICJCKCLCMPKCNCOCPCQCRCSCTCUCVCWJQCXCYCZDADBDCDDDEDFDGDHDIDJDLDMDNDODPDQDRDSDTDUDVUODWDXDYDZEAGKEBECIFEDEEEFEGEHEIEJELEMENEOEPEQYPERESETEUEVEWEXEYEZBNFAFBFCFDFEFFFGFHFIFJFKFLFMFNFOFPFQFRFSFTFUFVFWFXFYFZGAGBBBBSGCGDGEZXGFGGGIGJGLGMGNGOGPGQGRGSGTGUGVGWGXGYGZHAHBHCHDHEHFHGHHHIHJHKHLHMHNHOHPHQHRHSHTHVHWHXHYHZIBICIDIEIHIIIJIKILIMINIOIPIQIRUDISITIUIVIWIXIYIZJAJBJCJDJEJFCAJGJHJIJJQSJKIGJLJMJNJOJPJRJSJTJUJVJWJXJYJZKAKBKCKDKEKFKGKHKIKJKKKMKNKOKPKQKSKTKVKWKXKYKZLADKLBLCLDLELFLGLHVTLILJLKLLLMZFLNLOLPLQLSLTLULVLWLXLYLZMAMBMCMDMEMFMGMHMIMJMKMLMMMNMOMPMQMRMSMTMUMVMWMXWTMYMZTMNANBNCNDNENGNHNINJNKNLNMNNNONPNQNRXONSNTNUNVNWNXNYNZOAWFOCODOEOFOGOHOIOJOKOMWGONQPOOOPOQOROSOUOVOWOXOYOZPAPBPCPDPEPFPGPHPIPJPLPMPNPOPPPQPRPSPTPUPVPWPXAUGHPYPZQAQBQCQDQEQFQGQHQIQJQKQLQMQNQOWIQQQRQTQUQVKLQWQXQYQZKRRARBRCULRDRERFRGRHOTRIRJRKRLRMRORPRQCDRRRSRTRURVRWOLRXRYRZOBSASBSCSDSESFSGSHSISJSSSKSLSMSNSOSPSQSRSTSUSVSWSXRNSYSZTATBTCVQTDTETFTGTHTITKTLTNTJTOTPTQTRTSTTTUTVTWTXTYTZUAUBUCUEUFUGUHUIUJUKUMUNUPUQURUSUTUUUVUWUXUYUZVAVBVCVDVEVFVGVHVIVJVKVLVMVNVOVPVRVSVUVVVWVXVYVZWBWCWDWEWHWJHUWKWLWMWNWOWPWQWRWSWUWVWWWXWYWZXAXBXCXDXEXFXGXHXIEKXJXKXLXMXNXPXQXRXSXTXUXVXWXXXYXZYAYBYCYDYEYFYGYHYIYJYKYLYMYNYOYQYRYSYTYUYVYWYXYYYZZAZBWAZCZDZEZGZHZIZJZKZLZMZNZOZPZQZRZSZTZUZVKUZWIAZY"
+                }
+              },
+              "value": -16868801,
+              "parts": [
+                -7448969,
+                -6004185,
+                -3415647
+              ],
+              "focus": "OLCVSTXKAXK"
+            },
+            {
+              "level": -16868800,
+              "start": 1296,
+              "tested": 1922,
+              "simple": 1922,
+              "upper": 188814914,
+              "nodes": 2580886,
+              "paths": 1755,
+              "hit": 3217,
+              "best": {
+                "cipher_table": "ABCREFGHIJULMZOPQDSTKVWXYN",
+                "initial": [
+                  0,
+                  25,
+                  22,
+                  5,
+                  16,
+                  11,
+                  16,
+                  11,
+                  10
+                ],
+                "step": [
+                  3,
+                  15,
+                  13,
+                  1,
+                  9,
+                  15,
+                  23,
+                  25,
+                  3
+                ],
+                "plain_table": "OYPABKRNXLMTQJSVHCIWDFGZEU",
+                "plaintext": "SPEEDANAGBGPFWSEEIFEOEASTNORTHEASTROMQDLLZSTXKCBQCTXSQIRQVBTYOUBERLINCLOCKOWNWFDTXEXDJBFKUGCXKOFC",
+                "odd": "BEPXHIMQORSDG",
+                "words": {
+                  "1": "ABRCDEFGHIJKLMNOPQSTUVWXYZ",
+                  "2": "AAABACADAEAFAGAHAIAJAKALAMANAOAPAQARLRASATAVAWAXAYAZBABCBDBEBFKUBGBHBIBJBKBLBMBOBPBQBRBTBUWIBVBWBXBYBZCBCCZZCECFCGCHCICJCKCLPKCMCNCOCPCQCRCSCTCUCVCWCXCYCZDAUODBDCDDDEDFDGDHDIIGDJQSDLDMDNDODPDQDRDSDTDUDVDWDXDYGKDZEAEBKRECEDEEIFEFEGEHEIEJELEMENYPEOEPEQERESCDETEUEVEWEXZXBBEYEZFAFBFCFDFEFFFGFHFIFJFKFLFMFNFOBSFPFQFRFSGHAUFTFUFVFWFXFYFZGAGBGCGDGEULGFGGGIGJGLGMGNGOGPGQGRGSGTGUGVGWGXGYGZHAHBHCHDHEHFHGHHHIHJHKHLHMHNHOHPHQHRHSHTHVHWHXHYHZIBICIDIEIHIIIJIKILUDIMINIOIPIQIRISITIUIVIWIXIYIZJAJBJCJDJEJFJGJHJIJJJKJLJMJNJOJPJRJSJTJUJVJWJXJYJZKAKBKCKDKEKFKGKHKIKJKKKMKNKOKPHUKQKSKTKVKWKXKYKZLALBLCLDLEVTLFLGLHLILJZFLKLLLMLNLOLPLQLSLTLUJQLVLWLXLYLZMAMBMCMDMEMFMGMHMIMJMKWTMLMMMNMOMPMQMRMSMTXOMUTMMVMWMXMYMZNANBNCNDNENGNHNINJNKNLNMNNNODKNPNQNRNSNTNUNVWFCANWNXNYNZOAOCODOEOFOGOHQPOIOJOKOMWGONOOOPOQOROSOUOVOWOXOYOZPAPBPCPDPEPFPGPHPIPJPLPMPNPOPPPQPRPSPTWAPUPVPWPXPYPZQAQBQCQDQEQFQGQHQIQJQKQLIAQMQNQOQQQRQTQUQVQWQXQYQZRARBRCRDRERFOTRGRHRIRJRKRLRMRORPRQRRRSRTRURVOLRWRXRYRZSASBSCSDSESFOBKLSGSHSSSISJSKSLSMSNSOSPSQSRSTSUSVRNSWSXSYSZTAVQTBTCTDTETFTGTHTITKTJTLTNTOBNTPTQTRTSTTTUTVTWTXTYTZUAUBUCUEUFUGUHUIUJUKUMUNUPUQURUSUTUUUVUWUXUYUZVAVBVCVDVEVFVGVHVIVJVKVLVMVNVOVPVRVSVUVVVWVXVYVZWBWCWDWEWHWJWKWLWMWNWOWPWQWRWSWUWVWWWXWYWZXAXBXCXDXEXFXGEKXHXIXJXKXLXMXNXPXQXRXSXTXUXVXWXXXYXZYAYBYCYDYEYFYGYHYIYJYKNFYLYMYNYOYQYRYSYTYUYVYWYXYYYZZAZBZCZDZEZGZHZIZJZKZLZMZNZOZPZQZRZSZTZUZVZWZY"
+                }
+              },
+              "value": -16780808,
+              "parts": [
+                4915555,
+                -8658876,
+                -13037487
+              ],
+              "focus": "OLLZSTXKWXK"
+            },
+            {
+              "level": -14341860,
+              "start": 3218,
+              "tested": 1,
+              "simple": 1,
+              "upper": 134154514,
+              "nodes": 8095,
+              "paths": 1,
+              "hit": 3218,
+              "best": {
+                "cipher_table": "ABCREFGHIJULMZOPQDSTKVWXYN",
+                "initial": [
+                  0,
+                  25,
+                  22,
+                  5,
+                  22,
+                  11,
+                  16,
+                  11,
+                  10
+                ],
+                "step": [
+                  3,
+                  15,
+                  13,
+                  1,
+                  9,
+                  15,
+                  23,
+                  25,
+                  3
+                ],
+                "plain_table": "OWFYBKRNQLVTIXSGHCMJDPZAEU",
+                "plaintext": "SFEESYNYZBZFPXSEEMPEOEASTNORTHEASTROVIDLYASTQKCBITTQSIMRIGETWOUBERLINCLOCKOJWJPDTQEQDNBPKUZCQKDPC",
+                "odd": "BEFHIQVORSMDZ",
+                "words": {
+                  "1": "ABRCDEFGHIJKLMNOPQSTUVWXYZ",
+                  "2": "AAABACADAEAFAGAHAIAJAKALAMANAOAPAQARLRASATAVAWAXAYAZBABCBDBEBFBGBHBIBJBKBLBMBOBPBQKUBRBTBUBVBWBXBYBZCBCCCEZZCFCGCHCICJCKCLCMPKCNCOCPCQCRCSCTCUCVCWCXCYCZDADBDCDDDEDFDGDHDIDJDLDMDNQSDOIGDPCADQDRDSDTDUDVDWDXDYDZGKEAEBECKREDEEEFEGEHEIEJIFELEMENCDYPEOWIEPEQERESETEUEVEWEXEYEZFAFBFCFDFEFFFGFHFIFJFKFLFMFNFOFPFQFRFSFTFUFVFWFXFYFZGAGBGCGDGEGFGGGIGJGLGMGNGOGPGQGRGSGTGUGVGWGXGYGZHAHBHCHDHEHFHGHHHIHJHKHLHMHNHOHPHQHRHSHTHVHWHXHYHZIBICIDIEIAIHIIIJIKILIMINIOIPIQIRISWAITIUIVIWIXIYIZJAJBJCJDJEJFJGJHJIJJJKJLJMJNJOJPJRJSJTJUJVJWJXJYJZKAKBKCKDKEKFKGKHKIKJKKKMKNKOKPKQKSKTKVKWHUKXKYKZLALBLCLDLELFLGLHLILJVTLKLLLMLNLOZFLPLQLSLTLULVLWLXLYLZMAMBMCMDMEMFMGMHMIMJMKMLMMMNMOMPMQMRUDMSMTMUMVMWMXMYMZNANBTMNCNDNENGNHNINJNKNLNMNNNONPNQNRNSNTNUNVNWNXXONYNZOAOCODWFOEOFOGOHWGOIOJOKOMONOOOPQPOQOROSOUOVOWOXOYOZPAPBZXBBPCPDPEPFPGPHPIPJPLPMPNPOPPPQPRPSPTPUBSPVPWPXPYPZQAQBQCQDQEQFQGEKQHQIQJQKQLQMQNQOQQQRQTQUQVQWQXQYQZRARBRCRDRERFRGRHRIRJRKRLOTRMRORPRQRRRSRTRURVRWRXRYRZSASBOLOBSCSDKLSESFSGSHSISJSKSLSMSNSSSOSPSQSRUOSTSUSVSWSXSYSZTARNTBTCTDTETFVQTGTHTJTITKTLTNTOTPTQTRTSTTBNTUTVTWTXTYTZUAUBUCUEUFUGUHUIUJUKUMUNUPUQURUSUTUUUVUWUXUYUZVAVBVCWTVDVEVFVGVHVIVJVKVLVMVNVOVPVRVSVUVVVWVXVYVZWBWCWDWEWHDKWJWKWLWMNFWNWOWPWQWRWSWUWVWWWXWYWZXAXBXCXDXEXFXGXHXIXJXKXLXMXNXPXQXRXSXTXUXVXWXXXYXZJQYAYBYCYDYEYFYGYHYIYJYKYLYMYNYOYQYRYSYTYUYVYWYXYYYZZAGHAUZBZCULZDZEZGZHZIZJZKZLZMZNZOZPZQZRZSZTZUZVZWZY"
+                }
+              },
+              "value": -13594651,
+              "parts": [
+                -2669428,
+                -2129472,
+                -8795751
+              ],
+              "focus": "OLYASTQKJQK"
+            },
+            {
+              "level": -13594650,
+              "start": 3219,
+              "tested": 906,
+              "simple": 906,
+              "upper": 192941507,
+              "nodes": 876430,
+              "paths": 802
+            }
+          ],
+          "decided": true,
+          "maximum_decided": true,
+          "passes": [
+            false,
+            false
+          ],
+          "index": 3218,
+          "top": -13594651,
+          "optimum": {
+            "best": {
+              "cipher_table": "ABCREFGHIJULMZOPQDSTKVWXYN",
+              "initial": [
+                0,
+                25,
+                22,
+                5,
+                22,
+                11,
+                16,
+                11,
+                10
+              ],
+              "step": [
+                3,
+                15,
+                13,
+                1,
+                9,
+                15,
+                23,
+                25,
+                3
+              ],
+              "plain_table": "OWFYBKRNQLVTIXSGHCMJDPZAEU",
+              "plaintext": "SFEESYNYZBZFPXSEEMPEOEASTNORTHEASTROVIDLYASTQKCBITTQSIMRIGETWOUBERLINCLOCKOJWJPDTQEQDNBPKUZCQKDPC",
+              "odd": "BEFHIQVORSMDZ",
+              "words": {
+                "1": "ABRCDEFGHIJKLMNOPQSTUVWXYZ",
+                "2": "AAABACADAEAFAGAHAIAJAKALAMANAOAPAQARLRASATAVAWAXAYAZBABCBDBEBFBGBHBIBJBKBLBMBOBPBQKUBRBTBUBVBWBXBYBZCBCCCEZZCFCGCHCICJCKCLCMPKCNCOCPCQCRCSCTCUCVCWCXCYCZDADBDCDDDEDFDGDHDIDJDLDMDNQSDOIGDPCADQDRDSDTDUDVDWDXDYDZGKEAEBECKREDEEEFEGEHEIEJIFELEMENCDYPEOWIEPEQERESETEUEVEWEXEYEZFAFBFCFDFEFFFGFHFIFJFKFLFMFNFOFPFQFRFSFTFUFVFWFXFYFZGAGBGCGDGEGFGGGIGJGLGMGNGOGPGQGRGSGTGUGVGWGXGYGZHAHBHCHDHEHFHGHHHIHJHKHLHMHNHOHPHQHRHSHTHVHWHXHYHZIBICIDIEIAIHIIIJIKILIMINIOIPIQIRISWAITIUIVIWIXIYIZJAJBJCJDJEJFJGJHJIJJJKJLJMJNJOJPJRJSJTJUJVJWJXJYJZKAKBKCKDKEKFKGKHKIKJKKKMKNKOKPKQKSKTKVKWHUKXKYKZLALBLCLDLELFLGLHLILJVTLKLLLMLNLOZFLPLQLSLTLULVLWLXLYLZMAMBMCMDMEMFMGMHMIMJMKMLMMMNMOMPMQMRUDMSMTMUMVMWMXMYMZNANBTMNCNDNENGNHNINJNKNLNMNNNONPNQNRNSNTNUNVNWNXXONYNZOAOCODWFOEOFOGOHWGOIOJOKOMONOOOPQPOQOROSOUOVOWOXOYOZPAPBZXBBPCPDPEPFPGPHPIPJPLPMPNPOPPPQPRPSPTPUBSPVPWPXPYPZQAQBQCQDQEQFQGEKQHQIQJQKQLQMQNQOQQQRQTQUQVQWQXQYQZRARBRCRDRERFRGRHRIRJRKRLOTRMRORPRQRRRSRTRURVRWRXRYRZSASBOLOBSCSDKLSESFSGSHSISJSKSLSMSNSSSOSPSQSRUOSTSUSVSWSXSYSZTARNTBTCTDTETFVQTGTHTJTITKTLTNTOTPTQTRTSTTBNTUTVTWTXTYTZUAUBUCUEUFUGUHUIUJUKUMUNUPUQURUSUTUUUVUWUXUYUZVAVBVCWTVDVEVFVGVHVIVJVKVLVMVNVOVPVRVSVUVVVWVXVYVZWBWCWDWEWHDKWJWKWLWMNFWNWOWPWQWRWSWUWVWWWXWYWZXAXBXCXDXEXFXGXHXIXJXKXLXMXNXPXQXRXSXTXUXVXWXXXYXZJQYAYBYCYDYEYFYGYHYIYJYKYLYMYNYOYQYRYSYTYUYVYWYXYYYZZAGHAUZBZCULZDZEZGZHZIZJZKZLZMZNZOZPZQZRZSZTZUZVZWZY"
+              }
+            },
+            "value": -13594651,
+            "parts": [
+              -2669428,
+              -2129472,
+              -8795751
+            ],
+            "focus": "OLYASTQKJQK",
+            "ties": 1,
+            "nodes": 351959,
+            "bound": 71313442
+          }
+        },
+        "positive": {
+          "cipher": "KQJNBPVBVRITLIOSUDOMWFLRVQQPRNGKSSZXODYKJQJSGIVVXHFSKGXUBDWLCQFNYPVTTMZFPKHMZDZYFNWAMAERWCLCMCURP",
+          "queries": [
+            {
+              "level": 36111500,
+              "start": 1,
+              "tested": 694,
+              "simple": 684,
+              "upper": 169965843,
+              "nodes": 276,
+              "paths": 12,
+              "hit": 694,
+              "best": {
+                "cipher_table": "APCDEVGFIJKLMNOBQRSTUHWXYZ",
+                "initial": [
+                  0,
+                  1,
+                  4,
+                  13,
+                  8,
+                  5,
+                  8,
+                  23,
+                  14
+                ],
+                "step": [
+                  11,
+                  15,
+                  19,
+                  25,
+                  25,
+                  1,
+                  13,
+                  19,
+                  19
+                ],
+                "plain_table": "GDYJHAFNMUSQVXBPOCIKRWETZL",
+                "plaintext": "SPAGNETICFIELDMTHEINFEASTNORTHEASTTHEREDANDTRANSPITTEDUNDERGRUUBERLINCLOCKWNLOCATIONMDOESLANGLEYK"
+              },
+              "value": 39400046,
+              "parts": [
+                4287465,
+                28490924,
+                6621657
+              ],
+              "focus": "HDANDTRAOGL"
+            },
+            {
+              "level": 39270081,
+              "start": 1,
+              "tested": 694,
+              "simple": 681,
+              "upper": 169965843,
+              "nodes": 171,
+              "paths": 9,
+              "hit": 694,
+              "best": {
+                "cipher_table": "APCDEVGFIJKLMNOBQRSTUHWXYZ",
+                "initial": [
+                  0,
+                  1,
+                  4,
+                  13,
+                  8,
+                  5,
+                  8,
+                  23,
+                  14
+                ],
+                "step": [
+                  11,
+                  15,
+                  19,
+                  25,
+                  25,
+                  1,
+                  13,
+                  19,
+                  19
+                ],
+                "plain_table": "GDYJHAFNMUSQVXBPOCIKRWETZL",
+                "plaintext": "SPAGNETICFIELDMTHEINFEASTNORTHEASTTHEREDANDTRANSPITTEDUNDERGRUUBERLINCLOCKWNLOCATIONMDOESLANGLEYK"
+              },
+              "value": 39400046,
+              "parts": [
+                4287465,
+                28490924,
+                6621657
+              ],
+              "focus": "HDANDTRAOGL"
+            },
+            {
+              "level": 43399695,
+              "start": 695,
+              "tested": 3430,
+              "simple": 3408,
+              "upper": 195004882,
+              "nodes": 362,
+              "paths": 25
+            }
+          ],
+          "decided": true,
+          "maximum_decided": true,
+          "passes": [
+            true,
+            true
+          ],
+          "index": 694,
+          "top": 43399694,
+          "optimum": {
+            "best": {
+              "cipher_table": "APCDEVGFIJKLMNOBQRSTUHWXYZ",
+              "initial": [
+                0,
+                1,
+                4,
+                13,
+                8,
+                5,
+                8,
+                23,
+                14
+              ],
+              "step": [
+                11,
+                15,
+                19,
+                25,
+                25,
+                1,
+                13,
+                19,
+                19
+              ],
+              "plain_table": "GDMJHAFNYUSQVXBPOCIKRWETZL",
+              "plaintext": "SPAGNETICFIELDYTHEINFEASTNORTHEASTTHEREDANDTRANSPITTEDUNDERGRUUBERLINCLOCKWNLOCATIONYDOESLANGLEMK"
+            },
+            "value": 43399694,
+            "parts": [
+              5429054,
+              28490924,
+              9479716
+            ],
+            "focus": "HDANDTRAOGL",
+            "ties": 120,
+            "nodes": 55,
+            "bound": 72932913
+          }
+        },
+        "shuffled": {
+          "cipher": "LEWUUINWSJLWTUDGAWJAKFLRVQQPRNGKSSOCUXOHBOFATBIRGKTKSTUBWKOCIZQNYPVTTMZFPKFGRSAIKBBSEUDDKLZOZQHJX",
+          "queries": [
+            {
+              "level": 36111500,
+              "start": 1,
+              "tested": 4124,
+              "simple": 4124,
+              "upper": 187820091,
+              "nodes": 1680,
+              "paths": 114
+            },
+            {
+              "level": 30000000,
+              "start": 1,
+              "tested": 4124,
+              "simple": 4124,
+              "upper": 187820091,
+              "nodes": 4950,
+              "paths": 316
+            },
+            {
+              "level": 20000000,
+              "start": 1,
+              "tested": 4124,
+              "simple": 4124,
+              "upper": 187820091,
+              "nodes": 18913,
+              "paths": 904
+            },
+            {
+              "level": 10000000,
+              "start": 1,
+              "tested": 4124,
+              "simple": 4124,
+              "upper": 187820091,
+              "nodes": 71188,
+              "paths": 1879
+            },
+            {
+              "level": 0,
+              "start": 1,
+              "tested": 4124,
+              "simple": 4124,
+              "upper": 187820091,
+              "nodes": 288321,
+              "paths": 2934
+            },
+            {
+              "level": -10000000,
+              "start": 1,
+              "tested": 4124,
+              "simple": 4124,
+              "upper": 187820091,
+              "nodes": 1505064,
+              "paths": 3628
+            },
+            {
+              "level": -20000000,
+              "start": 1,
+              "tested": 2282,
+              "simple": 2282,
+              "upper": 187820091,
+              "nodes": 6803235,
+              "paths": 2199,
+              "hit": 2282,
+              "best": {
+                "cipher_table": "ABCDONGHIJKLMFEPQRUTSVWXYZ",
+                "initial": [
+                  0,
+                  1,
+                  22,
+                  13,
+                  6,
+                  9,
+                  22,
+                  9,
+                  8
+                ],
+                "step": [
+                  25,
+                  5,
+                  15,
+                  19,
+                  25,
+                  3,
+                  25,
+                  9,
+                  15
+                ],
+                "plain_table": "ZTSUOLYAGXVWBJENHPRQIKMCDF",
+                "plaintext": "WJZLBFXJBVLWJJPWGFWNVEASTNORTHEASTITMSZMFXKAUYGDSXKQREDMEJOTREMBERLINCLOCKTCQJBLBVAQBKQHDDXLXKWMW"
+              },
+              "value": -19894897,
+              "parts": [
+                -8809853,
+                -2293446,
+                -8791598
+              ],
+              "focus": "TMFXKAUYJXK"
+            }
+          ],
+          "decided": true,
+          "maximum_decided": false,
+          "passes": [
+            false,
+            false
+          ],
+          "index": 2282,
+          "top": -19894897,
+          "optimum": {
+            "best": {
+              "cipher_table": "ABCDONGHIJKLMFEPQRUTSVWXYZ",
+              "initial": [
+                0,
+                1,
+                22,
+                13,
+                6,
+                9,
+                22,
+                9,
+                8
+              ],
+              "step": [
+                25,
+                5,
+                15,
+                19,
+                25,
+                3,
+                25,
+                9,
+                15
+              ],
+              "plain_table": "XTSUOLYAGZVWBJENHFRQIKMCDP",
+              "plaintext": "WJXLBPZJBVLWJJFWGPWNVEASTNORTHEASTITMSXMPZKAUYGDSZKQREDMEJOTREMBERLINCLOCKTCQJBLBVAQBKQHDDZLZKWMW"
+            },
+            "value": -19894897,
+            "parts": [
+              -8809853,
+              -2293446,
+              -8791598
+            ],
+            "focus": "TMPZKAUYJZK",
+            "ties": 4,
+            "nodes": 877555,
+            "bound": 82900148
+          },
+          "timeout": true
+        }
+      }
+    }
+  }
+}

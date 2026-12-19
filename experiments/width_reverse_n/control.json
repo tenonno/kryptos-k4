@@ -1,0 +1,470 @@
+{
+  "test_pt": {
+    "hidden_none": {
+      "positive": {
+        "n": 3072,
+        "true_N": 221,
+        "available": 3072,
+        "hit": 417,
+        "guess_N": 0,
+        "correct_N": 0,
+        "same_pattern": 104,
+        "same_hit": 21,
+        "same_N": 6
+      },
+      "negative": {
+        "n": 3072,
+        "true_N": 221,
+        "available": 3072,
+        "hit": 386,
+        "guess_N": 0,
+        "correct_N": 0,
+        "same_pattern": 91,
+        "same_hit": 12,
+        "same_N": 5
+      },
+      "paired": {
+        "unchanged_bits": 565,
+        "gain": 136,
+        "loss": 105
+      }
+    },
+    "hidden_T": {
+      "positive": {
+        "n": 3072,
+        "true_N": 276,
+        "available": 3072,
+        "hit": 502,
+        "guess_N": 0,
+        "correct_N": 0,
+        "same_pattern": 210,
+        "same_hit": 25,
+        "same_N": 22
+      },
+      "negative": {
+        "n": 3072,
+        "true_N": 276,
+        "available": 3072,
+        "hit": 502,
+        "guess_N": 0,
+        "correct_N": 0,
+        "same_pattern": 187,
+        "same_hit": 29,
+        "same_N": 18
+      },
+      "paired": {
+        "unchanged_bits": 990,
+        "gain": 0,
+        "loss": 0
+      }
+    },
+    "hidden_ST": {
+      "positive": {
+        "n": 3072,
+        "true_N": 181,
+        "available": 3072,
+        "hit": 614,
+        "guess_N": 0,
+        "correct_N": 0,
+        "same_pattern": 380,
+        "same_hit": 72,
+        "same_N": 15
+      },
+      "negative": {
+        "n": 3072,
+        "true_N": 181,
+        "available": 3072,
+        "hit": 607,
+        "guess_N": 0,
+        "correct_N": 0,
+        "same_pattern": 394,
+        "same_hit": 68,
+        "same_N": 32
+      },
+      "paired": {
+        "unchanged_bits": 1488,
+        "gain": 105,
+        "loss": 98
+      }
+    },
+    "hidden_DT": {
+      "positive": {
+        "n": 3072,
+        "true_N": 1075,
+        "available": 3072,
+        "hit": 1336,
+        "guess_N": 1184,
+        "correct_N": 430,
+        "same_pattern": 350,
+        "same_hit": 147,
+        "same_N": 141
+      },
+      "negative": {
+        "n": 3072,
+        "true_N": 1075,
+        "available": 3072,
+        "hit": 1221,
+        "guess_N": 766,
+        "correct_N": 258,
+        "same_pattern": 383,
+        "same_hit": 162,
+        "same_N": 149
+      },
+      "paired": {
+        "unchanged_bits": 1494,
+        "gain": 481,
+        "loss": 366
+      }
+    },
+    "A_none": {
+      "positive": {
+        "n": 3072,
+        "true_N": 655,
+        "available": 3072,
+        "hit": 661,
+        "guess_N": 2339,
+        "correct_N": 519,
+        "same_pattern": 90,
+        "same_hit": 20,
+        "same_N": 20
+      },
+      "negative": {
+        "n": 3072,
+        "true_N": 655,
+        "available": 3072,
+        "hit": 597,
+        "guess_N": 2414,
+        "correct_N": 497,
+        "same_pattern": 69,
+        "same_hit": 13,
+        "same_N": 13
+      },
+      "paired": {
+        "unchanged_bits": 552,
+        "gain": 176,
+        "loss": 112
+      }
+    },
+    "A_T": {
+      "positive": {
+        "n": 3072,
+        "true_N": 1028,
+        "available": 3072,
+        "hit": 1001,
+        "guess_N": 2954,
+        "correct_N": 993,
+        "same_pattern": 207,
+        "same_hit": 67,
+        "same_N": 67
+      },
+      "negative": {
+        "n": 3072,
+        "true_N": 1028,
+        "available": 3072,
+        "hit": 1001,
+        "guess_N": 2954,
+        "correct_N": 993,
+        "same_pattern": 152,
+        "same_hit": 53,
+        "same_N": 53
+      },
+      "paired": {
+        "unchanged_bits": 926,
+        "gain": 0,
+        "loss": 0
+      }
+    },
+    "A_ST": {
+      "positive": {
+        "n": 2860,
+        "true_N": 209,
+        "available": 2860,
+        "hit": 795,
+        "guess_N": 0,
+        "correct_N": 0,
+        "same_pattern": 275,
+        "same_hit": 113,
+        "same_N": 30
+      },
+      "negative": {
+        "n": 2860,
+        "true_N": 209,
+        "available": 2860,
+        "hit": 568,
+        "guess_N": 0,
+        "correct_N": 0,
+        "same_pattern": 278,
+        "same_hit": 67,
+        "same_N": 29
+      },
+      "paired": {
+        "unchanged_bits": 1373,
+        "gain": 401,
+        "loss": 174
+      }
+    },
+    "A_DT": {
+      "positive": {
+        "n": 3072,
+        "true_N": 2399,
+        "available": 3072,
+        "hit": 2399,
+        "guess_N": 3072,
+        "correct_N": 2399,
+        "same_pattern": 308,
+        "same_hit": 275,
+        "same_N": 275
+      },
+      "negative": {
+        "n": 3072,
+        "true_N": 2399,
+        "available": 3072,
+        "hit": 2399,
+        "guess_N": 3072,
+        "correct_N": 2399,
+        "same_pattern": 340,
+        "same_hit": 277,
+        "same_N": 277
+      },
+      "paired": {
+        "unchanged_bits": 1460,
+        "gain": 0,
+        "loss": 0
+      }
+    }
+  },
+  "test_key": {
+    "hidden_none": {
+      "positive": {
+        "n": 3072,
+        "true_N": 218,
+        "available": 3072,
+        "hit": 429,
+        "guess_N": 0,
+        "correct_N": 0,
+        "same_pattern": 95,
+        "same_hit": 14,
+        "same_N": 4
+      },
+      "negative": {
+        "n": 3072,
+        "true_N": 218,
+        "available": 3072,
+        "hit": 361,
+        "guess_N": 0,
+        "correct_N": 0,
+        "same_pattern": 92,
+        "same_hit": 16,
+        "same_N": 5
+      },
+      "paired": {
+        "unchanged_bits": 600,
+        "gain": 154,
+        "loss": 86
+      }
+    },
+    "hidden_T": {
+      "positive": {
+        "n": 3072,
+        "true_N": 319,
+        "available": 3072,
+        "hit": 469,
+        "guess_N": 0,
+        "correct_N": 0,
+        "same_pattern": 218,
+        "same_hit": 32,
+        "same_N": 25
+      },
+      "negative": {
+        "n": 3072,
+        "true_N": 319,
+        "available": 3072,
+        "hit": 469,
+        "guess_N": 0,
+        "correct_N": 0,
+        "same_pattern": 180,
+        "same_hit": 26,
+        "same_N": 23
+      },
+      "paired": {
+        "unchanged_bits": 921,
+        "gain": 0,
+        "loss": 0
+      }
+    },
+    "hidden_ST": {
+      "positive": {
+        "n": 3072,
+        "true_N": 177,
+        "available": 3072,
+        "hit": 596,
+        "guess_N": 0,
+        "correct_N": 0,
+        "same_pattern": 420,
+        "same_hit": 101,
+        "same_N": 16
+      },
+      "negative": {
+        "n": 3072,
+        "true_N": 177,
+        "available": 3072,
+        "hit": 571,
+        "guess_N": 0,
+        "correct_N": 0,
+        "same_pattern": 381,
+        "same_hit": 74,
+        "same_N": 21
+      },
+      "paired": {
+        "unchanged_bits": 1484,
+        "gain": 214,
+        "loss": 189
+      }
+    },
+    "hidden_DT": {
+      "positive": {
+        "n": 3072,
+        "true_N": 1158,
+        "available": 3072,
+        "hit": 1428,
+        "guess_N": 1208,
+        "correct_N": 497,
+        "same_pattern": 352,
+        "same_hit": 160,
+        "same_N": 135
+      },
+      "negative": {
+        "n": 3072,
+        "true_N": 1158,
+        "available": 3072,
+        "hit": 1284,
+        "guess_N": 794,
+        "correct_N": 301,
+        "same_pattern": 333,
+        "same_hit": 125,
+        "same_N": 141
+      },
+      "paired": {
+        "unchanged_bits": 1459,
+        "gain": 540,
+        "loss": 396
+      }
+    },
+    "A_none": {
+      "positive": {
+        "n": 3072,
+        "true_N": 630,
+        "available": 3072,
+        "hit": 673,
+        "guess_N": 2583,
+        "correct_N": 549,
+        "same_pattern": 91,
+        "same_hit": 19,
+        "same_N": 19
+      },
+      "negative": {
+        "n": 3072,
+        "true_N": 630,
+        "available": 3072,
+        "hit": 620,
+        "guess_N": 2640,
+        "correct_N": 535,
+        "same_pattern": 79,
+        "same_hit": 19,
+        "same_N": 19
+      },
+      "paired": {
+        "unchanged_bits": 576,
+        "gain": 107,
+        "loss": 54
+      }
+    },
+    "A_T": {
+      "positive": {
+        "n": 3072,
+        "true_N": 982,
+        "available": 3072,
+        "hit": 982,
+        "guess_N": 3072,
+        "correct_N": 982,
+        "same_pattern": 176,
+        "same_hit": 52,
+        "same_N": 52
+      },
+      "negative": {
+        "n": 3072,
+        "true_N": 982,
+        "available": 3072,
+        "hit": 982,
+        "guess_N": 3072,
+        "correct_N": 982,
+        "same_pattern": 152,
+        "same_hit": 51,
+        "same_N": 51
+      },
+      "paired": {
+        "unchanged_bits": 873,
+        "gain": 0,
+        "loss": 0
+      }
+    },
+    "A_ST": {
+      "positive": {
+        "n": 2729,
+        "true_N": 256,
+        "available": 2729,
+        "hit": 666,
+        "guess_N": 0,
+        "correct_N": 0,
+        "same_pattern": 297,
+        "same_hit": 109,
+        "same_N": 27
+      },
+      "negative": {
+        "n": 2729,
+        "true_N": 256,
+        "available": 2729,
+        "hit": 526,
+        "guess_N": 0,
+        "correct_N": 0,
+        "same_pattern": 306,
+        "same_hit": 81,
+        "same_N": 28
+      },
+      "paired": {
+        "unchanged_bits": 1357,
+        "gain": 282,
+        "loss": 142
+      }
+    },
+    "A_DT": {
+      "positive": {
+        "n": 3072,
+        "true_N": 2571,
+        "available": 3072,
+        "hit": 2571,
+        "guess_N": 3072,
+        "correct_N": 2571,
+        "same_pattern": 335,
+        "same_hit": 282,
+        "same_N": 282
+      },
+      "negative": {
+        "n": 3072,
+        "true_N": 2571,
+        "available": 3072,
+        "hit": 2571,
+        "guess_N": 3072,
+        "correct_N": 2571,
+        "same_pattern": 339,
+        "same_hit": 273,
+        "same_N": 273
+      },
+      "paired": {
+        "unchanged_bits": 1444,
+        "gain": 0,
+        "loss": 0
+      }
+    }
+  }
+}

@@ -1,0 +1,289 @@
+{
+  "timestamp_jst": "2026-12-07T08:46:22.723042+09:00",
+  "elapsed_sec": 12.801,
+  "cal_books": [
+    "Frankenstein",
+    "Treasure Island",
+    "The War of the Worlds"
+  ],
+  "eval_books_untouched": [
+    "Jane Eyre",
+    "Heart of Darkness",
+    "Walden"
+  ],
+  "centering_study_power_cal": {
+    "order1_raw": {
+      "mixed_736_rtt_plus_ttr": {
+        "n_pos": 500,
+        "n_cal_shuf": 300,
+        "n_eval_shuf": 300,
+        "thr_rank_cal": -39.32541,
+        "thr_holdout_cal": -61.26675,
+        "single_rank_gate": {
+          "pos_hits": 165,
+          "pos_tpr": 0.33,
+          "eval_shuf_hits": 1,
+          "eval_shuf_fpr": 0.00333,
+          "loo_shuf_hits": 4,
+          "loo_shuf_fpr": 0.01333,
+          "auc_vs_eval_shuf": 0.87659
+        },
+        "single_holdout_gate": {
+          "pos_hits": 373,
+          "pos_tpr": 0.746,
+          "eval_shuf_hits": 8,
+          "eval_shuf_fpr": 0.02667,
+          "loo_shuf_hits": 4,
+          "loo_shuf_fpr": 0.01333,
+          "auc_vs_eval_shuf": 0.88201
+        },
+        "conjunction_gate": {
+          "pos_hits": 155,
+          "pos_tpr": 0.31,
+          "eval_shuf_hits": 0,
+          "eval_shuf_fpr": 0.0,
+          "loo_shuf_hits": 0,
+          "loo_shuf_fpr": 0.0
+        }
+      },
+      "ttr_only_352": {
+        "n_pos": 250,
+        "n_cal_shuf": 300,
+        "n_eval_shuf": 300,
+        "thr_rank_cal": -41.5776,
+        "thr_holdout_cal": -60.77576,
+        "single_rank_gate": {
+          "pos_hits": 98,
+          "pos_tpr": 0.392,
+          "eval_shuf_hits": 10,
+          "eval_shuf_fpr": 0.03333,
+          "loo_shuf_hits": 4,
+          "loo_shuf_fpr": 0.01333,
+          "auc_vs_eval_shuf": 0.83592
+        },
+        "single_holdout_gate": {
+          "pos_hits": 168,
+          "pos_tpr": 0.672,
+          "eval_shuf_hits": 8,
+          "eval_shuf_fpr": 0.02667,
+          "loo_shuf_hits": 4,
+          "loo_shuf_fpr": 0.01333,
+          "auc_vs_eval_shuf": 0.84916
+        },
+        "conjunction_gate": {
+          "pos_hits": 90,
+          "pos_tpr": 0.36,
+          "eval_shuf_hits": 1,
+          "eval_shuf_fpr": 0.00333,
+          "loo_shuf_hits": 0,
+          "loo_shuf_fpr": 0.0
+        }
+      }
+    },
+    "order1_null_centered": {
+      "mixed_736_rtt_plus_ttr": {
+        "n_pos": 500,
+        "n_cal_shuf": 300,
+        "n_eval_shuf": 300,
+        "thr_rank_cal": 45.08764,
+        "thr_holdout_cal": -63.37651,
+        "single_rank_gate": {
+          "pos_hits": 134,
+          "pos_tpr": 0.268,
+          "eval_shuf_hits": 0,
+          "eval_shuf_fpr": 0.0,
+          "loo_shuf_hits": 4,
+          "loo_shuf_fpr": 0.01333,
+          "auc_vs_eval_shuf": 0.84759
+        },
+        "single_holdout_gate": {
+          "pos_hits": 318,
+          "pos_tpr": 0.636,
+          "eval_shuf_hits": 6,
+          "eval_shuf_fpr": 0.02,
+          "loo_shuf_hits": 4,
+          "loo_shuf_fpr": 0.01333,
+          "auc_vs_eval_shuf": 0.82937
+        },
+        "conjunction_gate": {
+          "pos_hits": 127,
+          "pos_tpr": 0.254,
+          "eval_shuf_hits": 0,
+          "eval_shuf_fpr": 0.0,
+          "loo_shuf_hits": 0,
+          "loo_shuf_fpr": 0.0
+        }
+      },
+      "ttr_only_352": {
+        "n_pos": 250,
+        "n_cal_shuf": 300,
+        "n_eval_shuf": 300,
+        "thr_rank_cal": 40.78319,
+        "thr_holdout_cal": -63.50684,
+        "single_rank_gate": {
+          "pos_hits": 59,
+          "pos_tpr": 0.236,
+          "eval_shuf_hits": 3,
+          "eval_shuf_fpr": 0.01,
+          "loo_shuf_hits": 4,
+          "loo_shuf_fpr": 0.01333,
+          "auc_vs_eval_shuf": 0.74477
+        },
+        "single_holdout_gate": {
+          "pos_hits": 109,
+          "pos_tpr": 0.436,
+          "eval_shuf_hits": 6,
+          "eval_shuf_fpr": 0.02,
+          "loo_shuf_hits": 4,
+          "loo_shuf_fpr": 0.01333,
+          "auc_vs_eval_shuf": 0.71597
+        },
+        "conjunction_gate": {
+          "pos_hits": 52,
+          "pos_tpr": 0.208,
+          "eval_shuf_hits": 0,
+          "eval_shuf_fpr": 0.0,
+          "loo_shuf_hits": 0,
+          "loo_shuf_fpr": 0.0
+        }
+      }
+    },
+    "order2_raw": {
+      "mixed_736_rtt_plus_ttr": {
+        "n_pos": 500,
+        "n_cal_shuf": 300,
+        "n_eval_shuf": 300,
+        "thr_rank_cal": -40.53622,
+        "thr_holdout_cal": -59.34374,
+        "single_rank_gate": {
+          "pos_hits": 314,
+          "pos_tpr": 0.628,
+          "eval_shuf_hits": 9,
+          "eval_shuf_fpr": 0.03,
+          "loo_shuf_hits": 4,
+          "loo_shuf_fpr": 0.01333,
+          "auc_vs_eval_shuf": 0.91533
+        },
+        "single_holdout_gate": {
+          "pos_hits": 418,
+          "pos_tpr": 0.836,
+          "eval_shuf_hits": 3,
+          "eval_shuf_fpr": 0.01,
+          "loo_shuf_hits": 4,
+          "loo_shuf_fpr": 0.01333,
+          "auc_vs_eval_shuf": 0.92559
+        },
+        "conjunction_gate": {
+          "pos_hits": 303,
+          "pos_tpr": 0.606,
+          "eval_shuf_hits": 0,
+          "eval_shuf_fpr": 0.0,
+          "loo_shuf_hits": 0,
+          "loo_shuf_fpr": 0.0
+        }
+      },
+      "ttr_only_352": {
+        "n_pos": 250,
+        "n_cal_shuf": 300,
+        "n_eval_shuf": 300,
+        "thr_rank_cal": -41.50467,
+        "thr_holdout_cal": -58.80369,
+        "single_rank_gate": {
+          "pos_hits": 117,
+          "pos_tpr": 0.468,
+          "eval_shuf_hits": 10,
+          "eval_shuf_fpr": 0.03333,
+          "loo_shuf_hits": 4,
+          "loo_shuf_fpr": 0.01333,
+          "auc_vs_eval_shuf": 0.85859
+        },
+        "single_holdout_gate": {
+          "pos_hits": 179,
+          "pos_tpr": 0.716,
+          "eval_shuf_hits": 2,
+          "eval_shuf_fpr": 0.00667,
+          "loo_shuf_hits": 4,
+          "loo_shuf_fpr": 0.01333,
+          "auc_vs_eval_shuf": 0.87285
+        },
+        "conjunction_gate": {
+          "pos_hits": 114,
+          "pos_tpr": 0.456,
+          "eval_shuf_hits": 0,
+          "eval_shuf_fpr": 0.0,
+          "loo_shuf_hits": 0,
+          "loo_shuf_fpr": 0.0
+        }
+      }
+    },
+    "order2_null_centered": {
+      "mixed_736_rtt_plus_ttr": {
+        "n_pos": 500,
+        "n_cal_shuf": 300,
+        "n_eval_shuf": 300,
+        "thr_rank_cal": 73.053,
+        "thr_holdout_cal": -80.10304,
+        "single_rank_gate": {
+          "pos_hits": 257,
+          "pos_tpr": 0.514,
+          "eval_shuf_hits": 5,
+          "eval_shuf_fpr": 0.01667,
+          "loo_shuf_hits": 4,
+          "loo_shuf_fpr": 0.01333,
+          "auc_vs_eval_shuf": 0.83182
+        },
+        "single_holdout_gate": {
+          "pos_hits": 325,
+          "pos_tpr": 0.65,
+          "eval_shuf_hits": 5,
+          "eval_shuf_fpr": 0.01667,
+          "loo_shuf_hits": 4,
+          "loo_shuf_fpr": 0.01333,
+          "auc_vs_eval_shuf": 0.83997
+        },
+        "conjunction_gate": {
+          "pos_hits": 249,
+          "pos_tpr": 0.498,
+          "eval_shuf_hits": 0,
+          "eval_shuf_fpr": 0.0,
+          "loo_shuf_hits": 0,
+          "loo_shuf_fpr": 0.0
+        }
+      },
+      "ttr_only_352": {
+        "n_pos": 250,
+        "n_cal_shuf": 300,
+        "n_eval_shuf": 300,
+        "thr_rank_cal": 68.19551,
+        "thr_holdout_cal": -77.88596,
+        "single_rank_gate": {
+          "pos_hits": 36,
+          "pos_tpr": 0.144,
+          "eval_shuf_hits": 0,
+          "eval_shuf_fpr": 0.0,
+          "loo_shuf_hits": 4,
+          "loo_shuf_fpr": 0.01333,
+          "auc_vs_eval_shuf": 0.73281
+        },
+        "single_holdout_gate": {
+          "pos_hits": 110,
+          "pos_tpr": 0.44,
+          "eval_shuf_hits": 7,
+          "eval_shuf_fpr": 0.02333,
+          "loo_shuf_hits": 4,
+          "loo_shuf_fpr": 0.01333,
+          "auc_vs_eval_shuf": 0.71187
+        },
+        "conjunction_gate": {
+          "pos_hits": 31,
+          "pos_tpr": 0.124,
+          "eval_shuf_hits": 0,
+          "eval_shuf_fpr": 0.0,
+          "loo_shuf_hits": 0,
+          "loo_shuf_fpr": 0.0
+        }
+      }
+    }
+  },
+  "chosen_centering_rule": "raw"
+}

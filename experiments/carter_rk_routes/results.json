@@ -1,0 +1,391 @@
+{
+  "experiment": "carter_rk_routes",
+  "source": {
+    "edition": "Carter & Mace, The Tomb of Tut-Ankh-Amen, Vol. I (1923, George H. Doran Co., New York; IA tomboftutankhame00cart_1)",
+    "cleaned_chars": 261680,
+    "cleaned_sha256": "c92f284252490b67dac39e16fba6e769da249e4ed683f9126869491cd1726073"
+  },
+  "route_catalog_summary": {
+    "total_named_routes": 30,
+    "unique_route_count": 24,
+    "route_duplicates": [
+      {
+        "duplicate": "ragged_4_31x3/identity/inv",
+        "canonical": "ragged_4_31x3/identity/fwd",
+        "reason": "identical_permutation"
+      },
+      {
+        "duplicate": "ragged_4_31x3/row_rl_tb/inv",
+        "canonical": "ragged_4_31x3/row_rl_tb/fwd",
+        "reason": "identical_permutation"
+      },
+      {
+        "duplicate": "ragged_4_31x3/row_rl_bt/inv",
+        "canonical": "ragged_4_31x3/row_rl_bt/fwd",
+        "reason": "identical_permutation"
+      },
+      {
+        "duplicate": "ragged_4_31x3/row_snake_tb/inv",
+        "canonical": "ragged_4_31x3/row_snake_tb/fwd",
+        "reason": "identical_permutation"
+      },
+      {
+        "duplicate": "k3_cipher_window/last97/fwd",
+        "canonical": "k3_cipher_window/first97/fwd",
+        "reason": "identical_permutation"
+      },
+      {
+        "duplicate": "k3_cipher_window/last97/inv",
+        "canonical": "k3_cipher_window/first97/inv",
+        "reason": "identical_permutation"
+      }
+    ],
+    "unique_map_count": 92,
+    "model_duplicates": [
+      {
+        "duplicate": "ragged_4_31x3/identity/fwd|trans_then_rk|fwd",
+        "canonical": "ragged_4_31x3/identity/fwd|rk_then_trans|fwd",
+        "reason": "identical_cpos_kpos_map"
+      },
+      {
+        "duplicate": "ragged_4_31x3/identity/fwd|trans_then_rk|rev",
+        "canonical": "ragged_4_31x3/identity/fwd|rk_then_trans|rev",
+        "reason": "identical_cpos_kpos_map"
+      },
+      {
+        "duplicate": "ragged_4_31x3/row_rl_bt/fwd|trans_then_rk|fwd",
+        "canonical": "ragged_4_31x3/row_rl_bt/fwd|rk_then_trans|rev",
+        "reason": "identical_cpos_kpos_map"
+      },
+      {
+        "duplicate": "ragged_4_31x3/row_rl_bt/fwd|trans_then_rk|rev",
+        "canonical": "ragged_4_31x3/row_rl_bt/fwd|rk_then_trans|fwd",
+        "reason": "identical_cpos_kpos_map"
+      }
+    ],
+    "total_unique_cipher_models": 552,
+    "unique_route_names": [
+      "ragged_4_31x3/identity/fwd",
+      "ragged_4_31x3/col_tb_lr/fwd",
+      "ragged_4_31x3/col_tb_lr/inv",
+      "ragged_4_31x3/col_bt_lr/fwd",
+      "ragged_4_31x3/col_bt_lr/inv",
+      "ragged_4_31x3/col_tb_rl/fwd",
+      "ragged_4_31x3/col_tb_rl/inv",
+      "ragged_4_31x3/col_bt_rl/fwd",
+      "ragged_4_31x3/col_bt_rl/inv",
+      "ragged_4_31x3/col_snake_lr/fwd",
+      "ragged_4_31x3/col_snake_lr/inv",
+      "ragged_4_31x3/col_snake_rl/fwd",
+      "ragged_4_31x3/col_snake_rl/inv",
+      "ragged_4_31x3/row_rl_tb/fwd",
+      "ragged_4_31x3/row_lr_bt/fwd",
+      "ragged_4_31x3/row_lr_bt/inv",
+      "ragged_4_31x3/row_rl_bt/fwd",
+      "ragged_4_31x3/row_snake_tb/fwd",
+      "k3_cipher_window/first97/fwd",
+      "k3_cipher_window/first97/inv",
+      "k3_plain_window/first97/fwd",
+      "k3_plain_window/first97/inv",
+      "k3_plain_window/last97/fwd",
+      "k3_plain_window/last97/inv"
+    ]
+  },
+  "synthetic_positives": [
+    {
+      "case_id": 0,
+      "map_id": 0,
+      "label": "ragged_4_31x3/identity/fwd|rk_then_trans|fwd",
+      "variant_idx": 0,
+      "variant": "STD/vigenere",
+      "offset": 1000,
+      "verified_exact_11_and_24": true
+    },
+    {
+      "case_id": 1,
+      "map_id": 2,
+      "label": "ragged_4_31x3/col_tb_lr/fwd|rk_then_trans|fwd",
+      "variant_idx": 1,
+      "variant": "STD/beaufort",
+      "offset": 15432,
+      "verified_exact_11_and_24": true
+    },
+    {
+      "case_id": 2,
+      "map_id": 8,
+      "label": "ragged_4_31x3/col_tb_lr/inv|trans_then_rk|fwd",
+      "variant_idx": 2,
+      "variant": "STD/variant",
+      "offset": 37890,
+      "verified_exact_11_and_24": true
+    },
+    {
+      "case_id": 3,
+      "map_id": 29,
+      "label": "ragged_4_31x3/col_bt_rl/fwd|trans_then_rk|rev",
+      "variant_idx": 3,
+      "variant": "KRYPTOS/vigenere",
+      "offset": 64210,
+      "verified_exact_11_and_24": true
+    },
+    {
+      "case_id": 4,
+      "map_id": 35,
+      "label": "ragged_4_31x3/col_snake_lr/fwd|rk_then_trans|rev",
+      "variant_idx": 4,
+      "variant": "KRYPTOS/beaufort",
+      "offset": 88105,
+      "verified_exact_11_and_24": true
+    },
+    {
+      "case_id": 5,
+      "map_id": 48,
+      "label": "ragged_4_31x3/col_snake_rl/inv|trans_then_rk|fwd",
+      "variant_idx": 5,
+      "variant": "KRYPTOS/variant",
+      "offset": 112345,
+      "verified_exact_11_and_24": true
+    },
+    {
+      "case_id": 6,
+      "map_id": 57,
+      "label": "ragged_4_31x3/row_lr_bt/fwd|trans_then_rk|rev",
+      "variant_idx": 0,
+      "variant": "STD/vigenere",
+      "offset": 132071,
+      "verified_exact_11_and_24": true
+    },
+    {
+      "case_id": 7,
+      "map_id": 64,
+      "label": "ragged_4_31x3/row_snake_tb/fwd|rk_then_trans|fwd",
+      "variant_idx": 3,
+      "variant": "KRYPTOS/vigenere",
+      "offset": 159876,
+      "verified_exact_11_and_24": true
+    },
+    {
+      "case_id": 8,
+      "map_id": 70,
+      "label": "k3_cipher_window/first97/fwd|trans_then_rk|fwd",
+      "variant_idx": 1,
+      "variant": "STD/beaufort",
+      "offset": 184200,
+      "verified_exact_11_and_24": true
+    },
+    {
+      "case_id": 9,
+      "map_id": 73,
+      "label": "k3_cipher_window/first97/inv|rk_then_trans|rev",
+      "variant_idx": 4,
+      "variant": "KRYPTOS/beaufort",
+      "offset": 205432,
+      "verified_exact_11_and_24": true
+    },
+    {
+      "case_id": 10,
+      "map_id": 79,
+      "label": "k3_plain_window/first97/fwd|trans_then_rk|rev",
+      "variant_idx": 2,
+      "variant": "STD/variant",
+      "offset": 229999,
+      "verified_exact_11_and_24": true
+    },
+    {
+      "case_id": 11,
+      "map_id": 88,
+      "label": "k3_plain_window/last97/inv|rk_then_trans|fwd",
+      "variant_idx": 5,
+      "variant": "KRYPTOS/variant",
+      "offset": 250123,
+      "verified_exact_11_and_24": true
+    }
+  ],
+  "exact_rejection": {
+    "postings_build_ms": 0,
+    "exact_posting_search_ms": 0,
+    "exact_posting_probes": 470198,
+    "exact_11_of_11_count": 0,
+    "exact_24_of_24_count": 0,
+    "agrees_with_full_scan": true
+  },
+  "near_match_peak_calibrated": {
+    "total_evaluations": 144394368,
+    "full_scan_ms": 1800,
+    "max_bc": 7,
+    "max_bc_ragged_4_31x3": 7,
+    "max_bc_k3_restricted": 6,
+    "num_top_ties": 2,
+    "best_ene_among_top_ties": 1,
+    "max_total_24": 11,
+    "bc_hist": [
+      94438841,
+      40885421,
+      8051793,
+      941917,
+      72440,
+      3813,
+      141,
+      2,
+      0,
+      0,
+      0,
+      0
+    ],
+    "top_ties": [
+      {
+        "map_id": 32,
+        "family": "ragged_4_31x3",
+        "label": "ragged_4_31x3/col_bt_rl/inv|trans_then_rk|fwd",
+        "variant": "KRYPTOS/vigenere",
+        "start": 77042,
+        "bc_score": 7,
+        "ene_score": 1,
+        "total_24": 8,
+        "key_window_97": "ARCHANDINHISTOMBMORETHANANYWHEREELSEHEWASACCUSTOMEDTODISPLAYITTHENTOOTHENEWARRANGEMENTWOULDSEEMLI",
+        "pt_97": "CEJGFIWJVOMSDHMOTJSFOQWZCIFSIXAGSHLJKTPZLZKRZDTGFAQQJGWNUBMBNARKFALINCLOCIEZLBJTUVUWDNZIGRDWWTQHX",
+        "pt_bc_slice": "KFALINCLOCI",
+        "pt_ene_slice": "QWZCIFSIXAGSH",
+        "independent_reference_verified": true,
+        "location": {
+          "sections": [
+            "Chapter II: The Valley and the Tomb"
+          ],
+          "leaves": [
+            99,
+            100
+          ],
+          "printed_pages": [
+            "89",
+            "90"
+          ],
+          "raw_ocr_lines": [
+            {
+              "leaf": 99,
+              "page": "89",
+              "start": 77035,
+              "end": 77074,
+              "text": "tian  monarch  and  in  his  tomb  more  than  anywhere"
+            },
+            {
+              "leaf": 99,
+              "page": "89",
+              "start": 77074,
+              "end": 77114,
+              "text": "else  he  was  accustomed  to  display  it.  Then,  too,  the"
+            },
+            {
+              "leaf": 100,
+              "page": "90",
+              "start": 77114,
+              "end": 77158,
+              "text": "new  arrangement  would  seem  likely  to  cause  a  certain"
+            }
+          ]
+        }
+      },
+      {
+        "map_id": 59,
+        "family": "ragged_4_31x3",
+        "label": "ragged_4_31x3/row_lr_bt/inv|rk_then_trans|rev",
+        "variant": "KRYPTOS/vigenere",
+        "start": 149463,
+        "bc_score": 7,
+        "ene_score": 0,
+        "total_24": 7,
+        "key_window_97": "AKEITSYSTEMATICALLYANDDONOTRANGEBACKWARDSANDFORWARDSFROMONEENDOFITTOTHEOTHERASINTHEFIRSTEXCITEMEN",
+        "pt_97": "AXIJTTNOEKXLDKMFNQUQMWNYOOTZVJDLMCSJGUQEMFIOTHVOTPXQEWECQAQPMAHBERMINKLKOKPTYDSIHDSWTRORGUQHJHJNS",
+        "pt_bc_slice": "BERMINKLKOK",
+        "pt_ene_slice": "WNYOOTZVJDLMC",
+        "independent_reference_verified": true,
+        "location": {
+          "sections": [
+            "Chapter VII: A Survey of the Antechamber"
+          ],
+          "leaves": [
+            189
+          ],
+          "printed_pages": [
+            "161"
+          ],
+          "raw_ocr_lines": [
+            {
+              "leaf": 189,
+              "page": "161",
+              "start": 149460,
+              "end": 149499,
+              "text": "we  make  it  systematically,  and  do  not  range  back\u00ac"
+            },
+            {
+              "leaf": 189,
+              "page": "161",
+              "start": 149499,
+              "end": 149539,
+              "text": "wards  and  forwards  from  one  end  of  it  to  the  other,"
+            },
+            {
+              "leaf": 189,
+              "page": "161",
+              "start": 149539,
+              "end": 149583,
+              "text": "as  in  the  first  excitement  of  discovery  we  naturally"
+            }
+          ]
+        }
+      }
+    ],
+    "negative_control_shuffles": {
+      "n_shuffles": 200,
+      "seed_hex": "0x4b34202619230002",
+      "threads": 2,
+      "elapsed_ms": 143527,
+      "ge_obs_max_bc": 197,
+      "p_emp_max_bc": 0.985075,
+      "ge_obs_lex_bc_ene": 157,
+      "p_emp_lex_bc_ene": 0.78607,
+      "ge_obs_max_total_24": 8,
+      "p_emp_max_total_24": 0.044776,
+      "shuf_max_bc_hist": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        3,
+        184,
+        13,
+        0,
+        0,
+        0
+      ],
+      "shuf_max_total_24_hist": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        57,
+        135,
+        8,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    }
+  }
+}

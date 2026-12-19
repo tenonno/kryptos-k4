@@ -1,0 +1,187 @@
+{
+  "experiment": "k0_morse_exact",
+  "elapsed_sec": 23.56,
+  "part_a_arbitrary_rk": {
+    "positive_passed": 10,
+    "positive_total": 10,
+    "shuffles_with_sat_total": 0,
+    "shuffles_total": 1000,
+    "streams": {
+      "k0_with_e_actual": {
+        "base_len": 110,
+        "stream_len": 220,
+        "windows_per_map": 124,
+        "k4_sat": 0,
+        "k4_unknown": 0,
+        "positive_controls": [
+          {
+            "map_id": 74,
+            "mode": "vig",
+            "window": 46,
+            "recovered": true
+          },
+          {
+            "map_id": 89,
+            "mode": "beau",
+            "window": 22,
+            "recovered": true
+          }
+        ],
+        "shuffles_tested": 200,
+        "shuffles_with_sat": 0
+      },
+      "k0_with_e_wilson": {
+        "base_len": 103,
+        "stream_len": 206,
+        "windows_per_map": 110,
+        "k4_sat": 0,
+        "k4_unknown": 0,
+        "positive_controls": [
+          {
+            "map_id": 45,
+            "mode": "vig",
+            "window": 71,
+            "recovered": true
+          },
+          {
+            "map_id": 85,
+            "mode": "vig",
+            "window": 78,
+            "recovered": true
+          }
+        ],
+        "shuffles_tested": 200,
+        "shuffles_with_sat": 0
+      },
+      "k0_core_no_e": {
+        "base_len": 80,
+        "stream_len": 160,
+        "windows_per_map": 64,
+        "k4_sat": 0,
+        "k4_unknown": 0,
+        "positive_controls": [
+          {
+            "map_id": 49,
+            "mode": "var",
+            "window": 50,
+            "recovered": true
+          },
+          {
+            "map_id": 85,
+            "mode": "vig",
+            "window": 33,
+            "recovered": true
+          }
+        ],
+        "shuffles_tested": 200,
+        "shuffles_with_sat": 0
+      },
+      "k0_corrected_en": {
+        "base_len": 85,
+        "stream_len": 170,
+        "windows_per_map": 74,
+        "k4_sat": 0,
+        "k4_unknown": 0,
+        "positive_controls": [
+          {
+            "map_id": 77,
+            "mode": "beau",
+            "window": 29,
+            "recovered": true
+          },
+          {
+            "map_id": 35,
+            "mode": "beau",
+            "window": 33,
+            "recovered": true
+          }
+        ],
+        "shuffles_tested": 200,
+        "shuffles_with_sat": 0
+      },
+      "k0_yr_variant": {
+        "base_len": 110,
+        "stream_len": 220,
+        "windows_per_map": 124,
+        "k4_sat": 0,
+        "k4_unknown": 0,
+        "positive_controls": [
+          {
+            "map_id": 59,
+            "mode": "vig",
+            "window": 36,
+            "recovered": true
+          },
+          {
+            "map_id": 34,
+            "mode": "vig",
+            "window": 64,
+            "recovered": true
+          }
+        ],
+        "shuffles_tested": 200,
+        "shuffles_with_sat": 0
+      }
+    }
+  },
+  "part_b_structural_masking": {
+    "configs_tested_per_ct": 105894,
+    "k4_hits_count": 0,
+    "k4_hits": [],
+    "positive_passed": 8,
+    "positive_total": 8,
+    "positive_cases": [
+      {
+        "rule": "alpha_switch",
+        "ctrl": "morse_bits_actual",
+        "phase": 76,
+        "recovered": true
+      },
+      {
+        "rule": "alpha_switch",
+        "ctrl": "e_runs_actual",
+        "phase": 4,
+        "recovered": true
+      },
+      {
+        "rule": "mode_switch",
+        "ctrl": "morse_bits_actual",
+        "phase": 19,
+        "recovered": true
+      },
+      {
+        "rule": "mode_switch",
+        "ctrl": "e_runs_actual",
+        "phase": 4,
+        "recovered": true
+      },
+      {
+        "rule": "k12_key_switch",
+        "ctrl": "morse_bits_actual",
+        "phase": 171,
+        "recovered": true
+      },
+      {
+        "rule": "k12_key_switch",
+        "ctrl": "e_runs_actual",
+        "phase": 6,
+        "recovered": true
+      },
+      {
+        "rule": "irreg_step_bin_1_2",
+        "ctrl": "morse_bits_actual",
+        "phase": 182,
+        "recovered": true
+      },
+      {
+        "rule": "irreg_step_bin_1_2",
+        "ctrl": "e_runs_actual",
+        "phase": 8,
+        "recovered": true
+      }
+    ],
+    "shuffles_tested": 50,
+    "shuffles_with_hits": 0,
+    "shuffles_total_hits": 0
+  }
+}

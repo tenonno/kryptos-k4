@@ -1,0 +1,55 @@
+{
+  "timestamp_jst": "2026-12-07T08:54:22.174156+09:00",
+  "elapsed_sec": 0.814,
+  "uniform_identities": {
+    "order1_exact_err": 5.684341886080802e-14,
+    "order2_exact_err": 0.0,
+    "passed": true
+  },
+  "conservation_and_toy_oracle": {
+    "conservation_errors": {
+      "order1_rev0": 0.0,
+      "order1_rev1": 1.1102230246251565e-16,
+      "order2_rev0": 1.1102230246251565e-16,
+      "order2_rev1": 2.220446049250313e-16
+    },
+    "toy_oracle_max_err": 3.552713678800501e-15,
+    "passed": true
+  },
+  "exchange_symmetry": {
+    "order1": {
+      "unconditioned_max_l1_asym": 4.600371461809666e-16,
+      "conditioned_bc_l1_at_bc63": 2.0,
+      "conditioned_bc_l1_at_62_dist1": 0.97678,
+      "conditioned_bc_l1_at_60_dist3": 0.277631,
+      "conditioned_bc_l1_at_55_dist8": 5.4e-05,
+      "conditioned_bc_l1_at_ene33_dist30": 0.0
+    },
+    "order2": {
+      "unconditioned_max_l1_asym": 6.581479881483804e-16,
+      "conditioned_bc_l1_at_bc63": 2.0,
+      "conditioned_bc_l1_at_62_dist1": 1.189249,
+      "conditioned_bc_l1_at_60_dist3": 0.796902,
+      "conditioned_bc_l1_at_55_dist8": 0.103044,
+      "conditioned_bc_l1_at_ene33_dist30": 1.907e-06
+    }
+  },
+  "independent_encryption_and_loopy_ve": {
+    "independent_encryption_8of8_recovered": 8,
+    "loopy_2x3_trans_then_rk_toy": {
+      "alphabet_size": 3,
+      "length": 6,
+      "perm": [
+        0,
+        3,
+        1,
+        4,
+        2,
+        5
+      ],
+      "exact_ve_log2_p_c": -9.902844,
+      "mismatched_1d_chain_log2_p_c": -9.636981,
+      "mismatch_error_bits": 0.265864
+    }
+  }
+}

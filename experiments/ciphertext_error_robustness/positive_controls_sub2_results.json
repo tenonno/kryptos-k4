@@ -1,0 +1,88 @@
+{
+  "trans": "col",
+  "seed": 2026120801,
+  "cases": 4,
+  "passed": 4,
+  "results": [
+    {
+      "id": "col_sub20",
+      "trans": "col",
+      "grid": "col",
+      "kind": "sub2",
+      "w": 9,
+      "p": 4,
+      "x_true": [
+        40,
+        46
+      ],
+      "shifts_true": [
+        0,
+        0
+      ],
+      "solutions": 1,
+      "solver_total_solutions": 1,
+      "recovered": true,
+      "reference_check_failures": 0
+    },
+    {
+      "id": "col_sub21",
+      "trans": "col",
+      "grid": "col",
+      "kind": "sub2",
+      "w": 10,
+      "p": 3,
+      "x_true": [
+        31,
+        64
+      ],
+      "shifts_true": [
+        0,
+        0
+      ],
+      "solutions": 72,
+      "solver_total_solutions": 72,
+      "recovered": true,
+      "reference_check_failures": 0
+    },
+    {
+      "id": "col_sub22",
+      "trans": "col",
+      "grid": "col",
+      "kind": "sub2",
+      "w": 9,
+      "p": 10,
+      "x_true": [
+        18,
+        83
+      ],
+      "shifts_true": [
+        0,
+        0
+      ],
+      "solutions": 2,
+      "solver_total_solutions": 2,
+      "recovered": true,
+      "reference_check_failures": 0
+    },
+    {
+      "id": "col_sub23",
+      "trans": "col",
+      "grid": "col",
+      "kind": "sub2",
+      "w": 12,
+      "p": 11,
+      "x_true": [
+        43,
+        62
+      ],
+      "shifts_true": [
+        0,
+        0
+      ],
+      "solutions": 2,
+      "solver_total_solutions": 2,
+      "recovered": true,
+      "reference_check_failures": 0
+    }
+  ]
+}

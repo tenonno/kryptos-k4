@@ -1,0 +1,1088 @@
+{
+  "n6_oracle": {
+    "oracle_n": 6,
+    "total": 300,
+    "sat": 29,
+    "unsat": 271,
+    "status": "PASS"
+  },
+  "n10_z3_crosscheck": {
+    "total": 30,
+    "agreed": 29,
+    "z3_timeout": 1,
+    "status": "PASS"
+  },
+  "planted_n26": {
+    "split_ct_out": {
+      "total": 20,
+      "sat_recovered": 15,
+      "unknown": 5,
+      "unsat": 0,
+      "mean_nullity_p": 9.1,
+      "mean_nodes": 65147.6
+    },
+    "aca_quag4_pt_out": {
+      "total": 20,
+      "sat_recovered": 20,
+      "unknown": 0,
+      "unsat": 0,
+      "mean_nullity_p": 10.2,
+      "mean_nodes": 6050.9
+    }
+  },
+  "bc_ene_holdout": {
+    "planted_split_ct_out": {
+      "cases": 20,
+      "total_ene_slots": 260,
+      "mean_feasible_domain": 19.3654,
+      "mean_excluded_domain": 3.65,
+      "mean_unknown_domain": 2.9846,
+      "forced_slots": 18,
+      "forced_correct": 18,
+      "true_ene_feasible": 225,
+      "true_ene_excluded": 0,
+      "true_ene_unknown": 35,
+      "mean_feasible_by_ene_pos": [
+        19.55,
+        18.8,
+        20.7,
+        21.1,
+        18.0,
+        18.5,
+        19.3,
+        19.8,
+        20.2,
+        15.25,
+        21.05,
+        20.8,
+        18.7
+      ]
+    },
+    "planted_aca_quag4_pt_out": {
+      "cases": 20,
+      "total_ene_slots": 260,
+      "mean_feasible_domain": 19.8731,
+      "mean_excluded_domain": 2.5846,
+      "mean_unknown_domain": 3.5423,
+      "forced_slots": 12,
+      "forced_correct": 12,
+      "true_ene_feasible": 226,
+      "true_ene_excluded": 0,
+      "true_ene_unknown": 34,
+      "mean_feasible_by_ene_pos": [
+        20.75,
+        21.25,
+        20.7,
+        20.7,
+        15.8,
+        18.7,
+        20.9,
+        19.95,
+        20.4,
+        16.2,
+        21.3,
+        20.7,
+        21.0
+      ]
+    },
+    "unrelated_pg120_split_ct_out": {
+      "cases": 20,
+      "total_ene_slots": 260,
+      "mean_feasible_domain": 7.9923,
+      "mean_excluded_domain": 16.6,
+      "mean_unknown_domain": 1.4077,
+      "forced_slots": 3,
+      "forced_correct": 3,
+      "true_ene_feasible": 75,
+      "true_ene_excluded": 169,
+      "true_ene_unknown": 16,
+      "mean_feasible_by_ene_pos": [
+        8.5,
+        8.35,
+        8.05,
+        8.25,
+        8.15,
+        8.25,
+        6.05,
+        8.35,
+        8.15,
+        8.0,
+        7.15,
+        8.15,
+        8.5
+      ]
+    },
+    "unrelated_pg120_aca_quag4_pt_out": {
+      "cases": 20,
+      "total_ene_slots": 260,
+      "mean_feasible_domain": 11.0654,
+      "mean_excluded_domain": 12.8385,
+      "mean_unknown_domain": 2.0962,
+      "forced_slots": 4,
+      "forced_correct": 2,
+      "true_ene_feasible": 107,
+      "true_ene_excluded": 130,
+      "true_ene_unknown": 23,
+      "mean_feasible_by_ene_pos": [
+        11.1,
+        11.7,
+        11.6,
+        11.5,
+        11.55,
+        11.2,
+        8.85,
+        11.95,
+        11.05,
+        10.35,
+        11.1,
+        11.15,
+        10.75
+      ]
+    }
+  },
+  "stage1_unrelated_5k": {
+    "split_ct_out": {
+      "smith_1923_5k": {
+        "model": "split_ct_out",
+        "use_ene": true,
+        "use_bc": true,
+        "start": 0,
+        "end": 5000,
+        "windows": 5000,
+        "elapsed_sec": 0.0008,
+        "sat": 8,
+        "unsat": 4992,
+        "unknown": 0,
+        "total_nodes": 9850,
+        "reasons": {
+          "F0_EQ_OUT_COLLISION": 4937,
+          "F0_OUT_INJ_COLLISION": 54,
+          "F1_IN_MODP_TRIPLE": 0,
+          "F1_OUT_MODP_TRIPLE": 0,
+          "F2_MOD2_INCONSISTENT": 1,
+          "F2_MOD2_IMBALANCED": 0,
+          "S_EXHAUSTED": 0,
+          "UNKNOWN_NODE_LIMIT": 0
+        },
+        "sat_sample": [
+          {
+            "offset": 959,
+            "alpha_in": "ECDGALJPVYQUWIMXRHBSZOFKTN",
+            "alpha_out": "GABCDNSEYFHIMTPRQJOZUWVKXL",
+            "active_vars": 18,
+            "nullity_p": 8,
+            "nodes": 3868,
+            "verified_python_reencrypt": true,
+            "key_ene": "YOFTHOTHMESIV",
+            "key_bc": "IVTHEMUMMIE"
+          },
+          {
+            "offset": 1076,
+            "alpha_in": "EHFNOTUASGIJMPQVWBXCYLZRDK",
+            "alpha_out": "GABZLFCDSQTEHIJKOMRYUWVPNX",
+            "active_vars": 17,
+            "nullity_p": 7,
+            "nodes": 185,
+            "verified_python_reencrypt": true,
+            "key_ene": "TRIBUTEPRESEN",
+            "key_bc": "ACEHEADSHOW"
+          },
+          {
+            "offset": 2376,
+            "alpha_in": "EFNDGJSPBQUXOLRTMVKAWCHYIZ",
+            "alpha_out": "FARBCDSKMTEHGVPIJOQUWLYNXZ",
+            "active_vars": 18,
+            "nullity_p": 8,
+            "nodes": 1837,
+            "verified_python_reencrypt": true,
+            "key_ene": "ENHIMSELFOREV",
+            "key_bc": "THEEXPLORAT"
+          },
+          {
+            "offset": 3402,
+            "alpha_in": "ECTDKLGJSPQVONIWXYFBMRUZAH",
+            "alpha_out": "ZNYAVGBCDEHIQFTMRJOUSWLPKX",
+            "active_vars": 16,
+            "nullity_p": 6,
+            "nodes": 17,
+            "verified_python_reencrypt": true,
+            "key_ene": "NASTHETITLEOF",
+            "key_bc": "STTHECIRCUM"
+          },
+          {
+            "offset": 3452,
+            "alpha_in": "EBFGDAJITHKSUPLQVWMXNCYORZ",
+            "alpha_out": "YTQRABCDGNEHIJKMSLPVOFZUWX",
+            "active_vars": 16,
+            "nullity_p": 7,
+            "nodes": 158,
+            "verified_python_reencrypt": true,
+            "key_ene": "CUMSTANCETHAT",
+            "key_bc": "TENANINTROD"
+          },
+          {
+            "offset": 4018,
+            "alpha_in": "EBKWTDRGPFJOINHMAQVXCYSZLU",
+            "alpha_out": "ANBCVGPDYSEFZHIKJOQLRUWXTM",
+            "active_vars": 18,
+            "nullity_p": 9,
+            "nodes": 1621,
+            "verified_python_reencrypt": true,
+            "key_ene": "OWLEDGEANDUND",
+            "key_bc": "EPERIODHEIN"
+          },
+          {
+            "offset": 4039,
+            "alpha_in": "EBLDKJFGPQCUVIHWRTXYNASOMZ",
+            "alpha_out": "ANLBMCDTEZHQSIJOPGURFKWVYX",
+            "active_vars": 16,
+            "nullity_p": 7,
+            "nodes": 1399,
+            "verified_python_reencrypt": true,
+            "key_ene": "NGOFTHELITERA",
+            "key_bc": "EMEANINGOFT"
+          },
+          {
+            "offset": 4104,
+            "alpha_in": "EFIMGUJRQVDHBNLAKWSXYTPCOZ",
+            "alpha_out": "TAPBKSZCDEHIGLNMVJORUFYWQX",
+            "active_vars": 18,
+            "nullity_p": 8,
+            "nodes": 765,
+            "verified_python_reencrypt": true,
+            "key_ene": "TOFTHETOMBAND",
+            "key_bc": "IPTIONSSCUL"
+          }
+        ]
+      },
+      "pg120_5k": {
+        "model": "split_ct_out",
+        "use_ene": true,
+        "use_bc": true,
+        "start": 0,
+        "end": 5000,
+        "windows": 5000,
+        "elapsed_sec": 0.0007,
+        "sat": 10,
+        "unsat": 4990,
+        "unknown": 0,
+        "total_nodes": 1744,
+        "reasons": {
+          "F0_EQ_OUT_COLLISION": 4932,
+          "F0_OUT_INJ_COLLISION": 56,
+          "F1_IN_MODP_TRIPLE": 0,
+          "F1_OUT_MODP_TRIPLE": 0,
+          "F2_MOD2_INCONSISTENT": 2,
+          "F2_MOD2_IMBALANCED": 0,
+          "S_EXHAUSTED": 0,
+          "UNKNOWN_NODE_LIMIT": 0
+        },
+        "sat_sample": [
+          {
+            "offset": 55,
+            "alpha_in": "EIWCFABGJSHMVLPQUXTONYZKRD",
+            "alpha_out": "GABPCFDKLESVRNZHIJQOYMUWXT",
+            "active_vars": 17,
+            "nullity_p": 7,
+            "nodes": 44,
+            "verified_python_reencrypt": true,
+            "key_ene": "ACCORDANCEWIT",
+            "key_bc": "GNARRATIVEH"
+          },
+          {
+            "offset": 205,
+            "alpha_in": "ETGARJMSIPKQUVLWCNXOYHBDZF",
+            "alpha_out": "RFAKPBCYGDELHIJOTZVUQWXMSN",
+            "active_vars": 15,
+            "nullity_p": 5,
+            "nodes": 6,
+            "verified_python_reencrypt": true,
+            "key_ene": "TIONATEFRIEND",
+            "key_bc": "ASERIFSAILO"
+          },
+          {
+            "offset": 419,
+            "alpha_in": "EHSCGJONAMQRUVFKWPLYTIXBZD",
+            "alpha_out": "GARNBCDKSLMPEVHTIZJOFUWYQX",
+            "active_vars": 17,
+            "nullity_p": 7,
+            "nodes": 9,
+            "verified_python_reencrypt": true,
+            "key_ene": "THEYPLEASEDOF",
+            "key_bc": "OBEITANDFAL"
+          },
+          {
+            "offset": 1048,
+            "alpha_in": "EFIGJSNRTDHAKXLWBMQUPYOVCZ",
+            "alpha_out": "ABCMDEHGVPYIFJROSTKQUNLWXZ",
+            "active_vars": 18,
+            "nullity_p": 8,
+            "nodes": 118,
+            "verified_python_reencrypt": true,
+            "key_ene": "KADEXVINARRAT",
+            "key_bc": "SHIPWASABAN"
+          },
+          {
+            "offset": 1795,
+            "alpha_in": "EIDPFLJMQVRUAWNXBTSCGOYHZK",
+            "alpha_out": "YATRBQCLVDPGEMHNFISZJOKUWX",
+            "active_vars": 16,
+            "nullity_p": 6,
+            "nodes": 99,
+            "verified_python_reencrypt": true,
+            "key_ene": "BOUTTREASUREI",
+            "key_bc": "KEEPINGNOTH"
+          },
+          {
+            "offset": 2311,
+            "alpha_in": "EDNCFIUGJTMPORLAKHQSVWXBYZ",
+            "alpha_out": "ABTCKZDEHGYIRPJLMFOUWXSNVQ",
+            "active_vars": 15,
+            "nullity_p": 5,
+            "nodes": 174,
+            "verified_python_reencrypt": true,
+            "key_ene": "HESABRECUTACR",
+            "key_bc": "EMEMBERHIML"
+          },
+          {
+            "offset": 2388,
+            "alpha_in": "EFJPQNSIUKABTVRDWOXGCYHLZM",
+            "alpha_out": "PABRCYFGDKQMSEHIJTNVZOLUWX",
+            "active_vars": 16,
+            "nullity_p": 6,
+            "nodes": 469,
+            "verified_python_reencrypt": true,
+            "key_ene": "STLINGTOHIMSE",
+            "key_bc": "INTHATOLDSE"
+          },
+          {
+            "offset": 2717,
+            "alpha_in": "EGDFOJMRPQVAUXLBYISWTZNKCH",
+            "alpha_out": "FABTGZNLCRDEMHVQIJYSOUWKXP",
+            "active_vars": 16,
+            "nullity_p": 6,
+            "nodes": 76,
+            "verified_python_reencrypt": true,
+            "key_ene": "ENITWASBROUGH",
+            "key_bc": "ISSEURLINGE"
+          },
+          {
+            "offset": 2896,
+            "alpha_in": "EPDFAHIYGJQTKBVLSWNXOZCRUM",
+            "alpha_out": "ZALMBCDEHNTKRIQSVJGOYUPWXF",
+            "active_vars": 17,
+            "nullity_p": 7,
+            "nodes": 359,
+            "verified_python_reencrypt": true,
+            "key_ene": "MUCHCOMPANYMA",
+            "key_bc": "COMPANYTHEM"
+          },
+          {
+            "offset": 3017,
+            "alpha_in": "EKFGBYLHMIJSAUDQVXPZTWRNCO",
+            "alpha_out": "ANBPCDVFSEHMLIYTJOURQWGXZK",
+            "active_vars": 19,
+            "nullity_p": 9,
+            "nodes": 390,
+            "verified_python_reencrypt": true,
+            "key_ene": "HEMANWHOTRUND",
+            "key_bc": "NDHELPUPMYC"
+          }
+        ]
+      },
+      "pg36_5k": {
+        "model": "split_ct_out",
+        "use_ene": true,
+        "use_bc": true,
+        "start": 0,
+        "end": 5000,
+        "windows": 5000,
+        "elapsed_sec": 0.0016,
+        "sat": 7,
+        "unsat": 4993,
+        "unknown": 0,
+        "total_nodes": 42151,
+        "reasons": {
+          "F0_EQ_OUT_COLLISION": 4942,
+          "F0_OUT_INJ_COLLISION": 50,
+          "F1_IN_MODP_TRIPLE": 0,
+          "F1_OUT_MODP_TRIPLE": 0,
+          "F2_MOD2_INCONSISTENT": 1,
+          "F2_MOD2_IMBALANCED": 0,
+          "S_EXHAUSTED": 0,
+          "UNKNOWN_NODE_LIMIT": 0
+        },
+        "sat_sample": [
+          {
+            "offset": 39,
+            "alpha_in": "EKFDGLJMYRPHSOQUWBCIATVXZN",
+            "alpha_out": "ABCPNDEHFIZLRJVSYOUTKGWMQX",
+            "active_vars": 16,
+            "nullity_p": 6,
+            "nodes": 5298,
+            "verified_python_reencrypt": true,
+            "key_ene": "YBEINHABITEDA",
+            "key_bc": "OWAREALLTHI"
+          },
+          {
+            "offset": 279,
+            "alpha_in": "EJKTVPQHAIMUDNBGXSCYWOLRFZ",
+            "alpha_out": "SMKABLPCDZFVRENHTIJOUGWXYQ",
+            "active_vars": 19,
+            "nullity_p": 9,
+            "nodes": 33020,
+            "verified_python_reencrypt": true,
+            "key_ene": "MROADVIIHOWIR",
+            "key_bc": "EFIGHTINGBE"
+          },
+          {
+            "offset": 380,
+            "alpha_in": "EWDGJHMPUKYQCLVBNOIXTARFZS",
+            "alpha_out": "AGNLBCDZQSTRPEVHIMYJOKFUWX",
+            "active_vars": 17,
+            "nullity_p": 7,
+            "nodes": 135,
+            "verified_python_reencrypt": true,
+            "key_ene": "RUCTIONOFWEYB",
+            "key_bc": "LINWITHTHEC"
+          },
+          {
+            "offset": 403,
+            "alpha_in": "EVFHKSGJLCONMBQUAIRTDXYWZP",
+            "alpha_out": "FAPQRBMKCDEZTHILJGOVYUSWNX",
+            "active_vars": 18,
+            "nullity_p": 8,
+            "nodes": 3083,
+            "verified_python_reencrypt": true,
+            "key_ene": "EPPERTONXIIIH",
+            "key_bc": "NDONXVWHATH"
+          },
+          {
+            "offset": 3309,
+            "alpha_in": "EFWSGOHRJMKPNBLTCQUAIVXYDZ",
+            "alpha_out": "ABCYLTMFRDPEQHZIJVNOUWSXGK",
+            "active_vars": 16,
+            "nullity_p": 6,
+            "nodes": 186,
+            "verified_python_reencrypt": true,
+            "key_ene": "RPOWERSANDHAR",
+            "key_bc": "OSSSPACEWIT"
+          },
+          {
+            "offset": 3499,
+            "alpha_in": "EKDFITYAJBRPMCUGQHWVXLOZNS",
+            "alpha_out": "GNABYCDKMEFTVHIPJZLORUQSWX",
+            "active_vars": 19,
+            "nullity_p": 9,
+            "nodes": 309,
+            "verified_python_reencrypt": true,
+            "key_ene": "RPLANETGREENW",
+            "key_bc": "WITHACLOUDY"
+          },
+          {
+            "offset": 4941,
+            "alpha_in": "ETNFJCQAUPWHYLVDRMGBXIKOZS",
+            "alpha_out": "GVABCMDELHRYIZQJOUWXNTKPSF",
+            "active_vars": 19,
+            "nullity_p": 9,
+            "nodes": 120,
+            "verified_python_reencrypt": true,
+            "key_ene": "STHEYMAPPEDSO",
+            "key_bc": "THAVEBEENGE"
+          }
+        ]
+      }
+    },
+    "aca_quag4_pt_out": {
+      "smith_1923_5k": {
+        "model": "aca_quag4_pt_out",
+        "use_ene": true,
+        "use_bc": true,
+        "start": 0,
+        "end": 5000,
+        "windows": 5000,
+        "elapsed_sec": 0.0064,
+        "sat": 47,
+        "unsat": 4949,
+        "unknown": 4,
+        "total_nodes": 363815,
+        "reasons": {
+          "F0_EQ_OUT_COLLISION": 4891,
+          "F0_OUT_INJ_COLLISION": 48,
+          "F1_IN_MODP_TRIPLE": 0,
+          "F1_OUT_MODP_TRIPLE": 0,
+          "F2_MOD2_INCONSISTENT": 10,
+          "F2_MOD2_IMBALANCED": 0,
+          "S_EXHAUSTED": 0,
+          "UNKNOWN_NODE_LIMIT": 4
+        },
+        "sat_sample": [
+          {
+            "offset": 222,
+            "alpha_in": "FUGHIKSAPEOBYMNVZCTDJQLWXR",
+            "alpha_out": "DHFSGJKMPIBOLAQURNVTWXYZEC",
+            "active_vars": 19,
+            "nullity_p": 8,
+            "nodes": 1347,
+            "verified_python_reencrypt": true,
+            "key_ene": "GELLIOTSMITHM",
+            "key_bc": "INTHEUNIVER"
+          },
+          {
+            "offset": 250,
+            "alpha_in": "FVBQIDPKJUTWZAGMHLRCSNOYXE",
+            "alpha_out": "HECBDTROKFGNJMPQULVWIXYASZ",
+            "active_vars": 20,
+            "nullity_p": 9,
+            "nodes": 1000,
+            "verified_python_reencrypt": true,
+            "key_ene": "ESSOROFANATOM",
+            "key_bc": "ROFTHEANCIE"
+          },
+          {
+            "offset": 361,
+            "alpha_in": "FRIOCSADHMJKENGQVTWUYXBZPL",
+            "alpha_out": "IEDFLGARJOHMPQNUVBCWXYSZKT",
+            "active_vars": 20,
+            "nullity_p": 9,
+            "nodes": 323,
+            "verified_python_reencrypt": true,
+            "key_ene": "LUSTRATIONSMA",
+            "key_bc": "BUTETOTUTAN"
+          },
+          {
+            "offset": 462,
+            "alpha_in": "FMNPGODTLZBHUVSCKRJQWXYIAE",
+            "alpha_out": "DRNHFGJLMKTISPBCQUVAWXOYEZ",
+            "active_vars": 21,
+            "nullity_p": 10,
+            "nodes": 92,
+            "verified_python_reencrypt": true,
+            "key_ene": "NCOPRINTEDING",
+            "key_bc": "SANDYOUNGST"
+          },
+          {
+            "offset": 522,
+            "alpha_in": "FMLRIDTZAGCUVJESQYBHOWXNKP",
+            "alpha_out": "HDFEGJMNPTAQUVWRXBSLKCYOIZ",
+            "active_vars": 22,
+            "nullity_p": 11,
+            "nodes": 6308,
+            "verified_python_reencrypt": true,
+            "key_ene": "NBURGHCONTENT",
+            "key_bc": "TECHAPTERII"
+          },
+          {
+            "offset": 559,
+            "alpha_in": "FMDGSHBVRIKPZYEJTNCULAWOXQ",
+            "alpha_out": "DBNFGJMPEOQIHKSUTLVWXCYRZA",
+            "active_vars": 20,
+            "nullity_p": 9,
+            "nodes": 427,
+            "verified_python_reencrypt": true,
+            "key_ene": "CALNOTECHAPTE",
+            "key_bc": "THETHEBANTO"
+          },
+          {
+            "offset": 696,
+            "alpha_in": "FYEJMGZLHDNOTWKRXVPBAIUCSQ",
+            "alpha_out": "DFGJOMAPLQIUHVWTRKNEXCSYBZ",
+            "active_vars": 22,
+            "nullity_p": 11,
+            "nodes": 1214,
+            "verified_python_reencrypt": true,
+            "key_ene": "LYBELIEFSTHED",
+            "key_bc": "THEDEADSUCC"
+          },
+          {
+            "offset": 838,
+            "alpha_in": "FASBCKIVULDRQGYJZPOETWXNMH",
+            "alpha_out": "DFGSJMOEPTLAKINQHUCVWXBYRZ",
+            "active_vars": 19,
+            "nullity_p": 8,
+            "nodes": 112,
+            "verified_python_reencrypt": true,
+            "key_ene": "EMUMMIESVITHE",
+            "key_bc": "AVENVIIITHE"
+          },
+          {
+            "offset": 944,
+            "alpha_in": "FKLQGMCUEDAJIHSRPTNVZWBXYO",
+            "alpha_out": "DFGJMBCTHSAOIPQUEVWXLNKYZR",
+            "active_vars": 22,
+            "nullity_p": 11,
+            "nodes": 192,
+            "verified_python_reencrypt": true,
+            "key_ene": "ANCIENTEASTMU",
+            "key_bc": "HETOMBOFRAM"
+          },
+          {
+            "offset": 959,
+            "alpha_in": "FYVANSLZBPCDIGEOHJWRQMKXUT",
+            "alpha_out": "DFGTNOJMKHRILPQUVABSWXYCZE",
+            "active_vars": 19,
+            "nullity_p": 8,
+            "nodes": 317,
+            "verified_python_reencrypt": true,
+            "key_ene": "YOFTHOTHMESIV",
+            "key_bc": "IVTHEMUMMIE"
+          }
+        ]
+      },
+      "pg120_5k": {
+        "model": "aca_quag4_pt_out",
+        "use_ene": true,
+        "use_bc": true,
+        "start": 0,
+        "end": 5000,
+        "windows": 5000,
+        "elapsed_sec": 0.0063,
+        "sat": 48,
+        "unsat": 4947,
+        "unknown": 5,
+        "total_nodes": 335735,
+        "reasons": {
+          "F0_EQ_OUT_COLLISION": 4885,
+          "F0_OUT_INJ_COLLISION": 46,
+          "F1_IN_MODP_TRIPLE": 3,
+          "F1_OUT_MODP_TRIPLE": 0,
+          "F2_MOD2_INCONSISTENT": 13,
+          "F2_MOD2_IMBALANCED": 0,
+          "S_EXHAUSTED": 0,
+          "UNKNOWN_NODE_LIMIT": 5
+        },
+        "sat_sample": [
+          {
+            "offset": 27,
+            "alpha_in": "FMCBDHETISRAJPQNYVOZKUGLXW",
+            "alpha_out": "HIDSCNFGLJMEKPQUBOVAWRXYZT",
+            "active_vars": 22,
+            "nullity_p": 11,
+            "nodes": 1362,
+            "verified_python_reencrypt": true,
+            "key_ene": "NDTOSLOANAMER",
+            "key_bc": "WHOSECLASSI"
+          },
+          {
+            "offset": 55,
+            "alpha_in": "FGBKVQSIWDHNAEZPJUOLTXMRCY",
+            "alpha_out": "DFCRGJMLNPBQTHEUVWXKYAOIZS",
+            "active_vars": 22,
+            "nullity_p": 11,
+            "nodes": 207,
+            "verified_python_reencrypt": true,
+            "key_ene": "ACCORDANCEWIT",
+            "key_bc": "GNARRATIVEH"
+          },
+          {
+            "offset": 141,
+            "alpha_in": "FDLQIVAMCUTSZPBYRJWGONHXEK",
+            "alpha_out": "DKRCLFGJMNPQIUVTWESXOAYHZB",
+            "active_vars": 22,
+            "nullity_p": 11,
+            "nodes": 22,
+            "verified_python_reencrypt": true,
+            "key_ene": "UMEROUSDELIGH",
+            "key_bc": "HESDEDICATE"
+          },
+          {
+            "offset": 148,
+            "alpha_in": "FLAPRMIJEDVCWUOKQSGYXNHTZB",
+            "alpha_out": "DFLSTGRJHMBPCKIQUEVAOWXYNZ",
+            "active_vars": 23,
+            "nullity_p": 12,
+            "nodes": 119,
+            "verified_python_reencrypt": true,
+            "key_ene": "DELIGHTFULHOU",
+            "key_bc": "CATEDBYHISA"
+          },
+          {
+            "offset": 205,
+            "alpha_in": "FGBSCDAMELYOHPVJNUWTIXZKRQ",
+            "alpha_out": "DFGJCROEMPBQKSUALVHNWXYZTI",
+            "active_vars": 19,
+            "nullity_p": 8,
+            "nodes": 588,
+            "verified_python_reencrypt": true,
+            "key_ene": "TIONATEFRIEND",
+            "key_bc": "ASERIFSAILO"
+          },
+          {
+            "offset": 399,
+            "alpha_in": "FPKBRMDACNQHZSIUYELVOGWTJX",
+            "alpha_out": "DAHOFGJMIPCREQNUVWBXYSTZKL",
+            "active_vars": 21,
+            "nullity_p": 10,
+            "nodes": 691,
+            "verified_python_reencrypt": true,
+            "key_ene": "IENTWAYCANPLE",
+            "key_bc": "ERYOUNGSTER"
+          },
+          {
+            "offset": 457,
+            "alpha_in": "FGSCVPTYOBEJHIMRNKUZDALWXQ",
+            "alpha_out": "BATIKDEFSGHJMPQLONUCVRWXYZ",
+            "active_vars": 22,
+            "nullity_p": 11,
+            "nodes": 576,
+            "verified_python_reencrypt": true,
+            "key_ene": "DAYSOBEITANDF",
+            "key_bc": "NGERCRAVEHI"
+          },
+          {
+            "offset": 633,
+            "alpha_in": "FRUKCBPMYHIJEGDQVTWSAONZLX",
+            "alpha_out": "HDCNFBGTJKSMAPQUVWXIRLOYZE",
+            "active_vars": 22,
+            "nullity_p": 11,
+            "nodes": 42,
+            "verified_python_reencrypt": true,
+            "key_ene": "RETHESEANDTHE",
+            "key_bc": "THEOLDBUCCA"
+          },
+          {
+            "offset": 883,
+            "alpha_in": "FGKYNSZLOPATBEXJRQUCDWVIMH",
+            "alpha_out": "DCFGIJSOMLKPQEUVWATRBXYNZH",
+            "active_vars": 23,
+            "nullity_p": 12,
+            "nodes": 17099,
+            "verified_python_reencrypt": true,
+            "key_ene": "ERANDARMSXTHE",
+            "key_bc": "ARRELXIICOU"
+          },
+          {
+            "offset": 953,
+            "alpha_in": "FDVITBNKCJUMXGEOLSZAHQYPWR",
+            "alpha_out": "DNBSFAOKGCJTEHLMPQIUVWXYRZ",
+            "active_vars": 22,
+            "nullity_p": 11,
+            "nodes": 2289,
+            "verified_python_reencrypt": true,
+            "key_ene": "EMYSHOREADVEN",
+            "key_bc": "TUREXIVTHEF"
+          }
+        ]
+      },
+      "pg36_5k": {
+        "model": "aca_quag4_pt_out",
+        "use_ene": true,
+        "use_bc": true,
+        "start": 0,
+        "end": 5000,
+        "windows": 5000,
+        "elapsed_sec": 0.0033,
+        "sat": 41,
+        "unsat": 4957,
+        "unknown": 2,
+        "total_nodes": 150194,
+        "reasons": {
+          "F0_EQ_OUT_COLLISION": 4899,
+          "F0_OUT_INJ_COLLISION": 38,
+          "F1_IN_MODP_TRIPLE": 1,
+          "F1_OUT_MODP_TRIPLE": 0,
+          "F2_MOD2_INCONSISTENT": 19,
+          "F2_MOD2_IMBALANCED": 0,
+          "S_EXHAUSTED": 0,
+          "UNKNOWN_NODE_LIMIT": 2
+        },
+        "sat_sample": [
+          {
+            "offset": 39,
+            "alpha_in": "FTSCVJRGZALIUBWQHXMOYDKNPE",
+            "alpha_out": "DFIGBJESCMPKHQURVWNTXYZALO",
+            "active_vars": 22,
+            "nullity_p": 11,
+            "nodes": 73,
+            "verified_python_reencrypt": true,
+            "key_ene": "YBEINHABITEDA",
+            "key_bc": "OWAREALLTHI"
+          },
+          {
+            "offset": 65,
+            "alpha_in": "FTLRHDABKUPEOWZCVMJQINSYGX",
+            "alpha_out": "DFGJMCAPIHQBULKOTSNVWEXYZR",
+            "active_vars": 22,
+            "nullity_p": 11,
+            "nodes": 362,
+            "verified_python_reencrypt": true,
+            "key_ene": "DSOFTHEWORLDA",
+            "key_bc": "PLERQUOTEDI"
+          },
+          {
+            "offset": 243,
+            "alpha_in": "FNVQBDAKJECLZYIPURWGTSMHXO",
+            "alpha_out": "DFILGCNJTMKPQBUSAVRWOHXYZE",
+            "active_vars": 21,
+            "nullity_p": 10,
+            "nodes": 437,
+            "verified_python_reencrypt": true,
+            "key_ene": "NSVTHEHEATRAY",
+            "key_bc": "IIHOWIREACH"
+          },
+          {
+            "offset": 271,
+            "alpha_in": "FTVABEJORXDGIUYSWPMLNKCHZQ",
+            "alpha_out": "DLHEFTGJBKMPSQAIUCNVROWXYZ",
+            "active_vars": 23,
+            "nullity_p": 12,
+            "nodes": 135,
+            "verified_python_reencrypt": true,
+            "key_ene": "HECHOBHAMROAD",
+            "key_bc": "IGHTIXTHEFI"
+          },
+          {
+            "offset": 403,
+            "alpha_in": "FEXTMROZPKNBQYDCSAGIJHVULW",
+            "alpha_out": "BIRDFCGNHOJMLPKQAUVWXTYSZE",
+            "active_vars": 22,
+            "nullity_p": 11,
+            "nodes": 133,
+            "verified_python_reencrypt": true,
+            "key_ene": "EPPERTONXIIIH",
+            "key_bc": "NDONXVWHATH"
+          },
+          {
+            "offset": 465,
+            "alpha_in": "FDYEVQHAIMJSOGXCZBTNKURPLW",
+            "alpha_out": "DRFSGJMPKONCIQULAHBTVWXYZE",
+            "active_vars": 23,
+            "nullity_p": 12,
+            "nodes": 64,
+            "verified_python_reencrypt": true,
+            "key_ene": "DINSURREYXVIT",
+            "key_bc": "DERCHILDBOO"
+          },
+          {
+            "offset": 748,
+            "alpha_in": "FAZKQPTOSBMLCGENRYHDIJVUWX",
+            "alpha_out": "DFTGCIJMSBPLOKQUVRWHXYAZNE",
+            "active_vars": 19,
+            "nullity_p": 8,
+            "nodes": 41,
+            "verified_python_reencrypt": true,
+            "key_ene": "ANSITHEEVEOFT",
+            "key_bc": "THELASTYEAR"
+          },
+          {
+            "offset": 795,
+            "alpha_in": "FCPGDNSKJTWQYBZMILAUORXEVH",
+            "alpha_out": "DTFGJHMPASCLIQUVOWXNEBRYKZ",
+            "active_vars": 21,
+            "nullity_p": 10,
+            "nodes": 240,
+            "verified_python_reencrypt": true,
+            "key_ene": "STYEARSOFTHEN",
+            "key_bc": "WASBEINGWAT"
+          },
+          {
+            "offset": 880,
+            "alpha_in": "FYHLMUNIGDJOCTQVZAWERXPKSB",
+            "alpha_out": "DFGJMRPTQIAUVHEBKLWXNOSYCZ",
+            "active_vars": 21,
+            "nullity_p": 10,
+            "nodes": 1228,
+            "verified_python_reencrypt": true,
+            "key_ene": "CESGREATERTHA",
+            "key_bc": "ATASMENBUSI"
+          },
+          {
+            "offset": 925,
+            "alpha_in": "FDYUACJPBOQVZGSHNMRELTWIKX",
+            "alpha_out": "DFNAGKIOJMPQEUVCLWXRYTZHBS",
+            "active_vars": 21,
+            "nullity_p": 10,
+            "nodes": 54,
+            "verified_python_reencrypt": true,
+            "key_ene": "SMENBUSIEDTHE",
+            "key_bc": "RNSTHEYWERE"
+          }
+        ]
+      }
+    }
+  },
+  "stage1_shuffles_5x5k": {
+    "split_ct_out": [
+      {
+        "seed": 1,
+        "sat": 95,
+        "unsat": 4763,
+        "unknown": 142,
+        "reasons": {
+          "F0_EQ_OUT_COLLISION": 3135,
+          "F0_OUT_INJ_COLLISION": 1621,
+          "F1_IN_MODP_TRIPLE": 0,
+          "F1_OUT_MODP_TRIPLE": 0,
+          "F2_MOD2_INCONSISTENT": 7,
+          "F2_MOD2_IMBALANCED": 0,
+          "S_EXHAUSTED": 0,
+          "UNKNOWN_NODE_LIMIT": 142
+        },
+        "elapsed_sec": 0.1426
+      },
+      {
+        "seed": 2,
+        "sat": 17,
+        "unsat": 4983,
+        "unknown": 0,
+        "reasons": {
+          "F0_EQ_OUT_COLLISION": 4471,
+          "F0_OUT_INJ_COLLISION": 436,
+          "F1_IN_MODP_TRIPLE": 26,
+          "F1_OUT_MODP_TRIPLE": 0,
+          "F2_MOD2_INCONSISTENT": 50,
+          "F2_MOD2_IMBALANCED": 0,
+          "S_EXHAUSTED": 0,
+          "UNKNOWN_NODE_LIMIT": 0
+        },
+        "elapsed_sec": 0.0015
+      },
+      {
+        "seed": 3,
+        "sat": 5,
+        "unsat": 4995,
+        "unknown": 0,
+        "reasons": {
+          "F0_EQ_OUT_COLLISION": 4933,
+          "F0_OUT_INJ_COLLISION": 54,
+          "F1_IN_MODP_TRIPLE": 2,
+          "F1_OUT_MODP_TRIPLE": 0,
+          "F2_MOD2_INCONSISTENT": 6,
+          "F2_MOD2_IMBALANCED": 0,
+          "S_EXHAUSTED": 0,
+          "UNKNOWN_NODE_LIMIT": 0
+        },
+        "elapsed_sec": 0.0012
+      },
+      {
+        "seed": 4,
+        "sat": 1,
+        "unsat": 4999,
+        "unknown": 0,
+        "reasons": {
+          "F0_EQ_OUT_COLLISION": 4993,
+          "F0_OUT_INJ_COLLISION": 6,
+          "F1_IN_MODP_TRIPLE": 0,
+          "F1_OUT_MODP_TRIPLE": 0,
+          "F2_MOD2_INCONSISTENT": 0,
+          "F2_MOD2_IMBALANCED": 0,
+          "S_EXHAUSTED": 0,
+          "UNKNOWN_NODE_LIMIT": 0
+        },
+        "elapsed_sec": 0.0006
+      },
+      {
+        "seed": 5,
+        "sat": 5,
+        "unsat": 4991,
+        "unknown": 4,
+        "reasons": {
+          "F0_EQ_OUT_COLLISION": 3617,
+          "F0_OUT_INJ_COLLISION": 1194,
+          "F1_IN_MODP_TRIPLE": 12,
+          "F1_OUT_MODP_TRIPLE": 1,
+          "F2_MOD2_INCONSISTENT": 167,
+          "F2_MOD2_IMBALANCED": 0,
+          "S_EXHAUSTED": 0,
+          "UNKNOWN_NODE_LIMIT": 4
+        },
+        "elapsed_sec": 0.005
+      }
+    ],
+    "aca_quag4_pt_out": [
+      {
+        "seed": 1,
+        "sat": 779,
+        "unsat": 4180,
+        "unknown": 41,
+        "reasons": {
+          "F0_EQ_OUT_COLLISION": 3583,
+          "F0_OUT_INJ_COLLISION": 382,
+          "F1_IN_MODP_TRIPLE": 6,
+          "F1_OUT_MODP_TRIPLE": 0,
+          "F2_MOD2_INCONSISTENT": 209,
+          "F2_MOD2_IMBALANCED": 0,
+          "S_EXHAUSTED": 0,
+          "UNKNOWN_NODE_LIMIT": 41
+        },
+        "elapsed_sec": 0.0651
+      },
+      {
+        "seed": 2,
+        "sat": 255,
+        "unsat": 4729,
+        "unknown": 16,
+        "reasons": {
+          "F0_EQ_OUT_COLLISION": 3844,
+          "F0_OUT_INJ_COLLISION": 716,
+          "F1_IN_MODP_TRIPLE": 31,
+          "F1_OUT_MODP_TRIPLE": 4,
+          "F2_MOD2_INCONSISTENT": 134,
+          "F2_MOD2_IMBALANCED": 0,
+          "S_EXHAUSTED": 0,
+          "UNKNOWN_NODE_LIMIT": 16
+        },
+        "elapsed_sec": 0.0315
+      },
+      {
+        "seed": 3,
+        "sat": 21,
+        "unsat": 4977,
+        "unknown": 2,
+        "reasons": {
+          "F0_EQ_OUT_COLLISION": 4931,
+          "F0_OUT_INJ_COLLISION": 39,
+          "F1_IN_MODP_TRIPLE": 1,
+          "F1_OUT_MODP_TRIPLE": 0,
+          "F2_MOD2_INCONSISTENT": 6,
+          "F2_MOD2_IMBALANCED": 0,
+          "S_EXHAUSTED": 0,
+          "UNKNOWN_NODE_LIMIT": 2
+        },
+        "elapsed_sec": 0.0041
+      },
+      {
+        "seed": 4,
+        "sat": 1,
+        "unsat": 4998,
+        "unknown": 1,
+        "reasons": {
+          "F0_EQ_OUT_COLLISION": 4997,
+          "F0_OUT_INJ_COLLISION": 1,
+          "F1_IN_MODP_TRIPLE": 0,
+          "F1_OUT_MODP_TRIPLE": 0,
+          "F2_MOD2_INCONSISTENT": 0,
+          "F2_MOD2_IMBALANCED": 0,
+          "S_EXHAUSTED": 0,
+          "UNKNOWN_NODE_LIMIT": 1
+        },
+        "elapsed_sec": 0.0025
+      },
+      {
+        "seed": 5,
+        "sat": 36,
+        "unsat": 4963,
+        "unknown": 1,
+        "reasons": {
+          "F0_EQ_OUT_COLLISION": 4932,
+          "F0_OUT_INJ_COLLISION": 24,
+          "F1_IN_MODP_TRIPLE": 0,
+          "F1_OUT_MODP_TRIPLE": 0,
+          "F2_MOD2_INCONSISTENT": 7,
+          "F2_MOD2_IMBALANCED": 0,
+          "S_EXHAUSTED": 0,
+          "UNKNOWN_NODE_LIMIT": 1
+        },
+        "elapsed_sec": 0.0044
+      }
+    ]
+  },
+  "identifiability_gate": {
+    "split_ct_out_unrelated_sat_out_of_15000": 25,
+    "split_ct_out_rate_pct": 0.167,
+    "aca_quag4_pt_out_unrelated_sat_out_of_15000": 136,
+    "aca_quag4_pt_out_rate_pct": 0.907,
+    "gate_passed_for_carter_scan": false
+  },
+  "elapsed_sec": 25.744
+}

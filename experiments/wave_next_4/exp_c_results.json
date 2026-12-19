@@ -1,0 +1,575 @@
+{
+  "experiment": "exp_c_gov_docs_rk",
+  "cache_dir": "%TEMP%\\gov_docs_rk_cache",
+  "elapsed_seconds": 109.36,
+  "corpus_summary": {
+    "docs_succeeded": 26,
+    "docs_failed": 0,
+    "total_az_chars": 6780284,
+    "categories": {
+      "classical_crypto": {
+        "count": 8,
+        "az_chars": 2017455
+      },
+      "us_gov_cold_war": {
+        "count": 18,
+        "az_chars": 4762829
+      }
+    }
+  },
+  "documents": [
+    {
+      "doc_id": "cia_factbook_1990",
+      "category": "us_gov_cold_war",
+      "title": "CIA World Factbook 1990 (Project Gutenberg #14, Kryptos dedication year)",
+      "url": "https://www.gutenberg.org/cache/epub/14/pg14.txt",
+      "raw_bytes": 1970908,
+      "az_chars": 1332176,
+      "raw_sha256": "dfdbecaddef212f907c513d80dc1bf2050201509d301cf0a8a4f7f903faf7630",
+      "az_sha256": "e4ca861ca9b0e5c19738e3b0347742dcd1bb648362003e8a569892a3a5a92231"
+    },
+    {
+      "doc_id": "cia_factbook_1991",
+      "category": "us_gov_cold_war",
+      "title": "CIA World Factbook 1991 (Project Gutenberg #25)",
+      "url": "https://www.gutenberg.org/cache/epub/25/pg25.txt",
+      "raw_bytes": 2237027,
+      "az_chars": 1456461,
+      "raw_sha256": "f5f02341fc4e54b00af488e4b8ad96c707e9d6f7578203cf9666abe71986c601",
+      "az_sha256": "ef2a17a467488850be12feef25320c8e22be7e6842885b5adcf51aa259c6850c"
+    },
+    {
+      "doc_id": "cia_factbook_1992",
+      "category": "us_gov_cold_war",
+      "title": "CIA World Factbook 1992 (Project Gutenberg #48)",
+      "url": "https://www.gutenberg.org/cache/epub/48/pg48.txt",
+      "raw_bytes": 2482149,
+      "az_chars": 1619844,
+      "raw_sha256": "a553f3f815ebd623ff43041f9f6dff2c50bd4d6ae3112828e81de62545ba6691",
+      "az_sha256": "0e1415a00bd8ea1775a43dfa417c2dbcdd4ce19a6ae3dbf657e5b30630c52b91"
+    },
+    {
+      "doc_id": "nsa_1947_cia_act_1949",
+      "category": "us_gov_cold_war",
+      "title": "National Security Act of 1947 (CIA Provisions) & CIA Act of 1949 (CIA Reading Room)",
+      "url": "https://archive.org/download/cia-readingroom-document-cia-rdp80-01370r000400010001-6/cia-rdp80-01370r000400010001-6_djvu.txt",
+      "raw_bytes": 74818,
+      "az_chars": 53043,
+      "raw_sha256": "2ed66e9387b5e01f79dd5260259d1402b710ab96cc082041e56531d9f7ba08b1",
+      "az_sha256": "cd620d315b33c471c6ab7bbf829578342349c4fae0ea141b8da9409f7ed33b92"
+    },
+    {
+      "doc_id": "usc_title50_ch15",
+      "category": "us_gov_cold_war",
+      "title": "United States Code Title 50 Chapter 15 (National Security Act of 1947)",
+      "url": "https://en.wikisource.org/wiki/United_States_Code/Title_50/Chapter_15",
+      "raw_bytes": 20619,
+      "az_chars": 2767,
+      "raw_sha256": "bb0ed14075ac91c95a8e7d61689bb6e2dc07fda9dbe45de021fbb43d80a9b502",
+      "az_sha256": "a5f9f8aa2ab334bdf5ba1e025a23723e3fa5e0894d5e6d7eba159e2eabe3463d"
+    },
+    {
+      "doc_id": "truman_doctrine_1947",
+      "category": "us_gov_cold_war",
+      "title": "Truman Doctrine (March 12, 1947)",
+      "url": "https://en.wikisource.org/wiki/Truman_Doctrine",
+      "raw_bytes": 25951,
+      "az_chars": 11208,
+      "raw_sha256": "5c57939d0fca885068c428f2962eed6bb0f1d6fc794b426da7a277addd7a781d",
+      "az_sha256": "98aa7415c21ab563646198d0f6a15c75833f664350b5adaa634d35ad3c58cb59"
+    },
+    {
+      "doc_id": "marshall_plan_1947",
+      "category": "us_gov_cold_war",
+      "title": "The Marshall Plan Speech (George C. Marshall, June 5, 1947)",
+      "url": "https://en.wikisource.org/wiki/The_Marshall_Plan_Speech",
+      "raw_bytes": 21583,
+      "az_chars": 7578,
+      "raw_sha256": "97d97457c3043932a463502b0e77167eec29247e4e7e463339348095166c5de7",
+      "az_sha256": "aa1a9d8b83f5ba4b62138752c09fe526d406481c925d6787db81124ae7973c1f"
+    },
+    {
+      "doc_id": "churchill_sinews_1946",
+      "category": "us_gov_cold_war",
+      "title": "Winston Churchill, 'The Sinews of Peace' (Iron Curtain Speech, March 5, 1946)",
+      "url": "https://www.nationalchurchillmuseum.org/sinews-of-peace-iron-curtain-speech.html",
+      "raw_bytes": 57334,
+      "az_chars": 23505,
+      "raw_sha256": "8370198e9575fb806a1c37967835feab3ee7e9e68ae342676aa49ece7196e553",
+      "az_sha256": "21f82a4af48ec18fcfc7ceb837ed0b82f61deb6ee55cf4967a31c0982994d421"
+    },
+    {
+      "doc_id": "eisenhower_farewell_1961",
+      "category": "us_gov_cold_war",
+      "title": "Dwight D. Eisenhower's Farewell Address (January 17, 1961)",
+      "url": "https://en.wikisource.org/wiki/Eisenhower%27s_farewell_address_(reading_copy)",
+      "raw_bytes": 83093,
+      "az_chars": 9901,
+      "raw_sha256": "b7bcc6eee3efb81f0248eed66b402d59e5cf5f6ec8ec100268980b5c9ff62d67",
+      "az_sha256": "0064f7fdd0ff8f48636349d80d27cc2c831bba3defd3cd5bf3ac0c1e3ebfbc4a"
+    },
+    {
+      "doc_id": "jfk_inaugural_1961",
+      "category": "us_gov_cold_war",
+      "title": "John F. Kennedy's Inaugural Address (January 20, 1961)",
+      "url": "https://en.wikisource.org/wiki/John_F._Kennedy%27s_Inaugural_Address",
+      "raw_bytes": 25154,
+      "az_chars": 6722,
+      "raw_sha256": "faddc1c3a7fdf9267f5f52854230c1bba753a84b7409d9d6de59480eac57ba00",
+      "az_sha256": "03ea0283461fa8b674f48b6b626ed09722378a6a31a3c7e509df8eeb6c2a269e"
+    },
+    {
+      "doc_id": "jfk_cuban_missile_1962",
+      "category": "us_gov_cold_war",
+      "title": "John F. Kennedy's Address on the Buildup of Arms in Cuba (October 22, 1962)",
+      "url": "https://en.wikisource.org/wiki/John_F._Kennedy%27s_Address_on_the_Buildup_of_Arms_in_Cuba",
+      "raw_bytes": 25259,
+      "az_chars": 9026,
+      "raw_sha256": "76eb657c7bc2da2b632614d5a3c154acc538c0946c84d7303e2a867fa3cc50d3",
+      "az_sha256": "6049857203ad3a51892f18ae919818139d584a062a0663f5ffc115d6bd5148d9"
+    },
+    {
+      "doc_id": "jfk_berliner_1963",
+      "category": "us_gov_cold_war",
+      "title": "John F. Kennedy, 'Ich bin ein Berliner' (June 26, 1963)",
+      "url": "https://en.wikisource.org/wiki/Ich_bin_ein_Berliner",
+      "raw_bytes": 19560,
+      "az_chars": 3230,
+      "raw_sha256": "e2fe17e69e0ac01632133fbd29c5e84d6bdfd7bfdd0a1b5df5954d14e2ff8d98",
+      "az_sha256": "a38812aaf6831675b7742f5426d0b3dc962f05df047dfe0df21d496cfa90b6d1"
+    },
+    {
+      "doc_id": "helsinki_final_act_1975",
+      "category": "us_gov_cold_war",
+      "title": "Helsinki Final Act (August 1, 1975)",
+      "url": "https://en.wikisource.org/wiki/Helsinki_Final_Act",
+      "raw_bytes": 202764,
+      "az_chars": 123604,
+      "raw_sha256": "99349c01bb65f69e0d1eb32023dc04e45e7071266d765f9fc7397a7de17a0069",
+      "az_sha256": "1c12f228e9c925dc190a89720a20e9e5aad2eb871c055af1f4b1a21534b017e6"
+    },
+    {
+      "doc_id": "reagan_berlin_wall_1987",
+      "category": "us_gov_cold_war",
+      "title": "Ronald Reagan's Berlin Wall Speech ('Tear down this wall', June 12, 1987)",
+      "url": "https://en.wikisource.org/wiki/Ronald_Reagan%27s_Berlin_Wall_Speech",
+      "raw_bytes": 34643,
+      "az_chars": 13193,
+      "raw_sha256": "65c65ef406c65e960617edd713186f9863374cd2aeb23a33793991f16be297e7",
+      "az_sha256": "2d3b1ae118dab736a01a8e7ed8c8c052fb00adbc47c6bb3eeebe060654082e03"
+    },
+    {
+      "doc_id": "bush_inaugural_1989",
+      "category": "us_gov_cold_war",
+      "title": "George H. W. Bush's Inaugural Address (January 20, 1989)",
+      "url": "https://en.wikisource.org/wiki/George_H._W._Bush%27s_Inaugural_Address",
+      "raw_bytes": 28144,
+      "az_chars": 10291,
+      "raw_sha256": "45e9dfce6381bed5873a69a1451ab4c252d881ec792cf69f631ab56fa2520b5d",
+      "az_sha256": "c0b9819b16c813b106200c1c800bc04e72755ebea5ab52f5fe24c92952bd7015"
+    },
+    {
+      "doc_id": "bush_mainz_1989",
+      "category": "us_gov_cold_war",
+      "title": "George H. W. Bush, Remarks in Mainz ('A Europe Whole and Free', May 31, 1989)",
+      "url": "https://www.presidency.ucsb.edu/documents/remarks-the-citizens-mainz-federal-republic-germany",
+      "raw_bytes": 80367,
+      "az_chars": 15675,
+      "raw_sha256": "705dea0f8e033889f8ae2317598bd40e2005609903d994d200e62e65b582b046",
+      "az_sha256": "c266710fe9390cee2d6c8b415ae9a48f8b979bb0e8a1a75a17da66432afb2131"
+    },
+    {
+      "doc_id": "bush_sotu_1990",
+      "category": "us_gov_cold_war",
+      "title": "George H. W. Bush's Second State of the Union Address (January 31, 1990)",
+      "url": "https://en.wikisource.org/wiki/George_Herbert_Walker_Bush%27s_Second_State_of_the_Union_Address",
+      "raw_bytes": 36306,
+      "az_chars": 17279,
+      "raw_sha256": "6c43907dbe7c43a2fba6153e33142e643944864209f35724feae34365fe0936e",
+      "az_sha256": "b1f2a8be55895b0e36bf3b1875bc214cb5f4d4b5d2b00a34fec990aa071fb178"
+    },
+    {
+      "doc_id": "constitution_of_berlin",
+      "category": "us_gov_cold_war",
+      "title": "Constitution of Berlin (Wikisource)",
+      "url": "https://en.wikisource.org/wiki/Constitution_of_Berlin",
+      "raw_bytes": 130936,
+      "az_chars": 47326,
+      "raw_sha256": "82e4847885a3e2ff652f2f468cf09974d03c7aa447b1c774765ab5a99e55aeff",
+      "az_sha256": "3a5989badb89b86927df375b87a665e4f304aaa5d4c996e10015602081c566fd"
+    },
+    {
+      "doc_id": "hitt_military_ciphers_1916",
+      "category": "classical_crypto",
+      "title": "Parker Hitt, Manual for the Solution of Military Ciphers (1916, PG #48871)",
+      "url": "https://www.gutenberg.org/cache/epub/48871/pg48871.txt",
+      "raw_bytes": 220457,
+      "az_chars": 104429,
+      "raw_sha256": "94f435e0bb8423581bd5abb5bc838fd30404f3ecbad1d8a07462e063327ebdd0",
+      "az_sha256": "93248b833e0714958ff944e5391ea2d80a8e7e43a5d8ea2406547540c253451f"
+    },
+    {
+      "doc_id": "friedman_ic_1922",
+      "category": "classical_crypto",
+      "title": "William F. Friedman, The Index of Coincidence and Its Applications in Cryptanalysis (1922, IA)",
+      "url": "https://archive.org/download/41761039080018/41761039080018_djvu.txt",
+      "raw_bytes": 189846,
+      "az_chars": 107041,
+      "raw_sha256": "42c14bfbbb24881e38c31da59ca97211b6b347f71f3d5d0b2018fbc5c66a2eec",
+      "az_sha256": "5c5397193196ca3697fd7ee556bd2db0558e14a5daf7ff24cdeaa3c638b63958"
+    },
+    {
+      "doc_id": "friedman_elements_cryptanalysis",
+      "category": "classical_crypto",
+      "title": "William F. Friedman, Elements of Cryptanalysis (Training Pamphlet No. 3, 1924, IA)",
+      "url": "https://archive.org/download/41760269079943/41760269079943_djvu.txt",
+      "raw_bytes": 372228,
+      "az_chars": 262384,
+      "raw_sha256": "a1a702b4eb82e428ae95623e467ece779f36376971f989113dac39eeed9408cc",
+      "az_sha256": "e28d56dde55397e9239cff740ffe8f4885c2841faf537d97928f6a71049ab2f0"
+    },
+    {
+      "doc_id": "kerckhoffs_1883",
+      "category": "classical_crypto",
+      "title": "Auguste Kerckhoffs, La Cryptographie Militaire (1883, IA)",
+      "url": "https://archive.org/download/lacryptographie00kercgoog/lacryptographie00kercgoog_djvu.txt",
+      "raw_bytes": 147060,
+      "az_chars": 98272,
+      "raw_sha256": "1b12ec40c2a528c41650c57a1790d72e5553c11ee652ee9a740b4377b28e3765",
+      "az_sha256": "1e99b57c8512e7d45b1924f6d4d749f0ceb0e6e267843d09e916e2a969aefb6a"
+    },
+    {
+      "doc_id": "poe_secret_writing_1841",
+      "category": "classical_crypto",
+      "title": "Edgar Allan Poe, A Few Words on Secret Writing (1841, Wikisource)",
+      "url": "https://en.wikisource.org/wiki/A_Few_Words_on_Secret_Writing",
+      "raw_bytes": 45615,
+      "az_chars": 23812,
+      "raw_sha256": "4fece3f05d9ce2953dc0a23441b046f8d15bbdf08a21a356c71d498635923946",
+      "az_sha256": "1083782bc3941c0cf3c75654a0d4798888f63461e7980240162079cd30745f3a"
+    },
+    {
+      "doc_id": "bacon_advancement_learning",
+      "category": "classical_crypto",
+      "title": "Francis Bacon, The Advancement of Learning (1605, PG #5500)",
+      "url": "https://www.gutenberg.org/cache/epub/5500/pg5500.txt",
+      "raw_bytes": 517093,
+      "az_chars": 385681,
+      "raw_sha256": "320f63242e468a59eeaa382d4f2a1ffe6f532d98c19bde119f9207e4049bfbea",
+      "az_sha256": "370acd3801b31a8f644fbe8ce58d617c2e3b3d48761e30fb5f137ac6c800d0e9"
+    },
+    {
+      "doc_id": "wilkins_mercury_1641",
+      "category": "classical_crypto",
+      "title": "John Wilkins, Mercury, or the Secret and Swift Messenger (1641/1694, IA)",
+      "url": "https://archive.org/download/gu_mercuryorthes00wilk/gu_mercuryorthes00wilk_djvu.txt",
+      "raw_bytes": 169883,
+      "az_chars": 123462,
+      "raw_sha256": "ad050686fc4345fd24aab05cd70efe7c056c27721e3b2dd46c309384f2bef871",
+      "az_sha256": "b33055640966a5ca720fca10f2bea80be9c7f0c2ba6204ecbaf8448e2018ec9e"
+    },
+    {
+      "doc_id": "jefferson_papers",
+      "category": "classical_crypto",
+      "title": "Thomas Jefferson, Memoir, Correspondence, and Miscellanies (PG #16781)",
+      "url": "https://www.gutenberg.org/cache/epub/16781/pg16781.txt",
+      "raw_bytes": 1204793,
+      "az_chars": 912374,
+      "raw_sha256": "c47394608f44a5512b5165f453164dc1763991615177ca068846b23bcb129524",
+      "az_sha256": "8d53ec47a9797c19e2c5e9d129b7f6c0c5f4ab183c63c64eb65cc6b2af6f2219"
+    }
+  ],
+  "failed_documents": [],
+  "synthetic_positive_tests": {
+    "direct_fwd": {
+      "passed": true,
+      "source_doc": "cia_factbook_1990",
+      "offset": 12345,
+      "score": 24
+    },
+    "direct_rev": {
+      "passed": true,
+      "source_doc": "nsa_1947_cia_act_1949",
+      "offset": 500,
+      "score": 24
+    },
+    "route_ragged": {
+      "passed": true,
+      "source_doc": "cia_factbook_1990",
+      "model": "ragged_4_31x3/col_snake_lr/fwd|trans_then_rk|rev|KRYPTOS|variant",
+      "score": 24
+    },
+    "route_k3": {
+      "passed": true,
+      "source_doc": "nsa_1947_cia_act_1949",
+      "model": "k3_cipher_window/first97/fwd|rk_then_trans|fwd|STD|vigenere",
+      "score": 24
+    },
+    "fuzzy_indel_delta40": {
+      "passed": true,
+      "source_doc": "cia_factbook_1990",
+      "delta": 40,
+      "score": 24
+    }
+  },
+  "k4_direct_and_fuzzy": {
+    "best_direct_total": 9,
+    "best_direct_bc": 6,
+    "best_direct_ene": 6,
+    "best_fuzzy_total": 9,
+    "exact_bc_count": 0,
+    "exact_ene_count": 0,
+    "exact_both_count": 0,
+    "exact_bc_hits": [],
+    "exact_ene_hits": [],
+    "exact_both_hits": [],
+    "top_direct_hits": [
+      {
+        "mode": "KRYPTOS/vigenere/rev",
+        "w": 333062,
+        "doc_id": "jefferson_papers",
+        "doc_off": 579390,
+        "bc": 4,
+        "ene": 5,
+        "total": 9
+      },
+      {
+        "mode": "STD/beaufort/rev",
+        "w": 1681396,
+        "doc_id": "friedman_elements_cryptanalysis",
+        "doc_off": 125167,
+        "bc": 6,
+        "ene": 2,
+        "total": 8
+      },
+      {
+        "mode": "KRYPTOS/vigenere/rev",
+        "w": 4959220,
+        "doc_id": "cia_factbook_1991",
+        "doc_off": 491366,
+        "bc": 6,
+        "ene": 2,
+        "total": 8
+      },
+      {
+        "mode": "KRYPTOS/beaufort/rev",
+        "w": 2522899,
+        "doc_id": "cia_factbook_1992",
+        "doc_off": 1471126,
+        "bc": 6,
+        "ene": 2,
+        "total": 8
+      },
+      {
+        "mode": "KRYPTOS/beaufort/rev",
+        "w": 4124704,
+        "doc_id": "cia_factbook_1991",
+        "doc_off": 1325882,
+        "bc": 6,
+        "ene": 2,
+        "total": 8
+      },
+      {
+        "mode": "KRYPTOS/beaufort/rev",
+        "w": 5507845,
+        "doc_id": "cia_factbook_1990",
+        "doc_off": 1275017,
+        "bc": 6,
+        "ene": 2,
+        "total": 8
+      },
+      {
+        "mode": "STD/vigenere/fwd",
+        "w": 634374,
+        "doc_id": "cia_factbook_1990",
+        "doc_off": 634395,
+        "bc": 5,
+        "ene": 3,
+        "total": 8
+      },
+      {
+        "mode": "STD/vigenere/fwd",
+        "w": 932109,
+        "doc_id": "cia_factbook_1990",
+        "doc_off": 932130,
+        "bc": 5,
+        "ene": 3,
+        "total": 8
+      },
+      {
+        "mode": "STD/vigenere/fwd",
+        "w": 2301868,
+        "doc_id": "cia_factbook_1991",
+        "doc_off": 969613,
+        "bc": 5,
+        "ene": 3,
+        "total": 8
+      },
+      {
+        "mode": "STD/vigenere/fwd",
+        "w": 3503853,
+        "doc_id": "cia_factbook_1992",
+        "doc_off": 715037,
+        "bc": 5,
+        "ene": 3,
+        "total": 8
+      },
+      {
+        "mode": "STD/vigenere/fwd",
+        "w": 3858329,
+        "doc_id": "cia_factbook_1992",
+        "doc_off": 1069513,
+        "bc": 5,
+        "ene": 3,
+        "total": 8
+      },
+      {
+        "mode": "KRYPTOS/vigenere/fwd",
+        "w": 2716402,
+        "doc_id": "cia_factbook_1991",
+        "doc_off": 1384147,
+        "bc": 5,
+        "ene": 3,
+        "total": 8
+      },
+      {
+        "mode": "KRYPTOS/vigenere/fwd",
+        "w": 2758016,
+        "doc_id": "cia_factbook_1991",
+        "doc_off": 1425761,
+        "bc": 5,
+        "ene": 3,
+        "total": 8
+      },
+      {
+        "mode": "KRYPTOS/vigenere/fwd",
+        "w": 4850446,
+        "doc_id": "hitt_military_ciphers_1916",
+        "doc_off": 85838,
+        "bc": 5,
+        "ene": 3,
+        "total": 8
+      },
+      {
+        "mode": "KRYPTOS/vigenere/fwd",
+        "w": 5222075,
+        "doc_id": "friedman_elements_cryptanalysis",
+        "doc_off": 245797,
+        "bc": 5,
+        "ene": 3,
+        "total": 8
+      }
+    ],
+    "top_fuzzy_hits": [
+      {
+        "mode": "STD/variant/fwd",
+        "bc_pos": 689457,
+        "ene_pos": 689412,
+        "delta": 45,
+        "doc_id": "cia_factbook_1990",
+        "doc_off": 689457,
+        "bc": 6,
+        "ene": 3,
+        "total": 9
+      },
+      {
+        "mode": "KRYPTOS/vigenere/fwd",
+        "bc_pos": 306344,
+        "ene_pos": 306299,
+        "delta": 45,
+        "doc_id": "cia_factbook_1990",
+        "doc_off": 306344,
+        "bc": 6,
+        "ene": 3,
+        "total": 9
+      },
+      {
+        "mode": "KRYPTOS/vigenere/fwd",
+        "bc_pos": 386153,
+        "ene_pos": 386110,
+        "delta": 43,
+        "doc_id": "cia_factbook_1990",
+        "doc_off": 386153,
+        "bc": 6,
+        "ene": 3,
+        "total": 9
+      },
+      {
+        "mode": "KRYPTOS/vigenere/fwd",
+        "bc_pos": 1734017,
+        "ene_pos": 1733974,
+        "delta": 43,
+        "doc_id": "cia_factbook_1991",
+        "doc_off": 401741,
+        "bc": 6,
+        "ene": 3,
+        "total": 9
+      },
+      {
+        "mode": "KRYPTOS/vigenere/fwd",
+        "bc_pos": 3223658,
+        "ene_pos": 3223615,
+        "delta": 43,
+        "doc_id": "cia_factbook_1992",
+        "doc_off": 434821,
+        "bc": 6,
+        "ene": 3,
+        "total": 9
+      }
+    ]
+  },
+  "k4_routes_552": {
+    "models_scanned": 552,
+    "bc11_hit_count": 0,
+    "best_ene_given_bc11": -1,
+    "bc11_hits": []
+  },
+  "shuffled_negative_control": {
+    "n_trials": 100,
+    "direct_total": {
+      "k4_value": 9,
+      "ctrl_mean": 9.3,
+      "ctrl_std": 0.656,
+      "ctrl_min": 8,
+      "ctrl_max": 12,
+      "ctrl_ge_k4": 94,
+      "empirical_p": 0.94059
+    },
+    "direct_bc": {
+      "k4_value": 6,
+      "ctrl_mean": 6.44,
+      "ctrl_std": 0.535,
+      "ctrl_min": 6,
+      "ctrl_max": 8,
+      "ctrl_ge_k4": 100,
+      "empirical_p": 1.0
+    },
+    "direct_ene": {
+      "k4_value": 6,
+      "ctrl_mean": 7.05,
+      "ctrl_std": 0.433,
+      "ctrl_min": 6,
+      "ctrl_max": 8,
+      "ctrl_ge_k4": 100,
+      "empirical_p": 1.0
+    },
+    "fuzzy_total": {
+      "k4_value": 9,
+      "ctrl_mean": 9.15,
+      "ctrl_std": 0.865,
+      "ctrl_min": 7,
+      "ctrl_max": 12,
+      "ctrl_ge_k4": 80,
+      "empirical_p": 0.80198
+    },
+    "route_bc11_hits": {
+      "k4_value": 0,
+      "ctrl_mean": 0.0,
+      "ctrl_std": 0.0,
+      "ctrl_min": 0,
+      "ctrl_max": 0,
+      "ctrl_ge_k4": 100,
+      "empirical_p": 1.0
+    }
+  }
+}

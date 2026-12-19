@@ -1,0 +1,33 @@
+{
+  "frozen_at_jst": "2026-12-07T08:46:22.723549+09:00",
+  "spec_sha256": "46c492d5206d5c4c8c7c3536930d61fd0b81a5d954167d6d09d4f7425147b812",
+  "chosen_centering_rule": "raw",
+  "decision_basis": "POWER_CAL Order-2 Mixed736 conjunction TPR: null_centered=0.4980 vs raw=0.6060",
+  "corpus_splits": {
+    "TRAIN_EN": "6 books (3,891,197 chars)",
+    "POWER_CAL": [
+      "Frankenstein",
+      "Treasure Island",
+      "The War of the Worlds"
+    ],
+    "POWER_EVAL": [
+      "Jane Eyre",
+      "Heart of Darkness",
+      "Walden"
+    ]
+  },
+  "families": {
+    "physical_k3_92": {
+      "maps": 92,
+      "models": 736,
+      "rtt_maps": 48,
+      "ttr_maps": 44
+    },
+    "manual_sculpture_sparse": {
+      "maps": 32,
+      "models": 256
+    }
+  },
+  "real_k4_evaluated": true,
+  "real_k4_evaluated_at_jst": "2026-12-07T08:49:34.324112+09:00"
+}

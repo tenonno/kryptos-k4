@@ -1,0 +1,682 @@
+{
+  "total_raw_feasible": 79,
+  "total_unique_non_isomorphic": 79,
+  "families": {
+    "B10_L4": {
+      "base": 10,
+      "length": 4,
+      "total_nonzero": 9999,
+      "raw_feasible": 3,
+      "unique_non_isomorphic": 3,
+      "dup_prior43": 0,
+      "dup_internal_iso": 0,
+      "elapsed_sec": 0.08
+    },
+    "B7_L5": {
+      "base": 7,
+      "length": 5,
+      "total_nonzero": 16806,
+      "raw_feasible": 1,
+      "unique_non_isomorphic": 1,
+      "dup_prior43": 0,
+      "dup_internal_iso": 0,
+      "elapsed_sec": 0.13
+    },
+    "B9_L5": {
+      "base": 9,
+      "length": 5,
+      "total_nonzero": 59048,
+      "raw_feasible": 23,
+      "unique_non_isomorphic": 23,
+      "dup_prior43": 0,
+      "dup_internal_iso": 0,
+      "elapsed_sec": 0.44
+    },
+    "B12_L5": {
+      "base": 12,
+      "length": 5,
+      "total_nonzero": 248831,
+      "raw_feasible": 52,
+      "unique_non_isomorphic": 52,
+      "dup_prior43": 0,
+      "dup_internal_iso": 0,
+      "elapsed_sec": 1.91
+    }
+  },
+  "duplicates": [],
+  "unique_primers": [
+    {
+      "base": 10,
+      "length": 4,
+      "primer_csv": "3,3,0,1",
+      "primer_str": "3301",
+      "forced_noncrib": 8,
+      "tag": "B10_L4_3301"
+    },
+    {
+      "base": 10,
+      "length": 4,
+      "primer_csv": "6,7,4,0",
+      "primer_str": "6740",
+      "forced_noncrib": 8,
+      "tag": "B10_L4_6740"
+    },
+    {
+      "base": 10,
+      "length": 4,
+      "primer_csv": "9,9,0,3",
+      "primer_str": "9903",
+      "forced_noncrib": 7,
+      "tag": "B10_L4_9903"
+    },
+    {
+      "base": 7,
+      "length": 5,
+      "primer_csv": "3,4,1,2,0",
+      "primer_str": "34120",
+      "forced_noncrib": 5,
+      "tag": "B7_L5_34120"
+    },
+    {
+      "base": 9,
+      "length": 5,
+      "primer_csv": "0,0,0,1,8",
+      "primer_str": "00018",
+      "forced_noncrib": 5,
+      "tag": "B9_L5_00018"
+    },
+    {
+      "base": 9,
+      "length": 5,
+      "primer_csv": "0,0,0,2,7",
+      "primer_str": "00027",
+      "forced_noncrib": 6,
+      "tag": "B9_L5_00027"
+    },
+    {
+      "base": 9,
+      "length": 5,
+      "primer_csv": "0,0,0,5,4",
+      "primer_str": "00054",
+      "forced_noncrib": 4,
+      "tag": "B9_L5_00054"
+    },
+    {
+      "base": 9,
+      "length": 5,
+      "primer_csv": "0,3,3,2,7",
+      "primer_str": "03327",
+      "forced_noncrib": 5,
+      "tag": "B9_L5_03327"
+    },
+    {
+      "base": 9,
+      "length": 5,
+      "primer_csv": "0,3,3,8,1",
+      "primer_str": "03381",
+      "forced_noncrib": 5,
+      "tag": "B9_L5_03381"
+    },
+    {
+      "base": 9,
+      "length": 5,
+      "primer_csv": "0,6,6,1,8",
+      "primer_str": "06618",
+      "forced_noncrib": 5,
+      "tag": "B9_L5_06618"
+    },
+    {
+      "base": 9,
+      "length": 5,
+      "primer_csv": "0,6,6,7,2",
+      "primer_str": "06672",
+      "forced_noncrib": 5,
+      "tag": "B9_L5_06672"
+    },
+    {
+      "base": 9,
+      "length": 5,
+      "primer_csv": "1,8,0,3,8",
+      "primer_str": "18038",
+      "forced_noncrib": 8,
+      "tag": "B9_L5_18038"
+    },
+    {
+      "base": 9,
+      "length": 5,
+      "primer_csv": "2,0,8,6,1",
+      "primer_str": "20861",
+      "forced_noncrib": 3,
+      "tag": "B9_L5_20861"
+    },
+    {
+      "base": 9,
+      "length": 5,
+      "primer_csv": "2,7,0,6,7",
+      "primer_str": "27067",
+      "forced_noncrib": 9,
+      "tag": "B9_L5_27067"
+    },
+    {
+      "base": 9,
+      "length": 5,
+      "primer_csv": "3,0,3,4,2",
+      "primer_str": "30342",
+      "forced_noncrib": 3,
+      "tag": "B9_L5_30342"
+    },
+    {
+      "base": 9,
+      "length": 5,
+      "primer_csv": "3,1,7,1,2",
+      "primer_str": "31712",
+      "forced_noncrib": 8,
+      "tag": "B9_L5_31712"
+    },
+    {
+      "base": 9,
+      "length": 5,
+      "primer_csv": "3,4,1,4,8",
+      "primer_str": "34148",
+      "forced_noncrib": 6,
+      "tag": "B9_L5_34148"
+    },
+    {
+      "base": 9,
+      "length": 5,
+      "primer_csv": "3,7,4,7,5",
+      "primer_str": "37475",
+      "forced_noncrib": 8,
+      "tag": "B9_L5_37475"
+    },
+    {
+      "base": 9,
+      "length": 5,
+      "primer_csv": "4,5,0,3,5",
+      "primer_str": "45035",
+      "forced_noncrib": 10,
+      "tag": "B9_L5_45035"
+    },
+    {
+      "base": 9,
+      "length": 5,
+      "primer_csv": "5,4,0,6,4",
+      "primer_str": "54064",
+      "forced_noncrib": 9,
+      "tag": "B9_L5_54064"
+    },
+    {
+      "base": 9,
+      "length": 5,
+      "primer_csv": "6,0,6,5,7",
+      "primer_str": "60657",
+      "forced_noncrib": 3,
+      "tag": "B9_L5_60657"
+    },
+    {
+      "base": 9,
+      "length": 5,
+      "primer_csv": "6,2,5,2,4",
+      "primer_str": "62524",
+      "forced_noncrib": 6,
+      "tag": "B9_L5_62524"
+    },
+    {
+      "base": 9,
+      "length": 5,
+      "primer_csv": "6,5,8,5,1",
+      "primer_str": "65851",
+      "forced_noncrib": 8,
+      "tag": "B9_L5_65851"
+    },
+    {
+      "base": 9,
+      "length": 5,
+      "primer_csv": "6,8,2,8,7",
+      "primer_str": "68287",
+      "forced_noncrib": 6,
+      "tag": "B9_L5_68287"
+    },
+    {
+      "base": 9,
+      "length": 5,
+      "primer_csv": "7,0,1,3,8",
+      "primer_str": "70138",
+      "forced_noncrib": 3,
+      "tag": "B9_L5_70138"
+    },
+    {
+      "base": 9,
+      "length": 5,
+      "primer_csv": "7,2,0,3,2",
+      "primer_str": "72032",
+      "forced_noncrib": 8,
+      "tag": "B9_L5_72032"
+    },
+    {
+      "base": 9,
+      "length": 5,
+      "primer_csv": "8,1,0,6,1",
+      "primer_str": "81061",
+      "forced_noncrib": 9,
+      "tag": "B9_L5_81061"
+    },
+    {
+      "base": 12,
+      "length": 5,
+      "primer_csv": "0,0,0,1,8",
+      "primer_str": "00018",
+      "forced_noncrib": 7,
+      "tag": "B12_L5_00018"
+    },
+    {
+      "base": 12,
+      "length": 5,
+      "primer_csv": "0,0,0,11,4",
+      "primer_str": "000B4",
+      "forced_noncrib": 7,
+      "tag": "B12_L5_000B4"
+    },
+    {
+      "base": 12,
+      "length": 5,
+      "primer_csv": "0,0,3,5,1",
+      "primer_str": "00351",
+      "forced_noncrib": 7,
+      "tag": "B12_L5_00351"
+    },
+    {
+      "base": 12,
+      "length": 5,
+      "primer_csv": "0,0,9,11,7",
+      "primer_str": "009B7",
+      "forced_noncrib": 11,
+      "tag": "B12_L5_009B7"
+    },
+    {
+      "base": 12,
+      "length": 5,
+      "primer_csv": "0,4,1,7,11",
+      "primer_str": "0417B",
+      "forced_noncrib": 10,
+      "tag": "B12_L5_0417B"
+    },
+    {
+      "base": 12,
+      "length": 5,
+      "primer_csv": "0,8,11,5,1",
+      "primer_str": "08B51",
+      "forced_noncrib": 10,
+      "tag": "B12_L5_08B51"
+    },
+    {
+      "base": 12,
+      "length": 5,
+      "primer_csv": "1,8,0,2,0",
+      "primer_str": "18020",
+      "forced_noncrib": 6,
+      "tag": "B12_L5_18020"
+    },
+    {
+      "base": 12,
+      "length": 5,
+      "primer_csv": "1,8,6,11,6",
+      "primer_str": "186B6",
+      "forced_noncrib": 4,
+      "tag": "B12_L5_186B6"
+    },
+    {
+      "base": 12,
+      "length": 5,
+      "primer_csv": "2,0,5,2,11",
+      "primer_str": "2052B",
+      "forced_noncrib": 9,
+      "tag": "B12_L5_2052B"
+    },
+    {
+      "base": 12,
+      "length": 5,
+      "primer_csv": "2,0,8,7,0",
+      "primer_str": "20870",
+      "forced_noncrib": 6,
+      "tag": "B12_L5_20870"
+    },
+    {
+      "base": 12,
+      "length": 5,
+      "primer_csv": "2,0,11,1,9",
+      "primer_str": "20B19",
+      "forced_noncrib": 6,
+      "tag": "B12_L5_20B19"
+    },
+    {
+      "base": 12,
+      "length": 5,
+      "primer_csv": "2,4,3,10,9",
+      "primer_str": "243A9",
+      "forced_noncrib": 12,
+      "tag": "B12_L5_243A9"
+    },
+    {
+      "base": 12,
+      "length": 5,
+      "primer_csv": "2,4,9,4,3",
+      "primer_str": "24943",
+      "forced_noncrib": 6,
+      "tag": "B12_L5_24943"
+    },
+    {
+      "base": 12,
+      "length": 5,
+      "primer_csv": "2,4,9,10,3",
+      "primer_str": "249A3",
+      "forced_noncrib": 13,
+      "tag": "B12_L5_249A3"
+    },
+    {
+      "base": 12,
+      "length": 5,
+      "primer_csv": "3,0,0,10,8",
+      "primer_str": "300A8",
+      "forced_noncrib": 6,
+      "tag": "B12_L5_300A8"
+    },
+    {
+      "base": 12,
+      "length": 5,
+      "primer_csv": "3,0,3,1,5",
+      "primer_str": "30315",
+      "forced_noncrib": 5,
+      "tag": "B12_L5_30315"
+    },
+    {
+      "base": 12,
+      "length": 5,
+      "primer_csv": "3,0,3,5,1",
+      "primer_str": "30351",
+      "forced_noncrib": 5,
+      "tag": "B12_L5_30351"
+    },
+    {
+      "base": 12,
+      "length": 5,
+      "primer_csv": "3,0,6,11,10",
+      "primer_str": "306BA",
+      "forced_noncrib": 3,
+      "tag": "B12_L5_306BA"
+    },
+    {
+      "base": 12,
+      "length": 5,
+      "primer_csv": "3,4,1,1,11",
+      "primer_str": "3411B",
+      "forced_noncrib": 5,
+      "tag": "B12_L5_3411B"
+    },
+    {
+      "base": 12,
+      "length": 5,
+      "primer_csv": "3,4,1,4,11",
+      "primer_str": "3414B",
+      "forced_noncrib": 5,
+      "tag": "B12_L5_3414B"
+    },
+    {
+      "base": 12,
+      "length": 5,
+      "primer_csv": "3,4,10,1,2",
+      "primer_str": "34A12",
+      "forced_noncrib": 1,
+      "tag": "B12_L5_34A12"
+    },
+    {
+      "base": 12,
+      "length": 5,
+      "primer_csv": "3,4,10,7,2",
+      "primer_str": "34A72",
+      "forced_noncrib": 2,
+      "tag": "B12_L5_34A72"
+    },
+    {
+      "base": 12,
+      "length": 5,
+      "primer_csv": "3,8,2,5,10",
+      "primer_str": "3825A",
+      "forced_noncrib": 1,
+      "tag": "B12_L5_3825A"
+    },
+    {
+      "base": 12,
+      "length": 5,
+      "primer_csv": "3,8,2,11,10",
+      "primer_str": "382BA",
+      "forced_noncrib": 4,
+      "tag": "B12_L5_382BA"
+    },
+    {
+      "base": 12,
+      "length": 5,
+      "primer_csv": "3,8,5,5,7",
+      "primer_str": "38557",
+      "forced_noncrib": 5,
+      "tag": "B12_L5_38557"
+    },
+    {
+      "base": 12,
+      "length": 5,
+      "primer_csv": "5,0,11,11,5",
+      "primer_str": "50BB5",
+      "forced_noncrib": 3,
+      "tag": "B12_L5_50BB5"
+    },
+    {
+      "base": 12,
+      "length": 5,
+      "primer_csv": "5,4,6,7,6",
+      "primer_str": "54676",
+      "forced_noncrib": 5,
+      "tag": "B12_L5_54676"
+    },
+    {
+      "base": 12,
+      "length": 5,
+      "primer_csv": "6,0,0,1,8",
+      "primer_str": "60018",
+      "forced_noncrib": 7,
+      "tag": "B12_L5_60018"
+    },
+    {
+      "base": 12,
+      "length": 5,
+      "primer_csv": "6,0,0,11,4",
+      "primer_str": "600B4",
+      "forced_noncrib": 4,
+      "tag": "B12_L5_600B4"
+    },
+    {
+      "base": 12,
+      "length": 5,
+      "primer_csv": "6,0,9,5,7",
+      "primer_str": "60957",
+      "forced_noncrib": 3,
+      "tag": "B12_L5_60957"
+    },
+    {
+      "base": 12,
+      "length": 5,
+      "primer_csv": "6,4,7,4,5",
+      "primer_str": "64745",
+      "forced_noncrib": 6,
+      "tag": "B12_L5_64745"
+    },
+    {
+      "base": 12,
+      "length": 5,
+      "primer_csv": "7,0,1,1,7",
+      "primer_str": "70117",
+      "forced_noncrib": 5,
+      "tag": "B12_L5_70117"
+    },
+    {
+      "base": 12,
+      "length": 5,
+      "primer_csv": "7,4,11,7,1",
+      "primer_str": "74B71",
+      "forced_noncrib": 4,
+      "tag": "B12_L5_74B71"
+    },
+    {
+      "base": 12,
+      "length": 5,
+      "primer_csv": "7,8,0,2,0",
+      "primer_str": "78020",
+      "forced_noncrib": 5,
+      "tag": "B12_L5_78020"
+    },
+    {
+      "base": 12,
+      "length": 5,
+      "primer_csv": "7,8,6,5,6",
+      "primer_str": "78656",
+      "forced_noncrib": 4,
+      "tag": "B12_L5_78656"
+    },
+    {
+      "base": 12,
+      "length": 5,
+      "primer_csv": "8,4,3,7,9",
+      "primer_str": "84379",
+      "forced_noncrib": 12,
+      "tag": "B12_L5_84379"
+    },
+    {
+      "base": 12,
+      "length": 5,
+      "primer_csv": "9,0,0,10,8",
+      "primer_str": "900A8",
+      "forced_noncrib": 6,
+      "tag": "B12_L5_900A8"
+    },
+    {
+      "base": 12,
+      "length": 5,
+      "primer_csv": "9,0,3,1,5",
+      "primer_str": "90315",
+      "forced_noncrib": 5,
+      "tag": "B12_L5_90315"
+    },
+    {
+      "base": 12,
+      "length": 5,
+      "primer_csv": "9,0,3,5,1",
+      "primer_str": "90351",
+      "forced_noncrib": 5,
+      "tag": "B12_L5_90351"
+    },
+    {
+      "base": 12,
+      "length": 5,
+      "primer_csv": "9,0,6,1,2",
+      "primer_str": "90612",
+      "forced_noncrib": 3,
+      "tag": "B12_L5_90612"
+    },
+    {
+      "base": 12,
+      "length": 5,
+      "primer_csv": "9,4,7,7,5",
+      "primer_str": "94775",
+      "forced_noncrib": 4,
+      "tag": "B12_L5_94775"
+    },
+    {
+      "base": 12,
+      "length": 5,
+      "primer_csv": "9,4,10,1,2",
+      "primer_str": "94A12",
+      "forced_noncrib": 4,
+      "tag": "B12_L5_94A12"
+    },
+    {
+      "base": 12,
+      "length": 5,
+      "primer_csv": "9,4,10,7,2",
+      "primer_str": "94A72",
+      "forced_noncrib": 1,
+      "tag": "B12_L5_94A72"
+    },
+    {
+      "base": 12,
+      "length": 5,
+      "primer_csv": "9,8,2,5,10",
+      "primer_str": "9825A",
+      "forced_noncrib": 2,
+      "tag": "B12_L5_9825A"
+    },
+    {
+      "base": 12,
+      "length": 5,
+      "primer_csv": "9,8,2,11,10",
+      "primer_str": "982BA",
+      "forced_noncrib": 1,
+      "tag": "B12_L5_982BA"
+    },
+    {
+      "base": 12,
+      "length": 5,
+      "primer_csv": "9,8,11,11,1",
+      "primer_str": "98BB1",
+      "forced_noncrib": 4,
+      "tag": "B12_L5_98BB1"
+    },
+    {
+      "base": 12,
+      "length": 5,
+      "primer_csv": "10,0,1,11,3",
+      "primer_str": "A01B3",
+      "forced_noncrib": 5,
+      "tag": "B12_L5_A01B3"
+    },
+    {
+      "base": 12,
+      "length": 5,
+      "primer_csv": "10,0,4,5,0",
+      "primer_str": "A0450",
+      "forced_noncrib": 6,
+      "tag": "B12_L5_A0450"
+    },
+    {
+      "base": 12,
+      "length": 5,
+      "primer_csv": "10,0,7,10,1",
+      "primer_str": "A07A1",
+      "forced_noncrib": 8,
+      "tag": "B12_L5_A07A1"
+    },
+    {
+      "base": 12,
+      "length": 5,
+      "primer_csv": "10,8,3,2,9",
+      "primer_str": "A8329",
+      "forced_noncrib": 13,
+      "tag": "B12_L5_A8329"
+    },
+    {
+      "base": 12,
+      "length": 5,
+      "primer_csv": "10,8,9,2,3",
+      "primer_str": "A8923",
+      "forced_noncrib": 12,
+      "tag": "B12_L5_A8923"
+    },
+    {
+      "base": 12,
+      "length": 5,
+      "primer_csv": "11,4,6,1,6",
+      "primer_str": "B4616",
+      "forced_noncrib": 5,
+      "tag": "B12_L5_B4616"
+    }
+  ],
+  "elapsed_sec": 2.55
+}

@@ -1,0 +1,66 @@
+[
+  {
+    "name": "Exp 11: Forward/Reverse Difference (Delta/CBC) Preprocessing x Trans",
+    "elapsed_sec": 0.91,
+    "total_evals": 34800,
+    "best": {
+      "matches": 15,
+      "cv": 4,
+      "ioc": 0.03716,
+      "meta": "STD/fwd_sub_d2/col_EASTNORTHEAST_inv/beau/p=10",
+      "key": "DBKLCMIKHL",
+      "sample": "KNTPCUGQSZUDRRSPBQMBXEASJMOOTHEMSIQNUEDSNTOSFYGCMHKLOBFZKJKXHCDVERLINCGNNKBFDUDIGPICUMAMUEOMKHTAR"
+    }
+  },
+  {
+    "name": "Exp 12: Character-Triggered Interrupted Keys & Atbash/Mirror Hybrid",
+    "elapsed_sec": 0.38,
+    "total_evals": 13824,
+    "best": {
+      "matches": -1,
+      "cv": -1,
+      "ioc": 0.0,
+      "meta": ""
+    }
+  },
+  {
+    "name": "Exp 13: German Berlin-Context Keys & Historical-Date Gronsfeld x Trans",
+    "elapsed_sec": 0.55,
+    "total_evals": 3095040,
+    "best": {
+      "matches": 8,
+      "ioc": 0.03393,
+      "ll": -3.6548,
+      "meta": "STD/beau/identity/de:NEUNTERNOVEMBER/rot=5/sh=23",
+      "sample": "NNAUYNMKVHQQQSCQGFKRFENKTULCTDVESTEINFLWBLZSMRPLPSIAOQUHTROIOJJYUMOFICLWCAUVLAMVIAWYGERXDWBUGBQBS"
+    }
+  },
+  {
+    "name": "Exp 14: K2 Coordinates / Compass / Pi / Phi / Primes Gronsfeld x Trans",
+    "elapsed_sec": 0.29,
+    "total_evals": 1441440,
+    "best": {
+      "matches": 8,
+      "ioc": 0.03458,
+      "ll": -3.7213,
+      "meta": "STD/vig/col_PALIMPSEST_inv/phi_digits/m=1/rot=6/sh=18",
+      "sample": "FNNBTMLUWLTFGCRRCLVUOOPHTHKBQHLSYTXJOZDTLCVSUTKQJLZRSZEACRJSGDVYORMINCHWCUDUENLGIHZXDAKAZQDOSYWBE"
+    }
+  },
+  {
+    "name": "Exp 15: Plaintext Moving-Sum & Lagged Affine Feedback (d=1..20)",
+    "elapsed_sec": 2.25,
+    "total_evals": 96432,
+    "best_moving_sum": {
+      "matches": 9,
+      "total_pairs": 22,
+      "meta": "KRY/d=1/a=25/b=25/p=5"
+    },
+    "best_feedback": {
+      "matches": -1,
+      "cv": -1,
+      "ioc": 0.0,
+      "meta": ""
+    }
+  }
+]

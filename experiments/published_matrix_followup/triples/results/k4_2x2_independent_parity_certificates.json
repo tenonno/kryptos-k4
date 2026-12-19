@@ -1,0 +1,1266 @@
+{
+  "total_classes_verified": 48,
+  "unsat_linear_verified": 28,
+  "unsat_balance_verified": 20,
+  "all_48_independently_verified": true,
+  "certificates": [
+    {
+      "align": 0,
+      "A2": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          0
+        ]
+      ],
+      "b2": [
+        0,
+        0
+      ],
+      "type": "UNSAT_BALANCE",
+      "rank": 20,
+      "achievable_weights": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26
+      ],
+      "weight_13_excluded": true
+    },
+    {
+      "align": 0,
+      "A2": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          0
+        ]
+      ],
+      "b2": [
+        0,
+        1
+      ],
+      "type": "UNSAT_LINEAR",
+      "cert_positions": [
+        63
+      ],
+      "cert_verified_xor_0_eq_1": true
+    },
+    {
+      "align": 0,
+      "A2": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          0
+        ]
+      ],
+      "b2": [
+        1,
+        0
+      ],
+      "type": "UNSAT_LINEAR",
+      "cert_positions": [
+        32
+      ],
+      "cert_verified_xor_0_eq_1": true
+    },
+    {
+      "align": 0,
+      "A2": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          0
+        ]
+      ],
+      "b2": [
+        1,
+        1
+      ],
+      "type": "UNSAT_LINEAR",
+      "cert_positions": [
+        32
+      ],
+      "cert_verified_xor_0_eq_1": true
+    },
+    {
+      "align": 0,
+      "A2": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "b2": [
+        0,
+        0
+      ],
+      "type": "UNSAT_BALANCE",
+      "rank": 21,
+      "achievable_weights": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "weight_13_excluded": true
+    },
+    {
+      "align": 0,
+      "A2": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "b2": [
+        0,
+        1
+      ],
+      "type": "UNSAT_BALANCE",
+      "rank": 21,
+      "achievable_weights": [
+        21,
+        22,
+        23,
+        24,
+        25,
+        26
+      ],
+      "weight_13_excluded": true
+    },
+    {
+      "align": 0,
+      "A2": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "b2": [
+        1,
+        0
+      ],
+      "type": "UNSAT_LINEAR",
+      "cert_positions": [
+        32
+      ],
+      "cert_verified_xor_0_eq_1": true
+    },
+    {
+      "align": 0,
+      "A2": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "b2": [
+        1,
+        1
+      ],
+      "type": "UNSAT_LINEAR",
+      "cert_positions": [
+        32
+      ],
+      "cert_verified_xor_0_eq_1": true
+    },
+    {
+      "align": 0,
+      "A2": [
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "b2": [
+        0,
+        0
+      ],
+      "type": "UNSAT_BALANCE",
+      "rank": 20,
+      "achievable_weights": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26
+      ],
+      "weight_13_excluded": true
+    },
+    {
+      "align": 0,
+      "A2": [
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "b2": [
+        0,
+        1
+      ],
+      "type": "UNSAT_LINEAR",
+      "cert_positions": [
+        73
+      ],
+      "cert_verified_xor_0_eq_1": true
+    },
+    {
+      "align": 0,
+      "A2": [
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "b2": [
+        1,
+        0
+      ],
+      "type": "UNSAT_LINEAR",
+      "cert_positions": [
+        32
+      ],
+      "cert_verified_xor_0_eq_1": true
+    },
+    {
+      "align": 0,
+      "A2": [
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "b2": [
+        1,
+        1
+      ],
+      "type": "UNSAT_LINEAR",
+      "cert_positions": [
+        32
+      ],
+      "cert_verified_xor_0_eq_1": true
+    },
+    {
+      "align": 0,
+      "A2": [
+        [
+          1,
+          0
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "b2": [
+        0,
+        0
+      ],
+      "type": "UNSAT_BALANCE",
+      "rank": 21,
+      "achievable_weights": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "weight_13_excluded": true
+    },
+    {
+      "align": 0,
+      "A2": [
+        [
+          1,
+          0
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "b2": [
+        0,
+        1
+      ],
+      "type": "UNSAT_BALANCE",
+      "rank": 21,
+      "achievable_weights": [
+        21,
+        22,
+        23,
+        24,
+        25,
+        26
+      ],
+      "weight_13_excluded": true
+    },
+    {
+      "align": 0,
+      "A2": [
+        [
+          1,
+          0
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "b2": [
+        1,
+        0
+      ],
+      "type": "UNSAT_LINEAR",
+      "cert_positions": [
+        32
+      ],
+      "cert_verified_xor_0_eq_1": true
+    },
+    {
+      "align": 0,
+      "A2": [
+        [
+          1,
+          0
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "b2": [
+        1,
+        1
+      ],
+      "type": "UNSAT_LINEAR",
+      "cert_positions": [
+        32
+      ],
+      "cert_verified_xor_0_eq_1": true
+    },
+    {
+      "align": 0,
+      "A2": [
+        [
+          1,
+          1
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "b2": [
+        0,
+        0
+      ],
+      "type": "UNSAT_BALANCE",
+      "rank": 21,
+      "achievable_weights": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "weight_13_excluded": true
+    },
+    {
+      "align": 0,
+      "A2": [
+        [
+          1,
+          1
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "b2": [
+        0,
+        1
+      ],
+      "type": "UNSAT_LINEAR",
+      "cert_positions": [
+        22,
+        24,
+        25,
+        27,
+        31,
+        32,
+        33,
+        66,
+        68,
+        69,
+        72
+      ],
+      "cert_verified_xor_0_eq_1": true
+    },
+    {
+      "align": 0,
+      "A2": [
+        [
+          1,
+          1
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "b2": [
+        1,
+        0
+      ],
+      "type": "UNSAT_BALANCE",
+      "rank": 21,
+      "achievable_weights": [
+        21,
+        22,
+        23,
+        24,
+        25,
+        26
+      ],
+      "weight_13_excluded": true
+    },
+    {
+      "align": 0,
+      "A2": [
+        [
+          1,
+          1
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "b2": [
+        1,
+        1
+      ],
+      "type": "UNSAT_LINEAR",
+      "cert_positions": [
+        22,
+        24,
+        25,
+        27,
+        31,
+        32,
+        33,
+        66,
+        68,
+        69,
+        72
+      ],
+      "cert_verified_xor_0_eq_1": true
+    },
+    {
+      "align": 0,
+      "A2": [
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          0
+        ]
+      ],
+      "b2": [
+        0,
+        0
+      ],
+      "type": "UNSAT_BALANCE",
+      "rank": 20,
+      "achievable_weights": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "weight_13_excluded": true
+    },
+    {
+      "align": 0,
+      "A2": [
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          0
+        ]
+      ],
+      "b2": [
+        0,
+        1
+      ],
+      "type": "UNSAT_LINEAR",
+      "cert_positions": [
+        63
+      ],
+      "cert_verified_xor_0_eq_1": true
+    },
+    {
+      "align": 0,
+      "A2": [
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          0
+        ]
+      ],
+      "b2": [
+        1,
+        0
+      ],
+      "type": "UNSAT_BALANCE",
+      "rank": 20,
+      "achievable_weights": [
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26
+      ],
+      "weight_13_excluded": true
+    },
+    {
+      "align": 0,
+      "A2": [
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          0
+        ]
+      ],
+      "b2": [
+        1,
+        1
+      ],
+      "type": "UNSAT_LINEAR",
+      "cert_positions": [
+        63
+      ],
+      "cert_verified_xor_0_eq_1": true
+    },
+    {
+      "align": 1,
+      "A2": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          0
+        ]
+      ],
+      "b2": [
+        0,
+        0
+      ],
+      "type": "UNSAT_BALANCE",
+      "rank": 19,
+      "achievable_weights": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26
+      ],
+      "weight_13_excluded": true
+    },
+    {
+      "align": 1,
+      "A2": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          0
+        ]
+      ],
+      "b2": [
+        0,
+        1
+      ],
+      "type": "UNSAT_LINEAR",
+      "cert_positions": [
+        28,
+        33,
+        71
+      ],
+      "cert_verified_xor_0_eq_1": true
+    },
+    {
+      "align": 1,
+      "A2": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          0
+        ]
+      ],
+      "b2": [
+        1,
+        0
+      ],
+      "type": "UNSAT_LINEAR",
+      "cert_positions": [
+        27
+      ],
+      "cert_verified_xor_0_eq_1": true
+    },
+    {
+      "align": 1,
+      "A2": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          0
+        ]
+      ],
+      "b2": [
+        1,
+        1
+      ],
+      "type": "UNSAT_LINEAR",
+      "cert_positions": [
+        27
+      ],
+      "cert_verified_xor_0_eq_1": true
+    },
+    {
+      "align": 1,
+      "A2": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "b2": [
+        0,
+        0
+      ],
+      "type": "UNSAT_BALANCE",
+      "rank": 22,
+      "achievable_weights": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "weight_13_excluded": true
+    },
+    {
+      "align": 1,
+      "A2": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "b2": [
+        0,
+        1
+      ],
+      "type": "UNSAT_BALANCE",
+      "rank": 22,
+      "achievable_weights": [
+        22,
+        23,
+        24,
+        25,
+        26
+      ],
+      "weight_13_excluded": true
+    },
+    {
+      "align": 1,
+      "A2": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "b2": [
+        1,
+        0
+      ],
+      "type": "UNSAT_LINEAR",
+      "cert_positions": [
+        27
+      ],
+      "cert_verified_xor_0_eq_1": true
+    },
+    {
+      "align": 1,
+      "A2": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "b2": [
+        1,
+        1
+      ],
+      "type": "UNSAT_LINEAR",
+      "cert_positions": [
+        27
+      ],
+      "cert_verified_xor_0_eq_1": true
+    },
+    {
+      "align": 1,
+      "A2": [
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "b2": [
+        0,
+        0
+      ],
+      "type": "UNSAT_BALANCE",
+      "rank": 20,
+      "achievable_weights": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26
+      ],
+      "weight_13_excluded": true
+    },
+    {
+      "align": 1,
+      "A2": [
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "b2": [
+        0,
+        1
+      ],
+      "type": "UNSAT_LINEAR",
+      "cert_positions": [
+        32
+      ],
+      "cert_verified_xor_0_eq_1": true
+    },
+    {
+      "align": 1,
+      "A2": [
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "b2": [
+        1,
+        0
+      ],
+      "type": "UNSAT_LINEAR",
+      "cert_positions": [
+        73
+      ],
+      "cert_verified_xor_0_eq_1": true
+    },
+    {
+      "align": 1,
+      "A2": [
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "b2": [
+        1,
+        1
+      ],
+      "type": "UNSAT_LINEAR",
+      "cert_positions": [
+        32
+      ],
+      "cert_verified_xor_0_eq_1": true
+    },
+    {
+      "align": 1,
+      "A2": [
+        [
+          1,
+          0
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "b2": [
+        0,
+        0
+      ],
+      "type": "UNSAT_BALANCE",
+      "rank": 21,
+      "achievable_weights": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "weight_13_excluded": true
+    },
+    {
+      "align": 1,
+      "A2": [
+        [
+          1,
+          0
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "b2": [
+        0,
+        1
+      ],
+      "type": "UNSAT_BALANCE",
+      "rank": 21,
+      "achievable_weights": [
+        21,
+        22,
+        23,
+        24,
+        25,
+        26
+      ],
+      "weight_13_excluded": true
+    },
+    {
+      "align": 1,
+      "A2": [
+        [
+          1,
+          0
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "b2": [
+        1,
+        0
+      ],
+      "type": "UNSAT_LINEAR",
+      "cert_positions": [
+        73
+      ],
+      "cert_verified_xor_0_eq_1": true
+    },
+    {
+      "align": 1,
+      "A2": [
+        [
+          1,
+          0
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "b2": [
+        1,
+        1
+      ],
+      "type": "UNSAT_LINEAR",
+      "cert_positions": [
+        73
+      ],
+      "cert_verified_xor_0_eq_1": true
+    },
+    {
+      "align": 1,
+      "A2": [
+        [
+          1,
+          1
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "b2": [
+        0,
+        0
+      ],
+      "type": "UNSAT_BALANCE",
+      "rank": 22,
+      "achievable_weights": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "weight_13_excluded": true
+    },
+    {
+      "align": 1,
+      "A2": [
+        [
+          1,
+          1
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "b2": [
+        0,
+        1
+      ],
+      "type": "UNSAT_LINEAR",
+      "cert_positions": [
+        32
+      ],
+      "cert_verified_xor_0_eq_1": true
+    },
+    {
+      "align": 1,
+      "A2": [
+        [
+          1,
+          1
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "b2": [
+        1,
+        0
+      ],
+      "type": "UNSAT_BALANCE",
+      "rank": 22,
+      "achievable_weights": [
+        22,
+        23,
+        24,
+        25,
+        26
+      ],
+      "weight_13_excluded": true
+    },
+    {
+      "align": 1,
+      "A2": [
+        [
+          1,
+          1
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "b2": [
+        1,
+        1
+      ],
+      "type": "UNSAT_LINEAR",
+      "cert_positions": [
+        32
+      ],
+      "cert_verified_xor_0_eq_1": true
+    },
+    {
+      "align": 1,
+      "A2": [
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          0
+        ]
+      ],
+      "b2": [
+        0,
+        0
+      ],
+      "type": "UNSAT_BALANCE",
+      "rank": 20,
+      "achievable_weights": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "weight_13_excluded": true
+    },
+    {
+      "align": 1,
+      "A2": [
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          0
+        ]
+      ],
+      "b2": [
+        0,
+        1
+      ],
+      "type": "UNSAT_LINEAR",
+      "cert_positions": [
+        22,
+        23,
+        27,
+        28,
+        31,
+        32,
+        33,
+        65,
+        71
+      ],
+      "cert_verified_xor_0_eq_1": true
+    },
+    {
+      "align": 1,
+      "A2": [
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          0
+        ]
+      ],
+      "b2": [
+        1,
+        0
+      ],
+      "type": "UNSAT_BALANCE",
+      "rank": 20,
+      "achievable_weights": [
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26
+      ],
+      "weight_13_excluded": true
+    },
+    {
+      "align": 1,
+      "A2": [
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          0
+        ]
+      ],
+      "b2": [
+        1,
+        1
+      ],
+      "type": "UNSAT_LINEAR",
+      "cert_positions": [
+        22,
+        23,
+        27,
+        28,
+        31,
+        32,
+        33,
+        65,
+        71
+      ],
+      "cert_verified_xor_0_eq_1": true
+    }
+  ]
+}

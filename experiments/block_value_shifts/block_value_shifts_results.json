@@ -1,0 +1,131 @@
+{
+  "scope": {
+    "model": "Stage 5A Model 4: block=floor((i-s)/B), k_eff(i)=k[i%p]+shift[block] mod 26",
+    "grid": {
+      "B": "7..36 (30)",
+      "s": "0..B-1 (645 B,s pairs)",
+      "p": "2..15 (14)",
+      "total_B_s_p_topologies": 9030,
+      "unique_24crib_topologies": 1946,
+      "alphabets": [
+        "STD",
+        "KRY"
+      ],
+      "modes_full": [
+        "vig",
+        "beau",
+        "var"
+      ],
+      "modes_nonredundant": [
+        "vig",
+        "beau"
+      ],
+      "total_configs_6mode": 54180,
+      "total_configs_4mode_nonredundant": 36120
+    },
+    "preregistered_statistic": "T_forced = max forced holdout correct (BERLINCLOCK -> EASTNORTHEAST) over all jointly consistent configs",
+    "threads_cap": 2,
+    "total_elapsed_seconds": 3.45
+  },
+  "k4_results": {
+    "max_joint_forced_correct": 0,
+    "max_train_zero_err_fc": 0,
+    "max_nu_joint_survivor": -1,
+    "max_hidden_determined_73_among_survivors": -1,
+    "train_and_holdout_diagnostics": {
+      "nu_joint_min": 5,
+      "nu_joint_max": 21,
+      "nu_train_min": 0,
+      "nu_train_max": 9,
+      "train_ok_vacuous_unique_4mode": 3304,
+      "train_ok_nonvacuous_unique_4mode": 96,
+      "train_ok_with_forced_holdout_unique_4mode": 243,
+      "train_ok_with_forced_holdout_4mode": 243,
+      "train_ok_with_forced_holdout_zero_errors_unique_4mode": 0,
+      "max_forced_holdout_positions_among_train_ok": 6,
+      "max_forced_holdout_correct_even_with_errors": 0
+    },
+    "unique_topo_x_4mode": {
+      "total": 7784,
+      "train_ok": 3400,
+      "joint_ok_all": 0,
+      "joint_ok_nonvacuous": 0,
+      "joint_ok_vacuous": 0
+    },
+    "nonredundant_4mode_36120": {
+      "total": 36120,
+      "train_ok": 14331,
+      "joint_ok_all": 0,
+      "joint_ok_nonvacuous": 0,
+      "joint_ok_vacuous": 0
+    },
+    "full_6mode_54180": {
+      "total": 54180,
+      "train_ok": 21614,
+      "joint_ok_all": 0,
+      "joint_ok_nonvacuous": 0,
+      "joint_ok_vacuous": 0
+    }
+  },
+  "direct_solver_verification": {
+    "unique_topos_x_6modes_checked": 11676,
+    "mismatches": 0,
+    "var_equals_neg_vig_verified_all": true,
+    "nonvacuous_survivors_top20": [],
+    "nonvacuous_survivor_nu_histogram": {},
+    "nonvacuous_survivor_hidden_det_histogram": {}
+  },
+  "bruteforce_oracle_small_analog": {
+    "modulus": 5,
+    "trials": 200,
+    "sat_trials": 126,
+    "unsat_trials": 74,
+    "exact_oracle_agreement": true
+  },
+  "synthetic_recovery": {
+    "trials": 30,
+    "all_24_24_consistent": true,
+    "forced_holdout_checked": 7,
+    "forced_holdout_exact": 7,
+    "determined_hidden_checked": 1218,
+    "determined_hidden_exact": 1218
+  },
+  "full_selection_null": {
+    "seed": 20261207,
+    "trials": 499,
+    "p_value_denominator": 500,
+    "elapsed_seconds": 1.65,
+    "max_joint_forced_correct_hist": {
+      "0": 499
+    },
+    "max_train_zero_err_fc_hist": {
+      "0": 217,
+      "1": 272,
+      "2": 10
+    },
+    "max_nu_joint_survivor_hist": {
+      "-1": 499
+    },
+    "nonvacuous_joint_survivors_4mode_summary": {
+      "min": 0,
+      "median": 0,
+      "mean": 0.0,
+      "max": 0
+    },
+    "k4_vs_null": {
+      "k4_max_joint_forced_correct": 0,
+      "null_ge_fc": 499,
+      "p_value_max_joint_forced_correct": 1.0,
+      "k4_max_train_zero_err_fc": 0,
+      "null_ge_tz": 499,
+      "p_value_max_train_zero_err_fc": 1.0,
+      "k4_max_nu_joint_survivor": -1,
+      "null_ge_nu": 499,
+      "p_value_max_nu_joint_survivor": 1.0,
+      "k4_nonvacuous_4mode_survivors": 0,
+      "null_ge_nonvacuous": 499,
+      "p_value_nonvacuous_survivors": 1.0,
+      "denominator": 500
+    }
+  }
+}

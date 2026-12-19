@@ -1,0 +1,409 @@
+{
+  "k4_vig_necessary_conditions": {
+    "total_windows": 261584,
+    "pass_K27_eq_K65": 17450,
+    "pass_K32_eq_K73": 17326,
+    "pass_both_K27eqK65_and_K32eqK73": 1165
+  },
+  "carter_vig_14_f0_survivors_audit": {
+    "count": 14,
+    "rust_unsat": 14,
+    "z3_confirmed_unsat": 14,
+    "z3_timeout": 0,
+    "windows": [
+      {
+        "offset": 26437,
+        "rust_status": "UNSAT",
+        "rust_reason": "F1_MODP_TRIPLE_COLLISION",
+        "nullity_p": 1,
+        "active_vars": 23,
+        "z3_status": "UNSAT",
+        "key_ene": "CHESTERACQUIR",
+        "key_bc": "UIREDAPASSI"
+      },
+      {
+        "offset": 34952,
+        "rust_status": "UNSAT",
+        "rust_reason": "F1_MODP_TRIPLE_COLLISION",
+        "nullity_p": 0,
+        "active_vars": 22,
+        "z3_status": "UNSAT",
+        "key_ene": "EOFTHESULTANA",
+        "key_bc": "SASSINATION"
+      },
+      {
+        "offset": 48728,
+        "rust_status": "UNSAT",
+        "rust_reason": "F1_MODP_TRIPLE_COLLISION",
+        "nullity_p": 1,
+        "active_vars": 23,
+        "z3_status": "UNSAT",
+        "key_ene": "ECOUNTRYSIRWI",
+        "key_bc": "ARRYWEIGHTW"
+      },
+      {
+        "offset": 68063,
+        "rust_status": "UNSAT",
+        "rust_reason": "F1_MODP_TRIPLE_COLLISION",
+        "nullity_p": 1,
+        "active_vars": 23,
+        "z3_status": "UNSAT",
+        "key_ene": "EWHENYOUCOMER",
+        "key_bc": "OFOURKNOWLE"
+      },
+      {
+        "offset": 92582,
+        "rust_status": "UNSAT",
+        "rust_reason": "F1_MODP_TRIPLE_COLLISION",
+        "nullity_p": 1,
+        "active_vars": 23,
+        "z3_status": "UNSAT",
+        "key_ene": "WELTAMONGTHEK",
+        "key_bc": "EPOCOCKEADE"
+      },
+      {
+        "offset": 107456,
+        "rust_status": "UNSAT",
+        "rust_reason": "F1_MODP_TRIPLE_COLLISION",
+        "nullity_p": 2,
+        "active_vars": 24,
+        "z3_status": "UNSAT",
+        "key_ene": "HESAMEREGIONH",
+        "key_bc": "WEREFOUNDAN"
+      },
+      {
+        "offset": 107461,
+        "rust_status": "UNSAT",
+        "rust_reason": "F1_MODP_TRIPLE_COLLISION",
+        "nullity_p": 1,
+        "active_vars": 23,
+        "z3_status": "UNSAT",
+        "key_ene": "EREGIONHECAME",
+        "key_bc": "OUNDANUNNAM"
+      },
+      {
+        "offset": 136367,
+        "rust_status": "UNSAT",
+        "rust_reason": "F1_MODP_TRIPLE_COLLISION",
+        "nullity_p": 1,
+        "active_vars": 23,
+        "z3_status": "UNSAT",
+        "key_ene": "TOFTHETASKINF",
+        "key_bc": "EDTHEWOODEN"
+      },
+      {
+        "offset": 142794,
+        "rust_status": "UNSAT",
+        "rust_reason": "F1_MODP_TRIPLE_COLLISION",
+        "nullity_p": 1,
+        "active_vars": 23,
+        "z3_status": "UNSAT",
+        "key_ene": "SEWHATAPRODIG",
+        "key_bc": "ATARESPONSI"
+      },
+      {
+        "offset": 170845,
+        "rust_status": "UNSAT",
+        "rust_reason": "F1_MODP_TRIPLE_COLLISION",
+        "nullity_p": 0,
+        "active_vars": 22,
+        "z3_status": "UNSAT",
+        "key_ene": "THEMTHATTHEIR",
+        "key_bc": "LMANIPULATI"
+      },
+      {
+        "offset": 176030,
+        "rust_status": "UNSAT",
+        "rust_reason": "F1_MODP_TRIPLE_COLLISION",
+        "nullity_p": 1,
+        "active_vars": 23,
+        "z3_status": "UNSAT",
+        "key_ene": "ERYOBJECTBEIN",
+        "key_bc": "LLENDERANDI"
+      },
+      {
+        "offset": 180626,
+        "rust_status": "UNSAT",
+        "rust_reason": "F1_MODP_TRIPLE_COLLISION",
+        "nullity_p": 1,
+        "active_vars": 23,
+        "z3_status": "UNSAT",
+        "key_ene": "HESEALINGSONT",
+        "key_bc": "ERINGWASDON"
+      },
+      {
+        "offset": 185468,
+        "rust_status": "UNSAT",
+        "rust_reason": "F1_MODP_TRIPLE_COLLISION",
+        "nullity_p": 1,
+        "active_vars": 23,
+        "z3_status": "UNSAT",
+        "key_ene": "HROWNASIDETHE",
+        "key_bc": "FASHIONWITH"
+      },
+      {
+        "offset": 190174,
+        "rust_status": "UNSAT",
+        "rust_reason": "F1_MODP_TRIPLE_COLLISION",
+        "nullity_p": 1,
+        "active_vars": 23,
+        "z3_status": "UNSAT",
+        "key_ene": "WANDRATHERBEW",
+        "key_bc": "INTHEPASTWE"
+      }
+    ]
+  },
+  "carter_vol1_reversed_joint": {
+    "vig": {
+      "mode": "vig",
+      "use_ene": true,
+      "use_bc": true,
+      "start": 0,
+      "end": 261584,
+      "windows": 261584,
+      "threads": 2,
+      "max_nodes": 2000000,
+      "elapsed_sec": 0.0181,
+      "sat": 0,
+      "unsat": 261584,
+      "unknown": 0,
+      "total_nodes": 0,
+      "reasons": {
+        "F0_DOUBLE_ZERO": 35073,
+        "F0_PAIR_COLLISION": 226495,
+        "F1_MODP_TRIPLE_COLLISION": 16,
+        "F2_MOD2_INCONSISTENT": 0,
+        "F2_MOD2_IMBALANCED": 0,
+        "S_EXHAUSTED": 0,
+        "UNKNOWN_NODE_LIMIT": 0
+      },
+      "nullity_p_hist": {
+        "0": 6,
+        "1": 8,
+        "2": 2
+      },
+      "sat_hits": [],
+      "unknown_sample": []
+    },
+    "beau": {
+      "mode": "beau",
+      "use_ene": true,
+      "use_bc": true,
+      "start": 0,
+      "end": 261584,
+      "windows": 261584,
+      "threads": 2,
+      "max_nodes": 2000000,
+      "elapsed_sec": 0.0202,
+      "sat": 0,
+      "unsat": 261584,
+      "unknown": 0,
+      "total_nodes": 0,
+      "reasons": {
+        "F0_DOUBLE_ZERO": 107302,
+        "F0_PAIR_COLLISION": 153728,
+        "F1_MODP_TRIPLE_COLLISION": 554,
+        "F2_MOD2_INCONSISTENT": 0,
+        "F2_MOD2_IMBALANCED": 0,
+        "S_EXHAUSTED": 0,
+        "UNKNOWN_NODE_LIMIT": 0
+      },
+      "nullity_p_hist": {
+        "0": 289,
+        "1": 235,
+        "2": 27,
+        "3": 3
+      },
+      "sat_hits": [],
+      "unknown_sample": []
+    },
+    "var": {
+      "mode": "var",
+      "use_ene": true,
+      "use_bc": true,
+      "start": 0,
+      "end": 261584,
+      "windows": 261584,
+      "threads": 2,
+      "max_nodes": 2000000,
+      "elapsed_sec": 0.0182,
+      "sat": 0,
+      "unsat": 261584,
+      "unknown": 0,
+      "total_nodes": 0,
+      "reasons": {
+        "F0_DOUBLE_ZERO": 128178,
+        "F0_PAIR_COLLISION": 133389,
+        "F1_MODP_TRIPLE_COLLISION": 16,
+        "F2_MOD2_INCONSISTENT": 1,
+        "F2_MOD2_IMBALANCED": 0,
+        "S_EXHAUSTED": 0,
+        "UNKNOWN_NODE_LIMIT": 0
+      },
+      "nullity_p_hist": {
+        "0": 9,
+        "1": 5,
+        "2": 3
+      },
+      "sat_hits": [],
+      "unknown_sample": []
+    }
+  },
+  "planted_20_bc_ene_domains": {
+    "cases": 20,
+    "bc_sat": 20,
+    "total_ene_slots": 260,
+    "forced_slots": 19,
+    "forced_correct": 19,
+    "mean_feasible_domain": 20.4769,
+    "mean_excluded_domain": 4.9808,
+    "mean_unknown_domain": 0.5423,
+    "true_ene_feasible": 254,
+    "true_ene_excluded": 0,
+    "true_ene_unknown": 6,
+    "windows_all13_true_ene_feasible": 16,
+    "per_case": [
+      {
+        "case": 0,
+        "forced": 1,
+        "forced_correct": 1,
+        "mean_excl_per_slot": 4.62,
+        "all13_true_feasible": false
+      },
+      {
+        "case": 1,
+        "forced": 0,
+        "forced_correct": 0,
+        "mean_excl_per_slot": 2.77,
+        "all13_true_feasible": true
+      },
+      {
+        "case": 2,
+        "forced": 1,
+        "forced_correct": 1,
+        "mean_excl_per_slot": 5.23,
+        "all13_true_feasible": false
+      },
+      {
+        "case": 3,
+        "forced": 3,
+        "forced_correct": 3,
+        "mean_excl_per_slot": 8.92,
+        "all13_true_feasible": true
+      },
+      {
+        "case": 4,
+        "forced": 0,
+        "forced_correct": 0,
+        "mean_excl_per_slot": 1.85,
+        "all13_true_feasible": true
+      },
+      {
+        "case": 5,
+        "forced": 0,
+        "forced_correct": 0,
+        "mean_excl_per_slot": 3.23,
+        "all13_true_feasible": true
+      },
+      {
+        "case": 6,
+        "forced": 1,
+        "forced_correct": 1,
+        "mean_excl_per_slot": 5.31,
+        "all13_true_feasible": true
+      },
+      {
+        "case": 7,
+        "forced": 0,
+        "forced_correct": 0,
+        "mean_excl_per_slot": 2.38,
+        "all13_true_feasible": true
+      },
+      {
+        "case": 8,
+        "forced": 0,
+        "forced_correct": 0,
+        "mean_excl_per_slot": 3.92,
+        "all13_true_feasible": true
+      },
+      {
+        "case": 9,
+        "forced": 0,
+        "forced_correct": 0,
+        "mean_excl_per_slot": 4.08,
+        "all13_true_feasible": true
+      },
+      {
+        "case": 10,
+        "forced": 0,
+        "forced_correct": 0,
+        "mean_excl_per_slot": 2.54,
+        "all13_true_feasible": false
+      },
+      {
+        "case": 11,
+        "forced": 0,
+        "forced_correct": 0,
+        "mean_excl_per_slot": 4.38,
+        "all13_true_feasible": true
+      },
+      {
+        "case": 12,
+        "forced": 1,
+        "forced_correct": 1,
+        "mean_excl_per_slot": 5.69,
+        "all13_true_feasible": true
+      },
+      {
+        "case": 13,
+        "forced": 1,
+        "forced_correct": 1,
+        "mean_excl_per_slot": 5.08,
+        "all13_true_feasible": true
+      },
+      {
+        "case": 14,
+        "forced": 4,
+        "forced_correct": 4,
+        "mean_excl_per_slot": 10.38,
+        "all13_true_feasible": true
+      },
+      {
+        "case": 15,
+        "forced": 2,
+        "forced_correct": 2,
+        "mean_excl_per_slot": 6.23,
+        "all13_true_feasible": true
+      },
+      {
+        "case": 16,
+        "forced": 0,
+        "forced_correct": 0,
+        "mean_excl_per_slot": 4.15,
+        "all13_true_feasible": true
+      },
+      {
+        "case": 17,
+        "forced": 1,
+        "forced_correct": 1,
+        "mean_excl_per_slot": 5.85,
+        "all13_true_feasible": false
+      },
+      {
+        "case": 18,
+        "forced": 2,
+        "forced_correct": 2,
+        "mean_excl_per_slot": 6.77,
+        "all13_true_feasible": true
+      },
+      {
+        "case": 19,
+        "forced": 2,
+        "forced_correct": 2,
+        "mean_excl_per_slot": 6.23,
+        "all13_true_feasible": true
+      }
+    ]
+  },
+  "elapsed_sec": 22.824
+}

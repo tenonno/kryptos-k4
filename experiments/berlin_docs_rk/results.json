@@ -1,0 +1,292 @@
+{
+ "seed": 2026120841,
+ "texts": {
+  "reagan_1987": {
+   "chars": 12595,
+   "positive_controls": [
+    {
+     "truth": {
+      "start": 865,
+      "map_id": 19,
+      "mode": "beau",
+      "d": 11,
+      "alphabet": "YEOTXJZHRMBUFCLQDKGAPWVNSI"
+     },
+     "recovered": true,
+     "total_sat": 1
+    },
+    {
+     "truth": {
+      "start": 8158,
+      "map_id": 90,
+      "mode": "beau",
+      "d": 14,
+      "alphabet": "RKVUFLQWJHIBYMACSGEOTZPDXN"
+     },
+     "recovered": true,
+     "total_sat": 1
+    }
+   ],
+   "k4": {
+    "windows_per_map": 12499,
+    "total_elapsed_sec": 0.2353,
+    "total_sat": 0,
+    "total_unsat": 3449724,
+    "total_unknown": 0,
+    "total_nodes": 147,
+    "sat_jobs": []
+   },
+   "shuffles": {
+    "n": 50,
+    "with_sat": 0,
+    "total_sat": 0
+   }
+  },
+  "schabowski_de_1989": {
+   "chars": 2784,
+   "positive_controls": [
+    {
+     "truth": {
+      "start": 1679,
+      "map_id": 8,
+      "mode": "vig",
+      "d": 5,
+      "alphabet": "MQGJIWYTLHEBPZUNXKCSOFDRVA"
+     },
+     "recovered": true,
+     "total_sat": 1
+    },
+    {
+     "truth": {
+      "start": 236,
+      "map_id": 70,
+      "mode": "vig",
+      "d": 11,
+      "alphabet": "JERZYABWQKOHSLFCIUGXPNTDMV"
+     },
+     "recovered": true,
+     "total_sat": 1
+    }
+   ],
+   "k4": {
+    "windows_per_map": 2688,
+    "total_elapsed_sec": 0.0516,
+    "total_sat": 0,
+    "total_unsat": 741888,
+    "total_unknown": 0,
+    "total_nodes": 0,
+    "sat_jobs": []
+   },
+   "shuffles": {
+    "n": 50,
+    "with_sat": 0,
+    "total_sat": 0
+   }
+  },
+  "schabowski_de_1989_umlaut_digraph": {
+   "chars": 2843,
+   "positive_controls": [
+    {
+     "truth": {
+      "start": 2147,
+      "map_id": 0,
+      "mode": "beau",
+      "d": 1,
+      "alphabet": "BGXNIACJOVMPYWLTDSUQFHRZKE"
+     },
+     "recovered": true,
+     "total_sat": 1
+    },
+    {
+     "truth": {
+      "start": 1488,
+      "map_id": 14,
+      "mode": "beau",
+      "d": 24,
+      "alphabet": "YTKWIUVERSNLJMQGZHPAXCFOBD"
+     },
+     "recovered": true,
+     "total_sat": 1
+    }
+   ],
+   "k4": {
+    "windows_per_map": 2747,
+    "total_elapsed_sec": 0.0524,
+    "total_sat": 0,
+    "total_unsat": 758172,
+    "total_unknown": 0,
+    "total_nodes": 0,
+    "sat_jobs": []
+   },
+   "shuffles": {
+    "n": 50,
+    "with_sat": 0,
+    "total_sat": 0
+   }
+  },
+  "schabowski_en_excerpt": {
+   "chars": 1945,
+   "positive_controls": [
+    {
+     "truth": {
+      "start": 373,
+      "map_id": 6,
+      "mode": "var",
+      "d": 18,
+      "alphabet": "HGPKBFROQYENSMIWJCLTDUXVAZ"
+     },
+     "recovered": true,
+     "total_sat": 1
+    },
+    {
+     "truth": {
+      "start": 1091,
+      "map_id": 12,
+      "mode": "beau",
+      "d": 6,
+      "alphabet": "SZTKFWOJANGXQLHCDRVBUPIMEY"
+     },
+     "recovered": true,
+     "total_sat": 1
+    }
+   ],
+   "k4": {
+    "windows_per_map": 1849,
+    "total_elapsed_sec": 0.037,
+    "total_sat": 0,
+    "total_unsat": 510324,
+    "total_unknown": 0,
+    "total_nodes": 0,
+    "sat_jobs": []
+   },
+   "shuffles": {
+    "n": 50,
+    "with_sat": 0,
+    "total_sat": 0
+   }
+  },
+  "kennedy_1963": {
+   "chars": 2825,
+   "positive_controls": [
+    {
+     "truth": {
+      "start": 1319,
+      "map_id": 66,
+      "mode": "vig",
+      "d": 21,
+      "alphabet": "MDZNWHEQTRJKLOBSPXGYIVFUAC"
+     },
+     "recovered": true,
+     "total_sat": 1
+    },
+    {
+     "truth": {
+      "start": 1273,
+      "map_id": 59,
+      "mode": "vig",
+      "d": 9,
+      "alphabet": "MZKQICRWFOAESDGJHVPTBYLNUX"
+     },
+     "recovered": true,
+     "total_sat": 1
+    }
+   ],
+   "k4": {
+    "windows_per_map": 2729,
+    "total_elapsed_sec": 0.0549,
+    "total_sat": 0,
+    "total_unsat": 753204,
+    "total_unknown": 0,
+    "total_nodes": 0,
+    "sat_jobs": []
+   },
+   "shuffles": {
+    "n": 50,
+    "with_sat": 0,
+    "total_sat": 0
+   }
+  },
+  "schabowski_note_de_1989": {
+   "chars": 819,
+   "positive_controls": [
+    {
+     "truth": {
+      "start": 467,
+      "map_id": 81,
+      "mode": "var",
+      "d": 0,
+      "alphabet": "OZVCXAMBNJQPGHSDUKRLIETFWY"
+     },
+     "recovered": true,
+     "total_sat": 1
+    },
+    {
+     "truth": {
+      "start": 66,
+      "map_id": 47,
+      "mode": "var",
+      "d": 1,
+      "alphabet": "QOLSTUAYRICNKEFHJMDZGXVPBW"
+     },
+     "recovered": true,
+     "total_sat": 1
+    }
+   ],
+   "k4": {
+    "windows_per_map": 723,
+    "total_elapsed_sec": 0.0142,
+    "total_sat": 0,
+    "total_unsat": 199548,
+    "total_unknown": 0,
+    "total_nodes": 0,
+    "sat_jobs": []
+   },
+   "shuffles": {
+    "n": 50,
+    "with_sat": 0,
+    "total_sat": 0
+   }
+  },
+  "schabowski_note_de_1989_umlaut_digraph": {
+   "chars": 840,
+   "positive_controls": [
+    {
+     "truth": {
+      "start": 456,
+      "map_id": 29,
+      "mode": "var",
+      "d": 8,
+      "alphabet": "WHJQFANDYGLUSMCKPRTBEXZVIO"
+     },
+     "recovered": true,
+     "total_sat": 1
+    },
+    {
+     "truth": {
+      "start": 226,
+      "map_id": 4,
+      "mode": "vig",
+      "d": 19,
+      "alphabet": "MPVKTUQOWBXAFRDJYIZCHGLNES"
+     },
+     "recovered": true,
+     "total_sat": 1
+    }
+   ],
+   "k4": {
+    "windows_per_map": 744,
+    "total_elapsed_sec": 0.0145,
+    "total_sat": 0,
+    "total_unsat": 205344,
+    "total_unknown": 0,
+    "total_nodes": 0,
+    "sat_jobs": []
+   },
+   "shuffles": {
+    "n": 50,
+    "with_sat": 0,
+    "total_sat": 0
+   }
+  }
+ }
+}

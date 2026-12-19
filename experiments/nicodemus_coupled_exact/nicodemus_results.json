@@ -1,0 +1,117 @@
+{
+  "aca_worked_example": {
+    "pdf_exists": true,
+    "pdf_bytes": 61530,
+    "pdf_sha256_prefix": "84775c5e32982f19",
+    "plaintext": "THEEARLYBIRDGETSTHEWORM",
+    "keyword": "CAT",
+    "expected_ct": "HAYREVGNKIXKUWMTWMUGTAH",
+    "computed_ct": "HAYREVGNKIXKUWMTWMUGTAH",
+    "exact_23_of_23": true,
+    "roundtrip_exact": true
+  },
+  "tiny_alphabet_oracle": {
+    "m_size": 4,
+    "w": 4,
+    "n": 11,
+    "unconstrained_cols": [
+      1
+    ],
+    "full_keywords_enumerated": 256,
+    "total_bf_checks": 768,
+    "bf_feasible_order_mode_pairs": 1,
+    "dp_feasible_order_mode_pairs": 1,
+    "exact_set_equality": true,
+    "true_repeated_key_found": true
+  },
+  "synthetic_97char_positives": [
+    {
+      "name": "pos1_w8_canonical_STD_STD_Vig",
+      "width": 8,
+      "ragged_rem": 1,
+      "keyword": "QZZXABBA",
+      "is_canonical": true,
+      "setting": "STD/STD/Vig",
+      "total_hits_across_w8_10": 2,
+      "true_key_recovered": true,
+      "unknown_73_exact": 73,
+      "reenc_97_ok": true,
+      "elapsed_s": 0.147
+    },
+    {
+      "name": "pos2_w9_ext_KRY_STD_VarBeau",
+      "width": 9,
+      "ragged_rem": 7,
+      "keyword": "MKKPPZAAQ",
+      "is_canonical": false,
+      "setting": "KRYPTOS/STD/VarBeau",
+      "total_hits_across_w8_10": 1,
+      "true_key_recovered": true,
+      "unknown_73_exact": 73,
+      "reenc_97_ok": true,
+      "elapsed_s": 0.146
+    },
+    {
+      "name": "pos3_w10_ext_STD_KRY_Beau",
+      "width": 10,
+      "ragged_rem": 7,
+      "keyword": "YRRTTKOOZZ",
+      "is_canonical": false,
+      "setting": "STD/KRYPTOS/Beau",
+      "total_hits_across_w8_10": 1,
+      "true_key_recovered": true,
+      "unknown_73_exact": 73,
+      "reenc_97_ok": true,
+      "elapsed_s": 0.16
+    }
+  ],
+  "real_k4_coupled_nicodemus_w8_10": {
+    "elapsed_s": 0.144,
+    "total_hits": 0,
+    "per_width": [
+      {
+        "width": 8,
+        "counted_orders": 40320,
+        "canonical_evals": 40320,
+        "extension_evals": 443520,
+        "col_consistent_canonical": 0,
+        "col_consistent_extension": 0,
+        "canonical_hits": 0,
+        "extension_hits": 0,
+        "elapsed_s": 0.002
+      },
+      {
+        "width": 9,
+        "counted_orders": 362880,
+        "canonical_evals": 362880,
+        "extension_evals": 3991680,
+        "col_consistent_canonical": 0,
+        "col_consistent_extension": 0,
+        "canonical_hits": 0,
+        "extension_hits": 0,
+        "elapsed_s": 0.014
+      },
+      {
+        "width": 10,
+        "counted_orders": 3628800,
+        "canonical_evals": 3628800,
+        "extension_evals": 39916800,
+        "col_consistent_canonical": 0,
+        "col_consistent_extension": 0,
+        "canonical_hits": 0,
+        "extension_hits": 0,
+        "elapsed_s": 0.128
+      }
+    ],
+    "hits": []
+  },
+  "totals": {
+    "counted_orders": 4032000,
+    "canonical_evals": 4032000,
+    "extension_evals": 44352000,
+    "total_evals": 48384000,
+    "canonical_hits": 0,
+    "extension_hits": 0
+  },
+  "total_elapsed_s": 0.66
+}

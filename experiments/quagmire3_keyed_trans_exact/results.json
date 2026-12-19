@@ -1,0 +1,494 @@
+{
+  "experiment": "quagmire3_keyed_trans_exact",
+  "catalog_alphabets_sha256": "26e9577c5ebbe23f",
+  "threads_used": 4,
+  "total_elapsed_sec": 48.76,
+  "scope": {
+    "part_a_settings": 122062623760,
+    "part_b_alphabets": 79,
+    "part_b_new_alphabets_excl_std_kry": 77,
+    "part_b_w_range": [
+      8,
+      14
+    ],
+    "part_b_column_orders_per_setting": 93928262400,
+    "periods": [
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+    ],
+    "holdout_short_periods": [
+      2,
+      3,
+      4
+    ]
+  },
+  "oracles": {
+    "part_a_oracle": {
+      "alphas": 120,
+      "perms": 60,
+      "holdout_survivors": 0,
+      "max_bc": 0,
+      "full24_survivors": 0,
+      "discrepancies": 0,
+      "passed": true
+    },
+    "part_b_oracle_w5": {
+      "alphas": 10,
+      "perms": 120,
+      "holdout_survivors": 0,
+      "max_bc": 0,
+      "full24_survivors": 0,
+      "discrepancies": 0,
+      "passed": true
+    }
+  },
+  "blind_planted_positives": {
+    "part_a_planted": [
+      {
+        "label": "planted_a1",
+        "rep_word": "ANALYZABLE",
+        "trans_name": "col_w7_6012453",
+        "p": 3,
+        "beau": false,
+        "trans_sub": false,
+        "elapsed_sec": 0.8012,
+        "holdout_ene_survivors": 1,
+        "holdout_bc11_exact": 1,
+        "full24_total_survivors": 4,
+        "recovered_exact": true
+      },
+      {
+        "label": "planted_a2",
+        "rep_word": "OUTWIT",
+        "trans_name": "col_w6_320451_inv",
+        "p": 4,
+        "beau": true,
+        "trans_sub": true,
+        "elapsed_sec": 0.7038,
+        "holdout_ene_survivors": 79,
+        "holdout_bc11_exact": 0,
+        "full24_total_survivors": 16,
+        "recovered_exact": true
+      },
+      {
+        "label": "planted_a3",
+        "rep_word": "CANNONBALL",
+        "trans_name": "amsco_w6_s2_chk_451302_inv",
+        "p": 8,
+        "beau": true,
+        "trans_sub": false,
+        "elapsed_sec": 0.7564,
+        "holdout_ene_survivors": 0,
+        "holdout_bc11_exact": 0,
+        "full24_total_survivors": 2,
+        "recovered_exact": true
+      },
+      {
+        "label": "planted_a4",
+        "rep_word": "BEGAZING",
+        "trans_name": "col_w7_5203416_inv",
+        "p": 10,
+        "beau": false,
+        "trans_sub": true,
+        "elapsed_sec": 0.771,
+        "holdout_ene_survivors": 0,
+        "holdout_bc11_exact": 0,
+        "full24_total_survivors": 2,
+        "recovered_exact": true
+      }
+    ],
+    "part_b_planted": [
+      {
+        "label": "planted_b1",
+        "rep_word": "CHAMBER",
+        "w": 11,
+        "p": 3,
+        "beau": false,
+        "trans_sub": false,
+        "inv": false,
+        "elapsed_sec": 3.8189,
+        "holdout_ene_survivors": 1,
+        "holdout_bc11_exact": 1,
+        "full24_total_survivors": 4,
+        "capped_jobs": 0,
+        "recovered_exact": true
+      },
+      {
+        "label": "planted_b2",
+        "rep_word": "SUBTLE",
+        "w": 13,
+        "p": 4,
+        "beau": true,
+        "trans_sub": true,
+        "inv": true,
+        "elapsed_sec": 3.9134,
+        "holdout_ene_survivors": 4838416,
+        "holdout_bc11_exact": 8640,
+        "full24_total_survivors": 25920,
+        "capped_jobs": 0,
+        "recovered_exact": true
+      },
+      {
+        "label": "planted_b3",
+        "rep_word": "Q",
+        "w": 10,
+        "p": 8,
+        "beau": true,
+        "trans_sub": false,
+        "inv": true,
+        "elapsed_sec": 3.8506,
+        "holdout_ene_survivors": 8,
+        "holdout_bc11_exact": 0,
+        "full24_total_survivors": 192,
+        "capped_jobs": 0,
+        "recovered_exact": true
+      },
+      {
+        "label": "planted_b4",
+        "rep_word": "WEEST",
+        "w": 12,
+        "p": 10,
+        "beau": false,
+        "trans_sub": true,
+        "inv": false,
+        "elapsed_sec": 3.9398,
+        "holdout_ene_survivors": 2,
+        "holdout_bc11_exact": 0,
+        "full24_total_survivors": 1,
+        "capped_jobs": 0,
+        "recovered_exact": true
+      }
+    ],
+    "all_8_recovered_exact": true
+  },
+  "real_k4": {
+    "part_a": {
+      "elapsed_sec": 0.7251,
+      "holdout_p2_4_ene_survivors": 0,
+      "holdout_p2_4_first_rep_bc_matches": -1,
+      "holdout_p2_4_max_bc_matches": 0,
+      "holdout_p2_4_bc11_exact": 0,
+      "full24_survivors_by_p_2_to_12": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "full24_total_survivors": 0,
+      "best_unknown_bigram_ll": null,
+      "verified_witnesses": []
+    },
+    "part_b": {
+      "elapsed_sec": 4.0284,
+      "total_nodes_holdout": 163110925,
+      "total_nodes_full24": 789695764,
+      "capped_jobs": 0,
+      "holdout_p2_4_ene_survivors": 5,
+      "holdout_p2_4_first_rep_bc_matches": 1,
+      "holdout_p2_4_max_bc_matches": 1,
+      "holdout_p2_4_bc11_exact": 0,
+      "full24_survivors_by_p_2_to_12": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "full24_total_survivors": 0,
+      "best_unknown_bigram_ll": null,
+      "verified_witnesses": []
+    }
+  },
+  "shuffle_negative_controls": {
+    "n_shuffles": 5,
+    "seed": 2026120797,
+    "part_a_mean_full24": 0.0,
+    "part_b_mean_full24": 0.0,
+    "part_a_max_holdout_bc": 0,
+    "part_b_max_holdout_bc": 1,
+    "shuffles": [
+      {
+        "shuffle_id": 1,
+        "part_a": {
+          "elapsed_sec": 0.8276,
+          "holdout_p2_4_ene_survivors": 0,
+          "holdout_p2_4_first_rep_bc_matches": -1,
+          "holdout_p2_4_max_bc_matches": 0,
+          "holdout_p2_4_bc11_exact": 0,
+          "full24_survivors_by_p_2_to_12": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "full24_total_survivors": 0,
+          "best_unknown_bigram_ll": null,
+          "verified_witnesses": []
+        },
+        "part_b": {
+          "elapsed_sec": 3.9587,
+          "total_nodes_holdout": 161907910,
+          "total_nodes_full24": 791049178,
+          "capped_jobs": 0,
+          "holdout_p2_4_ene_survivors": 3,
+          "holdout_p2_4_first_rep_bc_matches": 1,
+          "holdout_p2_4_max_bc_matches": 1,
+          "holdout_p2_4_bc11_exact": 0,
+          "full24_survivors_by_p_2_to_12": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "full24_total_survivors": 0,
+          "best_unknown_bigram_ll": null,
+          "verified_witnesses": []
+        }
+      },
+      {
+        "shuffle_id": 2,
+        "part_a": {
+          "elapsed_sec": 0.826,
+          "holdout_p2_4_ene_survivors": 0,
+          "holdout_p2_4_first_rep_bc_matches": -1,
+          "holdout_p2_4_max_bc_matches": 0,
+          "holdout_p2_4_bc11_exact": 0,
+          "full24_survivors_by_p_2_to_12": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "full24_total_survivors": 0,
+          "best_unknown_bigram_ll": null,
+          "verified_witnesses": []
+        },
+        "part_b": {
+          "elapsed_sec": 3.9003,
+          "total_nodes_holdout": 160820738,
+          "total_nodes_full24": 788188946,
+          "capped_jobs": 0,
+          "holdout_p2_4_ene_survivors": 5,
+          "holdout_p2_4_first_rep_bc_matches": 1,
+          "holdout_p2_4_max_bc_matches": 1,
+          "holdout_p2_4_bc11_exact": 0,
+          "full24_survivors_by_p_2_to_12": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "full24_total_survivors": 0,
+          "best_unknown_bigram_ll": null,
+          "verified_witnesses": []
+        }
+      },
+      {
+        "shuffle_id": 3,
+        "part_a": {
+          "elapsed_sec": 0.7935,
+          "holdout_p2_4_ene_survivors": 0,
+          "holdout_p2_4_first_rep_bc_matches": -1,
+          "holdout_p2_4_max_bc_matches": 0,
+          "holdout_p2_4_bc11_exact": 0,
+          "full24_survivors_by_p_2_to_12": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "full24_total_survivors": 0,
+          "best_unknown_bigram_ll": null,
+          "verified_witnesses": []
+        },
+        "part_b": {
+          "elapsed_sec": 4.0742,
+          "total_nodes_holdout": 161013577,
+          "total_nodes_full24": 804269396,
+          "capped_jobs": 0,
+          "holdout_p2_4_ene_survivors": 11,
+          "holdout_p2_4_first_rep_bc_matches": 1,
+          "holdout_p2_4_max_bc_matches": 1,
+          "holdout_p2_4_bc11_exact": 0,
+          "full24_survivors_by_p_2_to_12": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "full24_total_survivors": 0,
+          "best_unknown_bigram_ll": null,
+          "verified_witnesses": []
+        }
+      },
+      {
+        "shuffle_id": 4,
+        "part_a": {
+          "elapsed_sec": 0.8789,
+          "holdout_p2_4_ene_survivors": 0,
+          "holdout_p2_4_first_rep_bc_matches": -1,
+          "holdout_p2_4_max_bc_matches": 0,
+          "holdout_p2_4_bc11_exact": 0,
+          "full24_survivors_by_p_2_to_12": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "full24_total_survivors": 0,
+          "best_unknown_bigram_ll": null,
+          "verified_witnesses": []
+        },
+        "part_b": {
+          "elapsed_sec": 3.9686,
+          "total_nodes_holdout": 160351576,
+          "total_nodes_full24": 795551995,
+          "capped_jobs": 0,
+          "holdout_p2_4_ene_survivors": 4,
+          "holdout_p2_4_first_rep_bc_matches": 0,
+          "holdout_p2_4_max_bc_matches": 0,
+          "holdout_p2_4_bc11_exact": 0,
+          "full24_survivors_by_p_2_to_12": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "full24_total_survivors": 0,
+          "best_unknown_bigram_ll": null,
+          "verified_witnesses": []
+        }
+      },
+      {
+        "shuffle_id": 5,
+        "part_a": {
+          "elapsed_sec": 0.8337,
+          "holdout_p2_4_ene_survivors": 0,
+          "holdout_p2_4_first_rep_bc_matches": -1,
+          "holdout_p2_4_max_bc_matches": 0,
+          "holdout_p2_4_bc11_exact": 0,
+          "full24_survivors_by_p_2_to_12": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "full24_total_survivors": 0,
+          "best_unknown_bigram_ll": null,
+          "verified_witnesses": []
+        },
+        "part_b": {
+          "elapsed_sec": 3.8805,
+          "total_nodes_holdout": 161734603,
+          "total_nodes_full24": 788042376,
+          "capped_jobs": 0,
+          "holdout_p2_4_ene_survivors": 2,
+          "holdout_p2_4_first_rep_bc_matches": 0,
+          "holdout_p2_4_max_bc_matches": 0,
+          "holdout_p2_4_bc11_exact": 0,
+          "full24_survivors_by_p_2_to_12": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "full24_total_survivors": 0,
+          "best_unknown_bigram_ll": null,
+          "verified_witnesses": []
+        }
+      }
+    ]
+  }
+}

@@ -1,0 +1,999 @@
+{
+  "elapsed_s": 30.879,
+  "synthetic_24": [
+    {
+      "id": "SYN_01",
+      "truth_config": "STD/vigenere/p=2/reset/T=E/s0=0",
+      "mode_a_stats": {
+        "configs_total": 2268,
+        "bc_slot_consistent": 1190,
+        "bc_free_0": 1149,
+        "bc_free_1": 34,
+        "bc_free_2": 5,
+        "bc_free_ge3_unexpanded": 2,
+        "fulltext_consistent_candidates": 3768
+      },
+      "mode_a_top1": {
+        "score_unk73": -2.0296,
+        "ioc_unk73": 0.062,
+        "config": "STD/vigenere/p=2/reset/T=E/s0=0",
+        "key_str": "EZ",
+        "en_match_13": 13,
+        "unk_match_73": 73
+      },
+      "mode_b_stats": {
+        "configs_total": 2268,
+        "joint24_slot_consistent": 31,
+        "joint24_free_0": 31,
+        "joint24_free_1": 0,
+        "joint24_free_2": 0,
+        "joint24_free_3": 0,
+        "joint24_free_ge4": 0,
+        "fulltext_24_exact_survivors": 20
+      },
+      "mode_b_top1_unk_match_73": 73
+    },
+    {
+      "id": "SYN_02",
+      "truth_config": "KRYPTOS/beaufort/p=3/hold/T=T/s0=0",
+      "mode_a_stats": {
+        "configs_total": 2268,
+        "bc_slot_consistent": 545,
+        "bc_free_0": 517,
+        "bc_free_1": 26,
+        "bc_free_2": 2,
+        "bc_free_ge3_unexpanded": 0,
+        "fulltext_consistent_candidates": 1067
+      },
+      "mode_a_top1": {
+        "score_unk73": -1.9916,
+        "ioc_unk73": 0.0628,
+        "config": "KRYPTOS/beaufort/p=3/hold/T=T/s0=0",
+        "key_str": "PVT",
+        "en_match_13": 13,
+        "unk_match_73": 73
+      },
+      "mode_b_stats": {
+        "configs_total": 2268,
+        "joint24_slot_consistent": 20,
+        "joint24_free_0": 20,
+        "joint24_free_1": 0,
+        "joint24_free_2": 0,
+        "joint24_free_3": 0,
+        "joint24_free_ge4": 0,
+        "fulltext_24_exact_survivors": 18
+      },
+      "mode_b_top1_unk_match_73": 73
+    },
+    {
+      "id": "SYN_03",
+      "truth_config": "STD/vigenere/p=3/double/T=AEIOU/s0=0",
+      "mode_a_stats": {
+        "configs_total": 2268,
+        "bc_slot_consistent": 425,
+        "bc_free_0": 407,
+        "bc_free_1": 18,
+        "bc_free_2": 0,
+        "bc_free_ge3_unexpanded": 0,
+        "fulltext_consistent_candidates": 936
+      },
+      "mode_a_top1": {
+        "score_unk73": -1.6834,
+        "ioc_unk73": 0.0753,
+        "config": "STD/vigenere/p=3/double/T=AEIOU/s0=0",
+        "key_str": "EUK",
+        "en_match_13": 13,
+        "unk_match_73": 73
+      },
+      "mode_b_stats": {
+        "configs_total": 2268,
+        "joint24_slot_consistent": 15,
+        "joint24_free_0": 15,
+        "joint24_free_1": 0,
+        "joint24_free_2": 0,
+        "joint24_free_3": 0,
+        "joint24_free_ge4": 0,
+        "fulltext_24_exact_survivors": 27
+      },
+      "mode_b_top1_unk_match_73": 73
+    },
+    {
+      "id": "SYN_04",
+      "truth_config": "KRYPTOS/vigenere/p=4/reset/T=AEIOU/s0=0",
+      "mode_a_stats": {
+        "configs_total": 2268,
+        "bc_slot_consistent": 26,
+        "bc_free_0": 17,
+        "bc_free_1": 3,
+        "bc_free_2": 4,
+        "bc_free_ge3_unexpanded": 2,
+        "fulltext_consistent_candidates": 4204
+      },
+      "mode_a_top1": {
+        "score_unk73": -1.7186,
+        "ioc_unk73": 0.0727,
+        "config": "KRYPTOS/vigenere/p=6/reset/T=AEIOU/s0=5",
+        "key_str": "CCYKCN",
+        "en_match_13": 13,
+        "unk_match_73": 72
+      },
+      "mode_b_stats": {
+        "configs_total": 2268,
+        "joint24_slot_consistent": 35,
+        "joint24_free_0": 6,
+        "joint24_free_1": 13,
+        "joint24_free_2": 10,
+        "joint24_free_3": 5,
+        "joint24_free_ge4": 1,
+        "fulltext_24_exact_survivors": 134884
+      },
+      "mode_b_top1_unk_match_73": 60
+    },
+    {
+      "id": "SYN_05",
+      "truth_config": "STD/beaufort/p=4/hold/T=L/s0=0",
+      "mode_a_stats": {
+        "configs_total": 2268,
+        "bc_slot_consistent": 26,
+        "bc_free_0": 26,
+        "bc_free_1": 0,
+        "bc_free_2": 0,
+        "bc_free_ge3_unexpanded": 0,
+        "fulltext_consistent_candidates": 90
+      },
+      "mode_a_top1": {
+        "score_unk73": -1.8789,
+        "ioc_unk73": 0.0639,
+        "config": "STD/beaufort/p=4/hold/T=L/s0=0",
+        "key_str": "CTSZ",
+        "en_match_13": 13,
+        "unk_match_73": 73
+      },
+      "mode_b_stats": {
+        "configs_total": 2268,
+        "joint24_slot_consistent": 20,
+        "joint24_free_0": 20,
+        "joint24_free_1": 0,
+        "joint24_free_2": 0,
+        "joint24_free_3": 0,
+        "joint24_free_ge4": 0,
+        "fulltext_24_exact_survivors": 12
+      },
+      "mode_b_top1_unk_match_73": 73
+    },
+    {
+      "id": "SYN_06",
+      "truth_config": "KRYPTOS/beaufort/p=4/double/T=R/s0=0",
+      "mode_a_stats": {
+        "configs_total": 2268,
+        "bc_slot_consistent": 19,
+        "bc_free_0": 18,
+        "bc_free_1": 1,
+        "bc_free_2": 0,
+        "bc_free_ge3_unexpanded": 0,
+        "fulltext_consistent_candidates": 67
+      },
+      "mode_a_top1": {
+        "score_unk73": -2.0359,
+        "ioc_unk73": 0.0594,
+        "config": "KRYPTOS/beaufort/p=4/double/T=R/s0=0",
+        "key_str": "DQTL",
+        "en_match_13": 13,
+        "unk_match_73": 73
+      },
+      "mode_b_stats": {
+        "configs_total": 2268,
+        "joint24_slot_consistent": 20,
+        "joint24_free_0": 20,
+        "joint24_free_1": 0,
+        "joint24_free_2": 0,
+        "joint24_free_3": 0,
+        "joint24_free_ge4": 0,
+        "fulltext_24_exact_survivors": 36
+      },
+      "mode_b_top1_unk_match_73": 73
+    },
+    {
+      "id": "SYN_07",
+      "truth_config": "STD/vigenere/p=5/reset/T=N/s0=0",
+      "mode_a_stats": {
+        "configs_total": 2268,
+        "bc_slot_consistent": 370,
+        "bc_free_0": 344,
+        "bc_free_1": 24,
+        "bc_free_2": 2,
+        "bc_free_ge3_unexpanded": 0,
+        "fulltext_consistent_candidates": 1103
+      },
+      "mode_a_top1": {
+        "score_unk73": -2.0296,
+        "ioc_unk73": 0.062,
+        "config": "STD/vigenere/p=5/reset/T=N/s0=0",
+        "key_str": "RUHAV",
+        "en_match_13": 13,
+        "unk_match_73": 73
+      },
+      "mode_b_stats": {
+        "configs_total": 2268,
+        "joint24_slot_consistent": 2,
+        "joint24_free_0": 2,
+        "joint24_free_1": 0,
+        "joint24_free_2": 0,
+        "joint24_free_3": 0,
+        "joint24_free_ge4": 0,
+        "fulltext_24_exact_survivors": 3
+      },
+      "mode_b_top1_unk_match_73": 73
+    },
+    {
+      "id": "SYN_08",
+      "truth_config": "KRYPTOS/vigenere/p=5/hold/T=AEIOU/s0=0",
+      "mode_a_stats": {
+        "configs_total": 2268,
+        "bc_slot_consistent": 439,
+        "bc_free_0": 413,
+        "bc_free_1": 26,
+        "bc_free_2": 0,
+        "bc_free_ge3_unexpanded": 0,
+        "fulltext_consistent_candidates": 1499
+      },
+      "mode_a_top1": {
+        "score_unk73": -1.9898,
+        "ioc_unk73": 0.0635,
+        "config": "KRYPTOS/vigenere/p=5/hold/T=AEIOU/s0=0",
+        "key_str": "SSFGT",
+        "en_match_13": 13,
+        "unk_match_73": 71
+      },
+      "mode_b_stats": {
+        "configs_total": 2268,
+        "joint24_slot_consistent": 5,
+        "joint24_free_0": 5,
+        "joint24_free_1": 0,
+        "joint24_free_2": 0,
+        "joint24_free_3": 0,
+        "joint24_free_ge4": 0,
+        "fulltext_24_exact_survivors": 20
+      },
+      "mode_b_top1_unk_match_73": 71
+    },
+    {
+      "id": "SYN_09",
+      "truth_config": "STD/beaufort/p=5/double/T=C/s0=0",
+      "mode_a_stats": {
+        "configs_total": 2268,
+        "bc_slot_consistent": 6,
+        "bc_free_0": 6,
+        "bc_free_1": 0,
+        "bc_free_2": 0,
+        "bc_free_ge3_unexpanded": 0,
+        "fulltext_consistent_candidates": 25
+      },
+      "mode_a_top1": {
+        "score_unk73": -1.6834,
+        "ioc_unk73": 0.0753,
+        "config": "STD/beaufort/p=5/double/T=C/s0=0",
+        "key_str": "GHMTU",
+        "en_match_13": 13,
+        "unk_match_73": 73
+      },
+      "mode_b_stats": {
+        "configs_total": 2268,
+        "joint24_slot_consistent": 5,
+        "joint24_free_0": 5,
+        "joint24_free_1": 0,
+        "joint24_free_2": 0,
+        "joint24_free_3": 0,
+        "joint24_free_ge4": 0,
+        "fulltext_24_exact_survivors": 10
+      },
+      "mode_b_top1_unk_match_73": 73
+    },
+    {
+      "id": "SYN_10",
+      "truth_config": "KRYPTOS/beaufort/p=6/reset/T=S/s0=0",
+      "mode_a_stats": {
+        "configs_total": 2268,
+        "bc_slot_consistent": 358,
+        "bc_free_0": 332,
+        "bc_free_1": 24,
+        "bc_free_2": 2,
+        "bc_free_ge3_unexpanded": 0,
+        "fulltext_consistent_candidates": 1900
+      },
+      "mode_a_top1": {
+        "score_unk73": -1.7852,
+        "ioc_unk73": 0.0696,
+        "config": "KRYPTOS/beaufort/p=6/reset/T=S/s0=0",
+        "key_str": "NZIQIB",
+        "en_match_13": 13,
+        "unk_match_73": 73
+      },
+      "mode_b_stats": {
+        "configs_total": 2268,
+        "joint24_slot_consistent": 1,
+        "joint24_free_0": 1,
+        "joint24_free_1": 0,
+        "joint24_free_2": 0,
+        "joint24_free_3": 0,
+        "joint24_free_ge4": 0,
+        "fulltext_24_exact_survivors": 2
+      },
+      "mode_b_top1_unk_match_73": 73
+    },
+    {
+      "id": "SYN_11",
+      "truth_config": "STD/vigenere/p=6/hold/T=E/s0=0",
+      "mode_a_stats": {
+        "configs_total": 2268,
+        "bc_slot_consistent": 23,
+        "bc_free_0": 23,
+        "bc_free_1": 0,
+        "bc_free_2": 0,
+        "bc_free_ge3_unexpanded": 0,
+        "fulltext_consistent_candidates": 33
+      },
+      "mode_a_top1": {
+        "score_unk73": -1.8789,
+        "ioc_unk73": 0.0639,
+        "config": "STD/vigenere/p=6/hold/T=E/s0=0",
+        "key_str": "MEUZXI",
+        "en_match_13": 13,
+        "unk_match_73": 73
+      },
+      "mode_b_stats": {
+        "configs_total": 2268,
+        "joint24_slot_consistent": 6,
+        "joint24_free_0": 6,
+        "joint24_free_1": 0,
+        "joint24_free_2": 0,
+        "joint24_free_3": 0,
+        "joint24_free_ge4": 0,
+        "fulltext_24_exact_survivors": 24
+      },
+      "mode_b_top1_unk_match_73": 73
+    },
+    {
+      "id": "SYN_12",
+      "truth_config": "KRYPTOS/vigenere/p=6/double/T=AEIOU/s0=0",
+      "mode_a_stats": {
+        "configs_total": 2268,
+        "bc_slot_consistent": 6,
+        "bc_free_0": 6,
+        "bc_free_1": 0,
+        "bc_free_2": 0,
+        "bc_free_ge3_unexpanded": 0,
+        "fulltext_consistent_candidates": 36
+      },
+      "mode_a_top1": {
+        "score_unk73": -2.0359,
+        "ioc_unk73": 0.0594,
+        "config": "KRYPTOS/vigenere/p=6/double/T=AEIOU/s0=0",
+        "key_str": "NCQBQR",
+        "en_match_13": 13,
+        "unk_match_73": 73
+      },
+      "mode_b_stats": {
+        "configs_total": 2268,
+        "joint24_slot_consistent": 6,
+        "joint24_free_0": 6,
+        "joint24_free_1": 0,
+        "joint24_free_2": 0,
+        "joint24_free_3": 0,
+        "joint24_free_ge4": 0,
+        "fulltext_24_exact_survivors": 36
+      },
+      "mode_b_top1_unk_match_73": 73
+    },
+    {
+      "id": "SYN_13",
+      "truth_config": "STD/beaufort/p=7/reset/T=O/s0=0",
+      "mode_a_stats": {
+        "configs_total": 2268,
+        "bc_slot_consistent": 1,
+        "bc_free_0": 1,
+        "bc_free_1": 0,
+        "bc_free_2": 0,
+        "bc_free_ge3_unexpanded": 0,
+        "fulltext_consistent_candidates": 6
+      },
+      "mode_a_top1": {
+        "score_unk73": -2.0296,
+        "ioc_unk73": 0.062,
+        "config": "STD/beaufort/p=7/reset/T=O/s0=0",
+        "key_str": "VUDZTDS",
+        "en_match_13": 13,
+        "unk_match_73": 73
+      },
+      "mode_b_stats": {
+        "configs_total": 2268,
+        "joint24_slot_consistent": 1,
+        "joint24_free_0": 1,
+        "joint24_free_1": 0,
+        "joint24_free_2": 0,
+        "joint24_free_3": 0,
+        "joint24_free_ge4": 0,
+        "fulltext_24_exact_survivors": 1
+      },
+      "mode_b_top1_unk_match_73": 73
+    },
+    {
+      "id": "SYN_14",
+      "truth_config": "KRYPTOS/beaufort/p=7/hold/T=A/s0=0",
+      "mode_a_stats": {
+        "configs_total": 2268,
+        "bc_slot_consistent": 411,
+        "bc_free_0": 393,
+        "bc_free_1": 18,
+        "bc_free_2": 0,
+        "bc_free_ge3_unexpanded": 0,
+        "fulltext_consistent_candidates": 1360
+      },
+      "mode_a_top1": {
+        "score_unk73": -1.9916,
+        "ioc_unk73": 0.0628,
+        "config": "KRYPTOS/beaufort/p=7/hold/T=A/s0=0",
+        "key_str": "OPKAEPU",
+        "en_match_13": 13,
+        "unk_match_73": 73
+      },
+      "mode_b_stats": {
+        "configs_total": 2268,
+        "joint24_slot_consistent": 7,
+        "joint24_free_0": 7,
+        "joint24_free_1": 0,
+        "joint24_free_2": 0,
+        "joint24_free_3": 0,
+        "joint24_free_ge4": 0,
+        "fulltext_24_exact_survivors": 14
+      },
+      "mode_b_top1_unk_match_73": 73
+    },
+    {
+      "id": "SYN_15",
+      "truth_config": "STD/vigenere/p=7/double/T=I/s0=0",
+      "mode_a_stats": {
+        "configs_total": 2268,
+        "bc_slot_consistent": 357,
+        "bc_free_0": 331,
+        "bc_free_1": 24,
+        "bc_free_2": 2,
+        "bc_free_ge3_unexpanded": 0,
+        "fulltext_consistent_candidates": 3678
+      },
+      "mode_a_top1": {
+        "score_unk73": -1.6751,
+        "ioc_unk73": 0.0811,
+        "config": "STD/vigenere/p=7/double/T=I/s0=0",
+        "key_str": "QWAXMVT",
+        "en_match_13": 11,
+        "unk_match_73": 63
+      },
+      "mode_b_stats": {
+        "configs_total": 2268,
+        "joint24_slot_consistent": 8,
+        "joint24_free_0": 8,
+        "joint24_free_1": 0,
+        "joint24_free_2": 0,
+        "joint24_free_3": 0,
+        "joint24_free_ge4": 0,
+        "fulltext_24_exact_survivors": 22
+      },
+      "mode_b_top1_unk_match_73": 73
+    },
+    {
+      "id": "SYN_16",
+      "truth_config": "KRYPTOS/vigenere/p=8/reset/T=T/s0=0",
+      "mode_a_stats": {
+        "configs_total": 2268,
+        "bc_slot_consistent": 438,
+        "bc_free_0": 438,
+        "bc_free_1": 0,
+        "bc_free_2": 0,
+        "bc_free_ge3_unexpanded": 0,
+        "fulltext_consistent_candidates": 481
+      },
+      "mode_a_top1": {
+        "score_unk73": -1.7852,
+        "ioc_unk73": 0.0696,
+        "config": "KRYPTOS/vigenere/p=8/reset/T=T/s0=0",
+        "key_str": "FUYOYXJV",
+        "en_match_13": 13,
+        "unk_match_73": 73
+      },
+      "mode_b_stats": {
+        "configs_total": 2268,
+        "joint24_slot_consistent": 1,
+        "joint24_free_0": 1,
+        "joint24_free_1": 0,
+        "joint24_free_2": 0,
+        "joint24_free_3": 0,
+        "joint24_free_ge4": 0,
+        "fulltext_24_exact_survivors": 1
+      },
+      "mode_b_top1_unk_match_73": 73
+    },
+    {
+      "id": "SYN_17",
+      "truth_config": "STD/beaufort/p=8/hold/T=AEIOU/s0=0",
+      "mode_a_stats": {
+        "configs_total": 2268,
+        "bc_slot_consistent": 8,
+        "bc_free_0": 8,
+        "bc_free_1": 0,
+        "bc_free_2": 0,
+        "bc_free_ge3_unexpanded": 0,
+        "fulltext_consistent_candidates": 64
+      },
+      "mode_a_top1": {
+        "score_unk73": -1.8789,
+        "ioc_unk73": 0.0639,
+        "config": "STD/beaufort/p=8/hold/T=AEIOU/s0=0",
+        "key_str": "VZPVUUFA",
+        "en_match_13": 13,
+        "unk_match_73": 73
+      },
+      "mode_b_stats": {
+        "configs_total": 2268,
+        "joint24_slot_consistent": 8,
+        "joint24_free_0": 8,
+        "joint24_free_1": 0,
+        "joint24_free_2": 0,
+        "joint24_free_3": 0,
+        "joint24_free_ge4": 0,
+        "fulltext_24_exact_survivors": 56
+      },
+      "mode_b_top1_unk_match_73": 73
+    },
+    {
+      "id": "SYN_18",
+      "truth_config": "KRYPTOS/beaufort/p=8/double/T=E/s0=0",
+      "mode_a_stats": {
+        "configs_total": 2268,
+        "bc_slot_consistent": 9,
+        "bc_free_0": 9,
+        "bc_free_1": 0,
+        "bc_free_2": 0,
+        "bc_free_ge3_unexpanded": 0,
+        "fulltext_consistent_candidates": 40
+      },
+      "mode_a_top1": {
+        "score_unk73": -2.0359,
+        "ioc_unk73": 0.0594,
+        "config": "KRYPTOS/beaufort/p=8/double/T=E/s0=0",
+        "key_str": "DIDFNTYR",
+        "en_match_13": 13,
+        "unk_match_73": 73
+      },
+      "mode_b_stats": {
+        "configs_total": 2268,
+        "joint24_slot_consistent": 8,
+        "joint24_free_0": 8,
+        "joint24_free_1": 0,
+        "joint24_free_2": 0,
+        "joint24_free_3": 0,
+        "joint24_free_ge4": 0,
+        "fulltext_24_exact_survivors": 24
+      },
+      "mode_b_top1_unk_match_73": 73
+    },
+    {
+      "id": "SYN_19",
+      "truth_config": "STD/vigenere/p=5/hold/T=X/s0=0",
+      "mode_a_stats": {
+        "configs_total": 2268,
+        "bc_slot_consistent": 301,
+        "bc_free_0": 297,
+        "bc_free_1": 2,
+        "bc_free_2": 2,
+        "bc_free_ge3_unexpanded": 0,
+        "fulltext_consistent_candidates": 984
+      },
+      "mode_a_top1": {
+        "score_unk73": -2.0296,
+        "ioc_unk73": 0.062,
+        "config": "STD/vigenere/p=5/double/T=J/s0=0",
+        "key_str": "SISRH",
+        "en_match_13": 13,
+        "unk_match_73": 73
+      },
+      "mode_b_stats": {
+        "configs_total": 2268,
+        "joint24_slot_consistent": 214,
+        "joint24_free_0": 214,
+        "joint24_free_1": 0,
+        "joint24_free_2": 0,
+        "joint24_free_3": 0,
+        "joint24_free_ge4": 0,
+        "fulltext_24_exact_survivors": 224
+      },
+      "mode_b_top1_unk_match_73": 73
+    },
+    {
+      "id": "SYN_20",
+      "truth_config": "KRYPTOS/beaufort/p=6/reset/T=Q/s0=2",
+      "mode_a_stats": {
+        "configs_total": 2268,
+        "bc_slot_consistent": 370,
+        "bc_free_0": 344,
+        "bc_free_1": 24,
+        "bc_free_2": 2,
+        "bc_free_ge3_unexpanded": 0,
+        "fulltext_consistent_candidates": 3243
+      },
+      "mode_a_top1": {
+        "score_unk73": -1.9916,
+        "ioc_unk73": 0.0628,
+        "config": "KRYPTOS/beaufort/p=6/double/T=F/s0=0",
+        "key_str": "UDZZMQ",
+        "en_match_13": 13,
+        "unk_match_73": 73
+      },
+      "mode_b_stats": {
+        "configs_total": 2268,
+        "joint24_slot_consistent": 269,
+        "joint24_free_0": 269,
+        "joint24_free_1": 0,
+        "joint24_free_2": 0,
+        "joint24_free_3": 0,
+        "joint24_free_ge4": 0,
+        "fulltext_24_exact_survivors": 253
+      },
+      "mode_b_top1_unk_match_73": 73
+    },
+    {
+      "id": "SYN_21",
+      "truth_config": "STD/vigenere/p=6/reset/T=AEIOU/s0=0",
+      "mode_a_stats": {
+        "configs_total": 2268,
+        "bc_slot_consistent": 15,
+        "bc_free_0": 6,
+        "bc_free_1": 3,
+        "bc_free_2": 4,
+        "bc_free_ge3_unexpanded": 2,
+        "fulltext_consistent_candidates": 920
+      },
+      "mode_a_top1": {
+        "score_unk73": -1.6834,
+        "ioc_unk73": 0.0753,
+        "config": "STD/vigenere/p=6/reset/T=AEIOU/s0=0",
+        "key_str": "YCEZJV",
+        "en_match_13": 13,
+        "unk_match_73": 73
+      },
+      "mode_b_stats": {
+        "configs_total": 2268,
+        "joint24_slot_consistent": 29,
+        "joint24_free_0": 5,
+        "joint24_free_1": 11,
+        "joint24_free_2": 7,
+        "joint24_free_3": 5,
+        "joint24_free_ge4": 1,
+        "fulltext_24_exact_survivors": 59939
+      },
+      "mode_b_top1_unk_match_73": 73
+    },
+    {
+      "id": "SYN_22",
+      "truth_config": "KRYPTOS/beaufort/p=8/reset/T=AEIOU/s0=0",
+      "mode_a_stats": {
+        "configs_total": 2268,
+        "bc_slot_consistent": 24,
+        "bc_free_0": 15,
+        "bc_free_1": 3,
+        "bc_free_2": 4,
+        "bc_free_ge3_unexpanded": 2,
+        "fulltext_consistent_candidates": 4195
+      },
+      "mode_a_top1": {
+        "score_unk73": -1.7186,
+        "ioc_unk73": 0.0727,
+        "config": "KRYPTOS/beaufort/p=6/reset/T=AEIOU/s0=5",
+        "key_str": "YWFCZM",
+        "en_match_13": 13,
+        "unk_match_73": 72
+      },
+      "mode_b_stats": {
+        "configs_total": 2268,
+        "joint24_slot_consistent": 35,
+        "joint24_free_0": 6,
+        "joint24_free_1": 13,
+        "joint24_free_2": 10,
+        "joint24_free_3": 5,
+        "joint24_free_ge4": 1,
+        "fulltext_24_exact_survivors": 132448
+      },
+      "mode_b_top1_unk_match_73": 72
+    },
+    {
+      "id": "SYN_23",
+      "truth_config": "STD/beaufort/p=7/double/T=Z/s0=3",
+      "mode_a_stats": {
+        "configs_total": 2268,
+        "bc_slot_consistent": 411,
+        "bc_free_0": 393,
+        "bc_free_1": 18,
+        "bc_free_2": 0,
+        "bc_free_ge3_unexpanded": 0,
+        "fulltext_consistent_candidates": 1357
+      },
+      "mode_a_top1": {
+        "score_unk73": -1.8789,
+        "ioc_unk73": 0.0639,
+        "config": "STD/beaufort/p=7/double/T=J/s0=0",
+        "key_str": "BOTWMDP",
+        "en_match_13": 13,
+        "unk_match_73": 73
+      },
+      "mode_b_stats": {
+        "configs_total": 2268,
+        "joint24_slot_consistent": 305,
+        "joint24_free_0": 305,
+        "joint24_free_1": 0,
+        "joint24_free_2": 0,
+        "joint24_free_3": 0,
+        "joint24_free_ge4": 0,
+        "fulltext_24_exact_survivors": 237
+      },
+      "mode_b_top1_unk_match_73": 73
+    },
+    {
+      "id": "SYN_24",
+      "truth_config": "KRYPTOS/vigenere/p=8/hold/T=H/s0=5",
+      "mode_a_stats": {
+        "configs_total": 2268,
+        "bc_slot_consistent": 438,
+        "bc_free_0": 438,
+        "bc_free_1": 0,
+        "bc_free_2": 0,
+        "bc_free_ge3_unexpanded": 0,
+        "fulltext_consistent_candidates": 569
+      },
+      "mode_a_top1": {
+        "score_unk73": -2.0359,
+        "ioc_unk73": 0.0594,
+        "config": "KRYPTOS/vigenere/p=8/hold/T=H/s0=0",
+        "key_str": "WRQODLLT",
+        "en_match_13": 13,
+        "unk_match_73": 73
+      },
+      "mode_b_stats": {
+        "configs_total": 2268,
+        "joint24_slot_consistent": 9,
+        "joint24_free_0": 9,
+        "joint24_free_1": 0,
+        "joint24_free_2": 0,
+        "joint24_free_3": 0,
+        "joint24_free_ge4": 0,
+        "fulltext_24_exact_survivors": 17
+      },
+      "mode_b_top1_unk_match_73": 73
+    }
+  ],
+  "shuffles_20": [
+    {
+      "id": "SHUF_01",
+      "mode_a_cands": 0,
+      "mode_a_ge3": 0,
+      "mode_a_top1_score": null,
+      "mode_a_top1_en_match": null,
+      "mode_b_joint24_slot": 0,
+      "mode_b_fulltext_surv": 0,
+      "mode_b_ge4": 0
+    },
+    {
+      "id": "SHUF_02",
+      "mode_a_cands": 0,
+      "mode_a_ge3": 0,
+      "mode_a_top1_score": null,
+      "mode_a_top1_en_match": null,
+      "mode_b_joint24_slot": 0,
+      "mode_b_fulltext_surv": 0,
+      "mode_b_ge4": 0
+    },
+    {
+      "id": "SHUF_03",
+      "mode_a_cands": 0,
+      "mode_a_ge3": 0,
+      "mode_a_top1_score": null,
+      "mode_a_top1_en_match": null,
+      "mode_b_joint24_slot": 0,
+      "mode_b_fulltext_surv": 0,
+      "mode_b_ge4": 0
+    },
+    {
+      "id": "SHUF_04",
+      "mode_a_cands": 0,
+      "mode_a_ge3": 0,
+      "mode_a_top1_score": null,
+      "mode_a_top1_en_match": null,
+      "mode_b_joint24_slot": 0,
+      "mode_b_fulltext_surv": 0,
+      "mode_b_ge4": 0
+    },
+    {
+      "id": "SHUF_05",
+      "mode_a_cands": 0,
+      "mode_a_ge3": 0,
+      "mode_a_top1_score": null,
+      "mode_a_top1_en_match": null,
+      "mode_b_joint24_slot": 0,
+      "mode_b_fulltext_surv": 0,
+      "mode_b_ge4": 0
+    },
+    {
+      "id": "SHUF_06",
+      "mode_a_cands": 0,
+      "mode_a_ge3": 0,
+      "mode_a_top1_score": null,
+      "mode_a_top1_en_match": null,
+      "mode_b_joint24_slot": 0,
+      "mode_b_fulltext_surv": 0,
+      "mode_b_ge4": 0
+    },
+    {
+      "id": "SHUF_07",
+      "mode_a_cands": 0,
+      "mode_a_ge3": 0,
+      "mode_a_top1_score": null,
+      "mode_a_top1_en_match": null,
+      "mode_b_joint24_slot": 0,
+      "mode_b_fulltext_surv": 0,
+      "mode_b_ge4": 0
+    },
+    {
+      "id": "SHUF_08",
+      "mode_a_cands": 0,
+      "mode_a_ge3": 0,
+      "mode_a_top1_score": null,
+      "mode_a_top1_en_match": null,
+      "mode_b_joint24_slot": 0,
+      "mode_b_fulltext_surv": 0,
+      "mode_b_ge4": 0
+    },
+    {
+      "id": "SHUF_09",
+      "mode_a_cands": 0,
+      "mode_a_ge3": 0,
+      "mode_a_top1_score": null,
+      "mode_a_top1_en_match": null,
+      "mode_b_joint24_slot": 0,
+      "mode_b_fulltext_surv": 0,
+      "mode_b_ge4": 0
+    },
+    {
+      "id": "SHUF_10",
+      "mode_a_cands": 0,
+      "mode_a_ge3": 0,
+      "mode_a_top1_score": null,
+      "mode_a_top1_en_match": null,
+      "mode_b_joint24_slot": 0,
+      "mode_b_fulltext_surv": 0,
+      "mode_b_ge4": 0
+    },
+    {
+      "id": "SHUF_11",
+      "mode_a_cands": 0,
+      "mode_a_ge3": 0,
+      "mode_a_top1_score": null,
+      "mode_a_top1_en_match": null,
+      "mode_b_joint24_slot": 0,
+      "mode_b_fulltext_surv": 0,
+      "mode_b_ge4": 0
+    },
+    {
+      "id": "SHUF_12",
+      "mode_a_cands": 0,
+      "mode_a_ge3": 0,
+      "mode_a_top1_score": null,
+      "mode_a_top1_en_match": null,
+      "mode_b_joint24_slot": 0,
+      "mode_b_fulltext_surv": 0,
+      "mode_b_ge4": 0
+    },
+    {
+      "id": "SHUF_13",
+      "mode_a_cands": 0,
+      "mode_a_ge3": 0,
+      "mode_a_top1_score": null,
+      "mode_a_top1_en_match": null,
+      "mode_b_joint24_slot": 0,
+      "mode_b_fulltext_surv": 0,
+      "mode_b_ge4": 0
+    },
+    {
+      "id": "SHUF_14",
+      "mode_a_cands": 0,
+      "mode_a_ge3": 0,
+      "mode_a_top1_score": null,
+      "mode_a_top1_en_match": null,
+      "mode_b_joint24_slot": 0,
+      "mode_b_fulltext_surv": 0,
+      "mode_b_ge4": 0
+    },
+    {
+      "id": "SHUF_15",
+      "mode_a_cands": 0,
+      "mode_a_ge3": 0,
+      "mode_a_top1_score": null,
+      "mode_a_top1_en_match": null,
+      "mode_b_joint24_slot": 0,
+      "mode_b_fulltext_surv": 0,
+      "mode_b_ge4": 0
+    },
+    {
+      "id": "SHUF_16",
+      "mode_a_cands": 0,
+      "mode_a_ge3": 0,
+      "mode_a_top1_score": null,
+      "mode_a_top1_en_match": null,
+      "mode_b_joint24_slot": 0,
+      "mode_b_fulltext_surv": 0,
+      "mode_b_ge4": 0
+    },
+    {
+      "id": "SHUF_17",
+      "mode_a_cands": 0,
+      "mode_a_ge3": 0,
+      "mode_a_top1_score": null,
+      "mode_a_top1_en_match": null,
+      "mode_b_joint24_slot": 0,
+      "mode_b_fulltext_surv": 0,
+      "mode_b_ge4": 0
+    },
+    {
+      "id": "SHUF_18",
+      "mode_a_cands": 0,
+      "mode_a_ge3": 0,
+      "mode_a_top1_score": null,
+      "mode_a_top1_en_match": null,
+      "mode_b_joint24_slot": 0,
+      "mode_b_fulltext_surv": 0,
+      "mode_b_ge4": 0
+    },
+    {
+      "id": "SHUF_19",
+      "mode_a_cands": 0,
+      "mode_a_ge3": 0,
+      "mode_a_top1_score": null,
+      "mode_a_top1_en_match": null,
+      "mode_b_joint24_slot": 0,
+      "mode_b_fulltext_surv": 0,
+      "mode_b_ge4": 0
+    },
+    {
+      "id": "SHUF_20",
+      "mode_a_cands": 0,
+      "mode_a_ge3": 0,
+      "mode_a_top1_score": null,
+      "mode_a_top1_en_match": null,
+      "mode_b_joint24_slot": 0,
+      "mode_b_fulltext_surv": 0,
+      "mode_b_ge4": 0
+    }
+  ],
+  "k4_mode_a_stats": {
+    "configs_total": 2268,
+    "bc_slot_consistent": 0,
+    "bc_free_0": 0,
+    "bc_free_1": 0,
+    "bc_free_2": 0,
+    "bc_free_ge3_unexpanded": 0,
+    "fulltext_consistent_candidates": 0
+  },
+  "k4_mode_a_top20": [],
+  "k4_mode_b": {
+    "stats": {
+      "configs_total": 2268,
+      "joint24_slot_consistent": 0,
+      "joint24_free_0": 0,
+      "joint24_free_1": 0,
+      "joint24_free_2": 0,
+      "joint24_free_3": 0,
+      "joint24_free_ge4": 0,
+      "fulltext_24_exact_survivors": 0
+    },
+    "survivors": [],
+    "undetermined_ge4": []
+  }
+}

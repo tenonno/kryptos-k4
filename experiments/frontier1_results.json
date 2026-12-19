@@ -1,0 +1,168 @@
+{
+  "part_a": {
+    "part": "A: Exhaustive 1-3 letter outer keys (all unknown transpositions)",
+    "elapsed_sec": 0.26,
+    "total_layers_tested": 109668,
+    "hits_above_threshold": 0,
+    "top_hits": []
+  },
+  "part_b": {
+    "part": "B: Curated keywords x (Periodic, CT-Autokey, Progressive, Quag3)",
+    "elapsed_sec": 0.91,
+    "n_keywords": 866,
+    "total_layers_tested": 98724,
+    "hits_above_threshold": 2,
+    "top_hits": [
+      {
+        "layer": "ProgKey/STD/vig/YAREAST/d=7",
+        "ioc": 0.05069,
+        "ll": 71.25,
+        "has_crib_multiset": true
+      },
+      {
+        "layer": "Quag3Self/vig/HILLSHADOW",
+        "ioc": 0.04811,
+        "ll": 92.06,
+        "has_crib_multiset": true
+      }
+    ]
+  },
+  "part_c": {
+    "part": "C: Dictionary-free exact column-optimal monogram LL (p=2..14, all unknown T)",
+    "elapsed_sec": 1.03,
+    "top_by_ll_excess": [
+      {
+        "config": "KRY/beau/p=10",
+        "opt_key": "BRFFSLPHOZ",
+        "ioc": 0.05241,
+        "null_ioc": 0.05058,
+        "ioc_excess": 0.00183,
+        "ll": 154.18,
+        "null_ll": 147.43,
+        "ll_excess": 6.75,
+        "has_crib_multiset": false
+      },
+      {
+        "config": "KRY/vig/p=2",
+        "opt_key": "QI",
+        "ioc": 0.03802,
+        "null_ioc": 0.03839,
+        "ioc_excess": -0.00038,
+        "ll": 109.67,
+        "null_ll": 103.47,
+        "ll_excess": 6.21,
+        "has_crib_multiset": true
+      },
+      {
+        "config": "KRY/var/p=2",
+        "opt_key": "SE",
+        "ioc": 0.03802,
+        "null_ioc": 0.03839,
+        "ioc_excess": -0.00038,
+        "ll": 109.67,
+        "null_ll": 103.47,
+        "ll_excess": 6.21,
+        "has_crib_multiset": true
+      },
+      {
+        "config": "STD/vig/p=5",
+        "opt_key": "CDXZU",
+        "ioc": 0.04296,
+        "null_ioc": 0.04311,
+        "ioc_excess": -0.00016,
+        "ll": 132.57,
+        "null_ll": 126.56,
+        "ll_excess": 6.0,
+        "has_crib_multiset": true
+      },
+      {
+        "config": "STD/var/p=5",
+        "opt_key": "YXDBG",
+        "ioc": 0.04296,
+        "null_ioc": 0.04311,
+        "ioc_excess": -0.00016,
+        "ll": 132.57,
+        "null_ll": 126.56,
+        "ll_excess": 6.0,
+        "has_crib_multiset": true
+      },
+      {
+        "config": "KRY/beau/p=5",
+        "opt_key": "HRHEK",
+        "ioc": 0.04682,
+        "null_ioc": 0.04311,
+        "ioc_excess": 0.00371,
+        "ll": 131.82,
+        "null_ll": 126.56,
+        "ll_excess": 5.25,
+        "has_crib_multiset": true
+      },
+      {
+        "config": "KRY/vig/p=11",
+        "opt_key": "ZQNJEXWTFVL",
+        "ioc": 0.05391,
+        "null_ioc": 0.0517,
+        "ioc_excess": 0.00221,
+        "ll": 156.17,
+        "null_ll": 151.08,
+        "ll_excess": 5.08,
+        "has_crib_multiset": true
+      },
+      {
+        "config": "KRY/var/p=11",
+        "opt_key": "RSADIYPVHTC",
+        "ioc": 0.05391,
+        "null_ioc": 0.0517,
+        "ioc_excess": 0.00221,
+        "ll": 156.17,
+        "null_ll": 151.08,
+        "ll_excess": 5.08,
+        "has_crib_multiset": true
+      },
+      {
+        "config": "KRY/vig/p=5",
+        "opt_key": "FIQGT",
+        "ioc": 0.0436,
+        "null_ioc": 0.04311,
+        "ioc_excess": 0.00049,
+        "ll": 131.34,
+        "null_ll": 126.56,
+        "ll_excess": 4.78,
+        "has_crib_multiset": true
+      },
+      {
+        "config": "KRY/var/p=5",
+        "opt_key": "HESGV",
+        "ioc": 0.0436,
+        "null_ioc": 0.04311,
+        "ioc_excess": 0.00049,
+        "ll": 131.34,
+        "null_ll": 126.56,
+        "ll_excess": 4.78,
+        "has_crib_multiset": true
+      },
+      {
+        "config": "KRY/vig/p=7",
+        "opt_key": "XYVIYQL",
+        "ioc": 0.04575,
+        "null_ioc": 0.04577,
+        "ioc_excess": -2e-05,
+        "ll": 140.94,
+        "null_ll": 136.18,
+        "ll_excess": 4.76,
+        "has_crib_multiset": true
+      },
+      {
+        "config": "KRY/var/p=7",
+        "opt_key": "YXTEXSC",
+        "ioc": 0.04575,
+        "null_ioc": 0.04577,
+        "ioc_excess": -2e-05,
+        "ll": 140.94,
+        "null_ll": 136.18,
+        "ll_excess": 4.76,
+        "has_crib_multiset": true
+      }
+    ]
+  }
+}

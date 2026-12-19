@@ -1,0 +1,728 @@
+[
+  {
+    "origin": "actual",
+    "cipher": "OBKRUOXOGHULBSOLIFBBWFLRVQQPRNGKSSOTWTQSJQSSEKZZWATJKLUDIAWINFBNYPVTTMZFPKWGDKZXTJCDIGKUHUAUEKCAR",
+    "truth": null,
+    "items": {
+      "nine": {
+        "lower": 1,
+        "upper": 1,
+        "diff": [
+          36
+        ],
+        "logs": [
+          [
+            0,
+            "INFEASIBLE"
+          ],
+          [
+            1,
+            "OPTIMAL"
+          ]
+        ],
+        "status": "exact"
+      },
+      "nine_IN": {
+        "lower": 2,
+        "upper": 2,
+        "diff": [
+          36,
+          78
+        ],
+        "logs": [
+          [
+            0,
+            "INFEASIBLE"
+          ],
+          [
+            1,
+            "INFEASIBLE"
+          ],
+          [
+            2,
+            "OPTIMAL"
+          ]
+        ],
+        "status": "exact"
+      },
+      "small": {
+        "lower": 2,
+        "upper": 2,
+        "diff": [
+          20,
+          36
+        ],
+        "logs": [
+          [
+            0,
+            "INFEASIBLE"
+          ],
+          [
+            1,
+            "INFEASIBLE"
+          ],
+          [
+            2,
+            "OPTIMAL"
+          ]
+        ],
+        "status": "exact"
+      },
+      "small_IN": {
+        "lower": 3,
+        "upper": 3,
+        "diff": [
+          2,
+          36,
+          78
+        ],
+        "logs": [
+          [
+            0,
+            "INFEASIBLE"
+          ],
+          [
+            1,
+            "INFEASIBLE"
+          ],
+          [
+            2,
+            "INFEASIBLE"
+          ],
+          [
+            3,
+            "OPTIMAL"
+          ]
+        ],
+        "status": "exact"
+      }
+    }
+  },
+  {
+    "origin": "actual_shuffle",
+    "cipher": "FBKIHLIBZQUTFRBZWOAUSFLRVQQPRNGKSSOSDLWOCUTOEKGAJXTTBZSIIWJKUSJNYPVTTMZFPKRACBNXAUUQWGKWGOKLEKDHD",
+    "truth": null,
+    "items": {
+      "nine": {
+        "status": "contradiction"
+      },
+      "nine_IN": {
+        "status": "contradiction"
+      },
+      "small": {
+        "status": "contradiction"
+      },
+      "small_IN": {
+        "status": "contradiction"
+      }
+    }
+  },
+  {
+    "origin": "actual_shuffle",
+    "cipher": "RZOWNOQKUGUIKXRKWWCZOFLRVQQPRNGKSSBIDGUBSWTFEKSSLHCAWUBDLTKTQJJNYPVTTMZFPKLBAJHGFOXIAOITUDSUEKBAZ",
+    "truth": null,
+    "items": {
+      "nine": {
+        "status": "contradiction"
+      },
+      "nine_IN": {
+        "status": "contradiction"
+      },
+      "small": {
+        "status": "contradiction"
+      },
+      "small_IN": {
+        "status": "contradiction"
+      }
+    }
+  },
+  {
+    "origin": "actual_shuffle",
+    "cipher": "IGCFKSOXKSZLLQSJOWTUIFLRVQQPRNGKSSXWDWDDGKNBEKKRLFAABSUHQJIWUHANYPVTTMZFPKGOZRCWITBOUBABUZTOEKUJT",
+    "truth": null,
+    "items": {
+      "nine": {
+        "status": "contradiction"
+      },
+      "nine_IN": {
+        "status": "contradiction"
+      },
+      "small": {
+        "status": "contradiction"
+      },
+      "small_IN": {
+        "status": "contradiction"
+      }
+    }
+  },
+  {
+    "origin": "small",
+    "cipher": "NPQQPMFPRYQLVZMEYZJQJTMCTJQGPTWLFQMDBQNKURRMWQGKYNQEGQZRZFSQYSZVMMNFEBFLUXCPSAGYFSFEXSIUASUVWQJUH",
+    "truth": null,
+    "items": {
+      "nine": {
+        "lower": 0,
+        "upper": 0,
+        "diff": [],
+        "logs": [
+          [
+            0,
+            "OPTIMAL"
+          ]
+        ],
+        "status": "exact"
+      },
+      "nine_IN": {
+        "status": "contradiction"
+      },
+      "small": {
+        "lower": 0,
+        "upper": 0,
+        "diff": [],
+        "logs": [
+          [
+            0,
+            "OPTIMAL"
+          ]
+        ],
+        "status": "exact"
+      },
+      "small_IN": {
+        "status": "contradiction"
+      }
+    }
+  },
+  {
+    "origin": "control",
+    "cipher": "UMSMNGLNXQNRZASRPGYEYTMCTJQGPTWLFQIEEAKQRQSHWQPYDZUVYPRZZQJQZSFVMMNFEBFLUXFYSQBGKJVMUQPSFFUMWQCJQ",
+    "truth": null,
+    "items": {
+      "nine": {
+        "status": "contradiction"
+      },
+      "nine_IN": {
+        "status": "contradiction"
+      },
+      "small": {
+        "status": "contradiction"
+      },
+      "small_IN": {
+        "status": "contradiction"
+      }
+    }
+  },
+  {
+    "origin": "small",
+    "cipher": "UGQHYLRCSFHKVREFZIBYDGXUIWZLSYDURLTMRVGKGQWCOKTOMBGEPFEGWYSAPHRKFXPRJZBEITKHCTECFSRHSSKJRZMQOKDHQ",
+    "truth": null,
+    "items": {
+      "nine": {
+        "status": "contradiction"
+      },
+      "nine_IN": {
+        "status": "contradiction"
+      },
+      "small": {
+        "status": "contradiction"
+      },
+      "small_IN": {
+        "status": "contradiction"
+      }
+    }
+  },
+  {
+    "origin": "control",
+    "cipher": "CRHWQTHBPGJRWTYDOVSGQGXUIWZLSYDURLKIPEHAKSQMOKGZBCMVGGSYKRHFRZCKFXPRJZBEITEEQHSHFSEUTRCYLFRMOKDFK",
+    "truth": null,
+    "items": {
+      "nine": {
+        "status": "contradiction"
+      },
+      "nine_IN": {
+        "status": "contradiction"
+      },
+      "small": {
+        "status": "contradiction"
+      },
+      "small_IN": {
+        "status": "contradiction"
+      }
+    }
+  },
+  {
+    "origin": "small",
+    "cipher": "TBMBSFKNVCEDGYNZHBXVDORSUMMHERPSTVALVWSMSATUQIDICTQTVTXOVSOZLEUQDBLDNDNHWDHXPFCPZUXYWZBHTAXQQIJFM",
+    "truth": null,
+    "items": {
+      "nine": {
+        "lower": 0,
+        "upper": 0,
+        "diff": [],
+        "logs": [
+          [
+            0,
+            "OPTIMAL"
+          ]
+        ],
+        "status": "exact"
+      },
+      "nine_IN": {
+        "lower": 0,
+        "upper": 0,
+        "diff": [],
+        "logs": [
+          [
+            0,
+            "OPTIMAL"
+          ]
+        ],
+        "status": "exact"
+      },
+      "small": {
+        "lower": 0,
+        "upper": 0,
+        "diff": [],
+        "logs": [
+          [
+            0,
+            "OPTIMAL"
+          ]
+        ],
+        "status": "exact"
+      },
+      "small_IN": {
+        "lower": 0,
+        "upper": 0,
+        "diff": [],
+        "logs": [
+          [
+            0,
+            "OPTIMAL"
+          ]
+        ],
+        "status": "exact"
+      }
+    }
+  },
+  {
+    "origin": "control",
+    "cipher": "TTXMCVDANOQDXYFKEVPQGORSUMMHERPSTVHOYTZHTUVFQICHZXUBMTEPABZBBSXQDBLDNDNHWDSVTVCXUDSWNLJIWSZMQIFAL",
+    "truth": null,
+    "items": {
+      "nine": {
+        "status": "contradiction"
+      },
+      "nine_IN": {
+        "status": "contradiction"
+      },
+      "small": {
+        "status": "contradiction"
+      },
+      "small_IN": {
+        "status": "contradiction"
+      }
+    }
+  },
+  {
+    "origin": "latin",
+    "cipher": "QXAHBEKBZPCUXAVFEDMLGTQBPSXOXZONEOVUMOTEJFWLHUBAEECSMIUCAGOCWXZCWUZSRRPGCXMVOXDBSUOSDPIJCXZNHUFCM",
+    "truth": null,
+    "items": {
+      "nine": {
+        "lower": 2,
+        "upper": 2,
+        "diff": [
+          8,
+          49
+        ],
+        "logs": [
+          [
+            0,
+            "INFEASIBLE"
+          ],
+          [
+            1,
+            "INFEASIBLE"
+          ],
+          [
+            2,
+            "OPTIMAL"
+          ]
+        ],
+        "status": "exact"
+      },
+      "nine_IN": {
+        "lower": 2,
+        "upper": 2,
+        "diff": [
+          17,
+          49
+        ],
+        "logs": [
+          [
+            0,
+            "INFEASIBLE"
+          ],
+          [
+            1,
+            "INFEASIBLE"
+          ],
+          [
+            2,
+            "OPTIMAL"
+          ]
+        ],
+        "status": "exact"
+      },
+      "small": {
+        "status": "contradiction"
+      },
+      "small_IN": {
+        "status": "contradiction"
+      }
+    }
+  },
+  {
+    "origin": "control",
+    "cipher": "WMXSOZOLHFBSPLPCUECUMTQBPSXOXZONEODASBIFOAAZHUEDXXMCAEBJFGUJGDBCWUZSRRPGCXCCZUNVEIMTQVCWEKMVHUXOX",
+    "truth": null,
+    "items": {
+      "nine": {
+        "lower": 1,
+        "upper": 1,
+        "diff": [
+          4
+        ],
+        "logs": [
+          [
+            0,
+            "INFEASIBLE"
+          ],
+          [
+            1,
+            "OPTIMAL"
+          ]
+        ],
+        "status": "exact"
+      },
+      "nine_IN": {
+        "lower": 2,
+        "upper": 2,
+        "diff": [
+          4,
+          36
+        ],
+        "logs": [
+          [
+            0,
+            "INFEASIBLE"
+          ],
+          [
+            1,
+            "INFEASIBLE"
+          ],
+          [
+            2,
+            "OPTIMAL"
+          ]
+        ],
+        "status": "exact"
+      },
+      "small": {
+        "status": "contradiction"
+      },
+      "small_IN": {
+        "status": "contradiction"
+      }
+    }
+  },
+  {
+    "origin": "latin",
+    "cipher": "USPOZHFAZBRNOZYVXWOPGPRYWKTAMWCWLZEYAASVRMDESUDOXLIZDSDDEJSMPTIXOQIVDNMKMZECPVUMQMKGTVFUMSKVSUUEX",
+    "truth": null,
+    "items": {
+      "nine": {
+        "lower": 2,
+        "upper": 2,
+        "diff": [
+          49,
+          53
+        ],
+        "logs": [
+          [
+            0,
+            "INFEASIBLE"
+          ],
+          [
+            1,
+            "INFEASIBLE"
+          ],
+          [
+            2,
+            "OPTIMAL"
+          ]
+        ],
+        "status": "exact"
+      },
+      "nine_IN": {
+        "lower": 2,
+        "upper": 2,
+        "diff": [
+          53,
+          78
+        ],
+        "logs": [
+          [
+            0,
+            "INFEASIBLE"
+          ],
+          [
+            1,
+            "INFEASIBLE"
+          ],
+          [
+            2,
+            "OPTIMAL"
+          ]
+        ],
+        "status": "exact"
+      },
+      "small": {
+        "status": "contradiction"
+      },
+      "small_IN": {
+        "status": "contradiction"
+      }
+    }
+  },
+  {
+    "origin": "control",
+    "cipher": "ZVULIMVZVSMYPAOCPDSVQPRYWKTAMWCWLZZJDIOEPDUNSUEOEEFMMSSUGXHGBTWXOQIVDNMKMZEVXATKFRDSDARKZPXUSUOYM",
+    "truth": null,
+    "items": {
+      "nine": {
+        "status": "contradiction"
+      },
+      "nine_IN": {
+        "status": "contradiction"
+      },
+      "small": {
+        "status": "contradiction"
+      },
+      "small_IN": {
+        "status": "contradiction"
+      }
+    }
+  },
+  {
+    "origin": "latin",
+    "cipher": "QOKKUNVOCTOPPEGURRAGELDQURPZQTGITDCBGLSMZSMZMYZGAWLOQRUFAFNVNYSXETVTIQXATQNMVFDTCDYGTTJNWQFQMYNSU",
+    "truth": null,
+    "items": {
+      "nine": {
+        "lower": 0,
+        "upper": 0,
+        "diff": [],
+        "logs": [
+          [
+            0,
+            "OPTIMAL"
+          ]
+        ],
+        "status": "exact"
+      },
+      "nine_IN": {
+        "status": "contradiction"
+      },
+      "small": {
+        "status": "contradiction"
+      },
+      "small_IN": {
+        "status": "contradiction"
+      }
+    }
+  },
+  {
+    "origin": "control",
+    "cipher": "RQWQNBGGDEQGAFAGNOEQULDQURPZQTGITDYNSZSFCUTNMYRSKGTDTLTAYOJZCMOXETVTIQXATQCOPVSZFWMFUPLKURNVMYVNM",
+    "truth": null,
+    "items": {
+      "nine": {
+        "status": "contradiction"
+      },
+      "nine_IN": {
+        "status": "contradiction"
+      },
+      "small": {
+        "status": "contradiction"
+      },
+      "small_IN": {
+        "status": "contradiction"
+      }
+    }
+  },
+  {
+    "origin": "both",
+    "cipher": "BFGXXDEKMDWSHWLFRHESSTEGUPJVUYGRTHQYJKLTPYKOOPJMZKMWCJYPGEBFTDLMGVYBCUYWHNDFHVRXWZZOEQOVWHCHOPJMK",
+    "truth": {
+      "first_phase": 1,
+      "direction": "forward",
+      "input_order": "KQNZAJECROXHMVIGPDWSTUFYLB",
+      "output_order": "ABCDEFGHIJKLMNOPQRSTUVWXYZ",
+      "plaintext": "QWEXYPAYMPFJCOHWDTAJWEASTNORTHEASTPHOYHEGHXQINOBBYMONFLNEDQWSPHBERLINCLOCKZWCRDXFMBQAZIRFTNTINOBX",
+      "step": 13,
+      "offset": 0
+    },
+    "items": {
+      "nine": {
+        "lower": 0,
+        "upper": 0,
+        "diff": [],
+        "logs": [
+          [
+            0,
+            "OPTIMAL"
+          ]
+        ],
+        "status": "exact"
+      },
+      "nine_IN": {
+        "lower": 0,
+        "upper": 0,
+        "diff": [],
+        "logs": [
+          [
+            0,
+            "OPTIMAL"
+          ]
+        ],
+        "status": "exact"
+      },
+      "small": {
+        "status": "contradiction"
+      },
+      "small_IN": {
+        "status": "contradiction"
+      }
+    }
+  },
+  {
+    "origin": "both_shuffle",
+    "cipher": "QRXVFLDYTDWKZDFQHBBMZTEGUPJVUYGRTHPDJLXHOJKEOPJSWWRHJLXKCPYCOEEMGVYBCUYWHNFMGYTSKHFKZMMVEWGHOPOWS",
+    "truth": null,
+    "items": {
+      "nine": {
+        "lower": 0,
+        "upper": 0,
+        "diff": [],
+        "logs": [
+          [
+            0,
+            "OPTIMAL"
+          ]
+        ],
+        "status": "exact"
+      },
+      "nine_IN": {
+        "lower": 0,
+        "upper": 0,
+        "diff": [],
+        "logs": [
+          [
+            0,
+            "OPTIMAL"
+          ]
+        ],
+        "status": "exact"
+      },
+      "small": {
+        "status": "contradiction"
+      },
+      "small_IN": {
+        "status": "contradiction"
+      }
+    }
+  },
+  {
+    "origin": "both",
+    "cipher": "LDKBQYCOZZYPSDMEEWHUMNGHWGKQWZATUJJLEJMDJYWLZGJCPWYIXZUYQMSXLPTOAQXMTUXXHDMNVHKOJTXUPVHTIRQRZGRMX",
+    "truth": {
+      "first_phase": 1,
+      "direction": "forward",
+      "input_order": "EBURYPACZWOMHVDFKJGNSQTLXI",
+      "output_order": "ABCDEFGHIJKLMNOPQRSTUVWXYZ",
+      "plaintext": "MKODKMUBIHXUGKHJYWCCHEASTNORTHEASTWXYTHKWMTXINWFFWXQLHSMKIGOMUNBERLINCLOCKHEQSOBWALCFZCAZYKYINJIL",
+      "step": 13,
+      "offset": 0
+    },
+    "items": {
+      "nine": {
+        "lower": 0,
+        "upper": 0,
+        "diff": [],
+        "logs": [
+          [
+            0,
+            "OPTIMAL"
+          ]
+        ],
+        "status": "exact"
+      },
+      "nine_IN": {
+        "lower": 0,
+        "upper": 0,
+        "diff": [],
+        "logs": [
+          [
+            0,
+            "OPTIMAL"
+          ]
+        ],
+        "status": "exact"
+      },
+      "small": {
+        "status": "contradiction"
+      },
+      "small_IN": {
+        "status": "contradiction"
+      }
+    }
+  },
+  {
+    "origin": "both_shuffle",
+    "cipher": "ZWBXZYXMPONTLCDYKMXJRNGHWGKQWZATUJJTPYIQYDPZZGEDHWMJWQVMKYJLUOXOAQXMTUXXHDEERMJCTPUSHSRLQLVUZGHMI",
+    "truth": null,
+    "items": {
+      "nine": {
+        "lower": 0,
+        "upper": 0,
+        "diff": [],
+        "logs": [
+          [
+            0,
+            "OPTIMAL"
+          ]
+        ],
+        "status": "exact"
+      },
+      "nine_IN": {
+        "lower": 0,
+        "upper": 0,
+        "diff": [],
+        "logs": [
+          [
+            0,
+            "OPTIMAL"
+          ]
+        ],
+        "status": "exact"
+      },
+      "small": {
+        "status": "contradiction"
+      },
+      "small_IN": {
+        "status": "contradiction"
+      }
+    }
+  }
+]

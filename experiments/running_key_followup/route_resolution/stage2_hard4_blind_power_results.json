@@ -1,0 +1,225 @@
+{
+  "timestamp_jst": "2026-12-07T10:10:09.487431+09:00",
+  "elapsed_sec": 1978.614,
+  "denominators": {
+    "N_POS": 80,
+    "N_PER_HARD_MAP": 20,
+    "N_SHUF": 40,
+    "N_PERIODIC": 40
+  },
+  "estimator_diagnostics_pos": {
+    "mean_mcse_bc_bits": 0.3696,
+    "median_min_ess_bc": 16.93
+  },
+  "regimes_vs_k4_shuffle": {
+    "oracle_M1": {
+      "bc_auc": 1.0,
+      "ene_auc": 0.995,
+      "gate_q95": {
+        "n_pos": 80,
+        "n_cal": 20,
+        "n_eval": 20,
+        "thr_r": -500.3599,
+        "thr_h": -53.6352,
+        "single_rank_tpr": 1.0,
+        "single_rank_auc": 1.0,
+        "single_hold_tpr": 1.0,
+        "single_hold_auc": 1.0,
+        "conj_tpr": 1.0,
+        "conj_hits": 80,
+        "eval_conj_fpr": 0.0,
+        "eval_conj_hits": 0,
+        "loo_rank_fpr": 0.1,
+        "loo_hold_fpr": 0.1,
+        "loo_conj_fpr": 0.0
+      }
+    },
+    "search_M32": {
+      "bc_auc": 0.97813,
+      "ene_auc": 0.98594,
+      "gate_q95": {
+        "n_pos": 80,
+        "n_cal": 20,
+        "n_eval": 20,
+        "thr_r": -494.12,
+        "thr_h": -52.3548,
+        "single_rank_tpr": 0.95,
+        "single_rank_auc": 0.97375,
+        "single_hold_tpr": 0.9625,
+        "single_hold_auc": 0.98438,
+        "conj_tpr": 0.9125,
+        "conj_hits": 73,
+        "eval_conj_fpr": 0.0,
+        "eval_conj_hits": 0,
+        "loo_rank_fpr": 0.1,
+        "loo_hold_fpr": 0.1,
+        "loo_conj_fpr": 0.05
+      }
+    },
+    "bayesian_mixture_M32": {
+      "bc_auc": 0.97562
+    }
+  },
+  "vs_periodic_alternative": {
+    "search_bc_auc": 0.71813,
+    "search_ene_auc": 0.76625,
+    "mixture_bc_auc": 0.71031
+  },
+  "genre_and_work_level_cis": {
+    "power_en_fiction_48": {
+      "recovery_acc": 0.8333,
+      "oracle_bc_mean": -485.513,
+      "search_ene_logloss_ci95": {
+        "mean": 2.9102,
+        "ci95_lo": 2.6261,
+        "ci95_hi": 3.2247,
+        "n_works": 6
+      },
+      "oracle_ene_logloss_ci95": {
+        "mean": 2.8177,
+        "ci95_lo": 2.5913,
+        "ci95_hi": 3.0684,
+        "n_works": 6
+      }
+    },
+    "confirm_en_unlike_32": {
+      "recovery_acc": 0.9688,
+      "oracle_bc_mean": -484.42,
+      "search_ene_logloss_ci95": {
+        "mean": 2.6493,
+        "ci95_lo": 2.5489,
+        "ci95_hi": 2.7496,
+        "n_works": 4
+      },
+      "oracle_ene_logloss_ci95": {
+        "mean": 2.6333,
+        "ci95_lo": 2.5489,
+        "ci95_hi": 2.7176,
+        "n_works": 4
+      }
+    },
+    "all_10_works_80": {
+      "recovery_acc": 0.8875,
+      "search_ene_logloss_ci95": {
+        "mean": 2.8058,
+        "ci95_lo": 2.623,
+        "ci95_hi": 3.0279,
+        "n_works": 10
+      },
+      "oracle_ene_logloss_ci95": {
+        "mean": 2.7439,
+        "ci95_lo": 2.6035,
+        "ci95_hi": 2.9206,
+        "n_works": 10
+      },
+      "k4_shuffle_ene_logloss_mean": 5.5119
+    }
+  },
+  "per_hard_map": {
+    "k3_plain_window/first97/fwd|trans_then_rk|fwd": {
+      "n": 20,
+      "recovery_acc": 0.9,
+      "oracle_bc_auc_vs_shuf": 1.0,
+      "search_bc_auc_vs_shuf": 1.0,
+      "search_ene_logloss_mean": 2.7652
+    },
+    "k3_plain_window/first97/fwd|trans_then_rk|rev": {
+      "n": 20,
+      "recovery_acc": 0.9,
+      "oracle_bc_auc_vs_shuf": 1.0,
+      "search_bc_auc_vs_shuf": 0.9625,
+      "search_ene_logloss_mean": 2.922
+    },
+    "k3_plain_window/last97/fwd|trans_then_rk|fwd": {
+      "n": 20,
+      "recovery_acc": 0.9,
+      "oracle_bc_auc_vs_shuf": 1.0,
+      "search_bc_auc_vs_shuf": 0.9675,
+      "search_ene_logloss_mean": 2.5684
+    },
+    "k3_plain_window/last97/fwd|trans_then_rk|rev": {
+      "n": 20,
+      "recovery_acc": 0.85,
+      "oracle_bc_auc_vs_shuf": 1.0,
+      "search_bc_auc_vs_shuf": 0.9825,
+      "search_ene_logloss_mean": 2.9678
+    }
+  },
+  "paired_work_level_sensitivity": {
+    "note": "Previous sparse_routes McNemar p-values (w<=2: p=1e-6 vs KO1; wide: p=4e-5 vs KO1, p=0.0041 vs KO2) are conditional on independent passage units.",
+    "hard4_work_level_oracle_vs_search_gap": {
+      "per_work_mean_logloss_diff_search_minus_oracle": [
+        {
+          "work": "Frankenstein",
+          "n": 8,
+          "oracle_ll": 2.6344,
+          "search_ll": 2.6305,
+          "selection_penalty_bits_per_char": -0.0039
+        },
+        {
+          "work": "Treasure Island",
+          "n": 8,
+          "oracle_ll": 2.5511,
+          "search_ll": 2.5511,
+          "selection_penalty_bits_per_char": 0.0
+        },
+        {
+          "work": "The War of the Worlds",
+          "n": 8,
+          "oracle_ll": 3.3295,
+          "search_ll": 3.5566,
+          "selection_penalty_bits_per_char": 0.2271
+        },
+        {
+          "work": "Jane Eyre",
+          "n": 8,
+          "oracle_ll": 2.6037,
+          "search_ll": 2.7186,
+          "selection_penalty_bits_per_char": 0.1149
+        },
+        {
+          "work": "Heart of Darkness",
+          "n": 8,
+          "oracle_ll": 3.1683,
+          "search_ll": 3.3295,
+          "selection_penalty_bits_per_char": 0.1612
+        },
+        {
+          "work": "Walden",
+          "n": 8,
+          "oracle_ll": 2.6193,
+          "search_ll": 2.675,
+          "selection_penalty_bits_per_char": 0.0557
+        },
+        {
+          "work": "The Federalist Papers",
+          "n": 8,
+          "oracle_ll": 2.5534,
+          "search_ll": 2.5534,
+          "selection_penalty_bits_per_char": 0.0
+        },
+        {
+          "work": "The Wealth of Nations",
+          "n": 8,
+          "oracle_ll": 2.5445,
+          "search_ll": 2.5445,
+          "selection_penalty_bits_per_char": 0.0
+        },
+        {
+          "work": "On Liberty",
+          "n": 8,
+          "oracle_ll": 2.7207,
+          "search_ll": 2.7207,
+          "selection_penalty_bits_per_char": 0.0
+        },
+        {
+          "work": "Evolution and Ethics and Other Essays",
+          "n": 8,
+          "oracle_ll": 2.7144,
+          "search_ll": 2.7785,
+          "selection_penalty_bits_per_char": 0.0641
+        }
+      ]
+    }
+  }
+}

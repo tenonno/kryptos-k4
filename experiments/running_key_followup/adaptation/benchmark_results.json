@@ -1,0 +1,772 @@
+{
+  "protocol_ref": "experiments/running_key_followup/adaptation/PROTOCOL.md",
+  "max_threads": 2,
+  "smith_1923_control": {
+    "url": "https://www.gutenberg.org/cache/epub/59783/pg59783.txt",
+    "alpha_chars": 101923,
+    "sha256": "520192f7a0af035380c42b3051b9f3e2fff596a3464d97510985ef8faf18e690"
+  },
+  "part1_k3_historical_disjoint_cases": [
+    {
+      "t": 0,
+      "true_mode": "KRYPTOS/vigenere/fwd",
+      "carter_toronto_1923": {
+        "M1_literal": {
+          "total_admissible_anchors": 1,
+          "true_span_anchors": 1,
+          "wrong_span_anchors": 0,
+          "best_true_ene": 12,
+          "best_wrong_ene": -1,
+          "best_overall_ene": 12,
+          "best_overall_is_true": true,
+          "best_delta": 0
+        },
+        "M2_ocr_only": {
+          "total_admissible_anchors": 4,
+          "true_span_anchors": 2,
+          "wrong_span_anchors": 2,
+          "best_true_ene": 12,
+          "best_wrong_ene": 2,
+          "best_overall_ene": 12,
+          "best_overall_is_true": true,
+          "best_delta": 0
+        },
+        "M3a_bounded_editorial": {
+          "total_admissible_anchors": 4,
+          "true_span_anchors": 2,
+          "wrong_span_anchors": 2,
+          "best_true_ene": 12,
+          "best_wrong_ene": 6,
+          "best_overall_ene": 12,
+          "best_overall_is_true": true,
+          "best_delta": 0
+        },
+        "M3b_relaxed_editorial": {
+          "total_admissible_anchors": 6,
+          "true_span_anchors": 1,
+          "wrong_span_anchors": 5,
+          "best_true_ene": 12,
+          "best_wrong_ene": 6,
+          "best_overall_ene": 12,
+          "best_overall_is_true": true,
+          "best_delta": 0
+        }
+      },
+      "hard_negative_smith_1923": {
+        "M1_literal": {
+          "total_admissible_anchors": 0,
+          "true_span_anchors": 0,
+          "wrong_span_anchors": 0,
+          "best_true_ene": -1,
+          "best_wrong_ene": -1,
+          "best_overall_ene": -1,
+          "best_overall_is_true": false,
+          "best_delta": null
+        },
+        "M2_ocr_only": {
+          "total_admissible_anchors": 0,
+          "true_span_anchors": 0,
+          "wrong_span_anchors": 0,
+          "best_true_ene": -1,
+          "best_wrong_ene": -1,
+          "best_overall_ene": -1,
+          "best_overall_is_true": false,
+          "best_delta": null
+        },
+        "M3a_bounded_editorial": {
+          "total_admissible_anchors": 0,
+          "true_span_anchors": 0,
+          "wrong_span_anchors": 0,
+          "best_true_ene": -1,
+          "best_wrong_ene": -1,
+          "best_overall_ene": -1,
+          "best_overall_is_true": false,
+          "best_delta": null
+        },
+        "M3b_relaxed_editorial": {
+          "total_admissible_anchors": 1,
+          "true_span_anchors": 0,
+          "wrong_span_anchors": 1,
+          "best_true_ene": -1,
+          "best_wrong_ene": 5,
+          "best_overall_ene": 5,
+          "best_overall_is_true": false,
+          "best_delta": 136
+        }
+      }
+    },
+    {
+      "t": 97,
+      "true_mode": "KRYPTOS/vigenere/fwd",
+      "carter_toronto_1923": {
+        "M1_literal": {
+          "total_admissible_anchors": 2,
+          "true_span_anchors": 2,
+          "wrong_span_anchors": 0,
+          "best_true_ene": 1,
+          "best_wrong_ene": -1,
+          "best_overall_ene": 1,
+          "best_overall_is_true": true,
+          "best_delta": 0
+        },
+        "M2_ocr_only": {
+          "total_admissible_anchors": 4,
+          "true_span_anchors": 4,
+          "wrong_span_anchors": 0,
+          "best_true_ene": 3,
+          "best_wrong_ene": -1,
+          "best_overall_ene": 3,
+          "best_overall_is_true": true,
+          "best_delta": 3
+        },
+        "M3a_bounded_editorial": {
+          "total_admissible_anchors": 4,
+          "true_span_anchors": 4,
+          "wrong_span_anchors": 0,
+          "best_true_ene": 13,
+          "best_wrong_ene": -1,
+          "best_overall_ene": 13,
+          "best_overall_is_true": true,
+          "best_delta": 190
+        },
+        "M3b_relaxed_editorial": {
+          "total_admissible_anchors": 6,
+          "true_span_anchors": 2,
+          "wrong_span_anchors": 4,
+          "best_true_ene": 13,
+          "best_wrong_ene": 5,
+          "best_overall_ene": 13,
+          "best_overall_is_true": true,
+          "best_delta": 190
+        }
+      },
+      "hard_negative_smith_1923": {
+        "M1_literal": {
+          "total_admissible_anchors": 0,
+          "true_span_anchors": 0,
+          "wrong_span_anchors": 0,
+          "best_true_ene": -1,
+          "best_wrong_ene": -1,
+          "best_overall_ene": -1,
+          "best_overall_is_true": false,
+          "best_delta": null
+        },
+        "M2_ocr_only": {
+          "total_admissible_anchors": 0,
+          "true_span_anchors": 0,
+          "wrong_span_anchors": 0,
+          "best_true_ene": -1,
+          "best_wrong_ene": -1,
+          "best_overall_ene": -1,
+          "best_overall_is_true": false,
+          "best_delta": null
+        },
+        "M3a_bounded_editorial": {
+          "total_admissible_anchors": 0,
+          "true_span_anchors": 0,
+          "wrong_span_anchors": 0,
+          "best_true_ene": -1,
+          "best_wrong_ene": -1,
+          "best_overall_ene": -1,
+          "best_overall_is_true": false,
+          "best_delta": null
+        },
+        "M3b_relaxed_editorial": {
+          "total_admissible_anchors": 3,
+          "true_span_anchors": 0,
+          "wrong_span_anchors": 3,
+          "best_true_ene": -1,
+          "best_wrong_ene": 5,
+          "best_overall_ene": 5,
+          "best_overall_is_true": false,
+          "best_delta": 180
+        }
+      }
+    },
+    {
+      "t": 194,
+      "true_mode": "KRYPTOS/vigenere/fwd",
+      "carter_toronto_1923": {
+        "M1_literal": {
+          "total_admissible_anchors": 1,
+          "true_span_anchors": 1,
+          "wrong_span_anchors": 0,
+          "best_true_ene": 1,
+          "best_wrong_ene": -1,
+          "best_overall_ene": 1,
+          "best_overall_is_true": true,
+          "best_delta": 0
+        },
+        "M2_ocr_only": {
+          "total_admissible_anchors": 2,
+          "true_span_anchors": 2,
+          "wrong_span_anchors": 0,
+          "best_true_ene": 1,
+          "best_wrong_ene": -1,
+          "best_overall_ene": 1,
+          "best_overall_is_true": true,
+          "best_delta": 0
+        },
+        "M3a_bounded_editorial": {
+          "total_admissible_anchors": 2,
+          "true_span_anchors": 2,
+          "wrong_span_anchors": 0,
+          "best_true_ene": 13,
+          "best_wrong_ene": -1,
+          "best_overall_ene": 13,
+          "best_overall_is_true": true,
+          "best_delta": 7
+        },
+        "M3b_relaxed_editorial": {
+          "total_admissible_anchors": 1,
+          "true_span_anchors": 1,
+          "wrong_span_anchors": 0,
+          "best_true_ene": 13,
+          "best_wrong_ene": -1,
+          "best_overall_ene": 13,
+          "best_overall_is_true": true,
+          "best_delta": 7
+        }
+      },
+      "hard_negative_smith_1923": {
+        "M1_literal": {
+          "total_admissible_anchors": 0,
+          "true_span_anchors": 0,
+          "wrong_span_anchors": 0,
+          "best_true_ene": -1,
+          "best_wrong_ene": -1,
+          "best_overall_ene": -1,
+          "best_overall_is_true": false,
+          "best_delta": null
+        },
+        "M2_ocr_only": {
+          "total_admissible_anchors": 0,
+          "true_span_anchors": 0,
+          "wrong_span_anchors": 0,
+          "best_true_ene": -1,
+          "best_wrong_ene": -1,
+          "best_overall_ene": -1,
+          "best_overall_is_true": false,
+          "best_delta": null
+        },
+        "M3a_bounded_editorial": {
+          "total_admissible_anchors": 0,
+          "true_span_anchors": 0,
+          "wrong_span_anchors": 0,
+          "best_true_ene": -1,
+          "best_wrong_ene": -1,
+          "best_overall_ene": -1,
+          "best_overall_is_true": false,
+          "best_delta": null
+        },
+        "M3b_relaxed_editorial": {
+          "total_admissible_anchors": 0,
+          "true_span_anchors": 0,
+          "wrong_span_anchors": 0,
+          "best_true_ene": -1,
+          "best_wrong_ene": -1,
+          "best_overall_ene": -1,
+          "best_overall_is_true": false,
+          "best_delta": null
+        }
+      }
+    },
+    {
+      "t": 0,
+      "true_mode": "STD/vigenere/fwd",
+      "carter_toronto_1923": {
+        "M1_literal": {
+          "total_admissible_anchors": 1,
+          "true_span_anchors": 1,
+          "wrong_span_anchors": 0,
+          "best_true_ene": 12,
+          "best_wrong_ene": -1,
+          "best_overall_ene": 12,
+          "best_overall_is_true": true,
+          "best_delta": 0
+        },
+        "M2_ocr_only": {
+          "total_admissible_anchors": 4,
+          "true_span_anchors": 2,
+          "wrong_span_anchors": 2,
+          "best_true_ene": 12,
+          "best_wrong_ene": 2,
+          "best_overall_ene": 12,
+          "best_overall_is_true": true,
+          "best_delta": 0
+        },
+        "M3a_bounded_editorial": {
+          "total_admissible_anchors": 4,
+          "true_span_anchors": 2,
+          "wrong_span_anchors": 2,
+          "best_true_ene": 12,
+          "best_wrong_ene": 6,
+          "best_overall_ene": 12,
+          "best_overall_is_true": true,
+          "best_delta": 0
+        },
+        "M3b_relaxed_editorial": {
+          "total_admissible_anchors": 6,
+          "true_span_anchors": 1,
+          "wrong_span_anchors": 5,
+          "best_true_ene": 12,
+          "best_wrong_ene": 6,
+          "best_overall_ene": 12,
+          "best_overall_is_true": true,
+          "best_delta": 0
+        }
+      },
+      "hard_negative_smith_1923": {
+        "M1_literal": {
+          "total_admissible_anchors": 0,
+          "true_span_anchors": 0,
+          "wrong_span_anchors": 0,
+          "best_true_ene": -1,
+          "best_wrong_ene": -1,
+          "best_overall_ene": -1,
+          "best_overall_is_true": false,
+          "best_delta": null
+        },
+        "M2_ocr_only": {
+          "total_admissible_anchors": 0,
+          "true_span_anchors": 0,
+          "wrong_span_anchors": 0,
+          "best_true_ene": -1,
+          "best_wrong_ene": -1,
+          "best_overall_ene": -1,
+          "best_overall_is_true": false,
+          "best_delta": null
+        },
+        "M3a_bounded_editorial": {
+          "total_admissible_anchors": 0,
+          "true_span_anchors": 0,
+          "wrong_span_anchors": 0,
+          "best_true_ene": -1,
+          "best_wrong_ene": -1,
+          "best_overall_ene": -1,
+          "best_overall_is_true": false,
+          "best_delta": null
+        },
+        "M3b_relaxed_editorial": {
+          "total_admissible_anchors": 1,
+          "true_span_anchors": 0,
+          "wrong_span_anchors": 1,
+          "best_true_ene": -1,
+          "best_wrong_ene": 5,
+          "best_overall_ene": 5,
+          "best_overall_is_true": false,
+          "best_delta": 136
+        }
+      }
+    },
+    {
+      "t": 97,
+      "true_mode": "STD/vigenere/fwd",
+      "carter_toronto_1923": {
+        "M1_literal": {
+          "total_admissible_anchors": 2,
+          "true_span_anchors": 2,
+          "wrong_span_anchors": 0,
+          "best_true_ene": 1,
+          "best_wrong_ene": -1,
+          "best_overall_ene": 1,
+          "best_overall_is_true": true,
+          "best_delta": 0
+        },
+        "M2_ocr_only": {
+          "total_admissible_anchors": 4,
+          "true_span_anchors": 4,
+          "wrong_span_anchors": 0,
+          "best_true_ene": 3,
+          "best_wrong_ene": -1,
+          "best_overall_ene": 3,
+          "best_overall_is_true": true,
+          "best_delta": 3
+        },
+        "M3a_bounded_editorial": {
+          "total_admissible_anchors": 4,
+          "true_span_anchors": 4,
+          "wrong_span_anchors": 0,
+          "best_true_ene": 13,
+          "best_wrong_ene": -1,
+          "best_overall_ene": 13,
+          "best_overall_is_true": true,
+          "best_delta": 190
+        },
+        "M3b_relaxed_editorial": {
+          "total_admissible_anchors": 6,
+          "true_span_anchors": 2,
+          "wrong_span_anchors": 4,
+          "best_true_ene": 13,
+          "best_wrong_ene": 5,
+          "best_overall_ene": 13,
+          "best_overall_is_true": true,
+          "best_delta": 190
+        }
+      },
+      "hard_negative_smith_1923": {
+        "M1_literal": {
+          "total_admissible_anchors": 0,
+          "true_span_anchors": 0,
+          "wrong_span_anchors": 0,
+          "best_true_ene": -1,
+          "best_wrong_ene": -1,
+          "best_overall_ene": -1,
+          "best_overall_is_true": false,
+          "best_delta": null
+        },
+        "M2_ocr_only": {
+          "total_admissible_anchors": 0,
+          "true_span_anchors": 0,
+          "wrong_span_anchors": 0,
+          "best_true_ene": -1,
+          "best_wrong_ene": -1,
+          "best_overall_ene": -1,
+          "best_overall_is_true": false,
+          "best_delta": null
+        },
+        "M3a_bounded_editorial": {
+          "total_admissible_anchors": 0,
+          "true_span_anchors": 0,
+          "wrong_span_anchors": 0,
+          "best_true_ene": -1,
+          "best_wrong_ene": -1,
+          "best_overall_ene": -1,
+          "best_overall_is_true": false,
+          "best_delta": null
+        },
+        "M3b_relaxed_editorial": {
+          "total_admissible_anchors": 3,
+          "true_span_anchors": 0,
+          "wrong_span_anchors": 3,
+          "best_true_ene": -1,
+          "best_wrong_ene": 5,
+          "best_overall_ene": 5,
+          "best_overall_is_true": false,
+          "best_delta": 180
+        }
+      }
+    },
+    {
+      "t": 194,
+      "true_mode": "STD/vigenere/fwd",
+      "carter_toronto_1923": {
+        "M1_literal": {
+          "total_admissible_anchors": 1,
+          "true_span_anchors": 1,
+          "wrong_span_anchors": 0,
+          "best_true_ene": 1,
+          "best_wrong_ene": -1,
+          "best_overall_ene": 1,
+          "best_overall_is_true": true,
+          "best_delta": 0
+        },
+        "M2_ocr_only": {
+          "total_admissible_anchors": 2,
+          "true_span_anchors": 2,
+          "wrong_span_anchors": 0,
+          "best_true_ene": 1,
+          "best_wrong_ene": -1,
+          "best_overall_ene": 1,
+          "best_overall_is_true": true,
+          "best_delta": 0
+        },
+        "M3a_bounded_editorial": {
+          "total_admissible_anchors": 2,
+          "true_span_anchors": 2,
+          "wrong_span_anchors": 0,
+          "best_true_ene": 13,
+          "best_wrong_ene": -1,
+          "best_overall_ene": 13,
+          "best_overall_is_true": true,
+          "best_delta": 7
+        },
+        "M3b_relaxed_editorial": {
+          "total_admissible_anchors": 1,
+          "true_span_anchors": 1,
+          "wrong_span_anchors": 0,
+          "best_true_ene": 13,
+          "best_wrong_ene": -1,
+          "best_overall_ene": 13,
+          "best_overall_is_true": true,
+          "best_delta": 7
+        }
+      },
+      "hard_negative_smith_1923": {
+        "M1_literal": {
+          "total_admissible_anchors": 0,
+          "true_span_anchors": 0,
+          "wrong_span_anchors": 0,
+          "best_true_ene": -1,
+          "best_wrong_ene": -1,
+          "best_overall_ene": -1,
+          "best_overall_is_true": false,
+          "best_delta": null
+        },
+        "M2_ocr_only": {
+          "total_admissible_anchors": 0,
+          "true_span_anchors": 0,
+          "wrong_span_anchors": 0,
+          "best_true_ene": -1,
+          "best_wrong_ene": -1,
+          "best_overall_ene": -1,
+          "best_overall_is_true": false,
+          "best_delta": null
+        },
+        "M3a_bounded_editorial": {
+          "total_admissible_anchors": 0,
+          "true_span_anchors": 0,
+          "wrong_span_anchors": 0,
+          "best_true_ene": -1,
+          "best_wrong_ene": -1,
+          "best_overall_ene": -1,
+          "best_overall_is_true": false,
+          "best_delta": null
+        },
+        "M3b_relaxed_editorial": {
+          "total_admissible_anchors": 0,
+          "true_span_anchors": 0,
+          "wrong_span_anchors": 0,
+          "best_true_ene": -1,
+          "best_wrong_ene": -1,
+          "best_overall_ene": -1,
+          "best_overall_is_true": false,
+          "best_delta": null
+        }
+      }
+    }
+  ],
+  "part1_k3_descriptive_240_windows": {
+    "M1_literal": {
+      "windows_total_descriptive": 240,
+      "true_breach_retrieved_stage1": 173,
+      "rate_stage1_retrieved": 0.7208,
+      "strict_win_over_all_distractors_ene_ge10": 35,
+      "rate_strict_win_ge10": 0.1458,
+      "strict_win_over_all_distractors_any_ene": 142,
+      "mean_wrong_carter_anchors_per_win": 0.371,
+      "mean_smith_anchors_per_win": 0.037,
+      "max_distractor_ene_observed": 3,
+      "median_true_ene_when_retrieved": 1
+    },
+    "M2_ocr_only": {
+      "windows_total_descriptive": 240,
+      "true_breach_retrieved_stage1": 188,
+      "rate_stage1_retrieved": 0.7833,
+      "strict_win_over_all_distractors_ene_ge10": 39,
+      "rate_strict_win_ge10": 0.1625,
+      "strict_win_over_all_distractors_any_ene": 155,
+      "mean_wrong_carter_anchors_per_win": 2.567,
+      "mean_smith_anchors_per_win": 0.467,
+      "max_distractor_ene_observed": 6,
+      "median_true_ene_when_retrieved": 3
+    },
+    "M3a_bounded_editorial": {
+      "windows_total_descriptive": 240,
+      "true_breach_retrieved_stage1": 188,
+      "rate_stage1_retrieved": 0.7833,
+      "strict_win_over_all_distractors_ene_ge10": 160,
+      "rate_strict_win_ge10": 0.6667,
+      "strict_win_over_all_distractors_any_ene": 188,
+      "mean_wrong_carter_anchors_per_win": 2.567,
+      "mean_smith_anchors_per_win": 0.467,
+      "max_distractor_ene_observed": 10,
+      "median_true_ene_when_retrieved": 13
+    },
+    "M3b_relaxed_editorial": {
+      "windows_total_descriptive": 240,
+      "true_breach_retrieved_stage1": 210,
+      "rate_stage1_retrieved": 0.875,
+      "strict_win_over_all_distractors_ene_ge10": 180,
+      "rate_strict_win_ge10": 0.75,
+      "strict_win_over_all_distractors_any_ene": 203,
+      "mean_wrong_carter_anchors_per_win": 10.454,
+      "mean_smith_anchors_per_win": 3.058,
+      "max_distractor_ene_observed": 12,
+      "median_true_ene_when_retrieved": 13
+    }
+  },
+  "part2_out_of_sample_smith_1923_calibration": {
+    "M1_literal": {
+      "n_planted": 50,
+      "n_nulls": 50,
+      "tpr_stage1_retrieved": 0.64,
+      "tpr_strict_win_ene_ge10": 0.42,
+      "fpr_null_any_admissible_anchor": 0.0,
+      "fpr_null_ene_ge10": 0.0,
+      "null_mean_admissible_anchors": 0.0,
+      "null_max_ene_observed": -1
+    },
+    "M2_ocr_only": {
+      "n_planted": 50,
+      "n_nulls": 50,
+      "tpr_stage1_retrieved": 0.9,
+      "tpr_strict_win_ene_ge10": 0.64,
+      "fpr_null_any_admissible_anchor": 0.0,
+      "fpr_null_ene_ge10": 0.0,
+      "null_mean_admissible_anchors": 0.0,
+      "null_max_ene_observed": -1
+    },
+    "M3a_bounded_editorial": {
+      "n_planted": 50,
+      "n_nulls": 50,
+      "tpr_stage1_retrieved": 0.9,
+      "tpr_strict_win_ene_ge10": 0.78,
+      "fpr_null_any_admissible_anchor": 0.0,
+      "fpr_null_ene_ge10": 0.0,
+      "null_mean_admissible_anchors": 0.0,
+      "null_max_ene_observed": -1
+    },
+    "M3b_relaxed_editorial": {
+      "n_planted": 50,
+      "n_nulls": 50,
+      "tpr_stage1_retrieved": 0.84,
+      "tpr_strict_win_ene_ge10": 0.72,
+      "fpr_null_any_admissible_anchor": 0.0,
+      "fpr_null_ene_ge10": 0.0,
+      "null_mean_admissible_anchors": 0.0,
+      "null_max_ene_observed": -1
+    }
+  },
+  "part3_k4_decision_gate_and_cliff": {
+    "carter_toronto_1923": {
+      "label": "Carter Vol. I 1923 (Cassell Toronto XML)",
+      "frozen_models_on_k4": {
+        "M1_literal": {
+          "total_admissible_anchors": 0,
+          "true_span_anchors": 0,
+          "wrong_span_anchors": 0,
+          "best_true_ene": -1,
+          "best_wrong_ene": -1,
+          "best_overall_ene": -1,
+          "best_overall_is_true": false,
+          "best_delta": null
+        },
+        "M2_ocr_only": {
+          "total_admissible_anchors": 0,
+          "true_span_anchors": 0,
+          "wrong_span_anchors": 0,
+          "best_true_ene": -1,
+          "best_wrong_ene": -1,
+          "best_overall_ene": -1,
+          "best_overall_is_true": false,
+          "best_delta": null
+        },
+        "M3a_bounded_editorial": {
+          "total_admissible_anchors": 0,
+          "true_span_anchors": 0,
+          "wrong_span_anchors": 0,
+          "best_true_ene": -1,
+          "best_wrong_ene": -1,
+          "best_overall_ene": -1,
+          "best_overall_is_true": false,
+          "best_delta": null
+        },
+        "M3b_relaxed_editorial": {
+          "total_admissible_anchors": 0,
+          "true_span_anchors": 0,
+          "wrong_span_anchors": 0,
+          "best_true_ene": -1,
+          "best_wrong_ene": -1,
+          "best_overall_ene": -1,
+          "best_overall_is_true": false,
+          "best_delta": null
+        }
+      },
+      "k4_exact_bc_ge_k_counts": {
+        "6": 4,
+        "7": 0,
+        "8": 0,
+        "9": 0,
+        "10": 0,
+        "11": 0
+      },
+      "k4_1indel_bc_ge_k_counts": {
+        "6": 30,
+        "7": 0,
+        "8": 0,
+        "9": 0,
+        "10": 0,
+        "11": 0
+      },
+      "cliff_diagnostic_bc_ge_6_gap_42_262": {
+        "k4_anchors": 4,
+        "k4_max_ene_gap220": 3,
+        "null50_mean_anchors": 3.16,
+        "null50_max_ene_mean": 3.38,
+        "null50_max_ene_max": 5,
+        "p_emp_bc6_gap220": 0.80392
+      }
+    },
+    "carter_doran_1923": {
+      "label": "Carter Vol. I 1923 (Doran MIT XML)",
+      "frozen_models_on_k4": {
+        "M1_literal": {
+          "total_admissible_anchors": 0,
+          "true_span_anchors": 0,
+          "wrong_span_anchors": 0,
+          "best_true_ene": -1,
+          "best_wrong_ene": -1,
+          "best_overall_ene": -1,
+          "best_overall_is_true": false,
+          "best_delta": null
+        },
+        "M2_ocr_only": {
+          "total_admissible_anchors": 0,
+          "true_span_anchors": 0,
+          "wrong_span_anchors": 0,
+          "best_true_ene": -1,
+          "best_wrong_ene": -1,
+          "best_overall_ene": -1,
+          "best_overall_is_true": false,
+          "best_delta": null
+        },
+        "M3a_bounded_editorial": {
+          "total_admissible_anchors": 0,
+          "true_span_anchors": 0,
+          "wrong_span_anchors": 0,
+          "best_true_ene": -1,
+          "best_wrong_ene": -1,
+          "best_overall_ene": -1,
+          "best_overall_is_true": false,
+          "best_delta": null
+        },
+        "M3b_relaxed_editorial": {
+          "total_admissible_anchors": 0,
+          "true_span_anchors": 0,
+          "wrong_span_anchors": 0,
+          "best_true_ene": -1,
+          "best_wrong_ene": -1,
+          "best_overall_ene": -1,
+          "best_overall_is_true": false,
+          "best_delta": null
+        }
+      },
+      "k4_exact_bc_ge_k_counts": {
+        "6": 4,
+        "7": 0,
+        "8": 0,
+        "9": 0,
+        "10": 0,
+        "11": 0
+      },
+      "k4_1indel_bc_ge_k_counts": {
+        "6": 27,
+        "7": 0,
+        "8": 0,
+        "9": 0,
+        "10": 0,
+        "11": 0
+      },
+      "cliff_diagnostic_bc_ge_6_gap_42_262": {
+        "k4_anchors": 4,
+        "k4_max_ene_gap220": 3,
+        "null50_mean_anchors": 3.06,
+        "null50_max_ene_mean": 3.44,
+        "null50_max_ene_max": 5,
+        "p_emp_bc6_gap220": 0.80392
+      }
+    }
+  },
+  "total_wall_sec": 36.01
+}

@@ -1,0 +1,4677 @@
+{
+  "protocol_version": "2.0",
+  "study_name": "column_constraint_crosscheck_expansion",
+  "symmetry_deduplication": "Variant (mode=2, c=(p-k)%26) is bijectively identical to Vigenere (mode=0, c=(p+(-k))%26) over arbitrary Z_26^P keys; canonical grid contains 256 unique invert=False schedules (Vig + Beau) covering 384/768 full-grid schedules without duplicate counting.",
+  "limits": {
+    "max_cores": 1,
+    "inv0_per_case_time_limit_sec": 60.0,
+    "inv0_per_case_node_limit": 1000000000,
+    "w1011_t2_time_limit_sec": 300.0,
+    "w1011_t2_node_limit": 2000000000,
+    "w1011_inv1_higher_period_time_limit_sec": 120.0,
+    "w1011_inv1_higher_period_node_limit": 2000000000
+  },
+  "control_seed": 2026120801,
+  "w1011_t2_control_seed": 2026120788,
+  "counts": {
+    "canonical_inv0_schedules": 256,
+    "full_grid_inv0_schedules_covered": 384,
+    "per_width_controls": 8,
+    "w1011_inv1_higher_period": 4
+  },
+  "canonical_inv0_grid": [
+    {
+      "canon_id": "INV0_W7x8_STD_vig_P5_sub0",
+      "w_idx": 0,
+      "w1": 7,
+      "w2": 8,
+      "alphabet": "STD",
+      "use_kry": false,
+      "mode": 0,
+      "mode_name": "vig",
+      "period": 5,
+      "sub_on_ct": false,
+      "invert": false,
+      "primary_schedule_id": 0,
+      "covered_schedule_ids": [
+        0,
+        64
+      ]
+    },
+    {
+      "canon_id": "INV0_W7x8_STD_vig_P5_sub1",
+      "w_idx": 0,
+      "w1": 7,
+      "w2": 8,
+      "alphabet": "STD",
+      "use_kry": false,
+      "mode": 0,
+      "mode_name": "vig",
+      "period": 5,
+      "sub_on_ct": true,
+      "invert": false,
+      "primary_schedule_id": 2,
+      "covered_schedule_ids": [
+        2,
+        66
+      ]
+    },
+    {
+      "canon_id": "INV0_W7x8_STD_vig_P6_sub0",
+      "w_idx": 0,
+      "w1": 7,
+      "w2": 8,
+      "alphabet": "STD",
+      "use_kry": false,
+      "mode": 0,
+      "mode_name": "vig",
+      "period": 6,
+      "sub_on_ct": false,
+      "invert": false,
+      "primary_schedule_id": 4,
+      "covered_schedule_ids": [
+        4,
+        68
+      ]
+    },
+    {
+      "canon_id": "INV0_W7x8_STD_vig_P6_sub1",
+      "w_idx": 0,
+      "w1": 7,
+      "w2": 8,
+      "alphabet": "STD",
+      "use_kry": false,
+      "mode": 0,
+      "mode_name": "vig",
+      "period": 6,
+      "sub_on_ct": true,
+      "invert": false,
+      "primary_schedule_id": 6,
+      "covered_schedule_ids": [
+        6,
+        70
+      ]
+    },
+    {
+      "canon_id": "INV0_W7x8_STD_vig_P7_sub0",
+      "w_idx": 0,
+      "w1": 7,
+      "w2": 8,
+      "alphabet": "STD",
+      "use_kry": false,
+      "mode": 0,
+      "mode_name": "vig",
+      "period": 7,
+      "sub_on_ct": false,
+      "invert": false,
+      "primary_schedule_id": 8,
+      "covered_schedule_ids": [
+        8,
+        72
+      ]
+    },
+    {
+      "canon_id": "INV0_W7x8_STD_vig_P7_sub1",
+      "w_idx": 0,
+      "w1": 7,
+      "w2": 8,
+      "alphabet": "STD",
+      "use_kry": false,
+      "mode": 0,
+      "mode_name": "vig",
+      "period": 7,
+      "sub_on_ct": true,
+      "invert": false,
+      "primary_schedule_id": 10,
+      "covered_schedule_ids": [
+        10,
+        74
+      ]
+    },
+    {
+      "canon_id": "INV0_W7x8_STD_vig_P8_sub0",
+      "w_idx": 0,
+      "w1": 7,
+      "w2": 8,
+      "alphabet": "STD",
+      "use_kry": false,
+      "mode": 0,
+      "mode_name": "vig",
+      "period": 8,
+      "sub_on_ct": false,
+      "invert": false,
+      "primary_schedule_id": 12,
+      "covered_schedule_ids": [
+        12,
+        76
+      ]
+    },
+    {
+      "canon_id": "INV0_W7x8_STD_vig_P8_sub1",
+      "w_idx": 0,
+      "w1": 7,
+      "w2": 8,
+      "alphabet": "STD",
+      "use_kry": false,
+      "mode": 0,
+      "mode_name": "vig",
+      "period": 8,
+      "sub_on_ct": true,
+      "invert": false,
+      "primary_schedule_id": 14,
+      "covered_schedule_ids": [
+        14,
+        78
+      ]
+    },
+    {
+      "canon_id": "INV0_W7x8_STD_vig_P9_sub0",
+      "w_idx": 0,
+      "w1": 7,
+      "w2": 8,
+      "alphabet": "STD",
+      "use_kry": false,
+      "mode": 0,
+      "mode_name": "vig",
+      "period": 9,
+      "sub_on_ct": false,
+      "invert": false,
+      "primary_schedule_id": 16,
+      "covered_schedule_ids": [
+        16,
+        80
+      ]
+    },
+    {
+      "canon_id": "INV0_W7x8_STD_vig_P9_sub1",
+      "w_idx": 0,
+      "w1": 7,
+      "w2": 8,
+      "alphabet": "STD",
+      "use_kry": false,
+      "mode": 0,
+      "mode_name": "vig",
+      "period": 9,
+      "sub_on_ct": true,
+      "invert": false,
+      "primary_schedule_id": 18,
+      "covered_schedule_ids": [
+        18,
+        82
+      ]
+    },
+    {
+      "canon_id": "INV0_W7x8_STD_vig_P10_sub0",
+      "w_idx": 0,
+      "w1": 7,
+      "w2": 8,
+      "alphabet": "STD",
+      "use_kry": false,
+      "mode": 0,
+      "mode_name": "vig",
+      "period": 10,
+      "sub_on_ct": false,
+      "invert": false,
+      "primary_schedule_id": 20,
+      "covered_schedule_ids": [
+        20,
+        84
+      ]
+    },
+    {
+      "canon_id": "INV0_W7x8_STD_vig_P10_sub1",
+      "w_idx": 0,
+      "w1": 7,
+      "w2": 8,
+      "alphabet": "STD",
+      "use_kry": false,
+      "mode": 0,
+      "mode_name": "vig",
+      "period": 10,
+      "sub_on_ct": true,
+      "invert": false,
+      "primary_schedule_id": 22,
+      "covered_schedule_ids": [
+        22,
+        86
+      ]
+    },
+    {
+      "canon_id": "INV0_W7x8_STD_vig_P11_sub0",
+      "w_idx": 0,
+      "w1": 7,
+      "w2": 8,
+      "alphabet": "STD",
+      "use_kry": false,
+      "mode": 0,
+      "mode_name": "vig",
+      "period": 11,
+      "sub_on_ct": false,
+      "invert": false,
+      "primary_schedule_id": 24,
+      "covered_schedule_ids": [
+        24,
+        88
+      ]
+    },
+    {
+      "canon_id": "INV0_W7x8_STD_vig_P11_sub1",
+      "w_idx": 0,
+      "w1": 7,
+      "w2": 8,
+      "alphabet": "STD",
+      "use_kry": false,
+      "mode": 0,
+      "mode_name": "vig",
+      "period": 11,
+      "sub_on_ct": true,
+      "invert": false,
+      "primary_schedule_id": 26,
+      "covered_schedule_ids": [
+        26,
+        90
+      ]
+    },
+    {
+      "canon_id": "INV0_W7x8_STD_vig_P12_sub0",
+      "w_idx": 0,
+      "w1": 7,
+      "w2": 8,
+      "alphabet": "STD",
+      "use_kry": false,
+      "mode": 0,
+      "mode_name": "vig",
+      "period": 12,
+      "sub_on_ct": false,
+      "invert": false,
+      "primary_schedule_id": 28,
+      "covered_schedule_ids": [
+        28,
+        92
+      ]
+    },
+    {
+      "canon_id": "INV0_W7x8_STD_vig_P12_sub1",
+      "w_idx": 0,
+      "w1": 7,
+      "w2": 8,
+      "alphabet": "STD",
+      "use_kry": false,
+      "mode": 0,
+      "mode_name": "vig",
+      "period": 12,
+      "sub_on_ct": true,
+      "invert": false,
+      "primary_schedule_id": 30,
+      "covered_schedule_ids": [
+        30,
+        94
+      ]
+    },
+    {
+      "canon_id": "INV0_W7x8_STD_beau_P5_sub0",
+      "w_idx": 0,
+      "w1": 7,
+      "w2": 8,
+      "alphabet": "STD",
+      "use_kry": false,
+      "mode": 1,
+      "mode_name": "beau",
+      "period": 5,
+      "sub_on_ct": false,
+      "invert": false,
+      "primary_schedule_id": 32,
+      "covered_schedule_ids": [
+        32
+      ]
+    },
+    {
+      "canon_id": "INV0_W7x8_STD_beau_P5_sub1",
+      "w_idx": 0,
+      "w1": 7,
+      "w2": 8,
+      "alphabet": "STD",
+      "use_kry": false,
+      "mode": 1,
+      "mode_name": "beau",
+      "period": 5,
+      "sub_on_ct": true,
+      "invert": false,
+      "primary_schedule_id": 34,
+      "covered_schedule_ids": [
+        34
+      ]
+    },
+    {
+      "canon_id": "INV0_W7x8_STD_beau_P6_sub0",
+      "w_idx": 0,
+      "w1": 7,
+      "w2": 8,
+      "alphabet": "STD",
+      "use_kry": false,
+      "mode": 1,
+      "mode_name": "beau",
+      "period": 6,
+      "sub_on_ct": false,
+      "invert": false,
+      "primary_schedule_id": 36,
+      "covered_schedule_ids": [
+        36
+      ]
+    },
+    {
+      "canon_id": "INV0_W7x8_STD_beau_P6_sub1",
+      "w_idx": 0,
+      "w1": 7,
+      "w2": 8,
+      "alphabet": "STD",
+      "use_kry": false,
+      "mode": 1,
+      "mode_name": "beau",
+      "period": 6,
+      "sub_on_ct": true,
+      "invert": false,
+      "primary_schedule_id": 38,
+      "covered_schedule_ids": [
+        38
+      ]
+    },
+    {
+      "canon_id": "INV0_W7x8_STD_beau_P7_sub0",
+      "w_idx": 0,
+      "w1": 7,
+      "w2": 8,
+      "alphabet": "STD",
+      "use_kry": false,
+      "mode": 1,
+      "mode_name": "beau",
+      "period": 7,
+      "sub_on_ct": false,
+      "invert": false,
+      "primary_schedule_id": 40,
+      "covered_schedule_ids": [
+        40
+      ]
+    },
+    {
+      "canon_id": "INV0_W7x8_STD_beau_P7_sub1",
+      "w_idx": 0,
+      "w1": 7,
+      "w2": 8,
+      "alphabet": "STD",
+      "use_kry": false,
+      "mode": 1,
+      "mode_name": "beau",
+      "period": 7,
+      "sub_on_ct": true,
+      "invert": false,
+      "primary_schedule_id": 42,
+      "covered_schedule_ids": [
+        42
+      ]
+    },
+    {
+      "canon_id": "INV0_W7x8_STD_beau_P8_sub0",
+      "w_idx": 0,
+      "w1": 7,
+      "w2": 8,
+      "alphabet": "STD",
+      "use_kry": false,
+      "mode": 1,
+      "mode_name": "beau",
+      "period": 8,
+      "sub_on_ct": false,
+      "invert": false,
+      "primary_schedule_id": 44,
+      "covered_schedule_ids": [
+        44
+      ]
+    },
+    {
+      "canon_id": "INV0_W7x8_STD_beau_P8_sub1",
+      "w_idx": 0,
+      "w1": 7,
+      "w2": 8,
+      "alphabet": "STD",
+      "use_kry": false,
+      "mode": 1,
+      "mode_name": "beau",
+      "period": 8,
+      "sub_on_ct": true,
+      "invert": false,
+      "primary_schedule_id": 46,
+      "covered_schedule_ids": [
+        46
+      ]
+    },
+    {
+      "canon_id": "INV0_W7x8_STD_beau_P9_sub0",
+      "w_idx": 0,
+      "w1": 7,
+      "w2": 8,
+      "alphabet": "STD",
+      "use_kry": false,
+      "mode": 1,
+      "mode_name": "beau",
+      "period": 9,
+      "sub_on_ct": false,
+      "invert": false,
+      "primary_schedule_id": 48,
+      "covered_schedule_ids": [
+        48
+      ]
+    },
+    {
+      "canon_id": "INV0_W7x8_STD_beau_P9_sub1",
+      "w_idx": 0,
+      "w1": 7,
+      "w2": 8,
+      "alphabet": "STD",
+      "use_kry": false,
+      "mode": 1,
+      "mode_name": "beau",
+      "period": 9,
+      "sub_on_ct": true,
+      "invert": false,
+      "primary_schedule_id": 50,
+      "covered_schedule_ids": [
+        50
+      ]
+    },
+    {
+      "canon_id": "INV0_W7x8_STD_beau_P10_sub0",
+      "w_idx": 0,
+      "w1": 7,
+      "w2": 8,
+      "alphabet": "STD",
+      "use_kry": false,
+      "mode": 1,
+      "mode_name": "beau",
+      "period": 10,
+      "sub_on_ct": false,
+      "invert": false,
+      "primary_schedule_id": 52,
+      "covered_schedule_ids": [
+        52
+      ]
+    },
+    {
+      "canon_id": "INV0_W7x8_STD_beau_P10_sub1",
+      "w_idx": 0,
+      "w1": 7,
+      "w2": 8,
+      "alphabet": "STD",
+      "use_kry": false,
+      "mode": 1,
+      "mode_name": "beau",
+      "period": 10,
+      "sub_on_ct": true,
+      "invert": false,
+      "primary_schedule_id": 54,
+      "covered_schedule_ids": [
+        54
+      ]
+    },
+    {
+      "canon_id": "INV0_W7x8_STD_beau_P11_sub0",
+      "w_idx": 0,
+      "w1": 7,
+      "w2": 8,
+      "alphabet": "STD",
+      "use_kry": false,
+      "mode": 1,
+      "mode_name": "beau",
+      "period": 11,
+      "sub_on_ct": false,
+      "invert": false,
+      "primary_schedule_id": 56,
+      "covered_schedule_ids": [
+        56
+      ]
+    },
+    {
+      "canon_id": "INV0_W7x8_STD_beau_P11_sub1",
+      "w_idx": 0,
+      "w1": 7,
+      "w2": 8,
+      "alphabet": "STD",
+      "use_kry": false,
+      "mode": 1,
+      "mode_name": "beau",
+      "period": 11,
+      "sub_on_ct": true,
+      "invert": false,
+      "primary_schedule_id": 58,
+      "covered_schedule_ids": [
+        58
+      ]
+    },
+    {
+      "canon_id": "INV0_W7x8_STD_beau_P12_sub0",
+      "w_idx": 0,
+      "w1": 7,
+      "w2": 8,
+      "alphabet": "STD",
+      "use_kry": false,
+      "mode": 1,
+      "mode_name": "beau",
+      "period": 12,
+      "sub_on_ct": false,
+      "invert": false,
+      "primary_schedule_id": 60,
+      "covered_schedule_ids": [
+        60
+      ]
+    },
+    {
+      "canon_id": "INV0_W7x8_STD_beau_P12_sub1",
+      "w_idx": 0,
+      "w1": 7,
+      "w2": 8,
+      "alphabet": "STD",
+      "use_kry": false,
+      "mode": 1,
+      "mode_name": "beau",
+      "period": 12,
+      "sub_on_ct": true,
+      "invert": false,
+      "primary_schedule_id": 62,
+      "covered_schedule_ids": [
+        62
+      ]
+    },
+    {
+      "canon_id": "INV0_W7x8_KRYPTOS_vig_P5_sub0",
+      "w_idx": 0,
+      "w1": 7,
+      "w2": 8,
+      "alphabet": "KRYPTOS",
+      "use_kry": true,
+      "mode": 0,
+      "mode_name": "vig",
+      "period": 5,
+      "sub_on_ct": false,
+      "invert": false,
+      "primary_schedule_id": 96,
+      "covered_schedule_ids": [
+        96,
+        160
+      ]
+    },
+    {
+      "canon_id": "INV0_W7x8_KRYPTOS_vig_P5_sub1",
+      "w_idx": 0,
+      "w1": 7,
+      "w2": 8,
+      "alphabet": "KRYPTOS",
+      "use_kry": true,
+      "mode": 0,
+      "mode_name": "vig",
+      "period": 5,
+      "sub_on_ct": true,
+      "invert": false,
+      "primary_schedule_id": 98,
+      "covered_schedule_ids": [
+        98,
+        162
+      ]
+    },
+    {
+      "canon_id": "INV0_W7x8_KRYPTOS_vig_P6_sub0",
+      "w_idx": 0,
+      "w1": 7,
+      "w2": 8,
+      "alphabet": "KRYPTOS",
+      "use_kry": true,
+      "mode": 0,
+      "mode_name": "vig",
+      "period": 6,
+      "sub_on_ct": false,
+      "invert": false,
+      "primary_schedule_id": 100,
+      "covered_schedule_ids": [
+        100,
+        164
+      ]
+    },
+    {
+      "canon_id": "INV0_W7x8_KRYPTOS_vig_P6_sub1",
+      "w_idx": 0,
+      "w1": 7,
+      "w2": 8,
+      "alphabet": "KRYPTOS",
+      "use_kry": true,
+      "mode": 0,
+      "mode_name": "vig",
+      "period": 6,
+      "sub_on_ct": true,
+      "invert": false,
+      "primary_schedule_id": 102,
+      "covered_schedule_ids": [
+        102,
+        166
+      ]
+    },
+    {
+      "canon_id": "INV0_W7x8_KRYPTOS_vig_P7_sub0",
+      "w_idx": 0,
+      "w1": 7,
+      "w2": 8,
+      "alphabet": "KRYPTOS",
+      "use_kry": true,
+      "mode": 0,
+      "mode_name": "vig",
+      "period": 7,
+      "sub_on_ct": false,
+      "invert": false,
+      "primary_schedule_id": 104,
+      "covered_schedule_ids": [
+        104,
+        168
+      ]
+    },
+    {
+      "canon_id": "INV0_W7x8_KRYPTOS_vig_P7_sub1",
+      "w_idx": 0,
+      "w1": 7,
+      "w2": 8,
+      "alphabet": "KRYPTOS",
+      "use_kry": true,
+      "mode": 0,
+      "mode_name": "vig",
+      "period": 7,
+      "sub_on_ct": true,
+      "invert": false,
+      "primary_schedule_id": 106,
+      "covered_schedule_ids": [
+        106,
+        170
+      ]
+    },
+    {
+      "canon_id": "INV0_W7x8_KRYPTOS_vig_P8_sub0",
+      "w_idx": 0,
+      "w1": 7,
+      "w2": 8,
+      "alphabet": "KRYPTOS",
+      "use_kry": true,
+      "mode": 0,
+      "mode_name": "vig",
+      "period": 8,
+      "sub_on_ct": false,
+      "invert": false,
+      "primary_schedule_id": 108,
+      "covered_schedule_ids": [
+        108,
+        172
+      ]
+    },
+    {
+      "canon_id": "INV0_W7x8_KRYPTOS_vig_P8_sub1",
+      "w_idx": 0,
+      "w1": 7,
+      "w2": 8,
+      "alphabet": "KRYPTOS",
+      "use_kry": true,
+      "mode": 0,
+      "mode_name": "vig",
+      "period": 8,
+      "sub_on_ct": true,
+      "invert": false,
+      "primary_schedule_id": 110,
+      "covered_schedule_ids": [
+        110,
+        174
+      ]
+    },
+    {
+      "canon_id": "INV0_W7x8_KRYPTOS_vig_P9_sub0",
+      "w_idx": 0,
+      "w1": 7,
+      "w2": 8,
+      "alphabet": "KRYPTOS",
+      "use_kry": true,
+      "mode": 0,
+      "mode_name": "vig",
+      "period": 9,
+      "sub_on_ct": false,
+      "invert": false,
+      "primary_schedule_id": 112,
+      "covered_schedule_ids": [
+        112,
+        176
+      ]
+    },
+    {
+      "canon_id": "INV0_W7x8_KRYPTOS_vig_P9_sub1",
+      "w_idx": 0,
+      "w1": 7,
+      "w2": 8,
+      "alphabet": "KRYPTOS",
+      "use_kry": true,
+      "mode": 0,
+      "mode_name": "vig",
+      "period": 9,
+      "sub_on_ct": true,
+      "invert": false,
+      "primary_schedule_id": 114,
+      "covered_schedule_ids": [
+        114,
+        178
+      ]
+    },
+    {
+      "canon_id": "INV0_W7x8_KRYPTOS_vig_P10_sub0",
+      "w_idx": 0,
+      "w1": 7,
+      "w2": 8,
+      "alphabet": "KRYPTOS",
+      "use_kry": true,
+      "mode": 0,
+      "mode_name": "vig",
+      "period": 10,
+      "sub_on_ct": false,
+      "invert": false,
+      "primary_schedule_id": 116,
+      "covered_schedule_ids": [
+        116,
+        180
+      ]
+    },
+    {
+      "canon_id": "INV0_W7x8_KRYPTOS_vig_P10_sub1",
+      "w_idx": 0,
+      "w1": 7,
+      "w2": 8,
+      "alphabet": "KRYPTOS",
+      "use_kry": true,
+      "mode": 0,
+      "mode_name": "vig",
+      "period": 10,
+      "sub_on_ct": true,
+      "invert": false,
+      "primary_schedule_id": 118,
+      "covered_schedule_ids": [
+        118,
+        182
+      ]
+    },
+    {
+      "canon_id": "INV0_W7x8_KRYPTOS_vig_P11_sub0",
+      "w_idx": 0,
+      "w1": 7,
+      "w2": 8,
+      "alphabet": "KRYPTOS",
+      "use_kry": true,
+      "mode": 0,
+      "mode_name": "vig",
+      "period": 11,
+      "sub_on_ct": false,
+      "invert": false,
+      "primary_schedule_id": 120,
+      "covered_schedule_ids": [
+        120,
+        184
+      ]
+    },
+    {
+      "canon_id": "INV0_W7x8_KRYPTOS_vig_P11_sub1",
+      "w_idx": 0,
+      "w1": 7,
+      "w2": 8,
+      "alphabet": "KRYPTOS",
+      "use_kry": true,
+      "mode": 0,
+      "mode_name": "vig",
+      "period": 11,
+      "sub_on_ct": true,
+      "invert": false,
+      "primary_schedule_id": 122,
+      "covered_schedule_ids": [
+        122,
+        186
+      ]
+    },
+    {
+      "canon_id": "INV0_W7x8_KRYPTOS_vig_P12_sub0",
+      "w_idx": 0,
+      "w1": 7,
+      "w2": 8,
+      "alphabet": "KRYPTOS",
+      "use_kry": true,
+      "mode": 0,
+      "mode_name": "vig",
+      "period": 12,
+      "sub_on_ct": false,
+      "invert": false,
+      "primary_schedule_id": 124,
+      "covered_schedule_ids": [
+        124,
+        188
+      ]
+    },
+    {
+      "canon_id": "INV0_W7x8_KRYPTOS_vig_P12_sub1",
+      "w_idx": 0,
+      "w1": 7,
+      "w2": 8,
+      "alphabet": "KRYPTOS",
+      "use_kry": true,
+      "mode": 0,
+      "mode_name": "vig",
+      "period": 12,
+      "sub_on_ct": true,
+      "invert": false,
+      "primary_schedule_id": 126,
+      "covered_schedule_ids": [
+        126,
+        190
+      ]
+    },
+    {
+      "canon_id": "INV0_W7x8_KRYPTOS_beau_P5_sub0",
+      "w_idx": 0,
+      "w1": 7,
+      "w2": 8,
+      "alphabet": "KRYPTOS",
+      "use_kry": true,
+      "mode": 1,
+      "mode_name": "beau",
+      "period": 5,
+      "sub_on_ct": false,
+      "invert": false,
+      "primary_schedule_id": 128,
+      "covered_schedule_ids": [
+        128
+      ]
+    },
+    {
+      "canon_id": "INV0_W7x8_KRYPTOS_beau_P5_sub1",
+      "w_idx": 0,
+      "w1": 7,
+      "w2": 8,
+      "alphabet": "KRYPTOS",
+      "use_kry": true,
+      "mode": 1,
+      "mode_name": "beau",
+      "period": 5,
+      "sub_on_ct": true,
+      "invert": false,
+      "primary_schedule_id": 130,
+      "covered_schedule_ids": [
+        130
+      ]
+    },
+    {
+      "canon_id": "INV0_W7x8_KRYPTOS_beau_P6_sub0",
+      "w_idx": 0,
+      "w1": 7,
+      "w2": 8,
+      "alphabet": "KRYPTOS",
+      "use_kry": true,
+      "mode": 1,
+      "mode_name": "beau",
+      "period": 6,
+      "sub_on_ct": false,
+      "invert": false,
+      "primary_schedule_id": 132,
+      "covered_schedule_ids": [
+        132
+      ]
+    },
+    {
+      "canon_id": "INV0_W7x8_KRYPTOS_beau_P6_sub1",
+      "w_idx": 0,
+      "w1": 7,
+      "w2": 8,
+      "alphabet": "KRYPTOS",
+      "use_kry": true,
+      "mode": 1,
+      "mode_name": "beau",
+      "period": 6,
+      "sub_on_ct": true,
+      "invert": false,
+      "primary_schedule_id": 134,
+      "covered_schedule_ids": [
+        134
+      ]
+    },
+    {
+      "canon_id": "INV0_W7x8_KRYPTOS_beau_P7_sub0",
+      "w_idx": 0,
+      "w1": 7,
+      "w2": 8,
+      "alphabet": "KRYPTOS",
+      "use_kry": true,
+      "mode": 1,
+      "mode_name": "beau",
+      "period": 7,
+      "sub_on_ct": false,
+      "invert": false,
+      "primary_schedule_id": 136,
+      "covered_schedule_ids": [
+        136
+      ]
+    },
+    {
+      "canon_id": "INV0_W7x8_KRYPTOS_beau_P7_sub1",
+      "w_idx": 0,
+      "w1": 7,
+      "w2": 8,
+      "alphabet": "KRYPTOS",
+      "use_kry": true,
+      "mode": 1,
+      "mode_name": "beau",
+      "period": 7,
+      "sub_on_ct": true,
+      "invert": false,
+      "primary_schedule_id": 138,
+      "covered_schedule_ids": [
+        138
+      ]
+    },
+    {
+      "canon_id": "INV0_W7x8_KRYPTOS_beau_P8_sub0",
+      "w_idx": 0,
+      "w1": 7,
+      "w2": 8,
+      "alphabet": "KRYPTOS",
+      "use_kry": true,
+      "mode": 1,
+      "mode_name": "beau",
+      "period": 8,
+      "sub_on_ct": false,
+      "invert": false,
+      "primary_schedule_id": 140,
+      "covered_schedule_ids": [
+        140
+      ]
+    },
+    {
+      "canon_id": "INV0_W7x8_KRYPTOS_beau_P8_sub1",
+      "w_idx": 0,
+      "w1": 7,
+      "w2": 8,
+      "alphabet": "KRYPTOS",
+      "use_kry": true,
+      "mode": 1,
+      "mode_name": "beau",
+      "period": 8,
+      "sub_on_ct": true,
+      "invert": false,
+      "primary_schedule_id": 142,
+      "covered_schedule_ids": [
+        142
+      ]
+    },
+    {
+      "canon_id": "INV0_W7x8_KRYPTOS_beau_P9_sub0",
+      "w_idx": 0,
+      "w1": 7,
+      "w2": 8,
+      "alphabet": "KRYPTOS",
+      "use_kry": true,
+      "mode": 1,
+      "mode_name": "beau",
+      "period": 9,
+      "sub_on_ct": false,
+      "invert": false,
+      "primary_schedule_id": 144,
+      "covered_schedule_ids": [
+        144
+      ]
+    },
+    {
+      "canon_id": "INV0_W7x8_KRYPTOS_beau_P9_sub1",
+      "w_idx": 0,
+      "w1": 7,
+      "w2": 8,
+      "alphabet": "KRYPTOS",
+      "use_kry": true,
+      "mode": 1,
+      "mode_name": "beau",
+      "period": 9,
+      "sub_on_ct": true,
+      "invert": false,
+      "primary_schedule_id": 146,
+      "covered_schedule_ids": [
+        146
+      ]
+    },
+    {
+      "canon_id": "INV0_W7x8_KRYPTOS_beau_P10_sub0",
+      "w_idx": 0,
+      "w1": 7,
+      "w2": 8,
+      "alphabet": "KRYPTOS",
+      "use_kry": true,
+      "mode": 1,
+      "mode_name": "beau",
+      "period": 10,
+      "sub_on_ct": false,
+      "invert": false,
+      "primary_schedule_id": 148,
+      "covered_schedule_ids": [
+        148
+      ]
+    },
+    {
+      "canon_id": "INV0_W7x8_KRYPTOS_beau_P10_sub1",
+      "w_idx": 0,
+      "w1": 7,
+      "w2": 8,
+      "alphabet": "KRYPTOS",
+      "use_kry": true,
+      "mode": 1,
+      "mode_name": "beau",
+      "period": 10,
+      "sub_on_ct": true,
+      "invert": false,
+      "primary_schedule_id": 150,
+      "covered_schedule_ids": [
+        150
+      ]
+    },
+    {
+      "canon_id": "INV0_W7x8_KRYPTOS_beau_P11_sub0",
+      "w_idx": 0,
+      "w1": 7,
+      "w2": 8,
+      "alphabet": "KRYPTOS",
+      "use_kry": true,
+      "mode": 1,
+      "mode_name": "beau",
+      "period": 11,
+      "sub_on_ct": false,
+      "invert": false,
+      "primary_schedule_id": 152,
+      "covered_schedule_ids": [
+        152
+      ]
+    },
+    {
+      "canon_id": "INV0_W7x8_KRYPTOS_beau_P11_sub1",
+      "w_idx": 0,
+      "w1": 7,
+      "w2": 8,
+      "alphabet": "KRYPTOS",
+      "use_kry": true,
+      "mode": 1,
+      "mode_name": "beau",
+      "period": 11,
+      "sub_on_ct": true,
+      "invert": false,
+      "primary_schedule_id": 154,
+      "covered_schedule_ids": [
+        154
+      ]
+    },
+    {
+      "canon_id": "INV0_W7x8_KRYPTOS_beau_P12_sub0",
+      "w_idx": 0,
+      "w1": 7,
+      "w2": 8,
+      "alphabet": "KRYPTOS",
+      "use_kry": true,
+      "mode": 1,
+      "mode_name": "beau",
+      "period": 12,
+      "sub_on_ct": false,
+      "invert": false,
+      "primary_schedule_id": 156,
+      "covered_schedule_ids": [
+        156
+      ]
+    },
+    {
+      "canon_id": "INV0_W7x8_KRYPTOS_beau_P12_sub1",
+      "w_idx": 0,
+      "w1": 7,
+      "w2": 8,
+      "alphabet": "KRYPTOS",
+      "use_kry": true,
+      "mode": 1,
+      "mode_name": "beau",
+      "period": 12,
+      "sub_on_ct": true,
+      "invert": false,
+      "primary_schedule_id": 158,
+      "covered_schedule_ids": [
+        158
+      ]
+    },
+    {
+      "canon_id": "INV0_W8x9_STD_vig_P5_sub0",
+      "w_idx": 1,
+      "w1": 8,
+      "w2": 9,
+      "alphabet": "STD",
+      "use_kry": false,
+      "mode": 0,
+      "mode_name": "vig",
+      "period": 5,
+      "sub_on_ct": false,
+      "invert": false,
+      "primary_schedule_id": 192,
+      "covered_schedule_ids": [
+        192,
+        256
+      ]
+    },
+    {
+      "canon_id": "INV0_W8x9_STD_vig_P5_sub1",
+      "w_idx": 1,
+      "w1": 8,
+      "w2": 9,
+      "alphabet": "STD",
+      "use_kry": false,
+      "mode": 0,
+      "mode_name": "vig",
+      "period": 5,
+      "sub_on_ct": true,
+      "invert": false,
+      "primary_schedule_id": 194,
+      "covered_schedule_ids": [
+        194,
+        258
+      ]
+    },
+    {
+      "canon_id": "INV0_W8x9_STD_vig_P6_sub0",
+      "w_idx": 1,
+      "w1": 8,
+      "w2": 9,
+      "alphabet": "STD",
+      "use_kry": false,
+      "mode": 0,
+      "mode_name": "vig",
+      "period": 6,
+      "sub_on_ct": false,
+      "invert": false,
+      "primary_schedule_id": 196,
+      "covered_schedule_ids": [
+        196,
+        260
+      ]
+    },
+    {
+      "canon_id": "INV0_W8x9_STD_vig_P6_sub1",
+      "w_idx": 1,
+      "w1": 8,
+      "w2": 9,
+      "alphabet": "STD",
+      "use_kry": false,
+      "mode": 0,
+      "mode_name": "vig",
+      "period": 6,
+      "sub_on_ct": true,
+      "invert": false,
+      "primary_schedule_id": 198,
+      "covered_schedule_ids": [
+        198,
+        262
+      ]
+    },
+    {
+      "canon_id": "INV0_W8x9_STD_vig_P7_sub0",
+      "w_idx": 1,
+      "w1": 8,
+      "w2": 9,
+      "alphabet": "STD",
+      "use_kry": false,
+      "mode": 0,
+      "mode_name": "vig",
+      "period": 7,
+      "sub_on_ct": false,
+      "invert": false,
+      "primary_schedule_id": 200,
+      "covered_schedule_ids": [
+        200,
+        264
+      ]
+    },
+    {
+      "canon_id": "INV0_W8x9_STD_vig_P7_sub1",
+      "w_idx": 1,
+      "w1": 8,
+      "w2": 9,
+      "alphabet": "STD",
+      "use_kry": false,
+      "mode": 0,
+      "mode_name": "vig",
+      "period": 7,
+      "sub_on_ct": true,
+      "invert": false,
+      "primary_schedule_id": 202,
+      "covered_schedule_ids": [
+        202,
+        266
+      ]
+    },
+    {
+      "canon_id": "INV0_W8x9_STD_vig_P8_sub0",
+      "w_idx": 1,
+      "w1": 8,
+      "w2": 9,
+      "alphabet": "STD",
+      "use_kry": false,
+      "mode": 0,
+      "mode_name": "vig",
+      "period": 8,
+      "sub_on_ct": false,
+      "invert": false,
+      "primary_schedule_id": 204,
+      "covered_schedule_ids": [
+        204,
+        268
+      ]
+    },
+    {
+      "canon_id": "INV0_W8x9_STD_vig_P8_sub1",
+      "w_idx": 1,
+      "w1": 8,
+      "w2": 9,
+      "alphabet": "STD",
+      "use_kry": false,
+      "mode": 0,
+      "mode_name": "vig",
+      "period": 8,
+      "sub_on_ct": true,
+      "invert": false,
+      "primary_schedule_id": 206,
+      "covered_schedule_ids": [
+        206,
+        270
+      ]
+    },
+    {
+      "canon_id": "INV0_W8x9_STD_vig_P9_sub0",
+      "w_idx": 1,
+      "w1": 8,
+      "w2": 9,
+      "alphabet": "STD",
+      "use_kry": false,
+      "mode": 0,
+      "mode_name": "vig",
+      "period": 9,
+      "sub_on_ct": false,
+      "invert": false,
+      "primary_schedule_id": 208,
+      "covered_schedule_ids": [
+        208,
+        272
+      ]
+    },
+    {
+      "canon_id": "INV0_W8x9_STD_vig_P9_sub1",
+      "w_idx": 1,
+      "w1": 8,
+      "w2": 9,
+      "alphabet": "STD",
+      "use_kry": false,
+      "mode": 0,
+      "mode_name": "vig",
+      "period": 9,
+      "sub_on_ct": true,
+      "invert": false,
+      "primary_schedule_id": 210,
+      "covered_schedule_ids": [
+        210,
+        274
+      ]
+    },
+    {
+      "canon_id": "INV0_W8x9_STD_vig_P10_sub0",
+      "w_idx": 1,
+      "w1": 8,
+      "w2": 9,
+      "alphabet": "STD",
+      "use_kry": false,
+      "mode": 0,
+      "mode_name": "vig",
+      "period": 10,
+      "sub_on_ct": false,
+      "invert": false,
+      "primary_schedule_id": 212,
+      "covered_schedule_ids": [
+        212,
+        276
+      ]
+    },
+    {
+      "canon_id": "INV0_W8x9_STD_vig_P10_sub1",
+      "w_idx": 1,
+      "w1": 8,
+      "w2": 9,
+      "alphabet": "STD",
+      "use_kry": false,
+      "mode": 0,
+      "mode_name": "vig",
+      "period": 10,
+      "sub_on_ct": true,
+      "invert": false,
+      "primary_schedule_id": 214,
+      "covered_schedule_ids": [
+        214,
+        278
+      ]
+    },
+    {
+      "canon_id": "INV0_W8x9_STD_vig_P11_sub0",
+      "w_idx": 1,
+      "w1": 8,
+      "w2": 9,
+      "alphabet": "STD",
+      "use_kry": false,
+      "mode": 0,
+      "mode_name": "vig",
+      "period": 11,
+      "sub_on_ct": false,
+      "invert": false,
+      "primary_schedule_id": 216,
+      "covered_schedule_ids": [
+        216,
+        280
+      ]
+    },
+    {
+      "canon_id": "INV0_W8x9_STD_vig_P11_sub1",
+      "w_idx": 1,
+      "w1": 8,
+      "w2": 9,
+      "alphabet": "STD",
+      "use_kry": false,
+      "mode": 0,
+      "mode_name": "vig",
+      "period": 11,
+      "sub_on_ct": true,
+      "invert": false,
+      "primary_schedule_id": 218,
+      "covered_schedule_ids": [
+        218,
+        282
+      ]
+    },
+    {
+      "canon_id": "INV0_W8x9_STD_vig_P12_sub0",
+      "w_idx": 1,
+      "w1": 8,
+      "w2": 9,
+      "alphabet": "STD",
+      "use_kry": false,
+      "mode": 0,
+      "mode_name": "vig",
+      "period": 12,
+      "sub_on_ct": false,
+      "invert": false,
+      "primary_schedule_id": 220,
+      "covered_schedule_ids": [
+        220,
+        284
+      ]
+    },
+    {
+      "canon_id": "INV0_W8x9_STD_vig_P12_sub1",
+      "w_idx": 1,
+      "w1": 8,
+      "w2": 9,
+      "alphabet": "STD",
+      "use_kry": false,
+      "mode": 0,
+      "mode_name": "vig",
+      "period": 12,
+      "sub_on_ct": true,
+      "invert": false,
+      "primary_schedule_id": 222,
+      "covered_schedule_ids": [
+        222,
+        286
+      ]
+    },
+    {
+      "canon_id": "INV0_W8x9_STD_beau_P5_sub0",
+      "w_idx": 1,
+      "w1": 8,
+      "w2": 9,
+      "alphabet": "STD",
+      "use_kry": false,
+      "mode": 1,
+      "mode_name": "beau",
+      "period": 5,
+      "sub_on_ct": false,
+      "invert": false,
+      "primary_schedule_id": 224,
+      "covered_schedule_ids": [
+        224
+      ]
+    },
+    {
+      "canon_id": "INV0_W8x9_STD_beau_P5_sub1",
+      "w_idx": 1,
+      "w1": 8,
+      "w2": 9,
+      "alphabet": "STD",
+      "use_kry": false,
+      "mode": 1,
+      "mode_name": "beau",
+      "period": 5,
+      "sub_on_ct": true,
+      "invert": false,
+      "primary_schedule_id": 226,
+      "covered_schedule_ids": [
+        226
+      ]
+    },
+    {
+      "canon_id": "INV0_W8x9_STD_beau_P6_sub0",
+      "w_idx": 1,
+      "w1": 8,
+      "w2": 9,
+      "alphabet": "STD",
+      "use_kry": false,
+      "mode": 1,
+      "mode_name": "beau",
+      "period": 6,
+      "sub_on_ct": false,
+      "invert": false,
+      "primary_schedule_id": 228,
+      "covered_schedule_ids": [
+        228
+      ]
+    },
+    {
+      "canon_id": "INV0_W8x9_STD_beau_P6_sub1",
+      "w_idx": 1,
+      "w1": 8,
+      "w2": 9,
+      "alphabet": "STD",
+      "use_kry": false,
+      "mode": 1,
+      "mode_name": "beau",
+      "period": 6,
+      "sub_on_ct": true,
+      "invert": false,
+      "primary_schedule_id": 230,
+      "covered_schedule_ids": [
+        230
+      ]
+    },
+    {
+      "canon_id": "INV0_W8x9_STD_beau_P7_sub0",
+      "w_idx": 1,
+      "w1": 8,
+      "w2": 9,
+      "alphabet": "STD",
+      "use_kry": false,
+      "mode": 1,
+      "mode_name": "beau",
+      "period": 7,
+      "sub_on_ct": false,
+      "invert": false,
+      "primary_schedule_id": 232,
+      "covered_schedule_ids": [
+        232
+      ]
+    },
+    {
+      "canon_id": "INV0_W8x9_STD_beau_P7_sub1",
+      "w_idx": 1,
+      "w1": 8,
+      "w2": 9,
+      "alphabet": "STD",
+      "use_kry": false,
+      "mode": 1,
+      "mode_name": "beau",
+      "period": 7,
+      "sub_on_ct": true,
+      "invert": false,
+      "primary_schedule_id": 234,
+      "covered_schedule_ids": [
+        234
+      ]
+    },
+    {
+      "canon_id": "INV0_W8x9_STD_beau_P8_sub0",
+      "w_idx": 1,
+      "w1": 8,
+      "w2": 9,
+      "alphabet": "STD",
+      "use_kry": false,
+      "mode": 1,
+      "mode_name": "beau",
+      "period": 8,
+      "sub_on_ct": false,
+      "invert": false,
+      "primary_schedule_id": 236,
+      "covered_schedule_ids": [
+        236
+      ]
+    },
+    {
+      "canon_id": "INV0_W8x9_STD_beau_P8_sub1",
+      "w_idx": 1,
+      "w1": 8,
+      "w2": 9,
+      "alphabet": "STD",
+      "use_kry": false,
+      "mode": 1,
+      "mode_name": "beau",
+      "period": 8,
+      "sub_on_ct": true,
+      "invert": false,
+      "primary_schedule_id": 238,
+      "covered_schedule_ids": [
+        238
+      ]
+    },
+    {
+      "canon_id": "INV0_W8x9_STD_beau_P9_sub0",
+      "w_idx": 1,
+      "w1": 8,
+      "w2": 9,
+      "alphabet": "STD",
+      "use_kry": false,
+      "mode": 1,
+      "mode_name": "beau",
+      "period": 9,
+      "sub_on_ct": false,
+      "invert": false,
+      "primary_schedule_id": 240,
+      "covered_schedule_ids": [
+        240
+      ]
+    },
+    {
+      "canon_id": "INV0_W8x9_STD_beau_P9_sub1",
+      "w_idx": 1,
+      "w1": 8,
+      "w2": 9,
+      "alphabet": "STD",
+      "use_kry": false,
+      "mode": 1,
+      "mode_name": "beau",
+      "period": 9,
+      "sub_on_ct": true,
+      "invert": false,
+      "primary_schedule_id": 242,
+      "covered_schedule_ids": [
+        242
+      ]
+    },
+    {
+      "canon_id": "INV0_W8x9_STD_beau_P10_sub0",
+      "w_idx": 1,
+      "w1": 8,
+      "w2": 9,
+      "alphabet": "STD",
+      "use_kry": false,
+      "mode": 1,
+      "mode_name": "beau",
+      "period": 10,
+      "sub_on_ct": false,
+      "invert": false,
+      "primary_schedule_id": 244,
+      "covered_schedule_ids": [
+        244
+      ]
+    },
+    {
+      "canon_id": "INV0_W8x9_STD_beau_P10_sub1",
+      "w_idx": 1,
+      "w1": 8,
+      "w2": 9,
+      "alphabet": "STD",
+      "use_kry": false,
+      "mode": 1,
+      "mode_name": "beau",
+      "period": 10,
+      "sub_on_ct": true,
+      "invert": false,
+      "primary_schedule_id": 246,
+      "covered_schedule_ids": [
+        246
+      ]
+    },
+    {
+      "canon_id": "INV0_W8x9_STD_beau_P11_sub0",
+      "w_idx": 1,
+      "w1": 8,
+      "w2": 9,
+      "alphabet": "STD",
+      "use_kry": false,
+      "mode": 1,
+      "mode_name": "beau",
+      "period": 11,
+      "sub_on_ct": false,
+      "invert": false,
+      "primary_schedule_id": 248,
+      "covered_schedule_ids": [
+        248
+      ]
+    },
+    {
+      "canon_id": "INV0_W8x9_STD_beau_P11_sub1",
+      "w_idx": 1,
+      "w1": 8,
+      "w2": 9,
+      "alphabet": "STD",
+      "use_kry": false,
+      "mode": 1,
+      "mode_name": "beau",
+      "period": 11,
+      "sub_on_ct": true,
+      "invert": false,
+      "primary_schedule_id": 250,
+      "covered_schedule_ids": [
+        250
+      ]
+    },
+    {
+      "canon_id": "INV0_W8x9_STD_beau_P12_sub0",
+      "w_idx": 1,
+      "w1": 8,
+      "w2": 9,
+      "alphabet": "STD",
+      "use_kry": false,
+      "mode": 1,
+      "mode_name": "beau",
+      "period": 12,
+      "sub_on_ct": false,
+      "invert": false,
+      "primary_schedule_id": 252,
+      "covered_schedule_ids": [
+        252
+      ]
+    },
+    {
+      "canon_id": "INV0_W8x9_STD_beau_P12_sub1",
+      "w_idx": 1,
+      "w1": 8,
+      "w2": 9,
+      "alphabet": "STD",
+      "use_kry": false,
+      "mode": 1,
+      "mode_name": "beau",
+      "period": 12,
+      "sub_on_ct": true,
+      "invert": false,
+      "primary_schedule_id": 254,
+      "covered_schedule_ids": [
+        254
+      ]
+    },
+    {
+      "canon_id": "INV0_W8x9_KRYPTOS_vig_P5_sub0",
+      "w_idx": 1,
+      "w1": 8,
+      "w2": 9,
+      "alphabet": "KRYPTOS",
+      "use_kry": true,
+      "mode": 0,
+      "mode_name": "vig",
+      "period": 5,
+      "sub_on_ct": false,
+      "invert": false,
+      "primary_schedule_id": 288,
+      "covered_schedule_ids": [
+        288,
+        352
+      ]
+    },
+    {
+      "canon_id": "INV0_W8x9_KRYPTOS_vig_P5_sub1",
+      "w_idx": 1,
+      "w1": 8,
+      "w2": 9,
+      "alphabet": "KRYPTOS",
+      "use_kry": true,
+      "mode": 0,
+      "mode_name": "vig",
+      "period": 5,
+      "sub_on_ct": true,
+      "invert": false,
+      "primary_schedule_id": 290,
+      "covered_schedule_ids": [
+        290,
+        354
+      ]
+    },
+    {
+      "canon_id": "INV0_W8x9_KRYPTOS_vig_P6_sub0",
+      "w_idx": 1,
+      "w1": 8,
+      "w2": 9,
+      "alphabet": "KRYPTOS",
+      "use_kry": true,
+      "mode": 0,
+      "mode_name": "vig",
+      "period": 6,
+      "sub_on_ct": false,
+      "invert": false,
+      "primary_schedule_id": 292,
+      "covered_schedule_ids": [
+        292,
+        356
+      ]
+    },
+    {
+      "canon_id": "INV0_W8x9_KRYPTOS_vig_P6_sub1",
+      "w_idx": 1,
+      "w1": 8,
+      "w2": 9,
+      "alphabet": "KRYPTOS",
+      "use_kry": true,
+      "mode": 0,
+      "mode_name": "vig",
+      "period": 6,
+      "sub_on_ct": true,
+      "invert": false,
+      "primary_schedule_id": 294,
+      "covered_schedule_ids": [
+        294,
+        358
+      ]
+    },
+    {
+      "canon_id": "INV0_W8x9_KRYPTOS_vig_P7_sub0",
+      "w_idx": 1,
+      "w1": 8,
+      "w2": 9,
+      "alphabet": "KRYPTOS",
+      "use_kry": true,
+      "mode": 0,
+      "mode_name": "vig",
+      "period": 7,
+      "sub_on_ct": false,
+      "invert": false,
+      "primary_schedule_id": 296,
+      "covered_schedule_ids": [
+        296,
+        360
+      ]
+    },
+    {
+      "canon_id": "INV0_W8x9_KRYPTOS_vig_P7_sub1",
+      "w_idx": 1,
+      "w1": 8,
+      "w2": 9,
+      "alphabet": "KRYPTOS",
+      "use_kry": true,
+      "mode": 0,
+      "mode_name": "vig",
+      "period": 7,
+      "sub_on_ct": true,
+      "invert": false,
+      "primary_schedule_id": 298,
+      "covered_schedule_ids": [
+        298,
+        362
+      ]
+    },
+    {
+      "canon_id": "INV0_W8x9_KRYPTOS_vig_P8_sub0",
+      "w_idx": 1,
+      "w1": 8,
+      "w2": 9,
+      "alphabet": "KRYPTOS",
+      "use_kry": true,
+      "mode": 0,
+      "mode_name": "vig",
+      "period": 8,
+      "sub_on_ct": false,
+      "invert": false,
+      "primary_schedule_id": 300,
+      "covered_schedule_ids": [
+        300,
+        364
+      ]
+    },
+    {
+      "canon_id": "INV0_W8x9_KRYPTOS_vig_P8_sub1",
+      "w_idx": 1,
+      "w1": 8,
+      "w2": 9,
+      "alphabet": "KRYPTOS",
+      "use_kry": true,
+      "mode": 0,
+      "mode_name": "vig",
+      "period": 8,
+      "sub_on_ct": true,
+      "invert": false,
+      "primary_schedule_id": 302,
+      "covered_schedule_ids": [
+        302,
+        366
+      ]
+    },
+    {
+      "canon_id": "INV0_W8x9_KRYPTOS_vig_P9_sub0",
+      "w_idx": 1,
+      "w1": 8,
+      "w2": 9,
+      "alphabet": "KRYPTOS",
+      "use_kry": true,
+      "mode": 0,
+      "mode_name": "vig",
+      "period": 9,
+      "sub_on_ct": false,
+      "invert": false,
+      "primary_schedule_id": 304,
+      "covered_schedule_ids": [
+        304,
+        368
+      ]
+    },
+    {
+      "canon_id": "INV0_W8x9_KRYPTOS_vig_P9_sub1",
+      "w_idx": 1,
+      "w1": 8,
+      "w2": 9,
+      "alphabet": "KRYPTOS",
+      "use_kry": true,
+      "mode": 0,
+      "mode_name": "vig",
+      "period": 9,
+      "sub_on_ct": true,
+      "invert": false,
+      "primary_schedule_id": 306,
+      "covered_schedule_ids": [
+        306,
+        370
+      ]
+    },
+    {
+      "canon_id": "INV0_W8x9_KRYPTOS_vig_P10_sub0",
+      "w_idx": 1,
+      "w1": 8,
+      "w2": 9,
+      "alphabet": "KRYPTOS",
+      "use_kry": true,
+      "mode": 0,
+      "mode_name": "vig",
+      "period": 10,
+      "sub_on_ct": false,
+      "invert": false,
+      "primary_schedule_id": 308,
+      "covered_schedule_ids": [
+        308,
+        372
+      ]
+    },
+    {
+      "canon_id": "INV0_W8x9_KRYPTOS_vig_P10_sub1",
+      "w_idx": 1,
+      "w1": 8,
+      "w2": 9,
+      "alphabet": "KRYPTOS",
+      "use_kry": true,
+      "mode": 0,
+      "mode_name": "vig",
+      "period": 10,
+      "sub_on_ct": true,
+      "invert": false,
+      "primary_schedule_id": 310,
+      "covered_schedule_ids": [
+        310,
+        374
+      ]
+    },
+    {
+      "canon_id": "INV0_W8x9_KRYPTOS_vig_P11_sub0",
+      "w_idx": 1,
+      "w1": 8,
+      "w2": 9,
+      "alphabet": "KRYPTOS",
+      "use_kry": true,
+      "mode": 0,
+      "mode_name": "vig",
+      "period": 11,
+      "sub_on_ct": false,
+      "invert": false,
+      "primary_schedule_id": 312,
+      "covered_schedule_ids": [
+        312,
+        376
+      ]
+    },
+    {
+      "canon_id": "INV0_W8x9_KRYPTOS_vig_P11_sub1",
+      "w_idx": 1,
+      "w1": 8,
+      "w2": 9,
+      "alphabet": "KRYPTOS",
+      "use_kry": true,
+      "mode": 0,
+      "mode_name": "vig",
+      "period": 11,
+      "sub_on_ct": true,
+      "invert": false,
+      "primary_schedule_id": 314,
+      "covered_schedule_ids": [
+        314,
+        378
+      ]
+    },
+    {
+      "canon_id": "INV0_W8x9_KRYPTOS_vig_P12_sub0",
+      "w_idx": 1,
+      "w1": 8,
+      "w2": 9,
+      "alphabet": "KRYPTOS",
+      "use_kry": true,
+      "mode": 0,
+      "mode_name": "vig",
+      "period": 12,
+      "sub_on_ct": false,
+      "invert": false,
+      "primary_schedule_id": 316,
+      "covered_schedule_ids": [
+        316,
+        380
+      ]
+    },
+    {
+      "canon_id": "INV0_W8x9_KRYPTOS_vig_P12_sub1",
+      "w_idx": 1,
+      "w1": 8,
+      "w2": 9,
+      "alphabet": "KRYPTOS",
+      "use_kry": true,
+      "mode": 0,
+      "mode_name": "vig",
+      "period": 12,
+      "sub_on_ct": true,
+      "invert": false,
+      "primary_schedule_id": 318,
+      "covered_schedule_ids": [
+        318,
+        382
+      ]
+    },
+    {
+      "canon_id": "INV0_W8x9_KRYPTOS_beau_P5_sub0",
+      "w_idx": 1,
+      "w1": 8,
+      "w2": 9,
+      "alphabet": "KRYPTOS",
+      "use_kry": true,
+      "mode": 1,
+      "mode_name": "beau",
+      "period": 5,
+      "sub_on_ct": false,
+      "invert": false,
+      "primary_schedule_id": 320,
+      "covered_schedule_ids": [
+        320
+      ]
+    },
+    {
+      "canon_id": "INV0_W8x9_KRYPTOS_beau_P5_sub1",
+      "w_idx": 1,
+      "w1": 8,
+      "w2": 9,
+      "alphabet": "KRYPTOS",
+      "use_kry": true,
+      "mode": 1,
+      "mode_name": "beau",
+      "period": 5,
+      "sub_on_ct": true,
+      "invert": false,
+      "primary_schedule_id": 322,
+      "covered_schedule_ids": [
+        322
+      ]
+    },
+    {
+      "canon_id": "INV0_W8x9_KRYPTOS_beau_P6_sub0",
+      "w_idx": 1,
+      "w1": 8,
+      "w2": 9,
+      "alphabet": "KRYPTOS",
+      "use_kry": true,
+      "mode": 1,
+      "mode_name": "beau",
+      "period": 6,
+      "sub_on_ct": false,
+      "invert": false,
+      "primary_schedule_id": 324,
+      "covered_schedule_ids": [
+        324
+      ]
+    },
+    {
+      "canon_id": "INV0_W8x9_KRYPTOS_beau_P6_sub1",
+      "w_idx": 1,
+      "w1": 8,
+      "w2": 9,
+      "alphabet": "KRYPTOS",
+      "use_kry": true,
+      "mode": 1,
+      "mode_name": "beau",
+      "period": 6,
+      "sub_on_ct": true,
+      "invert": false,
+      "primary_schedule_id": 326,
+      "covered_schedule_ids": [
+        326
+      ]
+    },
+    {
+      "canon_id": "INV0_W8x9_KRYPTOS_beau_P7_sub0",
+      "w_idx": 1,
+      "w1": 8,
+      "w2": 9,
+      "alphabet": "KRYPTOS",
+      "use_kry": true,
+      "mode": 1,
+      "mode_name": "beau",
+      "period": 7,
+      "sub_on_ct": false,
+      "invert": false,
+      "primary_schedule_id": 328,
+      "covered_schedule_ids": [
+        328
+      ]
+    },
+    {
+      "canon_id": "INV0_W8x9_KRYPTOS_beau_P7_sub1",
+      "w_idx": 1,
+      "w1": 8,
+      "w2": 9,
+      "alphabet": "KRYPTOS",
+      "use_kry": true,
+      "mode": 1,
+      "mode_name": "beau",
+      "period": 7,
+      "sub_on_ct": true,
+      "invert": false,
+      "primary_schedule_id": 330,
+      "covered_schedule_ids": [
+        330
+      ]
+    },
+    {
+      "canon_id": "INV0_W8x9_KRYPTOS_beau_P8_sub0",
+      "w_idx": 1,
+      "w1": 8,
+      "w2": 9,
+      "alphabet": "KRYPTOS",
+      "use_kry": true,
+      "mode": 1,
+      "mode_name": "beau",
+      "period": 8,
+      "sub_on_ct": false,
+      "invert": false,
+      "primary_schedule_id": 332,
+      "covered_schedule_ids": [
+        332
+      ]
+    },
+    {
+      "canon_id": "INV0_W8x9_KRYPTOS_beau_P8_sub1",
+      "w_idx": 1,
+      "w1": 8,
+      "w2": 9,
+      "alphabet": "KRYPTOS",
+      "use_kry": true,
+      "mode": 1,
+      "mode_name": "beau",
+      "period": 8,
+      "sub_on_ct": true,
+      "invert": false,
+      "primary_schedule_id": 334,
+      "covered_schedule_ids": [
+        334
+      ]
+    },
+    {
+      "canon_id": "INV0_W8x9_KRYPTOS_beau_P9_sub0",
+      "w_idx": 1,
+      "w1": 8,
+      "w2": 9,
+      "alphabet": "KRYPTOS",
+      "use_kry": true,
+      "mode": 1,
+      "mode_name": "beau",
+      "period": 9,
+      "sub_on_ct": false,
+      "invert": false,
+      "primary_schedule_id": 336,
+      "covered_schedule_ids": [
+        336
+      ]
+    },
+    {
+      "canon_id": "INV0_W8x9_KRYPTOS_beau_P9_sub1",
+      "w_idx": 1,
+      "w1": 8,
+      "w2": 9,
+      "alphabet": "KRYPTOS",
+      "use_kry": true,
+      "mode": 1,
+      "mode_name": "beau",
+      "period": 9,
+      "sub_on_ct": true,
+      "invert": false,
+      "primary_schedule_id": 338,
+      "covered_schedule_ids": [
+        338
+      ]
+    },
+    {
+      "canon_id": "INV0_W8x9_KRYPTOS_beau_P10_sub0",
+      "w_idx": 1,
+      "w1": 8,
+      "w2": 9,
+      "alphabet": "KRYPTOS",
+      "use_kry": true,
+      "mode": 1,
+      "mode_name": "beau",
+      "period": 10,
+      "sub_on_ct": false,
+      "invert": false,
+      "primary_schedule_id": 340,
+      "covered_schedule_ids": [
+        340
+      ]
+    },
+    {
+      "canon_id": "INV0_W8x9_KRYPTOS_beau_P10_sub1",
+      "w_idx": 1,
+      "w1": 8,
+      "w2": 9,
+      "alphabet": "KRYPTOS",
+      "use_kry": true,
+      "mode": 1,
+      "mode_name": "beau",
+      "period": 10,
+      "sub_on_ct": true,
+      "invert": false,
+      "primary_schedule_id": 342,
+      "covered_schedule_ids": [
+        342
+      ]
+    },
+    {
+      "canon_id": "INV0_W8x9_KRYPTOS_beau_P11_sub0",
+      "w_idx": 1,
+      "w1": 8,
+      "w2": 9,
+      "alphabet": "KRYPTOS",
+      "use_kry": true,
+      "mode": 1,
+      "mode_name": "beau",
+      "period": 11,
+      "sub_on_ct": false,
+      "invert": false,
+      "primary_schedule_id": 344,
+      "covered_schedule_ids": [
+        344
+      ]
+    },
+    {
+      "canon_id": "INV0_W8x9_KRYPTOS_beau_P11_sub1",
+      "w_idx": 1,
+      "w1": 8,
+      "w2": 9,
+      "alphabet": "KRYPTOS",
+      "use_kry": true,
+      "mode": 1,
+      "mode_name": "beau",
+      "period": 11,
+      "sub_on_ct": true,
+      "invert": false,
+      "primary_schedule_id": 346,
+      "covered_schedule_ids": [
+        346
+      ]
+    },
+    {
+      "canon_id": "INV0_W8x9_KRYPTOS_beau_P12_sub0",
+      "w_idx": 1,
+      "w1": 8,
+      "w2": 9,
+      "alphabet": "KRYPTOS",
+      "use_kry": true,
+      "mode": 1,
+      "mode_name": "beau",
+      "period": 12,
+      "sub_on_ct": false,
+      "invert": false,
+      "primary_schedule_id": 348,
+      "covered_schedule_ids": [
+        348
+      ]
+    },
+    {
+      "canon_id": "INV0_W8x9_KRYPTOS_beau_P12_sub1",
+      "w_idx": 1,
+      "w1": 8,
+      "w2": 9,
+      "alphabet": "KRYPTOS",
+      "use_kry": true,
+      "mode": 1,
+      "mode_name": "beau",
+      "period": 12,
+      "sub_on_ct": true,
+      "invert": false,
+      "primary_schedule_id": 350,
+      "covered_schedule_ids": [
+        350
+      ]
+    },
+    {
+      "canon_id": "INV0_W9x10_STD_vig_P5_sub0",
+      "w_idx": 2,
+      "w1": 9,
+      "w2": 10,
+      "alphabet": "STD",
+      "use_kry": false,
+      "mode": 0,
+      "mode_name": "vig",
+      "period": 5,
+      "sub_on_ct": false,
+      "invert": false,
+      "primary_schedule_id": 384,
+      "covered_schedule_ids": [
+        384,
+        448
+      ]
+    },
+    {
+      "canon_id": "INV0_W9x10_STD_vig_P5_sub1",
+      "w_idx": 2,
+      "w1": 9,
+      "w2": 10,
+      "alphabet": "STD",
+      "use_kry": false,
+      "mode": 0,
+      "mode_name": "vig",
+      "period": 5,
+      "sub_on_ct": true,
+      "invert": false,
+      "primary_schedule_id": 386,
+      "covered_schedule_ids": [
+        386,
+        450
+      ]
+    },
+    {
+      "canon_id": "INV0_W9x10_STD_vig_P6_sub0",
+      "w_idx": 2,
+      "w1": 9,
+      "w2": 10,
+      "alphabet": "STD",
+      "use_kry": false,
+      "mode": 0,
+      "mode_name": "vig",
+      "period": 6,
+      "sub_on_ct": false,
+      "invert": false,
+      "primary_schedule_id": 388,
+      "covered_schedule_ids": [
+        388,
+        452
+      ]
+    },
+    {
+      "canon_id": "INV0_W9x10_STD_vig_P6_sub1",
+      "w_idx": 2,
+      "w1": 9,
+      "w2": 10,
+      "alphabet": "STD",
+      "use_kry": false,
+      "mode": 0,
+      "mode_name": "vig",
+      "period": 6,
+      "sub_on_ct": true,
+      "invert": false,
+      "primary_schedule_id": 390,
+      "covered_schedule_ids": [
+        390,
+        454
+      ]
+    },
+    {
+      "canon_id": "INV0_W9x10_STD_vig_P7_sub0",
+      "w_idx": 2,
+      "w1": 9,
+      "w2": 10,
+      "alphabet": "STD",
+      "use_kry": false,
+      "mode": 0,
+      "mode_name": "vig",
+      "period": 7,
+      "sub_on_ct": false,
+      "invert": false,
+      "primary_schedule_id": 392,
+      "covered_schedule_ids": [
+        392,
+        456
+      ]
+    },
+    {
+      "canon_id": "INV0_W9x10_STD_vig_P7_sub1",
+      "w_idx": 2,
+      "w1": 9,
+      "w2": 10,
+      "alphabet": "STD",
+      "use_kry": false,
+      "mode": 0,
+      "mode_name": "vig",
+      "period": 7,
+      "sub_on_ct": true,
+      "invert": false,
+      "primary_schedule_id": 394,
+      "covered_schedule_ids": [
+        394,
+        458
+      ]
+    },
+    {
+      "canon_id": "INV0_W9x10_STD_vig_P8_sub0",
+      "w_idx": 2,
+      "w1": 9,
+      "w2": 10,
+      "alphabet": "STD",
+      "use_kry": false,
+      "mode": 0,
+      "mode_name": "vig",
+      "period": 8,
+      "sub_on_ct": false,
+      "invert": false,
+      "primary_schedule_id": 396,
+      "covered_schedule_ids": [
+        396,
+        460
+      ]
+    },
+    {
+      "canon_id": "INV0_W9x10_STD_vig_P8_sub1",
+      "w_idx": 2,
+      "w1": 9,
+      "w2": 10,
+      "alphabet": "STD",
+      "use_kry": false,
+      "mode": 0,
+      "mode_name": "vig",
+      "period": 8,
+      "sub_on_ct": true,
+      "invert": false,
+      "primary_schedule_id": 398,
+      "covered_schedule_ids": [
+        398,
+        462
+      ]
+    },
+    {
+      "canon_id": "INV0_W9x10_STD_vig_P9_sub0",
+      "w_idx": 2,
+      "w1": 9,
+      "w2": 10,
+      "alphabet": "STD",
+      "use_kry": false,
+      "mode": 0,
+      "mode_name": "vig",
+      "period": 9,
+      "sub_on_ct": false,
+      "invert": false,
+      "primary_schedule_id": 400,
+      "covered_schedule_ids": [
+        400,
+        464
+      ]
+    },
+    {
+      "canon_id": "INV0_W9x10_STD_vig_P9_sub1",
+      "w_idx": 2,
+      "w1": 9,
+      "w2": 10,
+      "alphabet": "STD",
+      "use_kry": false,
+      "mode": 0,
+      "mode_name": "vig",
+      "period": 9,
+      "sub_on_ct": true,
+      "invert": false,
+      "primary_schedule_id": 402,
+      "covered_schedule_ids": [
+        402,
+        466
+      ]
+    },
+    {
+      "canon_id": "INV0_W9x10_STD_vig_P10_sub0",
+      "w_idx": 2,
+      "w1": 9,
+      "w2": 10,
+      "alphabet": "STD",
+      "use_kry": false,
+      "mode": 0,
+      "mode_name": "vig",
+      "period": 10,
+      "sub_on_ct": false,
+      "invert": false,
+      "primary_schedule_id": 404,
+      "covered_schedule_ids": [
+        404,
+        468
+      ]
+    },
+    {
+      "canon_id": "INV0_W9x10_STD_vig_P10_sub1",
+      "w_idx": 2,
+      "w1": 9,
+      "w2": 10,
+      "alphabet": "STD",
+      "use_kry": false,
+      "mode": 0,
+      "mode_name": "vig",
+      "period": 10,
+      "sub_on_ct": true,
+      "invert": false,
+      "primary_schedule_id": 406,
+      "covered_schedule_ids": [
+        406,
+        470
+      ]
+    },
+    {
+      "canon_id": "INV0_W9x10_STD_vig_P11_sub0",
+      "w_idx": 2,
+      "w1": 9,
+      "w2": 10,
+      "alphabet": "STD",
+      "use_kry": false,
+      "mode": 0,
+      "mode_name": "vig",
+      "period": 11,
+      "sub_on_ct": false,
+      "invert": false,
+      "primary_schedule_id": 408,
+      "covered_schedule_ids": [
+        408,
+        472
+      ]
+    },
+    {
+      "canon_id": "INV0_W9x10_STD_vig_P11_sub1",
+      "w_idx": 2,
+      "w1": 9,
+      "w2": 10,
+      "alphabet": "STD",
+      "use_kry": false,
+      "mode": 0,
+      "mode_name": "vig",
+      "period": 11,
+      "sub_on_ct": true,
+      "invert": false,
+      "primary_schedule_id": 410,
+      "covered_schedule_ids": [
+        410,
+        474
+      ]
+    },
+    {
+      "canon_id": "INV0_W9x10_STD_vig_P12_sub0",
+      "w_idx": 2,
+      "w1": 9,
+      "w2": 10,
+      "alphabet": "STD",
+      "use_kry": false,
+      "mode": 0,
+      "mode_name": "vig",
+      "period": 12,
+      "sub_on_ct": false,
+      "invert": false,
+      "primary_schedule_id": 412,
+      "covered_schedule_ids": [
+        412,
+        476
+      ]
+    },
+    {
+      "canon_id": "INV0_W9x10_STD_vig_P12_sub1",
+      "w_idx": 2,
+      "w1": 9,
+      "w2": 10,
+      "alphabet": "STD",
+      "use_kry": false,
+      "mode": 0,
+      "mode_name": "vig",
+      "period": 12,
+      "sub_on_ct": true,
+      "invert": false,
+      "primary_schedule_id": 414,
+      "covered_schedule_ids": [
+        414,
+        478
+      ]
+    },
+    {
+      "canon_id": "INV0_W9x10_STD_beau_P5_sub0",
+      "w_idx": 2,
+      "w1": 9,
+      "w2": 10,
+      "alphabet": "STD",
+      "use_kry": false,
+      "mode": 1,
+      "mode_name": "beau",
+      "period": 5,
+      "sub_on_ct": false,
+      "invert": false,
+      "primary_schedule_id": 416,
+      "covered_schedule_ids": [
+        416
+      ]
+    },
+    {
+      "canon_id": "INV0_W9x10_STD_beau_P5_sub1",
+      "w_idx": 2,
+      "w1": 9,
+      "w2": 10,
+      "alphabet": "STD",
+      "use_kry": false,
+      "mode": 1,
+      "mode_name": "beau",
+      "period": 5,
+      "sub_on_ct": true,
+      "invert": false,
+      "primary_schedule_id": 418,
+      "covered_schedule_ids": [
+        418
+      ]
+    },
+    {
+      "canon_id": "INV0_W9x10_STD_beau_P6_sub0",
+      "w_idx": 2,
+      "w1": 9,
+      "w2": 10,
+      "alphabet": "STD",
+      "use_kry": false,
+      "mode": 1,
+      "mode_name": "beau",
+      "period": 6,
+      "sub_on_ct": false,
+      "invert": false,
+      "primary_schedule_id": 420,
+      "covered_schedule_ids": [
+        420
+      ]
+    },
+    {
+      "canon_id": "INV0_W9x10_STD_beau_P6_sub1",
+      "w_idx": 2,
+      "w1": 9,
+      "w2": 10,
+      "alphabet": "STD",
+      "use_kry": false,
+      "mode": 1,
+      "mode_name": "beau",
+      "period": 6,
+      "sub_on_ct": true,
+      "invert": false,
+      "primary_schedule_id": 422,
+      "covered_schedule_ids": [
+        422
+      ]
+    },
+    {
+      "canon_id": "INV0_W9x10_STD_beau_P7_sub0",
+      "w_idx": 2,
+      "w1": 9,
+      "w2": 10,
+      "alphabet": "STD",
+      "use_kry": false,
+      "mode": 1,
+      "mode_name": "beau",
+      "period": 7,
+      "sub_on_ct": false,
+      "invert": false,
+      "primary_schedule_id": 424,
+      "covered_schedule_ids": [
+        424
+      ]
+    },
+    {
+      "canon_id": "INV0_W9x10_STD_beau_P7_sub1",
+      "w_idx": 2,
+      "w1": 9,
+      "w2": 10,
+      "alphabet": "STD",
+      "use_kry": false,
+      "mode": 1,
+      "mode_name": "beau",
+      "period": 7,
+      "sub_on_ct": true,
+      "invert": false,
+      "primary_schedule_id": 426,
+      "covered_schedule_ids": [
+        426
+      ]
+    },
+    {
+      "canon_id": "INV0_W9x10_STD_beau_P8_sub0",
+      "w_idx": 2,
+      "w1": 9,
+      "w2": 10,
+      "alphabet": "STD",
+      "use_kry": false,
+      "mode": 1,
+      "mode_name": "beau",
+      "period": 8,
+      "sub_on_ct": false,
+      "invert": false,
+      "primary_schedule_id": 428,
+      "covered_schedule_ids": [
+        428
+      ]
+    },
+    {
+      "canon_id": "INV0_W9x10_STD_beau_P8_sub1",
+      "w_idx": 2,
+      "w1": 9,
+      "w2": 10,
+      "alphabet": "STD",
+      "use_kry": false,
+      "mode": 1,
+      "mode_name": "beau",
+      "period": 8,
+      "sub_on_ct": true,
+      "invert": false,
+      "primary_schedule_id": 430,
+      "covered_schedule_ids": [
+        430
+      ]
+    },
+    {
+      "canon_id": "INV0_W9x10_STD_beau_P9_sub0",
+      "w_idx": 2,
+      "w1": 9,
+      "w2": 10,
+      "alphabet": "STD",
+      "use_kry": false,
+      "mode": 1,
+      "mode_name": "beau",
+      "period": 9,
+      "sub_on_ct": false,
+      "invert": false,
+      "primary_schedule_id": 432,
+      "covered_schedule_ids": [
+        432
+      ]
+    },
+    {
+      "canon_id": "INV0_W9x10_STD_beau_P9_sub1",
+      "w_idx": 2,
+      "w1": 9,
+      "w2": 10,
+      "alphabet": "STD",
+      "use_kry": false,
+      "mode": 1,
+      "mode_name": "beau",
+      "period": 9,
+      "sub_on_ct": true,
+      "invert": false,
+      "primary_schedule_id": 434,
+      "covered_schedule_ids": [
+        434
+      ]
+    },
+    {
+      "canon_id": "INV0_W9x10_STD_beau_P10_sub0",
+      "w_idx": 2,
+      "w1": 9,
+      "w2": 10,
+      "alphabet": "STD",
+      "use_kry": false,
+      "mode": 1,
+      "mode_name": "beau",
+      "period": 10,
+      "sub_on_ct": false,
+      "invert": false,
+      "primary_schedule_id": 436,
+      "covered_schedule_ids": [
+        436
+      ]
+    },
+    {
+      "canon_id": "INV0_W9x10_STD_beau_P10_sub1",
+      "w_idx": 2,
+      "w1": 9,
+      "w2": 10,
+      "alphabet": "STD",
+      "use_kry": false,
+      "mode": 1,
+      "mode_name": "beau",
+      "period": 10,
+      "sub_on_ct": true,
+      "invert": false,
+      "primary_schedule_id": 438,
+      "covered_schedule_ids": [
+        438
+      ]
+    },
+    {
+      "canon_id": "INV0_W9x10_STD_beau_P11_sub0",
+      "w_idx": 2,
+      "w1": 9,
+      "w2": 10,
+      "alphabet": "STD",
+      "use_kry": false,
+      "mode": 1,
+      "mode_name": "beau",
+      "period": 11,
+      "sub_on_ct": false,
+      "invert": false,
+      "primary_schedule_id": 440,
+      "covered_schedule_ids": [
+        440
+      ]
+    },
+    {
+      "canon_id": "INV0_W9x10_STD_beau_P11_sub1",
+      "w_idx": 2,
+      "w1": 9,
+      "w2": 10,
+      "alphabet": "STD",
+      "use_kry": false,
+      "mode": 1,
+      "mode_name": "beau",
+      "period": 11,
+      "sub_on_ct": true,
+      "invert": false,
+      "primary_schedule_id": 442,
+      "covered_schedule_ids": [
+        442
+      ]
+    },
+    {
+      "canon_id": "INV0_W9x10_STD_beau_P12_sub0",
+      "w_idx": 2,
+      "w1": 9,
+      "w2": 10,
+      "alphabet": "STD",
+      "use_kry": false,
+      "mode": 1,
+      "mode_name": "beau",
+      "period": 12,
+      "sub_on_ct": false,
+      "invert": false,
+      "primary_schedule_id": 444,
+      "covered_schedule_ids": [
+        444
+      ]
+    },
+    {
+      "canon_id": "INV0_W9x10_STD_beau_P12_sub1",
+      "w_idx": 2,
+      "w1": 9,
+      "w2": 10,
+      "alphabet": "STD",
+      "use_kry": false,
+      "mode": 1,
+      "mode_name": "beau",
+      "period": 12,
+      "sub_on_ct": true,
+      "invert": false,
+      "primary_schedule_id": 446,
+      "covered_schedule_ids": [
+        446
+      ]
+    },
+    {
+      "canon_id": "INV0_W9x10_KRYPTOS_vig_P5_sub0",
+      "w_idx": 2,
+      "w1": 9,
+      "w2": 10,
+      "alphabet": "KRYPTOS",
+      "use_kry": true,
+      "mode": 0,
+      "mode_name": "vig",
+      "period": 5,
+      "sub_on_ct": false,
+      "invert": false,
+      "primary_schedule_id": 480,
+      "covered_schedule_ids": [
+        480,
+        544
+      ]
+    },
+    {
+      "canon_id": "INV0_W9x10_KRYPTOS_vig_P5_sub1",
+      "w_idx": 2,
+      "w1": 9,
+      "w2": 10,
+      "alphabet": "KRYPTOS",
+      "use_kry": true,
+      "mode": 0,
+      "mode_name": "vig",
+      "period": 5,
+      "sub_on_ct": true,
+      "invert": false,
+      "primary_schedule_id": 482,
+      "covered_schedule_ids": [
+        482,
+        546
+      ]
+    },
+    {
+      "canon_id": "INV0_W9x10_KRYPTOS_vig_P6_sub0",
+      "w_idx": 2,
+      "w1": 9,
+      "w2": 10,
+      "alphabet": "KRYPTOS",
+      "use_kry": true,
+      "mode": 0,
+      "mode_name": "vig",
+      "period": 6,
+      "sub_on_ct": false,
+      "invert": false,
+      "primary_schedule_id": 484,
+      "covered_schedule_ids": [
+        484,
+        548
+      ]
+    },
+    {
+      "canon_id": "INV0_W9x10_KRYPTOS_vig_P6_sub1",
+      "w_idx": 2,
+      "w1": 9,
+      "w2": 10,
+      "alphabet": "KRYPTOS",
+      "use_kry": true,
+      "mode": 0,
+      "mode_name": "vig",
+      "period": 6,
+      "sub_on_ct": true,
+      "invert": false,
+      "primary_schedule_id": 486,
+      "covered_schedule_ids": [
+        486,
+        550
+      ]
+    },
+    {
+      "canon_id": "INV0_W9x10_KRYPTOS_vig_P7_sub0",
+      "w_idx": 2,
+      "w1": 9,
+      "w2": 10,
+      "alphabet": "KRYPTOS",
+      "use_kry": true,
+      "mode": 0,
+      "mode_name": "vig",
+      "period": 7,
+      "sub_on_ct": false,
+      "invert": false,
+      "primary_schedule_id": 488,
+      "covered_schedule_ids": [
+        488,
+        552
+      ]
+    },
+    {
+      "canon_id": "INV0_W9x10_KRYPTOS_vig_P7_sub1",
+      "w_idx": 2,
+      "w1": 9,
+      "w2": 10,
+      "alphabet": "KRYPTOS",
+      "use_kry": true,
+      "mode": 0,
+      "mode_name": "vig",
+      "period": 7,
+      "sub_on_ct": true,
+      "invert": false,
+      "primary_schedule_id": 490,
+      "covered_schedule_ids": [
+        490,
+        554
+      ]
+    },
+    {
+      "canon_id": "INV0_W9x10_KRYPTOS_vig_P8_sub0",
+      "w_idx": 2,
+      "w1": 9,
+      "w2": 10,
+      "alphabet": "KRYPTOS",
+      "use_kry": true,
+      "mode": 0,
+      "mode_name": "vig",
+      "period": 8,
+      "sub_on_ct": false,
+      "invert": false,
+      "primary_schedule_id": 492,
+      "covered_schedule_ids": [
+        492,
+        556
+      ]
+    },
+    {
+      "canon_id": "INV0_W9x10_KRYPTOS_vig_P8_sub1",
+      "w_idx": 2,
+      "w1": 9,
+      "w2": 10,
+      "alphabet": "KRYPTOS",
+      "use_kry": true,
+      "mode": 0,
+      "mode_name": "vig",
+      "period": 8,
+      "sub_on_ct": true,
+      "invert": false,
+      "primary_schedule_id": 494,
+      "covered_schedule_ids": [
+        494,
+        558
+      ]
+    },
+    {
+      "canon_id": "INV0_W9x10_KRYPTOS_vig_P9_sub0",
+      "w_idx": 2,
+      "w1": 9,
+      "w2": 10,
+      "alphabet": "KRYPTOS",
+      "use_kry": true,
+      "mode": 0,
+      "mode_name": "vig",
+      "period": 9,
+      "sub_on_ct": false,
+      "invert": false,
+      "primary_schedule_id": 496,
+      "covered_schedule_ids": [
+        496,
+        560
+      ]
+    },
+    {
+      "canon_id": "INV0_W9x10_KRYPTOS_vig_P9_sub1",
+      "w_idx": 2,
+      "w1": 9,
+      "w2": 10,
+      "alphabet": "KRYPTOS",
+      "use_kry": true,
+      "mode": 0,
+      "mode_name": "vig",
+      "period": 9,
+      "sub_on_ct": true,
+      "invert": false,
+      "primary_schedule_id": 498,
+      "covered_schedule_ids": [
+        498,
+        562
+      ]
+    },
+    {
+      "canon_id": "INV0_W9x10_KRYPTOS_vig_P10_sub0",
+      "w_idx": 2,
+      "w1": 9,
+      "w2": 10,
+      "alphabet": "KRYPTOS",
+      "use_kry": true,
+      "mode": 0,
+      "mode_name": "vig",
+      "period": 10,
+      "sub_on_ct": false,
+      "invert": false,
+      "primary_schedule_id": 500,
+      "covered_schedule_ids": [
+        500,
+        564
+      ]
+    },
+    {
+      "canon_id": "INV0_W9x10_KRYPTOS_vig_P10_sub1",
+      "w_idx": 2,
+      "w1": 9,
+      "w2": 10,
+      "alphabet": "KRYPTOS",
+      "use_kry": true,
+      "mode": 0,
+      "mode_name": "vig",
+      "period": 10,
+      "sub_on_ct": true,
+      "invert": false,
+      "primary_schedule_id": 502,
+      "covered_schedule_ids": [
+        502,
+        566
+      ]
+    },
+    {
+      "canon_id": "INV0_W9x10_KRYPTOS_vig_P11_sub0",
+      "w_idx": 2,
+      "w1": 9,
+      "w2": 10,
+      "alphabet": "KRYPTOS",
+      "use_kry": true,
+      "mode": 0,
+      "mode_name": "vig",
+      "period": 11,
+      "sub_on_ct": false,
+      "invert": false,
+      "primary_schedule_id": 504,
+      "covered_schedule_ids": [
+        504,
+        568
+      ]
+    },
+    {
+      "canon_id": "INV0_W9x10_KRYPTOS_vig_P11_sub1",
+      "w_idx": 2,
+      "w1": 9,
+      "w2": 10,
+      "alphabet": "KRYPTOS",
+      "use_kry": true,
+      "mode": 0,
+      "mode_name": "vig",
+      "period": 11,
+      "sub_on_ct": true,
+      "invert": false,
+      "primary_schedule_id": 506,
+      "covered_schedule_ids": [
+        506,
+        570
+      ]
+    },
+    {
+      "canon_id": "INV0_W9x10_KRYPTOS_vig_P12_sub0",
+      "w_idx": 2,
+      "w1": 9,
+      "w2": 10,
+      "alphabet": "KRYPTOS",
+      "use_kry": true,
+      "mode": 0,
+      "mode_name": "vig",
+      "period": 12,
+      "sub_on_ct": false,
+      "invert": false,
+      "primary_schedule_id": 508,
+      "covered_schedule_ids": [
+        508,
+        572
+      ]
+    },
+    {
+      "canon_id": "INV0_W9x10_KRYPTOS_vig_P12_sub1",
+      "w_idx": 2,
+      "w1": 9,
+      "w2": 10,
+      "alphabet": "KRYPTOS",
+      "use_kry": true,
+      "mode": 0,
+      "mode_name": "vig",
+      "period": 12,
+      "sub_on_ct": true,
+      "invert": false,
+      "primary_schedule_id": 510,
+      "covered_schedule_ids": [
+        510,
+        574
+      ]
+    },
+    {
+      "canon_id": "INV0_W9x10_KRYPTOS_beau_P5_sub0",
+      "w_idx": 2,
+      "w1": 9,
+      "w2": 10,
+      "alphabet": "KRYPTOS",
+      "use_kry": true,
+      "mode": 1,
+      "mode_name": "beau",
+      "period": 5,
+      "sub_on_ct": false,
+      "invert": false,
+      "primary_schedule_id": 512,
+      "covered_schedule_ids": [
+        512
+      ]
+    },
+    {
+      "canon_id": "INV0_W9x10_KRYPTOS_beau_P5_sub1",
+      "w_idx": 2,
+      "w1": 9,
+      "w2": 10,
+      "alphabet": "KRYPTOS",
+      "use_kry": true,
+      "mode": 1,
+      "mode_name": "beau",
+      "period": 5,
+      "sub_on_ct": true,
+      "invert": false,
+      "primary_schedule_id": 514,
+      "covered_schedule_ids": [
+        514
+      ]
+    },
+    {
+      "canon_id": "INV0_W9x10_KRYPTOS_beau_P6_sub0",
+      "w_idx": 2,
+      "w1": 9,
+      "w2": 10,
+      "alphabet": "KRYPTOS",
+      "use_kry": true,
+      "mode": 1,
+      "mode_name": "beau",
+      "period": 6,
+      "sub_on_ct": false,
+      "invert": false,
+      "primary_schedule_id": 516,
+      "covered_schedule_ids": [
+        516
+      ]
+    },
+    {
+      "canon_id": "INV0_W9x10_KRYPTOS_beau_P6_sub1",
+      "w_idx": 2,
+      "w1": 9,
+      "w2": 10,
+      "alphabet": "KRYPTOS",
+      "use_kry": true,
+      "mode": 1,
+      "mode_name": "beau",
+      "period": 6,
+      "sub_on_ct": true,
+      "invert": false,
+      "primary_schedule_id": 518,
+      "covered_schedule_ids": [
+        518
+      ]
+    },
+    {
+      "canon_id": "INV0_W9x10_KRYPTOS_beau_P7_sub0",
+      "w_idx": 2,
+      "w1": 9,
+      "w2": 10,
+      "alphabet": "KRYPTOS",
+      "use_kry": true,
+      "mode": 1,
+      "mode_name": "beau",
+      "period": 7,
+      "sub_on_ct": false,
+      "invert": false,
+      "primary_schedule_id": 520,
+      "covered_schedule_ids": [
+        520
+      ]
+    },
+    {
+      "canon_id": "INV0_W9x10_KRYPTOS_beau_P7_sub1",
+      "w_idx": 2,
+      "w1": 9,
+      "w2": 10,
+      "alphabet": "KRYPTOS",
+      "use_kry": true,
+      "mode": 1,
+      "mode_name": "beau",
+      "period": 7,
+      "sub_on_ct": true,
+      "invert": false,
+      "primary_schedule_id": 522,
+      "covered_schedule_ids": [
+        522
+      ]
+    },
+    {
+      "canon_id": "INV0_W9x10_KRYPTOS_beau_P8_sub0",
+      "w_idx": 2,
+      "w1": 9,
+      "w2": 10,
+      "alphabet": "KRYPTOS",
+      "use_kry": true,
+      "mode": 1,
+      "mode_name": "beau",
+      "period": 8,
+      "sub_on_ct": false,
+      "invert": false,
+      "primary_schedule_id": 524,
+      "covered_schedule_ids": [
+        524
+      ]
+    },
+    {
+      "canon_id": "INV0_W9x10_KRYPTOS_beau_P8_sub1",
+      "w_idx": 2,
+      "w1": 9,
+      "w2": 10,
+      "alphabet": "KRYPTOS",
+      "use_kry": true,
+      "mode": 1,
+      "mode_name": "beau",
+      "period": 8,
+      "sub_on_ct": true,
+      "invert": false,
+      "primary_schedule_id": 526,
+      "covered_schedule_ids": [
+        526
+      ]
+    },
+    {
+      "canon_id": "INV0_W9x10_KRYPTOS_beau_P9_sub0",
+      "w_idx": 2,
+      "w1": 9,
+      "w2": 10,
+      "alphabet": "KRYPTOS",
+      "use_kry": true,
+      "mode": 1,
+      "mode_name": "beau",
+      "period": 9,
+      "sub_on_ct": false,
+      "invert": false,
+      "primary_schedule_id": 528,
+      "covered_schedule_ids": [
+        528
+      ]
+    },
+    {
+      "canon_id": "INV0_W9x10_KRYPTOS_beau_P9_sub1",
+      "w_idx": 2,
+      "w1": 9,
+      "w2": 10,
+      "alphabet": "KRYPTOS",
+      "use_kry": true,
+      "mode": 1,
+      "mode_name": "beau",
+      "period": 9,
+      "sub_on_ct": true,
+      "invert": false,
+      "primary_schedule_id": 530,
+      "covered_schedule_ids": [
+        530
+      ]
+    },
+    {
+      "canon_id": "INV0_W9x10_KRYPTOS_beau_P10_sub0",
+      "w_idx": 2,
+      "w1": 9,
+      "w2": 10,
+      "alphabet": "KRYPTOS",
+      "use_kry": true,
+      "mode": 1,
+      "mode_name": "beau",
+      "period": 10,
+      "sub_on_ct": false,
+      "invert": false,
+      "primary_schedule_id": 532,
+      "covered_schedule_ids": [
+        532
+      ]
+    },
+    {
+      "canon_id": "INV0_W9x10_KRYPTOS_beau_P10_sub1",
+      "w_idx": 2,
+      "w1": 9,
+      "w2": 10,
+      "alphabet": "KRYPTOS",
+      "use_kry": true,
+      "mode": 1,
+      "mode_name": "beau",
+      "period": 10,
+      "sub_on_ct": true,
+      "invert": false,
+      "primary_schedule_id": 534,
+      "covered_schedule_ids": [
+        534
+      ]
+    },
+    {
+      "canon_id": "INV0_W9x10_KRYPTOS_beau_P11_sub0",
+      "w_idx": 2,
+      "w1": 9,
+      "w2": 10,
+      "alphabet": "KRYPTOS",
+      "use_kry": true,
+      "mode": 1,
+      "mode_name": "beau",
+      "period": 11,
+      "sub_on_ct": false,
+      "invert": false,
+      "primary_schedule_id": 536,
+      "covered_schedule_ids": [
+        536
+      ]
+    },
+    {
+      "canon_id": "INV0_W9x10_KRYPTOS_beau_P11_sub1",
+      "w_idx": 2,
+      "w1": 9,
+      "w2": 10,
+      "alphabet": "KRYPTOS",
+      "use_kry": true,
+      "mode": 1,
+      "mode_name": "beau",
+      "period": 11,
+      "sub_on_ct": true,
+      "invert": false,
+      "primary_schedule_id": 538,
+      "covered_schedule_ids": [
+        538
+      ]
+    },
+    {
+      "canon_id": "INV0_W9x10_KRYPTOS_beau_P12_sub0",
+      "w_idx": 2,
+      "w1": 9,
+      "w2": 10,
+      "alphabet": "KRYPTOS",
+      "use_kry": true,
+      "mode": 1,
+      "mode_name": "beau",
+      "period": 12,
+      "sub_on_ct": false,
+      "invert": false,
+      "primary_schedule_id": 540,
+      "covered_schedule_ids": [
+        540
+      ]
+    },
+    {
+      "canon_id": "INV0_W9x10_KRYPTOS_beau_P12_sub1",
+      "w_idx": 2,
+      "w1": 9,
+      "w2": 10,
+      "alphabet": "KRYPTOS",
+      "use_kry": true,
+      "mode": 1,
+      "mode_name": "beau",
+      "period": 12,
+      "sub_on_ct": true,
+      "invert": false,
+      "primary_schedule_id": 542,
+      "covered_schedule_ids": [
+        542
+      ]
+    },
+    {
+      "canon_id": "INV0_W10x11_STD_vig_P5_sub0",
+      "w_idx": 3,
+      "w1": 10,
+      "w2": 11,
+      "alphabet": "STD",
+      "use_kry": false,
+      "mode": 0,
+      "mode_name": "vig",
+      "period": 5,
+      "sub_on_ct": false,
+      "invert": false,
+      "primary_schedule_id": 576,
+      "covered_schedule_ids": [
+        576,
+        640
+      ]
+    },
+    {
+      "canon_id": "INV0_W10x11_STD_vig_P5_sub1",
+      "w_idx": 3,
+      "w1": 10,
+      "w2": 11,
+      "alphabet": "STD",
+      "use_kry": false,
+      "mode": 0,
+      "mode_name": "vig",
+      "period": 5,
+      "sub_on_ct": true,
+      "invert": false,
+      "primary_schedule_id": 578,
+      "covered_schedule_ids": [
+        578,
+        642
+      ]
+    },
+    {
+      "canon_id": "INV0_W10x11_STD_vig_P6_sub0",
+      "w_idx": 3,
+      "w1": 10,
+      "w2": 11,
+      "alphabet": "STD",
+      "use_kry": false,
+      "mode": 0,
+      "mode_name": "vig",
+      "period": 6,
+      "sub_on_ct": false,
+      "invert": false,
+      "primary_schedule_id": 580,
+      "covered_schedule_ids": [
+        580,
+        644
+      ]
+    },
+    {
+      "canon_id": "INV0_W10x11_STD_vig_P6_sub1",
+      "w_idx": 3,
+      "w1": 10,
+      "w2": 11,
+      "alphabet": "STD",
+      "use_kry": false,
+      "mode": 0,
+      "mode_name": "vig",
+      "period": 6,
+      "sub_on_ct": true,
+      "invert": false,
+      "primary_schedule_id": 582,
+      "covered_schedule_ids": [
+        582,
+        646
+      ]
+    },
+    {
+      "canon_id": "INV0_W10x11_STD_vig_P7_sub0",
+      "w_idx": 3,
+      "w1": 10,
+      "w2": 11,
+      "alphabet": "STD",
+      "use_kry": false,
+      "mode": 0,
+      "mode_name": "vig",
+      "period": 7,
+      "sub_on_ct": false,
+      "invert": false,
+      "primary_schedule_id": 584,
+      "covered_schedule_ids": [
+        584,
+        648
+      ]
+    },
+    {
+      "canon_id": "INV0_W10x11_STD_vig_P7_sub1",
+      "w_idx": 3,
+      "w1": 10,
+      "w2": 11,
+      "alphabet": "STD",
+      "use_kry": false,
+      "mode": 0,
+      "mode_name": "vig",
+      "period": 7,
+      "sub_on_ct": true,
+      "invert": false,
+      "primary_schedule_id": 586,
+      "covered_schedule_ids": [
+        586,
+        650
+      ]
+    },
+    {
+      "canon_id": "INV0_W10x11_STD_vig_P8_sub0",
+      "w_idx": 3,
+      "w1": 10,
+      "w2": 11,
+      "alphabet": "STD",
+      "use_kry": false,
+      "mode": 0,
+      "mode_name": "vig",
+      "period": 8,
+      "sub_on_ct": false,
+      "invert": false,
+      "primary_schedule_id": 588,
+      "covered_schedule_ids": [
+        588,
+        652
+      ]
+    },
+    {
+      "canon_id": "INV0_W10x11_STD_vig_P8_sub1",
+      "w_idx": 3,
+      "w1": 10,
+      "w2": 11,
+      "alphabet": "STD",
+      "use_kry": false,
+      "mode": 0,
+      "mode_name": "vig",
+      "period": 8,
+      "sub_on_ct": true,
+      "invert": false,
+      "primary_schedule_id": 590,
+      "covered_schedule_ids": [
+        590,
+        654
+      ]
+    },
+    {
+      "canon_id": "INV0_W10x11_STD_vig_P9_sub0",
+      "w_idx": 3,
+      "w1": 10,
+      "w2": 11,
+      "alphabet": "STD",
+      "use_kry": false,
+      "mode": 0,
+      "mode_name": "vig",
+      "period": 9,
+      "sub_on_ct": false,
+      "invert": false,
+      "primary_schedule_id": 592,
+      "covered_schedule_ids": [
+        592,
+        656
+      ]
+    },
+    {
+      "canon_id": "INV0_W10x11_STD_vig_P9_sub1",
+      "w_idx": 3,
+      "w1": 10,
+      "w2": 11,
+      "alphabet": "STD",
+      "use_kry": false,
+      "mode": 0,
+      "mode_name": "vig",
+      "period": 9,
+      "sub_on_ct": true,
+      "invert": false,
+      "primary_schedule_id": 594,
+      "covered_schedule_ids": [
+        594,
+        658
+      ]
+    },
+    {
+      "canon_id": "INV0_W10x11_STD_vig_P10_sub0",
+      "w_idx": 3,
+      "w1": 10,
+      "w2": 11,
+      "alphabet": "STD",
+      "use_kry": false,
+      "mode": 0,
+      "mode_name": "vig",
+      "period": 10,
+      "sub_on_ct": false,
+      "invert": false,
+      "primary_schedule_id": 596,
+      "covered_schedule_ids": [
+        596,
+        660
+      ]
+    },
+    {
+      "canon_id": "INV0_W10x11_STD_vig_P10_sub1",
+      "w_idx": 3,
+      "w1": 10,
+      "w2": 11,
+      "alphabet": "STD",
+      "use_kry": false,
+      "mode": 0,
+      "mode_name": "vig",
+      "period": 10,
+      "sub_on_ct": true,
+      "invert": false,
+      "primary_schedule_id": 598,
+      "covered_schedule_ids": [
+        598,
+        662
+      ]
+    },
+    {
+      "canon_id": "INV0_W10x11_STD_vig_P11_sub0",
+      "w_idx": 3,
+      "w1": 10,
+      "w2": 11,
+      "alphabet": "STD",
+      "use_kry": false,
+      "mode": 0,
+      "mode_name": "vig",
+      "period": 11,
+      "sub_on_ct": false,
+      "invert": false,
+      "primary_schedule_id": 600,
+      "covered_schedule_ids": [
+        600,
+        664
+      ]
+    },
+    {
+      "canon_id": "INV0_W10x11_STD_vig_P11_sub1",
+      "w_idx": 3,
+      "w1": 10,
+      "w2": 11,
+      "alphabet": "STD",
+      "use_kry": false,
+      "mode": 0,
+      "mode_name": "vig",
+      "period": 11,
+      "sub_on_ct": true,
+      "invert": false,
+      "primary_schedule_id": 602,
+      "covered_schedule_ids": [
+        602,
+        666
+      ]
+    },
+    {
+      "canon_id": "INV0_W10x11_STD_vig_P12_sub0",
+      "w_idx": 3,
+      "w1": 10,
+      "w2": 11,
+      "alphabet": "STD",
+      "use_kry": false,
+      "mode": 0,
+      "mode_name": "vig",
+      "period": 12,
+      "sub_on_ct": false,
+      "invert": false,
+      "primary_schedule_id": 604,
+      "covered_schedule_ids": [
+        604,
+        668
+      ]
+    },
+    {
+      "canon_id": "INV0_W10x11_STD_vig_P12_sub1",
+      "w_idx": 3,
+      "w1": 10,
+      "w2": 11,
+      "alphabet": "STD",
+      "use_kry": false,
+      "mode": 0,
+      "mode_name": "vig",
+      "period": 12,
+      "sub_on_ct": true,
+      "invert": false,
+      "primary_schedule_id": 606,
+      "covered_schedule_ids": [
+        606,
+        670
+      ]
+    },
+    {
+      "canon_id": "INV0_W10x11_STD_beau_P5_sub0",
+      "w_idx": 3,
+      "w1": 10,
+      "w2": 11,
+      "alphabet": "STD",
+      "use_kry": false,
+      "mode": 1,
+      "mode_name": "beau",
+      "period": 5,
+      "sub_on_ct": false,
+      "invert": false,
+      "primary_schedule_id": 608,
+      "covered_schedule_ids": [
+        608
+      ]
+    },
+    {
+      "canon_id": "INV0_W10x11_STD_beau_P5_sub1",
+      "w_idx": 3,
+      "w1": 10,
+      "w2": 11,
+      "alphabet": "STD",
+      "use_kry": false,
+      "mode": 1,
+      "mode_name": "beau",
+      "period": 5,
+      "sub_on_ct": true,
+      "invert": false,
+      "primary_schedule_id": 610,
+      "covered_schedule_ids": [
+        610
+      ]
+    },
+    {
+      "canon_id": "INV0_W10x11_STD_beau_P6_sub0",
+      "w_idx": 3,
+      "w1": 10,
+      "w2": 11,
+      "alphabet": "STD",
+      "use_kry": false,
+      "mode": 1,
+      "mode_name": "beau",
+      "period": 6,
+      "sub_on_ct": false,
+      "invert": false,
+      "primary_schedule_id": 612,
+      "covered_schedule_ids": [
+        612
+      ]
+    },
+    {
+      "canon_id": "INV0_W10x11_STD_beau_P6_sub1",
+      "w_idx": 3,
+      "w1": 10,
+      "w2": 11,
+      "alphabet": "STD",
+      "use_kry": false,
+      "mode": 1,
+      "mode_name": "beau",
+      "period": 6,
+      "sub_on_ct": true,
+      "invert": false,
+      "primary_schedule_id": 614,
+      "covered_schedule_ids": [
+        614
+      ]
+    },
+    {
+      "canon_id": "INV0_W10x11_STD_beau_P7_sub0",
+      "w_idx": 3,
+      "w1": 10,
+      "w2": 11,
+      "alphabet": "STD",
+      "use_kry": false,
+      "mode": 1,
+      "mode_name": "beau",
+      "period": 7,
+      "sub_on_ct": false,
+      "invert": false,
+      "primary_schedule_id": 616,
+      "covered_schedule_ids": [
+        616
+      ]
+    },
+    {
+      "canon_id": "INV0_W10x11_STD_beau_P7_sub1",
+      "w_idx": 3,
+      "w1": 10,
+      "w2": 11,
+      "alphabet": "STD",
+      "use_kry": false,
+      "mode": 1,
+      "mode_name": "beau",
+      "period": 7,
+      "sub_on_ct": true,
+      "invert": false,
+      "primary_schedule_id": 618,
+      "covered_schedule_ids": [
+        618
+      ]
+    },
+    {
+      "canon_id": "INV0_W10x11_STD_beau_P8_sub0",
+      "w_idx": 3,
+      "w1": 10,
+      "w2": 11,
+      "alphabet": "STD",
+      "use_kry": false,
+      "mode": 1,
+      "mode_name": "beau",
+      "period": 8,
+      "sub_on_ct": false,
+      "invert": false,
+      "primary_schedule_id": 620,
+      "covered_schedule_ids": [
+        620
+      ]
+    },
+    {
+      "canon_id": "INV0_W10x11_STD_beau_P8_sub1",
+      "w_idx": 3,
+      "w1": 10,
+      "w2": 11,
+      "alphabet": "STD",
+      "use_kry": false,
+      "mode": 1,
+      "mode_name": "beau",
+      "period": 8,
+      "sub_on_ct": true,
+      "invert": false,
+      "primary_schedule_id": 622,
+      "covered_schedule_ids": [
+        622
+      ]
+    },
+    {
+      "canon_id": "INV0_W10x11_STD_beau_P9_sub0",
+      "w_idx": 3,
+      "w1": 10,
+      "w2": 11,
+      "alphabet": "STD",
+      "use_kry": false,
+      "mode": 1,
+      "mode_name": "beau",
+      "period": 9,
+      "sub_on_ct": false,
+      "invert": false,
+      "primary_schedule_id": 624,
+      "covered_schedule_ids": [
+        624
+      ]
+    },
+    {
+      "canon_id": "INV0_W10x11_STD_beau_P9_sub1",
+      "w_idx": 3,
+      "w1": 10,
+      "w2": 11,
+      "alphabet": "STD",
+      "use_kry": false,
+      "mode": 1,
+      "mode_name": "beau",
+      "period": 9,
+      "sub_on_ct": true,
+      "invert": false,
+      "primary_schedule_id": 626,
+      "covered_schedule_ids": [
+        626
+      ]
+    },
+    {
+      "canon_id": "INV0_W10x11_STD_beau_P10_sub0",
+      "w_idx": 3,
+      "w1": 10,
+      "w2": 11,
+      "alphabet": "STD",
+      "use_kry": false,
+      "mode": 1,
+      "mode_name": "beau",
+      "period": 10,
+      "sub_on_ct": false,
+      "invert": false,
+      "primary_schedule_id": 628,
+      "covered_schedule_ids": [
+        628
+      ]
+    },
+    {
+      "canon_id": "INV0_W10x11_STD_beau_P10_sub1",
+      "w_idx": 3,
+      "w1": 10,
+      "w2": 11,
+      "alphabet": "STD",
+      "use_kry": false,
+      "mode": 1,
+      "mode_name": "beau",
+      "period": 10,
+      "sub_on_ct": true,
+      "invert": false,
+      "primary_schedule_id": 630,
+      "covered_schedule_ids": [
+        630
+      ]
+    },
+    {
+      "canon_id": "INV0_W10x11_STD_beau_P11_sub0",
+      "w_idx": 3,
+      "w1": 10,
+      "w2": 11,
+      "alphabet": "STD",
+      "use_kry": false,
+      "mode": 1,
+      "mode_name": "beau",
+      "period": 11,
+      "sub_on_ct": false,
+      "invert": false,
+      "primary_schedule_id": 632,
+      "covered_schedule_ids": [
+        632
+      ]
+    },
+    {
+      "canon_id": "INV0_W10x11_STD_beau_P11_sub1",
+      "w_idx": 3,
+      "w1": 10,
+      "w2": 11,
+      "alphabet": "STD",
+      "use_kry": false,
+      "mode": 1,
+      "mode_name": "beau",
+      "period": 11,
+      "sub_on_ct": true,
+      "invert": false,
+      "primary_schedule_id": 634,
+      "covered_schedule_ids": [
+        634
+      ]
+    },
+    {
+      "canon_id": "INV0_W10x11_STD_beau_P12_sub0",
+      "w_idx": 3,
+      "w1": 10,
+      "w2": 11,
+      "alphabet": "STD",
+      "use_kry": false,
+      "mode": 1,
+      "mode_name": "beau",
+      "period": 12,
+      "sub_on_ct": false,
+      "invert": false,
+      "primary_schedule_id": 636,
+      "covered_schedule_ids": [
+        636
+      ]
+    },
+    {
+      "canon_id": "INV0_W10x11_STD_beau_P12_sub1",
+      "w_idx": 3,
+      "w1": 10,
+      "w2": 11,
+      "alphabet": "STD",
+      "use_kry": false,
+      "mode": 1,
+      "mode_name": "beau",
+      "period": 12,
+      "sub_on_ct": true,
+      "invert": false,
+      "primary_schedule_id": 638,
+      "covered_schedule_ids": [
+        638
+      ]
+    },
+    {
+      "canon_id": "INV0_W10x11_KRYPTOS_vig_P5_sub0",
+      "w_idx": 3,
+      "w1": 10,
+      "w2": 11,
+      "alphabet": "KRYPTOS",
+      "use_kry": true,
+      "mode": 0,
+      "mode_name": "vig",
+      "period": 5,
+      "sub_on_ct": false,
+      "invert": false,
+      "primary_schedule_id": 672,
+      "covered_schedule_ids": [
+        672,
+        736
+      ]
+    },
+    {
+      "canon_id": "INV0_W10x11_KRYPTOS_vig_P5_sub1",
+      "w_idx": 3,
+      "w1": 10,
+      "w2": 11,
+      "alphabet": "KRYPTOS",
+      "use_kry": true,
+      "mode": 0,
+      "mode_name": "vig",
+      "period": 5,
+      "sub_on_ct": true,
+      "invert": false,
+      "primary_schedule_id": 674,
+      "covered_schedule_ids": [
+        674,
+        738
+      ]
+    },
+    {
+      "canon_id": "INV0_W10x11_KRYPTOS_vig_P6_sub0",
+      "w_idx": 3,
+      "w1": 10,
+      "w2": 11,
+      "alphabet": "KRYPTOS",
+      "use_kry": true,
+      "mode": 0,
+      "mode_name": "vig",
+      "period": 6,
+      "sub_on_ct": false,
+      "invert": false,
+      "primary_schedule_id": 676,
+      "covered_schedule_ids": [
+        676,
+        740
+      ]
+    },
+    {
+      "canon_id": "INV0_W10x11_KRYPTOS_vig_P6_sub1",
+      "w_idx": 3,
+      "w1": 10,
+      "w2": 11,
+      "alphabet": "KRYPTOS",
+      "use_kry": true,
+      "mode": 0,
+      "mode_name": "vig",
+      "period": 6,
+      "sub_on_ct": true,
+      "invert": false,
+      "primary_schedule_id": 678,
+      "covered_schedule_ids": [
+        678,
+        742
+      ]
+    },
+    {
+      "canon_id": "INV0_W10x11_KRYPTOS_vig_P7_sub0",
+      "w_idx": 3,
+      "w1": 10,
+      "w2": 11,
+      "alphabet": "KRYPTOS",
+      "use_kry": true,
+      "mode": 0,
+      "mode_name": "vig",
+      "period": 7,
+      "sub_on_ct": false,
+      "invert": false,
+      "primary_schedule_id": 680,
+      "covered_schedule_ids": [
+        680,
+        744
+      ]
+    },
+    {
+      "canon_id": "INV0_W10x11_KRYPTOS_vig_P7_sub1",
+      "w_idx": 3,
+      "w1": 10,
+      "w2": 11,
+      "alphabet": "KRYPTOS",
+      "use_kry": true,
+      "mode": 0,
+      "mode_name": "vig",
+      "period": 7,
+      "sub_on_ct": true,
+      "invert": false,
+      "primary_schedule_id": 682,
+      "covered_schedule_ids": [
+        682,
+        746
+      ]
+    },
+    {
+      "canon_id": "INV0_W10x11_KRYPTOS_vig_P8_sub0",
+      "w_idx": 3,
+      "w1": 10,
+      "w2": 11,
+      "alphabet": "KRYPTOS",
+      "use_kry": true,
+      "mode": 0,
+      "mode_name": "vig",
+      "period": 8,
+      "sub_on_ct": false,
+      "invert": false,
+      "primary_schedule_id": 684,
+      "covered_schedule_ids": [
+        684,
+        748
+      ]
+    },
+    {
+      "canon_id": "INV0_W10x11_KRYPTOS_vig_P8_sub1",
+      "w_idx": 3,
+      "w1": 10,
+      "w2": 11,
+      "alphabet": "KRYPTOS",
+      "use_kry": true,
+      "mode": 0,
+      "mode_name": "vig",
+      "period": 8,
+      "sub_on_ct": true,
+      "invert": false,
+      "primary_schedule_id": 686,
+      "covered_schedule_ids": [
+        686,
+        750
+      ]
+    },
+    {
+      "canon_id": "INV0_W10x11_KRYPTOS_vig_P9_sub0",
+      "w_idx": 3,
+      "w1": 10,
+      "w2": 11,
+      "alphabet": "KRYPTOS",
+      "use_kry": true,
+      "mode": 0,
+      "mode_name": "vig",
+      "period": 9,
+      "sub_on_ct": false,
+      "invert": false,
+      "primary_schedule_id": 688,
+      "covered_schedule_ids": [
+        688,
+        752
+      ]
+    },
+    {
+      "canon_id": "INV0_W10x11_KRYPTOS_vig_P9_sub1",
+      "w_idx": 3,
+      "w1": 10,
+      "w2": 11,
+      "alphabet": "KRYPTOS",
+      "use_kry": true,
+      "mode": 0,
+      "mode_name": "vig",
+      "period": 9,
+      "sub_on_ct": true,
+      "invert": false,
+      "primary_schedule_id": 690,
+      "covered_schedule_ids": [
+        690,
+        754
+      ]
+    },
+    {
+      "canon_id": "INV0_W10x11_KRYPTOS_vig_P10_sub0",
+      "w_idx": 3,
+      "w1": 10,
+      "w2": 11,
+      "alphabet": "KRYPTOS",
+      "use_kry": true,
+      "mode": 0,
+      "mode_name": "vig",
+      "period": 10,
+      "sub_on_ct": false,
+      "invert": false,
+      "primary_schedule_id": 692,
+      "covered_schedule_ids": [
+        692,
+        756
+      ]
+    },
+    {
+      "canon_id": "INV0_W10x11_KRYPTOS_vig_P10_sub1",
+      "w_idx": 3,
+      "w1": 10,
+      "w2": 11,
+      "alphabet": "KRYPTOS",
+      "use_kry": true,
+      "mode": 0,
+      "mode_name": "vig",
+      "period": 10,
+      "sub_on_ct": true,
+      "invert": false,
+      "primary_schedule_id": 694,
+      "covered_schedule_ids": [
+        694,
+        758
+      ]
+    },
+    {
+      "canon_id": "INV0_W10x11_KRYPTOS_vig_P11_sub0",
+      "w_idx": 3,
+      "w1": 10,
+      "w2": 11,
+      "alphabet": "KRYPTOS",
+      "use_kry": true,
+      "mode": 0,
+      "mode_name": "vig",
+      "period": 11,
+      "sub_on_ct": false,
+      "invert": false,
+      "primary_schedule_id": 696,
+      "covered_schedule_ids": [
+        696,
+        760
+      ]
+    },
+    {
+      "canon_id": "INV0_W10x11_KRYPTOS_vig_P11_sub1",
+      "w_idx": 3,
+      "w1": 10,
+      "w2": 11,
+      "alphabet": "KRYPTOS",
+      "use_kry": true,
+      "mode": 0,
+      "mode_name": "vig",
+      "period": 11,
+      "sub_on_ct": true,
+      "invert": false,
+      "primary_schedule_id": 698,
+      "covered_schedule_ids": [
+        698,
+        762
+      ]
+    },
+    {
+      "canon_id": "INV0_W10x11_KRYPTOS_vig_P12_sub0",
+      "w_idx": 3,
+      "w1": 10,
+      "w2": 11,
+      "alphabet": "KRYPTOS",
+      "use_kry": true,
+      "mode": 0,
+      "mode_name": "vig",
+      "period": 12,
+      "sub_on_ct": false,
+      "invert": false,
+      "primary_schedule_id": 700,
+      "covered_schedule_ids": [
+        700,
+        764
+      ]
+    },
+    {
+      "canon_id": "INV0_W10x11_KRYPTOS_vig_P12_sub1",
+      "w_idx": 3,
+      "w1": 10,
+      "w2": 11,
+      "alphabet": "KRYPTOS",
+      "use_kry": true,
+      "mode": 0,
+      "mode_name": "vig",
+      "period": 12,
+      "sub_on_ct": true,
+      "invert": false,
+      "primary_schedule_id": 702,
+      "covered_schedule_ids": [
+        702,
+        766
+      ]
+    },
+    {
+      "canon_id": "INV0_W10x11_KRYPTOS_beau_P5_sub0",
+      "w_idx": 3,
+      "w1": 10,
+      "w2": 11,
+      "alphabet": "KRYPTOS",
+      "use_kry": true,
+      "mode": 1,
+      "mode_name": "beau",
+      "period": 5,
+      "sub_on_ct": false,
+      "invert": false,
+      "primary_schedule_id": 704,
+      "covered_schedule_ids": [
+        704
+      ]
+    },
+    {
+      "canon_id": "INV0_W10x11_KRYPTOS_beau_P5_sub1",
+      "w_idx": 3,
+      "w1": 10,
+      "w2": 11,
+      "alphabet": "KRYPTOS",
+      "use_kry": true,
+      "mode": 1,
+      "mode_name": "beau",
+      "period": 5,
+      "sub_on_ct": true,
+      "invert": false,
+      "primary_schedule_id": 706,
+      "covered_schedule_ids": [
+        706
+      ]
+    },
+    {
+      "canon_id": "INV0_W10x11_KRYPTOS_beau_P6_sub0",
+      "w_idx": 3,
+      "w1": 10,
+      "w2": 11,
+      "alphabet": "KRYPTOS",
+      "use_kry": true,
+      "mode": 1,
+      "mode_name": "beau",
+      "period": 6,
+      "sub_on_ct": false,
+      "invert": false,
+      "primary_schedule_id": 708,
+      "covered_schedule_ids": [
+        708
+      ]
+    },
+    {
+      "canon_id": "INV0_W10x11_KRYPTOS_beau_P6_sub1",
+      "w_idx": 3,
+      "w1": 10,
+      "w2": 11,
+      "alphabet": "KRYPTOS",
+      "use_kry": true,
+      "mode": 1,
+      "mode_name": "beau",
+      "period": 6,
+      "sub_on_ct": true,
+      "invert": false,
+      "primary_schedule_id": 710,
+      "covered_schedule_ids": [
+        710
+      ]
+    },
+    {
+      "canon_id": "INV0_W10x11_KRYPTOS_beau_P7_sub0",
+      "w_idx": 3,
+      "w1": 10,
+      "w2": 11,
+      "alphabet": "KRYPTOS",
+      "use_kry": true,
+      "mode": 1,
+      "mode_name": "beau",
+      "period": 7,
+      "sub_on_ct": false,
+      "invert": false,
+      "primary_schedule_id": 712,
+      "covered_schedule_ids": [
+        712
+      ]
+    },
+    {
+      "canon_id": "INV0_W10x11_KRYPTOS_beau_P7_sub1",
+      "w_idx": 3,
+      "w1": 10,
+      "w2": 11,
+      "alphabet": "KRYPTOS",
+      "use_kry": true,
+      "mode": 1,
+      "mode_name": "beau",
+      "period": 7,
+      "sub_on_ct": true,
+      "invert": false,
+      "primary_schedule_id": 714,
+      "covered_schedule_ids": [
+        714
+      ]
+    },
+    {
+      "canon_id": "INV0_W10x11_KRYPTOS_beau_P8_sub0",
+      "w_idx": 3,
+      "w1": 10,
+      "w2": 11,
+      "alphabet": "KRYPTOS",
+      "use_kry": true,
+      "mode": 1,
+      "mode_name": "beau",
+      "period": 8,
+      "sub_on_ct": false,
+      "invert": false,
+      "primary_schedule_id": 716,
+      "covered_schedule_ids": [
+        716
+      ]
+    },
+    {
+      "canon_id": "INV0_W10x11_KRYPTOS_beau_P8_sub1",
+      "w_idx": 3,
+      "w1": 10,
+      "w2": 11,
+      "alphabet": "KRYPTOS",
+      "use_kry": true,
+      "mode": 1,
+      "mode_name": "beau",
+      "period": 8,
+      "sub_on_ct": true,
+      "invert": false,
+      "primary_schedule_id": 718,
+      "covered_schedule_ids": [
+        718
+      ]
+    },
+    {
+      "canon_id": "INV0_W10x11_KRYPTOS_beau_P9_sub0",
+      "w_idx": 3,
+      "w1": 10,
+      "w2": 11,
+      "alphabet": "KRYPTOS",
+      "use_kry": true,
+      "mode": 1,
+      "mode_name": "beau",
+      "period": 9,
+      "sub_on_ct": false,
+      "invert": false,
+      "primary_schedule_id": 720,
+      "covered_schedule_ids": [
+        720
+      ]
+    },
+    {
+      "canon_id": "INV0_W10x11_KRYPTOS_beau_P9_sub1",
+      "w_idx": 3,
+      "w1": 10,
+      "w2": 11,
+      "alphabet": "KRYPTOS",
+      "use_kry": true,
+      "mode": 1,
+      "mode_name": "beau",
+      "period": 9,
+      "sub_on_ct": true,
+      "invert": false,
+      "primary_schedule_id": 722,
+      "covered_schedule_ids": [
+        722
+      ]
+    },
+    {
+      "canon_id": "INV0_W10x11_KRYPTOS_beau_P10_sub0",
+      "w_idx": 3,
+      "w1": 10,
+      "w2": 11,
+      "alphabet": "KRYPTOS",
+      "use_kry": true,
+      "mode": 1,
+      "mode_name": "beau",
+      "period": 10,
+      "sub_on_ct": false,
+      "invert": false,
+      "primary_schedule_id": 724,
+      "covered_schedule_ids": [
+        724
+      ]
+    },
+    {
+      "canon_id": "INV0_W10x11_KRYPTOS_beau_P10_sub1",
+      "w_idx": 3,
+      "w1": 10,
+      "w2": 11,
+      "alphabet": "KRYPTOS",
+      "use_kry": true,
+      "mode": 1,
+      "mode_name": "beau",
+      "period": 10,
+      "sub_on_ct": true,
+      "invert": false,
+      "primary_schedule_id": 726,
+      "covered_schedule_ids": [
+        726
+      ]
+    },
+    {
+      "canon_id": "INV0_W10x11_KRYPTOS_beau_P11_sub0",
+      "w_idx": 3,
+      "w1": 10,
+      "w2": 11,
+      "alphabet": "KRYPTOS",
+      "use_kry": true,
+      "mode": 1,
+      "mode_name": "beau",
+      "period": 11,
+      "sub_on_ct": false,
+      "invert": false,
+      "primary_schedule_id": 728,
+      "covered_schedule_ids": [
+        728
+      ]
+    },
+    {
+      "canon_id": "INV0_W10x11_KRYPTOS_beau_P11_sub1",
+      "w_idx": 3,
+      "w1": 10,
+      "w2": 11,
+      "alphabet": "KRYPTOS",
+      "use_kry": true,
+      "mode": 1,
+      "mode_name": "beau",
+      "period": 11,
+      "sub_on_ct": true,
+      "invert": false,
+      "primary_schedule_id": 730,
+      "covered_schedule_ids": [
+        730
+      ]
+    },
+    {
+      "canon_id": "INV0_W10x11_KRYPTOS_beau_P12_sub0",
+      "w_idx": 3,
+      "w1": 10,
+      "w2": 11,
+      "alphabet": "KRYPTOS",
+      "use_kry": true,
+      "mode": 1,
+      "mode_name": "beau",
+      "period": 12,
+      "sub_on_ct": false,
+      "invert": false,
+      "primary_schedule_id": 732,
+      "covered_schedule_ids": [
+        732
+      ]
+    },
+    {
+      "canon_id": "INV0_W10x11_KRYPTOS_beau_P12_sub1",
+      "w_idx": 3,
+      "w1": 10,
+      "w2": 11,
+      "alphabet": "KRYPTOS",
+      "use_kry": true,
+      "mode": 1,
+      "mode_name": "beau",
+      "period": 12,
+      "sub_on_ct": true,
+      "invert": false,
+      "primary_schedule_id": 734,
+      "covered_schedule_ids": [
+        734
+      ]
+    }
+  ],
+  "per_width_controls": [
+    {
+      "ctrl_id": "CTRL_W78_MID",
+      "w1": 7,
+      "w2": 8,
+      "alphabet": "STD",
+      "mode": 0,
+      "period": 6,
+      "sub_on_ct": false,
+      "invert": false,
+      "test_var_equiv": true
+    },
+    {
+      "ctrl_id": "CTRL_W78_HI",
+      "w1": 7,
+      "w2": 8,
+      "alphabet": "KRYPTOS",
+      "mode": 1,
+      "period": 12,
+      "sub_on_ct": true,
+      "invert": false,
+      "test_var_equiv": false
+    },
+    {
+      "ctrl_id": "CTRL_W89_MID",
+      "w1": 8,
+      "w2": 9,
+      "alphabet": "KRYPTOS",
+      "mode": 0,
+      "period": 7,
+      "sub_on_ct": true,
+      "invert": false,
+      "test_var_equiv": true
+    },
+    {
+      "ctrl_id": "CTRL_W89_HI",
+      "w1": 8,
+      "w2": 9,
+      "alphabet": "STD",
+      "mode": 1,
+      "period": 12,
+      "sub_on_ct": false,
+      "invert": false,
+      "test_var_equiv": false
+    },
+    {
+      "ctrl_id": "CTRL_W910_MID",
+      "w1": 9,
+      "w2": 10,
+      "alphabet": "STD",
+      "mode": 1,
+      "period": 8,
+      "sub_on_ct": false,
+      "invert": false,
+      "test_var_equiv": false
+    },
+    {
+      "ctrl_id": "CTRL_W910_HI",
+      "w1": 9,
+      "w2": 10,
+      "alphabet": "KRYPTOS",
+      "mode": 0,
+      "period": 12,
+      "sub_on_ct": true,
+      "invert": false,
+      "test_var_equiv": true
+    },
+    {
+      "ctrl_id": "CTRL_W1011_MID",
+      "w1": 10,
+      "w2": 11,
+      "alphabet": "KRYPTOS",
+      "mode": 0,
+      "period": 8,
+      "sub_on_ct": true,
+      "invert": false,
+      "test_var_equiv": true
+    },
+    {
+      "ctrl_id": "CTRL_W1011_HI",
+      "w1": 10,
+      "w2": 11,
+      "alphabet": "STD",
+      "mode": 1,
+      "period": 12,
+      "sub_on_ct": false,
+      "invert": false,
+      "test_var_equiv": false
+    }
+  ],
+  "w1011_inv1_completion": {
+    "tuple_id": "W1011_T2",
+    "w1": 10,
+    "w2": 11,
+    "alphabet": "KRYPTOS",
+    "mode": 0,
+    "mode_name": "vig",
+    "period": 7,
+    "sub_on_ct": false,
+    "invert": true,
+    "primary_schedule_id": 681,
+    "covered_schedule_ids": [
+      681,
+      745
+    ],
+    "time_limit_sec": 300.0,
+    "node_limit": 2000000000
+  },
+  "w1011_inv1_higher_period": [
+    {
+      "tuple_id": "W1011_INV1_P8",
+      "w1": 10,
+      "w2": 11,
+      "alphabet": "STD",
+      "mode": 0,
+      "mode_name": "vig",
+      "period": 8,
+      "sub_on_ct": false,
+      "invert": true,
+      "primary_schedule_id": 589,
+      "covered_schedule_ids": [
+        589,
+        653
+      ]
+    },
+    {
+      "tuple_id": "W1011_INV1_P9",
+      "w1": 10,
+      "w2": 11,
+      "alphabet": "KRYPTOS",
+      "mode": 1,
+      "mode_name": "beau",
+      "period": 9,
+      "sub_on_ct": true,
+      "invert": true,
+      "primary_schedule_id": 723,
+      "covered_schedule_ids": [
+        723
+      ]
+    },
+    {
+      "tuple_id": "W1011_INV1_P10",
+      "w1": 10,
+      "w2": 11,
+      "alphabet": "STD",
+      "mode": 0,
+      "mode_name": "vig",
+      "period": 10,
+      "sub_on_ct": true,
+      "invert": true,
+      "primary_schedule_id": 599,
+      "covered_schedule_ids": [
+        599,
+        663
+      ]
+    },
+    {
+      "tuple_id": "W1011_INV1_P11",
+      "w1": 10,
+      "w2": 11,
+      "alphabet": "KRYPTOS",
+      "mode": 1,
+      "mode_name": "beau",
+      "period": 11,
+      "sub_on_ct": false,
+      "invert": true,
+      "primary_schedule_id": 729,
+      "covered_schedule_ids": [
+        729
+      ]
+    }
+  ],
+  "canonical_grid_sha256": "3c683df8722aa73ff765b82d55966c341bbcaf1c256323190e50888b71279ac3"
+}

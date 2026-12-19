@@ -1,0 +1,1458 @@
+{
+  "tests": {
+    "blind": {
+      "log": -0.34241357394561067,
+      "rank": 11,
+      "tie": 0,
+      "at_least": 9123,
+      "ties": 0,
+      "max_at_least": 9999,
+      "null_leads": 692,
+      "null_median": -0.0992196866393793,
+      "widths": [
+        -4.518155311552569,
+        -2.673494362230512,
+        -1.6298084954469978,
+        -1.2553580747065731,
+        -0.15068623652451185,
+        -0.6648647039720887,
+        -0.05318011703937264,
+        -0.14047636385576334,
+        -0.34241357394561067,
+        -0.24501654505082815,
+        0.3431030395877488,
+        -0.09848951908704073,
+        -0.13873246961823948,
+        -0.08195603298871701,
+        -0.07218049683143768,
+        -0.14759337280413254
+      ],
+      "at_least_by_width": [
+        9331,
+        9312,
+        7676,
+        9208,
+        3485,
+        7803,
+        3459,
+        5996,
+        9123,
+        8570,
+        387,
+        7882,
+        7780,
+        6427,
+        7018,
+        9999
+      ]
+    },
+    "small": {
+      "log": 0.05517781355475293,
+      "rank": 2,
+      "tie": 0,
+      "at_least": 3280,
+      "ties": 7,
+      "max_at_least": 9950,
+      "null_leads": 724,
+      "null_median": -0.31539191870279515,
+      "widths": [
+        -4.954591985973821,
+        -1.4133413427504298,
+        -0.7111742387712452,
+        -0.9506219836925722,
+        -1.5686017548880598,
+        -0.9607835000918938,
+        -1.8142871629735349,
+        -0.9089995709213601,
+        0.05517781355475293,
+        -0.32222052320250016,
+        -0.2729976093632853,
+        -0.6622260196389638,
+        0.2798988215919047,
+        -0.4229175314713991,
+        -0.2036396712476216,
+        -0.46670029633252264
+      ],
+      "at_least_by_width": [
+        7812,
+        3399,
+        3079,
+        4393,
+        7059,
+        6223,
+        9105,
+        6599,
+        3280,
+        4570,
+        5475,
+        8134,
+        3212,
+        5829,
+        6008,
+        5804
+      ]
+    }
+  },
+  "blind_digest": "bc3f90adc3b1da799c9adaeb868dd2e0e7b991f1076cf1cdea911036bcfac1ae",
+  "first99": {
+    "tests": {
+      "blind": {
+        "log": -0.34241357394561067,
+        "rank": 11,
+        "tie": 0,
+        "at_least": 92,
+        "ties": 0,
+        "max_at_least": 99,
+        "null_leads": 12,
+        "null_median": -0.09455045741733281,
+        "widths": [
+          -4.518155311552569,
+          -2.673494362230512,
+          -1.6298084954469978,
+          -1.2553580747065731,
+          -0.15068623652451185,
+          -0.6648647039720887,
+          -0.05318011703937264,
+          -0.14047636385576334,
+          -0.34241357394561067,
+          -0.24501654505082815,
+          0.3431030395877488,
+          -0.09848951908704073,
+          -0.13873246961823948,
+          -0.08195603298871701,
+          -0.07218049683143768,
+          -0.14759337280413254
+        ],
+        "at_least_by_width": [
+          92,
+          91,
+          78,
+          88,
+          32,
+          78,
+          30,
+          65,
+          92,
+          80,
+          3,
+          75,
+          81,
+          62,
+          67,
+          99
+        ]
+      },
+      "small": {
+        "log": 0.05517781355475293,
+        "rank": 2,
+        "tie": 0,
+        "at_least": 35,
+        "ties": 0,
+        "max_at_least": 99,
+        "null_leads": 9,
+        "null_median": -0.2144857533943494,
+        "widths": [
+          -4.954591985973821,
+          -1.4133413427504298,
+          -0.7111742387712452,
+          -0.9506219836925722,
+          -1.5686017548880598,
+          -0.9607835000918938,
+          -1.8142871629735349,
+          -0.9089995709213601,
+          0.05517781355475293,
+          -0.32222052320250016,
+          -0.2729976093632853,
+          -0.6622260196389638,
+          0.2798988215919047,
+          -0.4229175314713991,
+          -0.2036396712476216,
+          -0.46670029633252264
+        ],
+        "at_least_by_width": [
+          75,
+          29,
+          29,
+          40,
+          64,
+          70,
+          94,
+          69,
+          35,
+          40,
+          44,
+          85,
+          27,
+          47,
+          64,
+          55
+        ]
+      }
+    },
+    "blind_digest": "712ca8a41bf7a0d68aa7da2c31b8c7898f4381022a1fb7414397efb01338b411"
+  },
+  "columns": [
+    [
+      {
+        "step": 1,
+        "weight": 1,
+        "pairs": 0
+      },
+      {
+        "step": 3,
+        "weight": 1,
+        "pairs": 0
+      },
+      {
+        "step": 5,
+        "weight": 4,
+        "pairs": 2
+      },
+      {
+        "step": 7,
+        "weight": 1,
+        "pairs": 0
+      },
+      {
+        "step": 9,
+        "weight": 1,
+        "pairs": 0
+      },
+      {
+        "step": 11,
+        "weight": 1,
+        "pairs": 0
+      },
+      {
+        "step": 13,
+        "weight": 2,
+        "pairs": 1
+      },
+      {
+        "step": 15,
+        "weight": 1,
+        "pairs": 0
+      },
+      {
+        "step": 17,
+        "weight": 2,
+        "pairs": 1
+      },
+      {
+        "step": 19,
+        "weight": 1,
+        "pairs": 0
+      },
+      {
+        "step": 21,
+        "weight": 2,
+        "pairs": 1
+      },
+      {
+        "step": 23,
+        "weight": 2,
+        "pairs": 1
+      },
+      {
+        "step": 25,
+        "weight": 1,
+        "pairs": 0
+      }
+    ],
+    [
+      {
+        "step": 1,
+        "weight": 1,
+        "pairs": 0
+      },
+      {
+        "step": 3,
+        "weight": 1,
+        "pairs": 0
+      },
+      {
+        "step": 5,
+        "weight": 1,
+        "pairs": 0
+      },
+      {
+        "step": 7,
+        "weight": 2,
+        "pairs": 1
+      },
+      {
+        "step": 9,
+        "weight": 1,
+        "pairs": 0
+      },
+      {
+        "step": 11,
+        "weight": 1,
+        "pairs": 0
+      },
+      {
+        "step": 13,
+        "weight": 1,
+        "pairs": 0
+      },
+      {
+        "step": 15,
+        "weight": 1,
+        "pairs": 0
+      },
+      {
+        "step": 17,
+        "weight": 1,
+        "pairs": 0
+      },
+      {
+        "step": 19,
+        "weight": 1,
+        "pairs": 0
+      },
+      {
+        "step": 21,
+        "weight": 1,
+        "pairs": 0
+      },
+      {
+        "step": 23,
+        "weight": 1,
+        "pairs": 0
+      },
+      {
+        "step": 25,
+        "weight": 2,
+        "pairs": 1
+      }
+    ],
+    [
+      {
+        "step": 1,
+        "weight": 12,
+        "pairs": 4
+      },
+      {
+        "step": 3,
+        "weight": 4,
+        "pairs": 2
+      },
+      {
+        "step": 5,
+        "weight": 2,
+        "pairs": 1
+      },
+      {
+        "step": 7,
+        "weight": 6,
+        "pairs": 3
+      },
+      {
+        "step": 9,
+        "weight": 4,
+        "pairs": 2
+      },
+      {
+        "step": 11,
+        "weight": 2,
+        "pairs": 1
+      },
+      {
+        "step": 13,
+        "weight": 2,
+        "pairs": 1
+      },
+      {
+        "step": 15,
+        "weight": 2,
+        "pairs": 1
+      },
+      {
+        "step": 17,
+        "weight": 2,
+        "pairs": 1
+      },
+      {
+        "step": 19,
+        "weight": 2,
+        "pairs": 1
+      },
+      {
+        "step": 21,
+        "weight": 2,
+        "pairs": 1
+      },
+      {
+        "step": 23,
+        "weight": 2,
+        "pairs": 1
+      },
+      {
+        "step": 25,
+        "weight": 4,
+        "pairs": 2
+      }
+    ],
+    [
+      {
+        "step": 1,
+        "weight": 2,
+        "pairs": 1
+      },
+      {
+        "step": 3,
+        "weight": 4,
+        "pairs": 2
+      },
+      {
+        "step": 5,
+        "weight": 1,
+        "pairs": 0
+      },
+      {
+        "step": 7,
+        "weight": 1,
+        "pairs": 0
+      },
+      {
+        "step": 9,
+        "weight": 1,
+        "pairs": 0
+      },
+      {
+        "step": 11,
+        "weight": 1,
+        "pairs": 0
+      },
+      {
+        "step": 13,
+        "weight": 1,
+        "pairs": 0
+      },
+      {
+        "step": 15,
+        "weight": 1,
+        "pairs": 0
+      },
+      {
+        "step": 17,
+        "weight": 1,
+        "pairs": 0
+      },
+      {
+        "step": 19,
+        "weight": 1,
+        "pairs": 0
+      },
+      {
+        "step": 21,
+        "weight": 1,
+        "pairs": 0
+      },
+      {
+        "step": 23,
+        "weight": 1,
+        "pairs": 0
+      },
+      {
+        "step": 25,
+        "weight": 2,
+        "pairs": 1
+      }
+    ],
+    [
+      {
+        "step": 1,
+        "weight": 2,
+        "pairs": 1
+      },
+      {
+        "step": 3,
+        "weight": 2,
+        "pairs": 1
+      },
+      {
+        "step": 5,
+        "weight": 2,
+        "pairs": 1
+      },
+      {
+        "step": 7,
+        "weight": 1,
+        "pairs": 0
+      },
+      {
+        "step": 9,
+        "weight": 4,
+        "pairs": 2
+      },
+      {
+        "step": 11,
+        "weight": 1,
+        "pairs": 0
+      },
+      {
+        "step": 13,
+        "weight": 1,
+        "pairs": 0
+      },
+      {
+        "step": 15,
+        "weight": 2,
+        "pairs": 1
+      },
+      {
+        "step": 17,
+        "weight": 1,
+        "pairs": 0
+      },
+      {
+        "step": 19,
+        "weight": 2,
+        "pairs": 1
+      },
+      {
+        "step": 21,
+        "weight": 4,
+        "pairs": 2
+      },
+      {
+        "step": 23,
+        "weight": 1,
+        "pairs": 0
+      },
+      {
+        "step": 25,
+        "weight": 1,
+        "pairs": 0
+      }
+    ],
+    [
+      {
+        "step": 1,
+        "weight": 2,
+        "pairs": 1
+      },
+      {
+        "step": 3,
+        "weight": 1,
+        "pairs": 0
+      },
+      {
+        "step": 5,
+        "weight": 1,
+        "pairs": 0
+      },
+      {
+        "step": 7,
+        "weight": 1,
+        "pairs": 0
+      },
+      {
+        "step": 9,
+        "weight": 2,
+        "pairs": 1
+      },
+      {
+        "step": 11,
+        "weight": 2,
+        "pairs": 1
+      },
+      {
+        "step": 13,
+        "weight": 1,
+        "pairs": 0
+      },
+      {
+        "step": 15,
+        "weight": 2,
+        "pairs": 1
+      },
+      {
+        "step": 17,
+        "weight": 2,
+        "pairs": 1
+      },
+      {
+        "step": 19,
+        "weight": 2,
+        "pairs": 1
+      },
+      {
+        "step": 21,
+        "weight": 1,
+        "pairs": 0
+      },
+      {
+        "step": 23,
+        "weight": 1,
+        "pairs": 0
+      },
+      {
+        "step": 25,
+        "weight": 2,
+        "pairs": 1
+      }
+    ],
+    [
+      {
+        "step": 1,
+        "weight": 2,
+        "pairs": 1
+      },
+      {
+        "step": 3,
+        "weight": 1,
+        "pairs": 0
+      },
+      {
+        "step": 5,
+        "weight": 1,
+        "pairs": 0
+      },
+      {
+        "step": 7,
+        "weight": 2,
+        "pairs": 1
+      },
+      {
+        "step": 9,
+        "weight": 2,
+        "pairs": 1
+      },
+      {
+        "step": 11,
+        "weight": 2,
+        "pairs": 1
+      },
+      {
+        "step": 13,
+        "weight": 1,
+        "pairs": 0
+      },
+      {
+        "step": 15,
+        "weight": 2,
+        "pairs": 1
+      },
+      {
+        "step": 17,
+        "weight": 2,
+        "pairs": 1
+      },
+      {
+        "step": 19,
+        "weight": 4,
+        "pairs": 2
+      },
+      {
+        "step": 21,
+        "weight": 2,
+        "pairs": 1
+      },
+      {
+        "step": 23,
+        "weight": 4,
+        "pairs": 2
+      },
+      {
+        "step": 25,
+        "weight": 1,
+        "pairs": 0
+      }
+    ],
+    [
+      {
+        "step": 1,
+        "weight": 1,
+        "pairs": 0
+      },
+      {
+        "step": 3,
+        "weight": 1,
+        "pairs": 0
+      },
+      {
+        "step": 5,
+        "weight": 2,
+        "pairs": 1
+      },
+      {
+        "step": 7,
+        "weight": 2,
+        "pairs": 1
+      },
+      {
+        "step": 9,
+        "weight": 2,
+        "pairs": 1
+      },
+      {
+        "step": 11,
+        "weight": 1,
+        "pairs": 0
+      },
+      {
+        "step": 13,
+        "weight": 2,
+        "pairs": 1
+      },
+      {
+        "step": 15,
+        "weight": 2,
+        "pairs": 1
+      },
+      {
+        "step": 17,
+        "weight": 2,
+        "pairs": 1
+      },
+      {
+        "step": 19,
+        "weight": 1,
+        "pairs": 0
+      },
+      {
+        "step": 21,
+        "weight": 2,
+        "pairs": 1
+      },
+      {
+        "step": 23,
+        "weight": 1,
+        "pairs": 0
+      },
+      {
+        "step": 25,
+        "weight": 1,
+        "pairs": 0
+      }
+    ],
+    [
+      {
+        "step": 1,
+        "weight": 4,
+        "pairs": 2
+      },
+      {
+        "step": 3,
+        "weight": 1,
+        "pairs": 0
+      },
+      {
+        "step": 5,
+        "weight": 1,
+        "pairs": 0
+      },
+      {
+        "step": 7,
+        "weight": 1,
+        "pairs": 0
+      },
+      {
+        "step": 9,
+        "weight": 2,
+        "pairs": 1
+      },
+      {
+        "step": 11,
+        "weight": 1,
+        "pairs": 0
+      },
+      {
+        "step": 13,
+        "weight": 1,
+        "pairs": 0
+      },
+      {
+        "step": 15,
+        "weight": 2,
+        "pairs": 1
+      },
+      {
+        "step": 17,
+        "weight": 1,
+        "pairs": 0
+      },
+      {
+        "step": 19,
+        "weight": 1,
+        "pairs": 0
+      },
+      {
+        "step": 21,
+        "weight": 2,
+        "pairs": 1
+      },
+      {
+        "step": 23,
+        "weight": 1,
+        "pairs": 0
+      },
+      {
+        "step": 25,
+        "weight": 2,
+        "pairs": 1
+      }
+    ]
+  ],
+  "same_cells": [
+    {
+      "column": 3,
+      "sites": [
+        3,
+        12
+      ],
+      "step": 1,
+      "probability": 0.2608695652173913
+    },
+    {
+      "column": 3,
+      "sites": [
+        21,
+        48
+      ],
+      "step": 1,
+      "probability": 0.2608695652173913
+    },
+    {
+      "column": 3,
+      "sites": [
+        21,
+        84
+      ],
+      "step": 1,
+      "probability": 0.2608695652173913
+    },
+    {
+      "column": 3,
+      "sites": [
+        48,
+        84
+      ],
+      "step": 1,
+      "probability": 0.2608695652173913
+    },
+    {
+      "column": 4,
+      "sites": [
+        49,
+        85
+      ],
+      "step": 3,
+      "probability": 0.2222222222222222
+    },
+    {
+      "column": 4,
+      "sites": [
+        58,
+        76
+      ],
+      "step": 3,
+      "probability": 0.2222222222222222
+    },
+    {
+      "column": 1,
+      "sites": [
+        10,
+        91
+      ],
+      "step": 5,
+      "probability": 0.2
+    },
+    {
+      "column": 1,
+      "sites": [
+        55,
+        82
+      ],
+      "step": 5,
+      "probability": 0.2
+    },
+    {
+      "column": 9,
+      "sites": [
+        9,
+        54
+      ],
+      "step": 1,
+      "probability": 0.2
+    },
+    {
+      "column": 9,
+      "sites": [
+        81,
+        90
+      ],
+      "step": 1,
+      "probability": 0.2
+    },
+    {
+      "column": 5,
+      "sites": [
+        5,
+        59
+      ],
+      "step": 9,
+      "probability": 0.16666666666666666
+    },
+    {
+      "column": 5,
+      "sites": [
+        14,
+        77
+      ],
+      "step": 9,
+      "probability": 0.16666666666666666
+    },
+    {
+      "column": 5,
+      "sites": [
+        50,
+        86
+      ],
+      "step": 21,
+      "probability": 0.16666666666666666
+    },
+    {
+      "column": 5,
+      "sites": [
+        59,
+        95
+      ],
+      "step": 21,
+      "probability": 0.16666666666666666
+    },
+    {
+      "column": 7,
+      "sites": [
+        7,
+        79
+      ],
+      "step": 23,
+      "probability": 0.15384615384615385
+    },
+    {
+      "column": 7,
+      "sites": [
+        16,
+        52
+      ],
+      "step": 19,
+      "probability": 0.15384615384615385
+    },
+    {
+      "column": 7,
+      "sites": [
+        61,
+        79
+      ],
+      "step": 19,
+      "probability": 0.15384615384615385
+    },
+    {
+      "column": 7,
+      "sites": [
+        88,
+        97
+      ],
+      "step": 23,
+      "probability": 0.15384615384615385
+    },
+    {
+      "column": 2,
+      "sites": [
+        11,
+        56
+      ],
+      "step": 7,
+      "probability": 0.13333333333333333
+    },
+    {
+      "column": 2,
+      "sites": [
+        47,
+        92
+      ],
+      "step": 25,
+      "probability": 0.13333333333333333
+    },
+    {
+      "column": 3,
+      "sites": [
+        57,
+        75
+      ],
+      "step": 7,
+      "probability": 0.13043478260869565
+    },
+    {
+      "column": 3,
+      "sites": [
+        57,
+        84
+      ],
+      "step": 7,
+      "probability": 0.13043478260869565
+    },
+    {
+      "column": 3,
+      "sites": [
+        75,
+        84
+      ],
+      "step": 7,
+      "probability": 0.13043478260869565
+    },
+    {
+      "column": 4,
+      "sites": [
+        4,
+        49
+      ],
+      "step": 1,
+      "probability": 0.1111111111111111
+    },
+    {
+      "column": 4,
+      "sites": [
+        4,
+        85
+      ],
+      "step": 25,
+      "probability": 0.1111111111111111
+    },
+    {
+      "column": 1,
+      "sites": [
+        10,
+        55
+      ],
+      "step": 13,
+      "probability": 0.1
+    },
+    {
+      "column": 1,
+      "sites": [
+        10,
+        82
+      ],
+      "step": 23,
+      "probability": 0.1
+    },
+    {
+      "column": 1,
+      "sites": [
+        55,
+        91
+      ],
+      "step": 21,
+      "probability": 0.1
+    },
+    {
+      "column": 1,
+      "sites": [
+        82,
+        91
+      ],
+      "step": 17,
+      "probability": 0.1
+    },
+    {
+      "column": 6,
+      "sites": [
+        6,
+        51
+      ],
+      "step": 1,
+      "probability": 0.1
+    },
+    {
+      "column": 6,
+      "sites": [
+        6,
+        60
+      ],
+      "step": 25,
+      "probability": 0.1
+    },
+    {
+      "column": 6,
+      "sites": [
+        6,
+        96
+      ],
+      "step": 9,
+      "probability": 0.1
+    },
+    {
+      "column": 6,
+      "sites": [
+        15,
+        87
+      ],
+      "step": 19,
+      "probability": 0.1
+    },
+    {
+      "column": 6,
+      "sites": [
+        51,
+        60
+      ],
+      "step": 15,
+      "probability": 0.1
+    },
+    {
+      "column": 6,
+      "sites": [
+        51,
+        96
+      ],
+      "step": 17,
+      "probability": 0.1
+    },
+    {
+      "column": 6,
+      "sites": [
+        60,
+        96
+      ],
+      "step": 11,
+      "probability": 0.1
+    },
+    {
+      "column": 8,
+      "sites": [
+        8,
+        89
+      ],
+      "step": 5,
+      "probability": 0.1
+    },
+    {
+      "column": 8,
+      "sites": [
+        17,
+        53
+      ],
+      "step": 7,
+      "probability": 0.1
+    },
+    {
+      "column": 8,
+      "sites": [
+        17,
+        62
+      ],
+      "step": 15,
+      "probability": 0.1
+    },
+    {
+      "column": 8,
+      "sites": [
+        17,
+        80
+      ],
+      "step": 17,
+      "probability": 0.1
+    },
+    {
+      "column": 8,
+      "sites": [
+        53,
+        62
+      ],
+      "step": 21,
+      "probability": 0.1
+    },
+    {
+      "column": 8,
+      "sites": [
+        53,
+        80
+      ],
+      "step": 13,
+      "probability": 0.1
+    },
+    {
+      "column": 8,
+      "sites": [
+        62,
+        80
+      ],
+      "step": 9,
+      "probability": 0.1
+    },
+    {
+      "column": 9,
+      "sites": [
+        9,
+        18
+      ],
+      "step": 25,
+      "probability": 0.1
+    },
+    {
+      "column": 9,
+      "sites": [
+        18,
+        54
+      ],
+      "step": 21,
+      "probability": 0.1
+    },
+    {
+      "column": 9,
+      "sites": [
+        63,
+        81
+      ],
+      "step": 9,
+      "probability": 0.1
+    },
+    {
+      "column": 9,
+      "sites": [
+        63,
+        90
+      ],
+      "step": 15,
+      "probability": 0.1
+    },
+    {
+      "column": 3,
+      "sites": [
+        3,
+        48
+      ],
+      "step": 3,
+      "probability": 0.08695652173913043
+    },
+    {
+      "column": 3,
+      "sites": [
+        12,
+        75
+      ],
+      "step": 9,
+      "probability": 0.08695652173913043
+    },
+    {
+      "column": 3,
+      "sites": [
+        12,
+        84
+      ],
+      "step": 25,
+      "probability": 0.08695652173913043
+    },
+    {
+      "column": 3,
+      "sites": [
+        21,
+        57
+      ],
+      "step": 3,
+      "probability": 0.08695652173913043
+    },
+    {
+      "column": 3,
+      "sites": [
+        48,
+        57
+      ],
+      "step": 9,
+      "probability": 0.08695652173913043
+    },
+    {
+      "column": 3,
+      "sites": [
+        48,
+        75
+      ],
+      "step": 25,
+      "probability": 0.08695652173913043
+    },
+    {
+      "column": 5,
+      "sites": [
+        5,
+        95
+      ],
+      "step": 19,
+      "probability": 0.08333333333333333
+    },
+    {
+      "column": 5,
+      "sites": [
+        14,
+        50
+      ],
+      "step": 15,
+      "probability": 0.08333333333333333
+    },
+    {
+      "column": 5,
+      "sites": [
+        14,
+        86
+      ],
+      "step": 5,
+      "probability": 0.08333333333333333
+    },
+    {
+      "column": 5,
+      "sites": [
+        50,
+        77
+      ],
+      "step": 1,
+      "probability": 0.08333333333333333
+    },
+    {
+      "column": 5,
+      "sites": [
+        77,
+        86
+      ],
+      "step": 3,
+      "probability": 0.08333333333333333
+    },
+    {
+      "column": 7,
+      "sites": [
+        7,
+        61
+      ],
+      "step": 7,
+      "probability": 0.07692307692307693
+    },
+    {
+      "column": 7,
+      "sites": [
+        7,
+        88
+      ],
+      "step": 17,
+      "probability": 0.07692307692307693
+    },
+    {
+      "column": 7,
+      "sites": [
+        7,
+        97
+      ],
+      "step": 15,
+      "probability": 0.07692307692307693
+    },
+    {
+      "column": 7,
+      "sites": [
+        61,
+        88
+      ],
+      "step": 11,
+      "probability": 0.07692307692307693
+    },
+    {
+      "column": 7,
+      "sites": [
+        61,
+        97
+      ],
+      "step": 1,
+      "probability": 0.07692307692307693
+    },
+    {
+      "column": 7,
+      "sites": [
+        79,
+        88
+      ],
+      "step": 21,
+      "probability": 0.07692307692307693
+    },
+    {
+      "column": 7,
+      "sites": [
+        79,
+        97
+      ],
+      "step": 9,
+      "probability": 0.07692307692307693
+    },
+    {
+      "column": 3,
+      "sites": [
+        3,
+        21
+      ],
+      "step": 19,
+      "probability": 0.043478260869565216
+    },
+    {
+      "column": 3,
+      "sites": [
+        3,
+        57
+      ],
+      "step": 17,
+      "probability": 0.043478260869565216
+    },
+    {
+      "column": 3,
+      "sites": [
+        3,
+        75
+      ],
+      "step": 21,
+      "probability": 0.043478260869565216
+    },
+    {
+      "column": 3,
+      "sites": [
+        3,
+        84
+      ],
+      "step": 5,
+      "probability": 0.043478260869565216
+    },
+    {
+      "column": 3,
+      "sites": [
+        12,
+        21
+      ],
+      "step": 11,
+      "probability": 0.043478260869565216
+    },
+    {
+      "column": 3,
+      "sites": [
+        12,
+        48
+      ],
+      "step": 23,
+      "probability": 0.043478260869565216
+    },
+    {
+      "column": 3,
+      "sites": [
+        12,
+        57
+      ],
+      "step": 15,
+      "probability": 0.043478260869565216
+    },
+    {
+      "column": 3,
+      "sites": [
+        21,
+        75
+      ],
+      "step": 13,
+      "probability": 0.043478260869565216
+    }
+  ]
+}

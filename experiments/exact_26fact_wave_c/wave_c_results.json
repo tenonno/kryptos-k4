@@ -1,0 +1,113 @@
+{
+  "part_c1_progressive": {
+    "elapsed_s": 0.224,
+    "results": [
+      {
+        "period": 1,
+        "mode": "Vig",
+        "status": "UNSAT",
+        "sat_groups": 0
+      },
+      {
+        "period": 1,
+        "mode": "Beau",
+        "status": "UNSAT",
+        "sat_groups": 0
+      },
+      {
+        "period": 2,
+        "mode": "Vig",
+        "status": "UNSAT",
+        "sat_groups": 0
+      },
+      {
+        "period": 2,
+        "mode": "Beau",
+        "status": "UNSAT",
+        "sat_groups": 0
+      },
+      {
+        "period": 3,
+        "mode": "Vig",
+        "status": "UNSAT",
+        "sat_groups": 0
+      },
+      {
+        "period": 3,
+        "mode": "Beau",
+        "status": "UNSAT",
+        "sat_groups": 0
+      },
+      {
+        "period": 4,
+        "mode": "Vig",
+        "status": "UNSAT",
+        "sat_groups": 0
+      },
+      {
+        "period": 4,
+        "mode": "Beau",
+        "status": "UNSAT",
+        "sat_groups": 0
+      },
+      {
+        "period": 5,
+        "mode": "Vig",
+        "status": "UNSAT",
+        "sat_groups": 0
+      },
+      {
+        "period": 5,
+        "mode": "Beau",
+        "status": "UNSAT",
+        "sat_groups": 0
+      },
+      {
+        "period": 6,
+        "mode": "Vig",
+        "status": "UNSAT",
+        "sat_groups": 0
+      },
+      {
+        "period": 6,
+        "mode": "Beau",
+        "status": "UNSAT",
+        "sat_groups": 0
+      },
+      {
+        "period": 7,
+        "mode": "Vig",
+        "status": "UNSAT",
+        "sat_groups": 0
+      },
+      {
+        "period": 7,
+        "mode": "Beau",
+        "status": "UNSAT",
+        "sat_groups": 0
+      },
+      {
+        "period": 8,
+        "mode": "Vig",
+        "status": "SAT",
+        "sat_groups": 2
+      },
+      {
+        "period": 8,
+        "mode": "Beau",
+        "status": "UNSAT",
+        "sat_groups": 0
+      }
+    ]
+  },
+  "part_c2_k123_rk": {
+    "elapsed_s": 2.277,
+    "windows": 2688,
+    "settings": 8064,
+    "counts": {
+      "GF13_UNSAT_BALANCE": 1734,
+      "GF2_UNSAT_BALANCE": 6330
+    },
+    "sat": []
+  }
+}

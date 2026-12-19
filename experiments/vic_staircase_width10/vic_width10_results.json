@@ -1,0 +1,62 @@
+{
+  "buffer_audit": {
+    "width": 10,
+    "length": 97,
+    "num_rows": 10,
+    "grid_cells_needed": 100,
+    "grid_cap_bytes": 256,
+    "slot_val_cap": 12,
+    "max_period": 12,
+    "safe": true
+  },
+  "synthetic_width10_positives": [
+    {
+      "name": "pos1_w10_inc_fwd_SubTrans_KRY_Vig_p7",
+      "width": 10,
+      "ragged_rem": 7,
+      "inclusive": true,
+      "dir": "fwd",
+      "order": "Sub->Trans",
+      "alpha": "KRYPTOS",
+      "mode": "Vig",
+      "period": 7,
+      "counted_col_orders": 3628800,
+      "counted_raw_evals": 1277337600,
+      "total_hits": 1,
+      "true_key_retained": true,
+      "unknown_73_recovered": 73,
+      "reenc_97_ok": true,
+      "elapsed_s": 2.901
+    },
+    {
+      "name": "pos2_w10_exc_inv_TransSub_STD_Beau_p9",
+      "width": 10,
+      "ragged_rem": 7,
+      "inclusive": false,
+      "dir": "inv",
+      "order": "Trans->Sub",
+      "alpha": "STD",
+      "mode": "Beau",
+      "period": 9,
+      "counted_col_orders": 3628800,
+      "counted_raw_evals": 1277337600,
+      "total_hits": 12,
+      "true_key_retained": true,
+      "unknown_73_recovered": 73,
+      "reenc_97_ok": true,
+      "elapsed_s": 2.857
+    }
+  ],
+  "real_k4_width10": {
+    "width": 10,
+    "uniqueness_unmeasured": true,
+    "counted_col_orders": 3628800,
+    "counted_raw_maps": 14515200,
+    "counted_raw_evals": 1277337600,
+    "total_hits": 0,
+    "elapsed_s": 2.953,
+    "hits": [],
+    "verified_hits": []
+  },
+  "total_elapsed_s": 8.76
+}

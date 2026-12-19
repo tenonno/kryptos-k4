@@ -1,0 +1,270 @@
+{
+  "pre_registered_positions_1based": [
+    61,
+    62,
+    63
+  ],
+  "pre_registered_neighbors_1based": [
+    60,
+    75,
+    76
+  ],
+  "verification": {
+    "small_oracle_M6": [
+      {
+        "trigram": "DFA",
+        "bf_sat": true,
+        "cp_status": "SAT",
+        "bf_neighbor_letters": "B"
+      },
+      {
+        "trigram": "DAF",
+        "bf_sat": false,
+        "cp_status": "UNSAT",
+        "bf_neighbor_letters": ""
+      },
+      {
+        "trigram": "FDA",
+        "bf_sat": false,
+        "cp_status": "UNSAT",
+        "bf_neighbor_letters": ""
+      },
+      {
+        "trigram": "FAD",
+        "bf_sat": false,
+        "cp_status": "UNSAT",
+        "bf_neighbor_letters": ""
+      },
+      {
+        "trigram": "ADF",
+        "bf_sat": false,
+        "cp_status": "UNSAT",
+        "bf_neighbor_letters": ""
+      },
+      {
+        "trigram": "AFD",
+        "bf_sat": false,
+        "cp_status": "UNSAT",
+        "bf_neighbor_letters": ""
+      }
+    ],
+    "synthetic_97char_THE": {
+      "setting": "rail_r18_o20|Trans->Sub|rev|L=11|Vig",
+      "status": "SAT",
+      "elapsed_s": 0.1109,
+      "reenc_97_ok": true,
+      "recovered_61_74": "THEBERLINCLOCK"
+    }
+  },
+  "trigrams": {
+    "THE": {
+      "trigram": "THE",
+      "is_primary": true,
+      "overall_status": "POSSIBLE",
+      "n_sat": 29,
+      "n_unsat": 170,
+      "n_unknown": 0,
+      "unknown_setting_ids": [],
+      "elapsed_s": 47.31,
+      "sample_witness": {
+        "role": "trigram_THE",
+        "trigram": "THE",
+        "setting_idx": 4,
+        "setting_id": "rail_r20_o31|Trans->Sub|rev|L=9|VarBeau",
+        "source_group": "Group_A_initial_64",
+        "trans": "rail_r20_o31",
+        "dir": "rev",
+        "lag": 9,
+        "mode": "VarBeau",
+        "alphabet": "OMRSLKZPFJWBAYEDXINUQTHGVC",
+        "primer": "CTNCEZSEA",
+        "pt": "YZIKRPYHHLBJGSTVARUIHEASTNORTHEASTEVMTDJAKREOLQUNMODAGYWUWXWTHEBERLINCLOCKDHFMEQYPIJKRRDGONHBANPC"
+      }
+    },
+    "EHT": {
+      "trigram": "EHT",
+      "is_primary": false,
+      "overall_status": "POSSIBLE",
+      "n_sat": 24,
+      "n_unsat": 175,
+      "n_unknown": 0,
+      "unknown_setting_ids": [],
+      "elapsed_s": 29.56,
+      "sample_witness": {
+        "role": "trigram_EHT",
+        "trigram": "EHT",
+        "setting_idx": 2,
+        "setting_id": "spiral_cw_w30|Trans->Sub|rev|L=12|Beau",
+        "source_group": "Group_A_initial_64",
+        "trans": "spiral_cw_w30",
+        "dir": "rev",
+        "lag": 12,
+        "mode": "Beau",
+        "alphabet": "OVPMNZLRHSYKQXECTWUGAFIJBD",
+        "primer": "HKBJITBFDXYC",
+        "pt": "BKCDNFKBBXEVMMQIKSFXUEASTNORTHEASTHSQWXVHRDISWASEDBTGCCSNJOTEHTBERLINCLOCKFOEBZCRSDAHANYABNNOCZPZ"
+      }
+    },
+    "ETH": {
+      "trigram": "ETH",
+      "is_primary": false,
+      "overall_status": "POSSIBLE",
+      "n_sat": 25,
+      "n_unsat": 174,
+      "n_unknown": 0,
+      "unknown_setting_ids": [],
+      "elapsed_s": 29.01,
+      "sample_witness": {
+        "role": "trigram_ETH",
+        "trigram": "ETH",
+        "setting_idx": 2,
+        "setting_id": "spiral_cw_w30|Trans->Sub|rev|L=12|Beau",
+        "source_group": "Group_A_initial_64",
+        "trans": "spiral_cw_w30",
+        "dir": "rev",
+        "lag": 12,
+        "mode": "Beau",
+        "alphabet": "OSUKIAZRTDXVCFEJQYNWPLBMHG",
+        "primer": "VKMXPDMLYTKJ",
+        "pt": "BAMEUFCBPJWCJJQGKAKRTEASTNORTHEASTQUFHGTEKEGDGINFDUQMRNDLUOUETHBERLINCLOCKBOEZNGGJKXBXBZNHNMOHZUF"
+      }
+    },
+    "HET": {
+      "trigram": "HET",
+      "is_primary": false,
+      "overall_status": "POSSIBLE",
+      "n_sat": 25,
+      "n_unsat": 174,
+      "n_unknown": 0,
+      "unknown_setting_ids": [],
+      "elapsed_s": 74.66,
+      "sample_witness": {
+        "role": "trigram_HET",
+        "trigram": "HET",
+        "setting_idx": 2,
+        "setting_id": "spiral_cw_w30|Trans->Sub|rev|L=12|Beau",
+        "source_group": "Group_A_initial_64",
+        "trans": "spiral_cw_w30",
+        "dir": "rev",
+        "lag": 12,
+        "mode": "Beau",
+        "alphabet": "OSUMHJNXAYQWPFERTDLKZVIBCG",
+        "primer": "BKZUAHZMXVCM",
+        "pt": "BHXMZFTBPYTBCYQZKKUITEASTNORTHEASTARDUVJXSTZKGZVYDNNEKAXGDOUHETBERLINCLOCKDOECVEYFMANQHHUANLOHZLF"
+      }
+    },
+    "HTE": {
+      "trigram": "HTE",
+      "is_primary": false,
+      "overall_status": "POSSIBLE",
+      "n_sat": 24,
+      "n_unsat": 175,
+      "n_unknown": 0,
+      "unknown_setting_ids": [],
+      "elapsed_s": 49.54,
+      "sample_witness": {
+        "role": "trigram_HTE",
+        "trigram": "HTE",
+        "setting_idx": 2,
+        "setting_id": "spiral_cw_w30|Trans->Sub|rev|L=12|Beau",
+        "source_group": "Group_A_initial_64",
+        "trans": "spiral_cw_w30",
+        "dir": "rev",
+        "lag": 12,
+        "mode": "Beau",
+        "alphabet": "OVZXHSBANJUGQCERPFILTWMKYD",
+        "primer": "YKXFIDXXGLWJ",
+        "pt": "BDXHNFXBUCJMWAQKKFSFUEASTNORTHEASTHULPCUQDVKFWZRADNBRXVAVJOTHTEBERLINCLOCKNOETASCSDZEZNGCNNCONZIJ"
+      }
+    },
+    "TEH": {
+      "trigram": "TEH",
+      "is_primary": false,
+      "overall_status": "POSSIBLE",
+      "n_sat": 25,
+      "n_unsat": 174,
+      "n_unknown": 0,
+      "unknown_setting_ids": [],
+      "elapsed_s": 49.21,
+      "sample_witness": {
+        "role": "trigram_TEH",
+        "trigram": "TEH",
+        "setting_idx": 5,
+        "setting_id": "rail_r18_o20|Trans->Sub|rev|L=9|VarBeau",
+        "source_group": "Group_A_initial_64",
+        "trans": "rail_r18_o20",
+        "dir": "rev",
+        "lag": 9,
+        "mode": "VarBeau",
+        "alphabet": "WXITPUDQZONSGEAYFBRLMKVHCJ",
+        "primer": "DGAZCRKWW",
+        "pt": "EAIANOWSVPIYAODFVOAKMEASTNORTHEASTLFLPUNNNFBTHLRVMQKQHKNAYPZTEHBERLINCLOCKADSMFOPSAIXNNRYDUDQCDZO"
+      }
+    }
+  },
+  "all_6_possible": true,
+  "total_unknown_setting_trigram_pairs": 0,
+  "neighbor_uniqueness_under_THE": {
+    "60": {
+      "pos_1based": 60,
+      "status": "NON_UNIQUE",
+      "n_distinct_letters_seen_in_base_witnesses": 18,
+      "letters_seen": "BCDEFIJKOPQRSTUVWX",
+      "example1": {
+        "letter": "B",
+        "setting_id": "spiral_cw_w20_inv|Trans->Sub|rev|L=12|VarBeau",
+        "alphabet": "QVMZUDWXGHTARSEFYKNPCBJLOI",
+        "primer": "QPHMTOWOXOIV",
+        "pt": "PGFHZSMPEOVHJSOYAXZRHEASTNORTHEASTGAYESOASPMBJXTQWGNBUVUVSRBTHEBERLINCLOCKUTBQVWLKNSMHMOQDEXYDFHS"
+      },
+      "example2": {
+        "letter": "C",
+        "setting_id": "rail_r19_o24|Trans->Sub|rev|L=12|Vig",
+        "alphabet": "LEZYKJOCPVQUNIDSMXRHBTAGWF",
+        "primer": "YGMKQQRJNBTR",
+        "pt": "USOHPQUHQRBRNWUTBIKEKEASTNORTHEASTBTUKDRSQHZGIPCJGUGUPLKNZKCTHEBERLINCLOCKTHGEFSSMJNWFAVLDSDERALB"
+      }
+    },
+    "75": {
+      "pos_1based": 75,
+      "status": "NON_UNIQUE",
+      "n_distinct_letters_seen_in_base_witnesses": 19,
+      "letters_seen": "ABDFJKLMOPQRSTUWXYZ",
+      "example1": {
+        "letter": "A",
+        "setting_id": "rail_r19_o24|Trans->Sub|rev|L=12|Beau",
+        "alphabet": "LZJDYHFRNOAIXGEPKWVBQUTCMS",
+        "primer": "FGWYOVLMCNMR",
+        "pt": "YHEFQDWABPZBAKHTOUVEKEASTNORTHEASTVJCZUPAFHXPJRCFRSQSXLTWCROTHEBERLINCLOCKABTYEOJCUABYINLPJCCIMLS"
+      },
+      "example2": {
+        "letter": "B",
+        "setting_id": "amsco_w3_s2_seq_012_inv|Trans->Sub|rev|L=11|Beau",
+        "alphabet": "UEBYJFVCXTHIMZAPKGLQONWRDS",
+        "primer": "UHIUPAYUUZD",
+        "pt": "DUGMFSQPRJBUGZRNEWPXBEASTNORTHEASTRXUEJOYYTBWNQETDFDHHTRGNZVTHEBERLINCLOCKBTJHURPCINKAHJBSBGYVUHQ"
+      }
+    },
+    "76": {
+      "pos_1based": 76,
+      "status": "NON_UNIQUE",
+      "n_distinct_letters_seen_in_base_witnesses": 19,
+      "letters_seen": "ABDFGHIJLMNOPRTVWXZ",
+      "example1": {
+        "letter": "A",
+        "setting_id": "spiral_cw_w17_inv|Trans->Sub|rev|L=11|Beau",
+        "alphabet": "AEGKICTVNHOWXDYLFBSPRZUQMJ",
+        "primer": "KQSGRTHHQAZ",
+        "pt": "CALFPRIVLGRAKLDNLHOLUEASTNORTHEASTSPIBWSGKFJYHIMBZLANUSMGFYETHEBERLINCLOCKYATQIXECFPRYKXKNBDTGRQJ"
+      },
+      "example2": {
+        "letter": "B",
+        "setting_id": "rail_r19_o24|Trans->Sub|rev|L=12|Beau",
+        "alphabet": "LZJDYHFRNOAIXGEPKWVBQUTCMS",
+        "primer": "FGWYOVLMCNMR",
+        "pt": "YHEFQDWABPZBAKHTOUVEKEASTNORTHEASTVJCZUPAFHXPJRCFRSQSXLTWCROTHEBERLINCLOCKABTYEOJCUABYINLPJCCIMLS"
+      }
+    }
+  },
+  "total_elapsed_s": 279.52
+}

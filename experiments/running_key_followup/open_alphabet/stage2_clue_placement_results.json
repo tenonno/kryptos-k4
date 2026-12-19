@@ -1,0 +1,224 @@
+{
+  "protocol_ref": "experiments/running_key_followup/open_alphabet/PROTOCOL.md",
+  "pool_size": 40,
+  "n_trials": 32,
+  "eval_authors": [
+    "smith_tut",
+    "wells_worlds",
+    "stevenson_treasure",
+    "buchan_39steps"
+  ],
+  "summary": {
+    "random": {
+      "0": {
+        "n_trials": 32,
+        "table_top1_id_rate": 0.7188,
+        "table_top1_id_ci95": [
+          0.5463,
+          0.8444
+        ],
+        "per_author_table_id": {
+          "smith_tut": 0.875,
+          "wells_worlds": 0.875,
+          "stevenson_treasure": 0.375,
+          "buchan_39steps": 0.75
+        },
+        "mean_true_post_mass": 0.6055,
+        "mean_untouched_ene_bits": 3.2363,
+        "mean_untouched_ene_map_hits": 3.38
+      },
+      "4": {
+        "n_trials": 32,
+        "table_top1_id_rate": 0.875,
+        "table_top1_id_ci95": [
+          0.7193,
+          0.9503
+        ],
+        "per_author_table_id": {
+          "smith_tut": 1.0,
+          "wells_worlds": 0.75,
+          "stevenson_treasure": 0.75,
+          "buchan_39steps": 1.0
+        },
+        "mean_true_post_mass": 0.8332,
+        "mean_untouched_ene_bits": 3.0392,
+        "mean_untouched_ene_map_hits": 4.03
+      },
+      "8": {
+        "n_trials": 32,
+        "table_top1_id_rate": 1.0,
+        "table_top1_id_ci95": [
+          0.8928,
+          1.0
+        ],
+        "per_author_table_id": {
+          "smith_tut": 1.0,
+          "wells_worlds": 1.0,
+          "stevenson_treasure": 1.0,
+          "buchan_39steps": 1.0
+        },
+        "mean_true_post_mass": 0.9727,
+        "mean_untouched_ene_bits": 2.9776,
+        "mean_untouched_ene_map_hits": 4.38
+      },
+      "12": {
+        "n_trials": 32,
+        "table_top1_id_rate": 1.0,
+        "table_top1_id_ci95": [
+          0.8928,
+          1.0
+        ],
+        "per_author_table_id": {
+          "smith_tut": 1.0,
+          "wells_worlds": 1.0,
+          "stevenson_treasure": 1.0,
+          "buchan_39steps": 1.0
+        },
+        "mean_true_post_mass": 0.9916,
+        "mean_untouched_ene_bits": 2.9789,
+        "mean_untouched_ene_map_hits": 4.44
+      }
+    },
+    "contiguous": {
+      "0": {
+        "n_trials": 32,
+        "table_top1_id_rate": 0.7188,
+        "table_top1_id_ci95": [
+          0.5463,
+          0.8444
+        ],
+        "per_author_table_id": {
+          "smith_tut": 0.875,
+          "wells_worlds": 0.875,
+          "stevenson_treasure": 0.375,
+          "buchan_39steps": 0.75
+        },
+        "mean_true_post_mass": 0.6055,
+        "mean_untouched_ene_bits": 3.2363,
+        "mean_untouched_ene_map_hits": 3.38
+      },
+      "4": {
+        "n_trials": 32,
+        "table_top1_id_rate": 0.9375,
+        "table_top1_id_ci95": [
+          0.7985,
+          0.9827
+        ],
+        "per_author_table_id": {
+          "smith_tut": 1.0,
+          "wells_worlds": 1.0,
+          "stevenson_treasure": 0.75,
+          "buchan_39steps": 1.0
+        },
+        "mean_true_post_mass": 0.9204,
+        "mean_untouched_ene_bits": 3.0343,
+        "mean_untouched_ene_map_hits": 4.09
+      },
+      "8": {
+        "n_trials": 32,
+        "table_top1_id_rate": 1.0,
+        "table_top1_id_ci95": [
+          0.8928,
+          1.0
+        ],
+        "per_author_table_id": {
+          "smith_tut": 1.0,
+          "wells_worlds": 1.0,
+          "stevenson_treasure": 1.0,
+          "buchan_39steps": 1.0
+        },
+        "mean_true_post_mass": 0.9803,
+        "mean_untouched_ene_bits": 2.9882,
+        "mean_untouched_ene_map_hits": 4.28
+      },
+      "12": {
+        "n_trials": 32,
+        "table_top1_id_rate": 1.0,
+        "table_top1_id_ci95": [
+          0.8928,
+          1.0
+        ],
+        "per_author_table_id": {
+          "smith_tut": 1.0,
+          "wells_worlds": 1.0,
+          "stevenson_treasure": 1.0,
+          "buchan_39steps": 1.0
+        },
+        "mean_true_post_mass": 0.9999,
+        "mean_untouched_ene_bits": 2.9696,
+        "mean_untouched_ene_map_hits": 4.38
+      }
+    },
+    "adaptive_entropy": {
+      "0": {
+        "n_trials": 32,
+        "table_top1_id_rate": 0.7188,
+        "table_top1_id_ci95": [
+          0.5463,
+          0.8444
+        ],
+        "per_author_table_id": {
+          "smith_tut": 0.875,
+          "wells_worlds": 0.875,
+          "stevenson_treasure": 0.375,
+          "buchan_39steps": 0.75
+        },
+        "mean_true_post_mass": 0.6055,
+        "mean_untouched_ene_bits": 3.2363,
+        "mean_untouched_ene_map_hits": 3.38
+      },
+      "4": {
+        "n_trials": 32,
+        "table_top1_id_rate": 0.8125,
+        "table_top1_id_ci95": [
+          0.6469,
+          0.9111
+        ],
+        "per_author_table_id": {
+          "smith_tut": 0.75,
+          "wells_worlds": 0.875,
+          "stevenson_treasure": 0.625,
+          "buchan_39steps": 1.0
+        },
+        "mean_true_post_mass": 0.7888,
+        "mean_untouched_ene_bits": 3.1511,
+        "mean_untouched_ene_map_hits": 4.03
+      },
+      "8": {
+        "n_trials": 32,
+        "table_top1_id_rate": 0.9375,
+        "table_top1_id_ci95": [
+          0.7985,
+          0.9827
+        ],
+        "per_author_table_id": {
+          "smith_tut": 0.875,
+          "wells_worlds": 1.0,
+          "stevenson_treasure": 0.875,
+          "buchan_39steps": 1.0
+        },
+        "mean_true_post_mass": 0.9268,
+        "mean_untouched_ene_bits": 3.0223,
+        "mean_untouched_ene_map_hits": 4.19
+      },
+      "12": {
+        "n_trials": 32,
+        "table_top1_id_rate": 0.9688,
+        "table_top1_id_ci95": [
+          0.8426,
+          0.9945
+        ],
+        "per_author_table_id": {
+          "smith_tut": 1.0,
+          "wells_worlds": 1.0,
+          "stevenson_treasure": 0.875,
+          "buchan_39steps": 1.0
+        },
+        "mean_true_post_mass": 0.9705,
+        "mean_untouched_ene_bits": 2.9752,
+        "mean_untouched_ene_map_hits": 4.19
+      }
+    }
+  },
+  "elapsed_sec": 22.06
+}

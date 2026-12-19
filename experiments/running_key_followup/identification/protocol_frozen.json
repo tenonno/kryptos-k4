@@ -1,0 +1,78 @@
+{
+  "protocol_version": "1.0",
+  "frozen_at_utc": "2026-12-06T23:52:47.543685+00:00",
+  "scientific_question": "Using ONLY the full 97-character ciphertext C and BERLINCLOCK (63..73) — with ZERO access to EASTNORTHEAST (21..33) — discriminate external English running keys (H_RK) from plaintext-autokey decoys with unknown primers (H_AK, L in 5..20), and evaluate blinded ENE letter predictions.",
+  "predeclared_model_list": {
+    "tableaux_6": [
+      "STD/vigenere",
+      "STD/beaufort",
+      "STD/variant",
+      "KRYPTOS/vigenere",
+      "KRYPTOS/beaufort",
+      "KRYPTOS/variant"
+    ],
+    "route_sweep": "NONE (fixed identity alignment only; no route sweep justified)",
+    "autokey_primer_lengths_L": [
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20
+    ],
+    "autokey_primer_prior_primary": "english (Markov-1 bigram)",
+    "autokey_primer_prior_secondary": "uniform (U^L)",
+    "free_parameters": "ZERO tuned parameters; all latent plaintext letters (26^86 for H_RK) and unpinned chain seeds (26^max(0,L-11) for H_AK) are marginalized EXACTLY via DP/HMM."
+  },
+  "design": {
+    "independent_unseen_work_clusters": 24,
+    "passages_per_cluster": 2,
+    "total_passage_pairs": 48,
+    "conditions_per_pair": 7,
+    "condition_names": [
+      "external_rk",
+      "null_shuffle",
+      "pt_autokey_L8",
+      "pt_autokey_L11",
+      "pt_autokey_L13",
+      "pt_autokey_L16",
+      "pt_autokey_L19"
+    ],
+    "total_anonymous_trials": 336,
+    "master_seed_hex": "0x202612071de071f1"
+  },
+  "disjoint_training_lm": {
+    "lm_path": "experiments\\running_key_followup\\identification\\lm_bigram.npz",
+    "lm_sha256": "1712a22c7d2fb58d9a8fe45bdd9203e246ceeff25ecbba56486a644220ab2c50",
+    "train_authors": [
+      "Charles Dickens",
+      "Charlotte Bronte",
+      "Emily Bronte",
+      "George Eliot",
+      "Thomas Hardy",
+      "Henry James",
+      "Louisa May Alcott",
+      "Nathaniel Hawthorne"
+    ],
+    "train_total_chars": 5780087,
+    "lidstone_alpha": 0.05,
+    "internal_stationary_entropy_h1_bits": 3.6114
+  },
+  "frozen_hashes_sha256": {
+    "exact_models_py": "f10f6a9b1faefc71760bed61cf7189d66c455fba7f121fb212a8c1b5770a41ae",
+    "generate_and_freeze_py": "e346b2015b0db97099647d155703a1dd81abc9929a8e104a5283f1fe2a417060",
+    "lm_bigram_npz": "1712a22c7d2fb58d9a8fe45bdd9203e246ceeff25ecbba56486a644220ab2c50",
+    "public_bc_only_tsv": "7a4fe2c6ad3d8e5921726137ef6ccff7f195a7854ee00b7f6e05491f07e25491",
+    "truth_json": "0fdeeb142018dfae806e72f7ee6afb5cfdda1f2743e3c07096498f2377258225"
+  }
+}

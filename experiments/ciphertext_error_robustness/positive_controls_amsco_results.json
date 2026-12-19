@@ -1,0 +1,280 @@
+{
+  "trans": "amsco",
+  "seed": 2026120802,
+  "cases": 16,
+  "passed": 16,
+  "results": [
+    {
+      "id": "amsco_base0",
+      "trans": "amsco",
+      "grid": "chk1",
+      "kind": "base",
+      "w": 13,
+      "p": 10,
+      "x_true": null,
+      "shifts_true": [
+        0,
+        0
+      ],
+      "solutions": 27216,
+      "solver_total_solutions": 27216,
+      "recovered": true,
+      "reference_check_failures": 0
+    },
+    {
+      "id": "amsco_base1",
+      "trans": "amsco",
+      "grid": "chk2",
+      "kind": "base",
+      "w": 7,
+      "p": 5,
+      "x_true": null,
+      "shifts_true": [
+        0,
+        0
+      ],
+      "solutions": 1,
+      "solver_total_solutions": 1,
+      "recovered": true,
+      "reference_check_failures": 0
+    },
+    {
+      "id": "amsco_base2",
+      "trans": "amsco",
+      "grid": "chk1",
+      "kind": "base",
+      "w": 11,
+      "p": 6,
+      "x_true": null,
+      "shifts_true": [
+        0,
+        0
+      ],
+      "solutions": 1,
+      "solver_total_solutions": 1,
+      "recovered": true,
+      "reference_check_failures": 0
+    },
+    {
+      "id": "amsco_base3",
+      "trans": "amsco",
+      "grid": "chk1",
+      "kind": "base",
+      "w": 12,
+      "p": 11,
+      "x_true": null,
+      "shifts_true": [
+        0,
+        0
+      ],
+      "solutions": 144,
+      "solver_total_solutions": 144,
+      "recovered": true,
+      "reference_check_failures": 0
+    },
+    {
+      "id": "amsco_sub0",
+      "trans": "amsco",
+      "grid": "seq2",
+      "kind": "sub",
+      "w": 6,
+      "p": 9,
+      "x_true": 26,
+      "shifts_true": [
+        0,
+        0
+      ],
+      "solutions": 1,
+      "solver_total_solutions": 1,
+      "recovered": true,
+      "reference_check_failures": 0
+    },
+    {
+      "id": "amsco_sub1",
+      "trans": "amsco",
+      "grid": "chk2",
+      "kind": "sub",
+      "w": 7,
+      "p": 6,
+      "x_true": 84,
+      "shifts_true": [
+        0,
+        0
+      ],
+      "solutions": 6,
+      "solver_total_solutions": 6,
+      "recovered": true,
+      "reference_check_failures": 0
+    },
+    {
+      "id": "amsco_sub2",
+      "trans": "amsco",
+      "grid": "seq1",
+      "kind": "sub",
+      "w": 8,
+      "p": 5,
+      "x_true": 60,
+      "shifts_true": [
+        0,
+        0
+      ],
+      "solutions": 2,
+      "solver_total_solutions": 2,
+      "recovered": true,
+      "reference_check_failures": 0
+    },
+    {
+      "id": "amsco_sub3",
+      "trans": "amsco",
+      "grid": "chk1",
+      "kind": "sub",
+      "w": 13,
+      "p": 6,
+      "x_true": 84,
+      "shifts_true": [
+        0,
+        0
+      ],
+      "solutions": 18144,
+      "solver_total_solutions": 18144,
+      "recovered": true,
+      "reference_check_failures": 0
+    },
+    {
+      "id": "amsco_del0",
+      "trans": "amsco",
+      "grid": "chk1",
+      "kind": "del",
+      "w": 13,
+      "p": 8,
+      "x_true": 34,
+      "shifts_true": [
+        1,
+        1
+      ],
+      "solutions": 15552,
+      "solver_total_solutions": 15552,
+      "recovered": true,
+      "reference_check_failures": 0
+    },
+    {
+      "id": "amsco_del1",
+      "trans": "amsco",
+      "grid": "chk1",
+      "kind": "del",
+      "w": 12,
+      "p": 9,
+      "x_true": 84,
+      "shifts_true": [
+        1,
+        1
+      ],
+      "solutions": 640,
+      "solver_total_solutions": 640,
+      "recovered": true,
+      "reference_check_failures": 0
+    },
+    {
+      "id": "amsco_del2",
+      "trans": "amsco",
+      "grid": "seq1",
+      "kind": "del",
+      "w": 10,
+      "p": 3,
+      "x_true": 47,
+      "shifts_true": [
+        0,
+        1
+      ],
+      "solutions": 12,
+      "solver_total_solutions": 12,
+      "recovered": true,
+      "reference_check_failures": 0
+    },
+    {
+      "id": "amsco_del3",
+      "trans": "amsco",
+      "grid": "chk2",
+      "kind": "del",
+      "w": 13,
+      "p": 3,
+      "x_true": 92,
+      "shifts_true": [
+        1,
+        1
+      ],
+      "solutions": 110160,
+      "solver_total_solutions": 110160,
+      "recovered": true,
+      "reference_check_failures": 0
+    },
+    {
+      "id": "amsco_ins0",
+      "trans": "amsco",
+      "grid": "chk1",
+      "kind": "ins",
+      "w": 7,
+      "p": 11,
+      "x_true": 66,
+      "shifts_true": [
+        -1,
+        -1
+      ],
+      "solutions": 7,
+      "solver_total_solutions": 7,
+      "recovered": true,
+      "reference_check_failures": 0
+    },
+    {
+      "id": "amsco_ins1",
+      "trans": "amsco",
+      "grid": "chk1",
+      "kind": "ins",
+      "w": 13,
+      "p": 5,
+      "x_true": 0,
+      "shifts_true": [
+        0,
+        -1
+      ],
+      "solutions": 8,
+      "solver_total_solutions": 8,
+      "recovered": true,
+      "reference_check_failures": 0
+    },
+    {
+      "id": "amsco_ins2",
+      "trans": "amsco",
+      "grid": "chk2",
+      "kind": "ins",
+      "w": 11,
+      "p": 4,
+      "x_true": 72,
+      "shifts_true": [
+        0,
+        0
+      ],
+      "solutions": 1920,
+      "solver_total_solutions": 1920,
+      "recovered": true,
+      "reference_check_failures": 0
+    },
+    {
+      "id": "amsco_ins3",
+      "trans": "amsco",
+      "grid": "chk1",
+      "kind": "ins",
+      "w": 9,
+      "p": 7,
+      "x_true": 54,
+      "shifts_true": [
+        -1,
+        -1
+      ],
+      "solutions": 40,
+      "solver_total_solutions": 40,
+      "recovered": true,
+      "reference_check_failures": 0
+    }
+  ]
+}

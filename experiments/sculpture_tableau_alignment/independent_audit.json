@@ -1,0 +1,1128 @@
+{
+  "audit_wall_secs": 2.771,
+  "h15_part_a_stats": {
+    "h15_part_a_raw_configs": 124992,
+    "h15_part_a_unique_full97_vectors": 63228,
+    "h15_part_a_unique_train11_vectors": 20862
+  },
+  "overlap_audit": {
+    "sta_total_configs": 318,
+    "sta_unique_effective_full97_configs": 306,
+    "sta_internal_full97_duplicates_count": 12,
+    "sta_internal_full97_duplicates_sample": [
+      {
+        "duplicate": "B_row_index_A|STD|vig",
+        "canonical": "B_row_index_blank0|STD|vig"
+      },
+      {
+        "duplicate": "B_row_index_A|STD|beau",
+        "canonical": "B_row_index_blank0|STD|beau"
+      },
+      {
+        "duplicate": "B_row_index_A|STD|var",
+        "canonical": "B_row_index_blank0|STD|var"
+      },
+      {
+        "duplicate": "B_row_index_K|KRY|vig",
+        "canonical": "B_row_index_blank0|KRY|vig"
+      },
+      {
+        "duplicate": "B_row_index_K|KRY|beau",
+        "canonical": "B_row_index_blank0|KRY|beau"
+      },
+      {
+        "duplicate": "B_row_index_K|KRY|var",
+        "canonical": "B_row_index_blank0|KRY|var"
+      },
+      {
+        "duplicate": "D_linear_r25c28_blank0|STD|vig",
+        "canonical": "A_fold_seam_dc+0_blank_as_zero|STD|vig"
+      },
+      {
+        "duplicate": "D_linear_r25c28_blank0|STD|beau",
+        "canonical": "A_fold_seam_dc+0_blank_as_zero|STD|beau"
+      },
+      {
+        "duplicate": "D_linear_r25c28_blank0|STD|var",
+        "canonical": "A_fold_seam_dc+0_blank_as_zero|STD|var"
+      },
+      {
+        "duplicate": "D_linear_r25c28_blank0|KRY|vig",
+        "canonical": "A_fold_seam_dc+0_blank_as_zero|KRY|vig"
+      },
+      {
+        "duplicate": "D_linear_r25c28_blank0|KRY|beau",
+        "canonical": "A_fold_seam_dc+0_blank_as_zero|KRY|beau"
+      },
+      {
+        "duplicate": "D_linear_r25c28_blank0|KRY|var",
+        "canonical": "A_fold_seam_dc+0_blank_as_zero|KRY|var"
+      }
+    ],
+    "h15_exact_full97_overlap_count": 60,
+    "h15_exact_full97_overlap_unique_vectors": 60,
+    "h15_train11_only_overlap_count": 36,
+    "h15_distinct_full97_count": 258,
+    "by_family": {
+      "A": {
+        "total": 120,
+        "exact_full97_h15": 36,
+        "train11_only_h15": 0,
+        "distinct_from_h15": 84
+      },
+      "B": {
+        "total": 84,
+        "exact_full97_h15": 0,
+        "train11_only_h15": 0,
+        "distinct_from_h15": 84
+      },
+      "C": {
+        "total": 48,
+        "exact_full97_h15": 24,
+        "train11_only_h15": 12,
+        "distinct_from_h15": 12
+      },
+      "D": {
+        "total": 66,
+        "exact_full97_h15": 0,
+        "train11_only_h15": 24,
+        "distinct_from_h15": 42
+      }
+    },
+    "exact_full97_matches": [
+      {
+        "sta_id": "A_fold_seam_dc-1_blank_left_justify|STD|vig",
+        "family": "A",
+        "h15_match": "phys_label_31/identity/dr=0,dc=30|STD|vig"
+      },
+      {
+        "sta_id": "A_fold_seam_dc-1_blank_left_justify|STD|beau",
+        "family": "A",
+        "h15_match": "phys_label_31/identity/dr=0,dc=30|STD|beau"
+      },
+      {
+        "sta_id": "A_fold_seam_dc-1_blank_left_justify|STD|var",
+        "family": "A",
+        "h15_match": "phys_label_31/identity/dr=0,dc=30|STD|var"
+      },
+      {
+        "sta_id": "A_fold_seam_dc-1_blank_left_justify|KRY|vig",
+        "family": "A",
+        "h15_match": "phys_label_31/identity/dr=0,dc=30|KRY|vig"
+      },
+      {
+        "sta_id": "A_fold_seam_dc-1_blank_left_justify|KRY|beau",
+        "family": "A",
+        "h15_match": "phys_label_31/identity/dr=0,dc=30|KRY|beau"
+      },
+      {
+        "sta_id": "A_fold_seam_dc-1_blank_left_justify|KRY|var",
+        "family": "A",
+        "h15_match": "phys_label_31/identity/dr=0,dc=30|KRY|var"
+      },
+      {
+        "sta_id": "A_fold_seam_dc+0_blank_left_justify|STD|vig",
+        "family": "A",
+        "h15_match": "phys_label_31/identity/dr=0,dc=0|STD|vig"
+      },
+      {
+        "sta_id": "A_fold_seam_dc+0_blank_left_justify|STD|beau",
+        "family": "A",
+        "h15_match": "phys_label_31/identity/dr=0,dc=0|STD|beau"
+      },
+      {
+        "sta_id": "A_fold_seam_dc+0_blank_left_justify|STD|var",
+        "family": "A",
+        "h15_match": "phys_label_31/identity/dr=0,dc=0|STD|var"
+      },
+      {
+        "sta_id": "A_fold_seam_dc+0_blank_left_justify|KRY|vig",
+        "family": "A",
+        "h15_match": "phys_label_31/identity/dr=0,dc=0|KRY|vig"
+      },
+      {
+        "sta_id": "A_fold_seam_dc+0_blank_left_justify|KRY|beau",
+        "family": "A",
+        "h15_match": "phys_label_31/identity/dr=0,dc=0|KRY|beau"
+      },
+      {
+        "sta_id": "A_fold_seam_dc+0_blank_left_justify|KRY|var",
+        "family": "A",
+        "h15_match": "phys_label_31/identity/dr=0,dc=0|KRY|var"
+      },
+      {
+        "sta_id": "A_fold_seam_dc+1_blank_left_justify|STD|vig",
+        "family": "A",
+        "h15_match": "phys_label_31/identity/dr=0,dc=1|STD|vig"
+      },
+      {
+        "sta_id": "A_fold_seam_dc+1_blank_left_justify|STD|beau",
+        "family": "A",
+        "h15_match": "phys_label_31/identity/dr=0,dc=1|STD|beau"
+      },
+      {
+        "sta_id": "A_fold_seam_dc+1_blank_left_justify|STD|var",
+        "family": "A",
+        "h15_match": "phys_label_31/identity/dr=0,dc=1|STD|var"
+      },
+      {
+        "sta_id": "A_fold_seam_dc+1_blank_left_justify|KRY|vig",
+        "family": "A",
+        "h15_match": "phys_label_31/identity/dr=0,dc=1|KRY|vig"
+      },
+      {
+        "sta_id": "A_fold_seam_dc+1_blank_left_justify|KRY|beau",
+        "family": "A",
+        "h15_match": "phys_label_31/identity/dr=0,dc=1|KRY|beau"
+      },
+      {
+        "sta_id": "A_fold_seam_dc+1_blank_left_justify|KRY|var",
+        "family": "A",
+        "h15_match": "phys_label_31/identity/dr=0,dc=1|KRY|var"
+      },
+      {
+        "sta_id": "A_slide_mirror_dc-1_blank_left_justify|STD|vig",
+        "family": "A",
+        "h15_match": "phys_label_31/flip_h/dr=0,dc=1|STD|vig"
+      },
+      {
+        "sta_id": "A_slide_mirror_dc-1_blank_left_justify|STD|beau",
+        "family": "A",
+        "h15_match": "phys_label_31/flip_h/dr=0,dc=1|STD|beau"
+      },
+      {
+        "sta_id": "A_slide_mirror_dc-1_blank_left_justify|STD|var",
+        "family": "A",
+        "h15_match": "phys_label_31/flip_h/dr=0,dc=1|STD|var"
+      },
+      {
+        "sta_id": "A_slide_mirror_dc-1_blank_left_justify|KRY|vig",
+        "family": "A",
+        "h15_match": "phys_label_31/flip_h/dr=0,dc=1|KRY|vig"
+      },
+      {
+        "sta_id": "A_slide_mirror_dc-1_blank_left_justify|KRY|beau",
+        "family": "A",
+        "h15_match": "phys_label_31/flip_h/dr=0,dc=1|KRY|beau"
+      },
+      {
+        "sta_id": "A_slide_mirror_dc-1_blank_left_justify|KRY|var",
+        "family": "A",
+        "h15_match": "phys_label_31/flip_h/dr=0,dc=1|KRY|var"
+      },
+      {
+        "sta_id": "A_slide_mirror_dc+0_blank_left_justify|STD|vig",
+        "family": "A",
+        "h15_match": "phys_label_31/flip_h/dr=0,dc=0|STD|vig"
+      },
+      {
+        "sta_id": "A_slide_mirror_dc+0_blank_left_justify|STD|beau",
+        "family": "A",
+        "h15_match": "phys_label_31/flip_h/dr=0,dc=0|STD|beau"
+      },
+      {
+        "sta_id": "A_slide_mirror_dc+0_blank_left_justify|STD|var",
+        "family": "A",
+        "h15_match": "phys_label_31/flip_h/dr=0,dc=0|STD|var"
+      },
+      {
+        "sta_id": "A_slide_mirror_dc+0_blank_left_justify|KRY|vig",
+        "family": "A",
+        "h15_match": "phys_label_31/flip_h/dr=0,dc=0|KRY|vig"
+      },
+      {
+        "sta_id": "A_slide_mirror_dc+0_blank_left_justify|KRY|beau",
+        "family": "A",
+        "h15_match": "phys_label_31/flip_h/dr=0,dc=0|KRY|beau"
+      },
+      {
+        "sta_id": "A_slide_mirror_dc+0_blank_left_justify|KRY|var",
+        "family": "A",
+        "h15_match": "phys_label_31/flip_h/dr=0,dc=0|KRY|var"
+      },
+      {
+        "sta_id": "A_slide_mirror_dc+1_blank_left_justify|STD|vig",
+        "family": "A",
+        "h15_match": "phys_label_31/flip_h/dr=0,dc=30|STD|vig"
+      },
+      {
+        "sta_id": "A_slide_mirror_dc+1_blank_left_justify|STD|beau",
+        "family": "A",
+        "h15_match": "phys_label_31/flip_h/dr=0,dc=30|STD|beau"
+      },
+      {
+        "sta_id": "A_slide_mirror_dc+1_blank_left_justify|STD|var",
+        "family": "A",
+        "h15_match": "phys_label_31/flip_h/dr=0,dc=30|STD|var"
+      },
+      {
+        "sta_id": "A_slide_mirror_dc+1_blank_left_justify|KRY|vig",
+        "family": "A",
+        "h15_match": "phys_label_31/flip_h/dr=0,dc=30|KRY|vig"
+      },
+      {
+        "sta_id": "A_slide_mirror_dc+1_blank_left_justify|KRY|beau",
+        "family": "A",
+        "h15_match": "phys_label_31/flip_h/dr=0,dc=30|KRY|beau"
+      },
+      {
+        "sta_id": "A_slide_mirror_dc+1_blank_left_justify|KRY|var",
+        "family": "A",
+        "h15_match": "phys_label_31/flip_h/dr=0,dc=30|KRY|var"
+      },
+      {
+        "sta_id": "C_upper_bottom4_11_12_13_14_fold_seam|STD|vig",
+        "family": "C",
+        "h15_match": "phys_label_31/identity/dr=14,dc=0|STD|vig"
+      },
+      {
+        "sta_id": "C_upper_bottom4_11_12_13_14_fold_seam|STD|beau",
+        "family": "C",
+        "h15_match": "phys_label_31/identity/dr=14,dc=0|STD|beau"
+      },
+      {
+        "sta_id": "C_upper_bottom4_11_12_13_14_fold_seam|STD|var",
+        "family": "C",
+        "h15_match": "phys_label_31/identity/dr=14,dc=0|STD|var"
+      },
+      {
+        "sta_id": "C_upper_bottom4_11_12_13_14_fold_seam|KRY|vig",
+        "family": "C",
+        "h15_match": "phys_label_31/identity/dr=14,dc=0|KRY|vig"
+      },
+      {
+        "sta_id": "C_upper_bottom4_11_12_13_14_fold_seam|KRY|beau",
+        "family": "C",
+        "h15_match": "phys_label_31/identity/dr=14,dc=0|KRY|beau"
+      },
+      {
+        "sta_id": "C_upper_bottom4_11_12_13_14_fold_seam|KRY|var",
+        "family": "C",
+        "h15_match": "phys_label_31/identity/dr=14,dc=0|KRY|var"
+      },
+      {
+        "sta_id": "C_upper_bottom4_11_12_13_14_slide_mirror|STD|vig",
+        "family": "C",
+        "h15_match": "phys_label_31/flip_h/dr=14,dc=0|STD|vig"
+      },
+      {
+        "sta_id": "C_upper_bottom4_11_12_13_14_slide_mirror|STD|beau",
+        "family": "C",
+        "h15_match": "phys_label_31/flip_h/dr=14,dc=0|STD|beau"
+      },
+      {
+        "sta_id": "C_upper_bottom4_11_12_13_14_slide_mirror|STD|var",
+        "family": "C",
+        "h15_match": "phys_label_31/flip_h/dr=14,dc=0|STD|var"
+      },
+      {
+        "sta_id": "C_upper_bottom4_11_12_13_14_slide_mirror|KRY|vig",
+        "family": "C",
+        "h15_match": "phys_label_31/flip_h/dr=14,dc=0|KRY|vig"
+      },
+      {
+        "sta_id": "C_upper_bottom4_11_12_13_14_slide_mirror|KRY|beau",
+        "family": "C",
+        "h15_match": "phys_label_31/flip_h/dr=14,dc=0|KRY|beau"
+      },
+      {
+        "sta_id": "C_upper_bottom4_11_12_13_14_slide_mirror|KRY|var",
+        "family": "C",
+        "h15_match": "phys_label_31/flip_h/dr=14,dc=0|KRY|var"
+      },
+      {
+        "sta_id": "C_lower_top4_15_16_17_18_fold_seam|STD|vig",
+        "family": "C",
+        "h15_match": "phys_label_31/identity/dr=18,dc=0|STD|vig"
+      },
+      {
+        "sta_id": "C_lower_top4_15_16_17_18_fold_seam|STD|beau",
+        "family": "C",
+        "h15_match": "phys_label_31/identity/dr=18,dc=0|STD|beau"
+      },
+      {
+        "sta_id": "C_lower_top4_15_16_17_18_fold_seam|STD|var",
+        "family": "C",
+        "h15_match": "phys_label_31/identity/dr=18,dc=0|STD|var"
+      },
+      {
+        "sta_id": "C_lower_top4_15_16_17_18_fold_seam|KRY|vig",
+        "family": "C",
+        "h15_match": "phys_label_31/identity/dr=18,dc=0|KRY|vig"
+      },
+      {
+        "sta_id": "C_lower_top4_15_16_17_18_fold_seam|KRY|beau",
+        "family": "C",
+        "h15_match": "phys_label_31/identity/dr=18,dc=0|KRY|beau"
+      },
+      {
+        "sta_id": "C_lower_top4_15_16_17_18_fold_seam|KRY|var",
+        "family": "C",
+        "h15_match": "phys_label_31/identity/dr=18,dc=0|KRY|var"
+      },
+      {
+        "sta_id": "C_lower_top4_15_16_17_18_slide_mirror|STD|vig",
+        "family": "C",
+        "h15_match": "phys_label_31/flip_h/dr=18,dc=0|STD|vig"
+      },
+      {
+        "sta_id": "C_lower_top4_15_16_17_18_slide_mirror|STD|beau",
+        "family": "C",
+        "h15_match": "phys_label_31/flip_h/dr=18,dc=0|STD|beau"
+      },
+      {
+        "sta_id": "C_lower_top4_15_16_17_18_slide_mirror|STD|var",
+        "family": "C",
+        "h15_match": "phys_label_31/flip_h/dr=18,dc=0|STD|var"
+      },
+      {
+        "sta_id": "C_lower_top4_15_16_17_18_slide_mirror|KRY|vig",
+        "family": "C",
+        "h15_match": "phys_label_31/flip_h/dr=18,dc=0|KRY|vig"
+      },
+      {
+        "sta_id": "C_lower_top4_15_16_17_18_slide_mirror|KRY|beau",
+        "family": "C",
+        "h15_match": "phys_label_31/flip_h/dr=18,dc=0|KRY|beau"
+      },
+      {
+        "sta_id": "C_lower_top4_15_16_17_18_slide_mirror|KRY|var",
+        "family": "C",
+        "h15_match": "phys_label_31/flip_h/dr=18,dc=0|KRY|var"
+      }
+    ],
+    "train11_only_matches": [
+      {
+        "sta_id": "C_top4_1_2_3_4_fold_seam|STD|vig",
+        "family": "C",
+        "h15_train11_match": "phys_label_31/identity/dr=4,dc=0|STD|vig"
+      },
+      {
+        "sta_id": "C_top4_1_2_3_4_fold_seam|STD|beau",
+        "family": "C",
+        "h15_train11_match": "phys_label_31/identity/dr=4,dc=0|STD|beau"
+      },
+      {
+        "sta_id": "C_top4_1_2_3_4_fold_seam|STD|var",
+        "family": "C",
+        "h15_train11_match": "phys_label_31/identity/dr=4,dc=0|STD|var"
+      },
+      {
+        "sta_id": "C_top4_1_2_3_4_fold_seam|KRY|vig",
+        "family": "C",
+        "h15_train11_match": "phys_label_31/identity/dr=4,dc=0|KRY|vig"
+      },
+      {
+        "sta_id": "C_top4_1_2_3_4_fold_seam|KRY|beau",
+        "family": "C",
+        "h15_train11_match": "phys_label_31/identity/dr=4,dc=0|KRY|beau"
+      },
+      {
+        "sta_id": "C_top4_1_2_3_4_fold_seam|KRY|var",
+        "family": "C",
+        "h15_train11_match": "phys_label_31/identity/dr=4,dc=0|KRY|var"
+      },
+      {
+        "sta_id": "C_top4_1_2_3_4_slide_mirror|STD|vig",
+        "family": "C",
+        "h15_train11_match": "phys_label_31/flip_h/dr=4,dc=0|STD|vig"
+      },
+      {
+        "sta_id": "C_top4_1_2_3_4_slide_mirror|STD|beau",
+        "family": "C",
+        "h15_train11_match": "phys_label_31/flip_h/dr=4,dc=0|STD|beau"
+      },
+      {
+        "sta_id": "C_top4_1_2_3_4_slide_mirror|STD|var",
+        "family": "C",
+        "h15_train11_match": "phys_label_31/flip_h/dr=4,dc=0|STD|var"
+      },
+      {
+        "sta_id": "C_top4_1_2_3_4_slide_mirror|KRY|vig",
+        "family": "C",
+        "h15_train11_match": "phys_label_31/flip_h/dr=4,dc=0|KRY|vig"
+      },
+      {
+        "sta_id": "C_top4_1_2_3_4_slide_mirror|KRY|beau",
+        "family": "C",
+        "h15_train11_match": "phys_label_31/flip_h/dr=4,dc=0|KRY|beau"
+      },
+      {
+        "sta_id": "C_top4_1_2_3_4_slide_mirror|KRY|var",
+        "family": "C",
+        "h15_train11_match": "phys_label_31/flip_h/dr=4,dc=0|KRY|var"
+      },
+      {
+        "sta_id": "D_linear_r25c28_skipblank|STD|vig",
+        "family": "D",
+        "h15_train11_match": "phys_label_31/identity/dr=0,dc=0|STD|vig"
+      },
+      {
+        "sta_id": "D_linear_r25c28_skipblank|STD|beau",
+        "family": "D",
+        "h15_train11_match": "phys_label_31/identity/dr=0,dc=0|STD|beau"
+      },
+      {
+        "sta_id": "D_linear_r25c28_skipblank|STD|var",
+        "family": "D",
+        "h15_train11_match": "phys_label_31/identity/dr=0,dc=0|STD|var"
+      },
+      {
+        "sta_id": "D_linear_r25c28_skipblank|KRY|vig",
+        "family": "D",
+        "h15_train11_match": "phys_label_31/identity/dr=0,dc=0|KRY|vig"
+      },
+      {
+        "sta_id": "D_linear_r25c28_skipblank|KRY|beau",
+        "family": "D",
+        "h15_train11_match": "phys_label_31/identity/dr=0,dc=0|KRY|beau"
+      },
+      {
+        "sta_id": "D_linear_r25c28_skipblank|KRY|var",
+        "family": "D",
+        "h15_train11_match": "phys_label_31/identity/dr=0,dc=0|KRY|var"
+      },
+      {
+        "sta_id": "D_linear_r25c1_blank0|STD|vig",
+        "family": "D",
+        "h15_train11_match": "extra_L_rowN_shift/identity/dr=16,dc=15|STD|vig"
+      },
+      {
+        "sta_id": "D_linear_r25c1_blank0|STD|beau",
+        "family": "D",
+        "h15_train11_match": "extra_L_rowN_shift/identity/dr=16,dc=15|STD|beau"
+      },
+      {
+        "sta_id": "D_linear_r25c1_blank0|STD|var",
+        "family": "D",
+        "h15_train11_match": "extra_L_rowN_shift/identity/dr=16,dc=15|STD|var"
+      },
+      {
+        "sta_id": "D_linear_r25c1_blank0|KRY|vig",
+        "family": "D",
+        "h15_train11_match": "extra_L_rowN_shift/identity/dr=16,dc=15|KRY|vig"
+      },
+      {
+        "sta_id": "D_linear_r25c1_blank0|KRY|beau",
+        "family": "D",
+        "h15_train11_match": "extra_L_rowN_shift/identity/dr=16,dc=15|KRY|beau"
+      },
+      {
+        "sta_id": "D_linear_r25c1_blank0|KRY|var",
+        "family": "D",
+        "h15_train11_match": "extra_L_rowN_shift/identity/dr=16,dc=15|KRY|var"
+      },
+      {
+        "sta_id": "D_linear_r15c1_no_extraL|STD|vig",
+        "family": "D",
+        "h15_train11_match": "extra_L_rowN_shift/identity/dr=16,dc=5|STD|vig"
+      },
+      {
+        "sta_id": "D_linear_r15c1_no_extraL|STD|beau",
+        "family": "D",
+        "h15_train11_match": "extra_L_rowN_shift/identity/dr=16,dc=5|STD|beau"
+      },
+      {
+        "sta_id": "D_linear_r15c1_no_extraL|STD|var",
+        "family": "D",
+        "h15_train11_match": "extra_L_rowN_shift/identity/dr=16,dc=5|STD|var"
+      },
+      {
+        "sta_id": "D_linear_r15c1_no_extraL|KRY|vig",
+        "family": "D",
+        "h15_train11_match": "extra_L_rowN_shift/identity/dr=16,dc=5|KRY|vig"
+      },
+      {
+        "sta_id": "D_linear_r15c1_no_extraL|KRY|beau",
+        "family": "D",
+        "h15_train11_match": "extra_L_rowN_shift/identity/dr=16,dc=5|KRY|beau"
+      },
+      {
+        "sta_id": "D_linear_r15c1_no_extraL|KRY|var",
+        "family": "D",
+        "h15_train11_match": "extra_L_rowN_shift/identity/dr=16,dc=5|KRY|var"
+      },
+      {
+        "sta_id": "D_seamcol_down_r25|STD|vig",
+        "family": "D",
+        "h15_train11_match": "extra_L_rowN_shift/identity/dr=16,dc=21|STD|vig"
+      },
+      {
+        "sta_id": "D_seamcol_down_r25|STD|beau",
+        "family": "D",
+        "h15_train11_match": "extra_L_rowN_shift/identity/dr=16,dc=21|STD|beau"
+      },
+      {
+        "sta_id": "D_seamcol_down_r25|STD|var",
+        "family": "D",
+        "h15_train11_match": "extra_L_rowN_shift/identity/dr=16,dc=21|STD|var"
+      },
+      {
+        "sta_id": "D_seamcol_down_r25|KRY|vig",
+        "family": "D",
+        "h15_train11_match": "extra_L_rowN_shift/identity/dr=16,dc=21|KRY|vig"
+      },
+      {
+        "sta_id": "D_seamcol_down_r25|KRY|beau",
+        "family": "D",
+        "h15_train11_match": "extra_L_rowN_shift/identity/dr=16,dc=21|KRY|beau"
+      },
+      {
+        "sta_id": "D_seamcol_down_r25|KRY|var",
+        "family": "D",
+        "h15_train11_match": "extra_L_rowN_shift/identity/dr=16,dc=21|KRY|var"
+      }
+    ],
+    "distinct_from_h15_ids": [
+      "A_fold_seam_dc-1_blank_as_zero|STD|vig",
+      "A_fold_seam_dc-1_blank_as_zero|STD|beau",
+      "A_fold_seam_dc-1_blank_as_zero|STD|var",
+      "A_fold_seam_dc-1_blank_as_zero|KRY|vig",
+      "A_fold_seam_dc-1_blank_as_zero|KRY|beau",
+      "A_fold_seam_dc-1_blank_as_zero|KRY|var",
+      "A_fold_seam_dc-1_blank_inherit_above|STD|vig",
+      "A_fold_seam_dc-1_blank_inherit_above|STD|beau",
+      "A_fold_seam_dc-1_blank_inherit_above|STD|var",
+      "A_fold_seam_dc-1_blank_inherit_above|KRY|vig",
+      "A_fold_seam_dc-1_blank_inherit_above|KRY|beau",
+      "A_fold_seam_dc-1_blank_inherit_above|KRY|var",
+      "A_fold_seam_dc+0_blank_as_zero|STD|vig",
+      "A_fold_seam_dc+0_blank_as_zero|STD|beau",
+      "A_fold_seam_dc+0_blank_as_zero|STD|var",
+      "A_fold_seam_dc+0_blank_as_zero|KRY|vig",
+      "A_fold_seam_dc+0_blank_as_zero|KRY|beau",
+      "A_fold_seam_dc+0_blank_as_zero|KRY|var",
+      "A_fold_seam_dc+0_blank_inherit_above|STD|vig",
+      "A_fold_seam_dc+0_blank_inherit_above|STD|beau",
+      "A_fold_seam_dc+0_blank_inherit_above|STD|var",
+      "A_fold_seam_dc+0_blank_inherit_above|KRY|vig",
+      "A_fold_seam_dc+0_blank_inherit_above|KRY|beau",
+      "A_fold_seam_dc+0_blank_inherit_above|KRY|var",
+      "A_fold_seam_dc+1_blank_as_zero|STD|vig",
+      "A_fold_seam_dc+1_blank_as_zero|STD|beau",
+      "A_fold_seam_dc+1_blank_as_zero|STD|var",
+      "A_fold_seam_dc+1_blank_as_zero|KRY|vig",
+      "A_fold_seam_dc+1_blank_as_zero|KRY|beau",
+      "A_fold_seam_dc+1_blank_as_zero|KRY|var",
+      "A_fold_seam_dc+1_blank_inherit_above|STD|vig",
+      "A_fold_seam_dc+1_blank_inherit_above|STD|beau",
+      "A_fold_seam_dc+1_blank_inherit_above|STD|var",
+      "A_fold_seam_dc+1_blank_inherit_above|KRY|vig",
+      "A_fold_seam_dc+1_blank_inherit_above|KRY|beau",
+      "A_fold_seam_dc+1_blank_inherit_above|KRY|var",
+      "A_slide_mirror_dc-1_blank_as_zero|STD|vig",
+      "A_slide_mirror_dc-1_blank_as_zero|STD|beau",
+      "A_slide_mirror_dc-1_blank_as_zero|STD|var",
+      "A_slide_mirror_dc-1_blank_as_zero|KRY|vig",
+      "A_slide_mirror_dc-1_blank_as_zero|KRY|beau",
+      "A_slide_mirror_dc-1_blank_as_zero|KRY|var",
+      "A_slide_mirror_dc-1_blank_inherit_above|STD|vig",
+      "A_slide_mirror_dc-1_blank_inherit_above|STD|beau",
+      "A_slide_mirror_dc-1_blank_inherit_above|STD|var",
+      "A_slide_mirror_dc-1_blank_inherit_above|KRY|vig",
+      "A_slide_mirror_dc-1_blank_inherit_above|KRY|beau",
+      "A_slide_mirror_dc-1_blank_inherit_above|KRY|var",
+      "A_slide_mirror_dc+0_blank_as_zero|STD|vig",
+      "A_slide_mirror_dc+0_blank_as_zero|STD|beau",
+      "A_slide_mirror_dc+0_blank_as_zero|STD|var",
+      "A_slide_mirror_dc+0_blank_as_zero|KRY|vig",
+      "A_slide_mirror_dc+0_blank_as_zero|KRY|beau",
+      "A_slide_mirror_dc+0_blank_as_zero|KRY|var",
+      "A_slide_mirror_dc+0_blank_inherit_above|STD|vig",
+      "A_slide_mirror_dc+0_blank_inherit_above|STD|beau",
+      "A_slide_mirror_dc+0_blank_inherit_above|STD|var",
+      "A_slide_mirror_dc+0_blank_inherit_above|KRY|vig",
+      "A_slide_mirror_dc+0_blank_inherit_above|KRY|beau",
+      "A_slide_mirror_dc+0_blank_inherit_above|KRY|var",
+      "A_slide_mirror_dc+1_blank_as_zero|STD|vig",
+      "A_slide_mirror_dc+1_blank_as_zero|STD|beau",
+      "A_slide_mirror_dc+1_blank_as_zero|STD|var",
+      "A_slide_mirror_dc+1_blank_as_zero|KRY|vig",
+      "A_slide_mirror_dc+1_blank_as_zero|KRY|beau",
+      "A_slide_mirror_dc+1_blank_as_zero|KRY|var",
+      "A_slide_mirror_dc+1_blank_inherit_above|STD|vig",
+      "A_slide_mirror_dc+1_blank_inherit_above|STD|beau",
+      "A_slide_mirror_dc+1_blank_inherit_above|STD|var",
+      "A_slide_mirror_dc+1_blank_inherit_above|KRY|vig",
+      "A_slide_mirror_dc+1_blank_inherit_above|KRY|beau",
+      "A_slide_mirror_dc+1_blank_inherit_above|KRY|var",
+      "A_fold_seam_body30|STD|vig",
+      "A_fold_seam_body30|STD|beau",
+      "A_fold_seam_body30|STD|var",
+      "A_fold_seam_body30|KRY|vig",
+      "A_fold_seam_body30|KRY|beau",
+      "A_fold_seam_body30|KRY|var",
+      "A_slide_mirror_body30|STD|vig",
+      "A_slide_mirror_body30|STD|beau",
+      "A_slide_mirror_body30|STD|var",
+      "A_slide_mirror_body30|KRY|vig",
+      "A_slide_mirror_body30|KRY|beau",
+      "A_slide_mirror_body30|KRY|var",
+      "B_row_index_blank0|STD|vig",
+      "B_row_index_blank0|STD|beau",
+      "B_row_index_blank0|STD|var",
+      "B_row_index_blank0|KRY|vig",
+      "B_row_index_blank0|KRY|beau",
+      "B_row_index_blank0|KRY|var",
+      "B_row_index_inheritZ|STD|vig",
+      "B_row_index_inheritZ|STD|beau",
+      "B_row_index_inheritZ|STD|var",
+      "B_row_index_inheritZ|KRY|vig",
+      "B_row_index_inheritZ|KRY|beau",
+      "B_row_index_inheritZ|KRY|var",
+      "B_row_index_A|STD|vig",
+      "B_row_index_A|STD|beau",
+      "B_row_index_A|STD|var",
+      "B_row_index_A|KRY|vig",
+      "B_row_index_A|KRY|beau",
+      "B_row_index_A|KRY|var",
+      "B_row_index_K|STD|vig",
+      "B_row_index_K|STD|beau",
+      "B_row_index_K|STD|var",
+      "B_row_index_K|KRY|vig",
+      "B_row_index_K|KRY|beau",
+      "B_row_index_K|KRY|var",
+      "B_seam_edge_rowconst_KRYD|STD|vig",
+      "B_seam_edge_rowconst_KRYD|STD|beau",
+      "B_seam_edge_rowconst_KRYD|STD|var",
+      "B_seam_edge_rowconst_KRYD|KRY|vig",
+      "B_seam_edge_rowconst_KRYD|KRY|beau",
+      "B_seam_edge_rowconst_KRYD|KRY|var",
+      "B_seam_edge_periodic_KRYD_p0|STD|vig",
+      "B_seam_edge_periodic_KRYD_p0|STD|beau",
+      "B_seam_edge_periodic_KRYD_p0|STD|var",
+      "B_seam_edge_periodic_KRYD_p0|KRY|vig",
+      "B_seam_edge_periodic_KRYD_p0|KRY|beau",
+      "B_seam_edge_periodic_KRYD_p0|KRY|var",
+      "B_seam_edge_periodic_KRYD_p1|STD|vig",
+      "B_seam_edge_periodic_KRYD_p1|STD|beau",
+      "B_seam_edge_periodic_KRYD_p1|STD|var",
+      "B_seam_edge_periodic_KRYD_p1|KRY|vig",
+      "B_seam_edge_periodic_KRYD_p1|KRY|beau",
+      "B_seam_edge_periodic_KRYD_p1|KRY|var",
+      "B_seam_edge_periodic_KRYD_p2|STD|vig",
+      "B_seam_edge_periodic_KRYD_p2|STD|beau",
+      "B_seam_edge_periodic_KRYD_p2|STD|var",
+      "B_seam_edge_periodic_KRYD_p2|KRY|vig",
+      "B_seam_edge_periodic_KRYD_p2|KRY|beau",
+      "B_seam_edge_periodic_KRYD_p2|KRY|var",
+      "B_seam_edge_periodic_KRYD_p3|STD|vig",
+      "B_seam_edge_periodic_KRYD_p3|STD|beau",
+      "B_seam_edge_periodic_KRYD_p3|STD|var",
+      "B_seam_edge_periodic_KRYD_p3|KRY|vig",
+      "B_seam_edge_periodic_KRYD_p3|KRY|beau",
+      "B_seam_edge_periodic_KRYD_p3|KRY|var",
+      "B_hill_rowconst|STD|vig",
+      "B_hill_rowconst|STD|beau",
+      "B_hill_rowconst|STD|var",
+      "B_hill_rowconst|KRY|vig",
+      "B_hill_rowconst|KRY|beau",
+      "B_hill_rowconst|KRY|var",
+      "B_hill_periodic_p0|STD|vig",
+      "B_hill_periodic_p0|STD|beau",
+      "B_hill_periodic_p0|STD|var",
+      "B_hill_periodic_p0|KRY|vig",
+      "B_hill_periodic_p0|KRY|beau",
+      "B_hill_periodic_p0|KRY|var",
+      "B_hill_periodic_p1|STD|vig",
+      "B_hill_periodic_p1|STD|beau",
+      "B_hill_periodic_p1|STD|var",
+      "B_hill_periodic_p1|KRY|vig",
+      "B_hill_periodic_p1|KRY|beau",
+      "B_hill_periodic_p1|KRY|var",
+      "B_hill_periodic_p2|STD|vig",
+      "B_hill_periodic_p2|STD|beau",
+      "B_hill_periodic_p2|STD|var",
+      "B_hill_periodic_p2|KRY|vig",
+      "B_hill_periodic_p2|KRY|beau",
+      "B_hill_periodic_p2|KRY|var",
+      "B_hill_periodic_p3|STD|vig",
+      "B_hill_periodic_p3|STD|beau",
+      "B_hill_periodic_p3|STD|var",
+      "B_hill_periodic_p3|KRY|vig",
+      "B_hill_periodic_p3|KRY|beau",
+      "B_hill_periodic_p3|KRY|var",
+      "C_midline_mirror_4_3_2_1_fold_seam|STD|vig",
+      "C_midline_mirror_4_3_2_1_fold_seam|STD|beau",
+      "C_midline_mirror_4_3_2_1_fold_seam|STD|var",
+      "C_midline_mirror_4_3_2_1_fold_seam|KRY|vig",
+      "C_midline_mirror_4_3_2_1_fold_seam|KRY|beau",
+      "C_midline_mirror_4_3_2_1_fold_seam|KRY|var",
+      "C_midline_mirror_4_3_2_1_slide_mirror|STD|vig",
+      "C_midline_mirror_4_3_2_1_slide_mirror|STD|beau",
+      "C_midline_mirror_4_3_2_1_slide_mirror|STD|var",
+      "C_midline_mirror_4_3_2_1_slide_mirror|KRY|vig",
+      "C_midline_mirror_4_3_2_1_slide_mirror|KRY|beau",
+      "C_midline_mirror_4_3_2_1_slide_mirror|KRY|var",
+      "C_top4_1_2_3_4_fold_seam|STD|vig",
+      "C_top4_1_2_3_4_fold_seam|STD|beau",
+      "C_top4_1_2_3_4_fold_seam|STD|var",
+      "C_top4_1_2_3_4_fold_seam|KRY|vig",
+      "C_top4_1_2_3_4_fold_seam|KRY|beau",
+      "C_top4_1_2_3_4_fold_seam|KRY|var",
+      "C_top4_1_2_3_4_slide_mirror|STD|vig",
+      "C_top4_1_2_3_4_slide_mirror|STD|beau",
+      "C_top4_1_2_3_4_slide_mirror|STD|var",
+      "C_top4_1_2_3_4_slide_mirror|KRY|vig",
+      "C_top4_1_2_3_4_slide_mirror|KRY|beau",
+      "C_top4_1_2_3_4_slide_mirror|KRY|var",
+      "D_linear_r25c28_blank0|STD|vig",
+      "D_linear_r25c28_blank0|STD|beau",
+      "D_linear_r25c28_blank0|STD|var",
+      "D_linear_r25c28_blank0|KRY|vig",
+      "D_linear_r25c28_blank0|KRY|beau",
+      "D_linear_r25c28_blank0|KRY|var",
+      "D_linear_r25c28_skipblank|STD|vig",
+      "D_linear_r25c28_skipblank|STD|beau",
+      "D_linear_r25c28_skipblank|STD|var",
+      "D_linear_r25c28_skipblank|KRY|vig",
+      "D_linear_r25c28_skipblank|KRY|beau",
+      "D_linear_r25c28_skipblank|KRY|var",
+      "D_linear_r25c1_blank0|STD|vig",
+      "D_linear_r25c1_blank0|STD|beau",
+      "D_linear_r25c1_blank0|STD|var",
+      "D_linear_r25c1_blank0|KRY|vig",
+      "D_linear_r25c1_blank0|KRY|beau",
+      "D_linear_r25c1_blank0|KRY|var",
+      "D_linear_r15c1_with_extraL|STD|vig",
+      "D_linear_r15c1_with_extraL|STD|beau",
+      "D_linear_r15c1_with_extraL|STD|var",
+      "D_linear_r15c1_with_extraL|KRY|vig",
+      "D_linear_r15c1_with_extraL|KRY|beau",
+      "D_linear_r15c1_with_extraL|KRY|var",
+      "D_linear_r15c1_no_extraL|STD|vig",
+      "D_linear_r15c1_no_extraL|STD|beau",
+      "D_linear_r15c1_no_extraL|STD|var",
+      "D_linear_r15c1_no_extraL|KRY|vig",
+      "D_linear_r15c1_no_extraL|KRY|beau",
+      "D_linear_r15c1_no_extraL|KRY|var",
+      "D_seamcol_down_r1|STD|vig",
+      "D_seamcol_down_r1|STD|beau",
+      "D_seamcol_down_r1|STD|var",
+      "D_seamcol_down_r1|KRY|vig",
+      "D_seamcol_down_r1|KRY|beau",
+      "D_seamcol_down_r1|KRY|var",
+      "D_seamcol_up_r1|STD|vig",
+      "D_seamcol_up_r1|STD|beau",
+      "D_seamcol_up_r1|STD|var",
+      "D_seamcol_up_r1|KRY|vig",
+      "D_seamcol_up_r1|KRY|beau",
+      "D_seamcol_up_r1|KRY|var",
+      "D_seamcol_down_r15|STD|vig",
+      "D_seamcol_down_r15|STD|beau",
+      "D_seamcol_down_r15|STD|var",
+      "D_seamcol_down_r15|KRY|vig",
+      "D_seamcol_down_r15|KRY|beau",
+      "D_seamcol_down_r15|KRY|var",
+      "D_seamcol_up_r15|STD|vig",
+      "D_seamcol_up_r15|STD|beau",
+      "D_seamcol_up_r15|STD|var",
+      "D_seamcol_up_r15|KRY|vig",
+      "D_seamcol_up_r15|KRY|beau",
+      "D_seamcol_up_r15|KRY|var",
+      "D_seamcol_down_r25|STD|vig",
+      "D_seamcol_down_r25|STD|beau",
+      "D_seamcol_down_r25|STD|var",
+      "D_seamcol_down_r25|KRY|vig",
+      "D_seamcol_down_r25|KRY|beau",
+      "D_seamcol_down_r25|KRY|var",
+      "D_seamcol_up_r25|STD|vig",
+      "D_seamcol_up_r25|STD|beau",
+      "D_seamcol_up_r25|STD|var",
+      "D_seamcol_up_r25|KRY|vig",
+      "D_seamcol_up_r25|KRY|beau",
+      "D_seamcol_up_r25|KRY|var"
+    ]
+  },
+  "tie_rule_recalibration": {
+    "b_shuffles": 1999,
+    "denominator": 2000,
+    "seed_hex": "0x5441424c45415531",
+    "tie_break_rule": "strictly (BC desc, fixed deterministic config ID asc); retrospective_max_ene reported separately",
+    "scopes": {
+      "primary_dc0_incl_body30": {
+        "num_configs": 48,
+        "best_bc": 2,
+        "num_bc_ties": 2,
+        "bc_ties_ene_counts": {
+          "0": 2,
+          "1": 0,
+          "2": 0,
+          "3": 0
+        },
+        "det_winner_id": "A_fold_seam_dc+0_blank_as_zero|KRY|vig",
+        "det_tiebroken_ene": 0,
+        "retrospective_max_ene_among_bc_ties": 0,
+        "p_plus_one_best_bc": 0.7765,
+        "p_plus_one_det_tiebroken_ene": 1.0,
+        "p_plus_one_retrospective_max_ene": 1.0,
+        "p_plus_one_lex_bc_det_ene": 0.7765,
+        "p_plus_one_lex_bc_retro_max_ene": 0.7765,
+        "ties_detail": [
+          {
+            "id": "A_fold_seam_dc+0_blank_as_zero|KRY|vig",
+            "bc": 2,
+            "ene": 0
+          },
+          {
+            "id": "A_fold_seam_dc+0_blank_inherit_above|KRY|vig",
+            "bc": 2,
+            "ene": 0
+          }
+        ]
+      },
+      "primary_dc0_31col_only": {
+        "num_configs": 36,
+        "best_bc": 2,
+        "num_bc_ties": 2,
+        "bc_ties_ene_counts": {
+          "0": 2,
+          "1": 0,
+          "2": 0,
+          "3": 0
+        },
+        "det_winner_id": "A_fold_seam_dc+0_blank_as_zero|KRY|vig",
+        "det_tiebroken_ene": 0,
+        "retrospective_max_ene_among_bc_ties": 0,
+        "p_plus_one_best_bc": 0.7295,
+        "p_plus_one_det_tiebroken_ene": 1.0,
+        "p_plus_one_retrospective_max_ene": 1.0,
+        "p_plus_one_lex_bc_det_ene": 0.7295,
+        "p_plus_one_lex_bc_retro_max_ene": 0.7295,
+        "ties_detail": [
+          {
+            "id": "A_fold_seam_dc+0_blank_as_zero|KRY|vig",
+            "bc": 2,
+            "ene": 0
+          },
+          {
+            "id": "A_fold_seam_dc+0_blank_inherit_above|KRY|vig",
+            "bc": 2,
+            "ene": 0
+          }
+        ]
+      },
+      "family_A_all": {
+        "num_configs": 120,
+        "best_bc": 3,
+        "num_bc_ties": 1,
+        "bc_ties_ene_counts": {
+          "0": 0,
+          "1": 0,
+          "2": 0,
+          "3": 1
+        },
+        "det_winner_id": "A_slide_mirror_dc+1_blank_left_justify|KRY|vig",
+        "det_tiebroken_ene": 3,
+        "retrospective_max_ene_among_bc_ties": 3,
+        "p_plus_one_best_bc": 0.3435,
+        "p_plus_one_det_tiebroken_ene": 0.01,
+        "p_plus_one_retrospective_max_ene": 0.045,
+        "p_plus_one_lex_bc_det_ene": 0.044,
+        "p_plus_one_lex_bc_retro_max_ene": 0.0475,
+        "ties_detail": [
+          {
+            "id": "A_slide_mirror_dc+1_blank_left_justify|KRY|vig",
+            "bc": 3,
+            "ene": 3
+          }
+        ]
+      },
+      "family_B_all": {
+        "num_configs": 84,
+        "best_bc": 2,
+        "num_bc_ties": 5,
+        "bc_ties_ene_counts": {
+          "0": 3,
+          "1": 0,
+          "2": 2,
+          "3": 0
+        },
+        "det_winner_id": "B_hill_periodic_p1|KRY|var",
+        "det_tiebroken_ene": 0,
+        "retrospective_max_ene_among_bc_ties": 2,
+        "p_plus_one_best_bc": 0.991,
+        "p_plus_one_det_tiebroken_ene": 1.0,
+        "p_plus_one_retrospective_max_ene": 0.23,
+        "p_plus_one_lex_bc_det_ene": 0.991,
+        "p_plus_one_lex_bc_retro_max_ene": 0.592,
+        "ties_detail": [
+          {
+            "id": "B_hill_periodic_p1|KRY|var",
+            "bc": 2,
+            "ene": 0
+          },
+          {
+            "id": "B_hill_periodic_p2|KRY|var",
+            "bc": 2,
+            "ene": 0
+          },
+          {
+            "id": "B_hill_periodic_p2|KRY|vig",
+            "bc": 2,
+            "ene": 0
+          },
+          {
+            "id": "B_row_index_K|STD|vig",
+            "bc": 2,
+            "ene": 2
+          },
+          {
+            "id": "B_seam_edge_periodic_KRYD_p2|STD|vig",
+            "bc": 2,
+            "ene": 2
+          }
+        ]
+      },
+      "family_C_all": {
+        "num_configs": 48,
+        "best_bc": 2,
+        "num_bc_ties": 2,
+        "bc_ties_ene_counts": {
+          "0": 2,
+          "1": 0,
+          "2": 0,
+          "3": 0
+        },
+        "det_winner_id": "C_midline_mirror_4_3_2_1_fold_seam|KRY|beau",
+        "det_tiebroken_ene": 0,
+        "retrospective_max_ene_among_bc_ties": 0,
+        "p_plus_one_best_bc": 0.9285,
+        "p_plus_one_det_tiebroken_ene": 1.0,
+        "p_plus_one_retrospective_max_ene": 1.0,
+        "p_plus_one_lex_bc_det_ene": 0.9285,
+        "p_plus_one_lex_bc_retro_max_ene": 0.9285,
+        "ties_detail": [
+          {
+            "id": "C_midline_mirror_4_3_2_1_fold_seam|KRY|beau",
+            "bc": 2,
+            "ene": 0
+          },
+          {
+            "id": "C_upper_bottom4_11_12_13_14_fold_seam|STD|var",
+            "bc": 2,
+            "ene": 0
+          }
+        ]
+      },
+      "family_D_all": {
+        "num_configs": 66,
+        "best_bc": 2,
+        "num_bc_ties": 1,
+        "bc_ties_ene_counts": {
+          "0": 1,
+          "1": 0,
+          "2": 0,
+          "3": 0
+        },
+        "det_winner_id": "D_linear_r25c28_blank0|KRY|vig",
+        "det_tiebroken_ene": 0,
+        "retrospective_max_ene_among_bc_ties": 0,
+        "p_plus_one_best_bc": 0.988,
+        "p_plus_one_det_tiebroken_ene": 1.0,
+        "p_plus_one_retrospective_max_ene": 1.0,
+        "p_plus_one_lex_bc_det_ene": 0.988,
+        "p_plus_one_lex_bc_retro_max_ene": 0.988,
+        "ties_detail": [
+          {
+            "id": "D_linear_r25c28_blank0|KRY|vig",
+            "bc": 2,
+            "ene": 0
+          }
+        ]
+      },
+      "overall_all_318": {
+        "num_configs": 318,
+        "best_bc": 3,
+        "num_bc_ties": 1,
+        "bc_ties_ene_counts": {
+          "0": 0,
+          "1": 0,
+          "2": 0,
+          "3": 1
+        },
+        "det_winner_id": "A_slide_mirror_dc+1_blank_left_justify|KRY|vig",
+        "det_tiebroken_ene": 3,
+        "retrospective_max_ene_among_bc_ties": 3,
+        "p_plus_one_best_bc": 0.7875,
+        "p_plus_one_det_tiebroken_ene": 0.012,
+        "p_plus_one_retrospective_max_ene": 0.0515,
+        "p_plus_one_lex_bc_det_ene": 0.1465,
+        "p_plus_one_lex_bc_retro_max_ene": 0.156,
+        "ties_detail": [
+          {
+            "id": "A_slide_mirror_dc+1_blank_left_justify|KRY|vig",
+            "bc": 3,
+            "ene": 3
+          }
+        ]
+      },
+      "overall_distinct_from_h15": {
+        "num_configs": 258,
+        "best_bc": 2,
+        "num_bc_ties": 9,
+        "bc_ties_ene_counts": {
+          "0": 7,
+          "1": 0,
+          "2": 2,
+          "3": 0
+        },
+        "det_winner_id": "A_fold_seam_dc+0_blank_as_zero|KRY|vig",
+        "det_tiebroken_ene": 0,
+        "retrospective_max_ene_among_bc_ties": 2,
+        "p_plus_one_best_bc": 1.0,
+        "p_plus_one_det_tiebroken_ene": 1.0,
+        "p_plus_one_retrospective_max_ene": 0.26,
+        "p_plus_one_lex_bc_det_ene": 1.0,
+        "p_plus_one_lex_bc_retro_max_ene": 0.894,
+        "ties_detail": [
+          {
+            "id": "A_fold_seam_dc+0_blank_as_zero|KRY|vig",
+            "bc": 2,
+            "ene": 0
+          },
+          {
+            "id": "A_fold_seam_dc+0_blank_inherit_above|KRY|vig",
+            "bc": 2,
+            "ene": 0
+          },
+          {
+            "id": "B_hill_periodic_p1|KRY|var",
+            "bc": 2,
+            "ene": 0
+          },
+          {
+            "id": "B_hill_periodic_p2|KRY|var",
+            "bc": 2,
+            "ene": 0
+          },
+          {
+            "id": "B_hill_periodic_p2|KRY|vig",
+            "bc": 2,
+            "ene": 0
+          },
+          {
+            "id": "B_row_index_K|STD|vig",
+            "bc": 2,
+            "ene": 2
+          },
+          {
+            "id": "B_seam_edge_periodic_KRYD_p2|STD|vig",
+            "bc": 2,
+            "ene": 2
+          },
+          {
+            "id": "C_midline_mirror_4_3_2_1_fold_seam|KRY|beau",
+            "bc": 2,
+            "ene": 0
+          },
+          {
+            "id": "D_linear_r25c28_blank0|KRY|vig",
+            "bc": 2,
+            "ene": 0
+          }
+        ]
+      }
+    }
+  }
+}

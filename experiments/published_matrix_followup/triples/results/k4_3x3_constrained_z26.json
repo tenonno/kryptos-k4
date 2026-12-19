@@ -1,0 +1,106 @@
+{
+  "completed_at_utc": "2026-12-07T01:20:31.871953+00:00",
+  "total_compute_sec": 26.65,
+  "test_A_known_20_alphabets_exact": {
+    "n_alphabets": 20,
+    "n_configs_tested_affine_3offsets": 60,
+    "sat_mod2": 0,
+    "sat_mod13": 0,
+    "sat_z26_invertible": 0,
+    "exact_status": "EXACT_ZERO_ON_TESTED_20_ALPHABETS"
+  },
+  "test_B_monomial_gl3_f13_exact": {
+    "0": {
+      "n_monomial_matrices": 10368,
+      "elapsed_sec": 5.09,
+      "status_counts": {
+        "UNSAT_MULT2": 8640,
+        "UNSAT_MULT2_TRIVIAL": 1728
+      },
+      "d_eff_histogram": {
+        "0": 1728,
+        "1": 6624,
+        "2": 2016
+      },
+      "exact_zero_monomial_mod13": true
+    },
+    "1": {
+      "n_monomial_matrices": 10368,
+      "elapsed_sec": 5.33,
+      "status_counts": {
+        "UNSAT_MULT2": 8640,
+        "UNSAT_MULT2_TRIVIAL": 1728
+      },
+      "d_eff_histogram": {
+        "0": 1728,
+        "1": 3312,
+        "2": 5316,
+        "3": 12
+      },
+      "exact_zero_monomial_mod13": true
+    },
+    "2": {
+      "n_monomial_matrices": 10368,
+      "elapsed_sec": 5.08,
+      "status_counts": {
+        "UNSAT_MULT2": 10368
+      },
+      "d_eff_histogram": {
+        "1": 4872,
+        "2": 5340,
+        "3": 156
+      },
+      "exact_zero_monomial_mod13": true
+    }
+  },
+  "test_C_bounded_random_gl3_f13_probe": {
+    "0": {
+      "n_random_gl3_f13_sampled": 5000,
+      "gl3_f13_total_order": 9726417792,
+      "fraction_of_gl3_f13_probed": "5.141e-07",
+      "elapsed_sec": 3.65,
+      "status_counts": {
+        "UNSAT_MULT2_TRIVIAL": 4511,
+        "UNSAT_MULT2": 489
+      },
+      "d_eff_histogram": {
+        "0": 4511,
+        "1": 482,
+        "2": 7
+      },
+      "honest_verdict_full_gl3_f13": "BOUNDED_UNKNOWN (generic matrices overdetermined with d_eff=0, but 9.73e9 matrices NOT exhaustively searched)"
+    },
+    "1": {
+      "n_random_gl3_f13_sampled": 5000,
+      "gl3_f13_total_order": 9726417792,
+      "fraction_of_gl3_f13_probed": "5.141e-07",
+      "elapsed_sec": 3.7,
+      "status_counts": {
+        "UNSAT_MULT2_TRIVIAL": 4400,
+        "UNSAT_MULT2": 600
+      },
+      "d_eff_histogram": {
+        "0": 4400,
+        "1": 570,
+        "2": 30
+      },
+      "honest_verdict_full_gl3_f13": "BOUNDED_UNKNOWN (generic matrices overdetermined with d_eff=0, but 9.73e9 matrices NOT exhaustively searched)"
+    },
+    "2": {
+      "n_random_gl3_f13_sampled": 5000,
+      "gl3_f13_total_order": 9726417792,
+      "fraction_of_gl3_f13_probed": "5.141e-07",
+      "elapsed_sec": 3.78,
+      "status_counts": {
+        "UNSAT_MULT2_TRIVIAL": 3825,
+        "UNSAT_MULT2": 1175
+      },
+      "d_eff_histogram": {
+        "0": 3825,
+        "1": 1148,
+        "2": 27
+      },
+      "honest_verdict_full_gl3_f13": "BOUNDED_UNKNOWN (generic matrices overdetermined with d_eff=0, but 9.73e9 matrices NOT exhaustively searched)"
+    }
+  }
+}

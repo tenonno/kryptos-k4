@@ -1,0 +1,50 @@
+{
+  "protocol_version": "1.0",
+  "frozen_at_utc": "2026-12-06T21:48:26.240021+00:00",
+  "study_type": "pre_registered_simulation_not_examiner_blind",
+  "blindness_warning": "This is a pre-registered simulation, NOT an examiner-blind study. Engineered synthetic English sentences carrying EASTNORTHEAST and BERLINCLOCK do NOT identify K4 or represent every natural English distribution.",
+  "design": {
+    "num_pairs": 32,
+    "total_anonymous_cases": 64,
+    "balanced_factors": "4 width_pairs x 2 invert x 2 sub_on_ct x 2 alphabets = 32 cells; balanced periods 5..12 (4 each) and modes vig/beau/var (11/11/10)",
+    "crib_24": "EASTNORTHEASTBERLINCLOCK",
+    "null_type": "1 matched Fisher-Yates ciphertext-composition shuffle per positive retaining exact 24-letter crib",
+    "master_seed_hex": "0xac70a1c420260032"
+  },
+  "frozen_solver": {
+    "exe_path": "%TEMP%\\col_cal_build\\col_only_sa.exe",
+    "compiled_col_only_sa_exe_sha256": "10bc208990d1c20dffc0d5eeaca001d0d7bb8b9cb1f60cd937c01c39a79289d6",
+    "col_only_sa_rs_sha256": "bd27aa7036d5c6c95cde0cb85dbe1ecebe16224df22eeeda4171f6d468ec157e",
+    "budget_name": "rep1",
+    "threads_per_process": 1,
+    "max_concurrent_processes": 2,
+    "steps_per_restart": 50000,
+    "restarts_per_schedule": 1,
+    "evals_per_case": 38400768,
+    "base_seed": 13843116376002134018,
+    "runs_per_sample": 1
+  },
+  "predetermined_primary_metric": "Raw energy-selected top plaintext 97/97 exact recovery rate among 32 positives vs. 32 matched composition shuffles (plus all 3 original fixed gates: orig_col_gate, fixed_eng73, eng73_only_38; Wilson 95% CIs and paired distinction).",
+  "pre_frozen_acceptance_rules": {
+    "orig_col_gate": {
+      "source": "experiments/goal_lab/k4_rust_lab/src/english_guided_sa.rs line 380",
+      "definition": "sc >= 21 && (bg97 > -6.3 || ioc97 > 0.052) on accepted SA states, selecting max energy97"
+    },
+    "fixed_eng73": {
+      "candidate": "raw (global max energy97 across all 768 schedules)",
+      "unexposed_positions": "0..21, 34..63, 74..97 (73 letters; 70 within-segment bigrams)",
+      "eng73_formula": "12.0 * (bg73 + 8.5) + 160.0 * ioc73",
+      "definition": "sc == 24 && bg73 > -6.15 && ioc73 > 0.050 && eng73 >= 38.0"
+    },
+    "eng73_only_38": {
+      "candidate": "raw (global max energy97 across all 768 schedules)",
+      "definition": "eng73 >= 38.0 (unexposed 73 letters only, no crib gate)"
+    }
+  },
+  "archived_hashes_sha256": {
+    "generate_and_freeze_py": "bee1bd0c2403c59bebdfc50a2617c385a12588f25b24cacc3fa7ad675d289757",
+    "public_tsv": "d69efa938b9553eb075e30eea16c65fa8315d523d886cb21567ddeffa63a455b",
+    "truth_json": "a4a56395081b9cdbd0946978524a19c8e3213bc343596ceff9e7639d6b36c45e",
+    "compiled_col_only_sa_exe": "10bc208990d1c20dffc0d5eeaca001d0d7bb8b9cb1f60cd937c01c39a79289d6"
+  }
+}

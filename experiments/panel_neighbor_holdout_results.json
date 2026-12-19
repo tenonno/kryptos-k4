@@ -1,0 +1,66 @@
+{
+  "families": {
+    "left/shared": {
+      "settings": 390,
+      "train_exact": 0,
+      "joint_exact": 0,
+      "forced_on_survivors": {}
+    },
+    "left/free": {
+      "settings": 390,
+      "train_exact": 0,
+      "joint_exact": 0,
+      "forced_on_survivors": {}
+    },
+    "up/shared": {
+      "settings": 390,
+      "train_exact": 0,
+      "joint_exact": 0,
+      "forced_on_survivors": {}
+    },
+    "up/free": {
+      "settings": 390,
+      "train_exact": 246,
+      "joint_exact": 0,
+      "forced_on_survivors": {}
+    },
+    "up_left/shared": {
+      "settings": 390,
+      "train_exact": 0,
+      "joint_exact": 0,
+      "forced_on_survivors": {}
+    },
+    "up_left/free": {
+      "settings": 390,
+      "train_exact": 287,
+      "joint_exact": 0,
+      "forced_on_survivors": {}
+    },
+    "up_right/shared": {
+      "settings": 390,
+      "train_exact": 0,
+      "joint_exact": 0,
+      "forced_on_survivors": {}
+    },
+    "up_right/free": {
+      "settings": 390,
+      "train_exact": 278,
+      "joint_exact": 7,
+      "forced_on_survivors": {
+        "1": 7
+      }
+    }
+  },
+  "distinct_predictions": 576,
+  "survivor_examples": {
+    "1": "????????????T"
+  },
+  "best_all_forced_correct": 1,
+  "shuffle_trials": 9999,
+  "shuffled_at_least": 9999,
+  "extra_roots_on_survivors": {
+    "12": 7
+  },
+  "shuffled_with_any_joint": 9999,
+  "shuffled_with_at_least_observed_joint": 7342
+}

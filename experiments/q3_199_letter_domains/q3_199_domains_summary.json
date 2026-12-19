@@ -1,0 +1,738 @@
+{
+  "audit_199_settings": {
+    "group_A_count": 64,
+    "group_B_count": 100,
+    "group_C_count": 35,
+    "overlap_A_B": 0,
+    "overlap_A_C": 0,
+    "overlap_B_C": 0,
+    "union_unique_count": 199,
+    "undetermined_47_exact_match": true
+  },
+  "small_oracle_M6": {
+    "m_size": 6,
+    "n_settings": 3,
+    "exact_agreement_all_positions": true,
+    "per_pos": [
+      {
+        "pos_1based": 2,
+        "possible_letters": "B",
+        "excluded_letters": "ACDEF"
+      },
+      {
+        "pos_1based": 5,
+        "possible_letters": "D",
+        "excluded_letters": "ABCEF"
+      },
+      {
+        "pos_1based": 8,
+        "possible_letters": "B",
+        "excluded_letters": "ACDEF"
+      },
+      {
+        "pos_1based": 10,
+        "possible_letters": "C",
+        "excluded_letters": "ABDEF"
+      }
+    ]
+  },
+  "real_k4_199_domains": {
+    "n_input_settings": 199,
+    "n_sat_settings_used": 199,
+    "n_witnesses_generated": 198,
+    "primer_completed_positions": 2,
+    "cpsat_targeted_queries": 0,
+    "n_positions_all_possible": 73,
+    "n_positions_ge1_excluded": 0,
+    "n_positions_ge1_unknown": 0,
+    "elapsed_s": 113.52,
+    "per_pos_rows": [
+      {
+        "pos_1based": 1,
+        "n_possible": 26,
+        "n_excluded": 0,
+        "n_unknown": 0,
+        "possible_letters": "ABCDEFGHIJKLMNOPQRSTUVWXYZ",
+        "excluded_letters": "",
+        "unknown_letters": ""
+      },
+      {
+        "pos_1based": 2,
+        "n_possible": 26,
+        "n_excluded": 0,
+        "n_unknown": 0,
+        "possible_letters": "ABCDEFGHIJKLMNOPQRSTUVWXYZ",
+        "excluded_letters": "",
+        "unknown_letters": ""
+      },
+      {
+        "pos_1based": 3,
+        "n_possible": 26,
+        "n_excluded": 0,
+        "n_unknown": 0,
+        "possible_letters": "ABCDEFGHIJKLMNOPQRSTUVWXYZ",
+        "excluded_letters": "",
+        "unknown_letters": ""
+      },
+      {
+        "pos_1based": 4,
+        "n_possible": 26,
+        "n_excluded": 0,
+        "n_unknown": 0,
+        "possible_letters": "ABCDEFGHIJKLMNOPQRSTUVWXYZ",
+        "excluded_letters": "",
+        "unknown_letters": ""
+      },
+      {
+        "pos_1based": 5,
+        "n_possible": 26,
+        "n_excluded": 0,
+        "n_unknown": 0,
+        "possible_letters": "ABCDEFGHIJKLMNOPQRSTUVWXYZ",
+        "excluded_letters": "",
+        "unknown_letters": ""
+      },
+      {
+        "pos_1based": 6,
+        "n_possible": 26,
+        "n_excluded": 0,
+        "n_unknown": 0,
+        "possible_letters": "ABCDEFGHIJKLMNOPQRSTUVWXYZ",
+        "excluded_letters": "",
+        "unknown_letters": ""
+      },
+      {
+        "pos_1based": 7,
+        "n_possible": 26,
+        "n_excluded": 0,
+        "n_unknown": 0,
+        "possible_letters": "ABCDEFGHIJKLMNOPQRSTUVWXYZ",
+        "excluded_letters": "",
+        "unknown_letters": ""
+      },
+      {
+        "pos_1based": 8,
+        "n_possible": 26,
+        "n_excluded": 0,
+        "n_unknown": 0,
+        "possible_letters": "ABCDEFGHIJKLMNOPQRSTUVWXYZ",
+        "excluded_letters": "",
+        "unknown_letters": ""
+      },
+      {
+        "pos_1based": 9,
+        "n_possible": 26,
+        "n_excluded": 0,
+        "n_unknown": 0,
+        "possible_letters": "ABCDEFGHIJKLMNOPQRSTUVWXYZ",
+        "excluded_letters": "",
+        "unknown_letters": ""
+      },
+      {
+        "pos_1based": 10,
+        "n_possible": 26,
+        "n_excluded": 0,
+        "n_unknown": 0,
+        "possible_letters": "ABCDEFGHIJKLMNOPQRSTUVWXYZ",
+        "excluded_letters": "",
+        "unknown_letters": ""
+      },
+      {
+        "pos_1based": 11,
+        "n_possible": 26,
+        "n_excluded": 0,
+        "n_unknown": 0,
+        "possible_letters": "ABCDEFGHIJKLMNOPQRSTUVWXYZ",
+        "excluded_letters": "",
+        "unknown_letters": ""
+      },
+      {
+        "pos_1based": 12,
+        "n_possible": 26,
+        "n_excluded": 0,
+        "n_unknown": 0,
+        "possible_letters": "ABCDEFGHIJKLMNOPQRSTUVWXYZ",
+        "excluded_letters": "",
+        "unknown_letters": ""
+      },
+      {
+        "pos_1based": 13,
+        "n_possible": 26,
+        "n_excluded": 0,
+        "n_unknown": 0,
+        "possible_letters": "ABCDEFGHIJKLMNOPQRSTUVWXYZ",
+        "excluded_letters": "",
+        "unknown_letters": ""
+      },
+      {
+        "pos_1based": 14,
+        "n_possible": 26,
+        "n_excluded": 0,
+        "n_unknown": 0,
+        "possible_letters": "ABCDEFGHIJKLMNOPQRSTUVWXYZ",
+        "excluded_letters": "",
+        "unknown_letters": ""
+      },
+      {
+        "pos_1based": 15,
+        "n_possible": 26,
+        "n_excluded": 0,
+        "n_unknown": 0,
+        "possible_letters": "ABCDEFGHIJKLMNOPQRSTUVWXYZ",
+        "excluded_letters": "",
+        "unknown_letters": ""
+      },
+      {
+        "pos_1based": 16,
+        "n_possible": 26,
+        "n_excluded": 0,
+        "n_unknown": 0,
+        "possible_letters": "ABCDEFGHIJKLMNOPQRSTUVWXYZ",
+        "excluded_letters": "",
+        "unknown_letters": ""
+      },
+      {
+        "pos_1based": 17,
+        "n_possible": 26,
+        "n_excluded": 0,
+        "n_unknown": 0,
+        "possible_letters": "ABCDEFGHIJKLMNOPQRSTUVWXYZ",
+        "excluded_letters": "",
+        "unknown_letters": ""
+      },
+      {
+        "pos_1based": 18,
+        "n_possible": 26,
+        "n_excluded": 0,
+        "n_unknown": 0,
+        "possible_letters": "ABCDEFGHIJKLMNOPQRSTUVWXYZ",
+        "excluded_letters": "",
+        "unknown_letters": ""
+      },
+      {
+        "pos_1based": 19,
+        "n_possible": 26,
+        "n_excluded": 0,
+        "n_unknown": 0,
+        "possible_letters": "ABCDEFGHIJKLMNOPQRSTUVWXYZ",
+        "excluded_letters": "",
+        "unknown_letters": ""
+      },
+      {
+        "pos_1based": 20,
+        "n_possible": 26,
+        "n_excluded": 0,
+        "n_unknown": 0,
+        "possible_letters": "ABCDEFGHIJKLMNOPQRSTUVWXYZ",
+        "excluded_letters": "",
+        "unknown_letters": ""
+      },
+      {
+        "pos_1based": 21,
+        "n_possible": 26,
+        "n_excluded": 0,
+        "n_unknown": 0,
+        "possible_letters": "ABCDEFGHIJKLMNOPQRSTUVWXYZ",
+        "excluded_letters": "",
+        "unknown_letters": ""
+      },
+      {
+        "pos_1based": 35,
+        "n_possible": 26,
+        "n_excluded": 0,
+        "n_unknown": 0,
+        "possible_letters": "ABCDEFGHIJKLMNOPQRSTUVWXYZ",
+        "excluded_letters": "",
+        "unknown_letters": ""
+      },
+      {
+        "pos_1based": 36,
+        "n_possible": 26,
+        "n_excluded": 0,
+        "n_unknown": 0,
+        "possible_letters": "ABCDEFGHIJKLMNOPQRSTUVWXYZ",
+        "excluded_letters": "",
+        "unknown_letters": ""
+      },
+      {
+        "pos_1based": 37,
+        "n_possible": 26,
+        "n_excluded": 0,
+        "n_unknown": 0,
+        "possible_letters": "ABCDEFGHIJKLMNOPQRSTUVWXYZ",
+        "excluded_letters": "",
+        "unknown_letters": ""
+      },
+      {
+        "pos_1based": 38,
+        "n_possible": 26,
+        "n_excluded": 0,
+        "n_unknown": 0,
+        "possible_letters": "ABCDEFGHIJKLMNOPQRSTUVWXYZ",
+        "excluded_letters": "",
+        "unknown_letters": ""
+      },
+      {
+        "pos_1based": 39,
+        "n_possible": 26,
+        "n_excluded": 0,
+        "n_unknown": 0,
+        "possible_letters": "ABCDEFGHIJKLMNOPQRSTUVWXYZ",
+        "excluded_letters": "",
+        "unknown_letters": ""
+      },
+      {
+        "pos_1based": 40,
+        "n_possible": 26,
+        "n_excluded": 0,
+        "n_unknown": 0,
+        "possible_letters": "ABCDEFGHIJKLMNOPQRSTUVWXYZ",
+        "excluded_letters": "",
+        "unknown_letters": ""
+      },
+      {
+        "pos_1based": 41,
+        "n_possible": 26,
+        "n_excluded": 0,
+        "n_unknown": 0,
+        "possible_letters": "ABCDEFGHIJKLMNOPQRSTUVWXYZ",
+        "excluded_letters": "",
+        "unknown_letters": ""
+      },
+      {
+        "pos_1based": 42,
+        "n_possible": 26,
+        "n_excluded": 0,
+        "n_unknown": 0,
+        "possible_letters": "ABCDEFGHIJKLMNOPQRSTUVWXYZ",
+        "excluded_letters": "",
+        "unknown_letters": ""
+      },
+      {
+        "pos_1based": 43,
+        "n_possible": 26,
+        "n_excluded": 0,
+        "n_unknown": 0,
+        "possible_letters": "ABCDEFGHIJKLMNOPQRSTUVWXYZ",
+        "excluded_letters": "",
+        "unknown_letters": ""
+      },
+      {
+        "pos_1based": 44,
+        "n_possible": 26,
+        "n_excluded": 0,
+        "n_unknown": 0,
+        "possible_letters": "ABCDEFGHIJKLMNOPQRSTUVWXYZ",
+        "excluded_letters": "",
+        "unknown_letters": ""
+      },
+      {
+        "pos_1based": 45,
+        "n_possible": 26,
+        "n_excluded": 0,
+        "n_unknown": 0,
+        "possible_letters": "ABCDEFGHIJKLMNOPQRSTUVWXYZ",
+        "excluded_letters": "",
+        "unknown_letters": ""
+      },
+      {
+        "pos_1based": 46,
+        "n_possible": 26,
+        "n_excluded": 0,
+        "n_unknown": 0,
+        "possible_letters": "ABCDEFGHIJKLMNOPQRSTUVWXYZ",
+        "excluded_letters": "",
+        "unknown_letters": ""
+      },
+      {
+        "pos_1based": 47,
+        "n_possible": 26,
+        "n_excluded": 0,
+        "n_unknown": 0,
+        "possible_letters": "ABCDEFGHIJKLMNOPQRSTUVWXYZ",
+        "excluded_letters": "",
+        "unknown_letters": ""
+      },
+      {
+        "pos_1based": 48,
+        "n_possible": 26,
+        "n_excluded": 0,
+        "n_unknown": 0,
+        "possible_letters": "ABCDEFGHIJKLMNOPQRSTUVWXYZ",
+        "excluded_letters": "",
+        "unknown_letters": ""
+      },
+      {
+        "pos_1based": 49,
+        "n_possible": 26,
+        "n_excluded": 0,
+        "n_unknown": 0,
+        "possible_letters": "ABCDEFGHIJKLMNOPQRSTUVWXYZ",
+        "excluded_letters": "",
+        "unknown_letters": ""
+      },
+      {
+        "pos_1based": 50,
+        "n_possible": 26,
+        "n_excluded": 0,
+        "n_unknown": 0,
+        "possible_letters": "ABCDEFGHIJKLMNOPQRSTUVWXYZ",
+        "excluded_letters": "",
+        "unknown_letters": ""
+      },
+      {
+        "pos_1based": 51,
+        "n_possible": 26,
+        "n_excluded": 0,
+        "n_unknown": 0,
+        "possible_letters": "ABCDEFGHIJKLMNOPQRSTUVWXYZ",
+        "excluded_letters": "",
+        "unknown_letters": ""
+      },
+      {
+        "pos_1based": 52,
+        "n_possible": 26,
+        "n_excluded": 0,
+        "n_unknown": 0,
+        "possible_letters": "ABCDEFGHIJKLMNOPQRSTUVWXYZ",
+        "excluded_letters": "",
+        "unknown_letters": ""
+      },
+      {
+        "pos_1based": 53,
+        "n_possible": 26,
+        "n_excluded": 0,
+        "n_unknown": 0,
+        "possible_letters": "ABCDEFGHIJKLMNOPQRSTUVWXYZ",
+        "excluded_letters": "",
+        "unknown_letters": ""
+      },
+      {
+        "pos_1based": 54,
+        "n_possible": 26,
+        "n_excluded": 0,
+        "n_unknown": 0,
+        "possible_letters": "ABCDEFGHIJKLMNOPQRSTUVWXYZ",
+        "excluded_letters": "",
+        "unknown_letters": ""
+      },
+      {
+        "pos_1based": 55,
+        "n_possible": 26,
+        "n_excluded": 0,
+        "n_unknown": 0,
+        "possible_letters": "ABCDEFGHIJKLMNOPQRSTUVWXYZ",
+        "excluded_letters": "",
+        "unknown_letters": ""
+      },
+      {
+        "pos_1based": 56,
+        "n_possible": 26,
+        "n_excluded": 0,
+        "n_unknown": 0,
+        "possible_letters": "ABCDEFGHIJKLMNOPQRSTUVWXYZ",
+        "excluded_letters": "",
+        "unknown_letters": ""
+      },
+      {
+        "pos_1based": 57,
+        "n_possible": 26,
+        "n_excluded": 0,
+        "n_unknown": 0,
+        "possible_letters": "ABCDEFGHIJKLMNOPQRSTUVWXYZ",
+        "excluded_letters": "",
+        "unknown_letters": ""
+      },
+      {
+        "pos_1based": 58,
+        "n_possible": 26,
+        "n_excluded": 0,
+        "n_unknown": 0,
+        "possible_letters": "ABCDEFGHIJKLMNOPQRSTUVWXYZ",
+        "excluded_letters": "",
+        "unknown_letters": ""
+      },
+      {
+        "pos_1based": 59,
+        "n_possible": 26,
+        "n_excluded": 0,
+        "n_unknown": 0,
+        "possible_letters": "ABCDEFGHIJKLMNOPQRSTUVWXYZ",
+        "excluded_letters": "",
+        "unknown_letters": ""
+      },
+      {
+        "pos_1based": 60,
+        "n_possible": 26,
+        "n_excluded": 0,
+        "n_unknown": 0,
+        "possible_letters": "ABCDEFGHIJKLMNOPQRSTUVWXYZ",
+        "excluded_letters": "",
+        "unknown_letters": ""
+      },
+      {
+        "pos_1based": 61,
+        "n_possible": 26,
+        "n_excluded": 0,
+        "n_unknown": 0,
+        "possible_letters": "ABCDEFGHIJKLMNOPQRSTUVWXYZ",
+        "excluded_letters": "",
+        "unknown_letters": ""
+      },
+      {
+        "pos_1based": 62,
+        "n_possible": 26,
+        "n_excluded": 0,
+        "n_unknown": 0,
+        "possible_letters": "ABCDEFGHIJKLMNOPQRSTUVWXYZ",
+        "excluded_letters": "",
+        "unknown_letters": ""
+      },
+      {
+        "pos_1based": 63,
+        "n_possible": 26,
+        "n_excluded": 0,
+        "n_unknown": 0,
+        "possible_letters": "ABCDEFGHIJKLMNOPQRSTUVWXYZ",
+        "excluded_letters": "",
+        "unknown_letters": ""
+      },
+      {
+        "pos_1based": 75,
+        "n_possible": 26,
+        "n_excluded": 0,
+        "n_unknown": 0,
+        "possible_letters": "ABCDEFGHIJKLMNOPQRSTUVWXYZ",
+        "excluded_letters": "",
+        "unknown_letters": ""
+      },
+      {
+        "pos_1based": 76,
+        "n_possible": 26,
+        "n_excluded": 0,
+        "n_unknown": 0,
+        "possible_letters": "ABCDEFGHIJKLMNOPQRSTUVWXYZ",
+        "excluded_letters": "",
+        "unknown_letters": ""
+      },
+      {
+        "pos_1based": 77,
+        "n_possible": 26,
+        "n_excluded": 0,
+        "n_unknown": 0,
+        "possible_letters": "ABCDEFGHIJKLMNOPQRSTUVWXYZ",
+        "excluded_letters": "",
+        "unknown_letters": ""
+      },
+      {
+        "pos_1based": 78,
+        "n_possible": 26,
+        "n_excluded": 0,
+        "n_unknown": 0,
+        "possible_letters": "ABCDEFGHIJKLMNOPQRSTUVWXYZ",
+        "excluded_letters": "",
+        "unknown_letters": ""
+      },
+      {
+        "pos_1based": 79,
+        "n_possible": 26,
+        "n_excluded": 0,
+        "n_unknown": 0,
+        "possible_letters": "ABCDEFGHIJKLMNOPQRSTUVWXYZ",
+        "excluded_letters": "",
+        "unknown_letters": ""
+      },
+      {
+        "pos_1based": 80,
+        "n_possible": 26,
+        "n_excluded": 0,
+        "n_unknown": 0,
+        "possible_letters": "ABCDEFGHIJKLMNOPQRSTUVWXYZ",
+        "excluded_letters": "",
+        "unknown_letters": ""
+      },
+      {
+        "pos_1based": 81,
+        "n_possible": 26,
+        "n_excluded": 0,
+        "n_unknown": 0,
+        "possible_letters": "ABCDEFGHIJKLMNOPQRSTUVWXYZ",
+        "excluded_letters": "",
+        "unknown_letters": ""
+      },
+      {
+        "pos_1based": 82,
+        "n_possible": 26,
+        "n_excluded": 0,
+        "n_unknown": 0,
+        "possible_letters": "ABCDEFGHIJKLMNOPQRSTUVWXYZ",
+        "excluded_letters": "",
+        "unknown_letters": ""
+      },
+      {
+        "pos_1based": 83,
+        "n_possible": 26,
+        "n_excluded": 0,
+        "n_unknown": 0,
+        "possible_letters": "ABCDEFGHIJKLMNOPQRSTUVWXYZ",
+        "excluded_letters": "",
+        "unknown_letters": ""
+      },
+      {
+        "pos_1based": 84,
+        "n_possible": 26,
+        "n_excluded": 0,
+        "n_unknown": 0,
+        "possible_letters": "ABCDEFGHIJKLMNOPQRSTUVWXYZ",
+        "excluded_letters": "",
+        "unknown_letters": ""
+      },
+      {
+        "pos_1based": 85,
+        "n_possible": 26,
+        "n_excluded": 0,
+        "n_unknown": 0,
+        "possible_letters": "ABCDEFGHIJKLMNOPQRSTUVWXYZ",
+        "excluded_letters": "",
+        "unknown_letters": ""
+      },
+      {
+        "pos_1based": 86,
+        "n_possible": 26,
+        "n_excluded": 0,
+        "n_unknown": 0,
+        "possible_letters": "ABCDEFGHIJKLMNOPQRSTUVWXYZ",
+        "excluded_letters": "",
+        "unknown_letters": ""
+      },
+      {
+        "pos_1based": 87,
+        "n_possible": 26,
+        "n_excluded": 0,
+        "n_unknown": 0,
+        "possible_letters": "ABCDEFGHIJKLMNOPQRSTUVWXYZ",
+        "excluded_letters": "",
+        "unknown_letters": ""
+      },
+      {
+        "pos_1based": 88,
+        "n_possible": 26,
+        "n_excluded": 0,
+        "n_unknown": 0,
+        "possible_letters": "ABCDEFGHIJKLMNOPQRSTUVWXYZ",
+        "excluded_letters": "",
+        "unknown_letters": ""
+      },
+      {
+        "pos_1based": 89,
+        "n_possible": 26,
+        "n_excluded": 0,
+        "n_unknown": 0,
+        "possible_letters": "ABCDEFGHIJKLMNOPQRSTUVWXYZ",
+        "excluded_letters": "",
+        "unknown_letters": ""
+      },
+      {
+        "pos_1based": 90,
+        "n_possible": 26,
+        "n_excluded": 0,
+        "n_unknown": 0,
+        "possible_letters": "ABCDEFGHIJKLMNOPQRSTUVWXYZ",
+        "excluded_letters": "",
+        "unknown_letters": ""
+      },
+      {
+        "pos_1based": 91,
+        "n_possible": 26,
+        "n_excluded": 0,
+        "n_unknown": 0,
+        "possible_letters": "ABCDEFGHIJKLMNOPQRSTUVWXYZ",
+        "excluded_letters": "",
+        "unknown_letters": ""
+      },
+      {
+        "pos_1based": 92,
+        "n_possible": 26,
+        "n_excluded": 0,
+        "n_unknown": 0,
+        "possible_letters": "ABCDEFGHIJKLMNOPQRSTUVWXYZ",
+        "excluded_letters": "",
+        "unknown_letters": ""
+      },
+      {
+        "pos_1based": 93,
+        "n_possible": 26,
+        "n_excluded": 0,
+        "n_unknown": 0,
+        "possible_letters": "ABCDEFGHIJKLMNOPQRSTUVWXYZ",
+        "excluded_letters": "",
+        "unknown_letters": ""
+      },
+      {
+        "pos_1based": 94,
+        "n_possible": 26,
+        "n_excluded": 0,
+        "n_unknown": 0,
+        "possible_letters": "ABCDEFGHIJKLMNOPQRSTUVWXYZ",
+        "excluded_letters": "",
+        "unknown_letters": ""
+      },
+      {
+        "pos_1based": 95,
+        "n_possible": 26,
+        "n_excluded": 0,
+        "n_unknown": 0,
+        "possible_letters": "ABCDEFGHIJKLMNOPQRSTUVWXYZ",
+        "excluded_letters": "",
+        "unknown_letters": ""
+      },
+      {
+        "pos_1based": 96,
+        "n_possible": 26,
+        "n_excluded": 0,
+        "n_unknown": 0,
+        "possible_letters": "ABCDEFGHIJKLMNOPQRSTUVWXYZ",
+        "excluded_letters": "",
+        "unknown_letters": ""
+      },
+      {
+        "pos_1based": 97,
+        "n_possible": 26,
+        "n_excluded": 0,
+        "n_unknown": 0,
+        "possible_letters": "ABCDEFGHIJKLMNOPQRSTUVWXYZ",
+        "excluded_letters": "",
+        "unknown_letters": ""
+      }
+    ]
+  },
+  "synthetic_english_control": {
+    "true_spec": "amsco_w6_s2_chk_415032|Trans->Sub|fwd|L=7|Beau",
+    "selection_stats": {
+      "group_a_sat": 102,
+      "group_b_sat": 150,
+      "group_b_undetermined": 19,
+      "total_selected_trans_sub": 252
+    },
+    "n_positions_all_possible": 73,
+    "n_positions_ge1_excluded": 0,
+    "n_positions_ge1_unknown": 0,
+    "true_unknown_preserved": "73/73",
+    "min_domain_size": 26,
+    "max_domain_size": 26
+  },
+  "freq_preserving_shuffle_control": {
+    "selection_stats": {
+      "group_a_sat": 116,
+      "group_b_sat": 98,
+      "group_b_undetermined": 8,
+      "total_selected_trans_sub": 214
+    },
+    "n_positions_all_possible": 73,
+    "n_positions_ge1_excluded": 0,
+    "n_positions_ge1_unknown": 0,
+    "min_domain_size": 26,
+    "max_domain_size": 26
+  },
+  "total_elapsed_s": 341.21
+}

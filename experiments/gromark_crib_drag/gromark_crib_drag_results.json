@@ -1,0 +1,203 @@
+{
+  "k4_baseline_24crib_closure_39_primers": {
+    "min_distant_forced": 1,
+    "mean_distant_forced": 6.82,
+    "max_distant_forced": 12
+  },
+  "planted_12_controls": {
+    "top1_blind_hits": 2,
+    "top5_blind_hits": 5,
+    "mean_true_new_distant_forced": 8.67,
+    "mean_best_llr_new": 8.3151,
+    "details": [
+      {
+        "id": "planted_00",
+        "true_word": "ANOTHER",
+        "true_pos_1b": 14,
+        "n_pool_primers": 8,
+        "true_new_dist_forced": 11,
+        "best_llr_new": 8.0225,
+        "top1_hit": false,
+        "top5_hit": true
+      },
+      {
+        "id": "planted_01",
+        "true_word": "NOTHING",
+        "true_pos_1b": 80,
+        "n_pool_primers": 8,
+        "true_new_dist_forced": 4,
+        "best_llr_new": 6.3814,
+        "top1_hit": false,
+        "top5_hit": false
+      },
+      {
+        "id": "planted_02",
+        "true_word": "PASSAGE",
+        "true_pos_1b": 89,
+        "n_pool_primers": 8,
+        "true_new_dist_forced": 13,
+        "best_llr_new": 9.2527,
+        "top1_hit": true,
+        "top5_hit": true
+      },
+      {
+        "id": "planted_03",
+        "true_word": "WITHOUT",
+        "true_pos_1b": 1,
+        "n_pool_primers": 8,
+        "true_new_dist_forced": 9,
+        "best_llr_new": 6.7055,
+        "top1_hit": false,
+        "top5_hit": false
+      },
+      {
+        "id": "planted_04",
+        "true_word": "NOTHING",
+        "true_pos_1b": 85,
+        "n_pool_primers": 8,
+        "true_new_dist_forced": 14,
+        "best_llr_new": 8.7223,
+        "top1_hit": false,
+        "top5_hit": true
+      },
+      {
+        "id": "planted_05",
+        "true_word": "THROUGH",
+        "true_pos_1b": 78,
+        "n_pool_primers": 8,
+        "true_new_dist_forced": 9,
+        "best_llr_new": 7.341,
+        "top1_hit": false,
+        "top5_hit": false
+      },
+      {
+        "id": "planted_06",
+        "true_word": "LIGHT",
+        "true_pos_1b": 38,
+        "n_pool_primers": 8,
+        "true_new_dist_forced": 4,
+        "best_llr_new": 9.8814,
+        "top1_hit": false,
+        "top5_hit": false
+      },
+      {
+        "id": "planted_07",
+        "true_word": "PRESENT",
+        "true_pos_1b": 46,
+        "n_pool_primers": 8,
+        "true_new_dist_forced": 11,
+        "best_llr_new": 10.4768,
+        "top1_hit": false,
+        "top5_hit": true
+      },
+      {
+        "id": "planted_08",
+        "true_word": "SECRET",
+        "true_pos_1b": 14,
+        "n_pool_primers": 8,
+        "true_new_dist_forced": 10,
+        "best_llr_new": 9.4871,
+        "top1_hit": true,
+        "top5_hit": true
+      },
+      {
+        "id": "planted_09",
+        "true_word": "NOTHING",
+        "true_pos_1b": 11,
+        "n_pool_primers": 4,
+        "true_new_dist_forced": 7,
+        "best_llr_new": 9.5717,
+        "top1_hit": false,
+        "top5_hit": false
+      },
+      {
+        "id": "planted_10",
+        "true_word": "WITHOUT",
+        "true_pos_1b": 49,
+        "n_pool_primers": 8,
+        "true_new_dist_forced": 4,
+        "best_llr_new": 7.18,
+        "top1_hit": false,
+        "top5_hit": false
+      },
+      {
+        "id": "planted_11",
+        "true_word": "SOMETHING",
+        "true_pos_1b": 85,
+        "n_pool_primers": 8,
+        "true_new_dist_forced": 8,
+        "best_llr_new": 6.7587,
+        "top1_hit": false,
+        "top5_hit": false
+      }
+    ]
+  },
+  "matched_null_20_refiltered": {
+    "n_nulls": 19,
+    "mean_best_llr_new": 6.096,
+    "p95_best_llr_new": 7.4497,
+    "mean_feasible_rate": 0.03424
+  },
+  "blind_power_gate": {
+    "auroc_planted_vs_null": 0.9167,
+    "top5_rate": 0.4167,
+    "gate_passed": true,
+    "policy": "Omit real-K4 plaintext claims when gate_passed=False."
+  },
+  "pair_anchor_extension_planted0": {
+    "found_second_fragment": true,
+    "frag1": "ANOTHER@14",
+    "frag2": "DBEF@1",
+    "forced_after_frag1": 27,
+    "additional_forced_after_frag2": 2,
+    "total_exact_forced_of_97": 64,
+    "giant_comp_p_size": 10
+  },
+  "k4_diagnostic_summary": {
+    "n_primers": 39,
+    "n_tested": 84825,
+    "n_feasible": 4746,
+    "feasible_rate": 0.05595,
+    "best_llr_new": 8.7512,
+    "exceeds_null95": true,
+    "k4_plaintext_claims": [
+      {
+        "primer": "70173",
+        "word": "THERE",
+        "pos_1b": 1,
+        "pos_0b": 0,
+        "n_new_dist": 11,
+        "n_new_bigrams": 1,
+        "llr_new": 8.7512,
+        "n_all_dist": 17,
+        "llr_all": 3.5735,
+        "giant_p": 6
+      },
+      {
+        "primer": "20173",
+        "word": "TION",
+        "pos_1b": 10,
+        "pos_0b": 9,
+        "n_new_dist": 9,
+        "n_new_bigrams": 0,
+        "llr_new": 7.316,
+        "n_all_dist": 13,
+        "llr_all": 3.6989,
+        "giant_p": 6
+      },
+      {
+        "primer": "70173",
+        "word": "HAVE",
+        "pos_1b": 5,
+        "pos_0b": 4,
+        "n_new_dist": 8,
+        "n_new_bigrams": 1,
+        "llr_new": 7.0975,
+        "n_all_dist": 14,
+        "llr_all": 2.0792,
+        "giant_p": 6
+      }
+    ]
+  },
+  "elapsed_seconds": 15.2
+}

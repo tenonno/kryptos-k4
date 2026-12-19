@@ -1,0 +1,87 @@
+{
+  "k4_survivors_le_23": [
+    {
+      "cfg": "STD(Vig)->KRY(Vig)",
+      "mult_18": 4,
+      "p1": 10,
+      "p2": 13,
+      "p_sum": 23,
+      "total_solutions": 1,
+      "log26_solutions": 0.0,
+      "free_vars": 0,
+      "n_components": 1,
+      "cyclomatic_number": 2,
+      "bc_to_ene": {
+        "bc_feasible": true,
+        "bc_solutions": 95428956661682176,
+        "singleton_denom": 0,
+        "singleton_hits": 0,
+        "domain_denom": 0,
+        "domain_hits": 0,
+        "domain_info_gain_nats": 0.0
+      }
+    }
+  ],
+  "representative_reencryption": {
+    "cfg": "STD(Vig)->KRY(Vig)",
+    "p1": 10,
+    "p2": 13,
+    "total_solutions": 1,
+    "k1_shifts": [
+      17,
+      3,
+      2,
+      14,
+      25,
+      11,
+      22,
+      3,
+      14,
+      15
+    ],
+    "k2_shifts": [
+      20,
+      8,
+      13,
+      22,
+      17,
+      16,
+      11,
+      18,
+      24,
+      8,
+      14,
+      16,
+      18
+    ],
+    "plaintext_97": "NHEAUXKDUDJOHRXIRRYHXEASTNORTHEASTBKGEKQKXBUVXEOUYQUQOCWBIRHDQOBERLINCLOCKJOUYAUUNKCUJCDWZRONSHYI",
+    "crib_matches": 24,
+    "forward_reencryption_exact": true,
+    "ioc": 0.04446,
+    "chi2_english": 475.2,
+    "bc_to_ene": {
+      "bc_feasible": true,
+      "bc_solutions": 95428956661682176,
+      "singleton_denom": 0,
+      "singleton_hits": 0,
+      "domain_denom": 0,
+      "domain_hits": 0,
+      "domain_info_gain_nats": 0.0
+    }
+  },
+  "boundary_null_999": {
+    "n_shuffles": 999,
+    "k4_min_p_sum": 23,
+    "ctrl_min_p_sum_median": 23,
+    "p_min_p_sum_le": 0.959,
+    "k4_count_le_23": 1,
+    "ctrl_mean_le_23": 3.165,
+    "ctrl_p95_le_23": 6,
+    "p_count_le_23_ge": 0.959,
+    "k4_count_le_24": 11,
+    "ctrl_mean_le_24": 14.267,
+    "ctrl_p95_le_24": 19,
+    "p_count_le_24_ge": 0.916,
+    "elapsed_sec": 29.501
+  }
+}

@@ -1,0 +1,193 @@
+{
+  "aca_worked_example_verification": {
+    "keyword": "ENIGMA",
+    "primer": [
+      2,
+      6,
+      4,
+      3,
+      5,
+      1
+    ],
+    "check_digit": 4,
+    "length": 64,
+    "exact_64char_ct_match": true,
+    "exact_roundtrip_pt_match": true,
+    "repeated_keyword_note_verified": {
+      "input": "REPEATED",
+      "dedup": "REPATD",
+      "ranks": [
+        5,
+        3,
+        4,
+        1,
+        6,
+        2
+      ]
+    }
+  },
+  "k4_exact_rank_pruning_L3_to_L9": {
+    "3": {
+      "L": 3,
+      "rank_perms_tested": 6,
+      "arbitrary_non_dict_keys_covered": 15600,
+      "exact_24crib_rank_survivors": 0,
+      "survivors": []
+    },
+    "4": {
+      "L": 4,
+      "rank_perms_tested": 24,
+      "arbitrary_non_dict_keys_covered": 358800,
+      "exact_24crib_rank_survivors": 0,
+      "survivors": []
+    },
+    "5": {
+      "L": 5,
+      "rank_perms_tested": 120,
+      "arbitrary_non_dict_keys_covered": 7893600,
+      "exact_24crib_rank_survivors": 0,
+      "survivors": []
+    },
+    "6": {
+      "L": 6,
+      "rank_perms_tested": 720,
+      "arbitrary_non_dict_keys_covered": 165765600,
+      "exact_24crib_rank_survivors": 0,
+      "survivors": []
+    },
+    "7": {
+      "L": 7,
+      "rank_perms_tested": 5040,
+      "arbitrary_non_dict_keys_covered": 3315312000,
+      "exact_24crib_rank_survivors": 0,
+      "survivors": []
+    },
+    "8": {
+      "L": 8,
+      "rank_perms_tested": 40320,
+      "arbitrary_non_dict_keys_covered": 62990928000,
+      "exact_24crib_rank_survivors": 0,
+      "survivors": []
+    },
+    "9": {
+      "L": 9,
+      "rank_perms_tested": 362880,
+      "arbitrary_non_dict_keys_covered": 1133836704000,
+      "exact_24crib_rank_survivors": 0,
+      "survivors": []
+    }
+  },
+  "k4_total_arbitrary_non_dict_keys_eliminated_L3_to_L9": 1200316977600,
+  "k4_dictionary_documentary_compound_scan": {
+    "n_unique_dedup_keywords_tested": 136097,
+    "lengths_covered": "2..15",
+    "max_bc_hits": 5,
+    "max_joint_24_hits": 7,
+    "exact_24_hits_count": 0,
+    "top10_bc_selected_with_ene_reveal": [
+      {
+        "keyword": "TIMOROUS",
+        "dedup": "TIMORUS",
+        "L": 7,
+        "bc_hits": 5,
+        "ene_hits": 2,
+        "total_24": 7
+      },
+      {
+        "keyword": "RACKWORK",
+        "dedup": "RACKWO",
+        "L": 6,
+        "bc_hits": 5,
+        "ene_hits": 0,
+        "total_24": 5
+      },
+      {
+        "keyword": "STAPEDES",
+        "dedup": "STAPED",
+        "L": 6,
+        "bc_hits": 5,
+        "ene_hits": 0,
+        "total_24": 5
+      },
+      {
+        "keyword": "STARED",
+        "dedup": "STARED",
+        "L": 6,
+        "bc_hits": 5,
+        "ene_hits": 0,
+        "total_24": 5
+      },
+      {
+        "keyword": "CYCLIZING",
+        "dedup": "CYLIZNG",
+        "L": 7,
+        "bc_hits": 4,
+        "ene_hits": 2,
+        "total_24": 6
+      },
+      {
+        "keyword": "UNGRATEFULLY",
+        "dedup": "UNGRATEFLY",
+        "L": 10,
+        "bc_hits": 4,
+        "ene_hits": 2,
+        "total_24": 6
+      },
+      {
+        "keyword": "UNOPENABLE",
+        "dedup": "UNOPEABL",
+        "L": 8,
+        "bc_hits": 4,
+        "ene_hits": 2,
+        "total_24": 6
+      },
+      {
+        "keyword": "ARCHERFISH",
+        "dedup": "ARCHEFIS",
+        "L": 8,
+        "bc_hits": 4,
+        "ene_hits": 1,
+        "total_24": 5
+      },
+      {
+        "keyword": "ASSUAGED",
+        "dedup": "ASUGED",
+        "L": 6,
+        "bc_hits": 4,
+        "ene_hits": 1,
+        "total_24": 5
+      },
+      {
+        "keyword": "ASSUMED",
+        "dedup": "ASUMED",
+        "L": 6,
+        "bc_hits": 4,
+        "ene_hits": 1,
+        "total_24": 5
+      }
+    ]
+  },
+  "planted_positive_controls": {
+    "planted1_dict_LABYRINTH_L9": [
+      {
+        "keyword": "LABYRINTH",
+        "bc_hits": 11,
+        "ene_hits": 13,
+        "exact_97_match": true
+      }
+    ],
+    "planted2_nondict_QXZVJM_L6": {
+      "true_sigma": [
+        3,
+        5,
+        6,
+        4,
+        1,
+        2
+      ],
+      "n_rank_survivors_of_720": 1,
+      "found_exact_sigma": true
+    }
+  },
+  "elapsed_seconds": 7.86
+}

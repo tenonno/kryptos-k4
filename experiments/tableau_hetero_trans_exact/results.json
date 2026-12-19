@@ -1,0 +1,634 @@
+{
+  "experiment": "tableau_hetero_trans_exact",
+  "elapsed_total_sec": 409.464,
+  "rust_timings_sec": {
+    "total": 403.349,
+    "a1_col_w2_15": 53.799,
+    "a2_amsco_w3_14": 218.027,
+    "a3_bank_shear": 0.383,
+    "b_col_1err_w2_12": 41.109,
+    "b_ams_1err_w3_11": 58.49,
+    "c_autokey_w2_14": 31.523
+  },
+  "oracle_m5_128configs_passed": true,
+  "combined_bank_size": 67074,
+  "positive_controls_passed": "16/16",
+  "positive_controls": [
+    {
+      "label": "pos_a1_1",
+      "part": "A1",
+      "solutions": 1,
+      "holdout_ene13": 0,
+      "reencrypted_97": true
+    },
+    {
+      "label": "pos_a1_2",
+      "part": "A1",
+      "solutions": 5040,
+      "holdout_ene13": 0,
+      "reencrypted_97": true
+    },
+    {
+      "label": "pos_a1_3",
+      "part": "A1",
+      "solutions": 96,
+      "holdout_ene13": 12,
+      "reencrypted_97": true
+    },
+    {
+      "label": "pos_a2_1",
+      "part": "A2",
+      "solutions": 1,
+      "reencrypted_97": true
+    },
+    {
+      "label": "pos_a2_2",
+      "part": "A2",
+      "solutions": 12,
+      "reencrypted_97": true
+    },
+    {
+      "label": "pos_a3_1",
+      "part": "A3",
+      "solutions": 1,
+      "holdout_ene13": 0,
+      "reencrypted_97": true
+    },
+    {
+      "label": "pos_a3_2",
+      "part": "A3",
+      "solutions": 1,
+      "holdout_ene13": 0,
+      "reencrypted_97": true
+    },
+    {
+      "label": "pos_a3_3",
+      "part": "A3",
+      "solutions": 3,
+      "holdout_ene13": 1,
+      "reencrypted_97": true
+    },
+    {
+      "label": "pos_b_col_sub",
+      "part": "B_col_sub",
+      "solutions": 6,
+      "kind_hits": 4
+    },
+    {
+      "label": "pos_b_col_del",
+      "part": "B_col_del",
+      "solutions": 24,
+      "kind_hits": 24
+    },
+    {
+      "label": "pos_b_col_ins",
+      "part": "B_col_ins",
+      "solutions": 4,
+      "kind_hits": 4
+    },
+    {
+      "label": "pos_b_ams_del",
+      "part": "B_amsco_del",
+      "solutions": 1,
+      "kind_hits": 1
+    },
+    {
+      "label": "pos_c_1",
+      "part": "C_AK",
+      "solutions": 1,
+      "reencrypted_97": true
+    },
+    {
+      "label": "pos_c_2",
+      "part": "C_AK",
+      "solutions": 240,
+      "reencrypted_97": true
+    },
+    {
+      "label": "pos_c_3",
+      "part": "C_AK",
+      "solutions": 216,
+      "reencrypted_97": true
+    },
+    {
+      "label": "pos_c_4",
+      "part": "C_AK",
+      "solutions": 1,
+      "reencrypted_97": true
+    }
+  ],
+  "k4": {
+    "a1_col_w2_15": {
+      "label": "K4",
+      "wmax": 15,
+      "elapsed_sec": 16.149,
+      "jobs": 2464,
+      "solutions": 0,
+      "capped": 0,
+      "nodes": 1222426681,
+      "by_kind": {},
+      "holdout_bc_survivors": 0,
+      "holdout_first_ene": -1,
+      "holdout_max_ene": 0,
+      "holdout_ene13": 0,
+      "holdout_nodes": 13140,
+      "holdout_capped": 0,
+      "witnesses": []
+    },
+    "a2_amsco_w3_14": {
+      "label": "K4",
+      "wmax": 14,
+      "elapsed_sec": 36.875,
+      "jobs": 6336,
+      "solutions": 0,
+      "capped": 0,
+      "nodes": 1527330311,
+      "by_kind": {},
+      "holdout_bc_survivors": 0,
+      "holdout_first_ene": -1,
+      "holdout_max_ene": 0,
+      "holdout_ene13": 0,
+      "holdout_nodes": 0,
+      "holdout_capped": 0,
+      "witnesses": []
+    },
+    "a3_bank_shear": {
+      "label": "K4",
+      "full24_total": 0,
+      "full24_by_p": {
+        "2": 0,
+        "3": 0,
+        "4": 0,
+        "5": 0,
+        "6": 0,
+        "7": 0,
+        "8": 0,
+        "9": 0,
+        "10": 0,
+        "11": 0,
+        "12": 0
+      },
+      "holdout_bc_survivors": 0,
+      "holdout_first_ene": -1,
+      "holdout_max_ene": 0,
+      "holdout_ene13": 0,
+      "witnesses": []
+    },
+    "b_col_1err_w2_12": {
+      "label": "K4",
+      "wmax": 12,
+      "elapsed_sec": 8.454,
+      "jobs": 1180960,
+      "solutions": 0,
+      "capped": 0,
+      "nodes": 399340379,
+      "by_kind": {},
+      "holdout_bc_survivors": 0,
+      "holdout_first_ene": -1,
+      "holdout_max_ene": 0,
+      "holdout_ene13": 0,
+      "holdout_nodes": 0,
+      "holdout_capped": 0,
+      "witnesses": []
+    },
+    "b_ams_1err_w3_11": {
+      "label": "K4",
+      "wmax": 11,
+      "elapsed_sec": 16.943,
+      "jobs": 2791360,
+      "solutions": 0,
+      "capped": 0,
+      "nodes": 1185486083,
+      "by_kind": {},
+      "holdout_bc_survivors": 0,
+      "holdout_first_ene": -1,
+      "holdout_max_ene": 0,
+      "holdout_ene13": 0,
+      "holdout_nodes": 0,
+      "holdout_capped": 0,
+      "witnesses": []
+    },
+    "c_autokey_w2_14": {
+      "label": "K4",
+      "wmax": 14,
+      "elapsed_sec": 4.055,
+      "jobs": 19968,
+      "route_solutions": 0,
+      "capped": 0,
+      "nodes": 427982691,
+      "witnesses": []
+    }
+  },
+  "shuffles": {
+    "a1_col_w2_15": [
+      {
+        "label": "shuf_1",
+        "wmax": 15,
+        "elapsed_sec": 15.852,
+        "jobs": 2464,
+        "solutions": 0,
+        "capped": 0,
+        "nodes": 1224781178,
+        "by_kind": {},
+        "holdout_bc_survivors": 0,
+        "holdout_first_ene": -1,
+        "holdout_max_ene": 0,
+        "holdout_ene13": 0,
+        "holdout_nodes": 13845,
+        "holdout_capped": 0,
+        "witnesses": []
+      },
+      {
+        "label": "shuf_2",
+        "wmax": 15,
+        "elapsed_sec": 16.218,
+        "jobs": 2464,
+        "solutions": 0,
+        "capped": 0,
+        "nodes": 1224905479,
+        "by_kind": {},
+        "holdout_bc_survivors": 0,
+        "holdout_first_ene": -1,
+        "holdout_max_ene": 0,
+        "holdout_ene13": 0,
+        "holdout_nodes": 13279,
+        "holdout_capped": 0,
+        "witnesses": []
+      },
+      {
+        "label": "shuf_3",
+        "wmax": 14,
+        "elapsed_sec": 0.947,
+        "jobs": 2288,
+        "solutions": 0,
+        "capped": 0,
+        "nodes": 66305861,
+        "by_kind": {},
+        "holdout_bc_survivors": 0,
+        "holdout_first_ene": -1,
+        "holdout_max_ene": 0,
+        "holdout_ene13": 0,
+        "holdout_nodes": 14043,
+        "holdout_capped": 0,
+        "witnesses": []
+      },
+      {
+        "label": "shuf_4",
+        "wmax": 14,
+        "elapsed_sec": 0.917,
+        "jobs": 2288,
+        "solutions": 0,
+        "capped": 0,
+        "nodes": 66789242,
+        "by_kind": {},
+        "holdout_bc_survivors": 0,
+        "holdout_first_ene": -1,
+        "holdout_max_ene": 0,
+        "holdout_ene13": 0,
+        "holdout_nodes": 13513,
+        "holdout_capped": 0,
+        "witnesses": []
+      },
+      {
+        "label": "shuf_5",
+        "wmax": 14,
+        "elapsed_sec": 0.902,
+        "jobs": 2288,
+        "solutions": 0,
+        "capped": 0,
+        "nodes": 66511975,
+        "by_kind": {},
+        "holdout_bc_survivors": 0,
+        "holdout_first_ene": -1,
+        "holdout_max_ene": 0,
+        "holdout_ene13": 0,
+        "holdout_nodes": 13403,
+        "holdout_capped": 0,
+        "witnesses": []
+      }
+    ],
+    "a2_amsco_w3_14": [
+      {
+        "label": "shuf_1",
+        "wmax": 14,
+        "elapsed_sec": 36.981,
+        "jobs": 6336,
+        "solutions": 0,
+        "capped": 0,
+        "nodes": 1485767617,
+        "by_kind": {},
+        "holdout_bc_survivors": 0,
+        "holdout_first_ene": -1,
+        "holdout_max_ene": 0,
+        "holdout_ene13": 0,
+        "holdout_nodes": 0,
+        "holdout_capped": 0,
+        "witnesses": []
+      },
+      {
+        "label": "shuf_2",
+        "wmax": 14,
+        "elapsed_sec": 37.716,
+        "jobs": 6336,
+        "solutions": 0,
+        "capped": 0,
+        "nodes": 1492015796,
+        "by_kind": {},
+        "holdout_bc_survivors": 0,
+        "holdout_first_ene": -1,
+        "holdout_max_ene": 0,
+        "holdout_ene13": 0,
+        "holdout_nodes": 0,
+        "holdout_capped": 0,
+        "witnesses": []
+      },
+      {
+        "label": "shuf_3",
+        "wmax": 14,
+        "elapsed_sec": 36.568,
+        "jobs": 6336,
+        "solutions": 0,
+        "capped": 0,
+        "nodes": 1498206513,
+        "by_kind": {},
+        "holdout_bc_survivors": 0,
+        "holdout_first_ene": -1,
+        "holdout_max_ene": 0,
+        "holdout_ene13": 0,
+        "holdout_nodes": 0,
+        "holdout_capped": 0,
+        "witnesses": []
+      },
+      {
+        "label": "shuf_4",
+        "wmax": 14,
+        "elapsed_sec": 35.3,
+        "jobs": 6336,
+        "solutions": 0,
+        "capped": 0,
+        "nodes": 1487545753,
+        "by_kind": {},
+        "holdout_bc_survivors": 0,
+        "holdout_first_ene": -1,
+        "holdout_max_ene": 0,
+        "holdout_ene13": 0,
+        "holdout_nodes": 0,
+        "holdout_capped": 0,
+        "witnesses": []
+      },
+      {
+        "label": "shuf_5",
+        "wmax": 14,
+        "elapsed_sec": 33.99,
+        "jobs": 6336,
+        "solutions": 0,
+        "capped": 0,
+        "nodes": 1545851056,
+        "by_kind": {},
+        "holdout_bc_survivors": 0,
+        "holdout_first_ene": -1,
+        "holdout_max_ene": 0,
+        "holdout_ene13": 0,
+        "holdout_nodes": 0,
+        "holdout_capped": 0,
+        "witnesses": []
+      }
+    ],
+    "a3_bank_shear": [
+      {
+        "label": "shuf_1",
+        "full24_total": 0,
+        "full24_by_p": {
+          "2": 0,
+          "3": 0,
+          "4": 0,
+          "5": 0,
+          "6": 0,
+          "7": 0,
+          "8": 0,
+          "9": 0,
+          "10": 0,
+          "11": 0,
+          "12": 0
+        },
+        "holdout_bc_survivors": 0,
+        "holdout_first_ene": -1,
+        "holdout_max_ene": 0,
+        "holdout_ene13": 0,
+        "witnesses": []
+      },
+      {
+        "label": "shuf_2",
+        "full24_total": 0,
+        "full24_by_p": {
+          "2": 0,
+          "3": 0,
+          "4": 0,
+          "5": 0,
+          "6": 0,
+          "7": 0,
+          "8": 0,
+          "9": 0,
+          "10": 0,
+          "11": 0,
+          "12": 0
+        },
+        "holdout_bc_survivors": 0,
+        "holdout_first_ene": -1,
+        "holdout_max_ene": 0,
+        "holdout_ene13": 0,
+        "witnesses": []
+      },
+      {
+        "label": "shuf_3",
+        "full24_total": 0,
+        "full24_by_p": {
+          "2": 0,
+          "3": 0,
+          "4": 0,
+          "5": 0,
+          "6": 0,
+          "7": 0,
+          "8": 0,
+          "9": 0,
+          "10": 0,
+          "11": 0,
+          "12": 0
+        },
+        "holdout_bc_survivors": 0,
+        "holdout_first_ene": -1,
+        "holdout_max_ene": 0,
+        "holdout_ene13": 0,
+        "witnesses": []
+      },
+      {
+        "label": "shuf_4",
+        "full24_total": 0,
+        "full24_by_p": {
+          "2": 0,
+          "3": 0,
+          "4": 0,
+          "5": 0,
+          "6": 0,
+          "7": 0,
+          "8": 0,
+          "9": 0,
+          "10": 0,
+          "11": 0,
+          "12": 0
+        },
+        "holdout_bc_survivors": 0,
+        "holdout_first_ene": -1,
+        "holdout_max_ene": 0,
+        "holdout_ene13": 0,
+        "witnesses": []
+      },
+      {
+        "label": "shuf_5",
+        "full24_total": 0,
+        "full24_by_p": {
+          "2": 0,
+          "3": 0,
+          "4": 0,
+          "5": 0,
+          "6": 0,
+          "7": 0,
+          "8": 0,
+          "9": 0,
+          "10": 0,
+          "11": 0,
+          "12": 0
+        },
+        "holdout_bc_survivors": 0,
+        "holdout_first_ene": -1,
+        "holdout_max_ene": 0,
+        "holdout_ene13": 0,
+        "witnesses": []
+      }
+    ],
+    "b_col_1err_w2_12": [
+      {
+        "label": "shuf_1",
+        "wmax": 12,
+        "elapsed_sec": 8.078,
+        "jobs": 1180960,
+        "solutions": 0,
+        "capped": 0,
+        "nodes": 397686516,
+        "by_kind": {},
+        "holdout_bc_survivors": 0,
+        "holdout_first_ene": -1,
+        "holdout_max_ene": 0,
+        "holdout_ene13": 0,
+        "holdout_nodes": 0,
+        "holdout_capped": 0,
+        "witnesses": []
+      },
+      {
+        "label": "shuf_2",
+        "wmax": 12,
+        "elapsed_sec": 8.518,
+        "jobs": 1180960,
+        "solutions": 0,
+        "capped": 0,
+        "nodes": 397227136,
+        "by_kind": {},
+        "holdout_bc_survivors": 0,
+        "holdout_first_ene": -1,
+        "holdout_max_ene": 0,
+        "holdout_ene13": 0,
+        "holdout_nodes": 0,
+        "holdout_capped": 0,
+        "witnesses": []
+      }
+    ],
+    "b_ams_1err_w3_11": [
+      {
+        "label": "shuf_1",
+        "wmax": 11,
+        "elapsed_sec": 17.163,
+        "jobs": 2791360,
+        "solutions": 0,
+        "capped": 0,
+        "nodes": 1213401355,
+        "by_kind": {},
+        "holdout_bc_survivors": 0,
+        "holdout_first_ene": -1,
+        "holdout_max_ene": 0,
+        "holdout_ene13": 0,
+        "holdout_nodes": 0,
+        "holdout_capped": 0,
+        "witnesses": []
+      },
+      {
+        "label": "shuf_2",
+        "wmax": 11,
+        "elapsed_sec": 17.308,
+        "jobs": 2791360,
+        "solutions": 0,
+        "capped": 0,
+        "nodes": 1221885675,
+        "by_kind": {},
+        "holdout_bc_survivors": 0,
+        "holdout_first_ene": -1,
+        "holdout_max_ene": 0,
+        "holdout_ene13": 0,
+        "holdout_nodes": 0,
+        "holdout_capped": 0,
+        "witnesses": []
+      }
+    ],
+    "c_autokey_w2_14": [
+      {
+        "label": "shuf_1",
+        "wmax": 14,
+        "elapsed_sec": 2.637,
+        "jobs": 19968,
+        "route_solutions": 0,
+        "capped": 0,
+        "nodes": 223836253,
+        "witnesses": []
+      },
+      {
+        "label": "shuf_2",
+        "wmax": 14,
+        "elapsed_sec": 2.606,
+        "jobs": 19968,
+        "route_solutions": 0,
+        "capped": 0,
+        "nodes": 287244405,
+        "witnesses": []
+      },
+      {
+        "label": "shuf_3",
+        "wmax": 14,
+        "elapsed_sec": 3.001,
+        "jobs": 19968,
+        "route_solutions": 0,
+        "capped": 0,
+        "nodes": 346348330,
+        "witnesses": []
+      },
+      {
+        "label": "shuf_4",
+        "wmax": 14,
+        "elapsed_sec": 3.108,
+        "jobs": 19968,
+        "route_solutions": 0,
+        "capped": 0,
+        "nodes": 316108927,
+        "witnesses": []
+      },
+      {
+        "label": "shuf_5",
+        "wmax": 14,
+        "elapsed_sec": 3.553,
+        "jobs": 19968,
+        "route_solutions": 0,
+        "capped": 0,
+        "nodes": 418248512,
+        "witnesses": []
+      }
+    ]
+  }
+}

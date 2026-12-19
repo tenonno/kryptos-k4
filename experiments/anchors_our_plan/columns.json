@@ -1,0 +1,240 @@
+[
+ {
+  "source": "actual",
+  "cipher": "OBKRUOXOGHULBSOLIFBBWFLRVQQPRNGKSSOTWTQSJQSSEKZZWATJKLUDIAWINFBNYPVTTMZFPKWGDKZXTJCDIGKUHUAUEKCAR",
+  "truth": null,
+  "conditions": {
+   "small": {
+    "checks": 3092,
+    "classes": 2928,
+    "pending": [],
+    "found": 136059,
+    "triples": 6821,
+    "solver": {},
+    "example": {
+     "pt": "JPHMOWWQDHOHXZRMMSNIMEASTNORTHEASTBOBBBLANSTMXCMMLWHSBFGDCJVUIKBERLINCLOCKIWVVWJWHJMDUILWVINMXDKL",
+     "d": "XXBBZBXZD",
+     "B": "INMKEOHYZFOTVHDIYXBAMCKOUIUZDORYANMACFUPLTBQMNPCOHYVOEBFXRLFGJSOPWQWGJSKCTV",
+     "odd": "BDEFGHIJMOPRS",
+     "pairs": true
+    }
+   },
+   "all": {
+    "checks": 4516,
+    "classes": 4313,
+    "pending": [],
+    "found": 158780,
+    "triples": 7959,
+    "solver": {},
+    "example": {
+     "pt": "GIRBFWAASDJEWKRGMRKHBEASTNORTHEASTBOBBBLANSTGWLEBTWDEBHGIQGYZONBERLINCLOCKPVWYAMWDJSDXELLVEQGWEZL",
+     "d": "XBXBZBXRD",
+     "B": "INKEOMHYZPRXZBTCUKOCOIWAUKERZDOUYANMUCATFLPBMNPOCQXHYOVEBFOPDKRIHCWSJKCGTV",
+     "odd": "BDEFGHIJMOPRS",
+     "pairs": true
+    }
+   }
+  }
+ },
+ {
+  "source": "actual_shuffle",
+  "cipher": "OBKRUOXOGHULBSOLIFBBWFLRVQQPRNGKSSWTOTQSJQSSEKZZWATJKLUDIAWINFBNYPVTTMZFPKWGDKZXTJCDIGKUHUAUEKCAR",
+  "truth": null,
+  "conditions": {
+   "small": {
+    "checks": 3092,
+    "classes": 2928,
+    "pending": [],
+    "found": 136059,
+    "triples": 6821,
+    "solver": {},
+    "example": {
+     "pt": "MDHGEYWZHOGHXZHMSGNODEASTNORTHEASTBODBBLANSTDXLDGCYORRFSSQGXKBLBERLINCLOCKJZLXWHYOGDRVFZTWINDXDAZ",
+     "d": "XBBBZBXDD",
+     "B": "INAMEOHKYZPBRTCUKZXOMUKOICDROUZAYNFMUCALPTQBNMPCOHFOYEBXVNZEKVFGOSCGJKWTV",
+     "odd": "BDEFGHIJMOPRS",
+     "pairs": true
+    }
+   },
+   "all": {
+    "checks": 4516,
+    "classes": 4313,
+    "pending": [],
+    "found": 158780,
+    "triples": 7959,
+    "solver": {},
+    "example": {
+     "pt": "GDSODZVXHRSRTZHFOPNIEEASTNORTHEASTBOBBBLANSTRTZJOLZDSFPMPKSAKOYBERLINCLOCKMZYAVPZDSSHXGNQUDWRTBYN",
+     "d": "RBFBZBXPD",
+     "B": "YJMOTWQDPBRZCXTOKUWMYAIEGKDZUORAYNMUAFCPLTCBNMPQOHYOFVEBXDYMTHCNKOWGKCSTJV",
+     "odd": "BDEFGHIJMOPRS",
+     "pairs": true
+    }
+   }
+  }
+ },
+ {
+  "source": "small",
+  "cipher": "OBKRUOXOGHULBSOLIFBBWFLRVQQPRNGKSSPTYUOSJQSSEKZZWATJKLUDIAWINFBNYPVTTMZFPKWGDKZXTJCDIGKUHUAUEKCAR",
+  "truth": {
+   "pt": "GIRFRTZYGDDPTLRHEHAGMEASTNORTHEASTTODCOLANSTETQPFWTDIJSSOCOVKMNBERLINCLOCKGAVVZOTDJSMUHVTCENETSAV",
+   "d": "XXXBZBXDD",
+   "B": "HINKEOYMZGXTHBDIYOVAIUWCAOKEYUDROZANATCUMPLFQBMNPOCHYOFEBVXFVENKZGOTSGCWJKV",
+   "odd": "BDEFGHIJMOPRS",
+   "pairs": true
+  },
+  "conditions": {
+   "small": {
+    "checks": 1775,
+    "classes": 1471,
+    "pending": [],
+    "found": 93771,
+    "triples": 5632,
+    "solver": {},
+    "recovered": true,
+    "example": {
+     "pt": "JPSSBZLWHHGDQKIRBPQJJEASTNORTHEASTAODABLANSTEQZSSVZGIMMFJXOQXGABERLINCLOCKICWQLPZGIBJYDYYTOLEQPWY",
+     "d": "DXDBZBXXD",
+     "B": "SRMIEOCWVGGTVXDHIYBAOCIAEYQUKYDZOARUNUATCMFLPBNMCPQOHYXOEBFVYLXZUWVEOIJSGWKCTV",
+     "odd": "BDEFGHIJMOPRS",
+     "pairs": true
+    }
+   },
+   "all": {
+    "checks": 3035,
+    "classes": 2651,
+    "pending": [],
+    "found": 117819,
+    "triples": 7033,
+    "solver": {},
+    "recovered": true,
+    "example": {
+     "pt": "JGIOOUXURPGOXZOFPGUPOEASTNORTHEASTAOBABLANSTMXCBOVUHIFHMPYGCAJABERLINCLOCKDZQCXFUHIESYPZUZPTMXRXZ",
+     "d": "FTLBZBXFD",
+     "B": "EBQOCARLWIVBNOTPMWMIGKYAUQDORZAUYNCAULMFPTCMNBPOQFHOYEBXVAJLBQGDYOJWCSKGVT",
+     "odd": "BDEFGHIJMOPRS",
+     "pairs": true
+    }
+   }
+  }
+ },
+ {
+  "source": "small_shuffle",
+  "cipher": "OBKRUOXOGHULBSOLIFBBWFLRVQQPRNGKSSUTPYOSJQSSEKZZWATJKLUDIAWINFBNYPVTTMZFPKWGDKZXTJCDIGKUHUAUEKCAR",
+  "truth": null,
+  "conditions": {
+   "small": {
+    "checks": 2319,
+    "classes": 1938,
+    "pending": [],
+    "found": 105002,
+    "triples": 5644,
+    "solver": {},
+    "example": {
+     "pt": "MGRPGXAXBFDSUVRDDPUOMEASTNORTHEASTBOAABLANSTGUUSPYXOJJDHBTFVUFLBERLINCLOCKIKWVAEXOPOFNOKVNSUGUSQK",
+     "d": "DZXBZBXZD",
+     "B": "DSRCEOIGWVCVFBJSDLUEAIWUCEKODZYORUANCUAPMTLFMBQNPCOXHOVYEBFXJFLPGSWQOGSWJTKCV",
+     "odd": "BDEFGHIJMOPRS",
+     "pairs": true
+    }
+   },
+   "all": {
+    "checks": 3507,
+    "classes": 2990,
+    "pending": [],
+    "found": 124353,
+    "triples": 6659,
+    "solver": {},
+    "example": {
+     "pt": "FIJJMQKUJHMRTQGORIAIDEASTNORTHEASTBOAABLANSTRTWOJZQDESODMXOKYGUBERLINCLOCKFZWKKEQDBJDTRZYYMURTFXZ",
+     "d": "HNFBZBXND",
+     "B": "NQLYOAIEUBYPDLBKHEUMUMIYKEAGZDROAUYNMAUCTPLFNCMOBPQHYXOEBFVHXFMQVSOUCGKVSWJT",
+     "odd": "BDEFGHIJMOPRS",
+     "pairs": true
+    }
+   }
+  }
+ },
+ {
+  "source": "all",
+  "cipher": "OBKRUOXOGHULBSOLIFBBWFLRVQQPRNGKSSMTOYWSJQSSEKZZWATJKLUDIAWINFBNYPVTTMZFPKWGDKZXTJCDIGKUHUAUEKCAR",
+  "truth": {
+   "pt": "BGESSCUAGMDIAXDMEDCSMEASTNORTHEASTSOMCJLANSTSATPSUCBRESHSQJWQPYBERLINCLOCKPVKWUBCBHIRVIWAKJXSAFUW",
+   "d": "LRZBZBXFD",
+   "B": "HOFUWIGIDJBFETSGKQMAYEWOADOUZRYNMACLUFPTONBMPQCYHOFEBXVOJDQGBLXYVCWGTKSJ",
+   "odd": "BDEFGHIJMOPRS",
+   "pairs": true
+  },
+  "conditions": {
+   "small": {
+    "checks": 2319,
+    "classes": 2058,
+    "pending": [],
+    "found": 109082,
+    "triples": 5653,
+    "solver": {},
+    "recovered": true,
+    "example": {
+     "pt": "PIHSGXAZJMGHVTBHMGYSEEASTNORTHEASTBODABLANSTEVLESLXMBBEDOTJYYHLBERLINCLOCKGQWYAIXMOEPNRVCYGLEVBUV",
+     "d": "XZBBZBXZD",
+     "B": "INAMEKOYZHCJFVBSELDUSUOKCIDOZYRUANMUACFPTLNMBPQOCXHOYEBVFPQLFGJSWOWSCGJKVT",
+     "odd": "BDEFGHIJMOPRS",
+     "pairs": true
+    }
+   },
+   "all": {
+    "checks": 3979,
+    "classes": 3564,
+    "pending": [],
+    "found": 135967,
+    "triples": 7033,
+    "solver": {},
+    "recovered": true,
+    "example": {
+     "pt": "GFEHSQWCSRGRXTBBJDVMMEASTNORTHEASTBOBABLANSTRXNPHXQDHMOIGURCZIVBERLINCLOCKJQKCWRQDBEIUONCXDYRXMTN",
+     "d": "RLFBZBXFD",
+     "B": "YJMOWQTDGHZBJPAFWKOCKEYIMAGDRZOYUANALMCUTPFNCMBOPQOHYVEBXFXOLBDQGJYCWKVSGJT",
+     "odd": "BDEFGHIJMOPRS",
+     "pairs": true
+    }
+   }
+  }
+ },
+ {
+  "source": "all_shuffle",
+  "cipher": "OBKRUOXOGHULBSOLIFBBWFLRVQQPRNGKSSYTMWOSJQSSEKZZWATJKLUDIAWINFBNYPVTTMZFPKWGDKZXTJCDIGKUHUAUEKCAR",
+  "truth": null,
+  "conditions": {
+   "small": {
+    "checks": 2677,
+    "classes": 2384,
+    "pending": [],
+    "found": 115388,
+    "triples": 5980,
+    "solver": {},
+    "example": {
+     "pt": "OHRSGWZCGBJIVYIRRRQDEEASTNORTHEASTBODABLANSTJVUISXWIEBOMBAFCUSNBERLINCLOCKPYLCZHWIJDDCFYUUSQJVOXY",
+     "d": "BBXBZBXZD",
+     "B": "GHIAOZMQFSZRBTCXKOUAECWOIUKUZDORAYNPCUALMFTCBNMPOQHYOEBFVXBOPFGSJLWQWGSJKCTV",
+     "odd": "BDEFGHIJMOPRS",
+     "pairs": true
+    }
+   },
+   "all": {
+    "checks": 3979,
+    "classes": 3564,
+    "pending": [],
+    "found": 135967,
+    "triples": 7033,
+    "solver": {},
+    "example": {
+     "pt": "RHSRGLXZEGRGVWFRJPZSSEASTNORTHEASTBOBABLANSTFVAHRZLHFJEMDZPUUOUBERLINCLOCKJKQUXRLHHOFLDQVZRNFVOYQ",
+     "d": "JDTBZBXXD",
+     "B": "CVSYGORJKDBMLQRVIQYWSIAOMKDZYORAUNUAPMCLTFBNOMPCQHYVOEBFXHZLUWXVEIOGSWVKCJT",
+     "odd": "BDEFGHIJMOPRS",
+     "pairs": true
+    }
+   }
+  }
+ }
+]

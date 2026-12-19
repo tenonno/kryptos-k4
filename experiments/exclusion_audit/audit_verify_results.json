@@ -1,0 +1,132 @@
+{
+  "column_ioc_power_audit": {
+    "analytic_weight_max_err_same": 1.734723475976807e-18,
+    "analytic_weight_max_err_shared": 3.469446951953614e-17,
+    "indep_mc_trials": 2000,
+    "indep_mc_mean_z_max_abs": 0.0666,
+    "indep_mc_std_z_max_dev": 0.0408,
+    "k4_peak_period": 25,
+    "k4_peak_z": 1.469006,
+    "matches_column_ioc_power_json": true,
+    "null_false_positive_rate_at_1_8": 0.684,
+    "null_95_family_cut": 3.5281,
+    "k3_planted_power_check": {
+      "3": {
+        "indep_mc_true_period_ge_1_8": 0.944,
+        "indep_mc_above_95_cut": 0.746,
+        "ref_k3_true_period_ge_1_8": 0.955,
+        "ref_k3_above_95_cut": 0.721
+      },
+      "7": {
+        "indep_mc_true_period_ge_1_8": 0.91,
+        "indep_mc_above_95_cut": 0.526,
+        "ref_k3_true_period_ge_1_8": 0.883,
+        "ref_k3_above_95_cut": 0.52
+      },
+      "12": {
+        "indep_mc_true_period_ge_1_8": 0.742,
+        "indep_mc_above_95_cut": 0.392,
+        "ref_k3_true_period_ge_1_8": 0.754,
+        "ref_k3_above_95_cut": 0.367
+      },
+      "19": {
+        "indep_mc_true_period_ge_1_8": 0.594,
+        "indep_mc_above_95_cut": 0.194,
+        "ref_k3_true_period_ge_1_8": 0.591,
+        "ref_k3_above_95_cut": 0.187
+      },
+      "26": {
+        "indep_mc_true_period_ge_1_8": 0.476,
+        "indep_mc_above_95_cut": 0.15,
+        "ref_k3_true_period_ge_1_8": 0.473,
+        "ref_k3_above_95_cut": 0.172
+      }
+    },
+    "english_97_windows_ioc_check": {
+      "total_k2_k3_windows": 513,
+      "ioc_le_0_055": 0,
+      "ioc_le_0_052": 0
+    }
+  },
+  "restart_coupling_audit": {
+    "mode9_w24": {
+      "total_restarts": 1920,
+      "total_param_tuples": 1536,
+      "covered_tuples": 960,
+      "uncovered_zero_restart_tuples": 576,
+      "example_zero_restart_tuple": {
+        "use_kry": false,
+        "mode": 0,
+        "use_rots": false,
+        "sub_on_ct": false,
+        "invert": false,
+        "col_read": false,
+        "lead_extra": false,
+        "p": 5
+      },
+      "cause": "restart in 0..239 never reaches 240..255, so bits (7,6,5,4)=(1,1,1,1) i.e. (lead_extra=True, col_read=False, invert=True, sub_on_ct=True) gets 0 restarts across all 16 threads"
+    },
+    "mode9_col": {
+      "total_restarts": 1920,
+      "total_param_tuples": 2112,
+      "covered_tuples": 1728,
+      "uncovered_zero_restart_tuples": 384,
+      "max_restarts_on_any_tuple": 2,
+      "example_zero_restart_tuple": {
+        "spec": [
+          10,
+          0
+        ],
+        "use_kry": false,
+        "mode": 0,
+        "sub_on_ct": false,
+        "invert": false,
+        "p": 7
+      }
+    },
+    "mode18b_ultra_deep": {
+      "total_restarts": 4800,
+      "total_param_tuples": 4416,
+      "covered_tuples": 2936,
+      "uncovered_zero_restart_tuples": 1480,
+      "max_restarts_on_any_tuple": 3,
+      "example_zero_restart_tuple": {
+        "spec": [
+          8,
+          0
+        ],
+        "use_kry": false,
+        "mode": 0,
+        "sub_on_ct": false,
+        "invert": false,
+        "p": 6
+      }
+    },
+    "mode17_amsco_flag_combinations": {
+      "total_flag_combos": 48,
+      "uncovered_zero_restart_flag_combos": 0,
+      "example_uncovered_flag_combo": null
+    }
+  },
+  "h72_scope_audit": {
+    "wordlist_count": 169426,
+    "trifid_tested_exact": 96572820,
+    "bifid_scheds_exact": 574,
+    "bifid_tested_exact": 583503144,
+    "grand_total_exact": 680075964,
+    "matches_registry_680075964": true,
+    "trifid_random_cube_produces_hash_fraction": 0.932,
+    "trifid_hash_trials": 1000,
+    "probe_words_in_enable1_4_16": {
+      "KRYPTOS": false,
+      "PALIMPSEST": true,
+      "ABSCISSA": true,
+      "WELTZEITUHR": false,
+      "ALEXANDERPLATZ": false,
+      "SANBORN": false,
+      "SCHEIDT": false,
+      "BERLINCLOCK": false,
+      "MENGENLEHREUHR": false
+    }
+  }
+}

@@ -1,0 +1,1049 @@
+{
+  "examples": {
+    "front": 438,
+    "pairs": 1495,
+    "public": 1229,
+    "secret": 2
+  },
+  "exclusions": {
+    "column": 2103,
+    "equality": 918,
+    "parity": 4163,
+    "double_column": 2,
+    "digraph": 1
+  },
+  "cases": {
+    "real": {
+      "base_all": {
+        "feasible": 44,
+        "front_feasible": 46,
+        "predictions": 0,
+        "hits": 0,
+        "counts": {
+          "36O": 44,
+          "36I": 43,
+          "78N": 43,
+          "46=78": 44,
+          "46!=78": 44,
+          "NN": 43,
+          "O+LAN": 44,
+          "O+LAN+NN": 42,
+          "I+NN": 43
+        }
+      },
+      "base_small": {
+        "feasible": 38,
+        "front_feasible": 45,
+        "predictions": 1,
+        "hits": 1,
+        "counts": {
+          "36O": 35,
+          "36I": 37,
+          "78N": 36,
+          "46=78": 38,
+          "46!=78": 38,
+          "NN": 34,
+          "O+LAN": 33,
+          "O+LAN+NN": 29,
+          "I+NN": 34
+        }
+      },
+      "pairs_all": {
+        "feasible": 42,
+        "front_feasible": 43,
+        "predictions": 1,
+        "hits": 0,
+        "counts": {
+          "36O": 42,
+          "36I": 41,
+          "78N": 41,
+          "46=78": 42,
+          "46!=78": 40,
+          "NN": 41,
+          "O+LAN": 41,
+          "O+LAN+NN": 40,
+          "I+NN": 41
+        }
+      },
+      "pairs_small": {
+        "feasible": 37,
+        "front_feasible": 43,
+        "predictions": 1,
+        "hits": 0,
+        "counts": {
+          "36O": 34,
+          "36I": 36,
+          "78N": 35,
+          "46=78": 37,
+          "46!=78": 35,
+          "NN": 32,
+          "O+LAN": 32,
+          "O+LAN+NN": 27,
+          "I+NN": 32
+        }
+      },
+      "parity_all": {
+        "feasible": 44,
+        "front_feasible": 46,
+        "predictions": 1,
+        "hits": 1,
+        "counts": {
+          "36O": 44,
+          "36I": 43,
+          "78N": 43,
+          "46=78": 44,
+          "46!=78": 44,
+          "NN": 42,
+          "O+LAN": 44,
+          "O+LAN+NN": 41,
+          "I+NN": 42
+        }
+      },
+      "parity_small": {
+        "feasible": 37,
+        "front_feasible": 45,
+        "predictions": 5,
+        "hits": 2,
+        "counts": {
+          "36O": 34,
+          "36I": 36,
+          "78N": 34,
+          "46=78": 37,
+          "46!=78": 37,
+          "NN": 31,
+          "O+LAN": 32,
+          "O+LAN+NN": 26,
+          "I+NN": 31
+        }
+      },
+      "both_all": {
+        "feasible": 42,
+        "front_feasible": 43,
+        "predictions": 1,
+        "hits": 0,
+        "counts": {
+          "36O": 42,
+          "36I": 41,
+          "78N": 41,
+          "46=78": 42,
+          "46!=78": 40,
+          "NN": 41,
+          "O+LAN": 41,
+          "O+LAN+NN": 40,
+          "I+NN": 41
+        }
+      },
+      "both_small": {
+        "feasible": 36,
+        "front_feasible": 42,
+        "predictions": 1,
+        "hits": 0,
+        "counts": {
+          "36O": 33,
+          "36I": 35,
+          "78N": 33,
+          "46=78": 36,
+          "46!=78": 34,
+          "NN": 30,
+          "O+LAN": 31,
+          "O+LAN+NN": 25,
+          "I+NN": 30
+        }
+      },
+      "both_all_nz": {
+        "feasible": 34,
+        "front_feasible": 35,
+        "predictions": 0,
+        "hits": 0,
+        "counts": {
+          "36O": 34,
+          "36I": 32,
+          "78N": 33,
+          "46=78": 33,
+          "46!=78": 34,
+          "NN": 32,
+          "O+LAN": 34,
+          "O+LAN+NN": 32,
+          "I+NN": 32
+        }
+      },
+      "both_small_nz": {
+        "feasible": 28,
+        "front_feasible": 34,
+        "predictions": 0,
+        "hits": 0,
+        "counts": {
+          "36O": 26,
+          "36I": 26,
+          "78N": 25,
+          "46=78": 27,
+          "46!=78": 28,
+          "NN": 21,
+          "O+LAN": 25,
+          "O+LAN+NN": 18,
+          "I+NN": 21
+        }
+      }
+    },
+    "positive9": {
+      "base_all": {
+        "feasible": 44,
+        "front_feasible": 46,
+        "predictions": 2,
+        "hits": 0,
+        "counts": {
+          "36O": 44,
+          "36I": 41,
+          "78N": 43,
+          "46=78": 42,
+          "46!=78": 44,
+          "NN": 39,
+          "O+LAN": 41,
+          "O+LAN+NN": 37,
+          "I+NN": 39
+        }
+      },
+      "base_small": {
+        "feasible": 38,
+        "front_feasible": 43,
+        "predictions": 0,
+        "hits": 0,
+        "counts": {
+          "36O": 35,
+          "36I": 35,
+          "78N": 36,
+          "46=78": 35,
+          "46!=78": 38,
+          "NN": 30,
+          "O+LAN": 32,
+          "O+LAN+NN": 25,
+          "I+NN": 30
+        }
+      },
+      "pairs_all": {
+        "feasible": 44,
+        "front_feasible": 44,
+        "predictions": 0,
+        "hits": 0,
+        "counts": {
+          "36O": 44,
+          "36I": 41,
+          "78N": 43,
+          "46=78": 42,
+          "46!=78": 44,
+          "NN": 37,
+          "O+LAN": 41,
+          "O+LAN+NN": 34,
+          "I+NN": 37
+        }
+      },
+      "pairs_small": {
+        "feasible": 38,
+        "front_feasible": 43,
+        "predictions": 0,
+        "hits": 0,
+        "counts": {
+          "36O": 35,
+          "36I": 35,
+          "78N": 36,
+          "46=78": 35,
+          "46!=78": 38,
+          "NN": 27,
+          "O+LAN": 32,
+          "O+LAN+NN": 22,
+          "I+NN": 27
+        }
+      },
+      "parity_all": {
+        "feasible": 44,
+        "front_feasible": 46,
+        "predictions": 2,
+        "hits": 0,
+        "counts": {
+          "36O": 44,
+          "36I": 0,
+          "78N": 43,
+          "46=78": 0,
+          "46!=78": 44,
+          "NN": 0,
+          "O+LAN": 0,
+          "O+LAN+NN": 0,
+          "I+NN": 0
+        }
+      },
+      "parity_small": {
+        "feasible": 37,
+        "front_feasible": 43,
+        "predictions": 0,
+        "hits": 0,
+        "counts": {
+          "36O": 34,
+          "36I": 0,
+          "78N": 34,
+          "46=78": 0,
+          "46!=78": 37,
+          "NN": 0,
+          "O+LAN": 0,
+          "O+LAN+NN": 0,
+          "I+NN": 0
+        }
+      },
+      "both_all": {
+        "feasible": 44,
+        "front_feasible": 44,
+        "predictions": 0,
+        "hits": 0,
+        "counts": {
+          "36O": 44,
+          "36I": 0,
+          "78N": 43,
+          "46=78": 0,
+          "46!=78": 44,
+          "NN": 0,
+          "O+LAN": 0,
+          "O+LAN+NN": 0,
+          "I+NN": 0
+        }
+      },
+      "both_small": {
+        "feasible": 37,
+        "front_feasible": 43,
+        "predictions": 0,
+        "hits": 0,
+        "counts": {
+          "36O": 34,
+          "36I": 0,
+          "78N": 34,
+          "46=78": 0,
+          "46!=78": 37,
+          "NN": 0,
+          "O+LAN": 0,
+          "O+LAN+NN": 0,
+          "I+NN": 0
+        }
+      },
+      "both_all_nz": {
+        "feasible": 37,
+        "front_feasible": 38,
+        "predictions": 0,
+        "hits": 0,
+        "counts": {
+          "36O": 37,
+          "36I": 0,
+          "78N": 36,
+          "46=78": 0,
+          "46!=78": 37,
+          "NN": 0,
+          "O+LAN": 0,
+          "O+LAN+NN": 0,
+          "I+NN": 0
+        }
+      },
+      "both_small_nz": {
+        "feasible": 30,
+        "front_feasible": 37,
+        "predictions": 0,
+        "hits": 0,
+        "counts": {
+          "36O": 29,
+          "36I": 0,
+          "78N": 27,
+          "46=78": 0,
+          "46!=78": 30,
+          "NN": 0,
+          "O+LAN": 0,
+          "O+LAN+NN": 0,
+          "I+NN": 0
+        }
+      }
+    },
+    "positive16": {
+      "base_all": {
+        "feasible": 43,
+        "front_feasible": 46,
+        "predictions": 2,
+        "hits": 0,
+        "counts": {
+          "36O": 40,
+          "36I": 43,
+          "78N": 42,
+          "46=78": 43,
+          "46!=78": 43,
+          "NN": 41,
+          "O+LAN": 40,
+          "O+LAN+NN": 39,
+          "I+NN": 41
+        }
+      },
+      "base_small": {
+        "feasible": 36,
+        "front_feasible": 44,
+        "predictions": 4,
+        "hits": 0,
+        "counts": {
+          "36O": 34,
+          "36I": 36,
+          "78N": 34,
+          "46=78": 36,
+          "46!=78": 36,
+          "NN": 31,
+          "O+LAN": 31,
+          "O+LAN+NN": 24,
+          "I+NN": 31
+        }
+      },
+      "pairs_all": {
+        "feasible": 42,
+        "front_feasible": 43,
+        "predictions": 0,
+        "hits": 0,
+        "counts": {
+          "36O": 40,
+          "36I": 42,
+          "78N": 41,
+          "46=78": 42,
+          "46!=78": 40,
+          "NN": 40,
+          "O+LAN": 40,
+          "O+LAN+NN": 39,
+          "I+NN": 40
+        }
+      },
+      "pairs_small": {
+        "feasible": 34,
+        "front_feasible": 40,
+        "predictions": 0,
+        "hits": 0,
+        "counts": {
+          "36O": 33,
+          "36I": 34,
+          "78N": 32,
+          "46=78": 34,
+          "46!=78": 32,
+          "NN": 28,
+          "O+LAN": 30,
+          "O+LAN+NN": 23,
+          "I+NN": 28
+        }
+      },
+      "parity_all": {
+        "feasible": 43,
+        "front_feasible": 46,
+        "predictions": 3,
+        "hits": 0,
+        "counts": {
+          "36O": 0,
+          "36I": 43,
+          "78N": 42,
+          "46=78": 43,
+          "46!=78": 43,
+          "NN": 41,
+          "O+LAN": 0,
+          "O+LAN+NN": 0,
+          "I+NN": 41
+        }
+      },
+      "parity_small": {
+        "feasible": 35,
+        "front_feasible": 43,
+        "predictions": 1,
+        "hits": 0,
+        "counts": {
+          "36O": 0,
+          "36I": 35,
+          "78N": 33,
+          "46=78": 35,
+          "46!=78": 35,
+          "NN": 30,
+          "O+LAN": 0,
+          "O+LAN+NN": 0,
+          "I+NN": 30
+        }
+      },
+      "both_all": {
+        "feasible": 41,
+        "front_feasible": 42,
+        "predictions": 0,
+        "hits": 0,
+        "counts": {
+          "36O": 0,
+          "36I": 41,
+          "78N": 40,
+          "46=78": 41,
+          "46!=78": 39,
+          "NN": 39,
+          "O+LAN": 0,
+          "O+LAN+NN": 0,
+          "I+NN": 39
+        }
+      },
+      "both_small": {
+        "feasible": 34,
+        "front_feasible": 40,
+        "predictions": 0,
+        "hits": 0,
+        "counts": {
+          "36O": 0,
+          "36I": 34,
+          "78N": 32,
+          "46=78": 34,
+          "46!=78": 32,
+          "NN": 28,
+          "O+LAN": 0,
+          "O+LAN+NN": 0,
+          "I+NN": 28
+        }
+      },
+      "both_all_nz": {
+        "feasible": 37,
+        "front_feasible": 38,
+        "predictions": 0,
+        "hits": 0,
+        "counts": {
+          "36O": 0,
+          "36I": 36,
+          "78N": 36,
+          "46=78": 36,
+          "46!=78": 37,
+          "NN": 34,
+          "O+LAN": 0,
+          "O+LAN+NN": 0,
+          "I+NN": 34
+        }
+      },
+      "both_small_nz": {
+        "feasible": 30,
+        "front_feasible": 36,
+        "predictions": 0,
+        "hits": 0,
+        "counts": {
+          "36O": 0,
+          "36I": 29,
+          "78N": 28,
+          "46=78": 29,
+          "46!=78": 30,
+          "NN": 23,
+          "O+LAN": 0,
+          "O+LAN+NN": 0,
+          "I+NN": 23
+        }
+      }
+    },
+    "real_shuffled": {
+      "base_all": {
+        "feasible": 44,
+        "front_feasible": 46,
+        "predictions": 0,
+        "hits": 0,
+        "counts": {
+          "36O": 44,
+          "36I": 43,
+          "78N": 43,
+          "46=78": 44,
+          "46!=78": 44,
+          "NN": 43,
+          "O+LAN": 43,
+          "O+LAN+NN": 42,
+          "I+NN": 43
+        }
+      },
+      "base_small": {
+        "feasible": 38,
+        "front_feasible": 45,
+        "predictions": 1,
+        "hits": 1,
+        "counts": {
+          "36O": 35,
+          "36I": 37,
+          "78N": 36,
+          "46=78": 37,
+          "46!=78": 38,
+          "NN": 32,
+          "O+LAN": 32,
+          "O+LAN+NN": 27,
+          "I+NN": 32
+        }
+      },
+      "pairs_all": {
+        "feasible": 44,
+        "front_feasible": 44,
+        "predictions": 0,
+        "hits": 0,
+        "counts": {
+          "36O": 44,
+          "36I": 43,
+          "78N": 43,
+          "46=78": 44,
+          "46!=78": 44,
+          "NN": 43,
+          "O+LAN": 42,
+          "O+LAN+NN": 37,
+          "I+NN": 43
+        }
+      },
+      "pairs_small": {
+        "feasible": 38,
+        "front_feasible": 44,
+        "predictions": 0,
+        "hits": 0,
+        "counts": {
+          "36O": 35,
+          "36I": 37,
+          "78N": 36,
+          "46=78": 37,
+          "46!=78": 38,
+          "NN": 32,
+          "O+LAN": 30,
+          "O+LAN+NN": 26,
+          "I+NN": 32
+        }
+      },
+      "parity_all": {
+        "feasible": 44,
+        "front_feasible": 46,
+        "predictions": 1,
+        "hits": 1,
+        "counts": {
+          "36O": 44,
+          "36I": 43,
+          "78N": 43,
+          "46=78": 44,
+          "46!=78": 44,
+          "NN": 43,
+          "O+LAN": 0,
+          "O+LAN+NN": 0,
+          "I+NN": 43
+        }
+      },
+      "parity_small": {
+        "feasible": 37,
+        "front_feasible": 45,
+        "predictions": 5,
+        "hits": 2,
+        "counts": {
+          "36O": 34,
+          "36I": 36,
+          "78N": 35,
+          "46=78": 35,
+          "46!=78": 37,
+          "NN": 30,
+          "O+LAN": 0,
+          "O+LAN+NN": 0,
+          "I+NN": 30
+        }
+      },
+      "both_all": {
+        "feasible": 44,
+        "front_feasible": 44,
+        "predictions": 0,
+        "hits": 0,
+        "counts": {
+          "36O": 44,
+          "36I": 43,
+          "78N": 43,
+          "46=78": 44,
+          "46!=78": 44,
+          "NN": 43,
+          "O+LAN": 0,
+          "O+LAN+NN": 0,
+          "I+NN": 43
+        }
+      },
+      "both_small": {
+        "feasible": 36,
+        "front_feasible": 43,
+        "predictions": 0,
+        "hits": 0,
+        "counts": {
+          "36O": 33,
+          "36I": 35,
+          "78N": 34,
+          "46=78": 34,
+          "46!=78": 36,
+          "NN": 29,
+          "O+LAN": 0,
+          "O+LAN+NN": 0,
+          "I+NN": 29
+        }
+      },
+      "both_all_nz": {
+        "feasible": 41,
+        "front_feasible": 42,
+        "predictions": 0,
+        "hits": 0,
+        "counts": {
+          "36O": 41,
+          "36I": 37,
+          "78N": 40,
+          "46=78": 41,
+          "46!=78": 41,
+          "NN": 40,
+          "O+LAN": 0,
+          "O+LAN+NN": 0,
+          "I+NN": 37
+        }
+      },
+      "both_small_nz": {
+        "feasible": 33,
+        "front_feasible": 41,
+        "predictions": 0,
+        "hits": 0,
+        "counts": {
+          "36O": 30,
+          "36I": 29,
+          "78N": 31,
+          "46=78": 31,
+          "46!=78": 33,
+          "NN": 26,
+          "O+LAN": 0,
+          "O+LAN+NN": 0,
+          "I+NN": 25
+        }
+      }
+    },
+    "positive9_shuffled": {
+      "base_all": {
+        "feasible": 44,
+        "front_feasible": 46,
+        "predictions": 2,
+        "hits": 0,
+        "counts": {
+          "36O": 41,
+          "36I": 44,
+          "78N": 43,
+          "46=78": 44,
+          "46!=78": 44,
+          "NN": 43,
+          "O+LAN": 40,
+          "O+LAN+NN": 40,
+          "I+NN": 43
+        }
+      },
+      "base_small": {
+        "feasible": 38,
+        "front_feasible": 43,
+        "predictions": 0,
+        "hits": 0,
+        "counts": {
+          "36O": 33,
+          "36I": 38,
+          "78N": 35,
+          "46=78": 37,
+          "46!=78": 38,
+          "NN": 31,
+          "O+LAN": 30,
+          "O+LAN+NN": 25,
+          "I+NN": 31
+        }
+      },
+      "pairs_all": {
+        "feasible": 44,
+        "front_feasible": 46,
+        "predictions": 4,
+        "hits": 0,
+        "counts": {
+          "36O": 41,
+          "36I": 44,
+          "78N": 43,
+          "46=78": 44,
+          "46!=78": 44,
+          "NN": 43,
+          "O+LAN": 40,
+          "O+LAN+NN": 40,
+          "I+NN": 43
+        }
+      },
+      "pairs_small": {
+        "feasible": 38,
+        "front_feasible": 43,
+        "predictions": 0,
+        "hits": 0,
+        "counts": {
+          "36O": 33,
+          "36I": 38,
+          "78N": 35,
+          "46=78": 37,
+          "46!=78": 38,
+          "NN": 31,
+          "O+LAN": 30,
+          "O+LAN+NN": 25,
+          "I+NN": 31
+        }
+      },
+      "parity_all": {
+        "feasible": 44,
+        "front_feasible": 46,
+        "predictions": 2,
+        "hits": 0,
+        "counts": {
+          "36O": 0,
+          "36I": 44,
+          "78N": 43,
+          "46=78": 43,
+          "46!=78": 44,
+          "NN": 42,
+          "O+LAN": 0,
+          "O+LAN+NN": 0,
+          "I+NN": 42
+        }
+      },
+      "parity_small": {
+        "feasible": 37,
+        "front_feasible": 43,
+        "predictions": 0,
+        "hits": 0,
+        "counts": {
+          "36O": 0,
+          "36I": 37,
+          "78N": 34,
+          "46=78": 35,
+          "46!=78": 37,
+          "NN": 29,
+          "O+LAN": 0,
+          "O+LAN+NN": 0,
+          "I+NN": 29
+        }
+      },
+      "both_all": {
+        "feasible": 44,
+        "front_feasible": 45,
+        "predictions": 1,
+        "hits": 0,
+        "counts": {
+          "36O": 0,
+          "36I": 44,
+          "78N": 43,
+          "46=78": 43,
+          "46!=78": 44,
+          "NN": 42,
+          "O+LAN": 0,
+          "O+LAN+NN": 0,
+          "I+NN": 42
+        }
+      },
+      "both_small": {
+        "feasible": 37,
+        "front_feasible": 43,
+        "predictions": 0,
+        "hits": 0,
+        "counts": {
+          "36O": 0,
+          "36I": 37,
+          "78N": 34,
+          "46=78": 35,
+          "46!=78": 37,
+          "NN": 29,
+          "O+LAN": 0,
+          "O+LAN+NN": 0,
+          "I+NN": 29
+        }
+      },
+      "both_all_nz": {
+        "feasible": 43,
+        "front_feasible": 45,
+        "predictions": 1,
+        "hits": 0,
+        "counts": {
+          "36O": 0,
+          "36I": 40,
+          "78N": 42,
+          "46=78": 42,
+          "46!=78": 43,
+          "NN": 41,
+          "O+LAN": 0,
+          "O+LAN+NN": 0,
+          "I+NN": 39
+        }
+      },
+      "both_small_nz": {
+        "feasible": 36,
+        "front_feasible": 43,
+        "predictions": 0,
+        "hits": 0,
+        "counts": {
+          "36O": 0,
+          "36I": 33,
+          "78N": 32,
+          "46=78": 34,
+          "46!=78": 36,
+          "NN": 28,
+          "O+LAN": 0,
+          "O+LAN+NN": 0,
+          "I+NN": 27
+        }
+      }
+    },
+    "positive16_shuffled": {
+      "base_all": {
+        "feasible": 43,
+        "front_feasible": 46,
+        "predictions": 2,
+        "hits": 0,
+        "counts": {
+          "36O": 42,
+          "36I": 41,
+          "78N": 42,
+          "46=78": 43,
+          "46!=78": 43,
+          "NN": 41,
+          "O+LAN": 42,
+          "O+LAN+NN": 40,
+          "I+NN": 39
+        }
+      },
+      "base_small": {
+        "feasible": 36,
+        "front_feasible": 44,
+        "predictions": 4,
+        "hits": 0,
+        "counts": {
+          "36O": 34,
+          "36I": 33,
+          "78N": 36,
+          "46=78": 34,
+          "46!=78": 36,
+          "NN": 31,
+          "O+LAN": 30,
+          "O+LAN+NN": 25,
+          "I+NN": 30
+        }
+      },
+      "pairs_all": {
+        "feasible": 43,
+        "front_feasible": 46,
+        "predictions": 2,
+        "hits": 0,
+        "counts": {
+          "36O": 42,
+          "36I": 41,
+          "78N": 42,
+          "46=78": 43,
+          "46!=78": 43,
+          "NN": 41,
+          "O+LAN": 42,
+          "O+LAN+NN": 40,
+          "I+NN": 39
+        }
+      },
+      "pairs_small": {
+        "feasible": 36,
+        "front_feasible": 43,
+        "predictions": 1,
+        "hits": 0,
+        "counts": {
+          "36O": 34,
+          "36I": 33,
+          "78N": 36,
+          "46=78": 34,
+          "46!=78": 36,
+          "NN": 31,
+          "O+LAN": 30,
+          "O+LAN+NN": 25,
+          "I+NN": 30
+        }
+      },
+      "parity_all": {
+        "feasible": 43,
+        "front_feasible": 46,
+        "predictions": 3,
+        "hits": 0,
+        "counts": {
+          "36O": 42,
+          "36I": 0,
+          "78N": 42,
+          "46=78": 43,
+          "46!=78": 43,
+          "NN": 41,
+          "O+LAN": 0,
+          "O+LAN+NN": 0,
+          "I+NN": 0
+        }
+      },
+      "parity_small": {
+        "feasible": 35,
+        "front_feasible": 43,
+        "predictions": 1,
+        "hits": 0,
+        "counts": {
+          "36O": 33,
+          "36I": 0,
+          "78N": 35,
+          "46=78": 32,
+          "46!=78": 35,
+          "NN": 29,
+          "O+LAN": 0,
+          "O+LAN+NN": 0,
+          "I+NN": 0
+        }
+      },
+      "both_all": {
+        "feasible": 43,
+        "front_feasible": 46,
+        "predictions": 3,
+        "hits": 0,
+        "counts": {
+          "36O": 42,
+          "36I": 0,
+          "78N": 42,
+          "46=78": 43,
+          "46!=78": 43,
+          "NN": 41,
+          "O+LAN": 0,
+          "O+LAN+NN": 0,
+          "I+NN": 0
+        }
+      },
+      "both_small": {
+        "feasible": 35,
+        "front_feasible": 43,
+        "predictions": 1,
+        "hits": 0,
+        "counts": {
+          "36O": 33,
+          "36I": 0,
+          "78N": 35,
+          "46=78": 32,
+          "46!=78": 35,
+          "NN": 29,
+          "O+LAN": 0,
+          "O+LAN+NN": 0,
+          "I+NN": 0
+        }
+      },
+      "both_all_nz": {
+        "feasible": 43,
+        "front_feasible": 46,
+        "predictions": 3,
+        "hits": 0,
+        "counts": {
+          "36O": 42,
+          "36I": 0,
+          "78N": 42,
+          "46=78": 43,
+          "46!=78": 43,
+          "NN": 41,
+          "O+LAN": 0,
+          "O+LAN+NN": 0,
+          "I+NN": 0
+        }
+      },
+      "both_small_nz": {
+        "feasible": 35,
+        "front_feasible": 43,
+        "predictions": 1,
+        "hits": 0,
+        "counts": {
+          "36O": 33,
+          "36I": 0,
+          "78N": 35,
+          "46=78": 32,
+          "46!=78": 35,
+          "NN": 29,
+          "O+LAN": 0,
+          "O+LAN+NN": 0,
+          "I+NN": 0
+        }
+      }
+    }
+  }
+}

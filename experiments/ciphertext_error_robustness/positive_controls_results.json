@@ -1,0 +1,247 @@
+{
+  "seed": 2026120801,
+  "cases": 16,
+  "passed": 16,
+  "results": [
+    {
+      "id": "base0",
+      "kind": "base",
+      "w": 9,
+      "p": 4,
+      "x_true": null,
+      "shifts_true": [
+        0,
+        0
+      ],
+      "solutions": 1,
+      "solver_total_solutions": 1,
+      "recovered": true,
+      "reference_check_failures": 0
+    },
+    {
+      "id": "base1",
+      "kind": "base",
+      "w": 8,
+      "p": 10,
+      "x_true": null,
+      "shifts_true": [
+        0,
+        0
+      ],
+      "solutions": 24,
+      "solver_total_solutions": 24,
+      "recovered": true,
+      "reference_check_failures": 0
+    },
+    {
+      "id": "base2",
+      "kind": "base",
+      "w": 8,
+      "p": 9,
+      "x_true": null,
+      "shifts_true": [
+        0,
+        0
+      ],
+      "solutions": 1,
+      "solver_total_solutions": 1,
+      "recovered": true,
+      "reference_check_failures": 0
+    },
+    {
+      "id": "base3",
+      "kind": "base",
+      "w": 10,
+      "p": 11,
+      "x_true": null,
+      "shifts_true": [
+        0,
+        0
+      ],
+      "solutions": 1,
+      "solver_total_solutions": 1,
+      "recovered": true,
+      "reference_check_failures": 0
+    },
+    {
+      "id": "sub0",
+      "kind": "sub",
+      "w": 7,
+      "p": 3,
+      "x_true": 62,
+      "shifts_true": [
+        0,
+        0
+      ],
+      "solutions": 6,
+      "solver_total_solutions": 6,
+      "recovered": true,
+      "reference_check_failures": 0
+    },
+    {
+      "id": "sub1",
+      "kind": "sub",
+      "w": 8,
+      "p": 11,
+      "x_true": 65,
+      "shifts_true": [
+        0,
+        0
+      ],
+      "solutions": 24,
+      "solver_total_solutions": 24,
+      "recovered": true,
+      "reference_check_failures": 0
+    },
+    {
+      "id": "sub2",
+      "kind": "sub",
+      "w": 7,
+      "p": 12,
+      "x_true": 38,
+      "shifts_true": [
+        0,
+        0
+      ],
+      "solutions": 2,
+      "solver_total_solutions": 2,
+      "recovered": true,
+      "reference_check_failures": 0
+    },
+    {
+      "id": "sub3",
+      "kind": "sub",
+      "w": 11,
+      "p": 10,
+      "x_true": 63,
+      "shifts_true": [
+        0,
+        0
+      ],
+      "solutions": 4320,
+      "solver_total_solutions": 4320,
+      "recovered": true,
+      "reference_check_failures": 0
+    },
+    {
+      "id": "del0",
+      "kind": "del",
+      "w": 6,
+      "p": 10,
+      "x_true": 79,
+      "shifts_true": [
+        0,
+        1
+      ],
+      "solutions": 16,
+      "solver_total_solutions": 16,
+      "recovered": true,
+      "reference_check_failures": 0
+    },
+    {
+      "id": "del1",
+      "kind": "del",
+      "w": 12,
+      "p": 7,
+      "x_true": 78,
+      "shifts_true": [
+        0,
+        0
+      ],
+      "solutions": 10080,
+      "solver_total_solutions": 10080,
+      "recovered": true,
+      "reference_check_failures": 0
+    },
+    {
+      "id": "del2",
+      "kind": "del",
+      "w": 8,
+      "p": 8,
+      "x_true": 41,
+      "shifts_true": [
+        0,
+        1
+      ],
+      "solutions": 24,
+      "solver_total_solutions": 24,
+      "recovered": true,
+      "reference_check_failures": 0
+    },
+    {
+      "id": "del3",
+      "kind": "del",
+      "w": 6,
+      "p": 9,
+      "x_true": 34,
+      "shifts_true": [
+        1,
+        1
+      ],
+      "solutions": 9,
+      "solver_total_solutions": 9,
+      "recovered": true,
+      "reference_check_failures": 0
+    },
+    {
+      "id": "ins0",
+      "kind": "ins",
+      "w": 7,
+      "p": 3,
+      "x_true": 67,
+      "shifts_true": [
+        -1,
+        -1
+      ],
+      "solutions": 8,
+      "solver_total_solutions": 8,
+      "recovered": true,
+      "reference_check_failures": 0
+    },
+    {
+      "id": "ins1",
+      "kind": "ins",
+      "w": 7,
+      "p": 10,
+      "x_true": 23,
+      "shifts_true": [
+        0,
+        0
+      ],
+      "solutions": 1,
+      "solver_total_solutions": 1,
+      "recovered": true,
+      "reference_check_failures": 0
+    },
+    {
+      "id": "ins2",
+      "kind": "ins",
+      "w": 13,
+      "p": 4,
+      "x_true": 95,
+      "shifts_true": [
+        0,
+        -1
+      ],
+      "solutions": 129600,
+      "solver_total_solutions": 129600,
+      "recovered": true,
+      "reference_check_failures": 0
+    },
+    {
+      "id": "ins3",
+      "kind": "ins",
+      "w": 10,
+      "p": 11,
+      "x_true": 80,
+      "shifts_true": [
+        0,
+        0
+      ],
+      "solutions": 5,
+      "solver_total_solutions": 5,
+      "recovered": true,
+      "reference_check_failures": 0
+    }
+  ]
+}

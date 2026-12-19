@@ -1,0 +1,138 @@
+{
+  "part_a": {
+    "part": "A: M-138-A Strip Cipher (offset +1) Null vs K4 Statistical Audit",
+    "elapsed_sec": 0.5,
+    "n_perms_tested": 1744,
+    "by_n_strips": [
+      {
+        "n_strips": 1,
+        "null_feasible_rate": 0.0,
+        "k4_feasible_count": 0,
+        "k4_feasible_rate": 0.0,
+        "ratio_k4_to_null": null,
+        "k4_with_edge_confirmations": 0,
+        "max_edge_confirmations": 0,
+        "best_perm": ""
+      },
+      {
+        "n_strips": 2,
+        "null_feasible_rate": 0.0,
+        "k4_feasible_count": 0,
+        "k4_feasible_rate": 0.0,
+        "ratio_k4_to_null": null,
+        "k4_with_edge_confirmations": 0,
+        "max_edge_confirmations": 0,
+        "best_perm": ""
+      },
+      {
+        "n_strips": 3,
+        "null_feasible_rate": 0.0,
+        "k4_feasible_count": 0,
+        "k4_feasible_rate": 0.0,
+        "ratio_k4_to_null": null,
+        "k4_with_edge_confirmations": 0,
+        "max_edge_confirmations": 0,
+        "best_perm": ""
+      },
+      {
+        "n_strips": 4,
+        "null_feasible_rate": 0.0,
+        "k4_feasible_count": 0,
+        "k4_feasible_rate": 0.0,
+        "ratio_k4_to_null": null,
+        "k4_with_edge_confirmations": 0,
+        "max_edge_confirmations": 0,
+        "best_perm": ""
+      },
+      {
+        "n_strips": 5,
+        "null_feasible_rate": 0.0,
+        "k4_feasible_count": 0,
+        "k4_feasible_rate": 0.0,
+        "ratio_k4_to_null": null,
+        "k4_with_edge_confirmations": 0,
+        "max_edge_confirmations": 0,
+        "best_perm": ""
+      },
+      {
+        "n_strips": 6,
+        "null_feasible_rate": 0.0775,
+        "k4_feasible_count": 147,
+        "k4_feasible_rate": 0.0843,
+        "ratio_k4_to_null": 1.09,
+        "k4_with_edge_confirmations": 0,
+        "max_edge_confirmations": 0,
+        "best_perm": ""
+      },
+      {
+        "n_strips": 7,
+        "null_feasible_rate": 0.103,
+        "k4_feasible_count": 185,
+        "k4_feasible_rate": 0.1061,
+        "ratio_k4_to_null": 1.03,
+        "k4_with_edge_confirmations": 0,
+        "max_edge_confirmations": 0,
+        "best_perm": ""
+      },
+      {
+        "n_strips": 8,
+        "null_feasible_rate": 0.1155,
+        "k4_feasible_count": 153,
+        "k4_feasible_rate": 0.0877,
+        "ratio_k4_to_null": 0.76,
+        "k4_with_edge_confirmations": 0,
+        "max_edge_confirmations": 0,
+        "best_perm": ""
+      },
+      {
+        "n_strips": 9,
+        "null_feasible_rate": 0.0,
+        "k4_feasible_count": 0,
+        "k4_feasible_rate": 0.0,
+        "ratio_k4_to_null": null,
+        "k4_with_edge_confirmations": 0,
+        "max_edge_confirmations": 0,
+        "best_perm": ""
+      },
+      {
+        "n_strips": 10,
+        "null_feasible_rate": 0.176,
+        "k4_feasible_count": 210,
+        "k4_feasible_rate": 0.1204,
+        "ratio_k4_to_null": 0.68,
+        "k4_with_edge_confirmations": 0,
+        "max_edge_confirmations": 0,
+        "best_perm": ""
+      },
+      {
+        "n_strips": 12,
+        "null_feasible_rate": 0.234,
+        "k4_feasible_count": 248,
+        "k4_feasible_rate": 0.1422,
+        "ratio_k4_to_null": 0.61,
+        "k4_with_edge_confirmations": 0,
+        "max_edge_confirmations": 0,
+        "best_perm": ""
+      }
+    ]
+  },
+  "part_b": {
+    "part": "B: Reverse 2-Stage (PT/CT Autokey L=1..9 -> 11,872 Columnar/Weltzeituhr Trans)",
+    "elapsed_sec": 0.1,
+    "n_perms": 11872,
+    "total_evals": 1282176,
+    "perfect_hits": [],
+    "best_pt_autokey": {
+      "hits": 4,
+      "total": 6,
+      "ratio": 0.6667,
+      "desc": "KRY/var/L=9 + col_w7_(6, 2, 3, 4, 0, 5, 1)_dec"
+    },
+    "best_ct_autokey": {
+      "hits": 5,
+      "total": 10,
+      "ratio": 0.5,
+      "desc": "STD/beau/L=7 + col_w7_(6, 0, 3, 1, 2, 4, 5)_enc"
+    }
+  }
+}

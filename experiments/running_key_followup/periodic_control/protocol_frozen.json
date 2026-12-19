@@ -1,0 +1,36 @@
+{
+  "protocol_version": "1.0",
+  "frozen_at_utc": "2026-12-07T00:35:49.147500+00:00",
+  "predeclared_model_menu": {
+    "tableaux_6": [
+      "STD/vigenere",
+      "STD/beaufort",
+      "STD/variant",
+      "KRYPTOS/vigenere",
+      "KRYPTOS/beaufort",
+      "KRYPTOS/variant"
+    ],
+    "H_RK": "External Markov-1 English running key (6 tableaux)",
+    "H_PER_eng": "Periodic key p in 5..20 with disjoint Markov-1 English key prior (6 x 16 = 96 models)",
+    "H_PER_uni": "Periodic key p in 5..20 with phase-invariant uniform key prior 26^-p (6 x 16 = 96 models)",
+    "H_AK_eng": "Plaintext-autokey L in 5..20 with Markov-1 English primer prior (6 x 16 = 96 models)",
+    "H_NULL": "Uniform random key (-97 ln 26 nats)",
+    "extension_H_PER_RESET": "1-breakpoint phase-reset periodic key p in 5..11 marginalized over 87 valid breakpoints outside BC interior"
+  },
+  "counts": {
+    "main_4way": 144,
+    "decay_curve": 240,
+    "reset_extension": 96,
+    "k4_shuffles": 30
+  },
+  "frozen_hashes_sha256": {
+    "periodic_models_py": "33890a48dca104c26e1aa1124a534d0c8389dfde954449f7ffa9636c612af165",
+    "lm_bigram_npz": "1712a22c7d2fb58d9a8fe45bdd9203e246ceeff25ecbba56486a644220ab2c50",
+    "public_main_tsv": "d2a08189992c745fced342c819fd9d556c1c0d5bda09c23b8fdc1e39b2a315ae",
+    "truth_main_json": "c0939065120d0a4eab115a2ad21192997444f9775b0f33df910040f565c13276",
+    "public_decay_tsv": "8d55dd6c5c6169956ce7425fc8c614f2240011e38d0cc7c6dbec05c6315d0c52",
+    "truth_decay_json": "211b871beed9d6681fb711a46b507e6b7d3191c8b7ab966852916592568dcdd0",
+    "public_reset_tsv": "539dbe1cf7001d413d518b8a5d27f4e2fde07baf36697c97fd63ddcb497c8bfc",
+    "truth_reset_json": "f2bd258db7036ac99d55c8f6b771fa04089109dd1cfc1f4c0dc330fad250585f"
+  }
+}

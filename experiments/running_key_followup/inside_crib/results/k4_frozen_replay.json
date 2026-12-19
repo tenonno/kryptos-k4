@@ -1,0 +1,3885 @@
+{
+  "replayed_at_utc": "2026-12-07T00:56:46.791074+00:00",
+  "protocol_frozen_at_utc": "2026-12-07T00:54:28.456872+00:00",
+  "public_tsv_sha256": "b2c93f9f8f992895148e285000df202827e083195f8f9b9aa4090042afd87180",
+  "benchmark_compute_sec": 50.02,
+  "k4_replay_and_shuffles_sec": 0.87,
+  "real_k4": {
+    "log_p_null": -280.1963022698475,
+    "by_mode": {
+      "vigenere": {
+        "log_p_rk": -325.83809334825276,
+        "bf_rk_vs_null": -45.64179107840528,
+        "clean_bc_mra_feasible": false,
+        "clean_bc_mra_log_p": null,
+        "uncond_anch_eng": {
+          "feasible": false,
+          "log_p": null,
+          "bf_vs_null": null,
+          "feasible_trajectories": 0,
+          "skipped_high_u_trajectories": 0,
+          "per_p_logp": {
+            "5": null,
+            "6": null,
+            "7": null,
+            "8": null
+          },
+          "p_post": null,
+          "rc_post": null,
+          "rin_post": null,
+          "rpos_post": null
+        },
+        "uncond_anch_uni": {
+          "feasible": false,
+          "log_p": null,
+          "bf_vs_null": null,
+          "feasible_trajectories": 0,
+          "skipped_high_u_trajectories": 0
+        },
+        "uncond_free_eng": {
+          "feasible": false,
+          "log_p": null,
+          "bf_vs_null": null,
+          "feasible_trajectories": 0,
+          "skipped_high_u_trajectories": 0,
+          "p_post": null,
+          "rc_post": null,
+          "rin_post": null
+        }
+      },
+      "variant": {
+        "log_p_rk": -353.14309547457856,
+        "bf_rk_vs_null": -72.94679320473108,
+        "clean_bc_mra_feasible": false,
+        "clean_bc_mra_log_p": null,
+        "uncond_anch_eng": {
+          "feasible": false,
+          "log_p": null,
+          "bf_vs_null": null,
+          "feasible_trajectories": 0,
+          "skipped_high_u_trajectories": 0,
+          "per_p_logp": {
+            "5": null,
+            "6": null,
+            "7": null,
+            "8": null
+          },
+          "p_post": null,
+          "rc_post": null,
+          "rin_post": null,
+          "rpos_post": null
+        },
+        "uncond_anch_uni": {
+          "feasible": false,
+          "log_p": null,
+          "bf_vs_null": null,
+          "feasible_trajectories": 0,
+          "skipped_high_u_trajectories": 0
+        },
+        "uncond_free_eng": {
+          "feasible": false,
+          "log_p": null,
+          "bf_vs_null": null,
+          "feasible_trajectories": 0,
+          "skipped_high_u_trajectories": 0,
+          "p_post": null,
+          "rc_post": null,
+          "rin_post": null
+        }
+      },
+      "beaufort": {
+        "log_p_rk": -329.4337706505225,
+        "bf_rk_vs_null": -49.23746838067501,
+        "clean_bc_mra_feasible": false,
+        "clean_bc_mra_log_p": null,
+        "uncond_anch_eng": {
+          "feasible": false,
+          "log_p": null,
+          "bf_vs_null": null,
+          "feasible_trajectories": 0,
+          "skipped_high_u_trajectories": 0,
+          "per_p_logp": {
+            "5": null,
+            "6": null,
+            "7": null,
+            "8": null
+          },
+          "p_post": null,
+          "rc_post": null,
+          "rin_post": null,
+          "rpos_post": null
+        },
+        "uncond_anch_uni": {
+          "feasible": false,
+          "log_p": null,
+          "bf_vs_null": null,
+          "feasible_trajectories": 0,
+          "skipped_high_u_trajectories": 0
+        },
+        "uncond_free_eng": {
+          "feasible": false,
+          "log_p": null,
+          "bf_vs_null": null,
+          "feasible_trajectories": 0,
+          "skipped_high_u_trajectories": 0,
+          "p_post": null,
+          "rc_post": null,
+          "rin_post": null
+        }
+      }
+    }
+  },
+  "matched_k4_shuffles_n": 30,
+  "matched_k4_shuffles": [
+    {
+      "log_p_null": -280.1963022698475,
+      "by_mode": {
+        "vigenere": {
+          "log_p_rk": -332.916221047461,
+          "bf_rk_vs_null": -52.71991877761354,
+          "clean_bc_mra_feasible": false,
+          "clean_bc_mra_log_p": null,
+          "uncond_anch_eng": {
+            "feasible": false,
+            "log_p": null,
+            "bf_vs_null": null,
+            "feasible_trajectories": 0,
+            "skipped_high_u_trajectories": 0,
+            "per_p_logp": {
+              "5": null,
+              "6": null,
+              "7": null,
+              "8": null
+            },
+            "p_post": null,
+            "rc_post": null,
+            "rin_post": null,
+            "rpos_post": null
+          },
+          "uncond_anch_uni": {
+            "feasible": false,
+            "log_p": null,
+            "bf_vs_null": null,
+            "feasible_trajectories": 0,
+            "skipped_high_u_trajectories": 0
+          },
+          "uncond_free_eng": {
+            "feasible": false,
+            "log_p": null,
+            "bf_vs_null": null,
+            "feasible_trajectories": 0,
+            "skipped_high_u_trajectories": 0,
+            "p_post": null,
+            "rc_post": null,
+            "rin_post": null
+          }
+        },
+        "variant": {
+          "log_p_rk": -348.1818791462199,
+          "bf_rk_vs_null": -67.98557687637242,
+          "clean_bc_mra_feasible": false,
+          "clean_bc_mra_log_p": null,
+          "uncond_anch_eng": {
+            "feasible": false,
+            "log_p": null,
+            "bf_vs_null": null,
+            "feasible_trajectories": 0,
+            "skipped_high_u_trajectories": 0,
+            "per_p_logp": {
+              "5": null,
+              "6": null,
+              "7": null,
+              "8": null
+            },
+            "p_post": null,
+            "rc_post": null,
+            "rin_post": null,
+            "rpos_post": null
+          },
+          "uncond_anch_uni": {
+            "feasible": false,
+            "log_p": null,
+            "bf_vs_null": null,
+            "feasible_trajectories": 0,
+            "skipped_high_u_trajectories": 0
+          },
+          "uncond_free_eng": {
+            "feasible": false,
+            "log_p": null,
+            "bf_vs_null": null,
+            "feasible_trajectories": 0,
+            "skipped_high_u_trajectories": 0,
+            "p_post": null,
+            "rc_post": null,
+            "rin_post": null
+          }
+        },
+        "beaufort": {
+          "log_p_rk": -354.8494904922328,
+          "bf_rk_vs_null": -74.65318822238532,
+          "clean_bc_mra_feasible": false,
+          "clean_bc_mra_log_p": null,
+          "uncond_anch_eng": {
+            "feasible": false,
+            "log_p": null,
+            "bf_vs_null": null,
+            "feasible_trajectories": 0,
+            "skipped_high_u_trajectories": 0,
+            "per_p_logp": {
+              "5": null,
+              "6": null,
+              "7": null,
+              "8": null
+            },
+            "p_post": null,
+            "rc_post": null,
+            "rin_post": null,
+            "rpos_post": null
+          },
+          "uncond_anch_uni": {
+            "feasible": false,
+            "log_p": null,
+            "bf_vs_null": null,
+            "feasible_trajectories": 0,
+            "skipped_high_u_trajectories": 0
+          },
+          "uncond_free_eng": {
+            "feasible": false,
+            "log_p": null,
+            "bf_vs_null": null,
+            "feasible_trajectories": 0,
+            "skipped_high_u_trajectories": 0,
+            "p_post": null,
+            "rc_post": null,
+            "rin_post": null
+          }
+        }
+      }
+    },
+    {
+      "log_p_null": -280.1963022698475,
+      "by_mode": {
+        "vigenere": {
+          "log_p_rk": -334.4629918900574,
+          "bf_rk_vs_null": -54.266689620209945,
+          "clean_bc_mra_feasible": false,
+          "clean_bc_mra_log_p": null,
+          "uncond_anch_eng": {
+            "feasible": false,
+            "log_p": null,
+            "bf_vs_null": null,
+            "feasible_trajectories": 0,
+            "skipped_high_u_trajectories": 0,
+            "per_p_logp": {
+              "5": null,
+              "6": null,
+              "7": null,
+              "8": null
+            },
+            "p_post": null,
+            "rc_post": null,
+            "rin_post": null,
+            "rpos_post": null
+          },
+          "uncond_anch_uni": {
+            "feasible": false,
+            "log_p": null,
+            "bf_vs_null": null,
+            "feasible_trajectories": 0,
+            "skipped_high_u_trajectories": 0
+          },
+          "uncond_free_eng": {
+            "feasible": false,
+            "log_p": null,
+            "bf_vs_null": null,
+            "feasible_trajectories": 0,
+            "skipped_high_u_trajectories": 0,
+            "p_post": null,
+            "rc_post": null,
+            "rin_post": null
+          }
+        },
+        "variant": {
+          "log_p_rk": -340.4274777177715,
+          "bf_rk_vs_null": -60.231175447924045,
+          "clean_bc_mra_feasible": false,
+          "clean_bc_mra_log_p": null,
+          "uncond_anch_eng": {
+            "feasible": false,
+            "log_p": null,
+            "bf_vs_null": null,
+            "feasible_trajectories": 0,
+            "skipped_high_u_trajectories": 0,
+            "per_p_logp": {
+              "5": null,
+              "6": null,
+              "7": null,
+              "8": null
+            },
+            "p_post": null,
+            "rc_post": null,
+            "rin_post": null,
+            "rpos_post": null
+          },
+          "uncond_anch_uni": {
+            "feasible": false,
+            "log_p": null,
+            "bf_vs_null": null,
+            "feasible_trajectories": 0,
+            "skipped_high_u_trajectories": 0
+          },
+          "uncond_free_eng": {
+            "feasible": false,
+            "log_p": null,
+            "bf_vs_null": null,
+            "feasible_trajectories": 0,
+            "skipped_high_u_trajectories": 0,
+            "p_post": null,
+            "rc_post": null,
+            "rin_post": null
+          }
+        },
+        "beaufort": {
+          "log_p_rk": -334.73024614112063,
+          "bf_rk_vs_null": -54.53394387127315,
+          "clean_bc_mra_feasible": false,
+          "clean_bc_mra_log_p": null,
+          "uncond_anch_eng": {
+            "feasible": false,
+            "log_p": null,
+            "bf_vs_null": null,
+            "feasible_trajectories": 0,
+            "skipped_high_u_trajectories": 0,
+            "per_p_logp": {
+              "5": null,
+              "6": null,
+              "7": null,
+              "8": null
+            },
+            "p_post": null,
+            "rc_post": null,
+            "rin_post": null,
+            "rpos_post": null
+          },
+          "uncond_anch_uni": {
+            "feasible": false,
+            "log_p": null,
+            "bf_vs_null": null,
+            "feasible_trajectories": 0,
+            "skipped_high_u_trajectories": 0
+          },
+          "uncond_free_eng": {
+            "feasible": false,
+            "log_p": null,
+            "bf_vs_null": null,
+            "feasible_trajectories": 0,
+            "skipped_high_u_trajectories": 0,
+            "p_post": null,
+            "rc_post": null,
+            "rin_post": null
+          }
+        }
+      }
+    },
+    {
+      "log_p_null": -280.1963022698475,
+      "by_mode": {
+        "vigenere": {
+          "log_p_rk": -329.77108061529304,
+          "bf_rk_vs_null": -49.574778345445566,
+          "clean_bc_mra_feasible": false,
+          "clean_bc_mra_log_p": null,
+          "uncond_anch_eng": {
+            "feasible": false,
+            "log_p": null,
+            "bf_vs_null": null,
+            "feasible_trajectories": 0,
+            "skipped_high_u_trajectories": 0,
+            "per_p_logp": {
+              "5": null,
+              "6": null,
+              "7": null,
+              "8": null
+            },
+            "p_post": null,
+            "rc_post": null,
+            "rin_post": null,
+            "rpos_post": null
+          },
+          "uncond_anch_uni": {
+            "feasible": false,
+            "log_p": null,
+            "bf_vs_null": null,
+            "feasible_trajectories": 0,
+            "skipped_high_u_trajectories": 0
+          },
+          "uncond_free_eng": {
+            "feasible": false,
+            "log_p": null,
+            "bf_vs_null": null,
+            "feasible_trajectories": 0,
+            "skipped_high_u_trajectories": 0,
+            "p_post": null,
+            "rc_post": null,
+            "rin_post": null
+          }
+        },
+        "variant": {
+          "log_p_rk": -331.51578902554223,
+          "bf_rk_vs_null": -51.319486755694754,
+          "clean_bc_mra_feasible": false,
+          "clean_bc_mra_log_p": null,
+          "uncond_anch_eng": {
+            "feasible": false,
+            "log_p": null,
+            "bf_vs_null": null,
+            "feasible_trajectories": 0,
+            "skipped_high_u_trajectories": 0,
+            "per_p_logp": {
+              "5": null,
+              "6": null,
+              "7": null,
+              "8": null
+            },
+            "p_post": null,
+            "rc_post": null,
+            "rin_post": null,
+            "rpos_post": null
+          },
+          "uncond_anch_uni": {
+            "feasible": false,
+            "log_p": null,
+            "bf_vs_null": null,
+            "feasible_trajectories": 0,
+            "skipped_high_u_trajectories": 0
+          },
+          "uncond_free_eng": {
+            "feasible": false,
+            "log_p": null,
+            "bf_vs_null": null,
+            "feasible_trajectories": 0,
+            "skipped_high_u_trajectories": 0,
+            "p_post": null,
+            "rc_post": null,
+            "rin_post": null
+          }
+        },
+        "beaufort": {
+          "log_p_rk": -347.33090345497186,
+          "bf_rk_vs_null": -67.13460118512438,
+          "clean_bc_mra_feasible": false,
+          "clean_bc_mra_log_p": null,
+          "uncond_anch_eng": {
+            "feasible": false,
+            "log_p": null,
+            "bf_vs_null": null,
+            "feasible_trajectories": 0,
+            "skipped_high_u_trajectories": 0,
+            "per_p_logp": {
+              "5": null,
+              "6": null,
+              "7": null,
+              "8": null
+            },
+            "p_post": null,
+            "rc_post": null,
+            "rin_post": null,
+            "rpos_post": null
+          },
+          "uncond_anch_uni": {
+            "feasible": false,
+            "log_p": null,
+            "bf_vs_null": null,
+            "feasible_trajectories": 0,
+            "skipped_high_u_trajectories": 0
+          },
+          "uncond_free_eng": {
+            "feasible": false,
+            "log_p": null,
+            "bf_vs_null": null,
+            "feasible_trajectories": 0,
+            "skipped_high_u_trajectories": 0,
+            "p_post": null,
+            "rc_post": null,
+            "rin_post": null
+          }
+        }
+      }
+    },
+    {
+      "log_p_null": -280.1963022698475,
+      "by_mode": {
+        "vigenere": {
+          "log_p_rk": -329.90276622239276,
+          "bf_rk_vs_null": -49.70646395254528,
+          "clean_bc_mra_feasible": false,
+          "clean_bc_mra_log_p": null,
+          "uncond_anch_eng": {
+            "feasible": false,
+            "log_p": null,
+            "bf_vs_null": null,
+            "feasible_trajectories": 0,
+            "skipped_high_u_trajectories": 0,
+            "per_p_logp": {
+              "5": null,
+              "6": null,
+              "7": null,
+              "8": null
+            },
+            "p_post": null,
+            "rc_post": null,
+            "rin_post": null,
+            "rpos_post": null
+          },
+          "uncond_anch_uni": {
+            "feasible": false,
+            "log_p": null,
+            "bf_vs_null": null,
+            "feasible_trajectories": 0,
+            "skipped_high_u_trajectories": 0
+          },
+          "uncond_free_eng": {
+            "feasible": false,
+            "log_p": null,
+            "bf_vs_null": null,
+            "feasible_trajectories": 0,
+            "skipped_high_u_trajectories": 0,
+            "p_post": null,
+            "rc_post": null,
+            "rin_post": null
+          }
+        },
+        "variant": {
+          "log_p_rk": -353.8638003401356,
+          "bf_rk_vs_null": -73.6674980702881,
+          "clean_bc_mra_feasible": false,
+          "clean_bc_mra_log_p": null,
+          "uncond_anch_eng": {
+            "feasible": false,
+            "log_p": null,
+            "bf_vs_null": null,
+            "feasible_trajectories": 0,
+            "skipped_high_u_trajectories": 0,
+            "per_p_logp": {
+              "5": null,
+              "6": null,
+              "7": null,
+              "8": null
+            },
+            "p_post": null,
+            "rc_post": null,
+            "rin_post": null,
+            "rpos_post": null
+          },
+          "uncond_anch_uni": {
+            "feasible": false,
+            "log_p": null,
+            "bf_vs_null": null,
+            "feasible_trajectories": 0,
+            "skipped_high_u_trajectories": 0
+          },
+          "uncond_free_eng": {
+            "feasible": false,
+            "log_p": null,
+            "bf_vs_null": null,
+            "feasible_trajectories": 0,
+            "skipped_high_u_trajectories": 0,
+            "p_post": null,
+            "rc_post": null,
+            "rin_post": null
+          }
+        },
+        "beaufort": {
+          "log_p_rk": -334.40972664388465,
+          "bf_rk_vs_null": -54.213424374037174,
+          "clean_bc_mra_feasible": false,
+          "clean_bc_mra_log_p": null,
+          "uncond_anch_eng": {
+            "feasible": false,
+            "log_p": null,
+            "bf_vs_null": null,
+            "feasible_trajectories": 0,
+            "skipped_high_u_trajectories": 0,
+            "per_p_logp": {
+              "5": null,
+              "6": null,
+              "7": null,
+              "8": null
+            },
+            "p_post": null,
+            "rc_post": null,
+            "rin_post": null,
+            "rpos_post": null
+          },
+          "uncond_anch_uni": {
+            "feasible": false,
+            "log_p": null,
+            "bf_vs_null": null,
+            "feasible_trajectories": 0,
+            "skipped_high_u_trajectories": 0
+          },
+          "uncond_free_eng": {
+            "feasible": false,
+            "log_p": null,
+            "bf_vs_null": null,
+            "feasible_trajectories": 0,
+            "skipped_high_u_trajectories": 0,
+            "p_post": null,
+            "rc_post": null,
+            "rin_post": null
+          }
+        }
+      }
+    },
+    {
+      "log_p_null": -280.1963022698475,
+      "by_mode": {
+        "vigenere": {
+          "log_p_rk": -326.47574797446424,
+          "bf_rk_vs_null": -46.27944570461676,
+          "clean_bc_mra_feasible": false,
+          "clean_bc_mra_log_p": null,
+          "uncond_anch_eng": {
+            "feasible": false,
+            "log_p": null,
+            "bf_vs_null": null,
+            "feasible_trajectories": 0,
+            "skipped_high_u_trajectories": 0,
+            "per_p_logp": {
+              "5": null,
+              "6": null,
+              "7": null,
+              "8": null
+            },
+            "p_post": null,
+            "rc_post": null,
+            "rin_post": null,
+            "rpos_post": null
+          },
+          "uncond_anch_uni": {
+            "feasible": false,
+            "log_p": null,
+            "bf_vs_null": null,
+            "feasible_trajectories": 0,
+            "skipped_high_u_trajectories": 0
+          },
+          "uncond_free_eng": {
+            "feasible": false,
+            "log_p": null,
+            "bf_vs_null": null,
+            "feasible_trajectories": 0,
+            "skipped_high_u_trajectories": 0,
+            "p_post": null,
+            "rc_post": null,
+            "rin_post": null
+          }
+        },
+        "variant": {
+          "log_p_rk": -325.70137424107617,
+          "bf_rk_vs_null": -45.50507197122869,
+          "clean_bc_mra_feasible": false,
+          "clean_bc_mra_log_p": null,
+          "uncond_anch_eng": {
+            "feasible": false,
+            "log_p": null,
+            "bf_vs_null": null,
+            "feasible_trajectories": 0,
+            "skipped_high_u_trajectories": 0,
+            "per_p_logp": {
+              "5": null,
+              "6": null,
+              "7": null,
+              "8": null
+            },
+            "p_post": null,
+            "rc_post": null,
+            "rin_post": null,
+            "rpos_post": null
+          },
+          "uncond_anch_uni": {
+            "feasible": false,
+            "log_p": null,
+            "bf_vs_null": null,
+            "feasible_trajectories": 0,
+            "skipped_high_u_trajectories": 0
+          },
+          "uncond_free_eng": {
+            "feasible": false,
+            "log_p": null,
+            "bf_vs_null": null,
+            "feasible_trajectories": 0,
+            "skipped_high_u_trajectories": 0,
+            "p_post": null,
+            "rc_post": null,
+            "rin_post": null
+          }
+        },
+        "beaufort": {
+          "log_p_rk": -351.90930478766865,
+          "bf_rk_vs_null": -71.71300251782117,
+          "clean_bc_mra_feasible": false,
+          "clean_bc_mra_log_p": null,
+          "uncond_anch_eng": {
+            "feasible": false,
+            "log_p": null,
+            "bf_vs_null": null,
+            "feasible_trajectories": 0,
+            "skipped_high_u_trajectories": 0,
+            "per_p_logp": {
+              "5": null,
+              "6": null,
+              "7": null,
+              "8": null
+            },
+            "p_post": null,
+            "rc_post": null,
+            "rin_post": null,
+            "rpos_post": null
+          },
+          "uncond_anch_uni": {
+            "feasible": false,
+            "log_p": null,
+            "bf_vs_null": null,
+            "feasible_trajectories": 0,
+            "skipped_high_u_trajectories": 0
+          },
+          "uncond_free_eng": {
+            "feasible": false,
+            "log_p": null,
+            "bf_vs_null": null,
+            "feasible_trajectories": 0,
+            "skipped_high_u_trajectories": 0,
+            "p_post": null,
+            "rc_post": null,
+            "rin_post": null
+          }
+        }
+      }
+    },
+    {
+      "log_p_null": -280.1963022698475,
+      "by_mode": {
+        "vigenere": {
+          "log_p_rk": -339.7223406700219,
+          "bf_rk_vs_null": -59.5260384001744,
+          "clean_bc_mra_feasible": false,
+          "clean_bc_mra_log_p": null,
+          "uncond_anch_eng": {
+            "feasible": false,
+            "log_p": null,
+            "bf_vs_null": null,
+            "feasible_trajectories": 0,
+            "skipped_high_u_trajectories": 0,
+            "per_p_logp": {
+              "5": null,
+              "6": null,
+              "7": null,
+              "8": null
+            },
+            "p_post": null,
+            "rc_post": null,
+            "rin_post": null,
+            "rpos_post": null
+          },
+          "uncond_anch_uni": {
+            "feasible": false,
+            "log_p": null,
+            "bf_vs_null": null,
+            "feasible_trajectories": 0,
+            "skipped_high_u_trajectories": 0
+          },
+          "uncond_free_eng": {
+            "feasible": false,
+            "log_p": null,
+            "bf_vs_null": null,
+            "feasible_trajectories": 0,
+            "skipped_high_u_trajectories": 0,
+            "p_post": null,
+            "rc_post": null,
+            "rin_post": null
+          }
+        },
+        "variant": {
+          "log_p_rk": -341.8777238457271,
+          "bf_rk_vs_null": -61.6814215758796,
+          "clean_bc_mra_feasible": false,
+          "clean_bc_mra_log_p": null,
+          "uncond_anch_eng": {
+            "feasible": false,
+            "log_p": null,
+            "bf_vs_null": null,
+            "feasible_trajectories": 0,
+            "skipped_high_u_trajectories": 0,
+            "per_p_logp": {
+              "5": null,
+              "6": null,
+              "7": null,
+              "8": null
+            },
+            "p_post": null,
+            "rc_post": null,
+            "rin_post": null,
+            "rpos_post": null
+          },
+          "uncond_anch_uni": {
+            "feasible": false,
+            "log_p": null,
+            "bf_vs_null": null,
+            "feasible_trajectories": 0,
+            "skipped_high_u_trajectories": 0
+          },
+          "uncond_free_eng": {
+            "feasible": false,
+            "log_p": null,
+            "bf_vs_null": null,
+            "feasible_trajectories": 0,
+            "skipped_high_u_trajectories": 0,
+            "p_post": null,
+            "rc_post": null,
+            "rin_post": null
+          }
+        },
+        "beaufort": {
+          "log_p_rk": -352.69818890580933,
+          "bf_rk_vs_null": -72.50188663596185,
+          "clean_bc_mra_feasible": false,
+          "clean_bc_mra_log_p": null,
+          "uncond_anch_eng": {
+            "feasible": false,
+            "log_p": null,
+            "bf_vs_null": null,
+            "feasible_trajectories": 0,
+            "skipped_high_u_trajectories": 0,
+            "per_p_logp": {
+              "5": null,
+              "6": null,
+              "7": null,
+              "8": null
+            },
+            "p_post": null,
+            "rc_post": null,
+            "rin_post": null,
+            "rpos_post": null
+          },
+          "uncond_anch_uni": {
+            "feasible": false,
+            "log_p": null,
+            "bf_vs_null": null,
+            "feasible_trajectories": 0,
+            "skipped_high_u_trajectories": 0
+          },
+          "uncond_free_eng": {
+            "feasible": false,
+            "log_p": null,
+            "bf_vs_null": null,
+            "feasible_trajectories": 0,
+            "skipped_high_u_trajectories": 0,
+            "p_post": null,
+            "rc_post": null,
+            "rin_post": null
+          }
+        }
+      }
+    },
+    {
+      "log_p_null": -280.1963022698475,
+      "by_mode": {
+        "vigenere": {
+          "log_p_rk": -333.2857471002216,
+          "bf_rk_vs_null": -53.089444830374134,
+          "clean_bc_mra_feasible": false,
+          "clean_bc_mra_log_p": null,
+          "uncond_anch_eng": {
+            "feasible": false,
+            "log_p": null,
+            "bf_vs_null": null,
+            "feasible_trajectories": 0,
+            "skipped_high_u_trajectories": 0,
+            "per_p_logp": {
+              "5": null,
+              "6": null,
+              "7": null,
+              "8": null
+            },
+            "p_post": null,
+            "rc_post": null,
+            "rin_post": null,
+            "rpos_post": null
+          },
+          "uncond_anch_uni": {
+            "feasible": false,
+            "log_p": null,
+            "bf_vs_null": null,
+            "feasible_trajectories": 0,
+            "skipped_high_u_trajectories": 0
+          },
+          "uncond_free_eng": {
+            "feasible": false,
+            "log_p": null,
+            "bf_vs_null": null,
+            "feasible_trajectories": 0,
+            "skipped_high_u_trajectories": 0,
+            "p_post": null,
+            "rc_post": null,
+            "rin_post": null
+          }
+        },
+        "variant": {
+          "log_p_rk": -334.91566108911417,
+          "bf_rk_vs_null": -54.71935881926669,
+          "clean_bc_mra_feasible": false,
+          "clean_bc_mra_log_p": null,
+          "uncond_anch_eng": {
+            "feasible": false,
+            "log_p": null,
+            "bf_vs_null": null,
+            "feasible_trajectories": 0,
+            "skipped_high_u_trajectories": 0,
+            "per_p_logp": {
+              "5": null,
+              "6": null,
+              "7": null,
+              "8": null
+            },
+            "p_post": null,
+            "rc_post": null,
+            "rin_post": null,
+            "rpos_post": null
+          },
+          "uncond_anch_uni": {
+            "feasible": false,
+            "log_p": null,
+            "bf_vs_null": null,
+            "feasible_trajectories": 0,
+            "skipped_high_u_trajectories": 0
+          },
+          "uncond_free_eng": {
+            "feasible": false,
+            "log_p": null,
+            "bf_vs_null": null,
+            "feasible_trajectories": 0,
+            "skipped_high_u_trajectories": 0,
+            "p_post": null,
+            "rc_post": null,
+            "rin_post": null
+          }
+        },
+        "beaufort": {
+          "log_p_rk": -359.7413676270007,
+          "bf_rk_vs_null": -79.54506535715325,
+          "clean_bc_mra_feasible": false,
+          "clean_bc_mra_log_p": null,
+          "uncond_anch_eng": {
+            "feasible": false,
+            "log_p": null,
+            "bf_vs_null": null,
+            "feasible_trajectories": 0,
+            "skipped_high_u_trajectories": 0,
+            "per_p_logp": {
+              "5": null,
+              "6": null,
+              "7": null,
+              "8": null
+            },
+            "p_post": null,
+            "rc_post": null,
+            "rin_post": null,
+            "rpos_post": null
+          },
+          "uncond_anch_uni": {
+            "feasible": false,
+            "log_p": null,
+            "bf_vs_null": null,
+            "feasible_trajectories": 0,
+            "skipped_high_u_trajectories": 0
+          },
+          "uncond_free_eng": {
+            "feasible": false,
+            "log_p": null,
+            "bf_vs_null": null,
+            "feasible_trajectories": 0,
+            "skipped_high_u_trajectories": 0,
+            "p_post": null,
+            "rc_post": null,
+            "rin_post": null
+          }
+        }
+      }
+    },
+    {
+      "log_p_null": -280.1963022698475,
+      "by_mode": {
+        "vigenere": {
+          "log_p_rk": -350.36769421372225,
+          "bf_rk_vs_null": -70.17139194387477,
+          "clean_bc_mra_feasible": false,
+          "clean_bc_mra_log_p": null,
+          "uncond_anch_eng": {
+            "feasible": false,
+            "log_p": null,
+            "bf_vs_null": null,
+            "feasible_trajectories": 0,
+            "skipped_high_u_trajectories": 0,
+            "per_p_logp": {
+              "5": null,
+              "6": null,
+              "7": null,
+              "8": null
+            },
+            "p_post": null,
+            "rc_post": null,
+            "rin_post": null,
+            "rpos_post": null
+          },
+          "uncond_anch_uni": {
+            "feasible": false,
+            "log_p": null,
+            "bf_vs_null": null,
+            "feasible_trajectories": 0,
+            "skipped_high_u_trajectories": 0
+          },
+          "uncond_free_eng": {
+            "feasible": false,
+            "log_p": null,
+            "bf_vs_null": null,
+            "feasible_trajectories": 0,
+            "skipped_high_u_trajectories": 0,
+            "p_post": null,
+            "rc_post": null,
+            "rin_post": null
+          }
+        },
+        "variant": {
+          "log_p_rk": -326.52813195792385,
+          "bf_rk_vs_null": -46.33182968807637,
+          "clean_bc_mra_feasible": false,
+          "clean_bc_mra_log_p": null,
+          "uncond_anch_eng": {
+            "feasible": false,
+            "log_p": null,
+            "bf_vs_null": null,
+            "feasible_trajectories": 0,
+            "skipped_high_u_trajectories": 0,
+            "per_p_logp": {
+              "5": null,
+              "6": null,
+              "7": null,
+              "8": null
+            },
+            "p_post": null,
+            "rc_post": null,
+            "rin_post": null,
+            "rpos_post": null
+          },
+          "uncond_anch_uni": {
+            "feasible": false,
+            "log_p": null,
+            "bf_vs_null": null,
+            "feasible_trajectories": 0,
+            "skipped_high_u_trajectories": 0
+          },
+          "uncond_free_eng": {
+            "feasible": false,
+            "log_p": null,
+            "bf_vs_null": null,
+            "feasible_trajectories": 0,
+            "skipped_high_u_trajectories": 0,
+            "p_post": null,
+            "rc_post": null,
+            "rin_post": null
+          }
+        },
+        "beaufort": {
+          "log_p_rk": -353.3365722048651,
+          "bf_rk_vs_null": -73.14026993501761,
+          "clean_bc_mra_feasible": false,
+          "clean_bc_mra_log_p": null,
+          "uncond_anch_eng": {
+            "feasible": false,
+            "log_p": null,
+            "bf_vs_null": null,
+            "feasible_trajectories": 0,
+            "skipped_high_u_trajectories": 0,
+            "per_p_logp": {
+              "5": null,
+              "6": null,
+              "7": null,
+              "8": null
+            },
+            "p_post": null,
+            "rc_post": null,
+            "rin_post": null,
+            "rpos_post": null
+          },
+          "uncond_anch_uni": {
+            "feasible": false,
+            "log_p": null,
+            "bf_vs_null": null,
+            "feasible_trajectories": 0,
+            "skipped_high_u_trajectories": 0
+          },
+          "uncond_free_eng": {
+            "feasible": false,
+            "log_p": null,
+            "bf_vs_null": null,
+            "feasible_trajectories": 0,
+            "skipped_high_u_trajectories": 0,
+            "p_post": null,
+            "rc_post": null,
+            "rin_post": null
+          }
+        }
+      }
+    },
+    {
+      "log_p_null": -280.1963022698475,
+      "by_mode": {
+        "vigenere": {
+          "log_p_rk": -350.3871427031262,
+          "bf_rk_vs_null": -70.19084043327871,
+          "clean_bc_mra_feasible": false,
+          "clean_bc_mra_log_p": null,
+          "uncond_anch_eng": {
+            "feasible": false,
+            "log_p": null,
+            "bf_vs_null": null,
+            "feasible_trajectories": 0,
+            "skipped_high_u_trajectories": 0,
+            "per_p_logp": {
+              "5": null,
+              "6": null,
+              "7": null,
+              "8": null
+            },
+            "p_post": null,
+            "rc_post": null,
+            "rin_post": null,
+            "rpos_post": null
+          },
+          "uncond_anch_uni": {
+            "feasible": false,
+            "log_p": null,
+            "bf_vs_null": null,
+            "feasible_trajectories": 0,
+            "skipped_high_u_trajectories": 0
+          },
+          "uncond_free_eng": {
+            "feasible": false,
+            "log_p": null,
+            "bf_vs_null": null,
+            "feasible_trajectories": 0,
+            "skipped_high_u_trajectories": 0,
+            "p_post": null,
+            "rc_post": null,
+            "rin_post": null
+          }
+        },
+        "variant": {
+          "log_p_rk": -329.2486120925413,
+          "bf_rk_vs_null": -49.052309822693815,
+          "clean_bc_mra_feasible": false,
+          "clean_bc_mra_log_p": null,
+          "uncond_anch_eng": {
+            "feasible": false,
+            "log_p": null,
+            "bf_vs_null": null,
+            "feasible_trajectories": 0,
+            "skipped_high_u_trajectories": 0,
+            "per_p_logp": {
+              "5": null,
+              "6": null,
+              "7": null,
+              "8": null
+            },
+            "p_post": null,
+            "rc_post": null,
+            "rin_post": null,
+            "rpos_post": null
+          },
+          "uncond_anch_uni": {
+            "feasible": false,
+            "log_p": null,
+            "bf_vs_null": null,
+            "feasible_trajectories": 0,
+            "skipped_high_u_trajectories": 0
+          },
+          "uncond_free_eng": {
+            "feasible": false,
+            "log_p": null,
+            "bf_vs_null": null,
+            "feasible_trajectories": 0,
+            "skipped_high_u_trajectories": 0,
+            "p_post": null,
+            "rc_post": null,
+            "rin_post": null
+          }
+        },
+        "beaufort": {
+          "log_p_rk": -348.13010247397324,
+          "bf_rk_vs_null": -67.93380020412576,
+          "clean_bc_mra_feasible": false,
+          "clean_bc_mra_log_p": null,
+          "uncond_anch_eng": {
+            "feasible": false,
+            "log_p": null,
+            "bf_vs_null": null,
+            "feasible_trajectories": 0,
+            "skipped_high_u_trajectories": 0,
+            "per_p_logp": {
+              "5": null,
+              "6": null,
+              "7": null,
+              "8": null
+            },
+            "p_post": null,
+            "rc_post": null,
+            "rin_post": null,
+            "rpos_post": null
+          },
+          "uncond_anch_uni": {
+            "feasible": false,
+            "log_p": null,
+            "bf_vs_null": null,
+            "feasible_trajectories": 0,
+            "skipped_high_u_trajectories": 0
+          },
+          "uncond_free_eng": {
+            "feasible": false,
+            "log_p": null,
+            "bf_vs_null": null,
+            "feasible_trajectories": 0,
+            "skipped_high_u_trajectories": 0,
+            "p_post": null,
+            "rc_post": null,
+            "rin_post": null
+          }
+        }
+      }
+    },
+    {
+      "log_p_null": -280.1963022698475,
+      "by_mode": {
+        "vigenere": {
+          "log_p_rk": -373.007520726842,
+          "bf_rk_vs_null": -92.81121845699454,
+          "clean_bc_mra_feasible": false,
+          "clean_bc_mra_log_p": null,
+          "uncond_anch_eng": {
+            "feasible": false,
+            "log_p": null,
+            "bf_vs_null": null,
+            "feasible_trajectories": 0,
+            "skipped_high_u_trajectories": 0,
+            "per_p_logp": {
+              "5": null,
+              "6": null,
+              "7": null,
+              "8": null
+            },
+            "p_post": null,
+            "rc_post": null,
+            "rin_post": null,
+            "rpos_post": null
+          },
+          "uncond_anch_uni": {
+            "feasible": false,
+            "log_p": null,
+            "bf_vs_null": null,
+            "feasible_trajectories": 0,
+            "skipped_high_u_trajectories": 0
+          },
+          "uncond_free_eng": {
+            "feasible": false,
+            "log_p": null,
+            "bf_vs_null": null,
+            "feasible_trajectories": 0,
+            "skipped_high_u_trajectories": 0,
+            "p_post": null,
+            "rc_post": null,
+            "rin_post": null
+          }
+        },
+        "variant": {
+          "log_p_rk": -334.43727437620066,
+          "bf_rk_vs_null": -54.24097210635318,
+          "clean_bc_mra_feasible": false,
+          "clean_bc_mra_log_p": null,
+          "uncond_anch_eng": {
+            "feasible": false,
+            "log_p": null,
+            "bf_vs_null": null,
+            "feasible_trajectories": 0,
+            "skipped_high_u_trajectories": 0,
+            "per_p_logp": {
+              "5": null,
+              "6": null,
+              "7": null,
+              "8": null
+            },
+            "p_post": null,
+            "rc_post": null,
+            "rin_post": null,
+            "rpos_post": null
+          },
+          "uncond_anch_uni": {
+            "feasible": false,
+            "log_p": null,
+            "bf_vs_null": null,
+            "feasible_trajectories": 0,
+            "skipped_high_u_trajectories": 0
+          },
+          "uncond_free_eng": {
+            "feasible": false,
+            "log_p": null,
+            "bf_vs_null": null,
+            "feasible_trajectories": 0,
+            "skipped_high_u_trajectories": 0,
+            "p_post": null,
+            "rc_post": null,
+            "rin_post": null
+          }
+        },
+        "beaufort": {
+          "log_p_rk": -332.1251804984009,
+          "bf_rk_vs_null": -51.9288782285534,
+          "clean_bc_mra_feasible": false,
+          "clean_bc_mra_log_p": null,
+          "uncond_anch_eng": {
+            "feasible": false,
+            "log_p": null,
+            "bf_vs_null": null,
+            "feasible_trajectories": 0,
+            "skipped_high_u_trajectories": 0,
+            "per_p_logp": {
+              "5": null,
+              "6": null,
+              "7": null,
+              "8": null
+            },
+            "p_post": null,
+            "rc_post": null,
+            "rin_post": null,
+            "rpos_post": null
+          },
+          "uncond_anch_uni": {
+            "feasible": false,
+            "log_p": null,
+            "bf_vs_null": null,
+            "feasible_trajectories": 0,
+            "skipped_high_u_trajectories": 0
+          },
+          "uncond_free_eng": {
+            "feasible": false,
+            "log_p": null,
+            "bf_vs_null": null,
+            "feasible_trajectories": 0,
+            "skipped_high_u_trajectories": 0,
+            "p_post": null,
+            "rc_post": null,
+            "rin_post": null
+          }
+        }
+      }
+    },
+    {
+      "log_p_null": -280.1963022698475,
+      "by_mode": {
+        "vigenere": {
+          "log_p_rk": -337.2935699993677,
+          "bf_rk_vs_null": -57.09726772952024,
+          "clean_bc_mra_feasible": false,
+          "clean_bc_mra_log_p": null,
+          "uncond_anch_eng": {
+            "feasible": false,
+            "log_p": null,
+            "bf_vs_null": null,
+            "feasible_trajectories": 0,
+            "skipped_high_u_trajectories": 0,
+            "per_p_logp": {
+              "5": null,
+              "6": null,
+              "7": null,
+              "8": null
+            },
+            "p_post": null,
+            "rc_post": null,
+            "rin_post": null,
+            "rpos_post": null
+          },
+          "uncond_anch_uni": {
+            "feasible": false,
+            "log_p": null,
+            "bf_vs_null": null,
+            "feasible_trajectories": 0,
+            "skipped_high_u_trajectories": 0
+          },
+          "uncond_free_eng": {
+            "feasible": false,
+            "log_p": null,
+            "bf_vs_null": null,
+            "feasible_trajectories": 0,
+            "skipped_high_u_trajectories": 0,
+            "p_post": null,
+            "rc_post": null,
+            "rin_post": null
+          }
+        },
+        "variant": {
+          "log_p_rk": -327.1893234093161,
+          "bf_rk_vs_null": -46.993021139468624,
+          "clean_bc_mra_feasible": false,
+          "clean_bc_mra_log_p": null,
+          "uncond_anch_eng": {
+            "feasible": false,
+            "log_p": null,
+            "bf_vs_null": null,
+            "feasible_trajectories": 0,
+            "skipped_high_u_trajectories": 0,
+            "per_p_logp": {
+              "5": null,
+              "6": null,
+              "7": null,
+              "8": null
+            },
+            "p_post": null,
+            "rc_post": null,
+            "rin_post": null,
+            "rpos_post": null
+          },
+          "uncond_anch_uni": {
+            "feasible": false,
+            "log_p": null,
+            "bf_vs_null": null,
+            "feasible_trajectories": 0,
+            "skipped_high_u_trajectories": 0
+          },
+          "uncond_free_eng": {
+            "feasible": false,
+            "log_p": null,
+            "bf_vs_null": null,
+            "feasible_trajectories": 0,
+            "skipped_high_u_trajectories": 0,
+            "p_post": null,
+            "rc_post": null,
+            "rin_post": null
+          }
+        },
+        "beaufort": {
+          "log_p_rk": -330.62408563910395,
+          "bf_rk_vs_null": -50.427783369256474,
+          "clean_bc_mra_feasible": false,
+          "clean_bc_mra_log_p": null,
+          "uncond_anch_eng": {
+            "feasible": false,
+            "log_p": null,
+            "bf_vs_null": null,
+            "feasible_trajectories": 0,
+            "skipped_high_u_trajectories": 0,
+            "per_p_logp": {
+              "5": null,
+              "6": null,
+              "7": null,
+              "8": null
+            },
+            "p_post": null,
+            "rc_post": null,
+            "rin_post": null,
+            "rpos_post": null
+          },
+          "uncond_anch_uni": {
+            "feasible": false,
+            "log_p": null,
+            "bf_vs_null": null,
+            "feasible_trajectories": 0,
+            "skipped_high_u_trajectories": 0
+          },
+          "uncond_free_eng": {
+            "feasible": false,
+            "log_p": null,
+            "bf_vs_null": null,
+            "feasible_trajectories": 0,
+            "skipped_high_u_trajectories": 0,
+            "p_post": null,
+            "rc_post": null,
+            "rin_post": null
+          }
+        }
+      }
+    },
+    {
+      "log_p_null": -280.1963022698475,
+      "by_mode": {
+        "vigenere": {
+          "log_p_rk": -350.70499096588844,
+          "bf_rk_vs_null": -70.50868869604096,
+          "clean_bc_mra_feasible": false,
+          "clean_bc_mra_log_p": null,
+          "uncond_anch_eng": {
+            "feasible": false,
+            "log_p": null,
+            "bf_vs_null": null,
+            "feasible_trajectories": 0,
+            "skipped_high_u_trajectories": 0,
+            "per_p_logp": {
+              "5": null,
+              "6": null,
+              "7": null,
+              "8": null
+            },
+            "p_post": null,
+            "rc_post": null,
+            "rin_post": null,
+            "rpos_post": null
+          },
+          "uncond_anch_uni": {
+            "feasible": false,
+            "log_p": null,
+            "bf_vs_null": null,
+            "feasible_trajectories": 0,
+            "skipped_high_u_trajectories": 0
+          },
+          "uncond_free_eng": {
+            "feasible": false,
+            "log_p": null,
+            "bf_vs_null": null,
+            "feasible_trajectories": 0,
+            "skipped_high_u_trajectories": 0,
+            "p_post": null,
+            "rc_post": null,
+            "rin_post": null
+          }
+        },
+        "variant": {
+          "log_p_rk": -370.310162819389,
+          "bf_rk_vs_null": -90.11386054954153,
+          "clean_bc_mra_feasible": false,
+          "clean_bc_mra_log_p": null,
+          "uncond_anch_eng": {
+            "feasible": false,
+            "log_p": null,
+            "bf_vs_null": null,
+            "feasible_trajectories": 0,
+            "skipped_high_u_trajectories": 0,
+            "per_p_logp": {
+              "5": null,
+              "6": null,
+              "7": null,
+              "8": null
+            },
+            "p_post": null,
+            "rc_post": null,
+            "rin_post": null,
+            "rpos_post": null
+          },
+          "uncond_anch_uni": {
+            "feasible": false,
+            "log_p": null,
+            "bf_vs_null": null,
+            "feasible_trajectories": 0,
+            "skipped_high_u_trajectories": 0
+          },
+          "uncond_free_eng": {
+            "feasible": false,
+            "log_p": null,
+            "bf_vs_null": null,
+            "feasible_trajectories": 0,
+            "skipped_high_u_trajectories": 0,
+            "p_post": null,
+            "rc_post": null,
+            "rin_post": null
+          }
+        },
+        "beaufort": {
+          "log_p_rk": -350.50684685200855,
+          "bf_rk_vs_null": -70.31054458216107,
+          "clean_bc_mra_feasible": false,
+          "clean_bc_mra_log_p": null,
+          "uncond_anch_eng": {
+            "feasible": false,
+            "log_p": null,
+            "bf_vs_null": null,
+            "feasible_trajectories": 0,
+            "skipped_high_u_trajectories": 0,
+            "per_p_logp": {
+              "5": null,
+              "6": null,
+              "7": null,
+              "8": null
+            },
+            "p_post": null,
+            "rc_post": null,
+            "rin_post": null,
+            "rpos_post": null
+          },
+          "uncond_anch_uni": {
+            "feasible": false,
+            "log_p": null,
+            "bf_vs_null": null,
+            "feasible_trajectories": 0,
+            "skipped_high_u_trajectories": 0
+          },
+          "uncond_free_eng": {
+            "feasible": false,
+            "log_p": null,
+            "bf_vs_null": null,
+            "feasible_trajectories": 0,
+            "skipped_high_u_trajectories": 0,
+            "p_post": null,
+            "rc_post": null,
+            "rin_post": null
+          }
+        }
+      }
+    },
+    {
+      "log_p_null": -280.1963022698475,
+      "by_mode": {
+        "vigenere": {
+          "log_p_rk": -348.86663989670905,
+          "bf_rk_vs_null": -68.67033762686157,
+          "clean_bc_mra_feasible": false,
+          "clean_bc_mra_log_p": null,
+          "uncond_anch_eng": {
+            "feasible": false,
+            "log_p": null,
+            "bf_vs_null": null,
+            "feasible_trajectories": 0,
+            "skipped_high_u_trajectories": 0,
+            "per_p_logp": {
+              "5": null,
+              "6": null,
+              "7": null,
+              "8": null
+            },
+            "p_post": null,
+            "rc_post": null,
+            "rin_post": null,
+            "rpos_post": null
+          },
+          "uncond_anch_uni": {
+            "feasible": false,
+            "log_p": null,
+            "bf_vs_null": null,
+            "feasible_trajectories": 0,
+            "skipped_high_u_trajectories": 0
+          },
+          "uncond_free_eng": {
+            "feasible": false,
+            "log_p": null,
+            "bf_vs_null": null,
+            "feasible_trajectories": 0,
+            "skipped_high_u_trajectories": 0,
+            "p_post": null,
+            "rc_post": null,
+            "rin_post": null
+          }
+        },
+        "variant": {
+          "log_p_rk": -344.3488206081507,
+          "bf_rk_vs_null": -64.1525183383032,
+          "clean_bc_mra_feasible": false,
+          "clean_bc_mra_log_p": null,
+          "uncond_anch_eng": {
+            "feasible": false,
+            "log_p": null,
+            "bf_vs_null": null,
+            "feasible_trajectories": 0,
+            "skipped_high_u_trajectories": 0,
+            "per_p_logp": {
+              "5": null,
+              "6": null,
+              "7": null,
+              "8": null
+            },
+            "p_post": null,
+            "rc_post": null,
+            "rin_post": null,
+            "rpos_post": null
+          },
+          "uncond_anch_uni": {
+            "feasible": false,
+            "log_p": null,
+            "bf_vs_null": null,
+            "feasible_trajectories": 0,
+            "skipped_high_u_trajectories": 0
+          },
+          "uncond_free_eng": {
+            "feasible": false,
+            "log_p": null,
+            "bf_vs_null": null,
+            "feasible_trajectories": 0,
+            "skipped_high_u_trajectories": 0,
+            "p_post": null,
+            "rc_post": null,
+            "rin_post": null
+          }
+        },
+        "beaufort": {
+          "log_p_rk": -331.39780685593496,
+          "bf_rk_vs_null": -51.20150458608748,
+          "clean_bc_mra_feasible": false,
+          "clean_bc_mra_log_p": null,
+          "uncond_anch_eng": {
+            "feasible": false,
+            "log_p": null,
+            "bf_vs_null": null,
+            "feasible_trajectories": 0,
+            "skipped_high_u_trajectories": 0,
+            "per_p_logp": {
+              "5": null,
+              "6": null,
+              "7": null,
+              "8": null
+            },
+            "p_post": null,
+            "rc_post": null,
+            "rin_post": null,
+            "rpos_post": null
+          },
+          "uncond_anch_uni": {
+            "feasible": false,
+            "log_p": null,
+            "bf_vs_null": null,
+            "feasible_trajectories": 0,
+            "skipped_high_u_trajectories": 0
+          },
+          "uncond_free_eng": {
+            "feasible": false,
+            "log_p": null,
+            "bf_vs_null": null,
+            "feasible_trajectories": 0,
+            "skipped_high_u_trajectories": 0,
+            "p_post": null,
+            "rc_post": null,
+            "rin_post": null
+          }
+        }
+      }
+    },
+    {
+      "log_p_null": -280.1963022698475,
+      "by_mode": {
+        "vigenere": {
+          "log_p_rk": -361.0275526892119,
+          "bf_rk_vs_null": -80.83125041936444,
+          "clean_bc_mra_feasible": false,
+          "clean_bc_mra_log_p": null,
+          "uncond_anch_eng": {
+            "feasible": false,
+            "log_p": null,
+            "bf_vs_null": null,
+            "feasible_trajectories": 0,
+            "skipped_high_u_trajectories": 0,
+            "per_p_logp": {
+              "5": null,
+              "6": null,
+              "7": null,
+              "8": null
+            },
+            "p_post": null,
+            "rc_post": null,
+            "rin_post": null,
+            "rpos_post": null
+          },
+          "uncond_anch_uni": {
+            "feasible": false,
+            "log_p": null,
+            "bf_vs_null": null,
+            "feasible_trajectories": 0,
+            "skipped_high_u_trajectories": 0
+          },
+          "uncond_free_eng": {
+            "feasible": false,
+            "log_p": null,
+            "bf_vs_null": null,
+            "feasible_trajectories": 0,
+            "skipped_high_u_trajectories": 0,
+            "p_post": null,
+            "rc_post": null,
+            "rin_post": null
+          }
+        },
+        "variant": {
+          "log_p_rk": -340.70029268971774,
+          "bf_rk_vs_null": -60.50399041987026,
+          "clean_bc_mra_feasible": false,
+          "clean_bc_mra_log_p": null,
+          "uncond_anch_eng": {
+            "feasible": false,
+            "log_p": null,
+            "bf_vs_null": null,
+            "feasible_trajectories": 0,
+            "skipped_high_u_trajectories": 0,
+            "per_p_logp": {
+              "5": null,
+              "6": null,
+              "7": null,
+              "8": null
+            },
+            "p_post": null,
+            "rc_post": null,
+            "rin_post": null,
+            "rpos_post": null
+          },
+          "uncond_anch_uni": {
+            "feasible": false,
+            "log_p": null,
+            "bf_vs_null": null,
+            "feasible_trajectories": 0,
+            "skipped_high_u_trajectories": 0
+          },
+          "uncond_free_eng": {
+            "feasible": false,
+            "log_p": null,
+            "bf_vs_null": null,
+            "feasible_trajectories": 0,
+            "skipped_high_u_trajectories": 0,
+            "p_post": null,
+            "rc_post": null,
+            "rin_post": null
+          }
+        },
+        "beaufort": {
+          "log_p_rk": -330.8985424662448,
+          "bf_rk_vs_null": -50.70224019639733,
+          "clean_bc_mra_feasible": false,
+          "clean_bc_mra_log_p": null,
+          "uncond_anch_eng": {
+            "feasible": false,
+            "log_p": null,
+            "bf_vs_null": null,
+            "feasible_trajectories": 0,
+            "skipped_high_u_trajectories": 0,
+            "per_p_logp": {
+              "5": null,
+              "6": null,
+              "7": null,
+              "8": null
+            },
+            "p_post": null,
+            "rc_post": null,
+            "rin_post": null,
+            "rpos_post": null
+          },
+          "uncond_anch_uni": {
+            "feasible": false,
+            "log_p": null,
+            "bf_vs_null": null,
+            "feasible_trajectories": 0,
+            "skipped_high_u_trajectories": 0
+          },
+          "uncond_free_eng": {
+            "feasible": false,
+            "log_p": null,
+            "bf_vs_null": null,
+            "feasible_trajectories": 0,
+            "skipped_high_u_trajectories": 0,
+            "p_post": null,
+            "rc_post": null,
+            "rin_post": null
+          }
+        }
+      }
+    },
+    {
+      "log_p_null": -280.1963022698475,
+      "by_mode": {
+        "vigenere": {
+          "log_p_rk": -356.1161367459472,
+          "bf_rk_vs_null": -75.91983447609971,
+          "clean_bc_mra_feasible": false,
+          "clean_bc_mra_log_p": null,
+          "uncond_anch_eng": {
+            "feasible": false,
+            "log_p": null,
+            "bf_vs_null": null,
+            "feasible_trajectories": 0,
+            "skipped_high_u_trajectories": 0,
+            "per_p_logp": {
+              "5": null,
+              "6": null,
+              "7": null,
+              "8": null
+            },
+            "p_post": null,
+            "rc_post": null,
+            "rin_post": null,
+            "rpos_post": null
+          },
+          "uncond_anch_uni": {
+            "feasible": false,
+            "log_p": null,
+            "bf_vs_null": null,
+            "feasible_trajectories": 0,
+            "skipped_high_u_trajectories": 0
+          },
+          "uncond_free_eng": {
+            "feasible": false,
+            "log_p": null,
+            "bf_vs_null": null,
+            "feasible_trajectories": 0,
+            "skipped_high_u_trajectories": 0,
+            "p_post": null,
+            "rc_post": null,
+            "rin_post": null
+          }
+        },
+        "variant": {
+          "log_p_rk": -342.397129741589,
+          "bf_rk_vs_null": -62.20082747174155,
+          "clean_bc_mra_feasible": false,
+          "clean_bc_mra_log_p": null,
+          "uncond_anch_eng": {
+            "feasible": false,
+            "log_p": null,
+            "bf_vs_null": null,
+            "feasible_trajectories": 0,
+            "skipped_high_u_trajectories": 0,
+            "per_p_logp": {
+              "5": null,
+              "6": null,
+              "7": null,
+              "8": null
+            },
+            "p_post": null,
+            "rc_post": null,
+            "rin_post": null,
+            "rpos_post": null
+          },
+          "uncond_anch_uni": {
+            "feasible": false,
+            "log_p": null,
+            "bf_vs_null": null,
+            "feasible_trajectories": 0,
+            "skipped_high_u_trajectories": 0
+          },
+          "uncond_free_eng": {
+            "feasible": false,
+            "log_p": null,
+            "bf_vs_null": null,
+            "feasible_trajectories": 0,
+            "skipped_high_u_trajectories": 0,
+            "p_post": null,
+            "rc_post": null,
+            "rin_post": null
+          }
+        },
+        "beaufort": {
+          "log_p_rk": -336.9405540673168,
+          "bf_rk_vs_null": -56.7442517974693,
+          "clean_bc_mra_feasible": false,
+          "clean_bc_mra_log_p": null,
+          "uncond_anch_eng": {
+            "feasible": false,
+            "log_p": null,
+            "bf_vs_null": null,
+            "feasible_trajectories": 0,
+            "skipped_high_u_trajectories": 0,
+            "per_p_logp": {
+              "5": null,
+              "6": null,
+              "7": null,
+              "8": null
+            },
+            "p_post": null,
+            "rc_post": null,
+            "rin_post": null,
+            "rpos_post": null
+          },
+          "uncond_anch_uni": {
+            "feasible": false,
+            "log_p": null,
+            "bf_vs_null": null,
+            "feasible_trajectories": 0,
+            "skipped_high_u_trajectories": 0
+          },
+          "uncond_free_eng": {
+            "feasible": false,
+            "log_p": null,
+            "bf_vs_null": null,
+            "feasible_trajectories": 0,
+            "skipped_high_u_trajectories": 0,
+            "p_post": null,
+            "rc_post": null,
+            "rin_post": null
+          }
+        }
+      }
+    },
+    {
+      "log_p_null": -280.1963022698475,
+      "by_mode": {
+        "vigenere": {
+          "log_p_rk": -334.53935627487834,
+          "bf_rk_vs_null": -54.343054005030865,
+          "clean_bc_mra_feasible": false,
+          "clean_bc_mra_log_p": null,
+          "uncond_anch_eng": {
+            "feasible": false,
+            "log_p": null,
+            "bf_vs_null": null,
+            "feasible_trajectories": 0,
+            "skipped_high_u_trajectories": 0,
+            "per_p_logp": {
+              "5": null,
+              "6": null,
+              "7": null,
+              "8": null
+            },
+            "p_post": null,
+            "rc_post": null,
+            "rin_post": null,
+            "rpos_post": null
+          },
+          "uncond_anch_uni": {
+            "feasible": false,
+            "log_p": null,
+            "bf_vs_null": null,
+            "feasible_trajectories": 0,
+            "skipped_high_u_trajectories": 0
+          },
+          "uncond_free_eng": {
+            "feasible": false,
+            "log_p": null,
+            "bf_vs_null": null,
+            "feasible_trajectories": 0,
+            "skipped_high_u_trajectories": 0,
+            "p_post": null,
+            "rc_post": null,
+            "rin_post": null
+          }
+        },
+        "variant": {
+          "log_p_rk": -341.14540148063776,
+          "bf_rk_vs_null": -60.94909921079028,
+          "clean_bc_mra_feasible": false,
+          "clean_bc_mra_log_p": null,
+          "uncond_anch_eng": {
+            "feasible": false,
+            "log_p": null,
+            "bf_vs_null": null,
+            "feasible_trajectories": 0,
+            "skipped_high_u_trajectories": 0,
+            "per_p_logp": {
+              "5": null,
+              "6": null,
+              "7": null,
+              "8": null
+            },
+            "p_post": null,
+            "rc_post": null,
+            "rin_post": null,
+            "rpos_post": null
+          },
+          "uncond_anch_uni": {
+            "feasible": false,
+            "log_p": null,
+            "bf_vs_null": null,
+            "feasible_trajectories": 0,
+            "skipped_high_u_trajectories": 0
+          },
+          "uncond_free_eng": {
+            "feasible": false,
+            "log_p": null,
+            "bf_vs_null": null,
+            "feasible_trajectories": 0,
+            "skipped_high_u_trajectories": 0,
+            "p_post": null,
+            "rc_post": null,
+            "rin_post": null
+          }
+        },
+        "beaufort": {
+          "log_p_rk": -330.1583037476623,
+          "bf_rk_vs_null": -49.962001477814795,
+          "clean_bc_mra_feasible": false,
+          "clean_bc_mra_log_p": null,
+          "uncond_anch_eng": {
+            "feasible": false,
+            "log_p": null,
+            "bf_vs_null": null,
+            "feasible_trajectories": 0,
+            "skipped_high_u_trajectories": 0,
+            "per_p_logp": {
+              "5": null,
+              "6": null,
+              "7": null,
+              "8": null
+            },
+            "p_post": null,
+            "rc_post": null,
+            "rin_post": null,
+            "rpos_post": null
+          },
+          "uncond_anch_uni": {
+            "feasible": false,
+            "log_p": null,
+            "bf_vs_null": null,
+            "feasible_trajectories": 0,
+            "skipped_high_u_trajectories": 0
+          },
+          "uncond_free_eng": {
+            "feasible": false,
+            "log_p": null,
+            "bf_vs_null": null,
+            "feasible_trajectories": 0,
+            "skipped_high_u_trajectories": 0,
+            "p_post": null,
+            "rc_post": null,
+            "rin_post": null
+          }
+        }
+      }
+    },
+    {
+      "log_p_null": -280.1963022698475,
+      "by_mode": {
+        "vigenere": {
+          "log_p_rk": -342.7628735472051,
+          "bf_rk_vs_null": -62.56657127735764,
+          "clean_bc_mra_feasible": false,
+          "clean_bc_mra_log_p": null,
+          "uncond_anch_eng": {
+            "feasible": false,
+            "log_p": null,
+            "bf_vs_null": null,
+            "feasible_trajectories": 0,
+            "skipped_high_u_trajectories": 0,
+            "per_p_logp": {
+              "5": null,
+              "6": null,
+              "7": null,
+              "8": null
+            },
+            "p_post": null,
+            "rc_post": null,
+            "rin_post": null,
+            "rpos_post": null
+          },
+          "uncond_anch_uni": {
+            "feasible": false,
+            "log_p": null,
+            "bf_vs_null": null,
+            "feasible_trajectories": 0,
+            "skipped_high_u_trajectories": 0
+          },
+          "uncond_free_eng": {
+            "feasible": false,
+            "log_p": null,
+            "bf_vs_null": null,
+            "feasible_trajectories": 0,
+            "skipped_high_u_trajectories": 0,
+            "p_post": null,
+            "rc_post": null,
+            "rin_post": null
+          }
+        },
+        "variant": {
+          "log_p_rk": -333.3424688939401,
+          "bf_rk_vs_null": -53.14616662409264,
+          "clean_bc_mra_feasible": false,
+          "clean_bc_mra_log_p": null,
+          "uncond_anch_eng": {
+            "feasible": false,
+            "log_p": null,
+            "bf_vs_null": null,
+            "feasible_trajectories": 0,
+            "skipped_high_u_trajectories": 0,
+            "per_p_logp": {
+              "5": null,
+              "6": null,
+              "7": null,
+              "8": null
+            },
+            "p_post": null,
+            "rc_post": null,
+            "rin_post": null,
+            "rpos_post": null
+          },
+          "uncond_anch_uni": {
+            "feasible": false,
+            "log_p": null,
+            "bf_vs_null": null,
+            "feasible_trajectories": 0,
+            "skipped_high_u_trajectories": 0
+          },
+          "uncond_free_eng": {
+            "feasible": false,
+            "log_p": null,
+            "bf_vs_null": null,
+            "feasible_trajectories": 0,
+            "skipped_high_u_trajectories": 0,
+            "p_post": null,
+            "rc_post": null,
+            "rin_post": null
+          }
+        },
+        "beaufort": {
+          "log_p_rk": -344.4044314939527,
+          "bf_rk_vs_null": -64.20812922410522,
+          "clean_bc_mra_feasible": false,
+          "clean_bc_mra_log_p": null,
+          "uncond_anch_eng": {
+            "feasible": false,
+            "log_p": null,
+            "bf_vs_null": null,
+            "feasible_trajectories": 0,
+            "skipped_high_u_trajectories": 0,
+            "per_p_logp": {
+              "5": null,
+              "6": null,
+              "7": null,
+              "8": null
+            },
+            "p_post": null,
+            "rc_post": null,
+            "rin_post": null,
+            "rpos_post": null
+          },
+          "uncond_anch_uni": {
+            "feasible": false,
+            "log_p": null,
+            "bf_vs_null": null,
+            "feasible_trajectories": 0,
+            "skipped_high_u_trajectories": 0
+          },
+          "uncond_free_eng": {
+            "feasible": false,
+            "log_p": null,
+            "bf_vs_null": null,
+            "feasible_trajectories": 0,
+            "skipped_high_u_trajectories": 0,
+            "p_post": null,
+            "rc_post": null,
+            "rin_post": null
+          }
+        }
+      }
+    },
+    {
+      "log_p_null": -280.1963022698475,
+      "by_mode": {
+        "vigenere": {
+          "log_p_rk": -331.12150920084423,
+          "bf_rk_vs_null": -50.92520693099675,
+          "clean_bc_mra_feasible": false,
+          "clean_bc_mra_log_p": null,
+          "uncond_anch_eng": {
+            "feasible": false,
+            "log_p": null,
+            "bf_vs_null": null,
+            "feasible_trajectories": 0,
+            "skipped_high_u_trajectories": 0,
+            "per_p_logp": {
+              "5": null,
+              "6": null,
+              "7": null,
+              "8": null
+            },
+            "p_post": null,
+            "rc_post": null,
+            "rin_post": null,
+            "rpos_post": null
+          },
+          "uncond_anch_uni": {
+            "feasible": false,
+            "log_p": null,
+            "bf_vs_null": null,
+            "feasible_trajectories": 0,
+            "skipped_high_u_trajectories": 0
+          },
+          "uncond_free_eng": {
+            "feasible": false,
+            "log_p": null,
+            "bf_vs_null": null,
+            "feasible_trajectories": 0,
+            "skipped_high_u_trajectories": 0,
+            "p_post": null,
+            "rc_post": null,
+            "rin_post": null
+          }
+        },
+        "variant": {
+          "log_p_rk": -318.384395850962,
+          "bf_rk_vs_null": -38.188093581114515,
+          "clean_bc_mra_feasible": false,
+          "clean_bc_mra_log_p": null,
+          "uncond_anch_eng": {
+            "feasible": false,
+            "log_p": null,
+            "bf_vs_null": null,
+            "feasible_trajectories": 0,
+            "skipped_high_u_trajectories": 0,
+            "per_p_logp": {
+              "5": null,
+              "6": null,
+              "7": null,
+              "8": null
+            },
+            "p_post": null,
+            "rc_post": null,
+            "rin_post": null,
+            "rpos_post": null
+          },
+          "uncond_anch_uni": {
+            "feasible": false,
+            "log_p": null,
+            "bf_vs_null": null,
+            "feasible_trajectories": 0,
+            "skipped_high_u_trajectories": 0
+          },
+          "uncond_free_eng": {
+            "feasible": false,
+            "log_p": null,
+            "bf_vs_null": null,
+            "feasible_trajectories": 0,
+            "skipped_high_u_trajectories": 0,
+            "p_post": null,
+            "rc_post": null,
+            "rin_post": null
+          }
+        },
+        "beaufort": {
+          "log_p_rk": -333.05815787310837,
+          "bf_rk_vs_null": -52.86185560326089,
+          "clean_bc_mra_feasible": false,
+          "clean_bc_mra_log_p": null,
+          "uncond_anch_eng": {
+            "feasible": false,
+            "log_p": null,
+            "bf_vs_null": null,
+            "feasible_trajectories": 0,
+            "skipped_high_u_trajectories": 0,
+            "per_p_logp": {
+              "5": null,
+              "6": null,
+              "7": null,
+              "8": null
+            },
+            "p_post": null,
+            "rc_post": null,
+            "rin_post": null,
+            "rpos_post": null
+          },
+          "uncond_anch_uni": {
+            "feasible": false,
+            "log_p": null,
+            "bf_vs_null": null,
+            "feasible_trajectories": 0,
+            "skipped_high_u_trajectories": 0
+          },
+          "uncond_free_eng": {
+            "feasible": false,
+            "log_p": null,
+            "bf_vs_null": null,
+            "feasible_trajectories": 0,
+            "skipped_high_u_trajectories": 0,
+            "p_post": null,
+            "rc_post": null,
+            "rin_post": null
+          }
+        }
+      }
+    },
+    {
+      "log_p_null": -280.1963022698475,
+      "by_mode": {
+        "vigenere": {
+          "log_p_rk": -345.5405643253375,
+          "bf_rk_vs_null": -65.34426205549005,
+          "clean_bc_mra_feasible": false,
+          "clean_bc_mra_log_p": null,
+          "uncond_anch_eng": {
+            "feasible": false,
+            "log_p": null,
+            "bf_vs_null": null,
+            "feasible_trajectories": 0,
+            "skipped_high_u_trajectories": 0,
+            "per_p_logp": {
+              "5": null,
+              "6": null,
+              "7": null,
+              "8": null
+            },
+            "p_post": null,
+            "rc_post": null,
+            "rin_post": null,
+            "rpos_post": null
+          },
+          "uncond_anch_uni": {
+            "feasible": false,
+            "log_p": null,
+            "bf_vs_null": null,
+            "feasible_trajectories": 0,
+            "skipped_high_u_trajectories": 0
+          },
+          "uncond_free_eng": {
+            "feasible": false,
+            "log_p": null,
+            "bf_vs_null": null,
+            "feasible_trajectories": 0,
+            "skipped_high_u_trajectories": 0,
+            "p_post": null,
+            "rc_post": null,
+            "rin_post": null
+          }
+        },
+        "variant": {
+          "log_p_rk": -346.0645266497808,
+          "bf_rk_vs_null": -65.86822437993334,
+          "clean_bc_mra_feasible": false,
+          "clean_bc_mra_log_p": null,
+          "uncond_anch_eng": {
+            "feasible": false,
+            "log_p": null,
+            "bf_vs_null": null,
+            "feasible_trajectories": 0,
+            "skipped_high_u_trajectories": 0,
+            "per_p_logp": {
+              "5": null,
+              "6": null,
+              "7": null,
+              "8": null
+            },
+            "p_post": null,
+            "rc_post": null,
+            "rin_post": null,
+            "rpos_post": null
+          },
+          "uncond_anch_uni": {
+            "feasible": false,
+            "log_p": null,
+            "bf_vs_null": null,
+            "feasible_trajectories": 0,
+            "skipped_high_u_trajectories": 0
+          },
+          "uncond_free_eng": {
+            "feasible": false,
+            "log_p": null,
+            "bf_vs_null": null,
+            "feasible_trajectories": 0,
+            "skipped_high_u_trajectories": 0,
+            "p_post": null,
+            "rc_post": null,
+            "rin_post": null
+          }
+        },
+        "beaufort": {
+          "log_p_rk": -341.06541453319477,
+          "bf_rk_vs_null": -60.86911226334729,
+          "clean_bc_mra_feasible": false,
+          "clean_bc_mra_log_p": null,
+          "uncond_anch_eng": {
+            "feasible": false,
+            "log_p": null,
+            "bf_vs_null": null,
+            "feasible_trajectories": 0,
+            "skipped_high_u_trajectories": 0,
+            "per_p_logp": {
+              "5": null,
+              "6": null,
+              "7": null,
+              "8": null
+            },
+            "p_post": null,
+            "rc_post": null,
+            "rin_post": null,
+            "rpos_post": null
+          },
+          "uncond_anch_uni": {
+            "feasible": false,
+            "log_p": null,
+            "bf_vs_null": null,
+            "feasible_trajectories": 0,
+            "skipped_high_u_trajectories": 0
+          },
+          "uncond_free_eng": {
+            "feasible": false,
+            "log_p": null,
+            "bf_vs_null": null,
+            "feasible_trajectories": 0,
+            "skipped_high_u_trajectories": 0,
+            "p_post": null,
+            "rc_post": null,
+            "rin_post": null
+          }
+        }
+      }
+    },
+    {
+      "log_p_null": -280.1963022698475,
+      "by_mode": {
+        "vigenere": {
+          "log_p_rk": -346.0445542375616,
+          "bf_rk_vs_null": -65.84825196771413,
+          "clean_bc_mra_feasible": false,
+          "clean_bc_mra_log_p": null,
+          "uncond_anch_eng": {
+            "feasible": false,
+            "log_p": null,
+            "bf_vs_null": null,
+            "feasible_trajectories": 0,
+            "skipped_high_u_trajectories": 0,
+            "per_p_logp": {
+              "5": null,
+              "6": null,
+              "7": null,
+              "8": null
+            },
+            "p_post": null,
+            "rc_post": null,
+            "rin_post": null,
+            "rpos_post": null
+          },
+          "uncond_anch_uni": {
+            "feasible": false,
+            "log_p": null,
+            "bf_vs_null": null,
+            "feasible_trajectories": 0,
+            "skipped_high_u_trajectories": 0
+          },
+          "uncond_free_eng": {
+            "feasible": false,
+            "log_p": null,
+            "bf_vs_null": null,
+            "feasible_trajectories": 0,
+            "skipped_high_u_trajectories": 0,
+            "p_post": null,
+            "rc_post": null,
+            "rin_post": null
+          }
+        },
+        "variant": {
+          "log_p_rk": -348.51513125127707,
+          "bf_rk_vs_null": -68.31882898142959,
+          "clean_bc_mra_feasible": false,
+          "clean_bc_mra_log_p": null,
+          "uncond_anch_eng": {
+            "feasible": false,
+            "log_p": null,
+            "bf_vs_null": null,
+            "feasible_trajectories": 0,
+            "skipped_high_u_trajectories": 0,
+            "per_p_logp": {
+              "5": null,
+              "6": null,
+              "7": null,
+              "8": null
+            },
+            "p_post": null,
+            "rc_post": null,
+            "rin_post": null,
+            "rpos_post": null
+          },
+          "uncond_anch_uni": {
+            "feasible": false,
+            "log_p": null,
+            "bf_vs_null": null,
+            "feasible_trajectories": 0,
+            "skipped_high_u_trajectories": 0
+          },
+          "uncond_free_eng": {
+            "feasible": false,
+            "log_p": null,
+            "bf_vs_null": null,
+            "feasible_trajectories": 0,
+            "skipped_high_u_trajectories": 0,
+            "p_post": null,
+            "rc_post": null,
+            "rin_post": null
+          }
+        },
+        "beaufort": {
+          "log_p_rk": -344.84430819807585,
+          "bf_rk_vs_null": -64.64800592822837,
+          "clean_bc_mra_feasible": false,
+          "clean_bc_mra_log_p": null,
+          "uncond_anch_eng": {
+            "feasible": false,
+            "log_p": null,
+            "bf_vs_null": null,
+            "feasible_trajectories": 0,
+            "skipped_high_u_trajectories": 0,
+            "per_p_logp": {
+              "5": null,
+              "6": null,
+              "7": null,
+              "8": null
+            },
+            "p_post": null,
+            "rc_post": null,
+            "rin_post": null,
+            "rpos_post": null
+          },
+          "uncond_anch_uni": {
+            "feasible": false,
+            "log_p": null,
+            "bf_vs_null": null,
+            "feasible_trajectories": 0,
+            "skipped_high_u_trajectories": 0
+          },
+          "uncond_free_eng": {
+            "feasible": false,
+            "log_p": null,
+            "bf_vs_null": null,
+            "feasible_trajectories": 0,
+            "skipped_high_u_trajectories": 0,
+            "p_post": null,
+            "rc_post": null,
+            "rin_post": null
+          }
+        }
+      }
+    },
+    {
+      "log_p_null": -280.1963022698475,
+      "by_mode": {
+        "vigenere": {
+          "log_p_rk": -344.3959316186616,
+          "bf_rk_vs_null": -64.19962934881414,
+          "clean_bc_mra_feasible": false,
+          "clean_bc_mra_log_p": null,
+          "uncond_anch_eng": {
+            "feasible": false,
+            "log_p": null,
+            "bf_vs_null": null,
+            "feasible_trajectories": 0,
+            "skipped_high_u_trajectories": 0,
+            "per_p_logp": {
+              "5": null,
+              "6": null,
+              "7": null,
+              "8": null
+            },
+            "p_post": null,
+            "rc_post": null,
+            "rin_post": null,
+            "rpos_post": null
+          },
+          "uncond_anch_uni": {
+            "feasible": false,
+            "log_p": null,
+            "bf_vs_null": null,
+            "feasible_trajectories": 0,
+            "skipped_high_u_trajectories": 0
+          },
+          "uncond_free_eng": {
+            "feasible": false,
+            "log_p": null,
+            "bf_vs_null": null,
+            "feasible_trajectories": 0,
+            "skipped_high_u_trajectories": 0,
+            "p_post": null,
+            "rc_post": null,
+            "rin_post": null
+          }
+        },
+        "variant": {
+          "log_p_rk": -347.33353339535165,
+          "bf_rk_vs_null": -67.13723112550417,
+          "clean_bc_mra_feasible": false,
+          "clean_bc_mra_log_p": null,
+          "uncond_anch_eng": {
+            "feasible": false,
+            "log_p": null,
+            "bf_vs_null": null,
+            "feasible_trajectories": 0,
+            "skipped_high_u_trajectories": 0,
+            "per_p_logp": {
+              "5": null,
+              "6": null,
+              "7": null,
+              "8": null
+            },
+            "p_post": null,
+            "rc_post": null,
+            "rin_post": null,
+            "rpos_post": null
+          },
+          "uncond_anch_uni": {
+            "feasible": false,
+            "log_p": null,
+            "bf_vs_null": null,
+            "feasible_trajectories": 0,
+            "skipped_high_u_trajectories": 0
+          },
+          "uncond_free_eng": {
+            "feasible": false,
+            "log_p": null,
+            "bf_vs_null": null,
+            "feasible_trajectories": 0,
+            "skipped_high_u_trajectories": 0,
+            "p_post": null,
+            "rc_post": null,
+            "rin_post": null
+          }
+        },
+        "beaufort": {
+          "log_p_rk": -327.0512926699433,
+          "bf_rk_vs_null": -46.8549904000958,
+          "clean_bc_mra_feasible": false,
+          "clean_bc_mra_log_p": null,
+          "uncond_anch_eng": {
+            "feasible": false,
+            "log_p": null,
+            "bf_vs_null": null,
+            "feasible_trajectories": 0,
+            "skipped_high_u_trajectories": 0,
+            "per_p_logp": {
+              "5": null,
+              "6": null,
+              "7": null,
+              "8": null
+            },
+            "p_post": null,
+            "rc_post": null,
+            "rin_post": null,
+            "rpos_post": null
+          },
+          "uncond_anch_uni": {
+            "feasible": false,
+            "log_p": null,
+            "bf_vs_null": null,
+            "feasible_trajectories": 0,
+            "skipped_high_u_trajectories": 0
+          },
+          "uncond_free_eng": {
+            "feasible": false,
+            "log_p": null,
+            "bf_vs_null": null,
+            "feasible_trajectories": 0,
+            "skipped_high_u_trajectories": 0,
+            "p_post": null,
+            "rc_post": null,
+            "rin_post": null
+          }
+        }
+      }
+    },
+    {
+      "log_p_null": -280.1963022698475,
+      "by_mode": {
+        "vigenere": {
+          "log_p_rk": -337.94296862613135,
+          "bf_rk_vs_null": -57.74666635628387,
+          "clean_bc_mra_feasible": false,
+          "clean_bc_mra_log_p": null,
+          "uncond_anch_eng": {
+            "feasible": false,
+            "log_p": null,
+            "bf_vs_null": null,
+            "feasible_trajectories": 0,
+            "skipped_high_u_trajectories": 0,
+            "per_p_logp": {
+              "5": null,
+              "6": null,
+              "7": null,
+              "8": null
+            },
+            "p_post": null,
+            "rc_post": null,
+            "rin_post": null,
+            "rpos_post": null
+          },
+          "uncond_anch_uni": {
+            "feasible": false,
+            "log_p": null,
+            "bf_vs_null": null,
+            "feasible_trajectories": 0,
+            "skipped_high_u_trajectories": 0
+          },
+          "uncond_free_eng": {
+            "feasible": false,
+            "log_p": null,
+            "bf_vs_null": null,
+            "feasible_trajectories": 0,
+            "skipped_high_u_trajectories": 0,
+            "p_post": null,
+            "rc_post": null,
+            "rin_post": null
+          }
+        },
+        "variant": {
+          "log_p_rk": -348.49676343906344,
+          "bf_rk_vs_null": -68.30046116921596,
+          "clean_bc_mra_feasible": false,
+          "clean_bc_mra_log_p": null,
+          "uncond_anch_eng": {
+            "feasible": false,
+            "log_p": null,
+            "bf_vs_null": null,
+            "feasible_trajectories": 0,
+            "skipped_high_u_trajectories": 0,
+            "per_p_logp": {
+              "5": null,
+              "6": null,
+              "7": null,
+              "8": null
+            },
+            "p_post": null,
+            "rc_post": null,
+            "rin_post": null,
+            "rpos_post": null
+          },
+          "uncond_anch_uni": {
+            "feasible": false,
+            "log_p": null,
+            "bf_vs_null": null,
+            "feasible_trajectories": 0,
+            "skipped_high_u_trajectories": 0
+          },
+          "uncond_free_eng": {
+            "feasible": false,
+            "log_p": null,
+            "bf_vs_null": null,
+            "feasible_trajectories": 0,
+            "skipped_high_u_trajectories": 0,
+            "p_post": null,
+            "rc_post": null,
+            "rin_post": null
+          }
+        },
+        "beaufort": {
+          "log_p_rk": -349.5473667052177,
+          "bf_rk_vs_null": -69.35106443537023,
+          "clean_bc_mra_feasible": false,
+          "clean_bc_mra_log_p": null,
+          "uncond_anch_eng": {
+            "feasible": false,
+            "log_p": null,
+            "bf_vs_null": null,
+            "feasible_trajectories": 0,
+            "skipped_high_u_trajectories": 0,
+            "per_p_logp": {
+              "5": null,
+              "6": null,
+              "7": null,
+              "8": null
+            },
+            "p_post": null,
+            "rc_post": null,
+            "rin_post": null,
+            "rpos_post": null
+          },
+          "uncond_anch_uni": {
+            "feasible": false,
+            "log_p": null,
+            "bf_vs_null": null,
+            "feasible_trajectories": 0,
+            "skipped_high_u_trajectories": 0
+          },
+          "uncond_free_eng": {
+            "feasible": false,
+            "log_p": null,
+            "bf_vs_null": null,
+            "feasible_trajectories": 0,
+            "skipped_high_u_trajectories": 0,
+            "p_post": null,
+            "rc_post": null,
+            "rin_post": null
+          }
+        }
+      }
+    },
+    {
+      "log_p_null": -280.1963022698475,
+      "by_mode": {
+        "vigenere": {
+          "log_p_rk": -343.8007116074419,
+          "bf_rk_vs_null": -63.604409337594404,
+          "clean_bc_mra_feasible": false,
+          "clean_bc_mra_log_p": null,
+          "uncond_anch_eng": {
+            "feasible": false,
+            "log_p": null,
+            "bf_vs_null": null,
+            "feasible_trajectories": 0,
+            "skipped_high_u_trajectories": 0,
+            "per_p_logp": {
+              "5": null,
+              "6": null,
+              "7": null,
+              "8": null
+            },
+            "p_post": null,
+            "rc_post": null,
+            "rin_post": null,
+            "rpos_post": null
+          },
+          "uncond_anch_uni": {
+            "feasible": false,
+            "log_p": null,
+            "bf_vs_null": null,
+            "feasible_trajectories": 0,
+            "skipped_high_u_trajectories": 0
+          },
+          "uncond_free_eng": {
+            "feasible": false,
+            "log_p": null,
+            "bf_vs_null": null,
+            "feasible_trajectories": 0,
+            "skipped_high_u_trajectories": 0,
+            "p_post": null,
+            "rc_post": null,
+            "rin_post": null
+          }
+        },
+        "variant": {
+          "log_p_rk": -322.7915936965722,
+          "bf_rk_vs_null": -42.595291426724714,
+          "clean_bc_mra_feasible": false,
+          "clean_bc_mra_log_p": null,
+          "uncond_anch_eng": {
+            "feasible": false,
+            "log_p": null,
+            "bf_vs_null": null,
+            "feasible_trajectories": 0,
+            "skipped_high_u_trajectories": 0,
+            "per_p_logp": {
+              "5": null,
+              "6": null,
+              "7": null,
+              "8": null
+            },
+            "p_post": null,
+            "rc_post": null,
+            "rin_post": null,
+            "rpos_post": null
+          },
+          "uncond_anch_uni": {
+            "feasible": false,
+            "log_p": null,
+            "bf_vs_null": null,
+            "feasible_trajectories": 0,
+            "skipped_high_u_trajectories": 0
+          },
+          "uncond_free_eng": {
+            "feasible": false,
+            "log_p": null,
+            "bf_vs_null": null,
+            "feasible_trajectories": 0,
+            "skipped_high_u_trajectories": 0,
+            "p_post": null,
+            "rc_post": null,
+            "rin_post": null
+          }
+        },
+        "beaufort": {
+          "log_p_rk": -328.1731487713957,
+          "bf_rk_vs_null": -47.97684650154821,
+          "clean_bc_mra_feasible": false,
+          "clean_bc_mra_log_p": null,
+          "uncond_anch_eng": {
+            "feasible": false,
+            "log_p": null,
+            "bf_vs_null": null,
+            "feasible_trajectories": 0,
+            "skipped_high_u_trajectories": 0,
+            "per_p_logp": {
+              "5": null,
+              "6": null,
+              "7": null,
+              "8": null
+            },
+            "p_post": null,
+            "rc_post": null,
+            "rin_post": null,
+            "rpos_post": null
+          },
+          "uncond_anch_uni": {
+            "feasible": false,
+            "log_p": null,
+            "bf_vs_null": null,
+            "feasible_trajectories": 0,
+            "skipped_high_u_trajectories": 0
+          },
+          "uncond_free_eng": {
+            "feasible": false,
+            "log_p": null,
+            "bf_vs_null": null,
+            "feasible_trajectories": 0,
+            "skipped_high_u_trajectories": 0,
+            "p_post": null,
+            "rc_post": null,
+            "rin_post": null
+          }
+        }
+      }
+    },
+    {
+      "log_p_null": -280.1963022698475,
+      "by_mode": {
+        "vigenere": {
+          "log_p_rk": -328.0812867125402,
+          "bf_rk_vs_null": -47.88498444269271,
+          "clean_bc_mra_feasible": false,
+          "clean_bc_mra_log_p": null,
+          "uncond_anch_eng": {
+            "feasible": false,
+            "log_p": null,
+            "bf_vs_null": null,
+            "feasible_trajectories": 0,
+            "skipped_high_u_trajectories": 0,
+            "per_p_logp": {
+              "5": null,
+              "6": null,
+              "7": null,
+              "8": null
+            },
+            "p_post": null,
+            "rc_post": null,
+            "rin_post": null,
+            "rpos_post": null
+          },
+          "uncond_anch_uni": {
+            "feasible": false,
+            "log_p": null,
+            "bf_vs_null": null,
+            "feasible_trajectories": 0,
+            "skipped_high_u_trajectories": 0
+          },
+          "uncond_free_eng": {
+            "feasible": false,
+            "log_p": null,
+            "bf_vs_null": null,
+            "feasible_trajectories": 0,
+            "skipped_high_u_trajectories": 0,
+            "p_post": null,
+            "rc_post": null,
+            "rin_post": null
+          }
+        },
+        "variant": {
+          "log_p_rk": -336.60928432034797,
+          "bf_rk_vs_null": -56.41298205050049,
+          "clean_bc_mra_feasible": false,
+          "clean_bc_mra_log_p": null,
+          "uncond_anch_eng": {
+            "feasible": false,
+            "log_p": null,
+            "bf_vs_null": null,
+            "feasible_trajectories": 0,
+            "skipped_high_u_trajectories": 0,
+            "per_p_logp": {
+              "5": null,
+              "6": null,
+              "7": null,
+              "8": null
+            },
+            "p_post": null,
+            "rc_post": null,
+            "rin_post": null,
+            "rpos_post": null
+          },
+          "uncond_anch_uni": {
+            "feasible": false,
+            "log_p": null,
+            "bf_vs_null": null,
+            "feasible_trajectories": 0,
+            "skipped_high_u_trajectories": 0
+          },
+          "uncond_free_eng": {
+            "feasible": false,
+            "log_p": null,
+            "bf_vs_null": null,
+            "feasible_trajectories": 0,
+            "skipped_high_u_trajectories": 0,
+            "p_post": null,
+            "rc_post": null,
+            "rin_post": null
+          }
+        },
+        "beaufort": {
+          "log_p_rk": -329.9759845705825,
+          "bf_rk_vs_null": -49.77968230073503,
+          "clean_bc_mra_feasible": false,
+          "clean_bc_mra_log_p": null,
+          "uncond_anch_eng": {
+            "feasible": false,
+            "log_p": null,
+            "bf_vs_null": null,
+            "feasible_trajectories": 0,
+            "skipped_high_u_trajectories": 0,
+            "per_p_logp": {
+              "5": null,
+              "6": null,
+              "7": null,
+              "8": null
+            },
+            "p_post": null,
+            "rc_post": null,
+            "rin_post": null,
+            "rpos_post": null
+          },
+          "uncond_anch_uni": {
+            "feasible": false,
+            "log_p": null,
+            "bf_vs_null": null,
+            "feasible_trajectories": 0,
+            "skipped_high_u_trajectories": 0
+          },
+          "uncond_free_eng": {
+            "feasible": false,
+            "log_p": null,
+            "bf_vs_null": null,
+            "feasible_trajectories": 0,
+            "skipped_high_u_trajectories": 0,
+            "p_post": null,
+            "rc_post": null,
+            "rin_post": null
+          }
+        }
+      }
+    },
+    {
+      "log_p_null": -280.1963022698475,
+      "by_mode": {
+        "vigenere": {
+          "log_p_rk": -341.4917377228502,
+          "bf_rk_vs_null": -61.29543545300271,
+          "clean_bc_mra_feasible": false,
+          "clean_bc_mra_log_p": null,
+          "uncond_anch_eng": {
+            "feasible": false,
+            "log_p": null,
+            "bf_vs_null": null,
+            "feasible_trajectories": 0,
+            "skipped_high_u_trajectories": 0,
+            "per_p_logp": {
+              "5": null,
+              "6": null,
+              "7": null,
+              "8": null
+            },
+            "p_post": null,
+            "rc_post": null,
+            "rin_post": null,
+            "rpos_post": null
+          },
+          "uncond_anch_uni": {
+            "feasible": false,
+            "log_p": null,
+            "bf_vs_null": null,
+            "feasible_trajectories": 0,
+            "skipped_high_u_trajectories": 0
+          },
+          "uncond_free_eng": {
+            "feasible": false,
+            "log_p": null,
+            "bf_vs_null": null,
+            "feasible_trajectories": 0,
+            "skipped_high_u_trajectories": 0,
+            "p_post": null,
+            "rc_post": null,
+            "rin_post": null
+          }
+        },
+        "variant": {
+          "log_p_rk": -330.30189376701355,
+          "bf_rk_vs_null": -50.105591497166074,
+          "clean_bc_mra_feasible": false,
+          "clean_bc_mra_log_p": null,
+          "uncond_anch_eng": {
+            "feasible": false,
+            "log_p": null,
+            "bf_vs_null": null,
+            "feasible_trajectories": 0,
+            "skipped_high_u_trajectories": 0,
+            "per_p_logp": {
+              "5": null,
+              "6": null,
+              "7": null,
+              "8": null
+            },
+            "p_post": null,
+            "rc_post": null,
+            "rin_post": null,
+            "rpos_post": null
+          },
+          "uncond_anch_uni": {
+            "feasible": false,
+            "log_p": null,
+            "bf_vs_null": null,
+            "feasible_trajectories": 0,
+            "skipped_high_u_trajectories": 0
+          },
+          "uncond_free_eng": {
+            "feasible": false,
+            "log_p": null,
+            "bf_vs_null": null,
+            "feasible_trajectories": 0,
+            "skipped_high_u_trajectories": 0,
+            "p_post": null,
+            "rc_post": null,
+            "rin_post": null
+          }
+        },
+        "beaufort": {
+          "log_p_rk": -340.384533586587,
+          "bf_rk_vs_null": -60.18823131673952,
+          "clean_bc_mra_feasible": false,
+          "clean_bc_mra_log_p": null,
+          "uncond_anch_eng": {
+            "feasible": false,
+            "log_p": null,
+            "bf_vs_null": null,
+            "feasible_trajectories": 0,
+            "skipped_high_u_trajectories": 0,
+            "per_p_logp": {
+              "5": null,
+              "6": null,
+              "7": null,
+              "8": null
+            },
+            "p_post": null,
+            "rc_post": null,
+            "rin_post": null,
+            "rpos_post": null
+          },
+          "uncond_anch_uni": {
+            "feasible": false,
+            "log_p": null,
+            "bf_vs_null": null,
+            "feasible_trajectories": 0,
+            "skipped_high_u_trajectories": 0
+          },
+          "uncond_free_eng": {
+            "feasible": false,
+            "log_p": null,
+            "bf_vs_null": null,
+            "feasible_trajectories": 0,
+            "skipped_high_u_trajectories": 0,
+            "p_post": null,
+            "rc_post": null,
+            "rin_post": null
+          }
+        }
+      }
+    },
+    {
+      "log_p_null": -280.1963022698475,
+      "by_mode": {
+        "vigenere": {
+          "log_p_rk": -339.87574186610897,
+          "bf_rk_vs_null": -59.67943959626149,
+          "clean_bc_mra_feasible": false,
+          "clean_bc_mra_log_p": null,
+          "uncond_anch_eng": {
+            "feasible": false,
+            "log_p": null,
+            "bf_vs_null": null,
+            "feasible_trajectories": 0,
+            "skipped_high_u_trajectories": 0,
+            "per_p_logp": {
+              "5": null,
+              "6": null,
+              "7": null,
+              "8": null
+            },
+            "p_post": null,
+            "rc_post": null,
+            "rin_post": null,
+            "rpos_post": null
+          },
+          "uncond_anch_uni": {
+            "feasible": false,
+            "log_p": null,
+            "bf_vs_null": null,
+            "feasible_trajectories": 0,
+            "skipped_high_u_trajectories": 0
+          },
+          "uncond_free_eng": {
+            "feasible": false,
+            "log_p": null,
+            "bf_vs_null": null,
+            "feasible_trajectories": 0,
+            "skipped_high_u_trajectories": 0,
+            "p_post": null,
+            "rc_post": null,
+            "rin_post": null
+          }
+        },
+        "variant": {
+          "log_p_rk": -339.0697017031926,
+          "bf_rk_vs_null": -58.87339943334513,
+          "clean_bc_mra_feasible": false,
+          "clean_bc_mra_log_p": null,
+          "uncond_anch_eng": {
+            "feasible": false,
+            "log_p": null,
+            "bf_vs_null": null,
+            "feasible_trajectories": 0,
+            "skipped_high_u_trajectories": 0,
+            "per_p_logp": {
+              "5": null,
+              "6": null,
+              "7": null,
+              "8": null
+            },
+            "p_post": null,
+            "rc_post": null,
+            "rin_post": null,
+            "rpos_post": null
+          },
+          "uncond_anch_uni": {
+            "feasible": false,
+            "log_p": null,
+            "bf_vs_null": null,
+            "feasible_trajectories": 0,
+            "skipped_high_u_trajectories": 0
+          },
+          "uncond_free_eng": {
+            "feasible": false,
+            "log_p": null,
+            "bf_vs_null": null,
+            "feasible_trajectories": 0,
+            "skipped_high_u_trajectories": 0,
+            "p_post": null,
+            "rc_post": null,
+            "rin_post": null
+          }
+        },
+        "beaufort": {
+          "log_p_rk": -335.83420670368275,
+          "bf_rk_vs_null": -55.637904433835274,
+          "clean_bc_mra_feasible": false,
+          "clean_bc_mra_log_p": null,
+          "uncond_anch_eng": {
+            "feasible": false,
+            "log_p": null,
+            "bf_vs_null": null,
+            "feasible_trajectories": 0,
+            "skipped_high_u_trajectories": 0,
+            "per_p_logp": {
+              "5": null,
+              "6": null,
+              "7": null,
+              "8": null
+            },
+            "p_post": null,
+            "rc_post": null,
+            "rin_post": null,
+            "rpos_post": null
+          },
+          "uncond_anch_uni": {
+            "feasible": false,
+            "log_p": null,
+            "bf_vs_null": null,
+            "feasible_trajectories": 0,
+            "skipped_high_u_trajectories": 0
+          },
+          "uncond_free_eng": {
+            "feasible": false,
+            "log_p": null,
+            "bf_vs_null": null,
+            "feasible_trajectories": 0,
+            "skipped_high_u_trajectories": 0,
+            "p_post": null,
+            "rc_post": null,
+            "rin_post": null
+          }
+        }
+      }
+    },
+    {
+      "log_p_null": -280.1963022698475,
+      "by_mode": {
+        "vigenere": {
+          "log_p_rk": -353.2277861198716,
+          "bf_rk_vs_null": -73.03148385002413,
+          "clean_bc_mra_feasible": false,
+          "clean_bc_mra_log_p": null,
+          "uncond_anch_eng": {
+            "feasible": false,
+            "log_p": null,
+            "bf_vs_null": null,
+            "feasible_trajectories": 0,
+            "skipped_high_u_trajectories": 0,
+            "per_p_logp": {
+              "5": null,
+              "6": null,
+              "7": null,
+              "8": null
+            },
+            "p_post": null,
+            "rc_post": null,
+            "rin_post": null,
+            "rpos_post": null
+          },
+          "uncond_anch_uni": {
+            "feasible": false,
+            "log_p": null,
+            "bf_vs_null": null,
+            "feasible_trajectories": 0,
+            "skipped_high_u_trajectories": 0
+          },
+          "uncond_free_eng": {
+            "feasible": false,
+            "log_p": null,
+            "bf_vs_null": null,
+            "feasible_trajectories": 0,
+            "skipped_high_u_trajectories": 0,
+            "p_post": null,
+            "rc_post": null,
+            "rin_post": null
+          }
+        },
+        "variant": {
+          "log_p_rk": -358.1908807943876,
+          "bf_rk_vs_null": -77.99457852454015,
+          "clean_bc_mra_feasible": false,
+          "clean_bc_mra_log_p": null,
+          "uncond_anch_eng": {
+            "feasible": false,
+            "log_p": null,
+            "bf_vs_null": null,
+            "feasible_trajectories": 0,
+            "skipped_high_u_trajectories": 0,
+            "per_p_logp": {
+              "5": null,
+              "6": null,
+              "7": null,
+              "8": null
+            },
+            "p_post": null,
+            "rc_post": null,
+            "rin_post": null,
+            "rpos_post": null
+          },
+          "uncond_anch_uni": {
+            "feasible": false,
+            "log_p": null,
+            "bf_vs_null": null,
+            "feasible_trajectories": 0,
+            "skipped_high_u_trajectories": 0
+          },
+          "uncond_free_eng": {
+            "feasible": false,
+            "log_p": null,
+            "bf_vs_null": null,
+            "feasible_trajectories": 0,
+            "skipped_high_u_trajectories": 0,
+            "p_post": null,
+            "rc_post": null,
+            "rin_post": null
+          }
+        },
+        "beaufort": {
+          "log_p_rk": -343.60326375433624,
+          "bf_rk_vs_null": -63.40696148448876,
+          "clean_bc_mra_feasible": false,
+          "clean_bc_mra_log_p": null,
+          "uncond_anch_eng": {
+            "feasible": false,
+            "log_p": null,
+            "bf_vs_null": null,
+            "feasible_trajectories": 0,
+            "skipped_high_u_trajectories": 0,
+            "per_p_logp": {
+              "5": null,
+              "6": null,
+              "7": null,
+              "8": null
+            },
+            "p_post": null,
+            "rc_post": null,
+            "rin_post": null,
+            "rpos_post": null
+          },
+          "uncond_anch_uni": {
+            "feasible": false,
+            "log_p": null,
+            "bf_vs_null": null,
+            "feasible_trajectories": 0,
+            "skipped_high_u_trajectories": 0
+          },
+          "uncond_free_eng": {
+            "feasible": false,
+            "log_p": null,
+            "bf_vs_null": null,
+            "feasible_trajectories": 0,
+            "skipped_high_u_trajectories": 0,
+            "p_post": null,
+            "rc_post": null,
+            "rin_post": null
+          }
+        }
+      }
+    },
+    {
+      "log_p_null": -280.1963022698475,
+      "by_mode": {
+        "vigenere": {
+          "log_p_rk": -331.6651111655595,
+          "bf_rk_vs_null": -51.468808895712016,
+          "clean_bc_mra_feasible": false,
+          "clean_bc_mra_log_p": null,
+          "uncond_anch_eng": {
+            "feasible": false,
+            "log_p": null,
+            "bf_vs_null": null,
+            "feasible_trajectories": 0,
+            "skipped_high_u_trajectories": 0,
+            "per_p_logp": {
+              "5": null,
+              "6": null,
+              "7": null,
+              "8": null
+            },
+            "p_post": null,
+            "rc_post": null,
+            "rin_post": null,
+            "rpos_post": null
+          },
+          "uncond_anch_uni": {
+            "feasible": false,
+            "log_p": null,
+            "bf_vs_null": null,
+            "feasible_trajectories": 0,
+            "skipped_high_u_trajectories": 0
+          },
+          "uncond_free_eng": {
+            "feasible": false,
+            "log_p": null,
+            "bf_vs_null": null,
+            "feasible_trajectories": 0,
+            "skipped_high_u_trajectories": 0,
+            "p_post": null,
+            "rc_post": null,
+            "rin_post": null
+          }
+        },
+        "variant": {
+          "log_p_rk": -359.1032266124663,
+          "bf_rk_vs_null": -78.90692434261882,
+          "clean_bc_mra_feasible": false,
+          "clean_bc_mra_log_p": null,
+          "uncond_anch_eng": {
+            "feasible": false,
+            "log_p": null,
+            "bf_vs_null": null,
+            "feasible_trajectories": 0,
+            "skipped_high_u_trajectories": 0,
+            "per_p_logp": {
+              "5": null,
+              "6": null,
+              "7": null,
+              "8": null
+            },
+            "p_post": null,
+            "rc_post": null,
+            "rin_post": null,
+            "rpos_post": null
+          },
+          "uncond_anch_uni": {
+            "feasible": false,
+            "log_p": null,
+            "bf_vs_null": null,
+            "feasible_trajectories": 0,
+            "skipped_high_u_trajectories": 0
+          },
+          "uncond_free_eng": {
+            "feasible": false,
+            "log_p": null,
+            "bf_vs_null": null,
+            "feasible_trajectories": 0,
+            "skipped_high_u_trajectories": 0,
+            "p_post": null,
+            "rc_post": null,
+            "rin_post": null
+          }
+        },
+        "beaufort": {
+          "log_p_rk": -335.7725629310972,
+          "bf_rk_vs_null": -55.576260661249705,
+          "clean_bc_mra_feasible": false,
+          "clean_bc_mra_log_p": null,
+          "uncond_anch_eng": {
+            "feasible": false,
+            "log_p": null,
+            "bf_vs_null": null,
+            "feasible_trajectories": 0,
+            "skipped_high_u_trajectories": 0,
+            "per_p_logp": {
+              "5": null,
+              "6": null,
+              "7": null,
+              "8": null
+            },
+            "p_post": null,
+            "rc_post": null,
+            "rin_post": null,
+            "rpos_post": null
+          },
+          "uncond_anch_uni": {
+            "feasible": false,
+            "log_p": null,
+            "bf_vs_null": null,
+            "feasible_trajectories": 0,
+            "skipped_high_u_trajectories": 0
+          },
+          "uncond_free_eng": {
+            "feasible": false,
+            "log_p": null,
+            "bf_vs_null": null,
+            "feasible_trajectories": 0,
+            "skipped_high_u_trajectories": 0,
+            "p_post": null,
+            "rc_post": null,
+            "rin_post": null
+          }
+        }
+      }
+    },
+    {
+      "log_p_null": -280.1963022698475,
+      "by_mode": {
+        "vigenere": {
+          "log_p_rk": -336.53657759644415,
+          "bf_rk_vs_null": -56.34027532659667,
+          "clean_bc_mra_feasible": false,
+          "clean_bc_mra_log_p": null,
+          "uncond_anch_eng": {
+            "feasible": false,
+            "log_p": null,
+            "bf_vs_null": null,
+            "feasible_trajectories": 0,
+            "skipped_high_u_trajectories": 0,
+            "per_p_logp": {
+              "5": null,
+              "6": null,
+              "7": null,
+              "8": null
+            },
+            "p_post": null,
+            "rc_post": null,
+            "rin_post": null,
+            "rpos_post": null
+          },
+          "uncond_anch_uni": {
+            "feasible": false,
+            "log_p": null,
+            "bf_vs_null": null,
+            "feasible_trajectories": 0,
+            "skipped_high_u_trajectories": 0
+          },
+          "uncond_free_eng": {
+            "feasible": false,
+            "log_p": null,
+            "bf_vs_null": null,
+            "feasible_trajectories": 0,
+            "skipped_high_u_trajectories": 0,
+            "p_post": null,
+            "rc_post": null,
+            "rin_post": null
+          }
+        },
+        "variant": {
+          "log_p_rk": -334.53144054901685,
+          "bf_rk_vs_null": -54.33513827916937,
+          "clean_bc_mra_feasible": false,
+          "clean_bc_mra_log_p": null,
+          "uncond_anch_eng": {
+            "feasible": false,
+            "log_p": null,
+            "bf_vs_null": null,
+            "feasible_trajectories": 0,
+            "skipped_high_u_trajectories": 0,
+            "per_p_logp": {
+              "5": null,
+              "6": null,
+              "7": null,
+              "8": null
+            },
+            "p_post": null,
+            "rc_post": null,
+            "rin_post": null,
+            "rpos_post": null
+          },
+          "uncond_anch_uni": {
+            "feasible": false,
+            "log_p": null,
+            "bf_vs_null": null,
+            "feasible_trajectories": 0,
+            "skipped_high_u_trajectories": 0
+          },
+          "uncond_free_eng": {
+            "feasible": false,
+            "log_p": null,
+            "bf_vs_null": null,
+            "feasible_trajectories": 0,
+            "skipped_high_u_trajectories": 0,
+            "p_post": null,
+            "rc_post": null,
+            "rin_post": null
+          }
+        },
+        "beaufort": {
+          "log_p_rk": -357.0286005607264,
+          "bf_rk_vs_null": -76.8322982908789,
+          "clean_bc_mra_feasible": false,
+          "clean_bc_mra_log_p": null,
+          "uncond_anch_eng": {
+            "feasible": false,
+            "log_p": null,
+            "bf_vs_null": null,
+            "feasible_trajectories": 0,
+            "skipped_high_u_trajectories": 0,
+            "per_p_logp": {
+              "5": null,
+              "6": null,
+              "7": null,
+              "8": null
+            },
+            "p_post": null,
+            "rc_post": null,
+            "rin_post": null,
+            "rpos_post": null
+          },
+          "uncond_anch_uni": {
+            "feasible": false,
+            "log_p": null,
+            "bf_vs_null": null,
+            "feasible_trajectories": 0,
+            "skipped_high_u_trajectories": 0
+          },
+          "uncond_free_eng": {
+            "feasible": false,
+            "log_p": null,
+            "bf_vs_null": null,
+            "feasible_trajectories": 0,
+            "skipped_high_u_trajectories": 0,
+            "p_post": null,
+            "rc_post": null,
+            "rin_post": null
+          }
+        }
+      }
+    },
+    {
+      "log_p_null": -280.1963022698475,
+      "by_mode": {
+        "vigenere": {
+          "log_p_rk": -346.5874225144378,
+          "bf_rk_vs_null": -66.3911202445903,
+          "clean_bc_mra_feasible": false,
+          "clean_bc_mra_log_p": null,
+          "uncond_anch_eng": {
+            "feasible": false,
+            "log_p": null,
+            "bf_vs_null": null,
+            "feasible_trajectories": 0,
+            "skipped_high_u_trajectories": 0,
+            "per_p_logp": {
+              "5": null,
+              "6": null,
+              "7": null,
+              "8": null
+            },
+            "p_post": null,
+            "rc_post": null,
+            "rin_post": null,
+            "rpos_post": null
+          },
+          "uncond_anch_uni": {
+            "feasible": false,
+            "log_p": null,
+            "bf_vs_null": null,
+            "feasible_trajectories": 0,
+            "skipped_high_u_trajectories": 0
+          },
+          "uncond_free_eng": {
+            "feasible": false,
+            "log_p": null,
+            "bf_vs_null": null,
+            "feasible_trajectories": 0,
+            "skipped_high_u_trajectories": 0,
+            "p_post": null,
+            "rc_post": null,
+            "rin_post": null
+          }
+        },
+        "variant": {
+          "log_p_rk": -328.0066067644443,
+          "bf_rk_vs_null": -47.810304494596835,
+          "clean_bc_mra_feasible": false,
+          "clean_bc_mra_log_p": null,
+          "uncond_anch_eng": {
+            "feasible": false,
+            "log_p": null,
+            "bf_vs_null": null,
+            "feasible_trajectories": 0,
+            "skipped_high_u_trajectories": 0,
+            "per_p_logp": {
+              "5": null,
+              "6": null,
+              "7": null,
+              "8": null
+            },
+            "p_post": null,
+            "rc_post": null,
+            "rin_post": null,
+            "rpos_post": null
+          },
+          "uncond_anch_uni": {
+            "feasible": false,
+            "log_p": null,
+            "bf_vs_null": null,
+            "feasible_trajectories": 0,
+            "skipped_high_u_trajectories": 0
+          },
+          "uncond_free_eng": {
+            "feasible": false,
+            "log_p": null,
+            "bf_vs_null": null,
+            "feasible_trajectories": 0,
+            "skipped_high_u_trajectories": 0,
+            "p_post": null,
+            "rc_post": null,
+            "rin_post": null
+          }
+        },
+        "beaufort": {
+          "log_p_rk": -335.66197104235,
+          "bf_rk_vs_null": -55.46566877250251,
+          "clean_bc_mra_feasible": false,
+          "clean_bc_mra_log_p": null,
+          "uncond_anch_eng": {
+            "feasible": false,
+            "log_p": null,
+            "bf_vs_null": null,
+            "feasible_trajectories": 0,
+            "skipped_high_u_trajectories": 0,
+            "per_p_logp": {
+              "5": null,
+              "6": null,
+              "7": null,
+              "8": null
+            },
+            "p_post": null,
+            "rc_post": null,
+            "rin_post": null,
+            "rpos_post": null
+          },
+          "uncond_anch_uni": {
+            "feasible": false,
+            "log_p": null,
+            "bf_vs_null": null,
+            "feasible_trajectories": 0,
+            "skipped_high_u_trajectories": 0
+          },
+          "uncond_free_eng": {
+            "feasible": false,
+            "log_p": null,
+            "bf_vs_null": null,
+            "feasible_trajectories": 0,
+            "skipped_high_u_trajectories": 0,
+            "p_post": null,
+            "rc_post": null,
+            "rin_post": null
+          }
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,824 @@
+{
+  "scope": {
+    "family": "ciphertext-driven single-trigger subset S (|S| in 1..5), post-update s[i+1]=(s[i]+1{C[i] in S}) mod n, n in 3..8, arbitrary independent bijective tables",
+    "denominators": {
+      "masks_by_size": {
+        "1": 26,
+        "2": 325,
+        "3": 2600,
+        "4": 14950,
+        "5": 65780
+      },
+      "total_masks": 83681,
+      "table_counts": [
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "total_mask_table_pairs": 502086,
+      "crib_positions": 24,
+      "train_positions_BERLINCLOCK": 11,
+      "holdout_positions_EASTNORTHEAST": 13,
+      "null_shuffles": 199,
+      "p_value_denominator": 200
+    },
+    "predeclared_selection_and_score": {
+      "train_block": "BERLINCLOCK (0-idx 63..73, 1-idx 64..74)",
+      "holdout_block": "EASTNORTHEAST (0-idx 21..33, 1-idx 22..34)",
+      "primary_score": "T_joint = max forced_correct on holdout over all jointly bijection-compatible (S, n) in the 502,086 space (0 if none)",
+      "secondary_score": "T_train_zero_err = max holdout correct with zero backward errors over all train-compatible (S, n)",
+      "deduplication": "Train and joint witnesses grouped by exact (n, 24-position schedule) and (n, 11-position train schedule)"
+    },
+    "threads_cap": 2,
+    "total_elapsed_seconds": 14.31
+  },
+  "k4_results": {
+    "total_mask_table_pairs": 502086,
+    "total_train_compatible_pairs": 29583,
+    "total_holdout_compatible_pairs": 9943,
+    "total_joint_compatible_pairs": 73,
+    "max_joint_forced_correct": 1,
+    "max_train_zero_err_correct": 1,
+    "distinct_joint_schedules_24_total": 59,
+    "distinct_train_schedules_24_total": 12560,
+    "distinct_train_schedules_11_total": 1456,
+    "per_size_n": [
+      {
+        "size_k": 1,
+        "tables_n": 3,
+        "total_masks": 26,
+        "train_compatible_masks": 0,
+        "holdout_compatible_masks": 0,
+        "joint_compatible_masks": 0,
+        "distinct_joint_schedules_24": 0,
+        "distinct_joint_schedules_24_mod_shift": 0,
+        "max_forced_correct": 0
+      },
+      {
+        "size_k": 2,
+        "tables_n": 3,
+        "total_masks": 325,
+        "train_compatible_masks": 0,
+        "holdout_compatible_masks": 0,
+        "joint_compatible_masks": 0,
+        "distinct_joint_schedules_24": 0,
+        "distinct_joint_schedules_24_mod_shift": 0,
+        "max_forced_correct": 0
+      },
+      {
+        "size_k": 3,
+        "tables_n": 3,
+        "total_masks": 2600,
+        "train_compatible_masks": 4,
+        "holdout_compatible_masks": 0,
+        "joint_compatible_masks": 0,
+        "distinct_joint_schedules_24": 0,
+        "distinct_joint_schedules_24_mod_shift": 0,
+        "max_forced_correct": 0
+      },
+      {
+        "size_k": 4,
+        "tables_n": 3,
+        "total_masks": 14950,
+        "train_compatible_masks": 84,
+        "holdout_compatible_masks": 1,
+        "joint_compatible_masks": 0,
+        "distinct_joint_schedules_24": 0,
+        "distinct_joint_schedules_24_mod_shift": 0,
+        "max_forced_correct": 0
+      },
+      {
+        "size_k": 5,
+        "tables_n": 3,
+        "total_masks": 65780,
+        "train_compatible_masks": 840,
+        "holdout_compatible_masks": 18,
+        "joint_compatible_masks": 0,
+        "distinct_joint_schedules_24": 0,
+        "distinct_joint_schedules_24_mod_shift": 0,
+        "max_forced_correct": 0
+      },
+      {
+        "size_k": 1,
+        "tables_n": 4,
+        "total_masks": 26,
+        "train_compatible_masks": 0,
+        "holdout_compatible_masks": 0,
+        "joint_compatible_masks": 0,
+        "distinct_joint_schedules_24": 0,
+        "distinct_joint_schedules_24_mod_shift": 0,
+        "max_forced_correct": 0
+      },
+      {
+        "size_k": 2,
+        "tables_n": 4,
+        "total_masks": 325,
+        "train_compatible_masks": 3,
+        "holdout_compatible_masks": 1,
+        "joint_compatible_masks": 0,
+        "distinct_joint_schedules_24": 0,
+        "distinct_joint_schedules_24_mod_shift": 0,
+        "max_forced_correct": 0
+      },
+      {
+        "size_k": 3,
+        "tables_n": 4,
+        "total_masks": 2600,
+        "train_compatible_masks": 60,
+        "holdout_compatible_masks": 18,
+        "joint_compatible_masks": 0,
+        "distinct_joint_schedules_24": 0,
+        "distinct_joint_schedules_24_mod_shift": 0,
+        "max_forced_correct": 0
+      },
+      {
+        "size_k": 4,
+        "tables_n": 4,
+        "total_masks": 14950,
+        "train_compatible_masks": 577,
+        "holdout_compatible_masks": 153,
+        "joint_compatible_masks": 0,
+        "distinct_joint_schedules_24": 0,
+        "distinct_joint_schedules_24_mod_shift": 0,
+        "max_forced_correct": 0
+      },
+      {
+        "size_k": 5,
+        "tables_n": 4,
+        "total_masks": 65780,
+        "train_compatible_masks": 3562,
+        "holdout_compatible_masks": 821,
+        "joint_compatible_masks": 2,
+        "distinct_joint_schedules_24": 2,
+        "distinct_joint_schedules_24_mod_shift": 2,
+        "max_forced_correct": 1
+      },
+      {
+        "size_k": 1,
+        "tables_n": 5,
+        "total_masks": 26,
+        "train_compatible_masks": 0,
+        "holdout_compatible_masks": 0,
+        "joint_compatible_masks": 0,
+        "distinct_joint_schedules_24": 0,
+        "distinct_joint_schedules_24_mod_shift": 0,
+        "max_forced_correct": 0
+      },
+      {
+        "size_k": 2,
+        "tables_n": 5,
+        "total_masks": 325,
+        "train_compatible_masks": 3,
+        "holdout_compatible_masks": 1,
+        "joint_compatible_masks": 0,
+        "distinct_joint_schedules_24": 0,
+        "distinct_joint_schedules_24_mod_shift": 0,
+        "max_forced_correct": 0
+      },
+      {
+        "size_k": 3,
+        "tables_n": 5,
+        "total_masks": 2600,
+        "train_compatible_masks": 69,
+        "holdout_compatible_masks": 24,
+        "joint_compatible_masks": 0,
+        "distinct_joint_schedules_24": 0,
+        "distinct_joint_schedules_24_mod_shift": 0,
+        "max_forced_correct": 0
+      },
+      {
+        "size_k": 4,
+        "tables_n": 5,
+        "total_masks": 14950,
+        "train_compatible_masks": 750,
+        "holdout_compatible_masks": 259,
+        "joint_compatible_masks": 1,
+        "distinct_joint_schedules_24": 1,
+        "distinct_joint_schedules_24_mod_shift": 1,
+        "max_forced_correct": 0
+      },
+      {
+        "size_k": 5,
+        "tables_n": 5,
+        "total_masks": 65780,
+        "train_compatible_masks": 5135,
+        "holdout_compatible_masks": 1700,
+        "joint_compatible_masks": 9,
+        "distinct_joint_schedules_24": 7,
+        "distinct_joint_schedules_24_mod_shift": 5,
+        "max_forced_correct": 0
+      },
+      {
+        "size_k": 1,
+        "tables_n": 6,
+        "total_masks": 26,
+        "train_compatible_masks": 0,
+        "holdout_compatible_masks": 0,
+        "joint_compatible_masks": 0,
+        "distinct_joint_schedules_24": 0,
+        "distinct_joint_schedules_24_mod_shift": 0,
+        "max_forced_correct": 0
+      },
+      {
+        "size_k": 2,
+        "tables_n": 6,
+        "total_masks": 325,
+        "train_compatible_masks": 3,
+        "holdout_compatible_masks": 1,
+        "joint_compatible_masks": 0,
+        "distinct_joint_schedules_24": 0,
+        "distinct_joint_schedules_24_mod_shift": 0,
+        "max_forced_correct": 0
+      },
+      {
+        "size_k": 3,
+        "tables_n": 6,
+        "total_masks": 2600,
+        "train_compatible_masks": 69,
+        "holdout_compatible_masks": 24,
+        "joint_compatible_masks": 0,
+        "distinct_joint_schedules_24": 0,
+        "distinct_joint_schedules_24_mod_shift": 0,
+        "max_forced_correct": 0
+      },
+      {
+        "size_k": 4,
+        "tables_n": 6,
+        "total_masks": 14950,
+        "train_compatible_masks": 760,
+        "holdout_compatible_masks": 276,
+        "joint_compatible_masks": 1,
+        "distinct_joint_schedules_24": 1,
+        "distinct_joint_schedules_24_mod_shift": 1,
+        "max_forced_correct": 0
+      },
+      {
+        "size_k": 5,
+        "tables_n": 6,
+        "total_masks": 65780,
+        "train_compatible_masks": 5330,
+        "holdout_compatible_masks": 1996,
+        "joint_compatible_masks": 20,
+        "distinct_joint_schedules_24": 17,
+        "distinct_joint_schedules_24_mod_shift": 14,
+        "max_forced_correct": 1
+      },
+      {
+        "size_k": 1,
+        "tables_n": 7,
+        "total_masks": 26,
+        "train_compatible_masks": 0,
+        "holdout_compatible_masks": 0,
+        "joint_compatible_masks": 0,
+        "distinct_joint_schedules_24": 0,
+        "distinct_joint_schedules_24_mod_shift": 0,
+        "max_forced_correct": 0
+      },
+      {
+        "size_k": 2,
+        "tables_n": 7,
+        "total_masks": 325,
+        "train_compatible_masks": 3,
+        "holdout_compatible_masks": 1,
+        "joint_compatible_masks": 0,
+        "distinct_joint_schedules_24": 0,
+        "distinct_joint_schedules_24_mod_shift": 0,
+        "max_forced_correct": 0
+      },
+      {
+        "size_k": 3,
+        "tables_n": 7,
+        "total_masks": 2600,
+        "train_compatible_masks": 69,
+        "holdout_compatible_masks": 24,
+        "joint_compatible_masks": 0,
+        "distinct_joint_schedules_24": 0,
+        "distinct_joint_schedules_24_mod_shift": 0,
+        "max_forced_correct": 0
+      },
+      {
+        "size_k": 4,
+        "tables_n": 7,
+        "total_masks": 14950,
+        "train_compatible_masks": 760,
+        "holdout_compatible_masks": 276,
+        "joint_compatible_masks": 0,
+        "distinct_joint_schedules_24": 0,
+        "distinct_joint_schedules_24_mod_shift": 0,
+        "max_forced_correct": 0
+      },
+      {
+        "size_k": 5,
+        "tables_n": 7,
+        "total_masks": 65780,
+        "train_compatible_masks": 5335,
+        "holdout_compatible_masks": 2024,
+        "joint_compatible_masks": 21,
+        "distinct_joint_schedules_24": 18,
+        "distinct_joint_schedules_24_mod_shift": 15,
+        "max_forced_correct": 1
+      },
+      {
+        "size_k": 1,
+        "tables_n": 8,
+        "total_masks": 26,
+        "train_compatible_masks": 0,
+        "holdout_compatible_masks": 0,
+        "joint_compatible_masks": 0,
+        "distinct_joint_schedules_24": 0,
+        "distinct_joint_schedules_24_mod_shift": 0,
+        "max_forced_correct": 0
+      },
+      {
+        "size_k": 2,
+        "tables_n": 8,
+        "total_masks": 325,
+        "train_compatible_masks": 3,
+        "holdout_compatible_masks": 1,
+        "joint_compatible_masks": 0,
+        "distinct_joint_schedules_24": 0,
+        "distinct_joint_schedules_24_mod_shift": 0,
+        "max_forced_correct": 0
+      },
+      {
+        "size_k": 3,
+        "tables_n": 8,
+        "total_masks": 2600,
+        "train_compatible_masks": 69,
+        "holdout_compatible_masks": 24,
+        "joint_compatible_masks": 0,
+        "distinct_joint_schedules_24": 0,
+        "distinct_joint_schedules_24_mod_shift": 0,
+        "max_forced_correct": 0
+      },
+      {
+        "size_k": 4,
+        "tables_n": 8,
+        "total_masks": 14950,
+        "train_compatible_masks": 760,
+        "holdout_compatible_masks": 276,
+        "joint_compatible_masks": 1,
+        "distinct_joint_schedules_24": 1,
+        "distinct_joint_schedules_24_mod_shift": 1,
+        "max_forced_correct": 0
+      },
+      {
+        "size_k": 5,
+        "tables_n": 8,
+        "total_masks": 65780,
+        "train_compatible_masks": 5335,
+        "holdout_compatible_masks": 2024,
+        "joint_compatible_masks": 18,
+        "distinct_joint_schedules_24": 15,
+        "distinct_joint_schedules_24_mod_shift": 12,
+        "max_forced_correct": 0
+      }
+    ],
+    "survivor_examples": [
+      {
+        "size_k": 5,
+        "tables_n": 4,
+        "mask": "FQSTY",
+        "group_size": 1,
+        "forced_correct": 1,
+        "schedule_24": [
+          2,
+          3,
+          3,
+          3,
+          3,
+          0,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          2,
+          0,
+          0,
+          1,
+          1,
+          1,
+          2,
+          3,
+          3,
+          3,
+          0,
+          0
+        ]
+      },
+      {
+        "size_k": 4,
+        "tables_n": 5,
+        "mask": "FQST",
+        "group_size": 1,
+        "forced_correct": 0,
+        "schedule_24": [
+          2,
+          3,
+          3,
+          3,
+          3,
+          4,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          2,
+          3,
+          3,
+          3,
+          4,
+          4
+        ]
+      },
+      {
+        "size_k": 5,
+        "tables_n": 5,
+        "mask": "AQSTZ",
+        "group_size": 2,
+        "forced_correct": 0,
+        "schedule_24": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          2,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          4,
+          2,
+          2,
+          2,
+          2,
+          2,
+          3,
+          4,
+          4,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "size_k": 4,
+        "tables_n": 6,
+        "mask": "FQST",
+        "group_size": 1,
+        "forced_correct": 0,
+        "schedule_24": [
+          2,
+          3,
+          3,
+          3,
+          3,
+          4,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          0,
+          4,
+          4,
+          4,
+          4,
+          4,
+          5,
+          0,
+          0,
+          0,
+          1,
+          1
+        ]
+      },
+      {
+        "size_k": 5,
+        "tables_n": 6,
+        "mask": "BMQST",
+        "group_size": 2,
+        "forced_correct": 0,
+        "schedule_24": [
+          5,
+          5,
+          5,
+          5,
+          5,
+          0,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          2,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          2,
+          3,
+          3,
+          3,
+          3
+        ]
+      },
+      {
+        "size_k": 5,
+        "tables_n": 7,
+        "mask": "AFQST",
+        "group_size": 2,
+        "forced_correct": 0,
+        "schedule_24": [
+          2,
+          3,
+          3,
+          3,
+          3,
+          4,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          6,
+          4,
+          4,
+          4,
+          4,
+          4,
+          5,
+          6,
+          6,
+          6,
+          0,
+          0
+        ]
+      },
+      {
+        "size_k": 4,
+        "tables_n": 8,
+        "mask": "MQST",
+        "group_size": 1,
+        "forced_correct": 0,
+        "schedule_24": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          2,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          4,
+          5,
+          5,
+          5,
+          5,
+          5,
+          6,
+          7,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "size_k": 5,
+        "tables_n": 8,
+        "mask": "BFQST",
+        "group_size": 2,
+        "forced_correct": 0,
+        "schedule_24": [
+          6,
+          7,
+          7,
+          7,
+          7,
+          0,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          2,
+          5,
+          5,
+          5,
+          5,
+          5,
+          6,
+          7,
+          7,
+          7,
+          0,
+          0
+        ]
+      }
+    ]
+  },
+  "validation": {
+    "cross_algorithm_checked_pairs": 19873,
+    "cross_algorithm_mismatches": 0,
+    "synthetic_ciphers_total": 90,
+    "synthetic_roundtrip_ok": 90,
+    "synthetic_direct_bijection_ok": 90,
+    "synthetic_vectorized_conflict_pair_ok": 90
+  },
+  "full_optimized_null": {
+    "seed": 20261207,
+    "trials": 199,
+    "denominator_trials_plus_1": 200,
+    "elapsed_seconds": 13.82,
+    "joint_forced_correct_histogram": {
+      "0": 168,
+      "1": 29,
+      "2": 2
+    },
+    "train_zero_err_correct_histogram": {
+      "0": 168,
+      "1": 27,
+      "2": 4
+    },
+    "trials_with_any_joint_survivor": 199,
+    "joint_compatible_pairs_summary": {
+      "min": 3,
+      "median": 1862,
+      "mean": 3394.1,
+      "max": 19666
+    },
+    "k4_vs_null": {
+      "k4_max_joint_forced_correct": 1,
+      "null_ge_k4_joint_forced_correct": 31,
+      "p_value_joint_forced_correct": 0.16,
+      "k4_max_train_zero_err_correct": 1,
+      "null_ge_k4_train_zero_err_correct": 31,
+      "p_value_train_zero_err_correct": 0.16,
+      "k4_total_joint_compatible_pairs": 73,
+      "null_ge_k4_joint_compatible_pairs": 192,
+      "p_value_joint_compatible_pairs": 0.965,
+      "denominator": 200
+    }
+  },
+  "universal_preceding_letter_obstructions": {
+    "preceding_ct_keyed_tables": [
+      {
+        "zero_indexed_pair": [
+          30,
+          64
+        ],
+        "one_indexed_pair": [
+          31,
+          65
+        ],
+        "preceding_ct_letter": "N",
+        "preceding_one_indexed_positions": [
+          30,
+          64
+        ],
+        "mapping_1": "E->G",
+        "mapping_2": "E->Y",
+        "conflict_type": "forward_pt_collision"
+      }
+    ],
+    "preceding_pt_keyed_tables": [
+      {
+        "zero_indexed_pair": [
+          22,
+          31
+        ],
+        "one_indexed_pair": [
+          23,
+          32
+        ],
+        "preceding_pt_letter": "E",
+        "preceding_one_indexed_positions": [
+          22,
+          31
+        ],
+        "mapping_1": "A->L",
+        "mapping_2": "A->K",
+        "conflict_type": "forward_pt_collision"
+      },
+      {
+        "zero_indexed_pair": [
+          23,
+          32
+        ],
+        "one_indexed_pair": [
+          24,
+          33
+        ],
+        "preceding_pt_letter": "A",
+        "preceding_one_indexed_positions": [
+          23,
+          32
+        ],
+        "mapping_1": "S->R",
+        "mapping_2": "S->S",
+        "conflict_type": "forward_pt_collision"
+      },
+      {
+        "zero_indexed_pair": [
+          24,
+          33
+        ],
+        "one_indexed_pair": [
+          25,
+          34
+        ],
+        "preceding_pt_letter": "S",
+        "preceding_one_indexed_positions": [
+          24,
+          33
+        ],
+        "mapping_1": "T->V",
+        "mapping_2": "T->S",
+        "conflict_type": "forward_pt_collision"
+      },
+      {
+        "zero_indexed_pair": [
+          27,
+          72
+        ],
+        "one_indexed_pair": [
+          28,
+          73
+        ],
+        "preceding_pt_letter": "O",
+        "preceding_one_indexed_positions": [
+          27,
+          72
+        ],
+        "mapping_1": "R->P",
+        "mapping_2": "C->P",
+        "conflict_type": "backward_ct_collision"
+      }
+    ],
+    "adjacent_ct_doublets_in_cribs": [
+      {
+        "zero_indexed_pair": [
+          25,
+          26
+        ],
+        "one_indexed_pair": [
+          26,
+          27
+        ],
+        "mapping_1": "N->Q",
+        "mapping_2": "O->Q"
+      },
+      {
+        "zero_indexed_pair": [
+          32,
+          33
+        ],
+        "one_indexed_pair": [
+          33,
+          34
+        ],
+        "mapping_1": "S->S",
+        "mapping_2": "T->S"
+      },
+      {
+        "zero_indexed_pair": [
+          67,
+          68
+        ],
+        "one_indexed_pair": [
+          68,
+          69
+        ],
+        "mapping_1": "I->T",
+        "mapping_2": "N->T"
+      }
+    ]
+  }
+}

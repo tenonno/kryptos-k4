@@ -1,0 +1,442 @@
+{
+  "protocol_ref": "experiments/running_key_followup/table_neighborhood/PROTOCOL.md",
+  "max_threads": 2,
+  "oracle_5letter_and_unused_swap": {
+    "toy_alphabet_size": 5,
+    "unique_neighborhood_tables": 6,
+    "prior_sum": 1.0,
+    "unused_letter_in_bc": "E",
+    "implied_key_clean": "BCCB",
+    "implied_key_after_swapping_D_E": "BCED",
+    "unused_letter_altered_keystream": true,
+    "marginal_lik_match_all120": 0.001665625,
+    "passed": true
+  },
+  "kryptos_positive_control": {
+    "clean": {
+      "cov95_10": 9,
+      "mean_bayes_mix": -2.6296
+    },
+    "one_swap": {
+      "cov95_10": 9,
+      "mean_bayes_mix": -2.7023
+    }
+  },
+  "catalog_stats": {
+    "kryptos_nb": {
+      "n_centers": 1,
+      "raw_tables": 27,
+      "unique_canon_tables": 27,
+      "duplicates_collapsed": 0,
+      "prior_sum": 1.0
+    },
+    "sculpture_nb": {
+      "n_centers": 61,
+      "raw_tables": 1647,
+      "unique_canon_tables": 1647,
+      "duplicates_collapsed": 0,
+      "prior_sum": 1.0
+    },
+    "dict_200_nb": {
+      "n_centers": 200,
+      "raw_tables": 5400,
+      "unique_canon_tables": 5400,
+      "duplicates_collapsed": 0,
+      "prior_sum": 1.0
+    }
+  },
+  "thresholds_1pct_200shuffles": {
+    "parent_only": {
+      "mix": -3.4555623000000004,
+      "j24": -3.003704000000001
+    },
+    "edit_marginalized_neighborhood": {
+      "mix": -3.2174287000000006,
+      "j24": -2.7132621
+    },
+    "same_size_unrelated_dict": {
+      "mix": -3.1626673000000007,
+      "j24": -2.6625602
+    }
+  },
+  "paired_benchmark_60pairs": {
+    "clean": {
+      "parent_only": {
+        "n_pairs": 60,
+        "bayes_mix_tpr": 1.0,
+        "bayes_mix_ci95": [
+          0.9398,
+          1.0
+        ],
+        "per_author_mix_tpr": {
+          "smith_tut": 1.0,
+          "wells_worlds": 1.0,
+          "stevenson_treasure": 1.0,
+          "buchan_39steps": 1.0
+        },
+        "j24_tpr": 1.0,
+        "parent_recovery_bc": 0.7333,
+        "exact_edit_recovery_bc": 0.7333,
+        "credible_95_coverage": 0.95,
+        "mean_bc_only_ene_bits": 4.4078,
+        "mean_posterior_entropy_nats": 0.855
+      },
+      "edit_marginalized_neighborhood": {
+        "n_pairs": 60,
+        "bayes_mix_tpr": 0.9667,
+        "bayes_mix_ci95": [
+          0.8864,
+          0.9908
+        ],
+        "per_author_mix_tpr": {
+          "smith_tut": 0.8667,
+          "wells_worlds": 1.0,
+          "stevenson_treasure": 1.0,
+          "buchan_39steps": 1.0
+        },
+        "j24_tpr": 0.95,
+        "parent_recovery_bc": 0.6833,
+        "exact_edit_recovery_bc": 0.6833,
+        "credible_95_coverage": 0.9667,
+        "mean_bc_only_ene_bits": 4.4456,
+        "mean_posterior_entropy_nats": 2.079
+      },
+      "same_size_unrelated_dict": {
+        "n_pairs": 60,
+        "bayes_mix_tpr": 0.0167,
+        "bayes_mix_ci95": [
+          0.0029,
+          0.0886
+        ],
+        "per_author_mix_tpr": {
+          "smith_tut": 0.0,
+          "wells_worlds": 0.0,
+          "stevenson_treasure": 0.0,
+          "buchan_39steps": 0.0667
+        },
+        "j24_tpr": 0.0167,
+        "parent_recovery_bc": 0.0,
+        "exact_edit_recovery_bc": 0.0,
+        "credible_95_coverage": 0.0,
+        "mean_bc_only_ene_bits": 4.7937,
+        "mean_posterior_entropy_nats": 3.074
+      }
+    },
+    "one_swap_freq": {
+      "parent_only": {
+        "n_pairs": 60,
+        "bayes_mix_tpr": 0.0667,
+        "bayes_mix_ci95": [
+          0.0262,
+          0.1593
+        ],
+        "per_author_mix_tpr": {
+          "smith_tut": 0.0,
+          "wells_worlds": 0.0667,
+          "stevenson_treasure": 0.1333,
+          "buchan_39steps": 0.0667
+        },
+        "j24_tpr": 0.1,
+        "parent_recovery_bc": 0.1333,
+        "exact_edit_recovery_bc": 0.0,
+        "credible_95_coverage": 0.0,
+        "mean_bc_only_ene_bits": 4.8099,
+        "mean_posterior_entropy_nats": 1.551
+      },
+      "edit_marginalized_neighborhood": {
+        "n_pairs": 60,
+        "bayes_mix_tpr": 0.9,
+        "bayes_mix_ci95": [
+          0.7985,
+          0.9534
+        ],
+        "per_author_mix_tpr": {
+          "smith_tut": 0.8667,
+          "wells_worlds": 0.8667,
+          "stevenson_treasure": 1.0,
+          "buchan_39steps": 0.8667
+        },
+        "j24_tpr": 0.9333,
+        "parent_recovery_bc": 0.3833,
+        "exact_edit_recovery_bc": 0.3,
+        "credible_95_coverage": 0.8833,
+        "mean_bc_only_ene_bits": 4.5829,
+        "mean_posterior_entropy_nats": 2.695
+      },
+      "same_size_unrelated_dict": {
+        "n_pairs": 60,
+        "bayes_mix_tpr": 0.0,
+        "bayes_mix_ci95": [
+          0.0,
+          0.0602
+        ],
+        "per_author_mix_tpr": {
+          "smith_tut": 0.0,
+          "wells_worlds": 0.0,
+          "stevenson_treasure": 0.0,
+          "buchan_39steps": 0.0
+        },
+        "j24_tpr": 0.0,
+        "parent_recovery_bc": 0.0,
+        "exact_edit_recovery_bc": 0.0,
+        "credible_95_coverage": 0.0,
+        "mean_bc_only_ene_bits": 4.7772,
+        "mean_posterior_entropy_nats": 3.148
+      }
+    },
+    "one_swap_rare": {
+      "parent_only": {
+        "n_pairs": 60,
+        "bayes_mix_tpr": 0.1333,
+        "bayes_mix_ci95": [
+          0.0691,
+          0.2417
+        ],
+        "per_author_mix_tpr": {
+          "smith_tut": 0.0667,
+          "wells_worlds": 0.1333,
+          "stevenson_treasure": 0.2,
+          "buchan_39steps": 0.1333
+        },
+        "j24_tpr": 0.15,
+        "parent_recovery_bc": 0.1167,
+        "exact_edit_recovery_bc": 0.0,
+        "credible_95_coverage": 0.0,
+        "mean_bc_only_ene_bits": 4.8609,
+        "mean_posterior_entropy_nats": 1.576
+      },
+      "edit_marginalized_neighborhood": {
+        "n_pairs": 60,
+        "bayes_mix_tpr": 0.9,
+        "bayes_mix_ci95": [
+          0.7985,
+          0.9534
+        ],
+        "per_author_mix_tpr": {
+          "smith_tut": 0.8667,
+          "wells_worlds": 0.8667,
+          "stevenson_treasure": 0.9333,
+          "buchan_39steps": 0.9333
+        },
+        "j24_tpr": 0.9333,
+        "parent_recovery_bc": 0.45,
+        "exact_edit_recovery_bc": 0.3667,
+        "credible_95_coverage": 0.8667,
+        "mean_bc_only_ene_bits": 4.6057,
+        "mean_posterior_entropy_nats": 2.566
+      },
+      "same_size_unrelated_dict": {
+        "n_pairs": 60,
+        "bayes_mix_tpr": 0.0167,
+        "bayes_mix_ci95": [
+          0.0029,
+          0.0886
+        ],
+        "per_author_mix_tpr": {
+          "smith_tut": 0.0667,
+          "wells_worlds": 0.0,
+          "stevenson_treasure": 0.0,
+          "buchan_39steps": 0.0
+        },
+        "j24_tpr": 0.0167,
+        "parent_recovery_bc": 0.0,
+        "exact_edit_recovery_bc": 0.0,
+        "credible_95_coverage": 0.0,
+        "mean_bc_only_ene_bits": 4.7518,
+        "mean_posterior_entropy_nats": 3.421
+      }
+    },
+    "misspecified_moved": {
+      "parent_only": {
+        "n_pairs": 60,
+        "bayes_mix_tpr": 0.0833,
+        "bayes_mix_ci95": [
+          0.0361,
+          0.1807
+        ],
+        "per_author_mix_tpr": {
+          "smith_tut": 0.0667,
+          "wells_worlds": 0.0667,
+          "stevenson_treasure": 0.0667,
+          "buchan_39steps": 0.1333
+        },
+        "j24_tpr": 0.0667,
+        "parent_recovery_bc": 0.0333,
+        "exact_edit_recovery_bc": 0.0,
+        "credible_95_coverage": 0.0,
+        "mean_bc_only_ene_bits": 4.8402,
+        "mean_posterior_entropy_nats": 1.609
+      },
+      "edit_marginalized_neighborhood": {
+        "n_pairs": 60,
+        "bayes_mix_tpr": 0.1667,
+        "bayes_mix_ci95": [
+          0.0931,
+          0.2803
+        ],
+        "per_author_mix_tpr": {
+          "smith_tut": 0.2,
+          "wells_worlds": 0.0667,
+          "stevenson_treasure": 0.1333,
+          "buchan_39steps": 0.2667
+        },
+        "j24_tpr": 0.1667,
+        "parent_recovery_bc": 0.0833,
+        "exact_edit_recovery_bc": 0.0,
+        "credible_95_coverage": 0.0,
+        "mean_bc_only_ene_bits": 4.7397,
+        "mean_posterior_entropy_nats": 3.13
+      },
+      "same_size_unrelated_dict": {
+        "n_pairs": 60,
+        "bayes_mix_tpr": 0.0,
+        "bayes_mix_ci95": [
+          0.0,
+          0.0602
+        ],
+        "per_author_mix_tpr": {
+          "smith_tut": 0.0,
+          "wells_worlds": 0.0,
+          "stevenson_treasure": 0.0,
+          "buchan_39steps": 0.0
+        },
+        "j24_tpr": 0.0,
+        "parent_recovery_bc": 0.0,
+        "exact_edit_recovery_bc": 0.0,
+        "credible_95_coverage": 0.0,
+        "mean_bc_only_ene_bits": 4.815,
+        "mean_posterior_entropy_nats": 3.217
+      }
+    },
+    "unrelated_unseen_center": {
+      "parent_only": {
+        "n_pairs": 60,
+        "bayes_mix_tpr": 0.0167,
+        "bayes_mix_ci95": [
+          0.0029,
+          0.0886
+        ],
+        "per_author_mix_tpr": {
+          "smith_tut": 0.0,
+          "wells_worlds": 0.0667,
+          "stevenson_treasure": 0.0,
+          "buchan_39steps": 0.0
+        },
+        "j24_tpr": 0.0,
+        "parent_recovery_bc": 0.0,
+        "exact_edit_recovery_bc": 0.0,
+        "credible_95_coverage": 0.0,
+        "mean_bc_only_ene_bits": 4.9678,
+        "mean_posterior_entropy_nats": 1.484
+      },
+      "edit_marginalized_neighborhood": {
+        "n_pairs": 60,
+        "bayes_mix_tpr": 0.0,
+        "bayes_mix_ci95": [
+          0.0,
+          0.0602
+        ],
+        "per_author_mix_tpr": {
+          "smith_tut": 0.0,
+          "wells_worlds": 0.0,
+          "stevenson_treasure": 0.0,
+          "buchan_39steps": 0.0
+        },
+        "j24_tpr": 0.0,
+        "parent_recovery_bc": 0.0,
+        "exact_edit_recovery_bc": 0.0,
+        "credible_95_coverage": 0.0,
+        "mean_bc_only_ene_bits": 4.8252,
+        "mean_posterior_entropy_nats": 3.025
+      },
+      "same_size_unrelated_dict": {
+        "n_pairs": 60,
+        "bayes_mix_tpr": 0.0167,
+        "bayes_mix_ci95": [
+          0.0029,
+          0.0886
+        ],
+        "per_author_mix_tpr": {
+          "smith_tut": 0.0,
+          "wells_worlds": 0.0,
+          "stevenson_treasure": 0.0,
+          "buchan_39steps": 0.0667
+        },
+        "j24_tpr": 0.0167,
+        "parent_recovery_bc": 0.0,
+        "exact_edit_recovery_bc": 0.0,
+        "credible_95_coverage": 0.0,
+        "mean_bc_only_ene_bits": 4.7852,
+        "mean_posterior_entropy_nats": 3.262
+      }
+    }
+  },
+  "negative_controls_nb": {
+    "periodic_p5_12": {
+      "n_trials": 50,
+      "fpr_mix": 0.0,
+      "fpr_mix_ci95": [
+        0.0,
+        0.0713
+      ],
+      "fpr_j24": 0.04
+    },
+    "autokey_primer5_10": {
+      "n_trials": 50,
+      "fpr_mix": 0.0,
+      "fpr_mix_ci95": [
+        0.0,
+        0.0713
+      ],
+      "fpr_j24": 0.02
+    }
+  },
+  "k4_single_application": {
+    "kryptos_center_nb": {
+      "unique_tables": 27,
+      "hypotheses": 2106,
+      "observed": {
+        "bayes_mix_key_ll_ene": -3.83742,
+        "bc_only_per_letter_ene_bits": 4.4886,
+        "posterior_entropy_nats": 0.8251,
+        "parent_recovery_bc": false,
+        "exact_edit_recovery_bc": false,
+        "credible_95_covers_true": false,
+        "unranked_joint24_max_ll": -3.37315
+      },
+      "p_bayes_mix_200": 0.0945,
+      "p_j24_200": 0.0647
+    },
+    "sculpture_centers_nb": {
+      "unique_tables": 1647,
+      "hypotheses": 128466,
+      "observed": {
+        "bayes_mix_key_ll_ene": -3.7032,
+        "bc_only_per_letter_ene_bits": 4.762,
+        "posterior_entropy_nats": 2.7882,
+        "parent_recovery_bc": false,
+        "exact_edit_recovery_bc": false,
+        "credible_95_covers_true": false,
+        "unranked_joint24_max_ll": -3.0052
+      },
+      "p_bayes_mix_200": 0.0945,
+      "p_j24_200": 0.0746
+    },
+    "dict_200_centers_nb": {
+      "unique_tables": 5400,
+      "hypotheses": 421200,
+      "observed": {
+        "bayes_mix_key_ll_ene": -4.11649,
+        "bc_only_per_letter_ene_bits": 5.0056,
+        "posterior_entropy_nats": 2.0178,
+        "parent_recovery_bc": false,
+        "exact_edit_recovery_bc": false,
+        "credible_95_covers_true": false,
+        "unranked_joint24_max_ll": -3.15996
+      },
+      "p_bayes_mix_200": 0.8856,
+      "p_j24_200": 0.7214
+    }
+  },
+  "elapsed_sec": 153.8
+}

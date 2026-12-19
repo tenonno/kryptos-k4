@@ -1,0 +1,1137 @@
+{
+  "counts": {
+    "total_canonical_settings": 512,
+    "total_full_schedules": 768,
+    "ecr_checkpoints_loaded": 62,
+    "crosscheck_entries_loaded": 261,
+    "overlap_both_certified": 208,
+    "disagreements": 0,
+    "newly_certified_by_crosscheck": 49
+  },
+  "overall": {
+    "ecr_initial": {
+      "canonical_512": {
+        "SAT": 0,
+        "UNSAT": 354,
+        "UNKNOWN": 158
+      },
+      "full_768": {
+        "SAT": 0,
+        "UNSAT": 532,
+        "UNKNOWN": 236
+      }
+    },
+    "ecr_combined_with_continuation": {
+      "canonical_512": {
+        "SAT": 0,
+        "UNSAT": 416,
+        "UNKNOWN": 96
+      },
+      "full_768": {
+        "SAT": 0,
+        "UNSAT": 624,
+        "UNKNOWN": 144
+      }
+    },
+    "merged_final": {
+      "canonical_512": {
+        "SAT": 0,
+        "UNSAT": 465,
+        "UNKNOWN": 47
+      },
+      "full_768": {
+        "SAT": 0,
+        "UNSAT": 698,
+        "UNKNOWN": 70
+      }
+    }
+  },
+  "by_width_and_invert": {
+    "7x8_inv0": {
+      "ecr_initial": {
+        "canonical_512": {
+          "SAT": 0,
+          "UNSAT": 64,
+          "UNKNOWN": 0
+        },
+        "full_768": {
+          "SAT": 0,
+          "UNSAT": 96,
+          "UNKNOWN": 0
+        }
+      },
+      "ecr_combined": {
+        "canonical_512": {
+          "SAT": 0,
+          "UNSAT": 64,
+          "UNKNOWN": 0
+        },
+        "full_768": {
+          "SAT": 0,
+          "UNSAT": 96,
+          "UNKNOWN": 0
+        }
+      },
+      "crosscheck": {
+        "canonical_512": {
+          "SAT": 0,
+          "UNSAT": 64,
+          "UNKNOWN": 0
+        },
+        "full_768": {
+          "SAT": 0,
+          "UNSAT": 96,
+          "UNKNOWN": 0
+        }
+      },
+      "merged": {
+        "canonical_512": {
+          "SAT": 0,
+          "UNSAT": 64,
+          "UNKNOWN": 0
+        },
+        "full_768": {
+          "SAT": 0,
+          "UNSAT": 96,
+          "UNKNOWN": 0
+        }
+      }
+    },
+    "7x8_inv1": {
+      "ecr_initial": {
+        "canonical_512": {
+          "SAT": 0,
+          "UNSAT": 64,
+          "UNKNOWN": 0
+        },
+        "full_768": {
+          "SAT": 0,
+          "UNSAT": 96,
+          "UNKNOWN": 0
+        }
+      },
+      "ecr_combined": {
+        "canonical_512": {
+          "SAT": 0,
+          "UNSAT": 64,
+          "UNKNOWN": 0
+        },
+        "full_768": {
+          "SAT": 0,
+          "UNSAT": 96,
+          "UNKNOWN": 0
+        }
+      },
+      "crosscheck": {
+        "canonical_512": {
+          "SAT": 0,
+          "UNSAT": 0,
+          "UNKNOWN": 0
+        },
+        "full_768": {
+          "SAT": 0,
+          "UNSAT": 0,
+          "UNKNOWN": 0
+        }
+      },
+      "merged": {
+        "canonical_512": {
+          "SAT": 0,
+          "UNSAT": 64,
+          "UNKNOWN": 0
+        },
+        "full_768": {
+          "SAT": 0,
+          "UNSAT": 96,
+          "UNKNOWN": 0
+        }
+      }
+    },
+    "8x9_inv0": {
+      "ecr_initial": {
+        "canonical_512": {
+          "SAT": 0,
+          "UNSAT": 64,
+          "UNKNOWN": 0
+        },
+        "full_768": {
+          "SAT": 0,
+          "UNSAT": 96,
+          "UNKNOWN": 0
+        }
+      },
+      "ecr_combined": {
+        "canonical_512": {
+          "SAT": 0,
+          "UNSAT": 64,
+          "UNKNOWN": 0
+        },
+        "full_768": {
+          "SAT": 0,
+          "UNSAT": 96,
+          "UNKNOWN": 0
+        }
+      },
+      "crosscheck": {
+        "canonical_512": {
+          "SAT": 0,
+          "UNSAT": 64,
+          "UNKNOWN": 0
+        },
+        "full_768": {
+          "SAT": 0,
+          "UNSAT": 96,
+          "UNKNOWN": 0
+        }
+      },
+      "merged": {
+        "canonical_512": {
+          "SAT": 0,
+          "UNSAT": 64,
+          "UNKNOWN": 0
+        },
+        "full_768": {
+          "SAT": 0,
+          "UNSAT": 96,
+          "UNKNOWN": 0
+        }
+      }
+    },
+    "8x9_inv1": {
+      "ecr_initial": {
+        "canonical_512": {
+          "SAT": 0,
+          "UNSAT": 64,
+          "UNKNOWN": 0
+        },
+        "full_768": {
+          "SAT": 0,
+          "UNSAT": 96,
+          "UNKNOWN": 0
+        }
+      },
+      "ecr_combined": {
+        "canonical_512": {
+          "SAT": 0,
+          "UNSAT": 64,
+          "UNKNOWN": 0
+        },
+        "full_768": {
+          "SAT": 0,
+          "UNSAT": 96,
+          "UNKNOWN": 0
+        }
+      },
+      "crosscheck": {
+        "canonical_512": {
+          "SAT": 0,
+          "UNSAT": 0,
+          "UNKNOWN": 0
+        },
+        "full_768": {
+          "SAT": 0,
+          "UNSAT": 0,
+          "UNKNOWN": 0
+        }
+      },
+      "merged": {
+        "canonical_512": {
+          "SAT": 0,
+          "UNSAT": 64,
+          "UNKNOWN": 0
+        },
+        "full_768": {
+          "SAT": 0,
+          "UNSAT": 96,
+          "UNKNOWN": 0
+        }
+      }
+    },
+    "9x10_inv0": {
+      "ecr_initial": {
+        "canonical_512": {
+          "SAT": 0,
+          "UNSAT": 60,
+          "UNKNOWN": 4
+        },
+        "full_768": {
+          "SAT": 0,
+          "UNSAT": 90,
+          "UNKNOWN": 6
+        }
+      },
+      "ecr_combined": {
+        "canonical_512": {
+          "SAT": 0,
+          "UNSAT": 64,
+          "UNKNOWN": 0
+        },
+        "full_768": {
+          "SAT": 0,
+          "UNSAT": 96,
+          "UNKNOWN": 0
+        }
+      },
+      "crosscheck": {
+        "canonical_512": {
+          "SAT": 0,
+          "UNSAT": 64,
+          "UNKNOWN": 0
+        },
+        "full_768": {
+          "SAT": 0,
+          "UNSAT": 96,
+          "UNKNOWN": 0
+        }
+      },
+      "merged": {
+        "canonical_512": {
+          "SAT": 0,
+          "UNSAT": 64,
+          "UNKNOWN": 0
+        },
+        "full_768": {
+          "SAT": 0,
+          "UNSAT": 96,
+          "UNKNOWN": 0
+        }
+      }
+    },
+    "9x10_inv1": {
+      "ecr_initial": {
+        "canonical_512": {
+          "SAT": 0,
+          "UNSAT": 38,
+          "UNKNOWN": 26
+        },
+        "full_768": {
+          "SAT": 0,
+          "UNSAT": 58,
+          "UNKNOWN": 38
+        }
+      },
+      "ecr_combined": {
+        "canonical_512": {
+          "SAT": 0,
+          "UNSAT": 64,
+          "UNKNOWN": 0
+        },
+        "full_768": {
+          "SAT": 0,
+          "UNSAT": 96,
+          "UNKNOWN": 0
+        }
+      },
+      "crosscheck": {
+        "canonical_512": {
+          "SAT": 0,
+          "UNSAT": 0,
+          "UNKNOWN": 0
+        },
+        "full_768": {
+          "SAT": 0,
+          "UNSAT": 0,
+          "UNKNOWN": 0
+        }
+      },
+      "merged": {
+        "canonical_512": {
+          "SAT": 0,
+          "UNSAT": 64,
+          "UNKNOWN": 0
+        },
+        "full_768": {
+          "SAT": 0,
+          "UNSAT": 96,
+          "UNKNOWN": 0
+        }
+      }
+    },
+    "10x11_inv0": {
+      "ecr_initial": {
+        "canonical_512": {
+          "SAT": 0,
+          "UNSAT": 0,
+          "UNKNOWN": 64
+        },
+        "full_768": {
+          "SAT": 0,
+          "UNSAT": 0,
+          "UNKNOWN": 96
+        }
+      },
+      "ecr_combined": {
+        "canonical_512": {
+          "SAT": 0,
+          "UNSAT": 16,
+          "UNKNOWN": 48
+        },
+        "full_768": {
+          "SAT": 0,
+          "UNSAT": 24,
+          "UNKNOWN": 72
+        }
+      },
+      "crosscheck": {
+        "canonical_512": {
+          "SAT": 0,
+          "UNSAT": 64,
+          "UNKNOWN": 0
+        },
+        "full_768": {
+          "SAT": 0,
+          "UNSAT": 96,
+          "UNKNOWN": 0
+        }
+      },
+      "merged": {
+        "canonical_512": {
+          "SAT": 0,
+          "UNSAT": 64,
+          "UNKNOWN": 0
+        },
+        "full_768": {
+          "SAT": 0,
+          "UNSAT": 96,
+          "UNKNOWN": 0
+        }
+      }
+    },
+    "10x11_inv1": {
+      "ecr_initial": {
+        "canonical_512": {
+          "SAT": 0,
+          "UNSAT": 0,
+          "UNKNOWN": 64
+        },
+        "full_768": {
+          "SAT": 0,
+          "UNSAT": 0,
+          "UNKNOWN": 96
+        }
+      },
+      "ecr_combined": {
+        "canonical_512": {
+          "SAT": 0,
+          "UNSAT": 16,
+          "UNKNOWN": 48
+        },
+        "full_768": {
+          "SAT": 0,
+          "UNSAT": 24,
+          "UNKNOWN": 72
+        }
+      },
+      "crosscheck": {
+        "canonical_512": {
+          "SAT": 0,
+          "UNSAT": 1,
+          "UNKNOWN": 4
+        },
+        "full_768": {
+          "SAT": 0,
+          "UNSAT": 2,
+          "UNKNOWN": 6
+        }
+      },
+      "merged": {
+        "canonical_512": {
+          "SAT": 0,
+          "UNSAT": 17,
+          "UNKNOWN": 47
+        },
+        "full_768": {
+          "SAT": 0,
+          "UNSAT": 26,
+          "UNKNOWN": 70
+        }
+      }
+    }
+  },
+  "disagreement_list": [],
+  "remaining_unresolved_count_canonical": 47,
+  "remaining_unresolved_count_full768": 70,
+  "remaining_unresolved": [
+    {
+      "cal_w1": 10,
+      "cal_w2": 11,
+      "invert": true,
+      "sub_on_ct": false,
+      "alphabet": "STD",
+      "mode": "Vig",
+      "period": 7,
+      "covered_schedule_ids": [
+        585,
+        649
+      ],
+      "ecr_cont_shards": null,
+      "crosscheck": "NOT_RUN"
+    },
+    {
+      "cal_w1": 10,
+      "cal_w2": 11,
+      "invert": true,
+      "sub_on_ct": true,
+      "alphabet": "STD",
+      "mode": "Vig",
+      "period": 7,
+      "covered_schedule_ids": [
+        587,
+        651
+      ],
+      "ecr_cont_shards": null,
+      "crosscheck": "NOT_RUN"
+    },
+    {
+      "cal_w1": 10,
+      "cal_w2": 11,
+      "invert": true,
+      "sub_on_ct": false,
+      "alphabet": "STD",
+      "mode": "Vig",
+      "period": 8,
+      "covered_schedule_ids": [
+        589,
+        653
+      ],
+      "ecr_cont_shards": null,
+      "crosscheck": "UNKNOWN"
+    },
+    {
+      "cal_w1": 10,
+      "cal_w2": 11,
+      "invert": true,
+      "sub_on_ct": true,
+      "alphabet": "STD",
+      "mode": "Vig",
+      "period": 8,
+      "covered_schedule_ids": [
+        591,
+        655
+      ],
+      "ecr_cont_shards": null,
+      "crosscheck": "NOT_RUN"
+    },
+    {
+      "cal_w1": 10,
+      "cal_w2": 11,
+      "invert": true,
+      "sub_on_ct": false,
+      "alphabet": "STD",
+      "mode": "Vig",
+      "period": 9,
+      "covered_schedule_ids": [
+        593,
+        657
+      ],
+      "ecr_cont_shards": null,
+      "crosscheck": "NOT_RUN"
+    },
+    {
+      "cal_w1": 10,
+      "cal_w2": 11,
+      "invert": true,
+      "sub_on_ct": true,
+      "alphabet": "STD",
+      "mode": "Vig",
+      "period": 9,
+      "covered_schedule_ids": [
+        595,
+        659
+      ],
+      "ecr_cont_shards": null,
+      "crosscheck": "NOT_RUN"
+    },
+    {
+      "cal_w1": 10,
+      "cal_w2": 11,
+      "invert": true,
+      "sub_on_ct": false,
+      "alphabet": "STD",
+      "mode": "Vig",
+      "period": 10,
+      "covered_schedule_ids": [
+        597,
+        661
+      ],
+      "ecr_cont_shards": null,
+      "crosscheck": "NOT_RUN"
+    },
+    {
+      "cal_w1": 10,
+      "cal_w2": 11,
+      "invert": true,
+      "sub_on_ct": true,
+      "alphabet": "STD",
+      "mode": "Vig",
+      "period": 10,
+      "covered_schedule_ids": [
+        599,
+        663
+      ],
+      "ecr_cont_shards": null,
+      "crosscheck": "UNKNOWN"
+    },
+    {
+      "cal_w1": 10,
+      "cal_w2": 11,
+      "invert": true,
+      "sub_on_ct": false,
+      "alphabet": "STD",
+      "mode": "Vig",
+      "period": 11,
+      "covered_schedule_ids": [
+        601,
+        665
+      ],
+      "ecr_cont_shards": null,
+      "crosscheck": "NOT_RUN"
+    },
+    {
+      "cal_w1": 10,
+      "cal_w2": 11,
+      "invert": true,
+      "sub_on_ct": true,
+      "alphabet": "STD",
+      "mode": "Vig",
+      "period": 11,
+      "covered_schedule_ids": [
+        603,
+        667
+      ],
+      "ecr_cont_shards": null,
+      "crosscheck": "NOT_RUN"
+    },
+    {
+      "cal_w1": 10,
+      "cal_w2": 11,
+      "invert": true,
+      "sub_on_ct": false,
+      "alphabet": "STD",
+      "mode": "Vig",
+      "period": 12,
+      "covered_schedule_ids": [
+        605,
+        669
+      ],
+      "ecr_cont_shards": null,
+      "crosscheck": "NOT_RUN"
+    },
+    {
+      "cal_w1": 10,
+      "cal_w2": 11,
+      "invert": true,
+      "sub_on_ct": true,
+      "alphabet": "STD",
+      "mode": "Vig",
+      "period": 12,
+      "covered_schedule_ids": [
+        607,
+        671
+      ],
+      "ecr_cont_shards": null,
+      "crosscheck": "NOT_RUN"
+    },
+    {
+      "cal_w1": 10,
+      "cal_w2": 11,
+      "invert": true,
+      "sub_on_ct": false,
+      "alphabet": "STD",
+      "mode": "Beau",
+      "period": 7,
+      "covered_schedule_ids": [
+        617
+      ],
+      "ecr_cont_shards": null,
+      "crosscheck": "NOT_RUN"
+    },
+    {
+      "cal_w1": 10,
+      "cal_w2": 11,
+      "invert": true,
+      "sub_on_ct": true,
+      "alphabet": "STD",
+      "mode": "Beau",
+      "period": 7,
+      "covered_schedule_ids": [
+        619
+      ],
+      "ecr_cont_shards": null,
+      "crosscheck": "NOT_RUN"
+    },
+    {
+      "cal_w1": 10,
+      "cal_w2": 11,
+      "invert": true,
+      "sub_on_ct": false,
+      "alphabet": "STD",
+      "mode": "Beau",
+      "period": 8,
+      "covered_schedule_ids": [
+        621
+      ],
+      "ecr_cont_shards": null,
+      "crosscheck": "NOT_RUN"
+    },
+    {
+      "cal_w1": 10,
+      "cal_w2": 11,
+      "invert": true,
+      "sub_on_ct": true,
+      "alphabet": "STD",
+      "mode": "Beau",
+      "period": 8,
+      "covered_schedule_ids": [
+        623
+      ],
+      "ecr_cont_shards": null,
+      "crosscheck": "NOT_RUN"
+    },
+    {
+      "cal_w1": 10,
+      "cal_w2": 11,
+      "invert": true,
+      "sub_on_ct": false,
+      "alphabet": "STD",
+      "mode": "Beau",
+      "period": 9,
+      "covered_schedule_ids": [
+        625
+      ],
+      "ecr_cont_shards": null,
+      "crosscheck": "NOT_RUN"
+    },
+    {
+      "cal_w1": 10,
+      "cal_w2": 11,
+      "invert": true,
+      "sub_on_ct": true,
+      "alphabet": "STD",
+      "mode": "Beau",
+      "period": 9,
+      "covered_schedule_ids": [
+        627
+      ],
+      "ecr_cont_shards": null,
+      "crosscheck": "NOT_RUN"
+    },
+    {
+      "cal_w1": 10,
+      "cal_w2": 11,
+      "invert": true,
+      "sub_on_ct": false,
+      "alphabet": "STD",
+      "mode": "Beau",
+      "period": 10,
+      "covered_schedule_ids": [
+        629
+      ],
+      "ecr_cont_shards": null,
+      "crosscheck": "NOT_RUN"
+    },
+    {
+      "cal_w1": 10,
+      "cal_w2": 11,
+      "invert": true,
+      "sub_on_ct": true,
+      "alphabet": "STD",
+      "mode": "Beau",
+      "period": 10,
+      "covered_schedule_ids": [
+        631
+      ],
+      "ecr_cont_shards": null,
+      "crosscheck": "NOT_RUN"
+    },
+    {
+      "cal_w1": 10,
+      "cal_w2": 11,
+      "invert": true,
+      "sub_on_ct": false,
+      "alphabet": "STD",
+      "mode": "Beau",
+      "period": 11,
+      "covered_schedule_ids": [
+        633
+      ],
+      "ecr_cont_shards": null,
+      "crosscheck": "NOT_RUN"
+    },
+    {
+      "cal_w1": 10,
+      "cal_w2": 11,
+      "invert": true,
+      "sub_on_ct": true,
+      "alphabet": "STD",
+      "mode": "Beau",
+      "period": 11,
+      "covered_schedule_ids": [
+        635
+      ],
+      "ecr_cont_shards": null,
+      "crosscheck": "NOT_RUN"
+    },
+    {
+      "cal_w1": 10,
+      "cal_w2": 11,
+      "invert": true,
+      "sub_on_ct": false,
+      "alphabet": "STD",
+      "mode": "Beau",
+      "period": 12,
+      "covered_schedule_ids": [
+        637
+      ],
+      "ecr_cont_shards": null,
+      "crosscheck": "NOT_RUN"
+    },
+    {
+      "cal_w1": 10,
+      "cal_w2": 11,
+      "invert": true,
+      "sub_on_ct": true,
+      "alphabet": "STD",
+      "mode": "Beau",
+      "period": 12,
+      "covered_schedule_ids": [
+        639
+      ],
+      "ecr_cont_shards": null,
+      "crosscheck": "NOT_RUN"
+    },
+    {
+      "cal_w1": 10,
+      "cal_w2": 11,
+      "invert": true,
+      "sub_on_ct": true,
+      "alphabet": "KRYPTOS",
+      "mode": "Vig",
+      "period": 7,
+      "covered_schedule_ids": [
+        683,
+        747
+      ],
+      "ecr_cont_shards": null,
+      "crosscheck": "NOT_RUN"
+    },
+    {
+      "cal_w1": 10,
+      "cal_w2": 11,
+      "invert": true,
+      "sub_on_ct": false,
+      "alphabet": "KRYPTOS",
+      "mode": "Vig",
+      "period": 8,
+      "covered_schedule_ids": [
+        685,
+        749
+      ],
+      "ecr_cont_shards": null,
+      "crosscheck": "NOT_RUN"
+    },
+    {
+      "cal_w1": 10,
+      "cal_w2": 11,
+      "invert": true,
+      "sub_on_ct": true,
+      "alphabet": "KRYPTOS",
+      "mode": "Vig",
+      "period": 8,
+      "covered_schedule_ids": [
+        687,
+        751
+      ],
+      "ecr_cont_shards": null,
+      "crosscheck": "NOT_RUN"
+    },
+    {
+      "cal_w1": 10,
+      "cal_w2": 11,
+      "invert": true,
+      "sub_on_ct": false,
+      "alphabet": "KRYPTOS",
+      "mode": "Vig",
+      "period": 9,
+      "covered_schedule_ids": [
+        689,
+        753
+      ],
+      "ecr_cont_shards": null,
+      "crosscheck": "NOT_RUN"
+    },
+    {
+      "cal_w1": 10,
+      "cal_w2": 11,
+      "invert": true,
+      "sub_on_ct": true,
+      "alphabet": "KRYPTOS",
+      "mode": "Vig",
+      "period": 9,
+      "covered_schedule_ids": [
+        691,
+        755
+      ],
+      "ecr_cont_shards": null,
+      "crosscheck": "NOT_RUN"
+    },
+    {
+      "cal_w1": 10,
+      "cal_w2": 11,
+      "invert": true,
+      "sub_on_ct": false,
+      "alphabet": "KRYPTOS",
+      "mode": "Vig",
+      "period": 10,
+      "covered_schedule_ids": [
+        693,
+        757
+      ],
+      "ecr_cont_shards": null,
+      "crosscheck": "NOT_RUN"
+    },
+    {
+      "cal_w1": 10,
+      "cal_w2": 11,
+      "invert": true,
+      "sub_on_ct": true,
+      "alphabet": "KRYPTOS",
+      "mode": "Vig",
+      "period": 10,
+      "covered_schedule_ids": [
+        695,
+        759
+      ],
+      "ecr_cont_shards": null,
+      "crosscheck": "NOT_RUN"
+    },
+    {
+      "cal_w1": 10,
+      "cal_w2": 11,
+      "invert": true,
+      "sub_on_ct": false,
+      "alphabet": "KRYPTOS",
+      "mode": "Vig",
+      "period": 11,
+      "covered_schedule_ids": [
+        697,
+        761
+      ],
+      "ecr_cont_shards": null,
+      "crosscheck": "NOT_RUN"
+    },
+    {
+      "cal_w1": 10,
+      "cal_w2": 11,
+      "invert": true,
+      "sub_on_ct": true,
+      "alphabet": "KRYPTOS",
+      "mode": "Vig",
+      "period": 11,
+      "covered_schedule_ids": [
+        699,
+        763
+      ],
+      "ecr_cont_shards": null,
+      "crosscheck": "NOT_RUN"
+    },
+    {
+      "cal_w1": 10,
+      "cal_w2": 11,
+      "invert": true,
+      "sub_on_ct": false,
+      "alphabet": "KRYPTOS",
+      "mode": "Vig",
+      "period": 12,
+      "covered_schedule_ids": [
+        701,
+        765
+      ],
+      "ecr_cont_shards": null,
+      "crosscheck": "NOT_RUN"
+    },
+    {
+      "cal_w1": 10,
+      "cal_w2": 11,
+      "invert": true,
+      "sub_on_ct": true,
+      "alphabet": "KRYPTOS",
+      "mode": "Vig",
+      "period": 12,
+      "covered_schedule_ids": [
+        703,
+        767
+      ],
+      "ecr_cont_shards": null,
+      "crosscheck": "NOT_RUN"
+    },
+    {
+      "cal_w1": 10,
+      "cal_w2": 11,
+      "invert": true,
+      "sub_on_ct": false,
+      "alphabet": "KRYPTOS",
+      "mode": "Beau",
+      "period": 7,
+      "covered_schedule_ids": [
+        713
+      ],
+      "ecr_cont_shards": null,
+      "crosscheck": "NOT_RUN"
+    },
+    {
+      "cal_w1": 10,
+      "cal_w2": 11,
+      "invert": true,
+      "sub_on_ct": true,
+      "alphabet": "KRYPTOS",
+      "mode": "Beau",
+      "period": 7,
+      "covered_schedule_ids": [
+        715
+      ],
+      "ecr_cont_shards": null,
+      "crosscheck": "NOT_RUN"
+    },
+    {
+      "cal_w1": 10,
+      "cal_w2": 11,
+      "invert": true,
+      "sub_on_ct": false,
+      "alphabet": "KRYPTOS",
+      "mode": "Beau",
+      "period": 8,
+      "covered_schedule_ids": [
+        717
+      ],
+      "ecr_cont_shards": null,
+      "crosscheck": "NOT_RUN"
+    },
+    {
+      "cal_w1": 10,
+      "cal_w2": 11,
+      "invert": true,
+      "sub_on_ct": true,
+      "alphabet": "KRYPTOS",
+      "mode": "Beau",
+      "period": 8,
+      "covered_schedule_ids": [
+        719
+      ],
+      "ecr_cont_shards": null,
+      "crosscheck": "NOT_RUN"
+    },
+    {
+      "cal_w1": 10,
+      "cal_w2": 11,
+      "invert": true,
+      "sub_on_ct": false,
+      "alphabet": "KRYPTOS",
+      "mode": "Beau",
+      "period": 9,
+      "covered_schedule_ids": [
+        721
+      ],
+      "ecr_cont_shards": null,
+      "crosscheck": "NOT_RUN"
+    },
+    {
+      "cal_w1": 10,
+      "cal_w2": 11,
+      "invert": true,
+      "sub_on_ct": true,
+      "alphabet": "KRYPTOS",
+      "mode": "Beau",
+      "period": 9,
+      "covered_schedule_ids": [
+        723
+      ],
+      "ecr_cont_shards": null,
+      "crosscheck": "UNKNOWN"
+    },
+    {
+      "cal_w1": 10,
+      "cal_w2": 11,
+      "invert": true,
+      "sub_on_ct": false,
+      "alphabet": "KRYPTOS",
+      "mode": "Beau",
+      "period": 10,
+      "covered_schedule_ids": [
+        725
+      ],
+      "ecr_cont_shards": null,
+      "crosscheck": "NOT_RUN"
+    },
+    {
+      "cal_w1": 10,
+      "cal_w2": 11,
+      "invert": true,
+      "sub_on_ct": true,
+      "alphabet": "KRYPTOS",
+      "mode": "Beau",
+      "period": 10,
+      "covered_schedule_ids": [
+        727
+      ],
+      "ecr_cont_shards": null,
+      "crosscheck": "NOT_RUN"
+    },
+    {
+      "cal_w1": 10,
+      "cal_w2": 11,
+      "invert": true,
+      "sub_on_ct": false,
+      "alphabet": "KRYPTOS",
+      "mode": "Beau",
+      "period": 11,
+      "covered_schedule_ids": [
+        729
+      ],
+      "ecr_cont_shards": null,
+      "crosscheck": "UNKNOWN"
+    },
+    {
+      "cal_w1": 10,
+      "cal_w2": 11,
+      "invert": true,
+      "sub_on_ct": true,
+      "alphabet": "KRYPTOS",
+      "mode": "Beau",
+      "period": 11,
+      "covered_schedule_ids": [
+        731
+      ],
+      "ecr_cont_shards": null,
+      "crosscheck": "NOT_RUN"
+    },
+    {
+      "cal_w1": 10,
+      "cal_w2": 11,
+      "invert": true,
+      "sub_on_ct": false,
+      "alphabet": "KRYPTOS",
+      "mode": "Beau",
+      "period": 12,
+      "covered_schedule_ids": [
+        733
+      ],
+      "ecr_cont_shards": null,
+      "crosscheck": "NOT_RUN"
+    },
+    {
+      "cal_w1": 10,
+      "cal_w2": 11,
+      "invert": true,
+      "sub_on_ct": true,
+      "alphabet": "KRYPTOS",
+      "mode": "Beau",
+      "period": 12,
+      "covered_schedule_ids": [
+        735
+      ],
+      "ecr_cont_shards": null,
+      "crosscheck": "NOT_RUN"
+    }
+  ]
+}

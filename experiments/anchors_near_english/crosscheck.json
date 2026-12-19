@@ -1,0 +1,78 @@
+{
+  "double": {
+    "real": {
+      "initial": -27407597,
+      "tests": [
+        {
+          "start": 1,
+          "tested": 102,
+          "target": -27407596
+        }
+      ],
+      "decided": true,
+      "value": -27407597
+    },
+    "positive": {
+      "initial": 43399694,
+      "tests": [
+        {
+          "start": 1,
+          "tested": 102,
+          "target": 43399695
+        }
+      ],
+      "decided": true,
+      "value": 43399694
+    },
+    "shuffled": {
+      "initial": -28693933,
+      "tests": [
+        {
+          "start": 1,
+          "tested": 102,
+          "target": -28693932
+        }
+      ],
+      "decided": true,
+      "value": -28693933
+    }
+  },
+  "triple": {
+    "real": {
+      "initial": -13594651,
+      "tests": [
+        {
+          "start": 1,
+          "tested": 4124,
+          "target": -13594650
+        }
+      ],
+      "decided": true,
+      "value": -13594651
+    },
+    "positive": {
+      "initial": 43399694,
+      "tests": [
+        {
+          "start": 1,
+          "tested": 4124,
+          "target": 43399695
+        }
+      ],
+      "decided": true,
+      "value": 43399694
+    },
+    "shuffled": {
+      "initial": -19894897,
+      "tests": [
+        {
+          "start": 1,
+          "tested": 4124,
+          "target": -19894896
+        }
+      ],
+      "decided": true,
+      "value": -19894897
+    }
+  }
+}

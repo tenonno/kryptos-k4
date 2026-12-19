@@ -1,0 +1,502 @@
+{
+  "fit": "BERLINCLOCK",
+  "holdout": "EASTNORTHEAST",
+  "statistic": "maximum number forced correct with zero forced errors among training-compatible rules; default zero",
+  "seed": 721043,
+  "shuffle_trials": 999,
+  "observed": 1,
+  "null_histogram": {
+    "0": 883,
+    "1": 113,
+    "2": 3
+  },
+  "null_at_least_observed": 116,
+  "rules": [
+    {
+      "rule": "morse-symbols",
+      "tables": 3,
+      "train_compatible": true,
+      "joint_compatible": false,
+      "prediction": "???L?????????",
+      "covered": 1,
+      "correct": 0
+    },
+    {
+      "rule": "morse-symbols",
+      "tables": 4,
+      "train_compatible": false,
+      "joint_compatible": false,
+      "prediction": "",
+      "covered": 0,
+      "correct": 0
+    },
+    {
+      "rule": "morse-symbols",
+      "tables": 5,
+      "train_compatible": false,
+      "joint_compatible": false,
+      "prediction": "",
+      "covered": 0,
+      "correct": 0
+    },
+    {
+      "rule": "morse-symbols",
+      "tables": 6,
+      "train_compatible": true,
+      "joint_compatible": false,
+      "prediction": "???L?????????",
+      "covered": 1,
+      "correct": 0
+    },
+    {
+      "rule": "morse-symbols",
+      "tables": 7,
+      "train_compatible": true,
+      "joint_compatible": false,
+      "prediction": "???L?????????",
+      "covered": 1,
+      "correct": 0
+    },
+    {
+      "rule": "morse-symbols",
+      "tables": 8,
+      "train_compatible": false,
+      "joint_compatible": false,
+      "prediction": "",
+      "covered": 0,
+      "correct": 0
+    },
+    {
+      "rule": "morse-dots",
+      "tables": 3,
+      "train_compatible": false,
+      "joint_compatible": false,
+      "prediction": "",
+      "covered": 0,
+      "correct": 0
+    },
+    {
+      "rule": "morse-dots",
+      "tables": 4,
+      "train_compatible": false,
+      "joint_compatible": false,
+      "prediction": "",
+      "covered": 0,
+      "correct": 0
+    },
+    {
+      "rule": "morse-dots",
+      "tables": 5,
+      "train_compatible": false,
+      "joint_compatible": false,
+      "prediction": "",
+      "covered": 0,
+      "correct": 0
+    },
+    {
+      "rule": "morse-dots",
+      "tables": 6,
+      "train_compatible": false,
+      "joint_compatible": false,
+      "prediction": "",
+      "covered": 0,
+      "correct": 0
+    },
+    {
+      "rule": "morse-dots",
+      "tables": 7,
+      "train_compatible": false,
+      "joint_compatible": false,
+      "prediction": "",
+      "covered": 0,
+      "correct": 0
+    },
+    {
+      "rule": "morse-dots",
+      "tables": 8,
+      "train_compatible": false,
+      "joint_compatible": false,
+      "prediction": "",
+      "covered": 0,
+      "correct": 0
+    },
+    {
+      "rule": "morse-dashes",
+      "tables": 3,
+      "train_compatible": true,
+      "joint_compatible": false,
+      "prediction": "????????B????",
+      "covered": 1,
+      "correct": 0
+    },
+    {
+      "rule": "morse-dashes",
+      "tables": 4,
+      "train_compatible": true,
+      "joint_compatible": false,
+      "prediction": "??????R??????",
+      "covered": 1,
+      "correct": 1
+    },
+    {
+      "rule": "morse-dashes",
+      "tables": 5,
+      "train_compatible": false,
+      "joint_compatible": false,
+      "prediction": "",
+      "covered": 0,
+      "correct": 0
+    },
+    {
+      "rule": "morse-dashes",
+      "tables": 6,
+      "train_compatible": true,
+      "joint_compatible": false,
+      "prediction": "?????????????",
+      "covered": 0,
+      "correct": 0
+    },
+    {
+      "rule": "morse-dashes",
+      "tables": 7,
+      "train_compatible": true,
+      "joint_compatible": false,
+      "prediction": "?????????????",
+      "covered": 0,
+      "correct": 0
+    },
+    {
+      "rule": "morse-dashes",
+      "tables": 8,
+      "train_compatible": true,
+      "joint_compatible": false,
+      "prediction": "?????????????",
+      "covered": 0,
+      "correct": 0
+    },
+    {
+      "rule": "standard-direction-1",
+      "tables": 3,
+      "train_compatible": false,
+      "joint_compatible": false,
+      "prediction": "",
+      "covered": 0,
+      "correct": 0
+    },
+    {
+      "rule": "standard-direction-1",
+      "tables": 4,
+      "train_compatible": false,
+      "joint_compatible": false,
+      "prediction": "",
+      "covered": 0,
+      "correct": 0
+    },
+    {
+      "rule": "standard-direction-1",
+      "tables": 5,
+      "train_compatible": false,
+      "joint_compatible": false,
+      "prediction": "",
+      "covered": 0,
+      "correct": 0
+    },
+    {
+      "rule": "standard-direction-1",
+      "tables": 6,
+      "train_compatible": false,
+      "joint_compatible": false,
+      "prediction": "",
+      "covered": 0,
+      "correct": 0
+    },
+    {
+      "rule": "standard-direction-1",
+      "tables": 7,
+      "train_compatible": false,
+      "joint_compatible": false,
+      "prediction": "",
+      "covered": 0,
+      "correct": 0
+    },
+    {
+      "rule": "standard-direction-1",
+      "tables": 8,
+      "train_compatible": false,
+      "joint_compatible": false,
+      "prediction": "",
+      "covered": 0,
+      "correct": 0
+    },
+    {
+      "rule": "standard-direction--1",
+      "tables": 3,
+      "train_compatible": true,
+      "joint_compatible": false,
+      "prediction": "O??L????B????",
+      "covered": 3,
+      "correct": 0
+    },
+    {
+      "rule": "standard-direction--1",
+      "tables": 4,
+      "train_compatible": false,
+      "joint_compatible": false,
+      "prediction": "",
+      "covered": 0,
+      "correct": 0
+    },
+    {
+      "rule": "standard-direction--1",
+      "tables": 5,
+      "train_compatible": true,
+      "joint_compatible": false,
+      "prediction": "??????C?B????",
+      "covered": 2,
+      "correct": 0
+    },
+    {
+      "rule": "standard-direction--1",
+      "tables": 6,
+      "train_compatible": true,
+      "joint_compatible": false,
+      "prediction": "???L?????????",
+      "covered": 1,
+      "correct": 0
+    },
+    {
+      "rule": "standard-direction--1",
+      "tables": 7,
+      "train_compatible": true,
+      "joint_compatible": false,
+      "prediction": "O????????????",
+      "covered": 1,
+      "correct": 0
+    },
+    {
+      "rule": "standard-direction--1",
+      "tables": 8,
+      "train_compatible": true,
+      "joint_compatible": false,
+      "prediction": "??????R??????",
+      "covered": 1,
+      "correct": 1
+    },
+    {
+      "rule": "kryptos-direction-1",
+      "tables": 3,
+      "train_compatible": false,
+      "joint_compatible": false,
+      "prediction": "",
+      "covered": 0,
+      "correct": 0
+    },
+    {
+      "rule": "kryptos-direction-1",
+      "tables": 4,
+      "train_compatible": false,
+      "joint_compatible": false,
+      "prediction": "",
+      "covered": 0,
+      "correct": 0
+    },
+    {
+      "rule": "kryptos-direction-1",
+      "tables": 5,
+      "train_compatible": false,
+      "joint_compatible": false,
+      "prediction": "",
+      "covered": 0,
+      "correct": 0
+    },
+    {
+      "rule": "kryptos-direction-1",
+      "tables": 6,
+      "train_compatible": false,
+      "joint_compatible": false,
+      "prediction": "",
+      "covered": 0,
+      "correct": 0
+    },
+    {
+      "rule": "kryptos-direction-1",
+      "tables": 7,
+      "train_compatible": false,
+      "joint_compatible": false,
+      "prediction": "",
+      "covered": 0,
+      "correct": 0
+    },
+    {
+      "rule": "kryptos-direction-1",
+      "tables": 8,
+      "train_compatible": false,
+      "joint_compatible": false,
+      "prediction": "",
+      "covered": 0,
+      "correct": 0
+    },
+    {
+      "rule": "kryptos-direction--1",
+      "tables": 3,
+      "train_compatible": true,
+      "joint_compatible": false,
+      "prediction": "O??L?????????",
+      "covered": 2,
+      "correct": 0
+    },
+    {
+      "rule": "kryptos-direction--1",
+      "tables": 4,
+      "train_compatible": true,
+      "joint_compatible": false,
+      "prediction": "O?????R???K??",
+      "covered": 3,
+      "correct": 1
+    },
+    {
+      "rule": "kryptos-direction--1",
+      "tables": 5,
+      "train_compatible": true,
+      "joint_compatible": false,
+      "prediction": "??????R???K??",
+      "covered": 2,
+      "correct": 1
+    },
+    {
+      "rule": "kryptos-direction--1",
+      "tables": 6,
+      "train_compatible": true,
+      "joint_compatible": false,
+      "prediction": "O????????????",
+      "covered": 1,
+      "correct": 0
+    },
+    {
+      "rule": "kryptos-direction--1",
+      "tables": 7,
+      "train_compatible": true,
+      "joint_compatible": false,
+      "prediction": "???L?????????",
+      "covered": 1,
+      "correct": 0
+    },
+    {
+      "rule": "kryptos-direction--1",
+      "tables": 8,
+      "train_compatible": true,
+      "joint_compatible": false,
+      "prediction": "O????????????",
+      "covered": 1,
+      "correct": 0
+    },
+    {
+      "rule": "first-occurrence",
+      "tables": 3,
+      "train_compatible": false,
+      "joint_compatible": false,
+      "prediction": "",
+      "covered": 0,
+      "correct": 0
+    },
+    {
+      "rule": "first-occurrence",
+      "tables": 4,
+      "train_compatible": false,
+      "joint_compatible": false,
+      "prediction": "",
+      "covered": 0,
+      "correct": 0
+    },
+    {
+      "rule": "first-occurrence",
+      "tables": 5,
+      "train_compatible": false,
+      "joint_compatible": false,
+      "prediction": "",
+      "covered": 0,
+      "correct": 0
+    },
+    {
+      "rule": "first-occurrence",
+      "tables": 6,
+      "train_compatible": false,
+      "joint_compatible": false,
+      "prediction": "",
+      "covered": 0,
+      "correct": 0
+    },
+    {
+      "rule": "first-occurrence",
+      "tables": 7,
+      "train_compatible": false,
+      "joint_compatible": false,
+      "prediction": "",
+      "covered": 0,
+      "correct": 0
+    },
+    {
+      "rule": "first-occurrence",
+      "tables": 8,
+      "train_compatible": false,
+      "joint_compatible": false,
+      "prediction": "",
+      "covered": 0,
+      "correct": 0
+    },
+    {
+      "rule": "repeat-occurrence",
+      "tables": 3,
+      "train_compatible": false,
+      "joint_compatible": false,
+      "prediction": "",
+      "covered": 0,
+      "correct": 0
+    },
+    {
+      "rule": "repeat-occurrence",
+      "tables": 4,
+      "train_compatible": true,
+      "joint_compatible": false,
+      "prediction": "?????????????",
+      "covered": 0,
+      "correct": 0
+    },
+    {
+      "rule": "repeat-occurrence",
+      "tables": 5,
+      "train_compatible": true,
+      "joint_compatible": false,
+      "prediction": "??????C??????",
+      "covered": 1,
+      "correct": 0
+    },
+    {
+      "rule": "repeat-occurrence",
+      "tables": 6,
+      "train_compatible": false,
+      "joint_compatible": false,
+      "prediction": "",
+      "covered": 0,
+      "correct": 0
+    },
+    {
+      "rule": "repeat-occurrence",
+      "tables": 7,
+      "train_compatible": true,
+      "joint_compatible": false,
+      "prediction": "??????C??????",
+      "covered": 1,
+      "correct": 0
+    },
+    {
+      "rule": "repeat-occurrence",
+      "tables": 8,
+      "train_compatible": true,
+      "joint_compatible": false,
+      "prediction": "?????????????",
+      "covered": 0,
+      "correct": 0
+    }
+  ]
+}

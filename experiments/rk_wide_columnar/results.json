@@ -1,0 +1,827 @@
+{
+  "seed": 2026120871,
+  "threads": 4,
+  "total_wall_sec": 2.052,
+  "widths_tested": [
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14
+  ],
+  "max_column_orders_per_width": 87178291200,
+  "sum_w_factorial_2_to_14": 93928268312,
+  "streams_summary": [
+    {
+      "name": "sculpture/left_rows",
+      "stride": 1,
+      "full_d26": true,
+      "windows": 769
+    },
+    {
+      "name": "sculpture/left_cols",
+      "stride": 1,
+      "full_d26": true,
+      "windows": 769
+    },
+    {
+      "name": "sculpture/right_rows",
+      "stride": 1,
+      "full_d26": true,
+      "windows": 771
+    },
+    {
+      "name": "sculpture/right_cols",
+      "stride": 1,
+      "full_d26": true,
+      "windows": 771
+    },
+    {
+      "name": "sculpture/screen_rows",
+      "stride": 1,
+      "full_d26": true,
+      "windows": 1636
+    },
+    {
+      "name": "sculpture/k123_pt_carved",
+      "stride": 1,
+      "full_d26": true,
+      "windows": 672
+    },
+    {
+      "name": "sculpture/k123_pt_intended",
+      "stride": 1,
+      "full_d26": true,
+      "windows": 673
+    },
+    {
+      "name": "tableau_overlay/same_and_mirror_52",
+      "stride": 97,
+      "full_d26": true,
+      "windows": 52
+    },
+    {
+      "name": "k123_words/k123_carved_with_xq_initial",
+      "stride": 1,
+      "full_d26": true,
+      "windows": 66
+    },
+    {
+      "name": "k123_words/k123_carved_with_xq_final",
+      "stride": 1,
+      "full_d26": true,
+      "windows": 66
+    },
+    {
+      "name": "k123_words/k123_carved_with_xq_second",
+      "stride": 1,
+      "full_d26": true,
+      "windows": 66
+    },
+    {
+      "name": "k123_words/k123_carved_with_xq_len_mod26",
+      "stride": 1,
+      "full_d26": true,
+      "windows": 66
+    },
+    {
+      "name": "k123_words/k123_carved_no_xq_initial",
+      "stride": 1,
+      "full_d26": true,
+      "windows": 60
+    },
+    {
+      "name": "k123_words/k123_carved_no_xq_final",
+      "stride": 1,
+      "full_d26": true,
+      "windows": 60
+    },
+    {
+      "name": "k123_words/k123_carved_no_xq_second",
+      "stride": 1,
+      "full_d26": true,
+      "windows": 60
+    },
+    {
+      "name": "k123_words/k123_carved_no_xq_len_mod26",
+      "stride": 1,
+      "full_d26": true,
+      "windows": 60
+    },
+    {
+      "name": "k123_words/k123_intended_with_xq_initial",
+      "stride": 1,
+      "full_d26": true,
+      "windows": 66
+    },
+    {
+      "name": "k123_words/k123_intended_with_xq_final",
+      "stride": 1,
+      "full_d26": true,
+      "windows": 66
+    },
+    {
+      "name": "k123_words/k123_intended_with_xq_second",
+      "stride": 1,
+      "full_d26": true,
+      "windows": 66
+    },
+    {
+      "name": "k123_words/k123_intended_with_xq_len_mod26",
+      "stride": 1,
+      "full_d26": true,
+      "windows": 66
+    },
+    {
+      "name": "k123_words/k123_intended_no_xq_initial",
+      "stride": 1,
+      "full_d26": true,
+      "windows": 59
+    },
+    {
+      "name": "k123_words/k123_intended_no_xq_final",
+      "stride": 1,
+      "full_d26": true,
+      "windows": 59
+    },
+    {
+      "name": "k123_words/k123_intended_no_xq_second",
+      "stride": 1,
+      "full_d26": true,
+      "windows": 59
+    },
+    {
+      "name": "k123_words/k123_intended_no_xq_len_mod26",
+      "stride": 1,
+      "full_d26": true,
+      "windows": 59
+    },
+    {
+      "name": "carter_v1/carter_vol1_clean",
+      "stride": 1,
+      "full_d26": false,
+      "windows": 261584
+    },
+    {
+      "name": "carter_v23/vol2_doran_1927",
+      "stride": 1,
+      "full_d26": false,
+      "windows": 340934
+    },
+    {
+      "name": "carter_v23/vol3_cassell_1933_ignca",
+      "stride": 1,
+      "full_d26": false,
+      "windows": 260325
+    },
+    {
+      "name": "carter_journals/all_pages",
+      "stride": 1,
+      "full_d26": false,
+      "windows": 195282
+    },
+    {
+      "name": "berlin_docs/reagan_1987",
+      "stride": 1,
+      "full_d26": false,
+      "windows": 12499
+    },
+    {
+      "name": "berlin_docs/schabowski_de_1989",
+      "stride": 1,
+      "full_d26": false,
+      "windows": 2688
+    },
+    {
+      "name": "berlin_docs/schabowski_de_1989_umlaut_digraph",
+      "stride": 1,
+      "full_d26": false,
+      "windows": 2747
+    },
+    {
+      "name": "berlin_docs/schabowski_en_excerpt",
+      "stride": 1,
+      "full_d26": false,
+      "windows": 1849
+    },
+    {
+      "name": "berlin_docs/kennedy_1963",
+      "stride": 1,
+      "full_d26": false,
+      "windows": 2729
+    },
+    {
+      "name": "berlin_docs/schabowski_note_de_1989",
+      "stride": 1,
+      "full_d26": false,
+      "windows": 723
+    },
+    {
+      "name": "berlin_docs/schabowski_note_de_1989_umlaut_digraph",
+      "stride": 1,
+      "full_d26": false,
+      "windows": 744
+    },
+    {
+      "name": "extracted/carter_v1_word_initial",
+      "stride": 1,
+      "full_d26": false,
+      "windows": 59013
+    },
+    {
+      "name": "extracted/carter_v1_word_final",
+      "stride": 1,
+      "full_d26": false,
+      "windows": 59013
+    },
+    {
+      "name": "extracted/vol2_doran_1927_word_initial",
+      "stride": 1,
+      "full_d26": false,
+      "windows": 77198
+    },
+    {
+      "name": "extracted/vol2_doran_1927_word_final",
+      "stride": 1,
+      "full_d26": false,
+      "windows": 77198
+    },
+    {
+      "name": "extracted/vol3_cassell_1933_ignca_word_initial",
+      "stride": 1,
+      "full_d26": false,
+      "windows": 58668
+    },
+    {
+      "name": "extracted/vol3_cassell_1933_ignca_word_final",
+      "stride": 1,
+      "full_d26": false,
+      "windows": 58668
+    },
+    {
+      "name": "extracted/carter_journals_word_initial",
+      "stride": 1,
+      "full_d26": false,
+      "windows": 43037
+    },
+    {
+      "name": "extracted/carter_journals_word_final",
+      "stride": 1,
+      "full_d26": false,
+      "windows": 43037
+    }
+  ],
+  "total_windows_per_ct": 1565053,
+  "models_d0_count": 20,
+  "models_d26_count": 832,
+  "total_rust_scan_sec": 879.7038,
+  "positive_controls_setting_uniquely_recovered": "12/12",
+  "positive_controls_exact_97_without_0crib_col_swap": "10/12",
+  "positive_controls": [
+    {
+      "case": 0,
+      "planted_stream": "sculpture/k123_pt_intended",
+      "planted_offset": 404,
+      "w": 7,
+      "col_keyword": "KRYPTOS",
+      "planted_pi": [
+        0,
+        5,
+        3,
+        1,
+        6,
+        4,
+        2
+      ],
+      "witness_pi": [
+        0,
+        5,
+        3,
+        1,
+        6,
+        4,
+        2
+      ],
+      "comp_order": "trans_then_rk",
+      "trans_dir": "fwd",
+      "key_orient": "fwd",
+      "model": "C:KRY_P:+KRY_K:+KRY_d5",
+      "hit_count": 1,
+      "setting_uniquely_recovered": true,
+      "unknown_73_recovered_by_canonical_witness": 73,
+      "exact_97_recovered": true
+    },
+    {
+      "case": 1,
+      "planted_stream": "sculpture/left_rows",
+      "planted_offset": 98,
+      "w": 8,
+      "col_keyword": "ABSCISSA",
+      "planted_pi": [
+        0,
+        7,
+        1,
+        3,
+        4,
+        2,
+        5,
+        6
+      ],
+      "witness_pi": [
+        0,
+        7,
+        1,
+        3,
+        4,
+        2,
+        5,
+        6
+      ],
+      "comp_order": "rk_then_trans",
+      "trans_dir": "inv",
+      "key_orient": "rev",
+      "model": "C:KRY_P:+STD_K:+STD_d14",
+      "hit_count": 1,
+      "setting_uniquely_recovered": true,
+      "unknown_73_recovered_by_canonical_witness": 73,
+      "exact_97_recovered": true
+    },
+    {
+      "case": 2,
+      "planted_stream": "sculpture/right_rows",
+      "planted_offset": 769,
+      "w": 10,
+      "col_keyword": "PALIMPSEST",
+      "planted_pi": [
+        1,
+        7,
+        3,
+        2,
+        4,
+        0,
+        5,
+        6,
+        8,
+        9
+      ],
+      "witness_pi": [
+        0,
+        7,
+        3,
+        2,
+        1,
+        4,
+        5,
+        6,
+        8,
+        9
+      ],
+      "comp_order": "trans_then_rk",
+      "trans_dir": "inv",
+      "key_orient": "fwd",
+      "model": "C:STD_P:-KRY_K:+STD_d9",
+      "hit_count": 1,
+      "setting_uniquely_recovered": true,
+      "unknown_73_recovered_by_canonical_witness": 44,
+      "exact_97_recovered": false
+    },
+    {
+      "case": 3,
+      "planted_stream": "k123_words/k123_intended_no_xq_initial",
+      "planted_offset": 20,
+      "w": 11,
+      "col_keyword": "BERLINCLOCK",
+      "planted_pi": [
+        0,
+        6,
+        9,
+        1,
+        4,
+        10,
+        3,
+        7,
+        5,
+        8,
+        2
+      ],
+      "witness_pi": [
+        0,
+        6,
+        9,
+        1,
+        4,
+        10,
+        3,
+        7,
+        5,
+        8,
+        2
+      ],
+      "comp_order": "rk_then_trans",
+      "trans_dir": "fwd",
+      "key_orient": "fwd",
+      "model": "C:STD_P:+STD_K:-STD_d21",
+      "hit_count": 1,
+      "setting_uniquely_recovered": true,
+      "unknown_73_recovered_by_canonical_witness": 73,
+      "exact_97_recovered": true
+    },
+    {
+      "case": 4,
+      "planted_stream": "carter_v1/carter_vol1_clean",
+      "planted_offset": 62829,
+      "w": 10,
+      "col_keyword": "PALIMPSEST",
+      "planted_pi": [
+        1,
+        7,
+        3,
+        2,
+        4,
+        0,
+        5,
+        6,
+        8,
+        9
+      ],
+      "witness_pi": [
+        1,
+        7,
+        3,
+        2,
+        4,
+        0,
+        5,
+        6,
+        8,
+        9
+      ],
+      "comp_order": "trans_then_rk",
+      "trans_dir": "fwd",
+      "key_orient": "fwd",
+      "model": "C:KRY_P:+KRY_K:-KRY_d0",
+      "hit_count": 1,
+      "setting_uniquely_recovered": true,
+      "unknown_73_recovered_by_canonical_witness": 73,
+      "exact_97_recovered": true
+    },
+    {
+      "case": 5,
+      "planted_stream": "carter_v1/carter_vol1_clean",
+      "planted_offset": 142373,
+      "w": 7,
+      "col_keyword": "KRYPTOS",
+      "planted_pi": [
+        0,
+        5,
+        3,
+        1,
+        6,
+        4,
+        2
+      ],
+      "witness_pi": [
+        0,
+        5,
+        3,
+        1,
+        6,
+        4,
+        2
+      ],
+      "comp_order": "rk_then_trans",
+      "trans_dir": "inv",
+      "key_orient": "rev",
+      "model": "C:KRY_P:+STD_K:+STD_d0",
+      "hit_count": 1,
+      "setting_uniquely_recovered": true,
+      "unknown_73_recovered_by_canonical_witness": 73,
+      "exact_97_recovered": true
+    },
+    {
+      "case": 6,
+      "planted_stream": "carter_v23/vol2_doran_1927",
+      "planted_offset": 135570,
+      "w": 8,
+      "col_keyword": "ABSCISSA",
+      "planted_pi": [
+        0,
+        7,
+        1,
+        3,
+        4,
+        2,
+        5,
+        6
+      ],
+      "witness_pi": [
+        0,
+        7,
+        1,
+        3,
+        4,
+        2,
+        5,
+        6
+      ],
+      "comp_order": "trans_then_rk",
+      "trans_dir": "inv",
+      "key_orient": "rev",
+      "model": "C:STD_P:+STD_K:-STD_d0",
+      "hit_count": 1,
+      "setting_uniquely_recovered": true,
+      "unknown_73_recovered_by_canonical_witness": 73,
+      "exact_97_recovered": true
+    },
+    {
+      "case": 7,
+      "planted_stream": "carter_v23/vol3_cassell_1933_ignca",
+      "planted_offset": 216666,
+      "w": 12,
+      "col_keyword": "WELTZEITUHRW",
+      "planted_pi": [
+        1,
+        5,
+        9,
+        6,
+        2,
+        10,
+        3,
+        7,
+        8,
+        0,
+        11,
+        4
+      ],
+      "witness_pi": [
+        1,
+        5,
+        9,
+        6,
+        2,
+        10,
+        3,
+        7,
+        8,
+        0,
+        11,
+        4
+      ],
+      "comp_order": "rk_then_trans",
+      "trans_dir": "fwd",
+      "key_orient": "fwd",
+      "model": "C:STD_P:-KRY_K:+STD_d0",
+      "hit_count": 1,
+      "setting_uniquely_recovered": true,
+      "unknown_73_recovered_by_canonical_witness": 73,
+      "exact_97_recovered": true
+    },
+    {
+      "case": 8,
+      "planted_stream": "carter_journals/all_pages",
+      "planted_offset": 171168,
+      "w": 14,
+      "col_keyword": "EASTNORTHEASTX",
+      "planted_pi": [
+        1,
+        10,
+        0,
+        9,
+        8,
+        4,
+        5,
+        6,
+        2,
+        11,
+        3,
+        7,
+        12,
+        13
+      ],
+      "witness_pi": [
+        1,
+        10,
+        0,
+        9,
+        8,
+        4,
+        5,
+        6,
+        2,
+        11,
+        3,
+        7,
+        12,
+        13
+      ],
+      "comp_order": "trans_then_rk",
+      "trans_dir": "fwd",
+      "key_orient": "fwd",
+      "model": "C:KRY_P:-STD_K:+KRY_d0",
+      "hit_count": 1,
+      "setting_uniquely_recovered": true,
+      "unknown_73_recovered_by_canonical_witness": 73,
+      "exact_97_recovered": true
+    },
+    {
+      "case": 9,
+      "planted_stream": "berlin_docs/reagan_1987",
+      "planted_offset": 6924,
+      "w": 14,
+      "col_keyword": "EASTNORTHEASTX",
+      "planted_pi": [
+        1,
+        10,
+        0,
+        9,
+        8,
+        4,
+        5,
+        6,
+        2,
+        11,
+        3,
+        7,
+        12,
+        13
+      ],
+      "witness_pi": [
+        0,
+        1,
+        2,
+        9,
+        8,
+        4,
+        5,
+        6,
+        7,
+        11,
+        3,
+        10,
+        12,
+        13
+      ],
+      "comp_order": "rk_then_trans",
+      "trans_dir": "inv",
+      "key_orient": "fwd",
+      "model": "C:KRY_P:+KRY_K:-KRY_d0",
+      "hit_count": 1,
+      "setting_uniquely_recovered": true,
+      "unknown_73_recovered_by_canonical_witness": 39,
+      "exact_97_recovered": false
+    },
+    {
+      "case": 10,
+      "planted_stream": "extracted/carter_v1_word_initial",
+      "planted_offset": 38961,
+      "w": 10,
+      "col_keyword": "PALIMPSEST",
+      "planted_pi": [
+        1,
+        7,
+        3,
+        2,
+        4,
+        0,
+        5,
+        6,
+        8,
+        9
+      ],
+      "witness_pi": [
+        1,
+        7,
+        3,
+        2,
+        4,
+        0,
+        5,
+        6,
+        8,
+        9
+      ],
+      "comp_order": "trans_then_rk",
+      "trans_dir": "fwd",
+      "key_orient": "rev",
+      "model": "C:KRY_P:+STD_K:-STD_d0",
+      "hit_count": 1,
+      "setting_uniquely_recovered": true,
+      "unknown_73_recovered_by_canonical_witness": 73,
+      "exact_97_recovered": true
+    },
+    {
+      "case": 11,
+      "planted_stream": "extracted/carter_journals_word_final",
+      "planted_offset": 16006,
+      "w": 12,
+      "col_keyword": "SHADOWLAYERX",
+      "planted_pi": [
+        2,
+        7,
+        3,
+        9,
+        1,
+        6,
+        4,
+        10,
+        0,
+        5,
+        11,
+        8
+      ],
+      "witness_pi": [
+        2,
+        7,
+        3,
+        9,
+        1,
+        6,
+        4,
+        10,
+        0,
+        5,
+        11,
+        8
+      ],
+      "comp_order": "rk_then_trans",
+      "trans_dir": "fwd",
+      "key_orient": "fwd",
+      "model": "C:STD_P:+STD_K:+STD_d0",
+      "hit_count": 1,
+      "setting_uniquely_recovered": true,
+      "unknown_73_recovered_by_canonical_witness": 73,
+      "exact_97_recovered": true
+    }
+  ],
+  "k4": {
+    "width_order_evaluations": 3856326656,
+    "elapsed_sec": 42.0804,
+    "hit_count": 0,
+    "verified_hits": []
+  },
+  "shuffle_controls": {
+    "n": 10,
+    "shuffles_with_hit": 0,
+    "total_hits": 0,
+    "runs": [
+      {
+        "shuffle_idx": 0,
+        "hit_count": 0,
+        "elapsed_sec": 44.9919
+      },
+      {
+        "shuffle_idx": 1,
+        "hit_count": 0,
+        "elapsed_sec": 43.4818
+      },
+      {
+        "shuffle_idx": 2,
+        "hit_count": 0,
+        "elapsed_sec": 41.9357
+      },
+      {
+        "shuffle_idx": 3,
+        "hit_count": 0,
+        "elapsed_sec": 39.3961
+      },
+      {
+        "shuffle_idx": 4,
+        "hit_count": 0,
+        "elapsed_sec": 42.6648
+      },
+      {
+        "shuffle_idx": 5,
+        "hit_count": 0,
+        "elapsed_sec": 44.3736
+      },
+      {
+        "shuffle_idx": 6,
+        "hit_count": 0,
+        "elapsed_sec": 42.3825
+      },
+      {
+        "shuffle_idx": 7,
+        "hit_count": 0,
+        "elapsed_sec": 42.3442
+      },
+      {
+        "shuffle_idx": 8,
+        "hit_count": 0,
+        "elapsed_sec": 41.5286
+      },
+      {
+        "shuffle_idx": 9,
+        "hit_count": 0,
+        "elapsed_sec": 41.8392
+      }
+    ]
+  }
+}

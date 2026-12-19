@@ -1,0 +1,135 @@
+{
+  "corpora": {
+    "carter_doran_1923": {
+      "word_initial": {
+        "length": 59109,
+        "sha256": "719642effed1bf17f5a2537a6760d6cda8cb3d6eadd18a4b8f5854ce0e492ff9"
+      },
+      "word_final": {
+        "length": 59109,
+        "sha256": "c7ecc9c582689a3a3a298eebe23fe40e79b5f2a29d4227b5ed391c6183390574"
+      },
+      "word_len_mod26": {
+        "length": 59109,
+        "sha256": "b96c9c78a705e18d436729d1e63dc615c37d8731cd48f265054c76298259c64a"
+      },
+      "line_initial": {
+        "length": 6723,
+        "sha256": "9933714ae6f4d051c804dc7c8f3a8283b1d65e8663d83e31db6b88a4d3712b17"
+      },
+      "line_final": {
+        "length": 6723,
+        "sha256": "da7095557fe12165eaffd3e02495a6decbfc455b86b221b0de3ffdec878fc20e"
+      }
+    },
+    "carter_toronto_1923": {
+      "word_initial": {
+        "length": 60677,
+        "sha256": "4a9fb1af84429ffd7b6a102e8a1edd92cab5c728f14f80f6d056de818096d842"
+      },
+      "word_final": {
+        "length": 60677,
+        "sha256": "4e5924d01d7c777c26db04c213b8ecfcd7e3f43d1143317b49927d19cfe1eb50"
+      },
+      "word_len_mod26": {
+        "length": 60677,
+        "sha256": "c9d051a9d12fbb57f2f8cf5e2648c2af9a830edd148f4dd9e60aa0e475c1ed47"
+      },
+      "line_initial": {
+        "length": 7422,
+        "sha256": "2cfaf53d6cd9aec042d082a5d03d20db31e119db23216b3744571ca87a632c4e"
+      },
+      "line_final": {
+        "length": 7422,
+        "sha256": "ce57bbb0db0edeae9a9a14b886eda379e0986e2426bfaecbe73f2c88af52c4ed"
+      }
+    },
+    "cia_ike_1959": {
+      "word_initial": {
+        "length": 350,
+        "sha256": "2844ef87d2b295bf57655e46e53ece3d82588a6f942e28a86120fb314442aff6"
+      },
+      "word_final": {
+        "length": 350,
+        "sha256": "ca81ff1334c16f0764e7cd3ecc2ea12133bdb2e4c0fe7e709e156fd90c15fee4"
+      },
+      "word_len_mod26": {
+        "length": 350,
+        "sha256": "645c8af3831361700a81be3f00d75ff252138d88e6c5e07a40f6f3777f226b9d"
+      }
+    },
+    "cia_jfk_1961": {
+      "word_initial": {
+        "length": 499,
+        "sha256": "c404bee2742ca1a50f0bd8df7f5e38e7501fd65a548288619c9764bfbc0324c2"
+      },
+      "word_final": {
+        "length": 499,
+        "sha256": "ed2f9c837b17cf9faf738f76cd0aade0730ae9650b7589a73505cf4696e51743"
+      },
+      "word_len_mod26": {
+        "length": 499,
+        "sha256": "95ca66cc91ecacbf98ca1e89080ce8ab88d352796c43ae8cdf9581238b82bb23"
+      }
+    },
+    "smith_1923_control": {
+      "word_initial": {
+        "length": 21523,
+        "sha256": "ef62c5b65d1eb9f94955c753d76c814239e21bf97bb1445a85451aa35b47af6a"
+      },
+      "word_final": {
+        "length": 21523,
+        "sha256": "e022375d0ea0edd8c9fd03dc807605f7a4d1955ebb55680697deee8448b9dc00"
+      },
+      "word_len_mod26": {
+        "length": 21523,
+        "sha256": "c88353c59167e4ab3b7555493853eb7393677eed0ff32016a35824abd160ba42"
+      }
+    }
+  },
+  "edition_variation_doran_vs_toronto": {
+    "word_initial": {
+      "doran_len": 59109,
+      "toronto_len": 60677,
+      "aligned_windows": 4,
+      "aligned_tokens": 4000,
+      "exact_agreement_rate": 0.9825,
+      "divergence_per_1k": 17.5,
+      "note": "High cross-edition stability (words largely preserved across 1923 US/UK editions)."
+    },
+    "word_final": {
+      "doran_len": 59109,
+      "toronto_len": 60677,
+      "aligned_windows": 4,
+      "aligned_tokens": 4000,
+      "exact_agreement_rate": 0.9825,
+      "divergence_per_1k": 17.5,
+      "note": "High cross-edition stability (words largely preserved across 1923 US/UK editions)."
+    },
+    "word_len_mod26": {
+      "doran_len": 59109,
+      "toronto_len": 60677,
+      "aligned_windows": 4,
+      "aligned_tokens": 4000,
+      "exact_agreement_rate": 0.9597,
+      "divergence_per_1k": 40.25,
+      "note": "High cross-edition stability (words largely preserved across 1923 US/UK editions)."
+    },
+    "line_initial": {
+      "doran_len": 6723,
+      "toronto_len": 7422,
+      "sample_lines_compared": 500,
+      "positional_match_rate": 0.044,
+      "longest_common_substring_in_500_lines": 10,
+      "note": "Completely edition-dependent (Doran NY and Cassell London/NY have different physical line wraps)."
+    },
+    "line_final": {
+      "doran_len": 6723,
+      "toronto_len": 7422,
+      "sample_lines_compared": 500,
+      "positional_match_rate": 0.122,
+      "longest_common_substring_in_500_lines": 9,
+      "note": "Completely edition-dependent (Doran NY and Cassell London/NY have different physical line wraps)."
+    }
+  }
+}

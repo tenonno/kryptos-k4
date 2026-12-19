@@ -1,0 +1,169 @@
+{
+  "experiment": "hill3_sculpture_dictionary_pairs",
+  "dataset_manifest_sha256": "9a4f50c76183a24a",
+  "total_elapsed_sec": 54.29,
+  "counts_accounting": {
+    "raw_both_roles_x3_aligns": 63036786,
+    "deduped_S_x_S_x3_aligns": 18723,
+    "excluded_diagonal_prior_hill3_keyword_prediction": 237,
+    "excluded_prior_KRYPTOS_either_side_hill3_one_fixed": 797928,
+    "newly_tested_role_a_PT_sculpt_x3_aligns": 31118958,
+    "newly_tested_role_b_CT_sculpt_deduped_x3_aligns": 31100940,
+    "newly_tested_total_ordered_pairs": 20739966,
+    "newly_tested_total_settings": 62219898,
+    "unknown_within_primary_scope": 0,
+    "outside_primary_scope": "Full dictionary x dictionary Cartesian product (132,989^2) and arbitrary 26! x 26! permutations remain outside this frozen primary set."
+  },
+  "small_catalog_oracle_verification": {
+    "small_sculpt_count": 10,
+    "small_catalog_count": 40,
+    "ordered_pairs_checked_per_align": 690,
+    "total_settings_checked": 2070,
+    "bf_gf2_survivors": 0,
+    "sig_join_gf2_survivors": 0,
+    "discrepancies": 0,
+    "passed": true
+  },
+  "blind_planted_english_positives": {
+    "n_planted": 6,
+    "hidden_truth_recovered_count": 6,
+    "mean_witness_pairs_in_62M": 1.17,
+    "mean_distinct_plaintexts": 1.17,
+    "cases": [
+      {
+        "case_id": 1,
+        "role": "RoleA_PT_sculpt",
+        "align": 0,
+        "true_pt_rep": "MATRIX",
+        "true_ct_rep": "FORWENT",
+        "elapsed_sec": 4.18,
+        "gf2_survivors_in_62M": 63177,
+        "total_witness_pairs_in_62M": 2,
+        "distinct_block_plaintexts_returned": 2,
+        "true_hidden_english_recovered": true,
+        "n_hidden_defined_chars": 72
+      },
+      {
+        "case_id": 2,
+        "role": "RoleA_PT_sculpt",
+        "align": 1,
+        "true_pt_rep": "NORTH",
+        "true_ct_rep": "DECELERATION",
+        "elapsed_sec": 4.47,
+        "gf2_survivors_in_62M": 61751,
+        "total_witness_pairs_in_62M": 1,
+        "distinct_block_plaintexts_returned": 1,
+        "true_hidden_english_recovered": true,
+        "n_hidden_defined_chars": 72
+      },
+      {
+        "case_id": 3,
+        "role": "RoleA_PT_sculpt",
+        "align": 2,
+        "true_pt_rep": "HIRSHHORN",
+        "true_ct_rep": "ABOMINATOR",
+        "elapsed_sec": 2.64,
+        "gf2_survivors_in_62M": 25776,
+        "total_witness_pairs_in_62M": 1,
+        "distinct_block_plaintexts_returned": 1,
+        "true_hidden_english_recovered": true,
+        "n_hidden_defined_chars": 69
+      },
+      {
+        "case_id": 4,
+        "role": "RoleB_CT_sculpt",
+        "align": 0,
+        "true_pt_rep": "WALTZES",
+        "true_ct_rep": "UNDERGO",
+        "elapsed_sec": 5.97,
+        "gf2_survivors_in_62M": 69816,
+        "total_witness_pairs_in_62M": 1,
+        "distinct_block_plaintexts_returned": 1,
+        "true_hidden_english_recovered": true,
+        "n_hidden_defined_chars": 72
+      },
+      {
+        "case_id": 5,
+        "role": "RoleB_CT_sculpt",
+        "align": 1,
+        "true_pt_rep": "SOLIDARISTIC",
+        "true_ct_rep": "DOORWAY",
+        "elapsed_sec": 7.91,
+        "gf2_survivors_in_62M": 116153,
+        "total_witness_pairs_in_62M": 1,
+        "distinct_block_plaintexts_returned": 1,
+        "true_hidden_english_recovered": true,
+        "n_hidden_defined_chars": 72
+      },
+      {
+        "case_id": 6,
+        "role": "RoleB_CT_sculpt",
+        "align": 2,
+        "true_pt_rep": "AUTOROTATING",
+        "true_ct_rep": "MATRIX",
+        "elapsed_sec": 3.26,
+        "gf2_survivors_in_62M": 15404,
+        "total_witness_pairs_in_62M": 1,
+        "distinct_block_plaintexts_returned": 1,
+        "true_hidden_english_recovered": true,
+        "n_hidden_defined_chars": 69
+      }
+    ]
+  },
+  "k4_exhaustive_primary_sweep": {
+    "role_a_gf2_total": 5717,
+    "role_b_gf2_total": 5145,
+    "gf2_total": 10862,
+    "gf13_row0_survivors": 0,
+    "gf13_all3_survivors": 0,
+    "invertible_z26_witnesses_total": 0,
+    "per_align": {
+      "align_0": {
+        "unique_ct_parity_sigs_in_catalog": 9498,
+        "role_a_gf2_survivors": 1017,
+        "role_b_gf2_survivors": 1128,
+        "total_gf2_survivors": 2145
+      },
+      "align_1": {
+        "unique_ct_parity_sigs_in_catalog": 10796,
+        "role_a_gf2_survivors": 2613,
+        "role_b_gf2_survivors": 1909,
+        "total_gf2_survivors": 4522
+      },
+      "align_2": {
+        "unique_ct_parity_sigs_in_catalog": 14920,
+        "role_a_gf2_survivors": 2087,
+        "role_b_gf2_survivors": 2108,
+        "total_gf2_survivors": 4195
+      }
+    },
+    "witnesses": [],
+    "elapsed_sec": 2.48
+  },
+  "matched_shuffle_controls": {
+    "B_shuffles": 5,
+    "seed": 2026120791,
+    "elapsed_sec": 21.62,
+    "gf2_mean": 18975.6,
+    "gf13_row0_total": 14,
+    "gf13_all3_total": 0,
+    "false_completions_total": 0,
+    "per_shuffle_gf2": [
+      12657,
+      19140,
+      20321,
+      22231,
+      20529
+    ],
+    "per_shuffle_witnesses": [
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "true_new_plaintext_recovered": 0,
+  "conditional_plaintext_recovered": 0,
+  "bounded_status": "EXACT_ZERO_BOUNDED_PROOF"
+}

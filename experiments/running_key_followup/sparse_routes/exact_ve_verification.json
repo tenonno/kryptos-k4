@@ -1,0 +1,16 @@
+{
+  "timestamp_jst": "2026-12-07T09:07:26.408865+09:00",
+  "elapsed_sec": 0.411,
+  "toy_permutations": {
+    "max_log2_z_err": 3.552713678800501e-15,
+    "max_marginal_err": 2.220446049250313e-16,
+    "passed": true
+  },
+  "direct_dp_agreement": {
+    "direct_8x2_max_log2_err": 2.2737367544323206e-13,
+    "direct_8x2_max_marginal_err": 1.6653345369377348e-16,
+    "contradictory_orientation_diff_bits": 3.99147,
+    "w2_ttr_8maps_elapsed_sec": 0.152,
+    "passed": true
+  }
+}

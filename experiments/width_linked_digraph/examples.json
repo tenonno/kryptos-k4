@@ -1,0 +1,2221 @@
+{
+ "direction": "forward",
+ "alphabet": "ABCDEFGHIJKLMNOPQRSTUVWXYZ",
+ "first_phase": 1,
+ "limit": 256,
+ "seed": 23414,
+ "queries": {
+  "33=43": [
+   [
+    33,
+    43
+   ]
+  ],
+  "34=44": [
+   [
+    34,
+    44
+   ]
+  ],
+  "block33": [
+   [
+    33,
+    43
+   ],
+   [
+    34,
+    44
+   ]
+  ],
+  "45=93": [
+   [
+    45,
+    93
+   ]
+  ],
+  "46=94": [
+   [
+    46,
+    94
+   ]
+  ],
+  "block45": [
+   [
+    45,
+    93
+   ],
+   [
+    46,
+    94
+   ]
+  ],
+  "51=81": [
+   [
+    51,
+    81
+   ]
+  ],
+  "52=82": [
+   [
+    52,
+    82
+   ]
+  ],
+  "block51": [
+   [
+    51,
+    81
+   ],
+   [
+    52,
+    82
+   ]
+  ],
+  "repeat1": [
+   [
+    33,
+    43
+   ],
+   [
+    34,
+    44
+   ],
+   [
+    45,
+    93
+   ],
+   [
+    46,
+    94
+   ],
+   [
+    51,
+    81
+   ],
+   [
+    52,
+    82
+   ]
+  ],
+  "links1": [
+   [
+    33,
+    43
+   ],
+   [
+    34,
+    44
+   ],
+   [
+    45,
+    93
+   ],
+   [
+    46,
+    94
+   ],
+   [
+    51,
+    81
+   ],
+   [
+    52,
+    82
+   ],
+   [
+    4,
+    49
+   ],
+   [
+    6,
+    51
+   ],
+   [
+    7,
+    79
+   ],
+   [
+    13,
+    94
+   ],
+   [
+    60,
+    78
+   ],
+   [
+    88,
+    97
+   ]
+  ],
+  "letters1": [
+   [
+    33,
+    43
+   ],
+   [
+    34,
+    44
+   ],
+   [
+    45,
+    93
+   ],
+   [
+    46,
+    94
+   ],
+   [
+    51,
+    81
+   ],
+   [
+    52,
+    82
+   ],
+   [
+    4,
+    49
+   ],
+   [
+    6,
+    51
+   ],
+   [
+    7,
+    79
+   ],
+   [
+    13,
+    94
+   ],
+   [
+    60,
+    78
+   ],
+   [
+    88,
+    97
+   ],
+   [
+    36,
+    27
+   ],
+   [
+    40,
+    67
+   ],
+   [
+    41,
+    23
+   ],
+   [
+    42,
+    26
+   ]
+  ],
+  "14=34": [
+   [
+    14,
+    34
+   ]
+  ],
+  "15=35": [
+   [
+    15,
+    35
+   ]
+  ],
+  "block14": [
+   [
+    14,
+    34
+   ],
+   [
+    15,
+    35
+   ]
+  ],
+  "18=62": [
+   [
+    18,
+    62
+   ]
+  ],
+  "19=63": [
+   [
+    19,
+    63
+   ]
+  ],
+  "block18": [
+   [
+    18,
+    62
+   ],
+   [
+    19,
+    63
+   ]
+  ],
+  "46=78": [
+   [
+    46,
+    78
+   ]
+  ],
+  "47=79": [
+   [
+    47,
+    79
+   ]
+  ],
+  "block46": [
+   [
+    46,
+    78
+   ],
+   [
+    47,
+    79
+   ]
+  ],
+  "56=84": [
+   [
+    56,
+    84
+   ]
+  ],
+  "57=85": [
+   [
+    57,
+    85
+   ]
+  ],
+  "block56": [
+   [
+    56,
+    84
+   ],
+   [
+    57,
+    85
+   ]
+  ],
+  "repeat2": [
+   [
+    14,
+    34
+   ],
+   [
+    15,
+    35
+   ],
+   [
+    18,
+    62
+   ],
+   [
+    19,
+    63
+   ],
+   [
+    46,
+    78
+   ],
+   [
+    47,
+    79
+   ],
+   [
+    56,
+    84
+   ],
+   [
+    57,
+    85
+   ]
+  ],
+  "links2": [
+   [
+    14,
+    34
+   ],
+   [
+    15,
+    35
+   ],
+   [
+    18,
+    62
+   ],
+   [
+    19,
+    63
+   ],
+   [
+    46,
+    78
+   ],
+   [
+    47,
+    79
+   ],
+   [
+    56,
+    84
+   ],
+   [
+    57,
+    85
+   ],
+   [
+    4,
+    49
+   ],
+   [
+    6,
+    51
+   ],
+   [
+    7,
+    79
+   ],
+   [
+    13,
+    94
+   ],
+   [
+    60,
+    78
+   ],
+   [
+    88,
+    97
+   ]
+  ],
+  "letters2": [
+   [
+    14,
+    34
+   ],
+   [
+    15,
+    35
+   ],
+   [
+    18,
+    62
+   ],
+   [
+    19,
+    63
+   ],
+   [
+    46,
+    78
+   ],
+   [
+    47,
+    79
+   ],
+   [
+    56,
+    84
+   ],
+   [
+    57,
+    85
+   ],
+   [
+    4,
+    49
+   ],
+   [
+    6,
+    51
+   ],
+   [
+    7,
+    79
+   ],
+   [
+    13,
+    94
+   ],
+   [
+    60,
+    78
+   ],
+   [
+    88,
+    97
+   ],
+   [
+    36,
+    27
+   ],
+   [
+    40,
+    67
+   ],
+   [
+    41,
+    23
+   ],
+   [
+    42,
+    26
+   ]
+  ],
+  "4=49": [
+   [
+    4,
+    49
+   ]
+  ],
+  "6=51": [
+   [
+    6,
+    51
+   ]
+  ],
+  "7=79": [
+   [
+    7,
+    79
+   ]
+  ],
+  "13=94": [
+   [
+    13,
+    94
+   ]
+  ],
+  "60=78": [
+   [
+    60,
+    78
+   ]
+  ],
+  "88=97": [
+   [
+    88,
+    97
+   ]
+  ],
+  "7=47": [
+   [
+    7,
+    47
+   ]
+  ],
+  "46=60": [
+   [
+    46,
+    60
+   ]
+  ],
+  "7=47=79": [
+   [
+    7,
+    47
+   ],
+   [
+    47,
+    79
+   ]
+  ],
+  "46=60=78": [
+   [
+    46,
+    60
+   ],
+   [
+    60,
+    78
+   ]
+  ]
+ },
+ "codes": [
+  "OBKRUOXOGHULBSOLIFBBWFLRVQQPRNGKSSOTWTQSJQEKZZWATJKLUDIAWINFBNYPVTTMZFPKWGDKZXCDIGKUHUAUCA",
+  "BKRUOXOGHULBSOLIFBBWFLRVQQPRNGKSTWTQSJQSSEKZZWATJKLUDIAWINNYPVTTMZFPKWGDXTJCGKUHUAUEKCAR"
+ ],
+ "single": [
+  "R",
+  "O"
+ ],
+ "secret": null,
+ "cases": {
+  "8": {
+   "both": {
+    "reject": "labels"
+   },
+   "first": {
+    "reject": "labels"
+   },
+   "second": {
+    "reject": "labels"
+   },
+   "none": {
+    "proof": [
+     33,
+     34,
+     35,
+     36,
+     37,
+     38
+    ],
+    "fixed": {
+     "36": "I",
+     "42": "N",
+     "44": "T",
+     "47": "L",
+     "62": "E",
+     "79": "L"
+    },
+    "groups": [
+     [
+      2,
+      20
+     ],
+     [
+      17,
+      57
+     ],
+     [
+      21,
+      37
+     ],
+     [
+      45,
+      93
+     ],
+     [
+      46,
+      78,
+      94
+     ],
+     [
+      50,
+      58
+     ],
+     [
+      52,
+      82
+     ],
+     [
+      59,
+      75
+     ],
+     [
+      90,
+      92
+     ]
+    ],
+    "queries": "-!-!!!-!----+--+--!!!------++-+++-+-+",
+    "first_example": {
+     "pt": "HMWYQNCZDEDSLKWDRWKMSEASTNORTHEASTIISWMJLNUTBTLEMLJHRROURLBJKEFBERLINCLOCKBVCTLRXHMQYZHXGFEFBTBFA",
+     "tab": "RPGYHOJWISVTHUJTIKABQDPLSGFRWUAOTBVCQSKEDNBTUKWRIMFNSOLKTGLCXGBKZQUOKNLZASFXRDUO",
+     "odd": "BDEHIMOQRSUWY",
+     "trial": 1,
+     "key": "ABCBDEFG",
+     "salt": 60950,
+     "starts": []
+    }
+   }
+  },
+  "16": {
+   "both": {
+    "reject": "row"
+   },
+   "first": {
+    "proof": [
+     162,
+     163,
+     164
+    ],
+    "fixed": {
+     "36": "I",
+     "42": "N",
+     "43": "S",
+     "44": "T"
+    },
+    "groups": [
+     [
+      1,
+      35
+     ],
+     [
+      2,
+      20
+     ],
+     [
+      21,
+      37
+     ],
+     [
+      45,
+      93
+     ],
+     [
+      46,
+      78,
+      94
+     ],
+     [
+      47,
+      79
+     ],
+     [
+      49,
+      59,
+      75
+     ],
+     [
+      51,
+      81
+     ],
+     [
+      52,
+      82
+     ]
+    ],
+    "first_example": {
+     "pt": "IJJEUADCBSHSKPSXRZDJOEASTNORTHEASTIIOSSVYNSTINQHZVVGSWWRZPZMPWNBERLINCLOCKZCNNQWVGXOBMRLAFUQINICM",
+     "tab": "BYUOKVRQISATCWGRJTBIDUPLSAFITWKUOMFGTLLXZKQUOUFDRSHGPVJIUKQAHEBDNRNKSFGCBZOKNAZXL",
+     "odd": "BEGHIJORSUWXZ",
+     "trial": 1,
+     "key": "ABABCDEFGHABIJKL",
+     "salt": 35631,
+     "starts": [
+      0
+     ]
+    }
+   },
+   "second": {
+    "proof": [
+     165,
+     166,
+     167,
+     168
+    ],
+    "fixed": {
+     "4": "S",
+     "14": "T",
+     "36": "I",
+     "42": "N",
+     "44": "T"
+    },
+    "groups": [
+     [
+      15,
+      35
+     ],
+     [
+      18,
+      62
+     ],
+     [
+      19,
+      63
+     ],
+     [
+      21,
+      37
+     ],
+     [
+      45,
+      93
+     ],
+     [
+      46,
+      78,
+      94
+     ],
+     [
+      47,
+      79
+     ],
+     [
+      56,
+      84
+     ],
+     [
+      57,
+      85
+     ],
+     [
+      59,
+      75
+     ],
+     [
+      83,
+      95
+     ]
+    ],
+    "first_example": {
+     "pt": "HBSSWFQLXBZXATZDXMTWSEASTNORTHEASTZISZHGQNRTHGVMRJKHIYXEZQWPUMTBERLINCLOCKWCGGVXUZREZQDNAGMKHGRLG",
+     "tab": "YROWSTIBGKNAUFIPSLJGTVCKBZODSJTOUFRBHPKTJWVUGIMFOGLTLKQZXUHUKQAAQSWUBDERNKNLAZX",
+     "odd": "BDEHIMORSWXYZ",
+     "trial": 1,
+     "key": "ABCDEFGDEHIBJBCK",
+     "salt": 43202,
+     "starts": [
+      1
+     ]
+    }
+   },
+   "none": {
+    "proof": [
+     162,
+     163,
+     164,
+     165,
+     166,
+     167,
+     168,
+     169,
+     170
+    ],
+    "fixed": {
+     "36": "I",
+     "42": "N",
+     "44": "T"
+    },
+    "groups": [
+     [
+      21,
+      37
+     ],
+     [
+      45,
+      93
+     ],
+     [
+      46,
+      78,
+      94
+     ],
+     [
+      47,
+      79
+     ],
+     [
+      59,
+      75
+     ]
+    ],
+    "queries": "+!+!!!+++++-++++++!!!++++--++++++++++",
+    "first_example": {
+     "pt": "IJJEUADCBSHSKPSXRZDJOEASTNORTHEASTIIOSSVYNSTINQHZVVGSWWRZPZMPWNBERLINCLOCKZCNNQWVGXOBMRLAFUQINICM",
+     "tab": "BYUOKVRQISATCWGRJTBIDUPLSAFITWKUOMFGTLLXZKQUOUFDRSHGPVJIUKQAHEBDNRNKSFGCBZOKNAZXL",
+     "odd": "BEGHIJORSUWXZ",
+     "trial": 1,
+     "key": "ABABCDEFGHABIJKL",
+     "salt": 35631,
+     "starts": [
+      0
+     ]
+    }
+   }
+  },
+  "20": {
+   "both": {
+    "reject": "labels"
+   },
+   "first": {
+    "reject": "labels"
+   },
+   "second": {
+    "proof": [
+     246,
+     247,
+     248,
+     249
+    ],
+    "fixed": {
+     "4": "S",
+     "14": "T",
+     "18": "E",
+     "38": "I",
+     "39": "O",
+     "42": "N",
+     "62": "E",
+     "94": "K"
+    },
+    "groups": [
+     [
+      3,
+      87
+     ],
+     [
+      6,
+      8
+     ],
+     [
+      15,
+      35
+     ],
+     [
+      17,
+      57,
+      85
+     ],
+     [
+      19,
+      63
+     ],
+     [
+      46,
+      78
+     ],
+     [
+      47,
+      79
+     ],
+     [
+      56,
+      84
+     ]
+    ],
+    "first_example": {
+     "pt": "ROWSHLPLQRGWATZXREFEZEASTNORTHEASTZZDIOJJNBVQVMBGVYQOOXERUXPFEFBERLINCLOCKIUYVMSMZEERAWTFMZKZKHMM",
+     "tab": "NJTOWGZFTOQBPUAKJLSCBVZQXKWNDARGSLTWYUREIVDHWTGRMNUHAGUZTAKUFJLBPKSEKLSCWUOBSIX",
+     "odd": "BDEGHIOQRSWXZ",
+     "trial": 1,
+     "key": "ABCDEBCBFGHIJKLDEBCM",
+     "salt": 8498,
+     "starts": [
+      1
+     ]
+    }
+   },
+   "none": {
+    "proof": [
+     246,
+     247,
+     248,
+     249,
+     250,
+     251,
+     252,
+     253,
+     254,
+     255,
+     256,
+     257
+    ],
+    "fixed": {
+     "4": "S",
+     "14": "T",
+     "62": "E",
+     "94": "K"
+    },
+    "groups": [
+     [
+      6,
+      8
+     ],
+     [
+      15,
+      35
+     ],
+     [
+      17,
+      57
+     ]
+    ],
+    "queries": "+++++++-----!!!++++++++++--++++++-+-+",
+    "first_example": {
+     "pt": "ROWSHLPLQRGWATZXREFEZEASTNORTHEASTZZDIOJJNBVQVMBGVYQOOXERUXPFEFBERLINCLOCKIUYVMSMZEERAWTFMZKZKHMM",
+     "tab": "NJTOWGZFTOQBPUAKJLSCBVZQXKWNDARGSLTWYUREIVDHWTGRMNUHAGUZTAKUFJLBPKSEKLSCWUOBSIX",
+     "odd": "BDEGHIOQRSWXZ",
+     "trial": 1,
+     "key": "ABCDEBCBFGHIJKLDEBCM",
+     "salt": 8498,
+     "starts": [
+      1
+     ]
+    }
+   }
+  },
+  "24": {
+   "both": {
+    "proof": [
+     330,
+     331,
+     332
+    ],
+    "fixed": {
+     "14": "T",
+     "38": "I",
+     "39": "O",
+     "43": "S",
+     "44": "T",
+     "47": "L",
+     "79": "L"
+    },
+    "groups": [
+     [
+      3,
+      87
+     ],
+     [
+      13,
+      19,
+      63
+     ],
+     [
+      15,
+      35
+     ],
+     [
+      18,
+      62
+     ],
+     [
+      37,
+      59,
+      75
+     ],
+     [
+      45,
+      93
+     ],
+     [
+      46,
+      78,
+      94
+     ],
+     [
+      51,
+      81
+     ],
+     [
+      52,
+      82
+     ],
+     [
+      56,
+      84
+     ],
+     [
+      57,
+      85
+     ],
+     [
+      76,
+      86
+     ],
+     [
+      90,
+      92
+     ]
+    ],
+    "first_example": {
+     "pt": "HRBBJAVZRHMBFTPHPJFOIEASTNORTHEASTPEQIOLKZSTHZLDJZGMEDBYIGQWUJFBERLINCLOCKQNAZLPGMDYINBZNXJXHZPKA",
+     "tab": "RPOWVKQBAKCBTIAVUQOWGSNRAHTFJGBPSUQDKUROMLFNKLUGZCXKLTXIDONLSUYJHIEWTZAFR",
+     "odd": "BDEHIJMOPQRSY",
+     "trial": 1,
+     "key": "ABCDEFGHCDCHCDCIJDCDKFGL",
+     "salt": 22050,
+     "starts": [
+      0,
+      1
+     ]
+    }
+   },
+   "first": {
+    "proof": [
+     330,
+     331,
+     332,
+     333
+    ],
+    "fixed": {
+     "43": "S",
+     "44": "T",
+     "47": "L"
+    },
+    "groups": [
+     [
+      45,
+      93
+     ],
+     [
+      46,
+      94
+     ],
+     [
+      51,
+      81
+     ],
+     [
+      52,
+      82
+     ],
+     [
+      90,
+      92
+     ]
+    ],
+    "first_example": {
+     "pt": "HRBBJAVZRHMBFTPHPJFOIEASTNORTHEASTPEQIOLKZSTHZLDJZGMEDBYIGQWUJFBERLINCLOCKQNAZLPGMDYINBZNXJXHZPKA",
+     "tab": "RPOWVKQBAKCBTIAVUQOWGSNRAHTFJGBPSUQDKUROMLFNKLUGZCXKLTXIDONLSUYJHIEWTZAFR",
+     "odd": "BDEHIJMOPQRSY",
+     "trial": 1,
+     "key": "ABCDEFGHCDCHCDCIJDCDKFGL",
+     "salt": 22050,
+     "starts": [
+      0,
+      1
+     ]
+    }
+   },
+   "second": {
+    "proof": [
+     330,
+     331,
+     332,
+     334
+    ],
+    "fixed": {
+     "14": "T",
+     "47": "L",
+     "79": "L"
+    },
+    "groups": [
+     [
+      15,
+      35
+     ],
+     [
+      18,
+      62
+     ],
+     [
+      19,
+      63
+     ],
+     [
+      45,
+      93
+     ],
+     [
+      46,
+      78,
+      94
+     ],
+     [
+      52,
+      82
+     ],
+     [
+      56,
+      84
+     ],
+     [
+      57,
+      85
+     ],
+     [
+      76,
+      86
+     ]
+    ],
+    "first_example": {
+     "pt": "HRBBJAVZRHMBFTPHPJFOIEASTNORTHEASTPEQIOLKZSTHZLDJZGMEDBYIGQWUJFBERLINCLOCKQNAZLPGMDYINBZNXJXHZPKA",
+     "tab": "RPOWVKQBAKCBTIAVUQOWGSNRAHTFJGBPSUQDKUROMLFNKLUGZCXKLTXIDONLSUYJHIEWTZAFR",
+     "odd": "BDEHIJMOPQRSY",
+     "trial": 1,
+     "key": "ABCDEFGHCDCHCDCIJDCDKFGL",
+     "salt": 22050,
+     "starts": [
+      0,
+      1
+     ]
+    }
+   },
+   "none": {
+    "proof": [
+     330,
+     331,
+     332,
+     333,
+     334,
+     335,
+     336,
+     337
+    ],
+    "fixed": {
+     "47": "L"
+    },
+    "groups": [
+     [
+      45,
+      93
+     ],
+     [
+      46,
+      94
+     ]
+    ],
+    "queries": "+++!!!++++--+++++++++++++--++-+++++-+",
+    "first_example": {
+     "pt": "HRBBJAVZRHMBFTPHPJFOIEASTNORTHEASTPEQIOLKZSTHZLDJZGMEDBYIGQWUJFBERLINCLOCKQNAZLPGMDYINBZNXJXHZPKA",
+     "tab": "RPOWVKQBAKCBTIAVUQOWGSNRAHTFJGBPSUQDKUROMLFNKLUGZCXKLTXIDONLSUYJHIEWTZAFR",
+     "odd": "BDEHIJMOPQRSY",
+     "trial": 1,
+     "key": "ABCDEFGHCDCHCDCIJDCDKFGL",
+     "salt": 22050,
+     "starts": [
+      0,
+      1
+     ]
+    }
+   }
+  },
+  "26": {
+   "both": {
+    "reject": "row"
+   },
+   "first": {
+    "reject": "row"
+   },
+   "second": {
+    "proof": [
+     364,
+     365,
+     366
+    ],
+    "fixed": {
+     "14": "T",
+     "40": "T"
+    },
+    "groups": [
+     [
+      15,
+      35
+     ],
+     [
+      18,
+      62
+     ],
+     [
+      19,
+      63
+     ],
+     [
+      46,
+      78
+     ],
+     [
+      47,
+      79
+     ],
+     [
+      49,
+      75
+     ],
+     [
+      56,
+      84
+     ],
+     [
+      57,
+      85
+     ]
+    ],
+    "first_example": {
+     "pt": "MMVFMYJWHOZVNTORUDWVFEASTNORTHEASTOZIHBTAWOAULABZWPEDBRZDLRNJDWBERLINCLOCKZJALAHLBVZDXUGKXVCBTMKP",
+     "tab": "LUXBIPSOGJEGNVOKWHZREBUKJRNAODSMFUAHTIGXUWSCZPKWOQJKQFBCTSINTLUTURKQYBATLKQLZFKWDGTRVA",
+     "odd": "BDEFHIMORSUVZ",
+     "trial": 1,
+     "key": "GAKDFDFABECJLABMIECHGNNOOH",
+     "salt": 48897,
+     "starts": [
+      1
+     ]
+    }
+   },
+   "none": {
+    "proof": [
+     364,
+     365,
+     366,
+     367,
+     368,
+     369,
+     370,
+     371
+    ],
+    "fixed": {},
+    "groups": [
+     [
+      14,
+      40
+     ],
+     [
+      49,
+      75
+     ]
+    ],
+    "queries": "+++-+--+----++++++++++++++-++++++++++",
+    "first_example": {
+     "pt": "MMVFMYJWHOZVNTORUDWVFEASTNORTHEASTOZIHBTAWOAULABZWPEDBRZDLRNJDWBERLINCLOCKZJALAHLBVZDXUGKXVCBTMKP",
+     "tab": "LUXBIPSOGJEGNVOKWHZREBUKJRNAODSMFUAHTIGXUWSCZPKWOQJKQFBCTSINTLUTURKQYBATLKQLZFKWDGTRVA",
+     "odd": "BDEFHIMORSUVZ",
+     "trial": 1,
+     "key": "GAKDFDFABECJLABMIECHGNNOOH",
+     "salt": 48897,
+     "starts": [
+      1
+     ]
+    }
+   }
+  },
+  "28": {
+   "both": {
+    "reject": "labels"
+   },
+   "first": {
+    "proof": [
+     412,
+     413,
+     414
+    ],
+    "fixed": {
+     "43": "S",
+     "44": "T",
+     "46": "K",
+     "62": "O",
+     "94": "K"
+    },
+    "groups": [
+     [
+      3,
+      87
+     ],
+     [
+      21,
+      49
+     ],
+     [
+      45,
+      93
+     ],
+     [
+      51,
+      81
+     ],
+     [
+      52,
+      82
+     ],
+     [
+      56,
+      84
+     ],
+     [
+      57,
+      85
+     ]
+    ],
+    "first_example": {
+     "pt": "ODOFEQNJDEDPUKBBBPJMFEASTNORTHEASTREIFWJCYSTFKVFFVGRXDRIDJRNKOQBERLINCLOCKMUUTKFGRMIDQOUUCENFKICQ",
+     "tab": "OUNZSHIPGYEWHTDKFPLXQJRLUFOSLTZVKBNAGUGCVKWQKRIUAXBOAWTSLDNTOUJTRBIZBORGFCQUKAMBSWZQ",
+     "odd": "BDEFHIMOPRSWX",
+     "trial": 1,
+     "key": "NGHIAEJLBCHKMPAEBCPNKOFDFDOC",
+     "salt": 36881,
+     "starts": [
+      0
+     ]
+    }
+   },
+   "second": {
+    "proof": [
+     415,
+     416,
+     417
+    ],
+    "fixed": {
+     "14": "T",
+     "18": "E",
+     "46": "K",
+     "47": "L",
+     "62": "E",
+     "78": "K",
+     "79": "L"
+    },
+    "groups": [
+     [
+      3,
+      87
+     ],
+     [
+      15,
+      35
+     ],
+     [
+      19,
+      63
+     ],
+     [
+      21,
+      49
+     ],
+     [
+      56,
+      84
+     ],
+     [
+      57,
+      85
+     ]
+    ],
+    "first_example": {
+     "pt": "EMWIBDNKBXSRUTJEWEDSREASTNORTHEASTJWWJRGAAFQEKLIRLTOMWHMXZIUCEDBERLINCLOCKYGGKLXKFWMXLWLKNETIVFNG",
+     "tab": "LBASOZXTWQMOFKAUSTDPKHJRTBNGBAGYEWCVQUKRUISTALNOUTUNHSOUQRCIJDQWLLTKFSVPEGZBIGWJRKX",
+     "odd": "BEFHIJMORSWXY",
+     "trial": 1,
+     "key": "LEPHKBAJFCGIDBANOBAOMBAPNMLC",
+     "salt": 49501,
+     "starts": [
+      1
+     ]
+    }
+   },
+   "none": {
+    "proof": [
+     412,
+     413,
+     414,
+     415,
+     416,
+     417,
+     418,
+     419,
+     420,
+     421
+    ],
+    "fixed": {
+     "46": "K"
+    },
+    "groups": [
+     [
+      3,
+      87
+     ],
+     [
+      21,
+      49
+     ],
+     [
+      56,
+      84
+     ],
+     [
+      57,
+      85
+     ]
+    ],
+    "queries": "+++++++++++++++++++++!!!+--++++++++++",
+    "first_example": {
+     "pt": "ODOFEQNJDEDPUKBBBPJMFEASTNORTHEASTREIFWJCYSTFKVFFVGRXDRIDJRNKOQBERLINCLOCKMUUTKFGRMIDQOUUCENFKICQ",
+     "tab": "OUNZSHIPGYEWHTDKFPLXQJRLUFOSLTZVKBNAGUGCVKWQKRIUAXBOAWTSLDNTOUJTRBIZBORGFCQUKAMBSWZQ",
+     "odd": "BDEFHIMOPRSWX",
+     "trial": 1,
+     "key": "NGHIAEJLBCHKMPAEBCPNKOFDFDOC",
+     "salt": 36881,
+     "starts": [
+      0
+     ]
+    }
+   }
+  },
+  "30": {
+   "both": {
+    "reject": "labels"
+   },
+   "first": {
+    "proof": [
+     466,
+     467,
+     468
+    ],
+    "fixed": {
+     "14": "T",
+     "38": "I",
+     "43": "S",
+     "44": "T",
+     "46": "K",
+     "94": "K"
+    },
+    "groups": [
+     [
+      13,
+      63
+     ],
+     [
+      45,
+      93
+     ],
+     [
+      51,
+      81
+     ],
+     [
+      52,
+      82
+     ],
+     [
+      58,
+      96
+     ]
+    ],
+    "first_example": {
+     "pt": "JVEJBLCUMSRJNTVIHJPESEASTNORTHEASTYMQIVGATSTRKTVHTUMSBHEBKYFTMNBERLINCLOCKBWLPKJUMBORTHWUCVKRKSKD",
+     "tab": "WPKBESONLRKSGAOTPUGONAXRFVJWUYCOKUFWTBUFKIVZIKQRHWDWZQBGLCUINKLGTDRQMSLFHQITDZOJBXZUA",
+     "odd": "BEHIJMOQRSVXY",
+     "trial": 1,
+     "key": "DGABFCENLMOMABABNHJOGEKLHJICIK",
+     "salt": 4952,
+     "starts": [
+      0
+     ]
+    }
+   },
+   "second": {
+    "proof": [
+     469,
+     470,
+     471
+    ],
+    "fixed": {
+     "14": "T",
+     "38": "I",
+     "44": "T",
+     "46": "A",
+     "78": "A",
+     "94": "K"
+    },
+    "groups": [
+     [
+      15,
+      35
+     ],
+     [
+      18,
+      62
+     ],
+     [
+      19,
+      63
+     ],
+     [
+      47,
+      79
+     ],
+     [
+      51,
+      81
+     ],
+     [
+      52,
+      82
+     ],
+     [
+      56,
+      84
+     ],
+     [
+      57,
+      85
+     ],
+     [
+      58,
+      96
+     ]
+    ],
+    "first_example": {
+     "pt": "FJGURAZNFRBJVTJUUGWIEEASTNORTHEASTJGMIGANZBTUAKEJLCHSESUDWIKLGWBERLINCLOCKBKAAKJCHFUDWHPQYOZMKGWV",
+     "tab": "DKWZESIBKZFBGLUWYCOUELQRDGOTUPAIKQUVNTKOSRFJVWRXGONASMNIHULSPCKBUWZJHRGQBXATTWLFQ",
+     "odd": "BDEFGHIJMORSU",
+     "trial": 1,
+     "key": "IBAGCEHGMJLNKGCBABAMNHKDFDFELJ",
+     "salt": 39792,
+     "starts": [
+      1
+     ]
+    }
+   },
+   "none": {
+    "proof": [
+     466,
+     467,
+     468,
+     469,
+     470,
+     471,
+     472,
+     473,
+     474
+    ],
+    "fixed": {
+     "38": "I"
+    },
+    "groups": [
+     [
+      14,
+      44
+     ],
+     [
+      51,
+      81
+     ],
+     [
+      52,
+      82
+     ],
+     [
+      58,
+      96
+     ]
+    ],
+    "queries": "++++++!!!++++++++++++++++++++++++++++",
+    "first_example": {
+     "pt": "JVEJBLCUMSRJNTVIHJPESEASTNORTHEASTYMQIVGATSTRKTVHTUMSBHEBKYFTMNBERLINCLOCKBWLPKJUMBORTHWUCVKRKSKD",
+     "tab": "WPKBESONLRKSGAOTPUGONAXRFVJWUYCOKUFWTBUFKIVZIKQRHWDWZQBGLCUINKLGTDRQMSLFHQITDZOJBXZUA",
+     "odd": "BEHIJMOQRSVXY",
+     "trial": 1,
+     "key": "DGABFCENLMOMABABNHJOGEKLHJICIK",
+     "salt": 4952,
+     "starts": [
+      0
+     ]
+    }
+   }
+  },
+  "32": {
+   "both": {
+    "proof": [
+     512,
+     513,
+     514
+    ],
+    "fixed": {
+     "14": "T",
+     "36": "I",
+     "43": "S",
+     "44": "T"
+    },
+    "groups": [
+     [
+      2,
+      20
+     ],
+     [
+      15,
+      35
+     ],
+     [
+      18,
+      62
+     ],
+     [
+      19,
+      63
+     ],
+     [
+      45,
+      93
+     ],
+     [
+      46,
+      78,
+      94
+     ],
+     [
+      47,
+      79
+     ],
+     [
+      51,
+      81
+     ],
+     [
+      52,
+      82
+     ],
+     [
+      56,
+      84
+     ],
+     [
+      57,
+      85
+     ],
+     [
+      83,
+      95
+     ],
+     [
+      88,
+      92
+     ]
+    ],
+    "first_example": {
+     "pt": "BIXMMYWFUOQOYTQBQQKIMEASTNORTHEASTQIQGECKVSTMLYXZWYERSEUGFXALQKBERLINCLOCKHVPLYUYEOUGDONATSNMLOCJ",
+     "tab": "IJNBKULFPRSDGAGBCITWOYWRUSNEDRBHIWKVVOKZAQUQZXGFKHLQLUKKNATRLMTXZOPJGQAWSOFUTW",
+     "odd": "BEGHIMOQRSUXZ",
+     "trial": 1,
+     "key": "CAFKPLHOMICADAFLBABAEIJAEGNADABK",
+     "salt": 24893,
+     "starts": [
+      0,
+      1
+     ]
+    }
+   },
+   "first": {
+    "proof": [
+     512,
+     513,
+     514,
+     515
+    ],
+    "fixed": {
+     "36": "I",
+     "43": "S",
+     "44": "T"
+    },
+    "groups": [
+     [
+      45,
+      93
+     ],
+     [
+      46,
+      78,
+      94
+     ],
+     [
+      47,
+      79
+     ],
+     [
+      51,
+      81
+     ],
+     [
+      52,
+      82
+     ]
+    ],
+    "first_example": {
+     "pt": "BIXMMYWFUOQOYTQBQQKIMEASTNORTHEASTQIQGECKVSTMLYXZWYERSEUGFXALQKBERLINCLOCKHVPLYUYEOUGDONATSNMLOCJ",
+     "tab": "IJNBKULFPRSDGAGBCITWOYWRUSNEDRBHIWKVVOKZAQUQZXGFKHLQLUKKNATRLMTXZOPJGQAWSOFUTW",
+     "odd": "BEGHIMOQRSUXZ",
+     "trial": 1,
+     "key": "CAFKPLHOMICADAFLBABAEIJAEGNADABK",
+     "salt": 24893,
+     "starts": [
+      0,
+      1
+     ]
+    }
+   },
+   "second": {
+    "proof": [
+     512,
+     513,
+     514,
+     516
+    ],
+    "fixed": {
+     "14": "T",
+     "36": "I"
+    },
+    "groups": [
+     [
+      15,
+      35
+     ],
+     [
+      18,
+      62
+     ],
+     [
+      19,
+      63
+     ],
+     [
+      46,
+      78
+     ],
+     [
+      47,
+      79
+     ],
+     [
+      56,
+      84
+     ],
+     [
+      57,
+      85
+     ],
+     [
+      83,
+      95
+     ]
+    ],
+    "first_example": {
+     "pt": "BIXMMYWFUOQOYTQBQQKIMEASTNORTHEASTQIQGECKVSTMLYXZWYERSEUGFXALQKBERLINCLOCKHVPLYUYEOUGDONATSNMLOCJ",
+     "tab": "IJNBKULFPRSDGAGBCITWOYWRUSNEDRBHIWKVVOKZAQUQZXGFKHLQLUKKNATRLMTXZOPJGQAWSOFUTW",
+     "odd": "BEGHIMOQRSUXZ",
+     "trial": 1,
+     "key": "CAFKPLHOMICADAFLBABAEIJAEGNADABK",
+     "salt": 24893,
+     "starts": [
+      0,
+      1
+     ]
+    }
+   },
+   "none": {
+    "proof": [
+     512,
+     513,
+     514,
+     515,
+     516,
+     517,
+     518
+    ],
+    "fixed": {
+     "36": "I"
+    },
+    "groups": [
+     [
+      46,
+      78
+     ],
+     [
+      47,
+      79
+     ]
+    ],
+    "queries": "+++++++++++-++++++!!!++++--++++++++++",
+    "first_example": {
+     "pt": "BIXMMYWFUOQOYTQBQQKIMEASTNORTHEASTQIQGECKVSTMLYXZWYERSEUGFXALQKBERLINCLOCKHVPLYUYEOUGDONATSNMLOCJ",
+     "tab": "IJNBKULFPRSDGAGBCITWOYWRUSNEDRBHIWKVVOKZAQUQZXGFKHLQLUKKNATRLMTXZOPJGQAWSOFUTW",
+     "odd": "BEGHIMOQRSUXZ",
+     "trial": 1,
+     "key": "CAFKPLHOMICADAFLBABAEIJAEGNADABK",
+     "salt": 24893,
+     "starts": [
+      0,
+      1
+     ]
+    }
+   }
+  },
+  "38": {
+   "both": {
+    "proof": [
+     637,
+     638,
+     639,
+     640
+    ],
+    "fixed": {
+     "14": "T",
+     "43": "S",
+     "44": "T"
+    },
+    "groups": [
+     [
+      15,
+      35
+     ],
+     [
+      16,
+      54
+     ],
+     [
+      18,
+      62
+     ],
+     [
+      19,
+      63
+     ],
+     [
+      21,
+      59
+     ],
+     [
+      37,
+      75
+     ],
+     [
+      45,
+      93
+     ],
+     [
+      46,
+      78,
+      94
+     ],
+     [
+      47,
+      79
+     ],
+     [
+      51,
+      81
+     ],
+     [
+      52,
+      82
+     ],
+     [
+      56,
+      84
+     ],
+     [
+      57,
+      85
+     ],
+     [
+      58,
+      96
+     ]
+    ],
+    "first_example": {
+     "pt": "DOEBIXQNVUMIYTSUDJCWJEASTNORTHEASTSRDUBZPYSTHQQOWQKSWUJVIKJPFJCBERLINCLOCKDQNQQSKSRVIZJYCCDZHQUKN",
+     "tab": "BKIJZVCGFOBKRDSHUTZSBIEUXCUFJSOPAOKRGXTQWZPHGNLQAUKUWQODLUWARBKMFIYKQTLGNTNTVR",
+     "odd": "BDEHIJMORSUVW",
+     "trial": 2,
+     "key": "KBAGCEDBAHJICEFKDBALLMOBAINHPPOMCEFNHG",
+     "salt": 16357,
+     "starts": [
+      0,
+      1
+     ]
+    }
+   },
+   "first": {
+    "proof": [
+     637,
+     638,
+     639,
+     640,
+     641
+    ],
+    "fixed": {
+     "14": "T",
+     "43": "S",
+     "44": "T"
+    },
+    "groups": [
+     [
+      16,
+      54
+     ],
+     [
+      21,
+      59
+     ],
+     [
+      37,
+      75
+     ],
+     [
+      45,
+      93
+     ],
+     [
+      46,
+      94
+     ],
+     [
+      51,
+      81
+     ],
+     [
+      52,
+      82
+     ],
+     [
+      56,
+      84
+     ],
+     [
+      58,
+      96
+     ]
+    ],
+    "first_example": {
+     "pt": "DOEBIXQNVUMIYTSUDJCWJEASTNORTHEASTSRDUBZPYSTHQQOWQKSWUJVIKJPFJCBERLINCLOCKDQNQQSKSRVIZJYCCDZHQUKN",
+     "tab": "BKIJZVCGFOBKRDSHUTZSBIEUXCUFJSOPAOKRGXTQWZPHGNLQAUKUWQODLUWARBKMFIYKQTLGNTNTVR",
+     "odd": "BDEHIJMORSUVW",
+     "trial": 2,
+     "key": "KBAGCEDBAHJICEFKDBALLMOBAINHPPOMCEFNHG",
+     "salt": 16357,
+     "starts": [
+      0,
+      1
+     ]
+    }
+   },
+   "second": {
+    "proof": [
+     637,
+     638,
+     639,
+     640,
+     642
+    ],
+    "fixed": {
+     "14": "T"
+    },
+    "groups": [
+     [
+      15,
+      35
+     ],
+     [
+      16,
+      54
+     ],
+     [
+      18,
+      62
+     ],
+     [
+      19,
+      63
+     ],
+     [
+      21,
+      59
+     ],
+     [
+      37,
+      75
+     ],
+     [
+      46,
+      78,
+      94
+     ],
+     [
+      47,
+      79
+     ],
+     [
+      56,
+      84
+     ],
+     [
+      57,
+      85
+     ],
+     [
+      58,
+      96
+     ]
+    ],
+    "first_example": {
+     "pt": "DOEBIXQNVUMIYTSUDJCWJEASTNORTHEASTSRDUBZPYSTHQQOWQKSWUJVIKJPFJCBERLINCLOCKDQNQQSKSRVIZJYCCDZHQUKN",
+     "tab": "BKIJZVCGFOBKRDSHUTZSBIEUXCUFJSOPAOKRGXTQWZPHGNLQAUKUWQODLUWARBKMFIYKQTLGNTNTVR",
+     "odd": "BDEHIJMORSUVW",
+     "trial": 2,
+     "key": "KBAGCEDBAHJICEFKDBALLMOBAINHPPOMCEFNHG",
+     "salt": 16357,
+     "starts": [
+      0,
+      1
+     ]
+    }
+   },
+   "none": {
+    "proof": [
+     637,
+     638,
+     639,
+     640,
+     641,
+     642,
+     643,
+     644,
+     645
+    ],
+    "fixed": {},
+    "groups": [
+     [
+      16,
+      54
+     ],
+     [
+      21,
+      59
+     ],
+     [
+      37,
+      75
+     ],
+     [
+      58,
+      96
+     ]
+    ],
+    "queries": "+++++++++++++++++++++++++++++++++++++",
+    "first_example": {
+     "pt": "DOEBIXQNVUMIYTSUDJCWJEASTNORTHEASTSRDUBZPYSTHQQOWQKSWUJVIKJPFJCBERLINCLOCKDQNQQSKSRVIZJYCCDZHQUKN",
+     "tab": "BKIJZVCGFOBKRDSHUTZSBIEUXCUFJSOPAOKRGXTQWZPHGNLQAUKUWQODLUWARBKMFIYKQTLGNTNTVR",
+     "odd": "BDEHIJMORSUVW",
+     "trial": 2,
+     "key": "KBAGCEDBAHJICEFKDBALLMOBAINHPPOMCEFNHG",
+     "salt": 16357,
+     "starts": [
+      0,
+      1
+     ]
+    }
+   }
+  },
+  "49": {
+   "both": {
+    "reject": "row"
+   },
+   "first": {
+    "proof": [
+     865,
+     866,
+     867
+    ],
+    "fixed": {
+     "43": "S",
+     "44": "T"
+    },
+    "groups": [
+     [
+      45,
+      93
+     ],
+     [
+      46,
+      94
+     ],
+     [
+      51,
+      81
+     ],
+     [
+      52,
+      82
+     ],
+     [
+      83,
+      95
+     ]
+    ],
+    "first_example": {
+     "pt": "OEPRBTCWGBJUTARHJSXMBEASTNORTHEASTMPOJPYWTSTMLFHHNFJHGIRRYRTDPKBERLINCLOCKQWZVWSFJHOQVSNCFJKMLHKX",
+     "tab": "GCKESAYLJUKSKBTUQULIQWPDXZATIDHNODWZUVWFIGNUTKOLLKFIVOGBTXRKPTARQBWMZQGRNHFOBSFKZAORSUWBJ",
+     "odd": "BEGHIJMOPQRSU",
+     "trial": 1,
+     "key": "NCBNDHEIAFGHMOMBDGKJLNIKIDLDJFJCBAFEGHCMOKBAAAELO",
+     "salt": 6308,
+     "starts": [
+      0
+     ]
+    }
+   },
+   "second": {
+    "proof": [
+     868,
+     869,
+     870,
+     871
+    ],
+    "fixed": {
+     "14": "T"
+    },
+    "groups": [
+     [
+      15,
+      35
+     ],
+     [
+      18,
+      62
+     ],
+     [
+      19,
+      63
+     ],
+     [
+      46,
+      78
+     ],
+     [
+      47,
+      79
+     ],
+     [
+      56,
+      84
+     ],
+     [
+      57,
+      85
+     ]
+    ],
+    "first_example": {
+     "pt": "VRHXUDTMVRVRATJFOBPHJEASTNORTHEASTJOFHSWYMIKBQAXGZTUFJOEIYEWCBPBERLINCLOCKHMLQABMXVEICXNDMJPODIWD",
+     "tab": "NTBLSCNDKOSEXRZYLNUAJBCTKROABFOTVUKXRGDIPZGFWIZOTEKAQSUIJPHWQRSKWLTHULMKWFJWUBQTGASKGQUV",
+     "odd": "BEFGHIJORSUVX",
+     "trial": 1,
+     "key": "DLKBJEBGLJHAEABCFEADKGKIMIMFDCFJHABGGELICHMBHDCFL",
+     "salt": 13588,
+     "starts": [
+      1
+     ]
+    }
+   },
+   "none": {
+    "proof": [
+     865,
+     866,
+     867,
+     868,
+     869,
+     870,
+     871,
+     872,
+     873,
+     874
+    ],
+    "fixed": {},
+    "groups": [],
+    "queries": "+++++++++++++++++++++++++++++++++++++",
+    "first_example": {
+     "pt": "OEPRBTCWGBJUTARHJSXMBEASTNORTHEASTMPOJPYWTSTMLFHHNFJHGIRRYRTDPKBERLINCLOCKQWZVWSFJHOQVSNCFJKMLHKX",
+     "tab": "GCKESAYLJUKSKBTUQULIQWPDXZATIDHNODWZUVWFIGNUTKOLLKFIVOGBTXRKPTARQBWMZQGRNHFOBSFKZAORSUWBJ",
+     "odd": "BEGHIJMOPQRSU",
+     "trial": 1,
+     "key": "NCBNDHEIAFGHMOMBDGKJLNIKIDLDJFJCBAFEGHCMOKBAAAELO",
+     "salt": 6308,
+     "starts": [
+      0
+     ]
+    }
+   }
+  }
+ }
+}

@@ -1,0 +1,111 @@
+{
+  "blind_positive_calibration": [
+    {
+      "case": "pos_w16_fwd_ST_STD_Vig_p12",
+      "prev_status": "UNKNOWN (25M nodes)",
+      "fc_status": "SAT_FIRST",
+      "cap_reason": "none",
+      "nodes": 6007334,
+      "fc_prunes": 1362885,
+      "elapsed_ms": 384.142,
+      "true_nc_q": -4.3589,
+      "exact_perm": false,
+      "recovered_nc_q": -6.72,
+      "ct_97_regen_verified": true,
+      "recovered_segments": [
+        "NYTORHISBUPRBEWEAKNES",
+        "AARCUERHEHAQSNAKWRMINGWSUMWHP",
+        "PKOFDRAISZWPXSCUTLAQFAN"
+      ]
+    },
+    {
+      "case": "pos_w15_fwd_TS_KRY_Beau_p14",
+      "prev_status": "UNKNOWN (25M nodes)",
+      "fc_status": "SAT_FIRST",
+      "cap_reason": "none",
+      "nodes": 16332697,
+      "fc_prunes": 2745100,
+      "elapsed_ms": 702.925,
+      "true_nc_q": -4.1054,
+      "exact_perm": false,
+      "recovered_nc_q": -6.3214,
+      "ct_97_regen_verified": true,
+      "recovered_segments": [
+        "OURSOFEINNANHHPRGTTAR",
+        "WOFTWHMOEOHFIQENIBEDARYOERCIT",
+        "LFKEPSWYADMUSETHATIHTHS"
+      ]
+    }
+  ],
+  "calibration_passed": true,
+  "k4_predeclared_subset": [
+    {
+      "slice": "w13_fwd_p16",
+      "widths": [
+        13
+      ],
+      "periods": [
+        16
+      ],
+      "total_tuples": 16,
+      "sat": 0,
+      "unsat": 16,
+      "unknown": 0,
+      "total_nodes": 38673920,
+      "total_fc_prunes": 6614209,
+      "elapsed_sec": 1.138
+    },
+    {
+      "slice": "w14_fwd_p9_11_12",
+      "widths": [
+        14
+      ],
+      "periods": [
+        9,
+        11,
+        12
+      ],
+      "total_tuples": 96,
+      "sat": 0,
+      "unsat": 96,
+      "unknown": 0,
+      "total_nodes": 178830752,
+      "total_fc_prunes": 30739681,
+      "elapsed_sec": 4.307
+    },
+    {
+      "slice": "w15_fwd_p9_10",
+      "widths": [
+        15
+      ],
+      "periods": [
+        9,
+        10
+      ],
+      "total_tuples": 32,
+      "sat": 0,
+      "unsat": 32,
+      "unknown": 0,
+      "total_nodes": 43987139,
+      "total_fc_prunes": 10747819,
+      "elapsed_sec": 1.437
+    },
+    {
+      "slice": "w16_fwd_p8",
+      "widths": [
+        16
+      ],
+      "periods": [
+        8
+      ],
+      "total_tuples": 32,
+      "sat": 0,
+      "unsat": 32,
+      "unknown": 0,
+      "total_nodes": 15093984,
+      "total_fc_prunes": 2941760,
+      "elapsed_sec": 0.47
+    }
+  ],
+  "k4_survivors": []
+}

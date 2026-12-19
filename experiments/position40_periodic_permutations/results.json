@@ -1,0 +1,2581 @@
+{
+  "K4": {
+    "domains": {
+      "8": "CDEFGHIJKLMNPQRTUVWXYZ",
+      "11": "ABDEFGHIJKLMNOPQRSUVWXYZ",
+      "12": "ACDEFGHIJKLMNOPQSTUVWXYZ",
+      "13": "ABCDEFGHIJKLMNPQSTUVWXYZ",
+      "16": "ABCDEFGHIJKLMNPQRTUVWXYZ",
+      "18": "ABCDFGHIJKLMNOPQRSTUVWXYZ",
+      "19": "ABCDEFGHIJKLMNOPQRSTUVWXYZ",
+      "20": "ABCDEFGHIJKLMNOPQRSTUVWXYZ",
+      "22": "ABCDEFGHIJKLMNOPQRSTUVWXYZ",
+      "23": "ABCDEFGHIJKLMNOPQRSTUVWXYZ",
+      "24": "ACDEFGHIJKLMNOPQRSTUVWXYZ",
+      "26": "ABCDEFGHIJKLMNOPQSTUVWXYZ",
+      "27": "ABCDEFGHIJKMNOPQRSTUVWXYZ",
+      "28": "ABCDEFGHJKLMNOPQRSTUVWXYZ",
+      "29": "ABCDEFGHIJKLMOPQRSTUVWXYZ",
+      "30": "ABDEFGHIJKLMNOPQRSTUVWXYZ",
+      "31": "ABCDEFGHIJKMNOPQRSTUVWXYZ",
+      "32": "ABCDEFGHIJKLMNPQRSTUVWXYZ",
+      "33": "ABDEFGHIJKLMNOPQRSTUVWXYZ",
+      "35": "ABCDEFGHIJKLMNOPQRSTUVWXYZ",
+      "36": "ABCDEFGHIJKLMNOPQRSTUVWXYZ",
+      "37": "ABCDEFGHIJKLMNOPQRSTUVWXYZ",
+      "38": "ABCDEFGHIJKLMNOPQRSTUVWXYZ",
+      "39": "ABCDEFGHIJKLMNOPQRSTUVWXYZ",
+      "40": "ABCDEFGHIJKLMNOPQRSTUVWXYZ",
+      "41": "ABCDEFGHIJKLMNOPQRSTUVWXYZ",
+      "44": "ABCDEFGHIJKLMNOPQRSTUVWXYZ",
+      "46": "ABCDEFGHIJKLMNOPQRSTUVWXYZ",
+      "47": "ABCDEFGHIJKLMNOPQRSTUVWXYZ",
+      "48": "ABCDEFGHIJKLMNOPQRSTUVWXYZ",
+      "49": "ABCDEFGHIJKLMNOPQRSTUVWXYZ",
+      "51": "ABCDEFGHIJKLMNOPQRSTUVWXYZ",
+      "52": "ABCDEFGHIJKLMNOPQRSTUVWXYZ",
+      "53": "ABCDEFGHIJKLMNOPQRSTUVWXYZ",
+      "54": "ABCDEFGHIJKLMNOPQRSTUVWXYZ",
+      "55": "ABCDEFGHIJKLMNOPQRSTUVWXYZ",
+      "56": "ABCDEFGHIJKLMNOPQRSTUVWXYZ",
+      "57": "ABCDEFGHIJKLMNOPQRSTUVWXYZ",
+      "58": "ABCDEFGHIJKLMNOPQRSTUVWXYZ",
+      "59": "ABCDEFGHIJKLMNOPQRSTUVWXYZ",
+      "60": "ABCDEFGHIJKLMNOPQRSTUVWXYZ",
+      "61": "ABCDEFGHIJKLMNOPQRSTUVWXYZ",
+      "62": "ABCDEFGHIJKLMNOPQRSTUVWXYZ",
+      "63": "ABCDEFGHIJKLMNOPQRSTUVWXYZ",
+      "64": "ABCDEFGHIJKLMNOPQRSTUVWXYZ",
+      "65": "ABCDEFGHIJKLMNOPQRSTUVWXYZ",
+      "66": "ABCDEFGHIJKLMNOPQRSTUVWXYZ",
+      "67": "ABCDEFGHIJKLMNOPQRSTUVWXYZ",
+      "68": "ABCDEFGHIJKLMNOPQRSTUVWXYZ",
+      "69": "ABCDEFGHIJKLMNOPQRSTUVWXYZ",
+      "70": "ABCDEFGHIJKLMNOPQRSTUVWXYZ",
+      "71": "ABCDEFGHIJKLMNOPQRSTUVWXYZ",
+      "72": "ABCDEFGHIJKLMNOPQRSTUVWXYZ",
+      "73": "ABCDEFGHIJKLMNOPQRSTUVWXYZ",
+      "74": "ABCDEFGHIJKLMNOPQRSTUVWXYZ",
+      "75": "ABCDEFGHIJKLMNOPQRSTUVWXYZ",
+      "76": "ABCDEFGHIJKLMNOPQRSTUVWXYZ",
+      "77": "ABCDEFGHIJKLMNOPQRSTUVWXYZ",
+      "78": "ABCDEFGHIJKLMNOPQRSTUVWXYZ",
+      "79": "ABCDEFGHIJKLMNOPQRSTUVWXYZ",
+      "80": "ABCDEFGHIJKLMNOPQRSTUVWXYZ",
+      "81": "ABCDEFGHIJKLMNOPQRSTUVWXYZ",
+      "82": "ABCDEFGHIJKLMNOPQRSTUVWXYZ",
+      "83": "ABCDEFGHIJKLMNOPQRSTUVWXYZ",
+      "84": "ABCDEFGHIJKLMNOPQRSTUVWXYZ",
+      "85": "ABCDEFGHIJKLMNOPQRSTUVWXYZ",
+      "86": "ABCDEFGHIJKLMNOPQRSTUVWXYZ",
+      "87": "ABCDEFGHIJKLMNOPQRSTUVWXYZ",
+      "88": "ABCDEFGHIJKLMNOPQRSTUVWXYZ",
+      "89": "ABCDEFGHIJKLMNOPQRSTUVWXYZ",
+      "90": "ABCDEFGHIJKLMNOPQRSTUVWXYZ",
+      "91": "ABCDEFGHIJKLMNOPQRSTUVWXYZ",
+      "92": "ABCDEFGHIJKLMNOPQRSTUVWXYZ",
+      "93": "ABCDEFGHIJKLMNOPQRSTUVWXYZ",
+      "94": "ABCDEFGHIJKLMNOPQRSTUVWXYZ",
+      "95": "ABCDEFGHIJKLMNOPQRSTUVWXYZ",
+      "96": "ABCDEFGHIJKLMNOPQRSTUVWXYZ",
+      "97": "ABCDEFGHIJKLMNOPQRSTUVWXYZ"
+    },
+    "counts": {
+      "impossible_B": 3,
+      "optional_B": 75
+    },
+    "min_public": 8,
+    "min_B": 11,
+    "holdout": {
+      "period": 6,
+      "predictions": {
+        "67": "T",
+        "74": "A"
+      },
+      "correct": 0,
+      "position40": "T"
+    },
+    "witnesses": {
+      "A": {
+        "period": 11,
+        "phase_at_position_1": 0,
+        "order": "forward",
+        "plain_alphabet": "ABCDEFGHIJKLMNOPQRSTUVWXYZ",
+        "cipher_alphabets": [
+          "LABCDEFGHIJVKMNOPQRSTUWXYZ",
+          "ABCDEFGHTIJKLMNOPQRSUVWXYZ",
+          "ABCDEFGHIJKLMTNOPQRVSUWXYZ",
+          "ABMCDEFGHIJKLQNOPRSTUVWXYZ",
+          "ABCDEFGHIJKZLMQNOPRSTUVWXY",
+          "ABCDEGHIJKLMNOFQRPSTUVWXYZ",
+          "SAPBCDEFGHIJKLMNOQTRUVWXYZ",
+          "ABCDEFGNHIKJLMOPQRSTUVWXYZ",
+          "ANBCGDEFHIJKLMOPQRSTUVWXYZ",
+          "KABCYDEFGHIJLMNOPQRSTUVWXZ",
+          "ABCDFEGHIJKLMNOQRPSTUVWXYZ"
+        ],
+        "plaintext": "PBKRVNXOEJUABUPMHHBCXEASTNORTHEASTPNWUPALQTSFLZZXASLLMUEJAWIMHBBERLINCLOCKWIDMZXTJCFJEAUIUAUEJEAR"
+      },
+      "B": {
+        "period": 11,
+        "phase_at_position_1": 0,
+        "order": "forward",
+        "plain_alphabet": "ABCDEFGHIJKLMNOPQRSTUVWXYZ",
+        "cipher_alphabets": [
+          "LABCDEFGHIJVKMNOPQRSTUWXYZ",
+          "ABCDEFGHTIJKLMNOPQRSUVWXYZ",
+          "ABCDEFGHIJKLMTNOPQRVSUWXYZ",
+          "ABMCDEFGHIJKLQNOPRSTUVWXYZ",
+          "ABCDEFGHIJKZLMQNOPRSTUVWXY",
+          "ABCDEGHIJKLMNOFQRPSTUVWXYZ",
+          "ASPBCDEFGHIJKLMNOQTRUVWXYZ",
+          "ABCDEFGNHIKJLMOPQRSTUVWXYZ",
+          "ANBCGDEFHIJKLMOPQRSTUVWXYZ",
+          "KABCYDEFGHIJLMNOPQRSTUVWXZ",
+          "ABCDFEGHIJKLMNOQRPSTUVWXYZ"
+        ],
+        "plaintext": "PBKRVNXOEJUABUPMHHBCXEASTNORTHEASTPNWUPBLQTSFLZZXASLLMUEJAWIMHBBERLINCLOCKWIDMZXTJCFJEAUIUAUEJEAR"
+      },
+      "C": {
+        "period": 8,
+        "phase_at_position_1": 0,
+        "order": "forward",
+        "plain_alphabet": "ABCDEFGHIJKLMNOPQRSTUVWXYZ",
+        "cipher_alphabets": [
+          "ABPCYDEFGHIJKLMNOQSVRTUWXZ",
+          "ABCDEFGHIJKLMQNORPTSUVWXYZ",
+          "ABCDEFGHIJKVLMQNOPRSTUWXYZ",
+          "ABCDEFGHTIJKLMNOQPRSUVWXYZ",
+          "ABCDEFGHIJKLMTNOPQSRUVWXYZ",
+          "ABMCFDENGHIJKLOPQRSTUVWXYZ",
+          "LABCGDEFHIJZKMNOPQRSTUVWXY",
+          "KNSABCDEGHIJLMFOPQRTUVWXYZ"
+        ],
+        "plaintext": "QBKSUOYPIHVMBSPMKFBBWEASTNORTHEASTQIWTRCLNTTEMLZXAUKKNVGKAWJOECBERLINCLOCKWGDMLXVJCDIIMUJUAUEMDDU"
+      },
+      "D": {
+        "period": 8,
+        "phase_at_position_1": 0,
+        "order": "forward",
+        "plain_alphabet": "ABCDEFGHIJKLMNOPQRSTUVWXYZ",
+        "cipher_alphabets": [
+          "ABPCYDEFGHIJKLMNOQSVRTUWXZ",
+          "ABCDEFGHIJKLMQNORPTSUVWXYZ",
+          "ABCDEFGHIJKVLMQNOPRSTUWXYZ",
+          "ABCDEFGHTIJKLMNOQPRSUVWXYZ",
+          "ABCDEFGHIJKLMTNOPQSRUVWXYZ",
+          "ABMCFDENGHIJKLOPQRSTUVWXYZ",
+          "LABCGDEFHIJZKMNOPQRSTUVWXY",
+          "KNASBCDEGHIJLMFOPQRTUVWXYZ"
+        ],
+        "plaintext": "QBKSUOYPIHVMBSPMKFBBWEASTNORTHEASTQIWTRDLNTTEMLZXAUKKNVGKAWJOECBERLINCLOCKWGDMLXVJCDIIMUJUAUEMDCU"
+      },
+      "E": {
+        "period": 8,
+        "phase_at_position_1": 0,
+        "order": "forward",
+        "plain_alphabet": "ABCDEFGHIJKLMNOPQRSTUVWXYZ",
+        "cipher_alphabets": [
+          "ABPCYDEFGHIJKLMNOQSVRTUWXZ",
+          "ABCDEFGHIJKLMQNORPTSUVWXYZ",
+          "ABCDEFGHIJKVLMQNOPRSTUWXYZ",
+          "ABCDEFGHTIJKLMNOQPRSUVWXYZ",
+          "ABCDEFGHIJKLMTNOPQSRUVWXYZ",
+          "ABMCFDENGHIJKLOPQRSTUVWXYZ",
+          "LABCGDEFHIJZKMNOPQRSTUVWXY",
+          "KNABSCDEGHIJLMFOPQRTUVWXYZ"
+        ],
+        "plaintext": "QBKSUOYPIHVMBSPMKFBBWEASTNORTHEASTQIWTRELNTTEMLZXAUKKNVGKAWJOECBERLINCLOCKWGDMLXVJCDIIMUJUAUEMDCU"
+      },
+      "F": {
+        "period": 8,
+        "phase_at_position_1": 0,
+        "order": "forward",
+        "plain_alphabet": "ABCDEFGHIJKLMNOPQRSTUVWXYZ",
+        "cipher_alphabets": [
+          "ABPCYDEFGHIJKLMNOQSVRTUWXZ",
+          "ABCDEFGHIJKLMQNORPTSUVWXYZ",
+          "ABCDEFGHIJKVLMQNOPRSTUWXYZ",
+          "ABCDEFGHTIJKLMNOQPRSUVWXYZ",
+          "ABCDEFGHIJKLMTNOPQSRUVWXYZ",
+          "ABMCFDENGHIJKLOPQRSTUVWXYZ",
+          "LABCGDEFHIJZKMNOPQRSTUVWXY",
+          "KNABCSDEGHIJLMFOPQRTUVWXYZ"
+        ],
+        "plaintext": "QBKSUOYPIHVMBSPMKFBBWEASTNORTHEASTQIWTRFLNTTEMLZXAUKKNVGKAWJOECBERLINCLOCKWGDMLXVJCDIIMUJUAUEMDCU"
+      },
+      "G": {
+        "period": 8,
+        "phase_at_position_1": 0,
+        "order": "forward",
+        "plain_alphabet": "ABCDEFGHIJKLMNOPQRSTUVWXYZ",
+        "cipher_alphabets": [
+          "ABPCYDEFGHIJKLMNOQSVRTUWXZ",
+          "ABCDEFGHIJKLMQNORPTSUVWXYZ",
+          "ABCDEFGHIJKVLMQNOPRSTUWXYZ",
+          "ABCDEFGHTIJKLMNOQPRSUVWXYZ",
+          "ABCDEFGHIJKLMTNOPQSRUVWXYZ",
+          "ABMCFDENGHIJKLOPQRSTUVWXYZ",
+          "LABCGDEFHIJZKMNOPQRSTUVWXY",
+          "KNABCDSEGHIJLMFOPQRTUVWXYZ"
+        ],
+        "plaintext": "QBKSUOYPIHVMBSPMKFBBWEASTNORTHEASTQIWTRGLNTTEMLZXAUKKNVFKAWJOECBERLINCLOCKWGDMLXVJCDIIMUJUAUEMDCU"
+      },
+      "H": {
+        "period": 8,
+        "phase_at_position_1": 0,
+        "order": "forward",
+        "plain_alphabet": "ABCDEFGHIJKLMNOPQRSTUVWXYZ",
+        "cipher_alphabets": [
+          "ABPCYDEFGHIJKLMNOQSVRTUWXZ",
+          "ABCDEFGHIJKLMQNORPTSUVWXYZ",
+          "ABCDEFGHIJKVLMQNOPRSTUWXYZ",
+          "ABCDEFGHTIJKLMNOQPRSUVWXYZ",
+          "ABCDEFGHIJKLMTNOPQSRUVWXYZ",
+          "ABMCFDENGHIJKLOPQRSTUVWXYZ",
+          "LABCGDEFHIJZKMNOPQRSTUVWXY",
+          "KNABCDESGHIJLMFOPQRTUVWXYZ"
+        ],
+        "plaintext": "QBKSUOYPIHVMBSPMKFBBWEASTNORTHEASTQIWTRHLNTTEMLZXAUKKNVFKAWJOECBERLINCLOCKWGDMLXVJCDIIMUJUAUEMDCU"
+      },
+      "I": {
+        "period": 8,
+        "phase_at_position_1": 0,
+        "order": "forward",
+        "plain_alphabet": "ABCDEFGHIJKLMNOPQRSTUVWXYZ",
+        "cipher_alphabets": [
+          "ABPCYDEFGHIJKLMNOQSVRTUWXZ",
+          "ABCDEFGHIJKLMQNORPTSUVWXYZ",
+          "ABCDEFGHIJKVLMQNOPRSTUWXYZ",
+          "ABCDEFGHTIJKLMNOQPRSUVWXYZ",
+          "ABCDEFGHIJKLMTNOPQSRUVWXYZ",
+          "ABMCFDENGHIJKLOPQRSTUVWXYZ",
+          "LABCGDEFHIJZKMNOPQRSTUVWXY",
+          "KNABCDEGSHIJLMFOPQRTUVWXYZ"
+        ],
+        "plaintext": "QBKSUOYPIHVMBSPMKFBBWEASTNORTHEASTQIWTRILNTTEMLZXAUKKNVFKAWJOECBERLINCLOCKWGDMLXVJCDIIMUJUAUEMDCU"
+      },
+      "J": {
+        "period": 8,
+        "phase_at_position_1": 0,
+        "order": "forward",
+        "plain_alphabet": "ABCDEFGHIJKLMNOPQRSTUVWXYZ",
+        "cipher_alphabets": [
+          "ABPCYDEFGHIJKLMNOQSVRTUWXZ",
+          "ABCDEFGHIJKLMQNORPTSUVWXYZ",
+          "ABCDEFGHIJKVLMQNOPRSTUWXYZ",
+          "ABCDEFGHTIJKLMNOQPRSUVWXYZ",
+          "ABCDEFGHIJKLMTNOPQSRUVWXYZ",
+          "ABMCFDENGHIJKLOPQRSTUVWXYZ",
+          "LABCGDEFHIJZKMNOPQRSTUVWXY",
+          "KNABCDEGHSIJLMFOPQRTUVWXYZ"
+        ],
+        "plaintext": "QBKSUOYPIHVMBSPMKFBBWEASTNORTHEASTQIWTRJLNTTEMLZXAUKKNVFKAWJOECBERLINCLOCKWGDMLXVJCDIIMUJUAUEMDCU"
+      },
+      "K": {
+        "period": 8,
+        "phase_at_position_1": 0,
+        "order": "forward",
+        "plain_alphabet": "ABCDEFGHIJKLMNOPQRSTUVWXYZ",
+        "cipher_alphabets": [
+          "ABPCYDEFGHIJKLMNOQSVRTUWXZ",
+          "ABCDEFGHIJKLMQNORPTSUVWXYZ",
+          "ABCDEFGHIJKVLMQNOPRSTUWXYZ",
+          "ABCDEFGHTIJKLMNOQPRSUVWXYZ",
+          "ABCDEFGHIJKLMTNOPQSRUVWXYZ",
+          "ABMCFDENGHIJKLOPQRSTUVWXYZ",
+          "LABCGDEFHIJZKMNOPQRSTUVWXY",
+          "KNABCDEGHISJLMFOPQRTUVWXYZ"
+        ],
+        "plaintext": "QBKSUOYPIHVMBSPMKFBBWEASTNORTHEASTQIWTRKLNTTEMLZXAUKKNVFKAWJOECBERLINCLOCKWGDMLXVJCDIIMUJUAUEMDCU"
+      },
+      "L": {
+        "period": 8,
+        "phase_at_position_1": 0,
+        "order": "forward",
+        "plain_alphabet": "ABCDEFGHIJKLMNOPQRSTUVWXYZ",
+        "cipher_alphabets": [
+          "ABPCYDEFGHIJKLMNOQSVRTUWXZ",
+          "ABCDEFGHIJKLMQNORPTSUVWXYZ",
+          "ABCDEFGHIJKVLMQNOPRSTUWXYZ",
+          "ABCDEFGHTIJKLMNOQPRSUVWXYZ",
+          "ABCDEFGHIJKLMTNOPQSRUVWXYZ",
+          "ABMCFDENGHIJKLOPQRSTUVWXYZ",
+          "LABCGDEFHIJZKMNOPQRSTUVWXY",
+          "KNABCDEGHIJSLMFOPQRTUVWXYZ"
+        ],
+        "plaintext": "QBKSUOYPIHVMBSPMKFBBWEASTNORTHEASTQIWTRLLNTTEMLZXAUKKNVFKAWJOECBERLINCLOCKWGDMLXVJCDIIMUJUAUEMDCU"
+      },
+      "M": {
+        "period": 8,
+        "phase_at_position_1": 0,
+        "order": "forward",
+        "plain_alphabet": "ABCDEFGHIJKLMNOPQRSTUVWXYZ",
+        "cipher_alphabets": [
+          "ABPCYDEFGHIJKLMNOQSVRTUWXZ",
+          "ABCDEFGHIJKLMQNORPTSUVWXYZ",
+          "ABCDEFGHIJKVLMQNOPRSTUWXYZ",
+          "ABCDEFGHTIJKLMNOQPRSUVWXYZ",
+          "ABCDEFGHIJKLMTNOPQSRUVWXYZ",
+          "ABMCFDENGHIJKLOPQRSTUVWXYZ",
+          "LABCGDEFHIJZKMNOPQRSTUVWXY",
+          "KNABCDEGHIJLSMFOPQRTUVWXYZ"
+        ],
+        "plaintext": "QBKSUOYPIHVMBSPLKFBBWEASTNORTHEASTQIWTRMLNTTEMLZXAUKKNVFKAWJOECBERLINCLOCKWGDMLXVJCDIIMUJUAUEMDCU"
+      },
+      "N": {
+        "period": 8,
+        "phase_at_position_1": 0,
+        "order": "forward",
+        "plain_alphabet": "ABCDEFGHIJKLMNOPQRSTUVWXYZ",
+        "cipher_alphabets": [
+          "ABPCYDEFGHIJKLMNOQSVRTUWXZ",
+          "ABCDEFGHIJKLMQNORPTSUVWXYZ",
+          "ABCDEFGHIJKVLMQNOPRSTUWXYZ",
+          "ABCDEFGHTIJKLMNOQPRSUVWXYZ",
+          "ABCDEFGHIJKLMTNOPQSRUVWXYZ",
+          "ABMCFDENGHIJKLOPQRSTUVWXYZ",
+          "LABCGDEFHIJZKMNOPQRSTUVWXY",
+          "KNABCDEGHIJLMSFOPQRTUVWXYZ"
+        ],
+        "plaintext": "QBKSUOYPIHVMBSPLKFBBWEASTNORTHEASTQIWTRNLNTTEMLZXAUKKNVFKAWJOECBERLINCLOCKWGDMLXVJCDIIMUJUAUEMDCU"
+      },
+      "O": {
+        "period": 11,
+        "phase_at_position_1": 0,
+        "order": "forward",
+        "plain_alphabet": "ABCDEFGHIJKLMNOPQRSTUVWXYZ",
+        "cipher_alphabets": [
+          "LABCDEFGHIJVKMNOPQRSTUWXYZ",
+          "ABCDEFGHTIJKLMNOPQRSUVWXYZ",
+          "ABCDEFGHIJKLMTNOPQRVSUWXYZ",
+          "ABMCDEFGHIJKLQNOPRSTUVWXYZ",
+          "ABCDEFGHIJKZLMQNOPRSTUVWXY",
+          "ABCDEGHIJKLMNOFQRPSTUVWXYZ",
+          "ABPCDEFGHIJKLMSNOQTRUVWXYZ",
+          "ABCDEFGNHIKJLMOPQRSTUVWXYZ",
+          "ANBCGDEFHIJKLMOPQRSTUVWXYZ",
+          "KABCYDEFGHIJLMNOPQRSTUVWXZ",
+          "ABCDFEGHIJKLMNOQRPSTUVWXYZ"
+        ],
+        "plaintext": "PBKRVNXOEJUABUPMHGBCXEASTNORTHEASTPNWUPOLQTSFLZZXASLLMUEJAWIMGBBERLINCLOCKWIDMZXTJCEJEAUIUAUEJDAR"
+      },
+      "P": {
+        "period": 8,
+        "phase_at_position_1": 0,
+        "order": "forward",
+        "plain_alphabet": "ABCDEFGHIJKLMNOPQRSTUVWXYZ",
+        "cipher_alphabets": [
+          "ABPCYDEFGHIJKLMNOQSVRTUWXZ",
+          "ABCDEFGHIJKLMQNORPTSUVWXYZ",
+          "ABCDEFGHIJKVLMQNOPRSTUWXYZ",
+          "ABCDEFGHTIJKLMNOQPRSUVWXYZ",
+          "ABCDEFGHIJKLMTNOPQSRUVWXYZ",
+          "ABMCFDENGHIJKLOPQRSTUVWXYZ",
+          "LABCGDEFHIJZKMNOPQRSTUVWXY",
+          "KNABCDEGHIJLMOFSPQRTUVWXYZ"
+        ],
+        "plaintext": "QBKSUOYNIHVMBSPLKFBBWEASTNORTHEASTQIWTRPLNTTEMLZXAUKKNVFKAWJOECBERLINCLOCKWGDMLXVJCDIIMUJUAUEMDCU"
+      },
+      "Q": {
+        "period": 8,
+        "phase_at_position_1": 0,
+        "order": "forward",
+        "plain_alphabet": "ABCDEFGHIJKLMNOPQRSTUVWXYZ",
+        "cipher_alphabets": [
+          "ABPCYDEFGHIJKLMNOQSVRTUWXZ",
+          "ABCDEFGHIJKLMQNORPTSUVWXYZ",
+          "ABCDEFGHIJKVLMQNOPRSTUWXYZ",
+          "ABCDEFGHTIJKLMNOQPRSUVWXYZ",
+          "ABCDEFGHIJKLMTNOPQSRUVWXYZ",
+          "ABMCFDENGHIJKLOPQRSTUVWXYZ",
+          "LABCGDEFHIJZKMNOPQRSTUVWXY",
+          "KNABCDEGHIJLMOFPSQRTUVWXYZ"
+        ],
+        "plaintext": "QBKSUOYNIHVMBSPLKFBBWEASTNORTHEASTQIWTRQLNTTEMLZXAUKKNVFKAWJOECBERLINCLOCKWGDMLXVJCDIIMUJUAUEMDCU"
+      },
+      "R": {
+        "period": 8,
+        "phase_at_position_1": 0,
+        "order": "forward",
+        "plain_alphabet": "ABCDEFGHIJKLMNOPQRSTUVWXYZ",
+        "cipher_alphabets": [
+          "ABPCYDEFGHIJKLMNOQSVRTUWXZ",
+          "ABCDEFGHIJKLMQNORPTSUVWXYZ",
+          "ABCDEFGHIJKVLMQNOPRSTUWXYZ",
+          "ABCDEFGHTIJKLMNOQPRSUVWXYZ",
+          "ABCDEFGHIJKLMTNOPQSRUVWXYZ",
+          "ABMCFDENGHIJKLOPQRSTUVWXYZ",
+          "LABCGDEFHIJZKMNOPQRSTUVWXY",
+          "KNABCDEGHIJLMOFPQSRTUVWXYZ"
+        ],
+        "plaintext": "QBKSUOYNIHVMBSPLKFBBWEASTNORTHEASTQIWTRRLNTTEMLZXAUKKNVFKAWJOECBERLINCLOCKWGDMLXVJCDIIMUJUAUEMDCU"
+      },
+      "S": {
+        "period": 11,
+        "phase_at_position_1": 0,
+        "order": "forward",
+        "plain_alphabet": "ABCDEFGHIJKLMNOPQRSTUVWXYZ",
+        "cipher_alphabets": [
+          "LABCDEFGHIJVKMNOPQRSTUWXYZ",
+          "ABCDEFGHTIJKLMNOPQRSUVWXYZ",
+          "ABCDEFGHIJKLMTNOPQRVSUWXYZ",
+          "ABMCDEFGHIJKLQNOPRSTUVWXYZ",
+          "ABCDEFGHIJKZLMQNOPRSTUVWXY",
+          "ABCDEGHIJKLMNOFQRPSTUVWXYZ",
+          "ABPCDEFGHIJKLMNOQTSRUVWXYZ",
+          "ABCDEFGNHIKJLMOPQRSTUVWXYZ",
+          "ANBCGDEFHIJKLMOPQRSTUVWXYZ",
+          "KABCYDEFGHIJLMNOPQRSTUVWXZ",
+          "ABCDFEGHIJKLMNOQRPSTUVWXYZ"
+        ],
+        "plaintext": "PBKRVNXOEJUABUPMHGBCXEASTNORTHEASTPNWUPSLQTSFLZZXARLLMUEJAWIMGBBERLINCLOCKWIDMZXTJCEJEAUIUAUEJDAR"
+      },
+      "T": {
+        "period": 8,
+        "phase_at_position_1": 0,
+        "order": "forward",
+        "plain_alphabet": "ABCDEFGHIJKLMNOPQRSTUVWXYZ",
+        "cipher_alphabets": [
+          "ABPCYDEFGHIJKLMNOQSVRTUWXZ",
+          "ABCDEFGHIJKLMQNORPTSUVWXYZ",
+          "ABCDEFGHIJKVLMQNOPRSTUWXYZ",
+          "ABCDEFGHTIJKLMNOQPRSUVWXYZ",
+          "ABCDEFGHIJKLMTNOPQSRUVWXYZ",
+          "ABMCFDENGHIJKLOPQRSTUVWXYZ",
+          "LABCGDEFHIJZKMNOPQRSTUVWXY",
+          "KNABCDEGHIJLMOFPQTRSUVWXYZ"
+        ],
+        "plaintext": "QBKSUOYNIHVMBSPLKFBBWEASTNORTHEASTQIWTRTLNTTEMLZXAUKKNVFKAWJOECBERLINCLOCKWGDMLXVJCDIIMUJUAUEMDCU"
+      },
+      "U": {
+        "period": 8,
+        "phase_at_position_1": 0,
+        "order": "forward",
+        "plain_alphabet": "ABCDEFGHIJKLMNOPQRSTUVWXYZ",
+        "cipher_alphabets": [
+          "ABPCYDEFGHIJKLMNOQSVRTUWXZ",
+          "ABCDEFGHIJKLMQNORPTSUVWXYZ",
+          "ABCDEFGHIJKVLMQNOPRSTUWXYZ",
+          "ABCDEFGHTIJKLMNOQPRSUVWXYZ",
+          "ABCDEFGHIJKLMTNOPQSRUVWXYZ",
+          "ABMCFDENGHIJKLOPQRSTUVWXYZ",
+          "LABCGDEFHIJZKMNOPQRSTUVWXY",
+          "KNABCDEGHIJLMOFPQTRUSVWXYZ"
+        ],
+        "plaintext": "QBKSUOYNIHVMBSPLKFBBWEASTNORTHEASTQIWTRULNTTEMLZXAUKKNVFKAWJOECBERLINCLOCKWGDMLXVJCDIIMTJUAUEMDCU"
+      },
+      "V": {
+        "period": 8,
+        "phase_at_position_1": 0,
+        "order": "forward",
+        "plain_alphabet": "ABCDEFGHIJKLMNOPQRSTUVWXYZ",
+        "cipher_alphabets": [
+          "ABPCYDEFGHIJKLMNOQSVRTUWXZ",
+          "ABCDEFGHIJKLMQNORPTSUVWXYZ",
+          "ABCDEFGHIJKVLMQNOPRSTUWXYZ",
+          "ABCDEFGHTIJKLMNOQPRSUVWXYZ",
+          "ABCDEFGHIJKLMTNOPQSRUVWXYZ",
+          "ABMCFDENGHIJKLOPQRSTUVWXYZ",
+          "LABCGDEFHIJZKMNOPQRSTUVWXY",
+          "KNABCDEGHIJLMOFPQTRUVSWXYZ"
+        ],
+        "plaintext": "QBKSUOYNIHVMBSPLKFBBWEASTNORTHEASTQIWTRVLNTTEMLZXAUKKNVFKAWJOECBERLINCLOCKWGDMLXVJCDIIMTJUAUEMDCU"
+      },
+      "W": {
+        "period": 8,
+        "phase_at_position_1": 0,
+        "order": "forward",
+        "plain_alphabet": "ABCDEFGHIJKLMNOPQRSTUVWXYZ",
+        "cipher_alphabets": [
+          "ABPCYDEFGHIJKLMNOQSVRTUWXZ",
+          "ABCDEFGHIJKLMQNORPTSUVWXYZ",
+          "ABCDEFGHIJKVLMQNOPRSTUWXYZ",
+          "ABCDEFGHTIJKLMNOQPRSUVWXYZ",
+          "ABCDEFGHIJKLMTNOPQSRUVWXYZ",
+          "ABMCFDENGHIJKLOPQRSTUVWXYZ",
+          "LABCGDEFHIJZKMNOPQRSTUVWXY",
+          "KNABCDEGHIJLMOFPQTRUVWSXYZ"
+        ],
+        "plaintext": "QBKSUOYNIHVMBSPLKFBBWEASTNORTHEASTQIWTRWLNTTEMLZXAUKKNVFKAWJOECBERLINCLOCKWGDMLXVJCDIIMTJUAUEMDCU"
+      },
+      "X": {
+        "period": 8,
+        "phase_at_position_1": 0,
+        "order": "forward",
+        "plain_alphabet": "ABCDEFGHIJKLMNOPQRSTUVWXYZ",
+        "cipher_alphabets": [
+          "ABPCYDEFGHIJKLMNOQSVRTUWXZ",
+          "ABCDEFGHIJKLMQNORPTSUVWXYZ",
+          "ABCDEFGHIJKVLMQNOPRSTUWXYZ",
+          "ABCDEFGHTIJKLMNOQPRSUVWXYZ",
+          "ABCDEFGHIJKLMTNOPQSRUVWXYZ",
+          "ABMCFDENGHIJKLOPQRSTUVWXYZ",
+          "LABCGDEFHIJZKMNOPQRSTUVWXY",
+          "KNABCDEGHIJLMOFPQTRUVWXSYZ"
+        ],
+        "plaintext": "QBKSUOYNIHVMBSPLKFBBWEASTNORTHEASTQIWTRXLNTTEMLZXAUKKNVFKAWJOECBERLINCLOCKWGDMLWVJCDIIMTJUAUEMDCU"
+      },
+      "Y": {
+        "period": 8,
+        "phase_at_position_1": 0,
+        "order": "forward",
+        "plain_alphabet": "ABCDEFGHIJKLMNOPQRSTUVWXYZ",
+        "cipher_alphabets": [
+          "ABPCYDEFGHIJKLMNOQSVRTUWXZ",
+          "ABCDEFGHIJKLMQNORPTSUVWXYZ",
+          "ABCDEFGHIJKVLMQNOPRSTUWXYZ",
+          "ABCDEFGHTIJKLMNOQPRSUVWXYZ",
+          "ABCDEFGHIJKLMTNOPQSRUVWXYZ",
+          "ABMCFDENGHIJKLOPQRSTUVWXYZ",
+          "LABCGDEFHIJZKMNOPQRSTUVWXY",
+          "KNABCDEGHIJLMOFPQTRUVWXYSZ"
+        ],
+        "plaintext": "QBKSUOYNIHVMBSPLKFBBWEASTNORTHEASTQIWTRYLNTTEMLZXAUKKNVFKAWJOECBERLINCLOCKWGDMLWVJCDIIMTJUAUEMDCU"
+      },
+      "Z": {
+        "period": 8,
+        "phase_at_position_1": 0,
+        "order": "forward",
+        "plain_alphabet": "ABCDEFGHIJKLMNOPQRSTUVWXYZ",
+        "cipher_alphabets": [
+          "ABPCYDEFGHIJKLMNOQSVRTUWXZ",
+          "ABCDEFGHIJKLMQNORPTSUVWXYZ",
+          "ABCDEFGHIJKVLMQNOPRSTUWXYZ",
+          "ABCDEFGHTIJKLMNOQPRSUVWXYZ",
+          "ABCDEFGHIJKLMTNOPQSRUVWXYZ",
+          "ABMCFDENGHIJKLOPQRSTUVWXYZ",
+          "LABCGDEFHIJZKMNOPQRSTUVWXY",
+          "KNABCDEGHIJLMOFPQTRUVWXYZS"
+        ],
+        "plaintext": "QBKSUOYNIHVMBSPLKFBBWEASTNORTHEASTQIWTRZLNTTEMLYXAUKKNVFKAWJOECBERLINCLOCKWGDMLWVJCDIIMTJUAUEMDCU"
+      }
+    }
+  },
+  "controls": [
+    {
+      "kind": "synthetic",
+      "planted": [
+        17,
+        "A",
+        "A"
+      ],
+      "counts": {
+        "optional_B": 74,
+        "impossible_B": 4
+      },
+      "min_public": 10,
+      "min_B": 10,
+      "holdout": {
+        "period": 8,
+        "predictions": {},
+        "correct": 0,
+        "position40": "BCDEFGHIJKLMNOPQRTUVWXYZ"
+      }
+    },
+    {
+      "kind": "shuffle",
+      "planted": null,
+      "counts": {
+        "impossible_B": 2,
+        "optional_B": 72
+      },
+      "min_public": 8,
+      "min_B": 10,
+      "holdout": {
+        "period": 6,
+        "predictions": {
+          "64": "R",
+          "66": "H"
+        },
+        "correct": 0,
+        "position40": "ABCDFGHIJKLMNOPQSUVWXYZ"
+      }
+    },
+    {
+      "kind": "synthetic",
+      "planted": [
+        26,
+        "B",
+        "ABCDEFGHIJKLMNOPQSTUVWXYZ"
+      ],
+      "counts": {
+        "impossible_B": 3,
+        "optional_B": 78
+      },
+      "min_public": 6,
+      "min_B": 10,
+      "holdout": {
+        "period": 6,
+        "predictions": {},
+        "correct": 0,
+        "position40": "ABCDFGHIJKLMNOPQSUVWXYZ"
+      }
+    },
+    {
+      "kind": "shuffle",
+      "planted": null,
+      "counts": {
+        "optional_B": 71,
+        "impossible_B": 1
+      },
+      "min_public": 11,
+      "min_B": 11,
+      "holdout": {
+        "period": 6,
+        "predictions": {
+          "68": "N",
+          "73": "T"
+        },
+        "correct": 0,
+        "position40": "R"
+      }
+    },
+    {
+      "kind": "synthetic",
+      "planted": [
+        11,
+        "C",
+        "C"
+      ],
+      "counts": {
+        "forced_B": 2,
+        "impossible_B": 2,
+        "optional_B": 71
+      },
+      "min_public": 8,
+      "min_B": 8,
+      "holdout": {
+        "period": 6,
+        "predictions": {
+          "66": "H"
+        },
+        "correct": 0,
+        "position40": "ABCDFGHIJKLMNOPQSUVWXYZ"
+      }
+    },
+    {
+      "kind": "shuffle",
+      "planted": null,
+      "counts": {
+        "impossible_B": 3,
+        "optional_B": 68
+      },
+      "min_public": 8,
+      "min_B": 10,
+      "holdout": {
+        "period": 6,
+        "predictions": {
+          "68": "N"
+        },
+        "correct": 0,
+        "position40": "ABCDFGHIJKLMNOPQSUVWXYZ"
+      }
+    },
+    {
+      "kind": "synthetic",
+      "planted": [
+        4,
+        "D",
+        "CDEFGHJKLMNPQTUVWXYZ"
+      ],
+      "counts": {
+        "impossible_B": 8,
+        "optional_B": 75
+      },
+      "min_public": 4,
+      "min_B": 7,
+      "holdout": {
+        "period": 4,
+        "predictions": {},
+        "correct": 0,
+        "position40": "BCDEFGHIJKLMNOPQTUVWXYZ"
+      }
+    },
+    {
+      "kind": "shuffle",
+      "planted": null,
+      "counts": {
+        "optional_B": 76,
+        "impossible_B": 1
+      },
+      "min_public": 7,
+      "min_B": 7,
+      "holdout": {
+        "period": 7,
+        "predictions": {},
+        "correct": 0,
+        "position40": "ABCDEFGHIJKLMOPQRTUVWXYZ"
+      }
+    },
+    {
+      "kind": "synthetic",
+      "planted": [
+        17,
+        "E",
+        "BCDEFGHIJLMNOPQRSTUVWXYZ"
+      ],
+      "counts": {
+        "optional_B": 73
+      },
+      "min_public": 11,
+      "min_B": 11,
+      "holdout": {
+        "period": 6,
+        "predictions": {
+          "70": "E"
+        },
+        "correct": 0,
+        "position40": "ABCDFGHIJKLMNOPQSUVWXYZ"
+      }
+    },
+    {
+      "kind": "shuffle",
+      "planted": null,
+      "counts": {
+        "impossible_B": 3,
+        "optional_B": 69
+      },
+      "min_public": 6,
+      "min_B": 10,
+      "holdout": {
+        "period": 6,
+        "predictions": {},
+        "correct": 0,
+        "position40": "ABCDFGHIJKLMNOPQSUVWXYZ"
+      }
+    },
+    {
+      "kind": "synthetic",
+      "planted": [
+        14,
+        "F",
+        "ABCDEFGHJKLMOPQRSTUVWXYZ"
+      ],
+      "counts": {
+        "optional_B": 73,
+        "impossible_B": 2
+      },
+      "min_public": 11,
+      "min_B": 11,
+      "holdout": {
+        "period": 7,
+        "predictions": {},
+        "correct": 0,
+        "position40": "ABCDEFGHIJKLMOPQRTUVWXYZ"
+      }
+    },
+    {
+      "kind": "shuffle",
+      "planted": null,
+      "counts": {
+        "impossible_B": 2,
+        "optional_B": 69
+      },
+      "min_public": 12,
+      "min_B": 13,
+      "holdout": {
+        "period": 6,
+        "predictions": {
+          "71": "T"
+        },
+        "correct": 0,
+        "position40": "ABCDFGHIJKLMNOPQSUVWXYZ"
+      }
+    },
+    {
+      "kind": "synthetic",
+      "planted": [
+        9,
+        "G",
+        "ABCDFGHIJKMNOPQRSTUVWXYZ"
+      ],
+      "counts": {
+        "optional_B": 72,
+        "impossible_B": 2
+      },
+      "min_public": 9,
+      "min_B": 9,
+      "holdout": {
+        "period": 3,
+        "predictions": {
+          "65": "A",
+          "72": "O"
+        },
+        "correct": 1,
+        "position40": "ABCDFGHIJKLMNOPQSUVWXYZ"
+      }
+    },
+    {
+      "kind": "shuffle",
+      "planted": null,
+      "counts": {
+        "impossible_B": 4,
+        "optional_B": 73
+      },
+      "min_public": 7,
+      "min_B": 11,
+      "holdout": {
+        "period": 6,
+        "predictions": {},
+        "correct": 0,
+        "position40": "ABCDFGHIJKLMNOPQSUVWXYZ"
+      }
+    },
+    {
+      "kind": "synthetic",
+      "planted": [
+        23,
+        "H",
+        "ABCDEFGHIJKLMNOPQRSTUVWXYZ"
+      ],
+      "counts": {
+        "optional_B": 72,
+        "impossible_B": 1
+      },
+      "min_public": 7,
+      "min_B": 7,
+      "holdout": {
+        "period": 6,
+        "predictions": {
+          "67": "E"
+        },
+        "correct": 0,
+        "position40": "ABCDFGHIJKLMNOPQSUVWXYZ"
+      }
+    },
+    {
+      "kind": "shuffle",
+      "planted": null,
+      "counts": {
+        "impossible_B": 5,
+        "optional_B": 74
+      },
+      "min_public": 6,
+      "min_B": 11,
+      "holdout": {
+        "period": 6,
+        "predictions": {},
+        "correct": 0,
+        "position40": "ABCDFGHIJKLMNOPQSUVWXYZ"
+      }
+    },
+    {
+      "kind": "synthetic",
+      "planted": [
+        6,
+        "I",
+        "ADFGHIJKLMNOPQSUVWXYZ"
+      ],
+      "counts": {
+        "impossible_B": 3,
+        "optional_B": 76
+      },
+      "min_public": 6,
+      "min_B": 11,
+      "holdout": {
+        "period": 6,
+        "predictions": {},
+        "correct": 0,
+        "position40": "ABCDFGHIJKLMNOPQSUVWXYZ"
+      }
+    },
+    {
+      "kind": "shuffle",
+      "planted": null,
+      "counts": {
+        "optional_B": 68,
+        "impossible_B": 2
+      },
+      "min_public": 10,
+      "min_B": 10,
+      "holdout": {
+        "period": 6,
+        "predictions": {
+          "64": "E",
+          "74": "A"
+        },
+        "correct": 0,
+        "position40": "ABCDFGHIJKLMNOPQSUVWXYZ"
+      }
+    },
+    {
+      "kind": "synthetic",
+      "planted": [
+        5,
+        "J",
+        "ABDFGIJKLMNOPQRSUVWXYZ"
+      ],
+      "counts": {
+        "optional_B": 72,
+        "impossible_B": 2
+      },
+      "min_public": 5,
+      "min_B": 5,
+      "holdout": {
+        "period": 5,
+        "predictions": {
+          "72": "O"
+        },
+        "correct": 1,
+        "position40": "ABCDEFGIJKLMNOPQRSUVWXYZ"
+      }
+    },
+    {
+      "kind": "shuffle",
+      "planted": null,
+      "counts": {
+        "impossible_B": 5,
+        "optional_B": 76
+      },
+      "min_public": 8,
+      "min_B": 10,
+      "holdout": {
+        "period": 6,
+        "predictions": {},
+        "correct": 0,
+        "position40": "ABCDFGHIJKLMNOPQSUVWXYZ"
+      }
+    },
+    {
+      "kind": "synthetic",
+      "planted": [
+        12,
+        "K",
+        "ACDEFGHIJKLMNOPQSTUVWXYZ"
+      ],
+      "counts": {
+        "impossible_B": 4,
+        "optional_B": 77
+      },
+      "min_public": 6,
+      "min_B": 10,
+      "holdout": {
+        "period": 6,
+        "predictions": {},
+        "correct": 0,
+        "position40": "ABCDFGHIJKLMNOPQSUVWXYZ"
+      }
+    },
+    {
+      "kind": "shuffle",
+      "planted": null,
+      "counts": {
+        "optional_B": 71,
+        "impossible_B": 1
+      },
+      "min_public": 7,
+      "min_B": 7,
+      "holdout": {
+        "period": 6,
+        "predictions": {
+          "70": "T"
+        },
+        "correct": 0,
+        "position40": "ABCDFGHIJKLMNOPQSUVWXYZ"
+      }
+    },
+    {
+      "kind": "synthetic",
+      "planted": [
+        13,
+        "L",
+        "ABCDEFGHIJKLMNPQSTUVWXYZ"
+      ],
+      "counts": {
+        "optional_B": 73,
+        "impossible_B": 1
+      },
+      "min_public": 10,
+      "min_B": 10,
+      "holdout": {
+        "period": 7,
+        "predictions": {
+          "68": "S"
+        },
+        "correct": 0,
+        "position40": "ABCDEFGHIJKLMOPQRTUVWXYZ"
+      }
+    },
+    {
+      "kind": "shuffle",
+      "planted": null,
+      "counts": {
+        "optional_B": 75
+      },
+      "min_public": 10,
+      "min_B": 10,
+      "holdout": {
+        "period": 6,
+        "predictions": {
+          "73": "T"
+        },
+        "correct": 0,
+        "position40": "ABCDFGHIJKLMNOPQSUVWXYZ"
+      }
+    },
+    {
+      "kind": "synthetic",
+      "planted": [
+        19,
+        "M",
+        "ABCDEFGHIJKLMNOPQRSTUVWXYZ"
+      ],
+      "counts": {
+        "impossible_B": 4,
+        "optional_B": 75
+      },
+      "min_public": 7,
+      "min_B": 11,
+      "holdout": {
+        "period": 7,
+        "predictions": {},
+        "correct": 0,
+        "position40": "S"
+      }
+    },
+    {
+      "kind": "shuffle",
+      "planted": null,
+      "counts": {
+        "impossible_B": 2,
+        "optional_B": 68
+      },
+      "min_public": 12,
+      "min_B": 13,
+      "holdout": {
+        "period": 7,
+        "predictions": {
+          "73": "S"
+        },
+        "correct": 0,
+        "position40": "ABCDEFGHIJKLMOPQRTUVWXYZ"
+      }
+    },
+    {
+      "kind": "synthetic",
+      "planted": [
+        7,
+        "N",
+        "N"
+      ],
+      "counts": {
+        "forced_B": 4,
+        "impossible_B": 2,
+        "optional_B": 72
+      },
+      "min_public": 6,
+      "min_B": 6,
+      "holdout": {
+        "period": 6,
+        "predictions": {},
+        "correct": 0,
+        "position40": "ABCDFGHIJKLMNOPQSUVWXYZ"
+      }
+    },
+    {
+      "kind": "shuffle",
+      "planted": null,
+      "counts": {
+        "optional_B": 70,
+        "impossible_B": 1
+      },
+      "min_public": 10,
+      "min_B": 10,
+      "holdout": {
+        "period": 6,
+        "predictions": {
+          "70": "E"
+        },
+        "correct": 0,
+        "position40": "R"
+      }
+    },
+    {
+      "kind": "synthetic",
+      "planted": [
+        20,
+        "O",
+        "ABCDEFGHIJKLMNOPQRSTUVWXYZ"
+      ],
+      "counts": {
+        "impossible_B": 2,
+        "optional_B": 73,
+        "forced_B": 1
+      },
+      "min_public": 10,
+      "min_B": 11,
+      "holdout": {
+        "period": 7,
+        "predictions": {
+          "67": "A"
+        },
+        "correct": 0,
+        "position40": "ABCDEFGHIJKLMOPQRTUVWXYZ"
+      }
+    },
+    {
+      "kind": "shuffle",
+      "planted": null,
+      "counts": {
+        "optional_B": 67,
+        "impossible_B": 1
+      },
+      "min_public": 11,
+      "min_B": 11,
+      "holdout": {
+        "period": 6,
+        "predictions": {
+          "65": "A",
+          "68": "A"
+        },
+        "correct": 0,
+        "position40": "T"
+      }
+    },
+    {
+      "kind": "synthetic",
+      "planted": [
+        8,
+        "P",
+        "CDEFGHIJKLMNPQRTUVWXYZ"
+      ],
+      "counts": {
+        "impossible_B": 3,
+        "optional_B": 71
+      },
+      "min_public": 7,
+      "min_B": 11,
+      "holdout": {
+        "period": 6,
+        "predictions": {
+          "64": "T",
+          "65": "T",
+          "70": "T"
+        },
+        "correct": 0,
+        "position40": "ABCDFGHIJKLMNOPQSUVWXYZ"
+      }
+    },
+    {
+      "kind": "shuffle",
+      "planted": null,
+      "counts": {
+        "optional_B": 78,
+        "impossible_B": 2
+      },
+      "min_public": 7,
+      "min_B": 7,
+      "holdout": {
+        "period": 7,
+        "predictions": {},
+        "correct": 0,
+        "position40": "ABCDEFGHIJKLMOPQRTUVWXYZ"
+      }
+    },
+    {
+      "kind": "synthetic",
+      "planted": [
+        9,
+        "Q",
+        "ABCDFGHIJKMNOPQRSTUVWXYZ"
+      ],
+      "counts": {
+        "impossible_B": 3,
+        "optional_B": 73
+      },
+      "min_public": 8,
+      "min_B": 9,
+      "holdout": {
+        "period": 7,
+        "predictions": {
+          "69": "O"
+        },
+        "correct": 0,
+        "position40": "ABCDEFGHIJKLMOPQRTUVWXYZ"
+      }
+    },
+    {
+      "kind": "shuffle",
+      "planted": null,
+      "counts": {
+        "optional_B": 64,
+        "impossible_B": 1
+      },
+      "min_public": 14,
+      "min_B": 14,
+      "holdout": {
+        "period": 2,
+        "predictions": {
+          "64": "T",
+          "65": "T",
+          "66": "T",
+          "68": "S"
+        },
+        "correct": 0,
+        "position40": "BCDFGIJKLMOPQUVWXYZ"
+      }
+    },
+    {
+      "kind": "synthetic",
+      "planted": [
+        14,
+        "R",
+        "ABCDEFGHJKLMOPQRSTUVWXYZ"
+      ],
+      "counts": {
+        "optional_B": 67
+      },
+      "min_public": 14,
+      "min_B": 14,
+      "holdout": {
+        "period": 6,
+        "predictions": {
+          "73": "T"
+        },
+        "correct": 0,
+        "position40": "ABCDFGHIJKLMNOPQSUVWXYZ"
+      }
+    },
+    {
+      "kind": "shuffle",
+      "planted": null,
+      "counts": {
+        "impossible_B": 2,
+        "optional_B": 75
+      },
+      "min_public": 8,
+      "min_B": 10,
+      "holdout": {
+        "period": 7,
+        "predictions": {
+          "72": "A",
+          "74": "T"
+        },
+        "correct": 0,
+        "position40": "ABCDEFGHIJKLMOPQRTUVWXYZ"
+      }
+    },
+    {
+      "kind": "synthetic",
+      "planted": [
+        18,
+        "S",
+        "ABCDFGHIJKLMNOPQRSTUVWXYZ"
+      ],
+      "counts": {
+        "impossible_B": 3,
+        "optional_B": 74
+      },
+      "min_public": 6,
+      "min_B": 7,
+      "holdout": {
+        "period": 6,
+        "predictions": {},
+        "correct": 0,
+        "position40": "ABCDFGHIJKLMNOPQSUVWXYZ"
+      }
+    },
+    {
+      "kind": "shuffle",
+      "planted": null,
+      "counts": {
+        "impossible_B": 6,
+        "optional_B": 76
+      },
+      "min_public": 6,
+      "min_B": 10,
+      "holdout": {
+        "period": 6,
+        "predictions": {},
+        "correct": 0,
+        "position40": "ABCDFGHIJKLMNOPQSUVWXYZ"
+      }
+    },
+    {
+      "kind": "synthetic",
+      "planted": [
+        2,
+        "T",
+        "T"
+      ],
+      "counts": {
+        "impossible_B": 6,
+        "optional_B": 81
+      },
+      "min_public": 2,
+      "min_B": 7,
+      "holdout": {
+        "period": 2,
+        "predictions": {
+          "65": "E",
+          "66": "R"
+        },
+        "correct": 2,
+        "position40": "T"
+      }
+    },
+    {
+      "kind": "shuffle",
+      "planted": null,
+      "counts": {
+        "impossible_B": 5,
+        "optional_B": 68
+      },
+      "min_public": 8,
+      "min_B": 11,
+      "holdout": {
+        "period": 8,
+        "predictions": {},
+        "correct": 0,
+        "position40": "S"
+      }
+    },
+    {
+      "kind": "synthetic",
+      "planted": [
+        5,
+        "U",
+        "ABDFGIJKLMNOPQRSUVWXYZ"
+      ],
+      "counts": {
+        "optional_B": 75,
+        "impossible_B": 3
+      },
+      "min_public": 5,
+      "min_B": 5,
+      "holdout": {
+        "period": 5,
+        "predictions": {
+          "72": "O"
+        },
+        "correct": 1,
+        "position40": "ABCDEFGIJKLMNOPQRSUVWXYZ"
+      }
+    },
+    {
+      "kind": "shuffle",
+      "planted": null,
+      "counts": {
+        "optional_B": 70,
+        "impossible_B": 1
+      },
+      "min_public": 13,
+      "min_B": 13,
+      "holdout": {
+        "period": 7,
+        "predictions": {
+          "67": "A"
+        },
+        "correct": 0,
+        "position40": "ABCDEFGHIJKLMOPQRTUVWXYZ"
+      }
+    },
+    {
+      "kind": "synthetic",
+      "planted": [
+        2,
+        "V",
+        "DFGJLMPQUVWXYZ"
+      ],
+      "counts": {
+        "impossible_B": 6,
+        "optional_B": 78
+      },
+      "min_public": 2,
+      "min_B": 10,
+      "holdout": {
+        "period": 2,
+        "predictions": {
+          "65": "E",
+          "66": "R"
+        },
+        "correct": 2,
+        "position40": "BCDFGIJKLMOPQUVWXYZ"
+      }
+    },
+    {
+      "kind": "shuffle",
+      "planted": null,
+      "counts": {
+        "optional_B": 71
+      },
+      "min_public": 13,
+      "min_B": 13,
+      "holdout": {
+        "period": 6,
+        "predictions": {
+          "65": "T",
+          "67": "E",
+          "74": "N"
+        },
+        "correct": 0,
+        "position40": "ABCDFGHIJKLMNOPQSUVWXYZ"
+      }
+    },
+    {
+      "kind": "synthetic",
+      "planted": [
+        15,
+        "W",
+        "ABDEFGHIJKLMNOPQRSUVWXYZ"
+      ],
+      "counts": {
+        "impossible_B": 3,
+        "optional_B": 76
+      },
+      "min_public": 6,
+      "min_B": 10,
+      "holdout": {
+        "period": 6,
+        "predictions": {},
+        "correct": 0,
+        "position40": "ABCDFGHIJKLMNOPQSUVWXYZ"
+      }
+    },
+    {
+      "kind": "shuffle",
+      "planted": null,
+      "counts": {
+        "impossible_B": 5,
+        "optional_B": 72
+      },
+      "min_public": 8,
+      "min_B": 13,
+      "holdout": {
+        "period": 4,
+        "predictions": {},
+        "correct": 0,
+        "position40": "BCDEFGHIJKLMNOPQTUVWXYZ"
+      }
+    },
+    {
+      "kind": "synthetic",
+      "planted": [
+        21,
+        "X",
+        "ABCDEFGHIJKLMNOPQRSTUVWXYZ"
+      ],
+      "counts": {
+        "impossible_B": 7,
+        "optional_B": 73
+      },
+      "min_public": 6,
+      "min_B": 10,
+      "holdout": {
+        "period": 6,
+        "predictions": {},
+        "correct": 0,
+        "position40": "ABCDFGHIJKLMNOPQSUVWXYZ"
+      }
+    },
+    {
+      "kind": "shuffle",
+      "planted": null,
+      "counts": {
+        "impossible_B": 3,
+        "optional_B": 76
+      },
+      "min_public": 8,
+      "min_B": 10,
+      "holdout": {
+        "period": 6,
+        "predictions": {
+          "65": "A"
+        },
+        "correct": 0,
+        "position40": "ABCDFGHIJKLMNOPQSUVWXYZ"
+      }
+    },
+    {
+      "kind": "synthetic",
+      "planted": [
+        6,
+        "Y",
+        "ADFGHIJKLMNOPQSUVWXYZ"
+      ],
+      "counts": {
+        "impossible_B": 3,
+        "optional_B": 73
+      },
+      "min_public": 6,
+      "min_B": 10,
+      "holdout": {
+        "period": 6,
+        "predictions": {},
+        "correct": 0,
+        "position40": "ABCDFGHIJKLMNOPQSUVWXYZ"
+      }
+    },
+    {
+      "kind": "shuffle",
+      "planted": null,
+      "counts": {
+        "optional_B": 70,
+        "impossible_B": 3
+      },
+      "min_public": 11,
+      "min_B": 11,
+      "holdout": {
+        "period": 6,
+        "predictions": {},
+        "correct": 0,
+        "position40": "ABCDFGHIJKLMNOPQSUVWXYZ"
+      }
+    },
+    {
+      "kind": "synthetic",
+      "planted": [
+        9,
+        "Z",
+        "ABCDFGHIJKMNOPQRSTUVWXYZ"
+      ],
+      "counts": {
+        "optional_B": 69,
+        "impossible_B": 2
+      },
+      "min_public": 9,
+      "min_B": 9,
+      "holdout": {
+        "period": 3,
+        "predictions": {
+          "71": "A",
+          "72": "O"
+        },
+        "correct": 1,
+        "position40": "ABCDFGHIJKLMNOPQSUVWXYZ"
+      }
+    },
+    {
+      "kind": "shuffle",
+      "planted": null,
+      "counts": {
+        "optional_B": 73,
+        "impossible_B": 1
+      },
+      "min_public": 7,
+      "min_B": 7,
+      "holdout": {
+        "period": 6,
+        "predictions": {
+          "71": "A"
+        },
+        "correct": 0,
+        "position40": "ABCDFGHIJKLMNOPQSUVWXYZ"
+      }
+    },
+    {
+      "kind": "synthetic",
+      "planted": [
+        17,
+        "A",
+        "A"
+      ],
+      "counts": {
+        "optional_B": 72,
+        "impossible_B": 4
+      },
+      "min_public": 11,
+      "min_B": 11,
+      "holdout": {
+        "period": 6,
+        "predictions": {
+          "65": "A"
+        },
+        "correct": 0,
+        "position40": "ABCDFGHIJKLMNOPQSUVWXYZ"
+      }
+    },
+    {
+      "kind": "shuffle",
+      "planted": null,
+      "counts": {
+        "optional_B": 71,
+        "impossible_B": 2
+      },
+      "min_public": 11,
+      "min_B": 11,
+      "holdout": {
+        "period": 6,
+        "predictions": {
+          "65": "A"
+        },
+        "correct": 0,
+        "position40": "ABCDFGHIJKLMNOPQSUVWXYZ"
+      }
+    },
+    {
+      "kind": "synthetic",
+      "planted": [
+        23,
+        "B",
+        "ABCDEFGHIJKLMNOPQRSTUVWXYZ"
+      ],
+      "counts": {
+        "forced_B": 4,
+        "optional_B": 75
+      },
+      "min_public": 6,
+      "min_B": 6,
+      "holdout": {
+        "period": 6,
+        "predictions": {},
+        "correct": 0,
+        "position40": "ABCDFGHIJKLMNOPQSUVWXYZ"
+      }
+    },
+    {
+      "kind": "shuffle",
+      "planted": null,
+      "counts": {
+        "impossible_B": 2,
+        "optional_B": 71
+      },
+      "min_public": 8,
+      "min_B": 10,
+      "holdout": {
+        "period": 7,
+        "predictions": {
+          "65": "H",
+          "66": "S",
+          "67": "A"
+        },
+        "correct": 0,
+        "position40": "ABCDEFGHIJKLMOPQRTUVWXYZ"
+      }
+    },
+    {
+      "kind": "synthetic",
+      "planted": [
+        25,
+        "C",
+        "ABCDFGHIJKLMNOPQRSTUVWXYZ"
+      ],
+      "counts": {
+        "optional_B": 79,
+        "impossible_B": 3
+      },
+      "min_public": 7,
+      "min_B": 7,
+      "holdout": {
+        "period": 7,
+        "predictions": {},
+        "correct": 0,
+        "position40": "ABCDEFGHIJKLMOPQRTUVWXYZ"
+      }
+    },
+    {
+      "kind": "shuffle",
+      "planted": null,
+      "counts": {
+        "impossible_B": 2,
+        "optional_B": 68
+      },
+      "min_public": 12,
+      "min_B": 14,
+      "holdout": {
+        "period": 8,
+        "predictions": {
+          "66": "T",
+          "70": "H"
+        },
+        "correct": 0,
+        "position40": "BCDEFGHIJKLMNOPQRTUVWXYZ"
+      }
+    },
+    {
+      "kind": "synthetic",
+      "planted": [
+        6,
+        "D",
+        "ADFGHIJKLMNOPQSUVWXYZ"
+      ],
+      "counts": {
+        "impossible_B": 4,
+        "optional_B": 74
+      },
+      "min_public": 6,
+      "min_B": 7,
+      "holdout": {
+        "period": 6,
+        "predictions": {},
+        "correct": 0,
+        "position40": "ABCDFGHIJKLMNOPQSUVWXYZ"
+      }
+    },
+    {
+      "kind": "shuffle",
+      "planted": null,
+      "counts": {
+        "impossible_B": 3,
+        "optional_B": 66
+      },
+      "min_public": 6,
+      "min_B": 14,
+      "holdout": {
+        "period": 6,
+        "predictions": {},
+        "correct": 0,
+        "position40": "ABCDFGHIJKLMNOPQSUVWXYZ"
+      }
+    },
+    {
+      "kind": "synthetic",
+      "planted": [
+        17,
+        "E",
+        "BCDEFGHIJLMNOPQRSTUVWXYZ"
+      ],
+      "counts": {
+        "optional_B": 74,
+        "impossible_B": 1
+      },
+      "min_public": 10,
+      "min_B": 10,
+      "holdout": {
+        "period": 6,
+        "predictions": {
+          "64": "E",
+          "69": "S"
+        },
+        "correct": 0,
+        "position40": "ABCDFGHIJKLMNOPQSUVWXYZ"
+      }
+    },
+    {
+      "kind": "shuffle",
+      "planted": null,
+      "counts": {
+        "optional_B": 75
+      },
+      "min_public": 7,
+      "min_B": 7,
+      "holdout": {
+        "period": 7,
+        "predictions": {},
+        "correct": 0,
+        "position40": "ABCDEFGHIJKLMOPQRTUVWXYZ"
+      }
+    },
+    {
+      "kind": "synthetic",
+      "planted": [
+        10,
+        "F",
+        "ABDEFGIJKLMNOPQRSTUVWXYZ"
+      ],
+      "counts": {
+        "optional_B": 67
+      },
+      "min_public": 10,
+      "min_B": 10,
+      "holdout": {
+        "period": 7,
+        "predictions": {
+          "69": "T",
+          "72": "H"
+        },
+        "correct": 0,
+        "position40": "ABCDEFGHIJKLMOPQRTUVWXYZ"
+      }
+    },
+    {
+      "kind": "shuffle",
+      "planted": null,
+      "counts": {
+        "optional_B": 75,
+        "impossible_B": 1
+      },
+      "min_public": 10,
+      "min_B": 10,
+      "holdout": {
+        "period": 6,
+        "predictions": {
+          "64": "R"
+        },
+        "correct": 0,
+        "position40": "ABCDFGHIJKLMNOPQSUVWXYZ"
+      }
+    },
+    {
+      "kind": "synthetic",
+      "planted": [
+        24,
+        "G",
+        "ACDEFGHIJKLMNOPQRSTUVWXYZ"
+      ],
+      "counts": {
+        "optional_B": 70,
+        "impossible_B": 2
+      },
+      "min_public": 11,
+      "min_B": 11,
+      "holdout": {
+        "period": 6,
+        "predictions": {
+          "71": "T"
+        },
+        "correct": 0,
+        "position40": "R"
+      }
+    },
+    {
+      "kind": "shuffle",
+      "planted": null,
+      "counts": {
+        "impossible_B": 3,
+        "optional_B": 73
+      },
+      "min_public": 7,
+      "min_B": 10,
+      "holdout": {
+        "period": 6,
+        "predictions": {
+          "70": "E"
+        },
+        "correct": 0,
+        "position40": "ABCDFGHIJKLMNOPQSUVWXYZ"
+      }
+    },
+    {
+      "kind": "synthetic",
+      "planted": [
+        24,
+        "H",
+        "ACDEFGHIJKLMNOPQRSTUVWXYZ"
+      ],
+      "counts": {
+        "impossible_B": 3,
+        "optional_B": 73
+      },
+      "min_public": 6,
+      "min_B": 11,
+      "holdout": {
+        "period": 5,
+        "predictions": {
+          "69": "S",
+          "72": "A",
+          "73": "R"
+        },
+        "correct": 0,
+        "position40": "ABCDEFGIJKLMNOPQRSUVWXYZ"
+      }
+    },
+    {
+      "kind": "shuffle",
+      "planted": null,
+      "counts": {
+        "impossible_B": 3,
+        "optional_B": 71
+      },
+      "min_public": 8,
+      "min_B": 11,
+      "holdout": {
+        "period": 6,
+        "predictions": {
+          "71": "T"
+        },
+        "correct": 0,
+        "position40": "ABCDFGHIJKLMNOPQSUVWXYZ"
+      }
+    },
+    {
+      "kind": "synthetic",
+      "planted": [
+        17,
+        "I",
+        "BCDEFGHIJLMNOPQRSTUVWXYZ"
+      ],
+      "counts": {
+        "optional_B": 73,
+        "impossible_B": 2
+      },
+      "min_public": 11,
+      "min_B": 11,
+      "holdout": {
+        "period": 6,
+        "predictions": {
+          "74": "A"
+        },
+        "correct": 0,
+        "position40": "ABCDFGHIJKLMNOPQSUVWXYZ"
+      }
+    },
+    {
+      "kind": "shuffle",
+      "planted": null,
+      "counts": {
+        "impossible_B": 4,
+        "optional_B": 73
+      },
+      "min_public": 6,
+      "min_B": 7,
+      "holdout": {
+        "period": 6,
+        "predictions": {},
+        "correct": 0,
+        "position40": "ABCDFGHIJKLMNOPQSUVWXYZ"
+      }
+    },
+    {
+      "kind": "synthetic",
+      "planted": [
+        4,
+        "J",
+        "CDEFGHJKLMNPQTUVWXYZ"
+      ],
+      "counts": {
+        "impossible_B": 5,
+        "optional_B": 79
+      },
+      "min_public": 4,
+      "min_B": 7,
+      "holdout": {
+        "period": 2,
+        "predictions": {
+          "64": "N"
+        },
+        "correct": 0,
+        "position40": "BCDFGIJKLMOPQUVWXYZ"
+      }
+    },
+    {
+      "kind": "shuffle",
+      "planted": null,
+      "counts": {
+        "impossible_B": 4,
+        "optional_B": 78
+      },
+      "min_public": 6,
+      "min_B": 7,
+      "holdout": {
+        "period": 6,
+        "predictions": {},
+        "correct": 0,
+        "position40": "ABCDFGHIJKLMNOPQSUVWXYZ"
+      }
+    },
+    {
+      "kind": "synthetic",
+      "planted": [
+        13,
+        "K",
+        "ABCDEFGHIJKLMNPQSTUVWXYZ"
+      ],
+      "counts": {
+        "impossible_B": 4,
+        "optional_B": 77
+      },
+      "min_public": 6,
+      "min_B": 11,
+      "holdout": {
+        "period": 6,
+        "predictions": {},
+        "correct": 0,
+        "position40": "ABCDFGHIJKLMNOPQSUVWXYZ"
+      }
+    },
+    {
+      "kind": "shuffle",
+      "planted": null,
+      "counts": {
+        "optional_B": 75,
+        "impossible_B": 1
+      },
+      "min_public": 10,
+      "min_B": 10,
+      "holdout": {
+        "period": 8,
+        "predictions": {
+          "71": "A",
+          "73": "T"
+        },
+        "correct": 0,
+        "position40": "BCDEFGHIJKLMNOPQRTUVWXYZ"
+      }
+    },
+    {
+      "kind": "synthetic",
+      "planted": [
+        24,
+        "L",
+        "ACDEFGHIJKLMNOPQRSTUVWXYZ"
+      ],
+      "counts": {
+        "impossible_B": 3,
+        "optional_B": 71
+      },
+      "min_public": 8,
+      "min_B": 11,
+      "holdout": {
+        "period": 6,
+        "predictions": {
+          "69": "O"
+        },
+        "correct": 0,
+        "position40": "ABCDFGHIJKLMNOPQSUVWXYZ"
+      }
+    },
+    {
+      "kind": "shuffle",
+      "planted": null,
+      "counts": {
+        "optional_B": 69,
+        "impossible_B": 3
+      },
+      "min_public": 11,
+      "min_B": 11,
+      "holdout": {
+        "period": 6,
+        "predictions": {
+          "73": "E"
+        },
+        "correct": 0,
+        "position40": "ABCDFGHIJKLMNOPQSUVWXYZ"
+      }
+    },
+    {
+      "kind": "synthetic",
+      "planted": [
+        21,
+        "M",
+        "ABCDEFGHIJKLMNOPQRSTUVWXYZ"
+      ],
+      "counts": {
+        "optional_B": 74,
+        "impossible_B": 4
+      },
+      "min_public": 7,
+      "min_B": 7,
+      "holdout": {
+        "period": 6,
+        "predictions": {
+          "64": "R"
+        },
+        "correct": 0,
+        "position40": "ABCDFGHIJKLMNOPQSUVWXYZ"
+      }
+    },
+    {
+      "kind": "shuffle",
+      "planted": null,
+      "counts": {
+        "impossible_B": 6,
+        "optional_B": 72
+      },
+      "min_public": 8,
+      "min_B": 10,
+      "holdout": {
+        "period": 6,
+        "predictions": {
+          "71": "T"
+        },
+        "correct": 0,
+        "position40": "ABCDFGHIJKLMNOPQSUVWXYZ"
+      }
+    },
+    {
+      "kind": "synthetic",
+      "planted": [
+        14,
+        "N",
+        "N"
+      ],
+      "counts": {
+        "impossible_B": 5,
+        "optional_B": 67
+      },
+      "min_public": 7,
+      "min_B": 10,
+      "holdout": {
+        "period": 6,
+        "predictions": {
+          "67": "E"
+        },
+        "correct": 0,
+        "position40": "ABCDFGHIJKLMNOPQSUVWXYZ"
+      }
+    },
+    {
+      "kind": "shuffle",
+      "planted": null,
+      "counts": {
+        "optional_B": 71,
+        "impossible_B": 1
+      },
+      "min_public": 10,
+      "min_B": 10,
+      "holdout": {
+        "period": 6,
+        "predictions": {
+          "69": "S",
+          "70": "R"
+        },
+        "correct": 0,
+        "position40": "ABCDFGHIJKLMNOPQSUVWXYZ"
+      }
+    },
+    {
+      "kind": "synthetic",
+      "planted": [
+        3,
+        "O",
+        "ADFGHIJKMNOPQSUVWXYZ"
+      ],
+      "counts": {
+        "impossible_B": 6,
+        "optional_B": 75
+      },
+      "min_public": 3,
+      "min_B": 9,
+      "holdout": {
+        "period": 3,
+        "predictions": {
+          "72": "O"
+        },
+        "correct": 1,
+        "position40": "ABCDFGHIJKLMNOPQSUVWXYZ"
+      }
+    },
+    {
+      "kind": "shuffle",
+      "planted": null,
+      "counts": {
+        "impossible_B": 4,
+        "optional_B": 80
+      },
+      "min_public": 6,
+      "min_B": 7,
+      "holdout": {
+        "period": 6,
+        "predictions": {},
+        "correct": 0,
+        "position40": "ABCDFGHIJKLMNOPQSUVWXYZ"
+      }
+    },
+    {
+      "kind": "synthetic",
+      "planted": [
+        13,
+        "P",
+        "ABCDEFGHIJKLMNPQSTUVWXYZ"
+      ],
+      "counts": {
+        "optional_B": 71,
+        "impossible_B": 1
+      },
+      "min_public": 7,
+      "min_B": 7,
+      "holdout": {
+        "period": 6,
+        "predictions": {
+          "73": "T"
+        },
+        "correct": 0,
+        "position40": "E"
+      }
+    },
+    {
+      "kind": "shuffle",
+      "planted": null,
+      "counts": {
+        "impossible_B": 8,
+        "optional_B": 69
+      },
+      "min_public": 6,
+      "min_B": 10,
+      "holdout": {
+        "period": 6,
+        "predictions": {},
+        "correct": 0,
+        "position40": "ABCDFGHIJKLMNOPQSUVWXYZ"
+      }
+    },
+    {
+      "kind": "synthetic",
+      "planted": [
+        12,
+        "Q",
+        "ACDEFGHIJKLMNOPQSTUVWXYZ"
+      ],
+      "counts": {
+        "impossible_B": 4,
+        "optional_B": 73
+      },
+      "min_public": 6,
+      "min_B": 7,
+      "holdout": {
+        "period": 6,
+        "predictions": {},
+        "correct": 0,
+        "position40": "ABCDFGHIJKLMNOPQSUVWXYZ"
+      }
+    },
+    {
+      "kind": "shuffle",
+      "planted": null,
+      "counts": {
+        "impossible_B": 3,
+        "optional_B": 67
+      },
+      "min_public": 8,
+      "min_B": 13,
+      "holdout": {
+        "period": 7,
+        "predictions": {
+          "65": "H",
+          "74": "A"
+        },
+        "correct": 0,
+        "position40": "ABCDEFGHIJKLMOPQRTUVWXYZ"
+      }
+    },
+    {
+      "kind": "synthetic",
+      "planted": [
+        3,
+        "R",
+        "R"
+      ],
+      "counts": {
+        "impossible_B": 5,
+        "optional_B": 83
+      },
+      "min_public": 3,
+      "min_B": 7,
+      "holdout": {
+        "period": 3,
+        "predictions": {
+          "72": "O"
+        },
+        "correct": 1,
+        "position40": "R"
+      }
+    },
+    {
+      "kind": "shuffle",
+      "planted": null,
+      "counts": {
+        "impossible_B": 6,
+        "optional_B": 78
+      },
+      "min_public": 6,
+      "min_B": 7,
+      "holdout": {
+        "period": 6,
+        "predictions": {},
+        "correct": 0,
+        "position40": "ABCDFGHIJKLMNOPQSUVWXYZ"
+      }
+    },
+    {
+      "kind": "synthetic",
+      "planted": [
+        14,
+        "S",
+        "ABCDEFGHJKLMOPQRSTUVWXYZ"
+      ],
+      "counts": {
+        "impossible_B": 4,
+        "optional_B": 76
+      },
+      "min_public": 6,
+      "min_B": 11,
+      "holdout": {
+        "period": 6,
+        "predictions": {},
+        "correct": 0,
+        "position40": "ABCDFGHIJKLMNOPQSUVWXYZ"
+      }
+    },
+    {
+      "kind": "shuffle",
+      "planted": null,
+      "counts": {
+        "optional_B": 72
+      },
+      "min_public": 11,
+      "min_B": 11,
+      "holdout": {
+        "period": 6,
+        "predictions": {
+          "71": "A",
+          "74": "A"
+        },
+        "correct": 0,
+        "position40": "R"
+      }
+    },
+    {
+      "kind": "synthetic",
+      "planted": [
+        10,
+        "T",
+        "ABDEFGIJKLMNOPQRSTUVWXYZ"
+      ],
+      "counts": {
+        "impossible_B": 3,
+        "optional_B": 68
+      },
+      "min_public": 8,
+      "min_B": 10,
+      "holdout": {
+        "period": 6,
+        "predictions": {
+          "64": "R",
+          "67": "T"
+        },
+        "correct": 0,
+        "position40": "ABCDFGHIJKLMNOPQSUVWXYZ"
+      }
+    },
+    {
+      "kind": "shuffle",
+      "planted": null,
+      "counts": {
+        "optional_B": 67,
+        "impossible_B": 1
+      },
+      "min_public": 14,
+      "min_B": 14,
+      "holdout": {
+        "period": 6,
+        "predictions": {
+          "66": "H"
+        },
+        "correct": 0,
+        "position40": "ABCDFGHIJKLMNOPQSUVWXYZ"
+      }
+    },
+    {
+      "kind": "synthetic",
+      "planted": [
+        22,
+        "U",
+        "ABCDEFGHIJKLMNOPQRSTUVWXYZ"
+      ],
+      "counts": {
+        "optional_B": 71,
+        "impossible_B": 4
+      },
+      "min_public": 11,
+      "min_B": 11,
+      "holdout": {
+        "period": 6,
+        "predictions": {
+          "73": "E"
+        },
+        "correct": 0,
+        "position40": "ABCDFGHIJKLMNOPQSUVWXYZ"
+      }
+    },
+    {
+      "kind": "shuffle",
+      "planted": null,
+      "counts": {
+        "optional_B": 71,
+        "impossible_B": 2
+      },
+      "min_public": 11,
+      "min_B": 11,
+      "holdout": {
+        "period": 6,
+        "predictions": {
+          "64": "E"
+        },
+        "correct": 0,
+        "position40": "T"
+      }
+    },
+    {
+      "kind": "synthetic",
+      "planted": [
+        19,
+        "V",
+        "ABCDEFGHIJKLMNOPQRSTUVWXYZ"
+      ],
+      "counts": {
+        "impossible_B": 1,
+        "optional_B": 75
+      },
+      "min_public": 7,
+      "min_B": 10,
+      "holdout": {
+        "period": 7,
+        "predictions": {},
+        "correct": 0,
+        "position40": "S"
+      }
+    },
+    {
+      "kind": "shuffle",
+      "planted": null,
+      "counts": {
+        "impossible_B": 4,
+        "optional_B": 75
+      },
+      "min_public": 6,
+      "min_B": 7,
+      "holdout": {
+        "period": 6,
+        "predictions": {},
+        "correct": 0,
+        "position40": "ABCDFGHIJKLMNOPQSUVWXYZ"
+      }
+    },
+    {
+      "kind": "synthetic",
+      "planted": [
+        15,
+        "W",
+        "ABDEFGHIJKLMNOPQRSUVWXYZ"
+      ],
+      "counts": {
+        "optional_B": 71,
+        "impossible_B": 6
+      },
+      "min_public": 7,
+      "min_B": 7,
+      "holdout": {
+        "period": 7,
+        "predictions": {},
+        "correct": 0,
+        "position40": "ABCDEFGHIJKLMOPQRTUVWXYZ"
+      }
+    },
+    {
+      "kind": "shuffle",
+      "planted": null,
+      "counts": {
+        "optional_B": 71
+      },
+      "min_public": 10,
+      "min_B": 10,
+      "holdout": {
+        "period": 6,
+        "predictions": {
+          "68": "N",
+          "73": "T"
+        },
+        "correct": 0,
+        "position40": "ABCDFGHIJKLMNOPQSUVWXYZ"
+      }
+    },
+    {
+      "kind": "synthetic",
+      "planted": [
+        3,
+        "X",
+        "ADFGHIJKMNOPQSUVWXYZ"
+      ],
+      "counts": {
+        "impossible_B": 4,
+        "optional_B": 74
+      },
+      "min_public": 3,
+      "min_B": 9,
+      "holdout": {
+        "period": 3,
+        "predictions": {
+          "72": "O"
+        },
+        "correct": 1,
+        "position40": "ABCDFGHIJKLMNOPQSUVWXYZ"
+      }
+    },
+    {
+      "kind": "shuffle",
+      "planted": null,
+      "counts": {
+        "optional_B": 77,
+        "impossible_B": 3
+      },
+      "min_public": 7,
+      "min_B": 7,
+      "holdout": {
+        "period": 6,
+        "predictions": {
+          "65": "T",
+          "68": "A"
+        },
+        "correct": 0,
+        "position40": "ABCDFGHIJKLMNOPQSUVWXYZ"
+      }
+    },
+    {
+      "kind": "synthetic",
+      "planted": [
+        19,
+        "Y",
+        "ABCDEFGHIJKLMNOPQRSTUVWXYZ"
+      ],
+      "counts": {
+        "optional_B": 79,
+        "impossible_B": 3
+      },
+      "min_public": 7,
+      "min_B": 7,
+      "holdout": {
+        "period": 6,
+        "predictions": {},
+        "correct": 0,
+        "position40": "T"
+      }
+    },
+    {
+      "kind": "shuffle",
+      "planted": null,
+      "counts": {
+        "impossible_B": 5,
+        "optional_B": 71
+      },
+      "min_public": 6,
+      "min_B": 7,
+      "holdout": {
+        "period": 6,
+        "predictions": {},
+        "correct": 0,
+        "position40": "ABCDFGHIJKLMNOPQSUVWXYZ"
+      }
+    },
+    {
+      "kind": "synthetic",
+      "planted": [
+        24,
+        "Z",
+        "ACDEFGHIJKLMNOPQRSTUVWXYZ"
+      ],
+      "counts": {
+        "optional_B": 73,
+        "impossible_B": 1
+      },
+      "min_public": 11,
+      "min_B": 11,
+      "holdout": {
+        "period": 6,
+        "predictions": {
+          "68": "A"
+        },
+        "correct": 0,
+        "position40": "R"
+      }
+    },
+    {
+      "kind": "shuffle",
+      "planted": null,
+      "counts": {
+        "impossible_B": 3,
+        "optional_B": 75
+      },
+      "min_public": 6,
+      "min_B": 7,
+      "holdout": {
+        "period": 6,
+        "predictions": {},
+        "correct": 0,
+        "position40": "ABCDFGHIJKLMNOPQSUVWXYZ"
+      }
+    }
+  ],
+  "seed": 134
+}

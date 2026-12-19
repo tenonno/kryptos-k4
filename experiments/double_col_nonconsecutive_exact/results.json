@@ -1,0 +1,349 @@
+{
+  "seed": 2026120891,
+  "threads": 4,
+  "total_wall_sec": 779.894,
+  "oracle_n29_3_5": {
+    "passed": 480,
+    "total": 480,
+    "elapsed_sec": 0.0147
+  },
+  "positive_controls_recovered": "12/12",
+  "positive_controls": [
+    {
+      "tag": "pos_0",
+      "w1": 7,
+      "w2": 9,
+      "dir": "fwd_fwd",
+      "layer": "S_T1_T2",
+      "alpha": "STD",
+      "planted_mode": "Vig",
+      "p": 7,
+      "status": "witness_found",
+      "elapsed_ms": 259,
+      "nodes": 1535691,
+      "reencrypt_97_verified": true,
+      "unknown_73_recovered": 73
+    },
+    {
+      "tag": "pos_1",
+      "w1": 9,
+      "w2": 7,
+      "dir": "inv_inv",
+      "layer": "T1_S_T2",
+      "alpha": "KRYPTOS",
+      "planted_mode": "Beau",
+      "p": 8,
+      "status": "witness_found",
+      "elapsed_ms": 8,
+      "nodes": 141,
+      "reencrypt_97_verified": true,
+      "unknown_73_recovered": 43
+    },
+    {
+      "tag": "pos_2",
+      "w1": 7,
+      "w2": 9,
+      "dir": "fwd_inv",
+      "layer": "T1_T2_S",
+      "alpha": "KRYPTOS",
+      "planted_mode": "Var",
+      "p": 9,
+      "status": "witness_found",
+      "elapsed_ms": 2,
+      "nodes": 10,
+      "reencrypt_97_verified": true,
+      "unknown_73_recovered": 73
+    },
+    {
+      "tag": "pos_3",
+      "w1": 9,
+      "w2": 7,
+      "dir": "inv_fwd",
+      "layer": "T1_S_T2",
+      "alpha": "STD",
+      "planted_mode": "Vig",
+      "p": 11,
+      "status": "witness_found",
+      "elapsed_ms": 77,
+      "nodes": 843954,
+      "reencrypt_97_verified": true,
+      "unknown_73_recovered": 73
+    },
+    {
+      "tag": "pos_4",
+      "w1": 7,
+      "w2": 10,
+      "dir": "fwd_fwd",
+      "layer": "T1_T2_S",
+      "alpha": "KRYPTOS",
+      "planted_mode": "Vig",
+      "p": 7,
+      "status": "witness_found",
+      "elapsed_ms": 0,
+      "nodes": 1830,
+      "reencrypt_97_verified": true,
+      "unknown_73_recovered": 73
+    },
+    {
+      "tag": "pos_5",
+      "w1": 10,
+      "w2": 7,
+      "dir": "inv_inv",
+      "layer": "S_T1_T2",
+      "alpha": "STD",
+      "planted_mode": "Beau",
+      "p": 10,
+      "status": "witness_found",
+      "elapsed_ms": 82,
+      "nodes": 1069649,
+      "reencrypt_97_verified": true,
+      "unknown_73_recovered": 45
+    },
+    {
+      "tag": "pos_6",
+      "w1": 7,
+      "w2": 10,
+      "dir": "fwd_inv",
+      "layer": "T1_S_T2",
+      "alpha": "KRYPTOS",
+      "planted_mode": "Beau",
+      "p": 12,
+      "status": "witness_found",
+      "elapsed_ms": 164,
+      "nodes": 2558625,
+      "reencrypt_97_verified": true,
+      "unknown_73_recovered": 73
+    },
+    {
+      "tag": "pos_7",
+      "w1": 10,
+      "w2": 7,
+      "dir": "inv_fwd",
+      "layer": "T1_T2_S",
+      "alpha": "STD",
+      "planted_mode": "Var",
+      "p": 6,
+      "status": "witness_found",
+      "elapsed_ms": 15,
+      "nodes": 1003,
+      "reencrypt_97_verified": true,
+      "unknown_73_recovered": 34
+    },
+    {
+      "tag": "pos_8",
+      "w1": 8,
+      "w2": 10,
+      "dir": "fwd_fwd",
+      "layer": "S_T1_T2",
+      "alpha": "KRYPTOS",
+      "planted_mode": "Vig",
+      "p": 8,
+      "status": "witness_found",
+      "elapsed_ms": 4295,
+      "nodes": 56674938,
+      "reencrypt_97_verified": true,
+      "unknown_73_recovered": 73
+    },
+    {
+      "tag": "pos_9",
+      "w1": 10,
+      "w2": 8,
+      "dir": "inv_inv",
+      "layer": "T1_T2_S",
+      "alpha": "STD",
+      "planted_mode": "Beau",
+      "p": 10,
+      "status": "witness_found",
+      "elapsed_ms": 11,
+      "nodes": 727,
+      "reencrypt_97_verified": true,
+      "unknown_73_recovered": 13
+    },
+    {
+      "tag": "pos_10",
+      "w1": 8,
+      "w2": 10,
+      "dir": "inv_inv",
+      "layer": "T1_T2_S",
+      "alpha": "KRYPTOS",
+      "planted_mode": "Var",
+      "p": 12,
+      "status": "witness_found",
+      "elapsed_ms": 915,
+      "nodes": 10376769,
+      "reencrypt_97_verified": true,
+      "unknown_73_recovered": 10
+    },
+    {
+      "tag": "pos_11",
+      "w1": 10,
+      "w2": 8,
+      "dir": "fwd_fwd",
+      "layer": "S_T1_T2",
+      "alpha": "STD",
+      "planted_mode": "Beau",
+      "p": 9,
+      "status": "witness_found",
+      "elapsed_ms": 10644,
+      "nodes": 106390973,
+      "reencrypt_97_verified": true,
+      "unknown_73_recovered": 73
+    }
+  ],
+  "k4_summary": {
+    "total_non_redundant_settings": 2464,
+    "total_full_schedules_incl_var": 3696,
+    "exact_zero": 2464,
+    "witness_found": 0,
+    "unresolved_timeout": 0,
+    "total_nodes": 16388810819,
+    "by_width_pair": [
+      {
+        "w1": 7,
+        "w2": 9,
+        "non_redundant_settings": 528,
+        "full_schedules_incl_var": 792,
+        "exact_zero": 528,
+        "witness_found": 0,
+        "unresolved_timeout": 0,
+        "total_nodes": 643823985,
+        "sum_elapsed_ms": 35844
+      },
+      {
+        "w1": 9,
+        "w2": 7,
+        "non_redundant_settings": 528,
+        "full_schedules_incl_var": 792,
+        "exact_zero": 528,
+        "witness_found": 0,
+        "unresolved_timeout": 0,
+        "total_nodes": 606581043,
+        "sum_elapsed_ms": 35066
+      },
+      {
+        "w1": 7,
+        "w2": 10,
+        "non_redundant_settings": 528,
+        "full_schedules_incl_var": 792,
+        "exact_zero": 528,
+        "witness_found": 0,
+        "unresolved_timeout": 0,
+        "total_nodes": 2900723741,
+        "sum_elapsed_ms": 199861
+      },
+      {
+        "w1": 10,
+        "w2": 7,
+        "non_redundant_settings": 528,
+        "full_schedules_incl_var": 792,
+        "exact_zero": 528,
+        "witness_found": 0,
+        "unresolved_timeout": 0,
+        "total_nodes": 1906491467,
+        "sum_elapsed_ms": 202079
+      },
+      {
+        "w1": 8,
+        "w2": 10,
+        "non_redundant_settings": 176,
+        "full_schedules_incl_var": 264,
+        "exact_zero": 176,
+        "witness_found": 0,
+        "unresolved_timeout": 0,
+        "total_nodes": 6422279719,
+        "sum_elapsed_ms": 566578
+      },
+      {
+        "w1": 10,
+        "w2": 8,
+        "non_redundant_settings": 176,
+        "full_schedules_incl_var": 264,
+        "exact_zero": 176,
+        "witness_found": 0,
+        "unresolved_timeout": 0,
+        "total_nodes": 3908910864,
+        "sum_elapsed_ms": 420949
+      }
+    ],
+    "verified_witnesses": [],
+    "unresolved_settings": []
+  },
+  "shuffle_controls": {
+    "n": 10,
+    "settings_per_shuffle": 704,
+    "shuffles_with_witness": 0,
+    "total_witnesses": 0,
+    "runs": [
+      {
+        "shuffle_idx": 0,
+        "settings": 704,
+        "exact_zero": 704,
+        "witness_found": 0,
+        "unresolved_timeout": 0
+      },
+      {
+        "shuffle_idx": 1,
+        "settings": 704,
+        "exact_zero": 704,
+        "witness_found": 0,
+        "unresolved_timeout": 0
+      },
+      {
+        "shuffle_idx": 2,
+        "settings": 704,
+        "exact_zero": 704,
+        "witness_found": 0,
+        "unresolved_timeout": 0
+      },
+      {
+        "shuffle_idx": 3,
+        "settings": 704,
+        "exact_zero": 704,
+        "witness_found": 0,
+        "unresolved_timeout": 0
+      },
+      {
+        "shuffle_idx": 4,
+        "settings": 704,
+        "exact_zero": 704,
+        "witness_found": 0,
+        "unresolved_timeout": 0
+      },
+      {
+        "shuffle_idx": 5,
+        "settings": 704,
+        "exact_zero": 704,
+        "witness_found": 0,
+        "unresolved_timeout": 0
+      },
+      {
+        "shuffle_idx": 6,
+        "settings": 704,
+        "exact_zero": 704,
+        "witness_found": 0,
+        "unresolved_timeout": 0
+      },
+      {
+        "shuffle_idx": 7,
+        "settings": 704,
+        "exact_zero": 704,
+        "witness_found": 0,
+        "unresolved_timeout": 0
+      },
+      {
+        "shuffle_idx": 8,
+        "settings": 704,
+        "exact_zero": 704,
+        "witness_found": 0,
+        "unresolved_timeout": 0
+      },
+      {
+        "shuffle_idx": 9,
+        "settings": 704,
+        "exact_zero": 704,
+        "witness_found": 0,
+        "unresolved_timeout": 0
+      }
+    ]
+  }
+}

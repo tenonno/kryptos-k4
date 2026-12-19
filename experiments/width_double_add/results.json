@@ -1,0 +1,5438 @@
+{
+ "tables": {
+  "STD": {
+   "source": "reference",
+   "output": "ABCDEFGHIJKLMNOPQRSTUVWXYZ"
+  },
+  "KRYPTOS": {
+   "source": "reference",
+   "output": "KRYPTOSABCDEFGHIJLMNQUVWXZ"
+  },
+  "PALIMPSEST": {
+   "source": "k1",
+   "output": "PALIMSETBCDFGHJKNOQRUVWXYZ"
+  },
+  "ABSCISSA": {
+   "source": "k2",
+   "output": "ABSCIDEFGHJKLMNOPQRTUVWXYZ"
+  },
+  "BETWEEN": {
+   "source": "k1",
+   "output": "BETWNACDFGHIJKLMOPQRSUVXYZ"
+  },
+  "SUBTLE": {
+   "source": "k1",
+   "output": "SUBTLEACDFGHIJKMNOPQRVWXYZ"
+  },
+  "SHADING": {
+   "source": "k1",
+   "output": "SHADINGBCEFJKLMOPQRTUVWXYZ"
+  },
+  "IQLUSION": {
+   "source": "k1",
+   "output": "IQLUSONABCDEFGHJKMPRTVWXYZ"
+  },
+  "NUANCE": {
+   "source": "k1",
+   "output": "NUACEBDFGHIJKLMOPQRSTVWXYZ"
+  },
+  "ABSENCE": {
+   "source": "k1",
+   "output": "ABSENCDFGHIJKLMOPQRTUVWXYZ"
+  },
+  "TOTALLY": {
+   "source": "k2",
+   "output": "TOALYBCDEFGHIJKMNPQRSUVWXZ"
+  },
+  "INVISIBLE": {
+   "source": "k2",
+   "output": "INVSBLEACDFGHJKMOPQRTUWXYZ"
+  },
+  "POSSIBLE": {
+   "source": "k2",
+   "output": "POSIBLEACDFGHJKMNQRTUVWXYZ"
+  },
+  "SECONDS": {
+   "source": "k2",
+   "output": "SECONDABFGHIJKLMPQRTUVWXYZ"
+  },
+  "MINUTES": {
+   "source": "k2",
+   "output": "MINUTESABCDFGHJKLOPQRVWXYZ"
+  },
+  "DEGREES": {
+   "source": "k2",
+   "output": "DEGRSABCFHIJKLMNOPQTUVWXYZ"
+  },
+  "SLOWLY": {
+   "source": "k3",
+   "output": "SLOWYABCDEFGHIJKMNPQRTUVXZ"
+  },
+  "DESPARATLY": {
+   "source": "k3",
+   "output": "DESPARTLYBCFGHIJKMNOQUVWXZ"
+  },
+  "REMAINS": {
+   "source": "k3",
+   "output": "REMAINSBCDFGHJKLOPQTUVWXYZ"
+  },
+  "ANYTHING": {
+   "source": "k3",
+   "output": "ANYTHIGBCDEFJKLMOPQRSUVWXZ"
+  },
+  "EMERGED": {
+   "source": "k3",
+   "output": "EMRGDABCFHIJKLNOPQSTUVWXYZ"
+  },
+  "WITHIN": {
+   "source": "k3",
+   "output": "WITHNABCDEFGJKLMOPQRSUVXYZ"
+  }
+ },
+ "cases": {
+  "actual": {
+   "cipher": "OBKRUOXOGHULBSOLIFBBWFLRVQQPRNGKSSOTWTQSJQSSEKZZWATJKLUDIAWINFBNYPVTTMZFPKWGDKZXTJCDIGKUHUAUEKCAR",
+   "secret": null,
+   "front": {
+    "free": {
+     "how": "covered",
+     "refs": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "trials": 63,
+     "status": "yes",
+     "fixed": {
+      "14": "T",
+      "39": "O",
+      "43": "S",
+      "44": "T",
+      "66": "R"
+     },
+     "hits": [
+      66
+     ],
+     "misses": [],
+     "equal": [
+      [
+       3,
+       87
+      ],
+      [
+       13,
+       19
+      ],
+      [
+       13,
+       63
+      ],
+      [
+       14,
+       25
+      ],
+      [
+       14,
+       29
+      ],
+      [
+       14,
+       34
+      ],
+      [
+       14,
+       44
+      ],
+      [
+       15,
+       35
+      ],
+      [
+       18,
+       62
+      ],
+      [
+       19,
+       63
+      ],
+      [
+       22,
+       31
+      ],
+      [
+       23,
+       32
+      ],
+      [
+       24,
+       33
+      ],
+      [
+       24,
+       43
+      ],
+      [
+       25,
+       29
+      ],
+      [
+       25,
+       34
+      ],
+      [
+       25,
+       44
+      ],
+      [
+       27,
+       39
+      ],
+      [
+       28,
+       66
+      ],
+      [
+       29,
+       34
+      ],
+      [
+       29,
+       44
+      ],
+      [
+       33,
+       43
+      ],
+      [
+       34,
+       44
+      ],
+      [
+       37,
+       59
+      ],
+      [
+       37,
+       75
+      ],
+      [
+       38,
+       68
+      ],
+      [
+       45,
+       93
+      ],
+      [
+       46,
+       78
+      ],
+      [
+       46,
+       94
+      ],
+      [
+       47,
+       71
+      ],
+      [
+       47,
+       79
+      ],
+      [
+       51,
+       81
+      ],
+      [
+       52,
+       82
+      ],
+      [
+       56,
+       84
+      ],
+      [
+       57,
+       85
+      ],
+      [
+       59,
+       75
+      ],
+      [
+       71,
+       79
+      ],
+      [
+       76,
+       86
+      ],
+      [
+       78,
+       94
+      ],
+      [
+       90,
+       92
+      ]
+     ],
+     "pending_equal": []
+    },
+    "outputs": {
+     "STD": {
+      "how": "covered",
+      "refs": [
+       6,
+       7,
+       8,
+       9
+      ],
+      "nodes": 140,
+      "accepted_visits": 3,
+      "status": "yes",
+      "fixed": {
+       "14": "T",
+       "39": "O",
+       "43": "S",
+       "44": "T",
+       "46": "A",
+       "66": "R",
+       "78": "A",
+       "94": "A"
+      },
+      "hits": [
+       66
+      ],
+      "misses": []
+     },
+     "KRYPTOS": {
+      "how": "tag",
+      "status": "no"
+     },
+     "PALIMPSEST": {
+      "how": "tag",
+      "status": "no"
+     },
+     "ABSCISSA": {
+      "how": "exhaustive",
+      "refs": [],
+      "nodes": 27,
+      "accepted_visits": 0,
+      "status": "no"
+     },
+     "BETWEEN": {
+      "how": "tag",
+      "status": "no"
+     },
+     "SUBTLE": {
+      "how": "tag",
+      "status": "no"
+     },
+     "SHADING": {
+      "how": "tag",
+      "status": "no"
+     },
+     "IQLUSION": {
+      "how": "tag",
+      "status": "no"
+     },
+     "NUANCE": {
+      "how": "tag",
+      "status": "no"
+     },
+     "ABSENCE": {
+      "how": "tag",
+      "status": "no"
+     },
+     "TOTALLY": {
+      "how": "tag",
+      "status": "no"
+     },
+     "INVISIBLE": {
+      "how": "tag",
+      "status": "no"
+     },
+     "POSSIBLE": {
+      "how": "tag",
+      "status": "no"
+     },
+     "SECONDS": {
+      "how": "tag",
+      "status": "no"
+     },
+     "MINUTES": {
+      "how": "tag",
+      "status": "no"
+     },
+     "DEGREES": {
+      "how": "tag",
+      "status": "no"
+     },
+     "SLOWLY": {
+      "how": "tag",
+      "status": "no"
+     },
+     "DESPARATLY": {
+      "how": "tag",
+      "status": "no"
+     },
+     "REMAINS": {
+      "how": "tag",
+      "status": "no"
+     },
+     "ANYTHING": {
+      "how": "tag",
+      "status": "no"
+     },
+     "EMERGED": {
+      "how": "tag",
+      "status": "no"
+     },
+     "WITHIN": {
+      "how": "tag",
+      "status": "no"
+     }
+    },
+    "locked": {
+     "STD-STD": {
+      "how": "plain",
+      "status": "no"
+     },
+     "STD-KRYPTOS": {
+      "how": "plain",
+      "status": "no"
+     },
+     "KRYPTOS-STD": {
+      "how": "plain",
+      "status": "no"
+     },
+     "KRYPTOS-KRYPTOS": {
+      "how": "tag",
+      "status": "no"
+     }
+    },
+    "shared": {
+     "how": "linear",
+     "trials": 0,
+     "status": "no"
+    }
+   },
+   "all": {
+    "free": {
+     "how": "covered",
+     "refs": [
+      10,
+      11,
+      12,
+      13
+     ],
+     "trials": 38,
+     "status": "yes",
+     "fixed": {
+      "14": "T",
+      "38": "I",
+      "39": "O",
+      "43": "S",
+      "44": "T",
+      "47": "L",
+      "79": "L"
+     },
+     "equal": [
+      [
+       3,
+       87
+      ],
+      [
+       13,
+       19
+      ],
+      [
+       13,
+       63
+      ],
+      [
+       14,
+       25
+      ],
+      [
+       14,
+       29
+      ],
+      [
+       14,
+       34
+      ],
+      [
+       14,
+       44
+      ],
+      [
+       15,
+       35
+      ],
+      [
+       18,
+       62
+      ],
+      [
+       19,
+       63
+      ],
+      [
+       22,
+       31
+      ],
+      [
+       22,
+       65
+      ],
+      [
+       23,
+       32
+      ],
+      [
+       24,
+       33
+      ],
+      [
+       24,
+       43
+      ],
+      [
+       25,
+       29
+      ],
+      [
+       25,
+       34
+      ],
+      [
+       25,
+       44
+      ],
+      [
+       26,
+       69
+      ],
+      [
+       27,
+       39
+      ],
+      [
+       27,
+       72
+      ],
+      [
+       28,
+       66
+      ],
+      [
+       29,
+       34
+      ],
+      [
+       29,
+       44
+      ],
+      [
+       31,
+       65
+      ],
+      [
+       33,
+       43
+      ],
+      [
+       34,
+       44
+      ],
+      [
+       37,
+       59
+      ],
+      [
+       37,
+       75
+      ],
+      [
+       38,
+       68
+      ],
+      [
+       39,
+       72
+      ],
+      [
+       45,
+       93
+      ],
+      [
+       46,
+       78
+      ],
+      [
+       46,
+       94
+      ],
+      [
+       47,
+       67
+      ],
+      [
+       47,
+       71
+      ],
+      [
+       47,
+       79
+      ],
+      [
+       51,
+       81
+      ],
+      [
+       52,
+       82
+      ],
+      [
+       56,
+       84
+      ],
+      [
+       57,
+       85
+      ],
+      [
+       59,
+       75
+      ],
+      [
+       67,
+       71
+      ],
+      [
+       67,
+       79
+      ],
+      [
+       70,
+       73
+      ],
+      [
+       71,
+       79
+      ],
+      [
+       76,
+       86
+      ],
+      [
+       78,
+       94
+      ],
+      [
+       90,
+       92
+      ]
+     ],
+     "pending_equal": []
+    },
+    "outputs": {
+     "STD": {
+      "how": "cycle",
+      "status": "no"
+     },
+     "KRYPTOS": {
+      "how": "cycle",
+      "status": "no"
+     },
+     "PALIMPSEST": {
+      "how": "cycle",
+      "status": "no"
+     },
+     "ABSCISSA": {
+      "how": "tag",
+      "status": "no"
+     },
+     "BETWEEN": {
+      "how": "cycle",
+      "status": "no"
+     },
+     "SUBTLE": {
+      "how": "cycle",
+      "status": "no"
+     },
+     "SHADING": {
+      "how": "cycle",
+      "status": "no"
+     },
+     "IQLUSION": {
+      "how": "cycle",
+      "status": "no"
+     },
+     "NUANCE": {
+      "how": "cycle",
+      "status": "no"
+     },
+     "ABSENCE": {
+      "how": "tag",
+      "status": "no"
+     },
+     "TOTALLY": {
+      "how": "cycle",
+      "status": "no"
+     },
+     "INVISIBLE": {
+      "how": "cycle",
+      "status": "no"
+     },
+     "POSSIBLE": {
+      "how": "cycle",
+      "status": "no"
+     },
+     "SECONDS": {
+      "how": "cycle",
+      "status": "no"
+     },
+     "MINUTES": {
+      "how": "cycle",
+      "status": "no"
+     },
+     "DEGREES": {
+      "how": "cycle",
+      "status": "no"
+     },
+     "SLOWLY": {
+      "how": "cycle",
+      "status": "no"
+     },
+     "DESPARATLY": {
+      "how": "cycle",
+      "status": "no"
+     },
+     "REMAINS": {
+      "how": "cycle",
+      "status": "no"
+     },
+     "ANYTHING": {
+      "how": "cycle",
+      "status": "no"
+     },
+     "EMERGED": {
+      "how": "cycle",
+      "status": "no"
+     },
+     "WITHIN": {
+      "how": "cycle",
+      "status": "no"
+     }
+    },
+    "locked": {
+     "STD-STD": {
+      "how": "cycle",
+      "status": "no"
+     },
+     "STD-KRYPTOS": {
+      "how": "cycle",
+      "status": "no"
+     },
+     "KRYPTOS-STD": {
+      "how": "cycle",
+      "status": "no"
+     },
+     "KRYPTOS-KRYPTOS": {
+      "how": "cycle",
+      "status": "no"
+     }
+    },
+    "shared": {
+     "how": "linear",
+     "trials": 0,
+     "status": "no"
+    },
+    "tests": {
+     "36O": {
+      "how": "covered",
+      "trials": 2,
+      "status": "yes",
+      "refs": [
+       14
+      ]
+     },
+     "36I": {
+      "how": "covered",
+      "trials": 19,
+      "status": "yes",
+      "refs": [
+       15
+      ]
+     },
+     "42N": {
+      "how": "covered",
+      "trials": 18,
+      "status": "yes",
+      "refs": [
+       16
+      ]
+     },
+     "45IN": {
+      "how": "covered",
+      "trials": 30,
+      "status": "yes",
+      "refs": [
+       17
+      ]
+     },
+     "45HA": {
+      "how": "covered",
+      "trials": 6,
+      "status": "yes",
+      "refs": [
+       18
+      ]
+     },
+     "45RA": {
+      "how": "covered",
+      "trials": 4,
+      "status": "yes",
+      "refs": [
+       19
+      ]
+     }
+    }
+   }
+  },
+  "output": {
+   "cipher": "POJYXYVEDZPMLBQLAVLSXFHIUMMZMISIPBQQOXMWZBPBSLUQQSJATQKAEAOCQVLUKZUXVDUFAUORBLUIJAFAERJSOMCMSLINK",
+   "secret": {
+    "pt": "VYZAHWHBBRSWWTCLRFWXYEASTNORTHEASTCSDIOVATSTDJLUIUZZNBTKFZDXCFWBERLINCLOCKDGKJLAZZVKFGZXQHMHDJRLG",
+    "x": "UJKGXMBFVIARZTWOPDSCNEYLHQ",
+    "y": "ABCDEFGHIJKLMNOPQRSTUVWXYZ",
+    "k": [
+     7,
+     18,
+     23,
+     14,
+     25,
+     10,
+     23,
+     24,
+     23,
+     14,
+     23,
+     24,
+     23,
+     14,
+     23,
+     14,
+     15,
+     14,
+     23,
+     14,
+     1,
+     10,
+     23,
+     16
+    ],
+    "direction": "forward",
+    "first_phase": 1,
+    "odd": "CDEFGIJLMOQRT",
+    "codes": [
+     "POJYXYVEDZPMLBQLAVLSXFHIUMMZMISIPBQQOXMWZBSLUQQSJATQKAEAOCQVLUKZUXVDUFAUORBLUIFAERJSOMCMIN",
+     "OJYXYVEDZPMLBQLAVLSXFHIUMMZMISIPQOXMWZBPBSLUQQSJATQKAEAOCQUKZUXVDUFAUORBIJAFRJSOMCMSLINK"
+    ],
+    "single": "KP"
+   },
+   "front": {
+    "free": {
+     "how": "covered",
+     "refs": [
+      1,
+      2,
+      3,
+      4
+     ],
+     "trials": 103,
+     "status": "yes",
+     "fixed": {
+      "10": "R",
+      "11": "S",
+      "14": "T",
+      "39": "O",
+      "42": "T",
+      "43": "S",
+      "44": "T",
+      "66": "R",
+      "80": "A"
+     },
+     "hits": [
+      66
+     ],
+     "misses": [],
+     "equal": [
+      [
+       3,
+       51
+      ],
+      [
+       3,
+       81
+      ],
+      [
+       3,
+       87
+      ],
+      [
+       10,
+       28
+      ],
+      [
+       10,
+       66
+      ],
+      [
+       11,
+       24
+      ],
+      [
+       11,
+       33
+      ],
+      [
+       11,
+       43
+      ],
+      [
+       13,
+       19
+      ],
+      [
+       13,
+       63
+      ],
+      [
+       14,
+       25
+      ],
+      [
+       14,
+       29
+      ],
+      [
+       14,
+       34
+      ],
+      [
+       14,
+       42
+      ],
+      [
+       14,
+       44
+      ],
+      [
+       15,
+       35
+      ],
+      [
+       15,
+       61
+      ],
+      [
+       18,
+       62
+      ],
+      [
+       19,
+       63
+      ],
+      [
+       22,
+       31
+      ],
+      [
+       23,
+       32
+      ],
+      [
+       23,
+       80
+      ],
+      [
+       24,
+       33
+      ],
+      [
+       24,
+       43
+      ],
+      [
+       25,
+       29
+      ],
+      [
+       25,
+       34
+      ],
+      [
+       25,
+       42
+      ],
+      [
+       25,
+       44
+      ],
+      [
+       27,
+       39
+      ],
+      [
+       28,
+       66
+      ],
+      [
+       29,
+       34
+      ],
+      [
+       29,
+       42
+      ],
+      [
+       29,
+       44
+      ],
+      [
+       32,
+       80
+      ],
+      [
+       33,
+       43
+      ],
+      [
+       34,
+       42
+      ],
+      [
+       34,
+       44
+      ],
+      [
+       35,
+       61
+      ],
+      [
+       37,
+       59
+      ],
+      [
+       37,
+       75
+      ],
+      [
+       38,
+       68
+      ],
+      [
+       42,
+       44
+      ],
+      [
+       45,
+       93
+      ],
+      [
+       46,
+       78
+      ],
+      [
+       46,
+       94
+      ],
+      [
+       47,
+       71
+      ],
+      [
+       47,
+       79
+      ],
+      [
+       51,
+       81
+      ],
+      [
+       51,
+       87
+      ],
+      [
+       52,
+       58
+      ],
+      [
+       52,
+       82
+      ],
+      [
+       56,
+       84
+      ],
+      [
+       57,
+       85
+      ],
+      [
+       58,
+       82
+      ],
+      [
+       59,
+       75
+      ],
+      [
+       71,
+       79
+      ],
+      [
+       76,
+       86
+      ],
+      [
+       78,
+       94
+      ],
+      [
+       81,
+       87
+      ],
+      [
+       90,
+       92
+      ]
+     ],
+     "pending_equal": []
+    },
+    "outputs": {
+     "STD": {
+      "how": "covered",
+      "refs": [
+       5,
+       6,
+       7
+      ],
+      "nodes": 36,
+      "accepted_visits": 2,
+      "status": "yes",
+      "fixed": {
+       "7": "H",
+       "10": "R",
+       "11": "S",
+       "14": "T",
+       "39": "O",
+       "42": "T",
+       "43": "S",
+       "44": "T",
+       "66": "R",
+       "72": "O",
+       "80": "A"
+      },
+      "hits": [
+       66,
+       72
+      ],
+      "misses": []
+     },
+     "KRYPTOS": {
+      "how": "tag",
+      "status": "no"
+     },
+     "PALIMPSEST": {
+      "how": "exhaustive",
+      "refs": [],
+      "nodes": 27,
+      "accepted_visits": 0,
+      "status": "no"
+     },
+     "ABSCISSA": {
+      "how": "tag",
+      "status": "no"
+     },
+     "BETWEEN": {
+      "how": "tag",
+      "status": "no"
+     },
+     "SUBTLE": {
+      "how": "tag",
+      "status": "no"
+     },
+     "SHADING": {
+      "how": "tag",
+      "status": "no"
+     },
+     "IQLUSION": {
+      "how": "tag",
+      "status": "no"
+     },
+     "NUANCE": {
+      "how": "tag",
+      "status": "no"
+     },
+     "ABSENCE": {
+      "how": "tag",
+      "status": "no"
+     },
+     "TOTALLY": {
+      "how": "tag",
+      "status": "no"
+     },
+     "INVISIBLE": {
+      "how": "tag",
+      "status": "no"
+     },
+     "POSSIBLE": {
+      "how": "tag",
+      "status": "no"
+     },
+     "SECONDS": {
+      "how": "tag",
+      "status": "no"
+     },
+     "MINUTES": {
+      "how": "tag",
+      "status": "no"
+     },
+     "DEGREES": {
+      "how": "tag",
+      "status": "no"
+     },
+     "SLOWLY": {
+      "how": "tag",
+      "status": "no"
+     },
+     "DESPARATLY": {
+      "how": "tag",
+      "status": "no"
+     },
+     "REMAINS": {
+      "how": "tag",
+      "status": "no"
+     },
+     "ANYTHING": {
+      "how": "tag",
+      "status": "no"
+     },
+     "EMERGED": {
+      "how": "tag",
+      "status": "no"
+     },
+     "WITHIN": {
+      "how": "tag",
+      "status": "no"
+     }
+    },
+    "locked": {
+     "STD-STD": {
+      "how": "plain",
+      "status": "no"
+     },
+     "STD-KRYPTOS": {
+      "how": "plain",
+      "status": "no"
+     },
+     "KRYPTOS-STD": {
+      "how": "plain",
+      "status": "no"
+     },
+     "KRYPTOS-KRYPTOS": {
+      "how": "plain",
+      "status": "no"
+     }
+    },
+    "shared": {
+     "how": "units_yes",
+     "trials": 0,
+     "status": "yes",
+     "nodes": 518,
+     "refs": [
+      8
+     ]
+    }
+   },
+   "all": {
+    "free": {
+     "how": "covered",
+     "refs": [
+      9,
+      10,
+      11,
+      12
+     ],
+     "trials": 76,
+     "status": "yes",
+     "fixed": {
+      "10": "R",
+      "11": "S",
+      "14": "T",
+      "38": "I",
+      "39": "O",
+      "42": "T",
+      "43": "S",
+      "44": "T",
+      "47": "L",
+      "79": "L",
+      "80": "A"
+     },
+     "equal": [
+      [
+       3,
+       51
+      ],
+      [
+       3,
+       81
+      ],
+      [
+       3,
+       87
+      ],
+      [
+       10,
+       28
+      ],
+      [
+       10,
+       66
+      ],
+      [
+       11,
+       24
+      ],
+      [
+       11,
+       33
+      ],
+      [
+       11,
+       43
+      ],
+      [
+       13,
+       19
+      ],
+      [
+       13,
+       63
+      ],
+      [
+       14,
+       25
+      ],
+      [
+       14,
+       29
+      ],
+      [
+       14,
+       34
+      ],
+      [
+       14,
+       42
+      ],
+      [
+       14,
+       44
+      ],
+      [
+       15,
+       35
+      ],
+      [
+       15,
+       61
+      ],
+      [
+       18,
+       62
+      ],
+      [
+       19,
+       63
+      ],
+      [
+       22,
+       31
+      ],
+      [
+       22,
+       65
+      ],
+      [
+       23,
+       32
+      ],
+      [
+       23,
+       80
+      ],
+      [
+       24,
+       33
+      ],
+      [
+       24,
+       43
+      ],
+      [
+       25,
+       29
+      ],
+      [
+       25,
+       34
+      ],
+      [
+       25,
+       42
+      ],
+      [
+       25,
+       44
+      ],
+      [
+       26,
+       69
+      ],
+      [
+       27,
+       39
+      ],
+      [
+       27,
+       72
+      ],
+      [
+       28,
+       66
+      ],
+      [
+       29,
+       34
+      ],
+      [
+       29,
+       42
+      ],
+      [
+       29,
+       44
+      ],
+      [
+       31,
+       65
+      ],
+      [
+       32,
+       80
+      ],
+      [
+       33,
+       43
+      ],
+      [
+       34,
+       42
+      ],
+      [
+       34,
+       44
+      ],
+      [
+       35,
+       61
+      ],
+      [
+       37,
+       59
+      ],
+      [
+       37,
+       75
+      ],
+      [
+       38,
+       68
+      ],
+      [
+       39,
+       72
+      ],
+      [
+       42,
+       44
+      ],
+      [
+       45,
+       93
+      ],
+      [
+       46,
+       78
+      ],
+      [
+       46,
+       94
+      ],
+      [
+       47,
+       67
+      ],
+      [
+       47,
+       71
+      ],
+      [
+       47,
+       79
+      ],
+      [
+       51,
+       81
+      ],
+      [
+       51,
+       87
+      ],
+      [
+       52,
+       58
+      ],
+      [
+       52,
+       82
+      ],
+      [
+       56,
+       84
+      ],
+      [
+       57,
+       85
+      ],
+      [
+       58,
+       82
+      ],
+      [
+       59,
+       75
+      ],
+      [
+       67,
+       71
+      ],
+      [
+       67,
+       79
+      ],
+      [
+       70,
+       73
+      ],
+      [
+       71,
+       79
+      ],
+      [
+       76,
+       86
+      ],
+      [
+       78,
+       94
+      ],
+      [
+       81,
+       87
+      ],
+      [
+       90,
+       92
+      ]
+     ],
+     "pending_equal": []
+    },
+    "outputs": {
+     "STD": {
+      "how": "covered",
+      "refs": [
+       13,
+       14,
+       15,
+       16
+      ],
+      "nodes": 63,
+      "accepted_visits": 4,
+      "status": "yes",
+      "fixed": {
+       "4": "A",
+       "5": "H",
+       "7": "H",
+       "10": "R",
+       "11": "S",
+       "14": "T",
+       "15": "C",
+       "17": "R",
+       "35": "C",
+       "36": "S",
+       "38": "I",
+       "39": "O",
+       "41": "A",
+       "42": "T",
+       "43": "S",
+       "44": "T",
+       "47": "L",
+       "49": "I",
+       "55": "T",
+       "61": "C",
+       "79": "L",
+       "80": "A",
+       "90": "H",
+       "92": "H",
+       "95": "R",
+       "96": "L"
+      }
+     },
+     "KRYPTOS": {
+      "how": "cycle",
+      "status": "no"
+     },
+     "PALIMPSEST": {
+      "how": "cycle",
+      "status": "no"
+     },
+     "ABSCISSA": {
+      "how": "cycle",
+      "status": "no"
+     },
+     "BETWEEN": {
+      "how": "cycle",
+      "status": "no"
+     },
+     "SUBTLE": {
+      "how": "tag",
+      "status": "no"
+     },
+     "SHADING": {
+      "how": "cycle",
+      "status": "no"
+     },
+     "IQLUSION": {
+      "how": "cycle",
+      "status": "no"
+     },
+     "NUANCE": {
+      "how": "cycle",
+      "status": "no"
+     },
+     "ABSENCE": {
+      "how": "cycle",
+      "status": "no"
+     },
+     "TOTALLY": {
+      "how": "cycle",
+      "status": "no"
+     },
+     "INVISIBLE": {
+      "how": "cycle",
+      "status": "no"
+     },
+     "POSSIBLE": {
+      "how": "cycle",
+      "status": "no"
+     },
+     "SECONDS": {
+      "how": "cycle",
+      "status": "no"
+     },
+     "MINUTES": {
+      "how": "cycle",
+      "status": "no"
+     },
+     "DEGREES": {
+      "how": "cycle",
+      "status": "no"
+     },
+     "SLOWLY": {
+      "how": "cycle",
+      "status": "no"
+     },
+     "DESPARATLY": {
+      "how": "cycle",
+      "status": "no"
+     },
+     "REMAINS": {
+      "how": "cycle",
+      "status": "no"
+     },
+     "ANYTHING": {
+      "how": "cycle",
+      "status": "no"
+     },
+     "EMERGED": {
+      "how": "cycle",
+      "status": "no"
+     },
+     "WITHIN": {
+      "how": "cycle",
+      "status": "no"
+     }
+    },
+    "locked": {
+     "STD-STD": {
+      "how": "plain",
+      "status": "no"
+     },
+     "STD-KRYPTOS": {
+      "how": "cycle",
+      "status": "no"
+     },
+     "KRYPTOS-STD": {
+      "how": "plain",
+      "status": "no"
+     },
+     "KRYPTOS-KRYPTOS": {
+      "how": "cycle",
+      "status": "no"
+     }
+    },
+    "shared": {
+     "how": "units_no",
+     "trials": 0,
+     "status": "no",
+     "nodes": 103379,
+     "certificate": {
+      "origin": "A",
+      "basis": [
+       [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+       ],
+       [
+        1,
+        2,
+        0,
+        1,
+        25,
+        0,
+        25,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+       ],
+       [
+        0,
+        0,
+        0,
+        25,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+       ],
+       [
+        1,
+        1,
+        1,
+        25,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+       ],
+       [
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+       ],
+       [
+        2,
+        2,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+       ],
+       [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1
+       ],
+       [
+        25,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+       ],
+       [
+        0,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+       ],
+       [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0
+       ],
+       [
+        1,
+        1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+       ],
+       [
+        2,
+        2,
+        0,
+        1,
+        25,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+       ],
+       [
+        1,
+        2,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+       ],
+       [
+        1,
+        1,
+        0,
+        25,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+       ],
+       [
+        2,
+        2,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+       ],
+       [
+        25,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+       ],
+       [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+       ],
+       [
+        0,
+        0,
+        0,
+        25,
+        0,
+        0,
+        1,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0
+       ],
+       [
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+       ],
+       [
+        1,
+        2,
+        0,
+        0,
+        25,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+       ],
+       [
+        1,
+        2,
+        0,
+        1,
+        25,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+       ],
+       [
+        1,
+        1,
+        0,
+        25,
+        1,
+        1,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0
+       ],
+       [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0
+       ],
+       [
+        0,
+        1,
+        1,
+        1,
+        0,
+        0,
+        25,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+       ],
+       [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0
+       ],
+       [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0
+       ],
+       [
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+       ],
+       [
+        0,
+        1,
+        0,
+        1,
+        25,
+        25,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+       ],
+       [
+        25,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+       ],
+       [
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        25,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+       ],
+       [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+       ],
+       [
+        1,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+       ],
+       [
+        25,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+       ],
+       [
+        0,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+       ],
+       [
+        25,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+       ],
+       [
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        25,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+       ],
+       [
+        25,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+       ],
+       [
+        0,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+       ],
+       [
+        25,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+       ],
+       [
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        25,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+       ],
+       [
+        25,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+       ],
+       [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+       ],
+       [
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+       ],
+       [
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        25,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+       ],
+       [
+        25,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+       ],
+       [
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        25,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+       ],
+       [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0
+       ],
+       [
+        1,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+       ],
+       [
+        25,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+       ],
+       [
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+       ]
+      ]
+     }
+    },
+    "tests": {
+     "36O": {
+      "status": "no",
+      "how": "latin_parity"
+     },
+     "36I": {
+      "status": "no",
+      "how": "latin_parity"
+     },
+     "42N": {
+      "status": "no",
+      "how": "latin_labels"
+     },
+     "45IN": {
+      "status": "no",
+      "how": "latin_parity"
+     },
+     "45HA": {
+      "status": "no",
+      "how": "latin_parity"
+     },
+     "45RA": {
+      "status": "no",
+      "how": "latin_parity"
+     }
+    }
+   }
+  },
+  "shared": {
+   "cipher": "XQKJXDWWRTGTDNQQNUDJJUXICBRLUXBUVNQIMCRGINVNGSIRYSSDUVXPKZMBDUDRLLOCISIELYMXVSIMSDFPKXKNZXJXGSVUI",
+   "secret": {
+    "pt": "OCHPWNZCOZDZATNAGAAPOEASTNORTHEASTNOJIOQBTSTLCLBPEPJTFAVHFJHAAABERLINCLOCKJDUCLSPJCVHDHXSDGDLCYEZ",
+    "x": "ABCDEFGHIJKLMNOPQRSTUVWXYZ",
+    "y": "ABCDEFGHIJKLMNOPQRSTUVWXYZ",
+    "k": [
+     9,
+     14,
+     3,
+     20,
+     1,
+     16,
+     23,
+     20,
+     3,
+     20,
+     3,
+     20,
+     3,
+     20,
+     3,
+     16,
+     7,
+     20,
+     3,
+     20,
+     21,
+     16,
+     23,
+     16
+    ],
+    "direction": "forward",
+    "first_phase": 1,
+    "odd": "BDFHJLNPRTVXZ",
+    "codes": [
+     "XQKJXDWWRTGTDNQQNUDJJUXICBRLUXBUVNQIMCRGINGSIRYSSDUVXPKZMBDUDRLLOCISIELYMXVSIMFPKXKNZXJXVU",
+     "QKJXDWWRTGTDNQQNUDJJUXICBRLUXBUVIMCRGINVNGSIRYSSDUVXPKZMBDRLLOCIELYMXVMSDFXKNZXJXGSVUI"
+    ],
+    "single": "IX"
+   },
+   "front": {
+    "free": {
+     "how": "covered",
+     "refs": [
+      1,
+      2,
+      3,
+      4
+     ],
+     "trials": 36,
+     "status": "yes",
+     "fixed": {
+      "9": "O",
+      "14": "T",
+      "39": "O",
+      "42": "T",
+      "43": "S",
+      "44": "T",
+      "53": "T",
+      "55": "A",
+      "60": "H",
+      "66": "R"
+     },
+     "hits": [
+      66
+     ],
+     "misses": [],
+     "equal": [
+      [
+       3,
+       57
+      ],
+      [
+       3,
+       85
+      ],
+      [
+       3,
+       87
+      ],
+      [
+       4,
+       20
+      ],
+      [
+       9,
+       27
+      ],
+      [
+       9,
+       39
+      ],
+      [
+       13,
+       19
+      ],
+      [
+       13,
+       61
+      ],
+      [
+       13,
+       63
+      ],
+      [
+       14,
+       25
+      ],
+      [
+       14,
+       29
+      ],
+      [
+       14,
+       34
+      ],
+      [
+       14,
+       42
+      ],
+      [
+       14,
+       44
+      ],
+      [
+       14,
+       53
+      ],
+      [
+       15,
+       35
+      ],
+      [
+       18,
+       62
+      ],
+      [
+       19,
+       61
+      ],
+      [
+       19,
+       63
+      ],
+      [
+       22,
+       31
+      ],
+      [
+       23,
+       32
+      ],
+      [
+       23,
+       55
+      ],
+      [
+       24,
+       33
+      ],
+      [
+       24,
+       43
+      ],
+      [
+       25,
+       29
+      ],
+      [
+       25,
+       34
+      ],
+      [
+       25,
+       42
+      ],
+      [
+       25,
+       44
+      ],
+      [
+       25,
+       53
+      ],
+      [
+       27,
+       39
+      ],
+      [
+       28,
+       66
+      ],
+      [
+       29,
+       34
+      ],
+      [
+       29,
+       42
+      ],
+      [
+       29,
+       44
+      ],
+      [
+       29,
+       53
+      ],
+      [
+       30,
+       60
+      ],
+      [
+       32,
+       55
+      ],
+      [
+       33,
+       43
+      ],
+      [
+       34,
+       42
+      ],
+      [
+       34,
+       44
+      ],
+      [
+       34,
+       53
+      ],
+      [
+       37,
+       59
+      ],
+      [
+       37,
+       75
+      ],
+      [
+       38,
+       68
+      ],
+      [
+       42,
+       44
+      ],
+      [
+       42,
+       53
+      ],
+      [
+       44,
+       53
+      ],
+      [
+       45,
+       93
+      ],
+      [
+       46,
+       70
+      ],
+      [
+       46,
+       78
+      ],
+      [
+       46,
+       94
+      ],
+      [
+       47,
+       71
+      ],
+      [
+       47,
+       79
+      ],
+      [
+       51,
+       81
+      ],
+      [
+       52,
+       82
+      ],
+      [
+       56,
+       84
+      ],
+      [
+       57,
+       85
+      ],
+      [
+       57,
+       87
+      ],
+      [
+       59,
+       75
+      ],
+      [
+       61,
+       63
+      ],
+      [
+       70,
+       78
+      ],
+      [
+       70,
+       94
+      ],
+      [
+       71,
+       79
+      ],
+      [
+       76,
+       86
+      ],
+      [
+       76,
+       90
+      ],
+      [
+       76,
+       92
+      ],
+      [
+       78,
+       94
+      ],
+      [
+       85,
+       87
+      ],
+      [
+       86,
+       90
+      ],
+      [
+       86,
+       92
+      ],
+      [
+       90,
+       92
+      ]
+     ],
+     "pending_equal": []
+    },
+    "outputs": {
+     "STD": {
+      "how": "covered",
+      "refs": [
+       5,
+       6,
+       7
+      ],
+      "nodes": 72,
+      "accepted_visits": 2,
+      "status": "yes",
+      "fixed": {
+       "9": "O",
+       "14": "T",
+       "39": "O",
+       "42": "T",
+       "43": "S",
+       "44": "T",
+       "53": "T",
+       "55": "A",
+       "60": "H",
+       "66": "R",
+       "72": "O"
+      },
+      "hits": [
+       66,
+       72
+      ],
+      "misses": []
+     },
+     "KRYPTOS": {
+      "how": "tag",
+      "status": "no"
+     },
+     "PALIMPSEST": {
+      "how": "tag",
+      "status": "no"
+     },
+     "ABSCISSA": {
+      "how": "tag",
+      "status": "no"
+     },
+     "BETWEEN": {
+      "how": "tag",
+      "status": "no"
+     },
+     "SUBTLE": {
+      "how": "tag",
+      "status": "no"
+     },
+     "SHADING": {
+      "how": "tag",
+      "status": "no"
+     },
+     "IQLUSION": {
+      "how": "tag",
+      "status": "no"
+     },
+     "NUANCE": {
+      "how": "tag",
+      "status": "no"
+     },
+     "ABSENCE": {
+      "how": "tag",
+      "status": "no"
+     },
+     "TOTALLY": {
+      "how": "tag",
+      "status": "no"
+     },
+     "INVISIBLE": {
+      "how": "exhaustive",
+      "refs": [],
+      "nodes": 27,
+      "accepted_visits": 0,
+      "status": "no"
+     },
+     "POSSIBLE": {
+      "how": "tag",
+      "status": "no"
+     },
+     "SECONDS": {
+      "how": "tag",
+      "status": "no"
+     },
+     "MINUTES": {
+      "how": "tag",
+      "status": "no"
+     },
+     "DEGREES": {
+      "how": "tag",
+      "status": "no"
+     },
+     "SLOWLY": {
+      "how": "tag",
+      "status": "no"
+     },
+     "DESPARATLY": {
+      "how": "tag",
+      "status": "no"
+     },
+     "REMAINS": {
+      "how": "tag",
+      "status": "no"
+     },
+     "ANYTHING": {
+      "how": "tag",
+      "status": "no"
+     },
+     "EMERGED": {
+      "how": "tag",
+      "status": "no"
+     },
+     "WITHIN": {
+      "how": "tag",
+      "status": "no"
+     }
+    },
+    "locked": {
+     "STD-STD": {
+      "how": "covered",
+      "refs": [
+       8,
+       9,
+       10
+      ],
+      "nodes": 60,
+      "accepted_visits": 4,
+      "status": "yes",
+      "fixed": {
+       "1": "O",
+       "2": "C",
+       "3": "H",
+       "4": "P",
+       "5": "W",
+       "6": "N",
+       "7": "Z",
+       "8": "C",
+       "9": "O",
+       "10": "Z",
+       "11": "D",
+       "12": "Z",
+       "13": "A",
+       "14": "T",
+       "15": "N",
+       "18": "A",
+       "19": "A",
+       "20": "P",
+       "35": "N",
+       "36": "O",
+       "37": "J",
+       "38": "I",
+       "39": "O",
+       "42": "T",
+       "43": "S",
+       "44": "T",
+       "46": "C",
+       "47": "L",
+       "48": "B",
+       "49": "P",
+       "50": "E",
+       "51": "P",
+       "52": "J",
+       "53": "T",
+       "54": "F",
+       "55": "A",
+       "56": "V",
+       "57": "H",
+       "58": "F",
+       "59": "J",
+       "60": "H",
+       "61": "A",
+       "62": "A",
+       "63": "A",
+       "66": "R",
+       "67": "L",
+       "68": "I",
+       "70": "C",
+       "71": "L",
+       "72": "O",
+       "73": "C",
+       "74": "K",
+       "75": "J",
+       "76": "D",
+       "77": "U",
+       "78": "C",
+       "79": "L",
+       "80": "S",
+       "81": "P",
+       "82": "J",
+       "83": "C",
+       "84": "V",
+       "85": "H",
+       "86": "D",
+       "87": "H",
+       "90": "D",
+       "91": "G",
+       "92": "D",
+       "94": "C",
+       "95": "Y",
+       "96": "E",
+       "97": "Z"
+      },
+      "hits": [
+       66,
+       67,
+       68,
+       70,
+       71,
+       72,
+       73,
+       74
+      ],
+      "misses": []
+     },
+     "STD-KRYPTOS": {
+      "how": "plain",
+      "status": "no"
+     },
+     "KRYPTOS-STD": {
+      "how": "plain",
+      "status": "no"
+     },
+     "KRYPTOS-KRYPTOS": {
+      "how": "plain",
+      "status": "no"
+     }
+    },
+    "shared": {
+     "how": "covered",
+     "trials": 33,
+     "status": "yes",
+     "refs": [
+      11
+     ]
+    }
+   },
+   "all": {
+    "free": {
+     "how": "covered",
+     "refs": [
+      12,
+      13,
+      14,
+      15,
+      16
+     ],
+     "trials": 41,
+     "status": "yes",
+     "fixed": {
+      "9": "O",
+      "14": "T",
+      "38": "I",
+      "39": "O",
+      "42": "T",
+      "43": "S",
+      "44": "T",
+      "46": "C",
+      "47": "L",
+      "53": "T",
+      "55": "A",
+      "60": "H",
+      "78": "C",
+      "79": "L",
+      "94": "C"
+     },
+     "equal": [
+      [
+       3,
+       57
+      ],
+      [
+       3,
+       85
+      ],
+      [
+       3,
+       87
+      ],
+      [
+       4,
+       20
+      ],
+      [
+       9,
+       27
+      ],
+      [
+       9,
+       39
+      ],
+      [
+       9,
+       72
+      ],
+      [
+       13,
+       19
+      ],
+      [
+       13,
+       61
+      ],
+      [
+       13,
+       63
+      ],
+      [
+       14,
+       25
+      ],
+      [
+       14,
+       29
+      ],
+      [
+       14,
+       34
+      ],
+      [
+       14,
+       42
+      ],
+      [
+       14,
+       44
+      ],
+      [
+       14,
+       53
+      ],
+      [
+       15,
+       35
+      ],
+      [
+       18,
+       62
+      ],
+      [
+       19,
+       61
+      ],
+      [
+       19,
+       63
+      ],
+      [
+       22,
+       31
+      ],
+      [
+       22,
+       65
+      ],
+      [
+       23,
+       32
+      ],
+      [
+       23,
+       55
+      ],
+      [
+       24,
+       33
+      ],
+      [
+       24,
+       43
+      ],
+      [
+       25,
+       29
+      ],
+      [
+       25,
+       34
+      ],
+      [
+       25,
+       42
+      ],
+      [
+       25,
+       44
+      ],
+      [
+       25,
+       53
+      ],
+      [
+       26,
+       69
+      ],
+      [
+       27,
+       39
+      ],
+      [
+       27,
+       72
+      ],
+      [
+       28,
+       66
+      ],
+      [
+       29,
+       34
+      ],
+      [
+       29,
+       42
+      ],
+      [
+       29,
+       44
+      ],
+      [
+       29,
+       53
+      ],
+      [
+       30,
+       60
+      ],
+      [
+       31,
+       65
+      ],
+      [
+       32,
+       55
+      ],
+      [
+       33,
+       43
+      ],
+      [
+       34,
+       42
+      ],
+      [
+       34,
+       44
+      ],
+      [
+       34,
+       53
+      ],
+      [
+       37,
+       59
+      ],
+      [
+       37,
+       75
+      ],
+      [
+       38,
+       68
+      ],
+      [
+       39,
+       72
+      ],
+      [
+       42,
+       44
+      ],
+      [
+       42,
+       53
+      ],
+      [
+       44,
+       53
+      ],
+      [
+       45,
+       93
+      ],
+      [
+       46,
+       70
+      ],
+      [
+       46,
+       73
+      ],
+      [
+       46,
+       78
+      ],
+      [
+       46,
+       94
+      ],
+      [
+       47,
+       67
+      ],
+      [
+       47,
+       71
+      ],
+      [
+       47,
+       79
+      ],
+      [
+       51,
+       81
+      ],
+      [
+       52,
+       82
+      ],
+      [
+       56,
+       84
+      ],
+      [
+       57,
+       85
+      ],
+      [
+       57,
+       87
+      ],
+      [
+       59,
+       75
+      ],
+      [
+       61,
+       63
+      ],
+      [
+       67,
+       71
+      ],
+      [
+       67,
+       79
+      ],
+      [
+       70,
+       73
+      ],
+      [
+       70,
+       78
+      ],
+      [
+       70,
+       94
+      ],
+      [
+       71,
+       79
+      ],
+      [
+       73,
+       78
+      ],
+      [
+       73,
+       94
+      ],
+      [
+       76,
+       86
+      ],
+      [
+       76,
+       90
+      ],
+      [
+       76,
+       92
+      ],
+      [
+       78,
+       94
+      ],
+      [
+       85,
+       87
+      ],
+      [
+       86,
+       90
+      ],
+      [
+       86,
+       92
+      ],
+      [
+       90,
+       92
+      ]
+     ],
+     "pending_equal": []
+    },
+    "outputs": {
+     "STD": {
+      "how": "exhaustive",
+      "refs": [
+       17,
+       18,
+       19
+      ],
+      "nodes": 583,
+      "accepted_visits": 27,
+      "status": "yes",
+      "fixed": {
+       "1": "O",
+       "2": "C",
+       "3": "H",
+       "6": "N",
+       "8": "C",
+       "9": "O",
+       "13": "A",
+       "14": "T",
+       "15": "N",
+       "18": "A",
+       "19": "A",
+       "21": "O",
+       "35": "N",
+       "36": "O",
+       "38": "I",
+       "39": "O",
+       "42": "T",
+       "43": "S",
+       "44": "T",
+       "45": "L",
+       "46": "C",
+       "47": "L",
+       "50": "E",
+       "53": "T",
+       "55": "A",
+       "57": "H",
+       "60": "H",
+       "61": "A",
+       "62": "A",
+       "63": "A",
+       "78": "C",
+       "79": "L",
+       "80": "S",
+       "83": "C",
+       "85": "H",
+       "87": "H",
+       "89": "S",
+       "93": "L",
+       "94": "C",
+       "96": "E"
+      }
+     },
+     "KRYPTOS": {
+      "how": "cycle",
+      "status": "no"
+     },
+     "PALIMPSEST": {
+      "how": "cycle",
+      "status": "no"
+     },
+     "ABSCISSA": {
+      "how": "cycle",
+      "status": "no"
+     },
+     "BETWEEN": {
+      "how": "cycle",
+      "status": "no"
+     },
+     "SUBTLE": {
+      "how": "cycle",
+      "status": "no"
+     },
+     "SHADING": {
+      "how": "cycle",
+      "status": "no"
+     },
+     "IQLUSION": {
+      "how": "cycle",
+      "status": "no"
+     },
+     "NUANCE": {
+      "how": "cycle",
+      "status": "no"
+     },
+     "ABSENCE": {
+      "how": "cycle",
+      "status": "no"
+     },
+     "TOTALLY": {
+      "how": "cycle",
+      "status": "no"
+     },
+     "INVISIBLE": {
+      "how": "cycle",
+      "status": "no"
+     },
+     "POSSIBLE": {
+      "how": "cycle",
+      "status": "no"
+     },
+     "SECONDS": {
+      "how": "cycle",
+      "status": "no"
+     },
+     "MINUTES": {
+      "how": "cycle",
+      "status": "no"
+     },
+     "DEGREES": {
+      "how": "cycle",
+      "status": "no"
+     },
+     "SLOWLY": {
+      "how": "cycle",
+      "status": "no"
+     },
+     "DESPARATLY": {
+      "how": "cycle",
+      "status": "no"
+     },
+     "REMAINS": {
+      "how": "cycle",
+      "status": "no"
+     },
+     "ANYTHING": {
+      "how": "cycle",
+      "status": "no"
+     },
+     "EMERGED": {
+      "how": "cycle",
+      "status": "no"
+     },
+     "WITHIN": {
+      "how": "cycle",
+      "status": "no"
+     }
+    },
+    "locked": {
+     "STD-STD": {
+      "how": "covered",
+      "refs": [
+       20
+      ],
+      "nodes": 3,
+      "accepted_visits": 1,
+      "status": "yes",
+      "fixed": {
+       "1": "O",
+       "2": "C",
+       "3": "H",
+       "4": "P",
+       "5": "W",
+       "6": "N",
+       "7": "Z",
+       "8": "C",
+       "9": "O",
+       "10": "Z",
+       "11": "D",
+       "12": "Z",
+       "13": "A",
+       "14": "T",
+       "15": "N",
+       "16": "A",
+       "17": "G",
+       "18": "A",
+       "19": "A",
+       "20": "P",
+       "21": "O",
+       "35": "N",
+       "36": "O",
+       "37": "J",
+       "38": "I",
+       "39": "O",
+       "40": "Q",
+       "41": "B",
+       "42": "T",
+       "43": "S",
+       "44": "T",
+       "45": "L",
+       "46": "C",
+       "47": "L",
+       "48": "B",
+       "49": "P",
+       "50": "E",
+       "51": "P",
+       "52": "J",
+       "53": "T",
+       "54": "F",
+       "55": "A",
+       "56": "V",
+       "57": "H",
+       "58": "F",
+       "59": "J",
+       "60": "H",
+       "61": "A",
+       "62": "A",
+       "63": "A",
+       "75": "J",
+       "76": "D",
+       "77": "U",
+       "78": "C",
+       "79": "L",
+       "80": "S",
+       "81": "P",
+       "82": "J",
+       "83": "C",
+       "84": "V",
+       "85": "H",
+       "86": "D",
+       "87": "H",
+       "88": "X",
+       "89": "S",
+       "90": "D",
+       "91": "G",
+       "92": "D",
+       "93": "L",
+       "94": "C",
+       "95": "Y",
+       "96": "E",
+       "97": "Z"
+      }
+     },
+     "STD-KRYPTOS": {
+      "how": "cycle",
+      "status": "no"
+     },
+     "KRYPTOS-STD": {
+      "how": "plain",
+      "status": "no"
+     },
+     "KRYPTOS-KRYPTOS": {
+      "how": "cycle",
+      "status": "no"
+     }
+    },
+    "shared": {
+     "how": "covered",
+     "trials": 23,
+     "status": "yes",
+     "refs": [
+      21
+     ]
+    },
+    "tests": {
+     "36O": {
+      "how": "covered",
+      "trials": 15,
+      "status": "yes",
+      "refs": [
+       22
+      ]
+     },
+     "36I": {
+      "how": "covered",
+      "trials": 3,
+      "status": "yes",
+      "refs": [
+       23
+      ]
+     },
+     "42N": {
+      "status": "no",
+      "how": "latin_labels"
+     },
+     "45IN": {
+      "status": "no",
+      "how": "latin_labels"
+     },
+     "45HA": {
+      "status": "no",
+      "how": "latin_labels"
+     },
+     "45RA": {
+      "status": "no",
+      "how": "latin_labels"
+     }
+    }
+   }
+  },
+  "mix_actual": {
+   "cipher": "KBSREQZGSJSLDQKTEDTDAFLRVQQPRNGKSSOHWXKSBUAWWKTBAINLOZWZIUAUXFTNYPVTTMZFPKOGFKHLJBCRCWGOJKUOUIIUB",
+   "secret": null,
+   "front": {
+    "free": {
+     "how": "covered",
+     "refs": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "trials": 80,
+     "status": "yes",
+     "fixed": {
+      "9": "S"
+     },
+     "hits": [],
+     "misses": [],
+     "equal": [
+      [
+       9,
+       24
+      ],
+      [
+       9,
+       33
+      ],
+      [
+       15,
+       39
+      ],
+      [
+       22,
+       31
+      ],
+      [
+       23,
+       32
+      ],
+      [
+       24,
+       33
+      ],
+      [
+       25,
+       29
+      ],
+      [
+       25,
+       34
+      ],
+      [
+       29,
+       34
+      ],
+      [
+       42,
+       58
+      ],
+      [
+       42,
+       96
+      ],
+      [
+       43,
+       59
+      ],
+      [
+       48,
+       82
+      ],
+      [
+       57,
+       95
+      ],
+      [
+       58,
+       96
+      ]
+     ],
+     "pending_equal": []
+    },
+    "outputs": {
+     "STD": {
+      "how": "covered",
+      "refs": [
+       6,
+       7,
+       8,
+       9
+      ],
+      "nodes": 128,
+      "accepted_visits": 3,
+      "status": "yes",
+      "fixed": {
+       "9": "S",
+       "47": "T",
+       "90": "A"
+      },
+      "hits": [],
+      "misses": []
+     },
+     "KRYPTOS": {
+      "how": "tag",
+      "status": "no"
+     },
+     "PALIMPSEST": {
+      "how": "tag",
+      "status": "no"
+     },
+     "ABSCISSA": {
+      "how": "known",
+      "status": "no"
+     },
+     "BETWEEN": {
+      "how": "tag",
+      "status": "no"
+     },
+     "SUBTLE": {
+      "how": "tag",
+      "status": "no"
+     },
+     "SHADING": {
+      "how": "tag",
+      "status": "no"
+     },
+     "IQLUSION": {
+      "how": "tag",
+      "status": "no"
+     },
+     "NUANCE": {
+      "how": "tag",
+      "status": "no"
+     },
+     "ABSENCE": {
+      "how": "tag",
+      "status": "no"
+     },
+     "TOTALLY": {
+      "how": "tag",
+      "status": "no"
+     },
+     "INVISIBLE": {
+      "how": "tag",
+      "status": "no"
+     },
+     "POSSIBLE": {
+      "how": "tag",
+      "status": "no"
+     },
+     "SECONDS": {
+      "how": "tag",
+      "status": "no"
+     },
+     "MINUTES": {
+      "how": "tag",
+      "status": "no"
+     },
+     "DEGREES": {
+      "how": "tag",
+      "status": "no"
+     },
+     "SLOWLY": {
+      "how": "tag",
+      "status": "no"
+     },
+     "DESPARATLY": {
+      "how": "tag",
+      "status": "no"
+     },
+     "REMAINS": {
+      "how": "tag",
+      "status": "no"
+     },
+     "ANYTHING": {
+      "how": "tag",
+      "status": "no"
+     },
+     "EMERGED": {
+      "how": "tag",
+      "status": "no"
+     },
+     "WITHIN": {
+      "how": "tag",
+      "status": "no"
+     }
+    },
+    "locked": {
+     "STD-STD": {
+      "how": "plain",
+      "status": "no"
+     },
+     "STD-KRYPTOS": {
+      "how": "plain",
+      "status": "no"
+     },
+     "KRYPTOS-STD": {
+      "how": "plain",
+      "status": "no"
+     },
+     "KRYPTOS-KRYPTOS": {
+      "how": "plain",
+      "status": "no"
+     }
+    },
+    "shared": {
+     "how": "linear",
+     "trials": 0,
+     "status": "no"
+    }
+   },
+   "all": {
+    "free": {
+     "how": "covered",
+     "refs": [
+      10,
+      11,
+      12,
+      13,
+      14
+     ],
+     "trials": 38,
+     "status": "yes",
+     "fixed": {
+      "4": "S",
+      "9": "S"
+     },
+     "equal": [
+      [
+       4,
+       9
+      ],
+      [
+       4,
+       24
+      ],
+      [
+       4,
+       33
+      ],
+      [
+       9,
+       24
+      ],
+      [
+       9,
+       33
+      ],
+      [
+       15,
+       39
+      ],
+      [
+       22,
+       31
+      ],
+      [
+       22,
+       65
+      ],
+      [
+       23,
+       32
+      ],
+      [
+       24,
+       33
+      ],
+      [
+       25,
+       29
+      ],
+      [
+       25,
+       34
+      ],
+      [
+       26,
+       69
+      ],
+      [
+       27,
+       72
+      ],
+      [
+       28,
+       66
+      ],
+      [
+       29,
+       34
+      ],
+      [
+       31,
+       65
+      ],
+      [
+       42,
+       58
+      ],
+      [
+       42,
+       96
+      ],
+      [
+       43,
+       59
+      ],
+      [
+       48,
+       82
+      ],
+      [
+       57,
+       95
+      ],
+      [
+       58,
+       96
+      ],
+      [
+       67,
+       71
+      ],
+      [
+       70,
+       73
+      ]
+     ],
+     "pending_equal": []
+    },
+    "outputs": {
+     "STD": {
+      "how": "known",
+      "status": "no"
+     },
+     "KRYPTOS": {
+      "how": "tag",
+      "status": "no"
+     },
+     "PALIMPSEST": {
+      "how": "tag",
+      "status": "no"
+     },
+     "ABSCISSA": {
+      "how": "tag",
+      "status": "no"
+     },
+     "BETWEEN": {
+      "how": "known",
+      "status": "no"
+     },
+     "SUBTLE": {
+      "how": "tag",
+      "status": "no"
+     },
+     "SHADING": {
+      "how": "tag",
+      "status": "no"
+     },
+     "IQLUSION": {
+      "how": "tag",
+      "status": "no"
+     },
+     "NUANCE": {
+      "how": "known",
+      "status": "no"
+     },
+     "ABSENCE": {
+      "how": "tag",
+      "status": "no"
+     },
+     "TOTALLY": {
+      "how": "known",
+      "status": "no"
+     },
+     "INVISIBLE": {
+      "how": "tag",
+      "status": "no"
+     },
+     "POSSIBLE": {
+      "how": "tag",
+      "status": "no"
+     },
+     "SECONDS": {
+      "how": "tag",
+      "status": "no"
+     },
+     "MINUTES": {
+      "how": "tag",
+      "status": "no"
+     },
+     "DEGREES": {
+      "how": "tag",
+      "status": "no"
+     },
+     "SLOWLY": {
+      "how": "tag",
+      "status": "no"
+     },
+     "DESPARATLY": {
+      "how": "known",
+      "status": "no"
+     },
+     "REMAINS": {
+      "how": "tag",
+      "status": "no"
+     },
+     "ANYTHING": {
+      "how": "tag",
+      "status": "no"
+     },
+     "EMERGED": {
+      "how": "tag",
+      "status": "no"
+     },
+     "WITHIN": {
+      "how": "tag",
+      "status": "no"
+     }
+    },
+    "locked": {
+     "STD-STD": {
+      "how": "plain",
+      "status": "no"
+     },
+     "STD-KRYPTOS": {
+      "how": "plain",
+      "status": "no"
+     },
+     "KRYPTOS-STD": {
+      "how": "plain",
+      "status": "no"
+     },
+     "KRYPTOS-KRYPTOS": {
+      "how": "plain",
+      "status": "no"
+     }
+    },
+    "shared": {
+     "how": "linear",
+     "trials": 0,
+     "status": "no"
+    },
+    "tests": {
+     "36O": {
+      "how": "covered",
+      "trials": 26,
+      "status": "yes",
+      "refs": [
+       15
+      ]
+     },
+     "36I": {
+      "how": "covered",
+      "trials": 10,
+      "status": "yes",
+      "refs": [
+       16
+      ]
+     },
+     "42N": {
+      "how": "covered",
+      "trials": 1,
+      "status": "yes",
+      "refs": [
+       17
+      ]
+     },
+     "45IN": {
+      "how": "covered",
+      "trials": 7,
+      "status": "yes",
+      "refs": [
+       18
+      ]
+     },
+     "45HA": {
+      "how": "covered",
+      "trials": 5,
+      "status": "yes",
+      "refs": [
+       19
+      ]
+     },
+     "45RA": {
+      "how": "covered",
+      "trials": 6,
+      "status": "yes",
+      "refs": [
+       20
+      ]
+     }
+    }
+   }
+  },
+  "mix_output": {
+   "cipher": "BOPSZOJCDPTQXLOLMRLUBFHIUMMZMISIPBOQCBAEVRFVEJUQAYJSNSQQWAIAIXLUKZUXVDUFAUMZBPAMXOLMEVLQSAQYKLKJS",
+   "secret": null,
+   "front": {
+    "free": {
+     "how": "covered",
+     "refs": [
+      1,
+      2,
+      3,
+      4
+     ],
+     "trials": 25,
+     "status": "yes",
+     "fixed": {
+      "75": "O",
+      "76": "R"
+     },
+     "hits": [],
+     "misses": [],
+     "equal": [
+      [
+       4,
+       52
+      ],
+      [
+       12,
+       36
+      ],
+      [
+       18,
+       42
+      ],
+      [
+       19,
+       63
+      ],
+      [
+       19,
+       87
+      ],
+      [
+       20,
+       64
+      ],
+      [
+       22,
+       31
+      ],
+      [
+       23,
+       32
+      ],
+      [
+       24,
+       33
+      ],
+      [
+       25,
+       29
+      ],
+      [
+       25,
+       34
+      ],
+      [
+       27,
+       75
+      ],
+      [
+       28,
+       76
+      ],
+      [
+       29,
+       34
+      ],
+      [
+       47,
+       71
+      ],
+      [
+       49,
+       73
+      ],
+      [
+       58,
+       60
+      ],
+      [
+       59,
+       61
+      ],
+      [
+       63,
+       87
+      ]
+     ],
+     "pending_equal": []
+    },
+    "outputs": {
+     "STD": {
+      "how": "covered",
+      "refs": [
+       5,
+       6,
+       7
+      ],
+      "nodes": 55,
+      "accepted_visits": 2,
+      "status": "yes",
+      "fixed": {
+       "75": "O",
+       "76": "R"
+      },
+      "hits": [],
+      "misses": []
+     },
+     "KRYPTOS": {
+      "how": "tag",
+      "status": "no"
+     },
+     "PALIMPSEST": {
+      "how": "exhaustive",
+      "refs": [],
+      "nodes": 365,
+      "accepted_visits": 0,
+      "status": "no"
+     },
+     "ABSCISSA": {
+      "how": "exhaustive",
+      "refs": [
+       8,
+       9,
+       10,
+       11
+      ],
+      "nodes": 210529,
+      "accepted_visits": 102,
+      "status": "yes",
+      "fixed": {
+       "10": "E",
+       "44": "T",
+       "45": "O",
+       "55": "O",
+       "75": "O",
+       "76": "R",
+       "77": "S",
+       "82": "S",
+       "83": "S",
+       "86": "T",
+       "95": "T"
+      },
+      "hits": [],
+      "misses": []
+     },
+     "BETWEEN": {
+      "how": "tag",
+      "status": "no"
+     },
+     "SUBTLE": {
+      "how": "tag",
+      "status": "no"
+     },
+     "SHADING": {
+      "how": "tag",
+      "status": "no"
+     },
+     "IQLUSION": {
+      "how": "exhaustive",
+      "refs": [],
+      "nodes": 521,
+      "accepted_visits": 0,
+      "status": "no"
+     },
+     "NUANCE": {
+      "how": "tag",
+      "status": "no"
+     },
+     "ABSENCE": {
+      "how": "exhaustive",
+      "refs": [],
+      "nodes": 8347,
+      "accepted_visits": 0,
+      "status": "no"
+     },
+     "TOTALLY": {
+      "how": "tag",
+      "status": "no"
+     },
+     "INVISIBLE": {
+      "how": "tag",
+      "status": "no"
+     },
+     "POSSIBLE": {
+      "how": "tag",
+      "status": "no"
+     },
+     "SECONDS": {
+      "how": "tag",
+      "status": "no"
+     },
+     "MINUTES": {
+      "how": "exhaustive",
+      "refs": [],
+      "nodes": 209,
+      "accepted_visits": 0,
+      "status": "no"
+     },
+     "DEGREES": {
+      "how": "tag",
+      "status": "no"
+     },
+     "SLOWLY": {
+      "how": "tag",
+      "status": "no"
+     },
+     "DESPARATLY": {
+      "how": "tag",
+      "status": "no"
+     },
+     "REMAINS": {
+      "how": "tag",
+      "status": "no"
+     },
+     "ANYTHING": {
+      "how": "tag",
+      "status": "no"
+     },
+     "EMERGED": {
+      "how": "tag",
+      "status": "no"
+     },
+     "WITHIN": {
+      "how": "tag",
+      "status": "no"
+     }
+    },
+    "locked": {
+     "STD-STD": {
+      "how": "exhaustive",
+      "refs": [],
+      "nodes": 2,
+      "accepted_visits": 0,
+      "status": "no"
+     },
+     "STD-KRYPTOS": {
+      "how": "tag",
+      "status": "no"
+     },
+     "KRYPTOS-STD": {
+      "how": "exhaustive",
+      "refs": [],
+      "nodes": 2,
+      "accepted_visits": 0,
+      "status": "no"
+     },
+     "KRYPTOS-KRYPTOS": {
+      "how": "tag",
+      "status": "no"
+     }
+    },
+    "shared": {
+     "how": "units_yes",
+     "trials": 0,
+     "status": "yes",
+     "nodes": 2241,
+     "refs": [
+      12
+     ]
+    }
+   },
+   "all": {
+    "free": {
+     "how": "covered",
+     "refs": [
+      13,
+      14,
+      15,
+      16
+     ],
+     "trials": 15,
+     "status": "yes",
+     "fixed": {
+      "20": "B",
+      "47": "L",
+      "49": "C",
+      "75": "O",
+      "76": "R"
+     },
+     "equal": [
+      [
+       4,
+       52
+      ],
+      [
+       12,
+       36
+      ],
+      [
+       18,
+       42
+      ],
+      [
+       19,
+       63
+      ],
+      [
+       19,
+       87
+      ],
+      [
+       20,
+       64
+      ],
+      [
+       22,
+       31
+      ],
+      [
+       22,
+       65
+      ],
+      [
+       23,
+       32
+      ],
+      [
+       24,
+       33
+      ],
+      [
+       25,
+       29
+      ],
+      [
+       25,
+       34
+      ],
+      [
+       26,
+       69
+      ],
+      [
+       27,
+       72
+      ],
+      [
+       27,
+       75
+      ],
+      [
+       28,
+       66
+      ],
+      [
+       28,
+       76
+      ],
+      [
+       29,
+       34
+      ],
+      [
+       31,
+       65
+      ],
+      [
+       47,
+       67
+      ],
+      [
+       47,
+       71
+      ],
+      [
+       49,
+       70
+      ],
+      [
+       49,
+       73
+      ],
+      [
+       58,
+       60
+      ],
+      [
+       59,
+       61
+      ],
+      [
+       63,
+       87
+      ],
+      [
+       66,
+       76
+      ],
+      [
+       67,
+       71
+      ],
+      [
+       70,
+       73
+      ],
+      [
+       72,
+       75
+      ]
+     ],
+     "pending_equal": []
+    },
+    "outputs": {
+     "STD": {
+      "how": "covered",
+      "refs": [
+       17,
+       18,
+       19
+      ],
+      "nodes": 128,
+      "accepted_visits": 2,
+      "status": "yes",
+      "fixed": {
+       "3": "S",
+       "20": "B",
+       "47": "L",
+       "49": "C",
+       "55": "C",
+       "75": "O",
+       "76": "R"
+      }
+     },
+     "KRYPTOS": {
+      "how": "tag",
+      "status": "no"
+     },
+     "PALIMPSEST": {
+      "how": "tag",
+      "status": "no"
+     },
+     "ABSCISSA": {
+      "how": "tag",
+      "status": "no"
+     },
+     "BETWEEN": {
+      "how": "tag",
+      "status": "no"
+     },
+     "SUBTLE": {
+      "how": "tag",
+      "status": "no"
+     },
+     "SHADING": {
+      "how": "tag",
+      "status": "no"
+     },
+     "IQLUSION": {
+      "how": "tag",
+      "status": "no"
+     },
+     "NUANCE": {
+      "how": "tag",
+      "status": "no"
+     },
+     "ABSENCE": {
+      "how": "tag",
+      "status": "no"
+     },
+     "TOTALLY": {
+      "how": "tag",
+      "status": "no"
+     },
+     "INVISIBLE": {
+      "how": "tag",
+      "status": "no"
+     },
+     "POSSIBLE": {
+      "how": "tag",
+      "status": "no"
+     },
+     "SECONDS": {
+      "how": "tag",
+      "status": "no"
+     },
+     "MINUTES": {
+      "how": "tag",
+      "status": "no"
+     },
+     "DEGREES": {
+      "how": "tag",
+      "status": "no"
+     },
+     "SLOWLY": {
+      "how": "tag",
+      "status": "no"
+     },
+     "DESPARATLY": {
+      "how": "tag",
+      "status": "no"
+     },
+     "REMAINS": {
+      "how": "tag",
+      "status": "no"
+     },
+     "ANYTHING": {
+      "how": "tag",
+      "status": "no"
+     },
+     "EMERGED": {
+      "how": "tag",
+      "status": "no"
+     },
+     "WITHIN": {
+      "how": "tag",
+      "status": "no"
+     }
+    },
+    "locked": {
+     "STD-STD": {
+      "how": "plain",
+      "status": "no"
+     },
+     "STD-KRYPTOS": {
+      "how": "plain",
+      "status": "no"
+     },
+     "KRYPTOS-STD": {
+      "how": "plain",
+      "status": "no"
+     },
+     "KRYPTOS-KRYPTOS": {
+      "how": "plain",
+      "status": "no"
+     }
+    },
+    "shared": {
+     "how": "sat_yes",
+     "trials": 0,
+     "status": "yes",
+     "nodes": 1000000,
+     "refs": [
+      20
+     ]
+    },
+    "tests": {
+     "36O": {
+      "status": "no",
+      "how": "latin_parity"
+     },
+     "36I": {
+      "status": "no",
+      "how": "latin_parity"
+     },
+     "42N": {
+      "status": "no",
+      "how": "latin_parity"
+     },
+     "45IN": {
+      "status": "no",
+      "how": "latin_parity"
+     },
+     "45HA": {
+      "status": "no",
+      "how": "latin_parity"
+     },
+     "45RA": {
+      "status": "no",
+      "how": "latin_parity"
+     }
+    }
+   }
+  },
+  "mix_shared": {
+   "cipher": "NISNVXIQVFKPZXUYNQNVDUXICBRLUXBUVNCKUKXUGXXRGQSRSIMDGBZDIJWDDWJRLLOCISIELYMNRSQSKDPJMDMXXJTVSITGU",
+   "secret": null,
+   "front": {
+    "free": {
+     "how": "covered",
+     "refs": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "trials": 75,
+     "status": "yes",
+     "fixed": {
+      "6": "H",
+      "9": "S"
+     },
+     "hits": [],
+     "misses": [],
+     "equal": [
+      [
+       2,
+       50
+      ],
+      [
+       2,
+       94
+      ],
+      [
+       4,
+       76
+      ],
+      [
+       6,
+       30
+      ],
+      [
+       9,
+       24
+      ],
+      [
+       9,
+       33
+      ],
+      [
+       17,
+       19
+      ],
+      [
+       20,
+       92
+      ],
+      [
+       22,
+       31
+      ],
+      [
+       23,
+       32
+      ],
+      [
+       24,
+       33
+      ],
+      [
+       25,
+       29
+      ],
+      [
+       25,
+       34
+      ],
+      [
+       29,
+       34
+      ],
+      [
+       42,
+       88
+      ],
+      [
+       43,
+       89
+      ],
+      [
+       49,
+       93
+      ],
+      [
+       50,
+       94
+      ],
+      [
+       51,
+       75
+      ],
+      [
+       51,
+       85
+      ],
+      [
+       52,
+       86
+      ],
+      [
+       75,
+       85
+      ]
+     ],
+     "pending_equal": []
+    },
+    "outputs": {
+     "STD": {
+      "how": "covered",
+      "refs": [
+       6,
+       7,
+       8,
+       9
+      ],
+      "nodes": 101,
+      "accepted_visits": 3,
+      "status": "yes",
+      "fixed": {
+       "6": "H",
+       "7": "N",
+       "9": "S"
+      },
+      "hits": [],
+      "misses": []
+     },
+     "KRYPTOS": {
+      "how": "tag",
+      "status": "no"
+     },
+     "PALIMPSEST": {
+      "how": "exhaustive",
+      "refs": [],
+      "nodes": 521,
+      "accepted_visits": 0,
+      "status": "no"
+     },
+     "ABSCISSA": {
+      "how": "tag",
+      "status": "no"
+     },
+     "BETWEEN": {
+      "how": "tag",
+      "status": "no"
+     },
+     "SUBTLE": {
+      "how": "tag",
+      "status": "no"
+     },
+     "SHADING": {
+      "how": "tag",
+      "status": "no"
+     },
+     "IQLUSION": {
+      "how": "exhaustive",
+      "refs": [],
+      "nodes": 27,
+      "accepted_visits": 0,
+      "status": "no"
+     },
+     "NUANCE": {
+      "how": "exhaustive",
+      "refs": [],
+      "nodes": 105,
+      "accepted_visits": 0,
+      "status": "no"
+     },
+     "ABSENCE": {
+      "how": "tag",
+      "status": "no"
+     },
+     "TOTALLY": {
+      "how": "tag",
+      "status": "no"
+     },
+     "INVISIBLE": {
+      "how": "exhaustive",
+      "refs": [],
+      "nodes": 313,
+      "accepted_visits": 0,
+      "status": "no"
+     },
+     "POSSIBLE": {
+      "how": "tag",
+      "status": "no"
+     },
+     "SECONDS": {
+      "how": "tag",
+      "status": "no"
+     },
+     "MINUTES": {
+      "how": "tag",
+      "status": "no"
+     },
+     "DEGREES": {
+      "how": "tag",
+      "status": "no"
+     },
+     "SLOWLY": {
+      "how": "exhaustive",
+      "refs": [],
+      "nodes": 339,
+      "accepted_visits": 0,
+      "status": "no"
+     },
+     "DESPARATLY": {
+      "how": "tag",
+      "status": "no"
+     },
+     "REMAINS": {
+      "how": "exhaustive",
+      "refs": [],
+      "nodes": 937,
+      "accepted_visits": 0,
+      "status": "no"
+     },
+     "ANYTHING": {
+      "how": "tag",
+      "status": "no"
+     },
+     "EMERGED": {
+      "how": "tag",
+      "status": "no"
+     },
+     "WITHIN": {
+      "how": "tag",
+      "status": "no"
+     }
+    },
+    "locked": {
+     "STD-STD": {
+      "how": "plain",
+      "status": "no"
+     },
+     "STD-KRYPTOS": {
+      "how": "tag",
+      "status": "no"
+     },
+     "KRYPTOS-STD": {
+      "how": "plain",
+      "status": "no"
+     },
+     "KRYPTOS-KRYPTOS": {
+      "how": "tag",
+      "status": "no"
+     }
+    },
+    "shared": {
+     "how": "covered",
+     "trials": 27,
+     "status": "yes",
+     "refs": [
+      10
+     ]
+    }
+   },
+   "all": {
+    "free": {
+     "how": "covered",
+     "refs": [
+      11,
+      12,
+      13,
+      14
+     ],
+     "trials": 64,
+     "status": "yes",
+     "fixed": {
+      "6": "H",
+      "9": "S"
+     },
+     "equal": [
+      [
+       2,
+       50
+      ],
+      [
+       2,
+       94
+      ],
+      [
+       4,
+       76
+      ],
+      [
+       6,
+       30
+      ],
+      [
+       9,
+       24
+      ],
+      [
+       9,
+       33
+      ],
+      [
+       14,
+       42
+      ],
+      [
+       14,
+       88
+      ],
+      [
+       17,
+       19
+      ],
+      [
+       20,
+       92
+      ],
+      [
+       22,
+       31
+      ],
+      [
+       22,
+       65
+      ],
+      [
+       23,
+       32
+      ],
+      [
+       24,
+       33
+      ],
+      [
+       25,
+       29
+      ],
+      [
+       25,
+       34
+      ],
+      [
+       26,
+       69
+      ],
+      [
+       27,
+       72
+      ],
+      [
+       28,
+       66
+      ],
+      [
+       29,
+       34
+      ],
+      [
+       31,
+       65
+      ],
+      [
+       42,
+       88
+      ],
+      [
+       43,
+       89
+      ],
+      [
+       49,
+       93
+      ],
+      [
+       50,
+       94
+      ],
+      [
+       51,
+       75
+      ],
+      [
+       51,
+       85
+      ],
+      [
+       52,
+       86
+      ],
+      [
+       67,
+       71
+      ],
+      [
+       70,
+       73
+      ],
+      [
+       75,
+       85
+      ]
+     ],
+     "pending_equal": []
+    },
+    "outputs": {
+     "STD": {
+      "how": "cycle",
+      "status": "no"
+     },
+     "KRYPTOS": {
+      "how": "cycle",
+      "status": "no"
+     },
+     "PALIMPSEST": {
+      "how": "cycle",
+      "status": "no"
+     },
+     "ABSCISSA": {
+      "how": "cycle",
+      "status": "no"
+     },
+     "BETWEEN": {
+      "how": "cycle",
+      "status": "no"
+     },
+     "SUBTLE": {
+      "how": "cycle",
+      "status": "no"
+     },
+     "SHADING": {
+      "how": "cycle",
+      "status": "no"
+     },
+     "IQLUSION": {
+      "how": "cycle",
+      "status": "no"
+     },
+     "NUANCE": {
+      "how": "cycle",
+      "status": "no"
+     },
+     "ABSENCE": {
+      "how": "cycle",
+      "status": "no"
+     },
+     "TOTALLY": {
+      "how": "cycle",
+      "status": "no"
+     },
+     "INVISIBLE": {
+      "how": "cycle",
+      "status": "no"
+     },
+     "POSSIBLE": {
+      "how": "cycle",
+      "status": "no"
+     },
+     "SECONDS": {
+      "how": "cycle",
+      "status": "no"
+     },
+     "MINUTES": {
+      "how": "cycle",
+      "status": "no"
+     },
+     "DEGREES": {
+      "how": "cycle",
+      "status": "no"
+     },
+     "SLOWLY": {
+      "how": "cycle",
+      "status": "no"
+     },
+     "DESPARATLY": {
+      "how": "tag",
+      "status": "no"
+     },
+     "REMAINS": {
+      "how": "cycle",
+      "status": "no"
+     },
+     "ANYTHING": {
+      "how": "cycle",
+      "status": "no"
+     },
+     "EMERGED": {
+      "how": "cycle",
+      "status": "no"
+     },
+     "WITHIN": {
+      "how": "cycle",
+      "status": "no"
+     }
+    },
+    "locked": {
+     "STD-STD": {
+      "how": "cycle",
+      "status": "no"
+     },
+     "STD-KRYPTOS": {
+      "how": "cycle",
+      "status": "no"
+     },
+     "KRYPTOS-STD": {
+      "how": "cycle",
+      "status": "no"
+     },
+     "KRYPTOS-KRYPTOS": {
+      "how": "cycle",
+      "status": "no"
+     }
+    },
+    "shared": {
+     "how": "covered",
+     "trials": 4,
+     "status": "yes",
+     "refs": [
+      15
+     ]
+    },
+    "tests": {
+     "36O": {
+      "how": "covered",
+      "trials": 4,
+      "status": "yes",
+      "refs": [
+       16
+      ]
+     },
+     "36I": {
+      "how": "covered",
+      "trials": 5,
+      "status": "yes",
+      "refs": [
+       17
+      ]
+     },
+     "42N": {
+      "how": "covered",
+      "trials": 21,
+      "status": "yes",
+      "refs": [
+       18
+      ]
+     },
+     "45IN": {
+      "status": "no",
+      "how": "latin_parity"
+     },
+     "45HA": {
+      "how": "covered",
+      "trials": 1,
+      "status": "yes",
+      "refs": [
+       19
+      ]
+     },
+     "45RA": {
+      "how": "covered",
+      "trials": 1,
+      "status": "yes",
+      "refs": [
+       20
+      ]
+     }
+    }
+   }
+  }
+ }
+}

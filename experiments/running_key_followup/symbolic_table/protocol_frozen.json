@@ -1,0 +1,153 @@
+{
+  "frozen_at": "2026-12-07T10:04:29",
+  "k4_ciphertext": "OBKRUOXOGHULBSOLIFBBWFLRVQQPRNGKSSOTWTQSJQSSEKZZWATJKLUDIAWINFBNYPVTTMZFPKWGDKZXTJCDIGKUHUAUEKCAR",
+  "k4_sha256": "eea813570c7f1fd3b34674e47b5c3da8948026f5cefee612a0b38ffaa515ceab",
+  "primary_mode": "vig",
+  "secondary_modes": [
+    "beau",
+    "var"
+  ],
+  "max_threads": 2,
+  "max_nodes_joint": 2000000,
+  "max_nodes_joint_retry": 20000000,
+  "max_nodes_bc": 100000,
+  "max_nodes_dom": 50000,
+  "corpora": {
+    "k3_breach_passage": {
+      "name": "k3_breach_passage",
+      "length": 3000,
+      "windows": 2904,
+      "sha256": "0b3323aba81476c3ab03d06e22c0dcf8eca2400dd076de112e76f34fb35a24dd",
+      "head32": "LEDDOORWAYALMOSTANEXACTREPLICAOF",
+      "tail32": "SURELYNEVERBEFOREINTHEWHOLEHISTO"
+    },
+    "artwork_k123_pt": {
+      "name": "artwork_k123_pt",
+      "length": 768,
+      "windows": 672,
+      "sha256": "082846e341365021dbd30c11c4633e7415e1d4c8d8dbe314ccf94f5c7a3abfcb",
+      "head32": "BETWEENSUBTLESHADINGANDTHEABSENC",
+      "tail32": "EDFROMTHEMISTXCANYOUSEEANYTHINGQ"
+    },
+    "artwork_k2_pt": {
+      "name": "artwork_k2_pt",
+      "length": 369,
+      "windows": 273,
+      "sha256": "e01a5b04efc848817fac0245a8028a6387553191afc8e39ecb8d4ae3d8a09d76",
+      "head32": "ITWASTOTALLYINVISIBLEHOWSTHATPOS",
+      "tail32": "UTESFORTYFOURSECONDSWESTIDBYROWS"
+    },
+    "artwork_k3_pt": {
+      "name": "artwork_k3_pt",
+      "length": 336,
+      "windows": 240,
+      "sha256": "ea07f4ff5bc4ffcf6cd2a3e33263d25543ea81d1089ed9a413021d75db46aafc",
+      "head32": "SLOWLYDESPARATLYSLOWLYTHEREMAINS",
+      "tail32": "EDFROMTHEMISTXCANYOUSEEANYTHINGQ"
+    },
+    "artwork_k2_ct": {
+      "name": "artwork_k2_ct",
+      "length": 369,
+      "windows": 273,
+      "sha256": "4118a78c60a6335c30c7fc2946f6c71fd6c2828fd550ea647c3b713313c0f9ff",
+      "head32": "VFPJUDEEHZWETZYVGWHKKQETGFQJNCEG",
+      "tail32": "PDQUMEBEDMHDAFMJGZNUPLGEWJLLAETG"
+    },
+    "artwork_k3_ct": {
+      "name": "artwork_k3_ct",
+      "length": 336,
+      "windows": 240,
+      "sha256": "db8807dfc8354a42dc2f52aed3f0b54ac938873372c6b504b4c8d69fdfc85c35",
+      "head32": "ENDYAHROHNLSRHEOCPTEOIBIDYSHNAIA",
+      "tail32": "MFEUHEECDMRIPFEIMEHNLSSTTRTVDOHW"
+    },
+    "carter_vol1_full": {
+      "name": "carter_vol1_full",
+      "length": 261680,
+      "windows": 261584,
+      "sha256": "c92f284252490b67dac39e16fba6e769da249e4ed683f9126869491cd1726073",
+      "head32": "DEDICATIONWITHTHEFULLSYMPATHYOFM",
+      "tail32": "PXFLXXIXEXAMPLESOFTHEKINGSGLOVES"
+    },
+    "smith_1923_full": {
+      "name": "smith_1923_full",
+      "length": 102002,
+      "windows": 101906,
+      "sha256": "314e581babfe3be17521f922dab4ef8c7435cc01170355a7be23f13071199629",
+      "head32": "PRODUCEDBYMFRROBERTTONSINGANDTHE",
+      "tail32": "OFAKHNATONTOMATCHACTUALBOOKTITLE"
+    },
+    "smith_1923_3k": {
+      "name": "smith_1923_3k",
+      "length": 3000,
+      "windows": 2904,
+      "sha256": "8394c2848355fe4d78009af71d0de14144cf9546c846f6cd8995b1d6a98a4bdc",
+      "head32": "PRODUCEDBYMFRROBERTTONSINGANDTHE",
+      "tail32": "ACTUALTOMBANDITSCONTENTSTHESEPAR"
+    },
+    "pg120_261k": {
+      "name": "pg120_261k",
+      "length": 261680,
+      "windows": 261584,
+      "sha256": "c007ee276084862753bfc41bb452957ec433dd747263c175a6be5907de833514",
+      "head32": "TREASUREISLANDBYROBERTLOUISSTEVE",
+      "tail32": "ISAWHIMHEWASBRAVEANDNOMISTAKEATL"
+    },
+    "pg120_3k": {
+      "name": "pg120_3k",
+      "length": 3000,
+      "windows": 2904,
+      "sha256": "36e6f092d500b7da9b1b8e9cb62e97d0e36572fa8f618b279821dd853a8b6715",
+      "head32": "TREASUREISLANDBYROBERTLOUISSTEVE",
+      "tail32": "EMOREWASTHEPITYWELLTHENSAIDHETHI"
+    },
+    "pg36_261k": {
+      "name": "pg36_261k",
+      "length": 261680,
+      "windows": 261584,
+      "sha256": "62b403a9319d437151ca750abda40e49f5e322b6b6cb38011abc81a68431c4b8",
+      "head32": "THEWAROFTHEWORLDSBYHGWELLSBUTWHO",
+      "tail32": "NONEISFORTHCOMINGTHERESULTSOFANA"
+    },
+    "pg36_3k": {
+      "name": "pg36_3k",
+      "length": 3000,
+      "windows": 2904,
+      "sha256": "89917ea1254b10e2e3717df1a52e6a368ac40ffc22aebd11bc31ebaaf475384b",
+      "head32": "THEWAROFTHEWORLDSBYHGWELLSBUTWHO",
+      "tail32": "UCHMOREATTENUATEDTHANOURSITSOCEA"
+    },
+    "pg84_261k": {
+      "name": "pg84_261k",
+      "length": 261680,
+      "windows": 261584,
+      "sha256": "51822f158c3fbc04424609c8b1a95dcbdfa5bf32f0cb26729369450bb9c0dfcf",
+      "head32": "FRANKENSTEINORTHEMODERNPROMETHEU",
+      "tail32": "LACEISVERYSHOCKINGTOYOUCANIDOANY"
+    },
+    "pg84_3k": {
+      "name": "pg84_3k",
+      "length": 3000,
+      "windows": 2904,
+      "sha256": "e3d59e8c66448baa8993c21bdad770cb71ef1f15a0ddaf89d1de7d1cb905fb13",
+      "head32": "FRANKENSTEINORTHEMODERNPROMETHEU",
+      "tail32": "HEMINCREASEDTHATREGRETWHICHIHADF"
+    },
+    "pg1661_261k": {
+      "name": "pg1661_261k",
+      "length": 261680,
+      "windows": 261584,
+      "sha256": "0e911346a28b5fb29497299c377f5f6d758efeee1787766d2a60d40cb7ea5c79",
+      "head32": "THEADVENTURESOFSHERLOCKHOLMESBYA",
+      "tail32": "EDDRAUGHTIWILLGOWHENIHAVEHADMYSA"
+    },
+    "pg1661_3k": {
+      "name": "pg1661_3k",
+      "length": 3000,
+      "windows": 2904,
+      "sha256": "01448bfd57d97a9c11dfbdabff208138af96061e7be7171a74ba43fcdec0ab43",
+      "head32": "THEADVENTURESOFSHERLOCKHOLMESBYA",
+      "tail32": "SATWORKAGAINHEHADRISENOUTOFHISDR"
+    }
+  }
+}

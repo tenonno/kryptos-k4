@@ -1,0 +1,42 @@
+{
+  "counts": {
+    "examples": 54,
+    "real": 19,
+    "planted": 6
+  },
+  "levels": [
+    36111500,
+    39270081
+  ],
+  "start": 117,
+  "higher_excluded": {
+    "single": {
+      "1": true,
+      "2": true
+    },
+    "adjacent": {
+      "1": true,
+      "2": true,
+      "3": true,
+      "4": true
+    },
+    "joint": {
+      "1": true,
+      "2": true,
+      "3": true,
+      "4": true
+    },
+    "kryptos": {
+      "1": true,
+      "2": true
+    },
+    "double": {
+      "threshold": true,
+      "all": true
+    },
+    "triple": {
+      "threshold": true,
+      "all": true
+    }
+  }
+}

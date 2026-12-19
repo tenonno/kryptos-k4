@@ -1,0 +1,4088 @@
+{
+  "seed": 16136,
+  "shuffles": 9999,
+  "real": {
+    "outer": {
+      "value": 17.654758,
+      "ties": 48,
+      "nodes": 7853,
+      "untrained": [
+        46,
+        53
+      ]
+    },
+    "center": -77.064761,
+    "median": -48.44732,
+    "rank": 9859,
+    "p": 0.9859,
+    "all": {
+      "value": -20.86446,
+      "ties": 6,
+      "nodes": 12991,
+      "untrained": []
+    },
+    "passed": false,
+    "forecast": "OMLANFOY?",
+    "trained": {
+      "plaintext": "ISTOGIMGNHISHVLXOGDAREASTNORTHEASTYOOUMLANFOYZRMOMIKZEYAMMOEAUSBERLINCLOCKSTHEMHASPLYCARTHYOUHFOR",
+      "input": "ECJUQVGBXDNLISORPMKWZTYHFA",
+      "output": "ABCDEFGHIJKLMNOPQRSTUVWXYZ",
+      "starts": [
+        2,
+        14,
+        15,
+        3,
+        14,
+        2,
+        6,
+        8,
+        22
+      ],
+      "steps": [
+        8,
+        20,
+        9,
+        1,
+        25,
+        1,
+        23,
+        12,
+        3
+      ],
+      "first_column": 1,
+      "first_row_shift": 0,
+      "operation": "add",
+      "direction": "forward"
+    },
+    "upper": {
+      "plaintext": "ISTOFIGFNHISHPLYOFWAREASTNORTHEASTDOOMGLANXODURGOGIKUEDAGGOEAMSBERLINCLOCKSTHEGHASJLDCARTHDOMHXOR",
+      "input": "ECQMVPFBYWNLISORJGKZUTDHXA",
+      "output": "ABCDEFGHIJKLMNOPQRSTUVWXYZ",
+      "starts": [
+        2,
+        14,
+        15,
+        3,
+        14,
+        2,
+        6,
+        8,
+        22
+      ],
+      "steps": [
+        8,
+        20,
+        9,
+        1,
+        25,
+        1,
+        23,
+        12,
+        3
+      ],
+      "first_column": 1,
+      "first_row_shift": 0,
+      "operation": "add",
+      "direction": "forward"
+    }
+  },
+  "reference": {
+    "center": [
+      11.643875,
+      42.482541,
+      40.575359,
+      38.395367,
+      47.558727,
+      31.601423,
+      42.575791,
+      35.120763,
+      24.779169,
+      47.21298,
+      38.40832,
+      45.538813,
+      34.014786,
+      15.556819,
+      42.167876,
+      49.111972,
+      27.186839,
+      35.122742,
+      40.656274,
+      32.886001,
+      38.821039,
+      41.453088,
+      39.440283,
+      37.110268,
+      34.787934,
+      37.864877,
+      29.893331,
+      36.206012,
+      30.104036,
+      34.856003,
+      39.279981,
+      45.125857,
+      41.374201,
+      25.949022,
+      33.942497,
+      33.185035,
+      25.447094,
+      34.484972,
+      28.437613,
+      34.911343,
+      21.565782,
+      45.592693,
+      39.968696,
+      37.677054,
+      37.932701,
+      16.199606,
+      41.3795,
+      38.104764
+    ],
+    "all": [
+      39.270081,
+      93.594022,
+      96.26122,
+      87.27047,
+      91.395712,
+      97.032052,
+      94.4226,
+      91.878117,
+      79.652156,
+      94.746595,
+      84.741539,
+      98.024253,
+      82.358351,
+      62.073869,
+      107.726636,
+      108.187067,
+      81.902357,
+      66.399022,
+      98.75889,
+      88.603288,
+      74.304076,
+      103.276578,
+      81.13458,
+      107.21654,
+      87.962364,
+      80.037735,
+      71.55718,
+      101.826574,
+      76.160246,
+      100.945605,
+      93.544127,
+      96.473911,
+      93.943136,
+      84.318839,
+      105.425495,
+      83.787762,
+      72.145318,
+      77.773443,
+      77.694315,
+      99.422663,
+      71.823447,
+      109.672925,
+      75.428806,
+      94.190248,
+      94.003705,
+      65.803022,
+      91.525136,
+      100.471335
+    ]
+  },
+  "controls": [
+    {
+      "outer": {
+        "value": 36.319004,
+        "ties": 40320,
+        "nodes": 7,
+        "untrained": [
+          45
+        ]
+      },
+      "center": -6.205889,
+      "median": -47.235241,
+      "rank": 2,
+      "p": 0.0002,
+      "all": {
+        "value": 46.163775,
+        "ties": 5040,
+        "nodes": 143,
+        "untrained": []
+      },
+      "passed": false,
+      "forecast": "DHERAND?R",
+      "source": "small",
+      "excerpt": "pair_00_p0",
+      "hits": 25
+    },
+    {
+      "outer": {
+        "value": 51.111481,
+        "ties": 3628800,
+        "nodes": 4,
+        "untrained": [
+          43,
+          49,
+          50,
+          52,
+          58,
+          61
+        ]
+      },
+      "center": -23.97307,
+      "median": -49.075338,
+      "rank": 161,
+      "p": 0.0161,
+      "all": {
+        "value": 93.594022,
+        "ties": 720,
+        "nodes": 13,
+        "untrained": []
+      },
+      "passed": false,
+      "forecast": "OEMAN?BEV",
+      "source": "small",
+      "excerpt": "pair_00_p1",
+      "hits": 23
+    },
+    {
+      "outer": {
+        "value": 55.719921,
+        "ties": 5040,
+        "nodes": 7,
+        "untrained": [
+          47
+        ]
+      },
+      "center": 22.191181,
+      "median": -45.885973,
+      "rank": 1,
+      "p": 0.0001,
+      "all": {
+        "value": 96.29528,
+        "ties": 720,
+        "nodes": 8,
+        "untrained": []
+      },
+      "passed": true,
+      "forecast": "ODASIFTHE",
+      "source": "small",
+      "excerpt": "pair_01_p0",
+      "hits": 28
+    },
+    {
+      "outer": {
+        "value": 53.874762,
+        "ties": 5040,
+        "nodes": 17,
+        "untrained": [
+          55,
+          59,
+          61
+        ]
+      },
+      "center": -11.490563,
+      "median": -47.411766,
+      "rank": 7,
+      "p": 0.0007,
+      "all": {
+        "value": 87.27047,
+        "ties": 24,
+        "nodes": 40,
+        "untrained": []
+      },
+      "passed": false,
+      "forecast": "TVORGINAR",
+      "source": "small",
+      "excerpt": "pair_01_p1",
+      "hits": 23
+    },
+    {
+      "outer": {
+        "value": 20.636965,
+        "ties": 720,
+        "nodes": 66,
+        "untrained": [
+          48,
+          50
+        ]
+      },
+      "center": -24.098196,
+      "median": -47.962134,
+      "rank": 193,
+      "p": 0.0193,
+      "all": {
+        "value": 0.285788,
+        "ties": 96,
+        "nodes": 496,
+        "untrained": []
+      },
+      "passed": false,
+      "forecast": "WGEHASRFN",
+      "source": "small",
+      "excerpt": "pair_02_p0",
+      "hits": 20
+    },
+    {
+      "outer": {
+        "value": 66.459244,
+        "ties": 40320,
+        "nodes": 7,
+        "untrained": [
+          36,
+          45
+        ]
+      },
+      "center": 18.552464,
+      "median": -47.045358,
+      "rank": 1,
+      "p": 0.0001,
+      "all": {
+        "value": 101.242513,
+        "ties": 720,
+        "nodes": 8,
+        "untrained": []
+      },
+      "passed": true,
+      "forecast": "?NTHETO?W",
+      "source": "small",
+      "excerpt": "pair_02_p1",
+      "hits": 27
+    },
+    {
+      "outer": {
+        "value": 52.926373,
+        "ties": 40320,
+        "nodes": 14,
+        "untrained": [
+          44
+        ]
+      },
+      "center": -12.368272,
+      "median": -48.37821,
+      "rank": 6,
+      "p": 0.0006,
+      "all": {
+        "value": 95.004933,
+        "ties": 5040,
+        "nodes": 10,
+        "untrained": []
+      },
+      "passed": false,
+      "forecast": "AAMSTH?ST",
+      "source": "small",
+      "excerpt": "pair_03_p0",
+      "hits": 26
+    },
+    {
+      "outer": {
+        "value": 56.757354,
+        "ties": 362880,
+        "nodes": 5,
+        "untrained": [
+          61
+        ]
+      },
+      "center": 21.220543,
+      "median": -47.367812,
+      "rank": 1,
+      "p": 0.0001,
+      "all": {
+        "value": 91.878117,
+        "ties": 40320,
+        "nodes": 6,
+        "untrained": []
+      },
+      "passed": true,
+      "forecast": "AENOWWENT",
+      "source": "small",
+      "excerpt": "pair_03_p1",
+      "hits": 28
+    },
+    {
+      "outer": {
+        "value": 54.872987,
+        "ties": 362880,
+        "nodes": 5,
+        "untrained": [
+          39,
+          54,
+          56,
+          61
+        ]
+      },
+      "center": -20.946685,
+      "median": -47.999399,
+      "rank": 77,
+      "p": 0.0077,
+      "all": {
+        "value": 80.206799,
+        "ties": 720,
+        "nodes": 8,
+        "untrained": []
+      },
+      "passed": false,
+      "forecast": "A?ORONESO",
+      "source": "small",
+      "excerpt": "pair_04_p0",
+      "hits": 25
+    },
+    {
+      "outer": {
+        "value": 47.667939,
+        "ties": 362880,
+        "nodes": 19,
+        "untrained": [
+          37,
+          56
+        ]
+      },
+      "center": 14.778514,
+      "median": -48.785766,
+      "rank": 1,
+      "p": 0.0001,
+      "all": {
+        "value": 94.880919,
+        "ties": 5040,
+        "nodes": 12,
+        "untrained": []
+      },
+      "passed": true,
+      "forecast": "LOGETHERF",
+      "source": "small",
+      "excerpt": "pair_04_p1",
+      "hits": 27
+    },
+    {
+      "outer": {
+        "value": 25.429458,
+        "ties": 5040,
+        "nodes": 10,
+        "untrained": [
+          45,
+          50
+        ]
+      },
+      "center": 3.855195,
+      "median": -49.687608,
+      "rank": 1,
+      "p": 0.0001,
+      "all": {
+        "value": 52.413848,
+        "ties": 120,
+        "nodes": 62,
+        "untrained": []
+      },
+      "passed": false,
+      "forecast": "SFLIMAN?C",
+      "source": "small",
+      "excerpt": "pair_05_p0",
+      "hits": 22
+    },
+    {
+      "outer": {
+        "value": 52.48544,
+        "ties": 3628800,
+        "nodes": 4,
+        "untrained": [
+          35,
+          36,
+          41,
+          44,
+          45,
+          50,
+          60
+        ]
+      },
+      "center": -21.293255,
+      "median": -47.751388,
+      "rank": 99,
+      "p": 0.0099,
+      "all": {
+        "value": 98.024253,
+        "ties": 120,
+        "nodes": 32,
+        "untrained": []
+      },
+      "passed": false,
+      "forecast": "?AN?IN??E",
+      "source": "small",
+      "excerpt": "pair_05_p1",
+      "hits": 22
+    },
+    {
+      "outer": {
+        "value": 52.720138,
+        "ties": 120,
+        "nodes": 156,
+        "untrained": []
+      },
+      "center": 22.847154,
+      "median": -46.789672,
+      "rank": 1,
+      "p": 0.0001,
+      "all": {
+        "value": 82.358351,
+        "ties": 120,
+        "nodes": 54,
+        "untrained": []
+      },
+      "passed": true,
+      "forecast": "DDNEARLUY",
+      "source": "small",
+      "excerpt": "pair_06_p0",
+      "hits": 26
+    },
+    {
+      "outer": {
+        "value": 50.166791,
+        "ties": 40320,
+        "nodes": 28,
+        "untrained": [
+          42,
+          43,
+          46
+        ]
+      },
+      "center": 7.31797,
+      "median": -47.444237,
+      "rank": 1,
+      "p": 0.0001,
+      "all": {
+        "value": 79.014692,
+        "ties": 120,
+        "nodes": 336,
+        "untrained": []
+      },
+      "passed": false,
+      "forecast": "FALL??UR?",
+      "source": "small",
+      "excerpt": "pair_06_p1",
+      "hits": 26
+    },
+    {
+      "outer": {
+        "value": 65.55876,
+        "ties": 720,
+        "nodes": 9,
+        "untrained": [
+          47
+        ]
+      },
+      "center": 24.848136,
+      "median": -47.881831,
+      "rank": 1,
+      "p": 0.0001,
+      "all": {
+        "value": 107.726636,
+        "ties": 120,
+        "nodes": 10,
+        "untrained": []
+      },
+      "passed": true,
+      "forecast": "NTHEDATEO",
+      "source": "small",
+      "excerpt": "pair_07_p0",
+      "hits": 28
+    },
+    {
+      "outer": {
+        "value": 61.851913,
+        "ties": 5040,
+        "nodes": 7,
+        "untrained": []
+      },
+      "center": 49.111972,
+      "median": -49.083521,
+      "rank": 1,
+      "p": 0.0001,
+      "all": {
+        "value": 110.963885,
+        "ties": 5040,
+        "nodes": 7,
+        "untrained": []
+      },
+      "passed": true,
+      "forecast": "IANDIKNOW",
+      "source": "small",
+      "excerpt": "pair_07_p1",
+      "hits": 29
+    },
+    {
+      "outer": {
+        "value": 56.261951,
+        "ties": 720,
+        "nodes": 58,
+        "untrained": [
+          41,
+          46
+        ]
+      },
+      "center": -13.816268,
+      "median": -48.634623,
+      "rank": 8,
+      "p": 0.0008,
+      "all": {
+        "value": 81.902357,
+        "ties": 24,
+        "nodes": 20,
+        "untrained": []
+      },
+      "passed": false,
+      "forecast": "ELI?BEMU?",
+      "source": "small",
+      "excerpt": "pair_08_p0",
+      "hits": 25
+    },
+    {
+      "outer": {
+        "value": 31.27628,
+        "ties": 40320,
+        "nodes": 8,
+        "untrained": [
+          61
+        ]
+      },
+      "center": 25.845316,
+      "median": -49.546126,
+      "rank": 1,
+      "p": 0.0001,
+      "all": {
+        "value": 66.399022,
+        "ties": 5040,
+        "nodes": 9,
+        "untrained": []
+      },
+      "passed": true,
+      "forecast": "NRWOMANSS",
+      "source": "small",
+      "excerpt": "pair_08_p1",
+      "hits": 28
+    },
+    {
+      "outer": {
+        "value": 58.341948,
+        "ties": 40320,
+        "nodes": 6,
+        "untrained": []
+      },
+      "center": 40.656274,
+      "median": -48.785972,
+      "rank": 1,
+      "p": 0.0001,
+      "all": {
+        "value": 98.998222,
+        "ties": 40320,
+        "nodes": 6,
+        "untrained": []
+      },
+      "passed": true,
+      "forecast": "CACETHEGA",
+      "source": "small",
+      "excerpt": "pair_09_p0",
+      "hits": 29
+    },
+    {
+      "outer": {
+        "value": 56.593071,
+        "ties": 40320,
+        "nodes": 7,
+        "untrained": [
+          57
+        ]
+      },
+      "center": -4.622418,
+      "median": -48.935605,
+      "rank": 1,
+      "p": 0.0001,
+      "all": {
+        "value": 88.603288,
+        "ties": 5040,
+        "nodes": 7,
+        "untrained": []
+      },
+      "passed": false,
+      "forecast": "OTERTHEAT",
+      "source": "small",
+      "excerpt": "pair_09_p1",
+      "hits": 26
+    },
+    {
+      "outer": {
+        "value": 38.215951,
+        "ties": 24,
+        "nodes": 10531,
+        "untrained": []
+      },
+      "center": 23.953151,
+      "median": -47.388458,
+      "rank": 1,
+      "p": 0.0001,
+      "all": {
+        "value": 74.304076,
+        "ties": 24,
+        "nodes": 206,
+        "untrained": []
+      },
+      "passed": true,
+      "forecast": "EDARTEPWH",
+      "source": "small",
+      "excerpt": "pair_10_p0",
+      "hits": 27
+    },
+    {
+      "outer": {
+        "value": 61.82349,
+        "ties": 40320,
+        "nodes": 6,
+        "untrained": [
+          39,
+          42
+        ]
+      },
+      "center": 25.585605,
+      "median": -47.079188,
+      "rank": 1,
+      "p": 0.0001,
+      "all": {
+        "value": 103.423223,
+        "ties": 720,
+        "nodes": 8,
+        "untrained": []
+      },
+      "passed": true,
+      "forecast": "E?LO?ERSB",
+      "source": "small",
+      "excerpt": "pair_10_p1",
+      "hits": 27
+    },
+    {
+      "outer": {
+        "value": 48.029948,
+        "ties": 362880,
+        "nodes": 5,
+        "untrained": [
+          39,
+          44,
+          54,
+          55
+        ]
+      },
+      "center": -23.582979,
+      "median": -48.268408,
+      "rank": 154,
+      "p": 0.0154,
+      "all": {
+        "value": 81.13458,
+        "ties": 720,
+        "nodes": 8,
+        "untrained": []
+      },
+      "passed": false,
+      "forecast": "T?SLEN?TH",
+      "source": "small",
+      "excerpt": "pair_11_p0",
+      "hits": 23
+    },
+    {
+      "outer": {
+        "value": 71.960218,
+        "ties": 40320,
+        "nodes": 6,
+        "untrained": [
+          49,
+          57
+        ]
+      },
+      "center": -9.271842,
+      "median": -48.047143,
+      "rank": 1,
+      "p": 0.0001,
+      "all": {
+        "value": 107.741775,
+        "ties": 720,
+        "nodes": 17,
+        "untrained": []
+      },
+      "passed": false,
+      "forecast": "GSODELAST",
+      "source": "small",
+      "excerpt": "pair_11_p1",
+      "hits": 24
+    },
+    {
+      "outer": {
+        "value": 53.17443,
+        "ties": 5040,
+        "nodes": 17,
+        "untrained": [
+          57
+        ]
+      },
+      "center": 34.787934,
+      "median": -47.744244,
+      "rank": 1,
+      "p": 0.0001,
+      "all": {
+        "value": 87.962364,
+        "ties": 720,
+        "nodes": 12,
+        "untrained": []
+      },
+      "passed": true,
+      "forecast": "LTLUGGAGE",
+      "source": "small",
+      "excerpt": "pair_12_p0",
+      "hits": 28
+    },
+    {
+      "outer": {
+        "value": -17.601499,
+        "ties": 10080,
+        "nodes": 188,
+        "untrained": [
+          36,
+          45,
+          48,
+          59
+        ]
+      },
+      "center": -38.550077,
+      "median": -46.208702,
+      "rank": 2680,
+      "p": 0.268,
+      "all": {
+        "value": -44.636768,
+        "ties": 48,
+        "nodes": 24815,
+        "untrained": []
+      },
+      "passed": false,
+      "forecast": "?XLETTU?X",
+      "source": "small",
+      "excerpt": "pair_12_p1",
+      "hits": 2
+    },
+    {
+      "outer": {
+        "value": 45.195943,
+        "ties": 40320,
+        "nodes": 10,
+        "untrained": [
+          44,
+          45,
+          47,
+          57,
+          58
+        ]
+      },
+      "center": -20.044537,
+      "median": -48.554542,
+      "rank": 65,
+      "p": 0.0065,
+      "all": {
+        "value": 71.55718,
+        "ties": 24,
+        "nodes": 254,
+        "untrained": []
+      },
+      "passed": false,
+      "forecast": "BUGHTU??O",
+      "source": "small",
+      "excerpt": "pair_13_p0",
+      "hits": 24
+    },
+    {
+      "outer": {
+        "value": 65.620562,
+        "ties": 720,
+        "nodes": 9,
+        "untrained": [
+          39,
+          55
+        ]
+      },
+      "center": 12.564071,
+      "median": -45.119233,
+      "rank": 1,
+      "p": 0.0001,
+      "all": {
+        "value": 101.826574,
+        "ties": 120,
+        "nodes": 9,
+        "untrained": []
+      },
+      "passed": true,
+      "forecast": "O?ISOMETI",
+      "source": "small",
+      "excerpt": "pair_13_p1",
+      "hits": 27
+    },
+    {
+      "outer": {
+        "value": 18.851119,
+        "ties": 362880,
+        "nodes": 27,
+        "untrained": [
+          37,
+          38,
+          39,
+          42,
+          51,
+          52,
+          54,
+          57,
+          61
+        ]
+      },
+      "center": -46.883397,
+      "median": -47.503331,
+      "rank": 4787,
+      "p": 0.4787,
+      "all": {
+        "value": 17.313338,
+        "ties": 720,
+        "nodes": 1296,
+        "untrained": []
+      },
+      "passed": false,
+      "forecast": "T?ER?REUN",
+      "source": "small",
+      "excerpt": "pair_14_p0",
+      "hits": 17
+    },
+    {
+      "outer": {
+        "value": 39.684717,
+        "ties": 5040,
+        "nodes": 7,
+        "untrained": [
+          35,
+          39,
+          60
+        ]
+      },
+      "center": -12.317034,
+      "median": -48.147976,
+      "rank": 3,
+      "p": 0.0003,
+      "all": {
+        "value": 62.586294,
+        "ties": 24,
+        "nodes": 44,
+        "untrained": []
+      },
+      "passed": false,
+      "forecast": "A?ATCAMET",
+      "source": "small",
+      "excerpt": "pair_14_p1",
+      "hits": 25
+    },
+    {
+      "outer": {
+        "value": 54.264146,
+        "ties": 5040,
+        "nodes": 9,
+        "untrained": [
+          37
+        ]
+      },
+      "center": 28.638734,
+      "median": -47.570581,
+      "rank": 1,
+      "p": 0.0001,
+      "all": {
+        "value": 93.544127,
+        "ties": 720,
+        "nodes": 14,
+        "untrained": []
+      },
+      "passed": true,
+      "forecast": "NRSTHEHAD",
+      "source": "small",
+      "excerpt": "pair_15_p0",
+      "hits": 28
+    },
+    {
+      "outer": {
+        "value": 23.78413,
+        "ties": 362880,
+        "nodes": 17,
+        "untrained": [
+          35,
+          40,
+          54,
+          56,
+          57
+        ]
+      },
+      "center": -38.028566,
+      "median": -48.215453,
+      "rank": 2030,
+      "p": 0.203,
+      "all": {
+        "value": 15.253875,
+        "ties": 24,
+        "nodes": 1048,
+        "untrained": []
+      },
+      "passed": false,
+      "forecast": "CE?EATROG",
+      "source": "small",
+      "excerpt": "pair_15_p1",
+      "hits": 12
+    },
+    {
+      "outer": {
+        "value": -3.286367,
+        "ties": 120,
+        "nodes": 1865,
+        "untrained": [
+          52,
+          54,
+          62
+        ]
+      },
+      "center": -55.957005,
+      "median": -48.512498,
+      "rank": 7217,
+      "p": 0.7217,
+      "all": {
+        "value": -42.181855,
+        "ties": 6,
+        "nodes": 69096,
+        "untrained": []
+      },
+      "passed": false,
+      "forecast": "OGHITYTGM",
+      "source": "small",
+      "excerpt": "pair_16_p0",
+      "hits": 8
+    },
+    {
+      "outer": {
+        "value": 63.132686,
+        "ties": 120,
+        "nodes": 117,
+        "untrained": [
+          60,
+          61
+        ]
+      },
+      "center": 5.162912,
+      "median": -46.587278,
+      "rank": 1,
+      "p": 0.0001,
+      "all": {
+        "value": 84.318839,
+        "ties": 24,
+        "nodes": 188,
+        "untrained": []
+      },
+      "passed": false,
+      "forecast": "UEEDINMSH",
+      "source": "small",
+      "excerpt": "pair_16_p1",
+      "hits": 26
+    },
+    {
+      "outer": {
+        "value": 71.482998,
+        "ties": 40320,
+        "nodes": 11,
+        "untrained": [
+          37,
+          42,
+          51,
+          53
+        ]
+      },
+      "center": -9.160705,
+      "median": -49.423011,
+      "rank": 1,
+      "p": 0.0001,
+      "all": {
+        "value": 105.927281,
+        "ties": 120,
+        "nodes": 27,
+        "untrained": []
+      },
+      "passed": false,
+      "forecast": "ENHI?TOPE",
+      "source": "small",
+      "excerpt": "pair_17_p0",
+      "hits": 25
+    },
+    {
+      "outer": {
+        "value": 50.602727,
+        "ties": 40320,
+        "nodes": 6,
+        "untrained": [
+          43,
+          52,
+          61
+        ]
+      },
+      "center": 9.684458,
+      "median": -48.71791,
+      "rank": 1,
+      "p": 0.0001,
+      "all": {
+        "value": 83.787762,
+        "ties": 720,
+        "nodes": 16,
+        "untrained": []
+      },
+      "passed": false,
+      "forecast": "STHAT?OOL",
+      "source": "small",
+      "excerpt": "pair_17_p1",
+      "hits": 26
+    },
+    {
+      "outer": {
+        "value": 12.955632,
+        "ties": 24,
+        "nodes": 1400,
+        "untrained": [
+          56,
+          61
+        ]
+      },
+      "center": -34.043934,
+      "median": -46.476979,
+      "rank": 1539,
+      "p": 0.1539,
+      "all": {
+        "value": -15.32945,
+        "ties": 6,
+        "nodes": 14393,
+        "untrained": []
+      },
+      "passed": false,
+      "forecast": "EKBUAJDSH",
+      "source": "small",
+      "excerpt": "pair_18_p0",
+      "hits": 16
+    },
+    {
+      "outer": {
+        "value": 52.254201,
+        "ties": 720,
+        "nodes": 99,
+        "untrained": [
+          41,
+          54
+        ]
+      },
+      "center": 7.481652,
+      "median": -49.040417,
+      "rank": 1,
+      "p": 0.0001,
+      "all": {
+        "value": 77.773443,
+        "ties": 24,
+        "nodes": 283,
+        "untrained": []
+      },
+      "passed": false,
+      "forecast": "AFI?HTHID",
+      "source": "small",
+      "excerpt": "pair_18_p1",
+      "hits": 26
+    },
+    {
+      "outer": {
+        "value": 37.269049,
+        "ties": 720,
+        "nodes": 171,
+        "untrained": [
+          38
+        ]
+      },
+      "center": 4.584512,
+      "median": -49.107775,
+      "rank": 1,
+      "p": 0.0001,
+      "all": {
+        "value": 45.780229,
+        "ties": 120,
+        "nodes": 211,
+        "untrained": []
+      },
+      "passed": false,
+      "forecast": "SCLLOFFIT",
+      "source": "small",
+      "excerpt": "pair_19_p0",
+      "hits": 23
+    },
+    {
+      "outer": {
+        "value": 64.51132,
+        "ties": 5040,
+        "nodes": 7,
+        "untrained": [
+          51,
+          53
+        ]
+      },
+      "center": 8.281584,
+      "median": -46.942113,
+      "rank": 1,
+      "p": 0.0001,
+      "all": {
+        "value": 99.422663,
+        "ties": 120,
+        "nodes": 18,
+        "untrained": []
+      },
+      "passed": false,
+      "forecast": "EASSUREDH",
+      "source": "small",
+      "excerpt": "pair_19_p1",
+      "hits": 27
+    },
+    {
+      "outer": {
+        "value": 54.582144,
+        "ties": 362880,
+        "nodes": 5,
+        "untrained": [
+          36,
+          45,
+          60
+        ]
+      },
+      "center": -19.116409,
+      "median": -46.566277,
+      "rank": 86,
+      "p": 0.0086,
+      "all": {
+        "value": 74.35364,
+        "ties": 720,
+        "nodes": 11,
+        "untrained": []
+      },
+      "passed": false,
+      "forecast": "?NSANVT?R",
+      "source": "small",
+      "excerpt": "pair_20_p0",
+      "hits": 25
+    },
+    {
+      "outer": {
+        "value": 64.080232,
+        "ties": 24,
+        "nodes": 14,
+        "untrained": []
+      },
+      "center": 45.592693,
+      "median": -49.319579,
+      "rank": 1,
+      "p": 0.0001,
+      "all": {
+        "value": 109.672925,
+        "ties": 24,
+        "nodes": 11,
+        "untrained": []
+      },
+      "passed": true,
+      "forecast": "NATMANNER",
+      "source": "small",
+      "excerpt": "pair_20_p1",
+      "hits": 29
+    },
+    {
+      "outer": {
+        "value": 37.262315,
+        "ties": 720,
+        "nodes": 26,
+        "untrained": [
+          54
+        ]
+      },
+      "center": 7.5119,
+      "median": -47.716863,
+      "rank": 1,
+      "p": 0.0001,
+      "all": {
+        "value": 67.778731,
+        "ties": 120,
+        "nodes": 26,
+        "untrained": []
+      },
+      "passed": false,
+      "forecast": "AWEREHEIS",
+      "source": "small",
+      "excerpt": "pair_21_p0",
+      "hits": 26
+    },
+    {
+      "outer": {
+        "value": 56.513194,
+        "ties": 720,
+        "nodes": 8,
+        "untrained": [
+          63
+        ]
+      },
+      "center": 37.677054,
+      "median": -49.089712,
+      "rank": 1,
+      "p": 0.0001,
+      "all": {
+        "value": 94.190248,
+        "ties": 120,
+        "nodes": 10,
+        "untrained": []
+      },
+      "passed": true,
+      "forecast": "RMILYAREF",
+      "source": "small",
+      "excerpt": "pair_21_p1",
+      "hits": 28
+    },
+    {
+      "outer": {
+        "value": 42.799845,
+        "ties": 40320,
+        "nodes": 8,
+        "untrained": [
+          48,
+          51,
+          57
+        ]
+      },
+      "center": -9.815254,
+      "median": -48.603791,
+      "rank": 4,
+      "p": 0.0004,
+      "all": {
+        "value": 70.594022,
+        "ties": 120,
+        "nodes": 42,
+        "untrained": []
+      },
+      "passed": false,
+      "forecast": "IASTUWONH",
+      "source": "small",
+      "excerpt": "pair_22_p0",
+      "hits": 24
+    },
+    {
+      "outer": {
+        "value": 49.847197,
+        "ties": 5040,
+        "nodes": 13,
+        "untrained": [
+          61
+        ]
+      },
+      "center": 16.199606,
+      "median": -48.415502,
+      "rank": 1,
+      "p": 0.0001,
+      "all": {
+        "value": 69.998119,
+        "ties": 720,
+        "nodes": 60,
+        "untrained": []
+      },
+      "passed": true,
+      "forecast": "IUTASLOWR",
+      "source": "small",
+      "excerpt": "pair_22_p1",
+      "hits": 28
+    },
+    {
+      "outer": {
+        "value": 50.145636,
+        "ties": 40320,
+        "nodes": 6,
+        "untrained": []
+      },
+      "center": 41.3795,
+      "median": -48.376474,
+      "rank": 1,
+      "p": 0.0001,
+      "all": {
+        "value": 91.525136,
+        "ties": 40320,
+        "nodes": 6,
+        "untrained": []
+      },
+      "passed": true,
+      "forecast": "KTHEMICEA",
+      "source": "small",
+      "excerpt": "pair_23_p0",
+      "hits": 29
+    },
+    {
+      "outer": {
+        "value": 62.366571,
+        "ties": 5040,
+        "nodes": 7,
+        "untrained": [
+          45,
+          52,
+          57,
+          58
+        ]
+      },
+      "center": -10.727736,
+      "median": -48.399152,
+      "rank": 7,
+      "p": 0.0007,
+      "all": {
+        "value": 100.471335,
+        "ties": 24,
+        "nodes": 18,
+        "untrained": []
+      },
+      "passed": false,
+      "forecast": "NUTIAME?T",
+      "source": "small",
+      "excerpt": "pair_23_p1",
+      "hits": 25
+    },
+    {
+      "outer": {
+        "value": 36.319004,
+        "ties": 40320,
+        "nodes": 7,
+        "untrained": [
+          45
+        ]
+      },
+      "center": -0.548,
+      "median": -47.420939,
+      "rank": 1,
+      "p": 0.0001,
+      "all": {
+        "value": 46.163775,
+        "ties": 5040,
+        "nodes": 143,
+        "untrained": []
+      },
+      "passed": false,
+      "forecast": "DHERAND?R",
+      "source": "nine",
+      "excerpt": "pair_00_p0",
+      "hits": 25
+    },
+    {
+      "outer": {
+        "value": 51.111481,
+        "ties": 3628800,
+        "nodes": 4,
+        "untrained": [
+          43,
+          49,
+          50,
+          52,
+          58,
+          61
+        ]
+      },
+      "center": -24.7346,
+      "median": -48.151976,
+      "rank": 201,
+      "p": 0.0201,
+      "all": {
+        "value": 93.594022,
+        "ties": 720,
+        "nodes": 13,
+        "untrained": []
+      },
+      "passed": false,
+      "forecast": "OEMAN?BEV",
+      "source": "nine",
+      "excerpt": "pair_00_p1",
+      "hits": 23
+    },
+    {
+      "outer": {
+        "value": 55.719921,
+        "ties": 5040,
+        "nodes": 7,
+        "untrained": [
+          47
+        ]
+      },
+      "center": 23.868592,
+      "median": -47.157354,
+      "rank": 1,
+      "p": 0.0001,
+      "all": {
+        "value": 96.29528,
+        "ties": 720,
+        "nodes": 8,
+        "untrained": []
+      },
+      "passed": true,
+      "forecast": "ODASIFTHE",
+      "source": "nine",
+      "excerpt": "pair_01_p0",
+      "hits": 28
+    },
+    {
+      "outer": {
+        "value": 53.874762,
+        "ties": 5040,
+        "nodes": 17,
+        "untrained": [
+          55,
+          59,
+          61
+        ]
+      },
+      "center": -5.389999,
+      "median": -50.747901,
+      "rank": 1,
+      "p": 0.0001,
+      "all": {
+        "value": 87.27047,
+        "ties": 24,
+        "nodes": 40,
+        "untrained": []
+      },
+      "passed": false,
+      "forecast": "TVORGINAR",
+      "source": "nine",
+      "excerpt": "pair_01_p1",
+      "hits": 23
+    },
+    {
+      "outer": {
+        "value": 10.063872,
+        "ties": 5040,
+        "nodes": 100,
+        "untrained": [
+          48,
+          50
+        ]
+      },
+      "center": -28.912353,
+      "median": -46.388283,
+      "rank": 729,
+      "p": 0.0729,
+      "all": {
+        "value": -2.562368,
+        "ties": 720,
+        "nodes": 313,
+        "untrained": []
+      },
+      "passed": false,
+      "forecast": "WNEMASRPN",
+      "source": "nine",
+      "excerpt": "pair_02_p0",
+      "hits": 20
+    },
+    {
+      "outer": {
+        "value": 66.459244,
+        "ties": 40320,
+        "nodes": 7,
+        "untrained": [
+          36,
+          45
+        ]
+      },
+      "center": 15.663418,
+      "median": -47.280415,
+      "rank": 1,
+      "p": 0.0001,
+      "all": {
+        "value": 101.242513,
+        "ties": 720,
+        "nodes": 8,
+        "untrained": []
+      },
+      "passed": true,
+      "forecast": "?NTHETO?W",
+      "source": "nine",
+      "excerpt": "pair_02_p1",
+      "hits": 27
+    },
+    {
+      "outer": {
+        "value": 52.926373,
+        "ties": 40320,
+        "nodes": 14,
+        "untrained": [
+          44
+        ]
+      },
+      "center": 4.04895,
+      "median": -46.092148,
+      "rank": 1,
+      "p": 0.0001,
+      "all": {
+        "value": 95.004933,
+        "ties": 5040,
+        "nodes": 10,
+        "untrained": []
+      },
+      "passed": false,
+      "forecast": "AAMSTH?ST",
+      "source": "nine",
+      "excerpt": "pair_03_p0",
+      "hits": 26
+    },
+    {
+      "outer": {
+        "value": 56.757354,
+        "ties": 362880,
+        "nodes": 5,
+        "untrained": [
+          61
+        ]
+      },
+      "center": 14.293037,
+      "median": -46.705885,
+      "rank": 1,
+      "p": 0.0001,
+      "all": {
+        "value": 91.878117,
+        "ties": 40320,
+        "nodes": 6,
+        "untrained": []
+      },
+      "passed": true,
+      "forecast": "AENOWWENT",
+      "source": "nine",
+      "excerpt": "pair_03_p1",
+      "hits": 28
+    },
+    {
+      "outer": {
+        "value": 54.872987,
+        "ties": 362880,
+        "nodes": 5,
+        "untrained": [
+          39,
+          54,
+          56,
+          61
+        ]
+      },
+      "center": -31.992078,
+      "median": -47.81448,
+      "rank": 922,
+      "p": 0.0922,
+      "all": {
+        "value": 80.206799,
+        "ties": 720,
+        "nodes": 8,
+        "untrained": []
+      },
+      "passed": false,
+      "forecast": "A?ORONESO",
+      "source": "nine",
+      "excerpt": "pair_04_p0",
+      "hits": 25
+    },
+    {
+      "outer": {
+        "value": 47.667939,
+        "ties": 362880,
+        "nodes": 19,
+        "untrained": [
+          37,
+          56
+        ]
+      },
+      "center": 31.446276,
+      "median": -46.849841,
+      "rank": 1,
+      "p": 0.0001,
+      "all": {
+        "value": 94.880919,
+        "ties": 5040,
+        "nodes": 12,
+        "untrained": []
+      },
+      "passed": true,
+      "forecast": "LOGETHERF",
+      "source": "nine",
+      "excerpt": "pair_04_p1",
+      "hits": 27
+    },
+    {
+      "outer": {
+        "value": 12.419602,
+        "ties": 362880,
+        "nodes": 5,
+        "untrained": [
+          45
+        ]
+      },
+      "center": 1.045549,
+      "median": -47.67896,
+      "rank": 1,
+      "p": 0.0001,
+      "all": {
+        "value": 31.157759,
+        "ties": 40320,
+        "nodes": 9,
+        "untrained": []
+      },
+      "passed": false,
+      "forecast": "SFLIMAN?C",
+      "source": "nine",
+      "excerpt": "pair_05_p0",
+      "hits": 22
+    },
+    {
+      "outer": {
+        "value": 52.48544,
+        "ties": 3628800,
+        "nodes": 4,
+        "untrained": [
+          35,
+          36,
+          41,
+          44,
+          45,
+          50,
+          60
+        ]
+      },
+      "center": -21.622586,
+      "median": -46.999991,
+      "rank": 137,
+      "p": 0.0137,
+      "all": {
+        "value": 98.024253,
+        "ties": 120,
+        "nodes": 32,
+        "untrained": []
+      },
+      "passed": false,
+      "forecast": "?AN?IN??E",
+      "source": "nine",
+      "excerpt": "pair_05_p1",
+      "hits": 22
+    },
+    {
+      "outer": {
+        "value": 52.720138,
+        "ties": 120,
+        "nodes": 156,
+        "untrained": []
+      },
+      "center": 22.847154,
+      "median": -48.756439,
+      "rank": 1,
+      "p": 0.0001,
+      "all": {
+        "value": 82.358351,
+        "ties": 120,
+        "nodes": 54,
+        "untrained": []
+      },
+      "passed": true,
+      "forecast": "DDNEARLUY",
+      "source": "nine",
+      "excerpt": "pair_06_p0",
+      "hits": 26
+    },
+    {
+      "outer": {
+        "value": 50.166791,
+        "ties": 40320,
+        "nodes": 28,
+        "untrained": [
+          42,
+          43,
+          46
+        ]
+      },
+      "center": 15.342461,
+      "median": -48.514302,
+      "rank": 1,
+      "p": 0.0001,
+      "all": {
+        "value": 79.014692,
+        "ties": 120,
+        "nodes": 336,
+        "untrained": []
+      },
+      "passed": true,
+      "forecast": "FALL??UR?",
+      "source": "nine",
+      "excerpt": "pair_06_p1",
+      "hits": 26
+    },
+    {
+      "outer": {
+        "value": 65.55876,
+        "ties": 720,
+        "nodes": 9,
+        "untrained": [
+          47
+        ]
+      },
+      "center": 25.423185,
+      "median": -49.210438,
+      "rank": 1,
+      "p": 0.0001,
+      "all": {
+        "value": 107.726636,
+        "ties": 120,
+        "nodes": 10,
+        "untrained": []
+      },
+      "passed": true,
+      "forecast": "NTHEDATEO",
+      "source": "nine",
+      "excerpt": "pair_07_p0",
+      "hits": 28
+    },
+    {
+      "outer": {
+        "value": 61.851913,
+        "ties": 5040,
+        "nodes": 7,
+        "untrained": []
+      },
+      "center": 49.111972,
+      "median": -47.640223,
+      "rank": 1,
+      "p": 0.0001,
+      "all": {
+        "value": 110.963885,
+        "ties": 5040,
+        "nodes": 7,
+        "untrained": []
+      },
+      "passed": true,
+      "forecast": "IANDIKNOW",
+      "source": "nine",
+      "excerpt": "pair_07_p1",
+      "hits": 29
+    },
+    {
+      "outer": {
+        "value": 56.261951,
+        "ties": 720,
+        "nodes": 58,
+        "untrained": [
+          41,
+          46
+        ]
+      },
+      "center": -17.188354,
+      "median": -47.808419,
+      "rank": 35,
+      "p": 0.0035,
+      "all": {
+        "value": 81.902357,
+        "ties": 24,
+        "nodes": 20,
+        "untrained": []
+      },
+      "passed": false,
+      "forecast": "ELI?BEMU?",
+      "source": "nine",
+      "excerpt": "pair_08_p0",
+      "hits": 25
+    },
+    {
+      "outer": {
+        "value": 28.450748,
+        "ties": 40320,
+        "nodes": 9,
+        "untrained": [
+          61
+        ]
+      },
+      "center": -17.759279,
+      "median": -48.721696,
+      "rank": 29,
+      "p": 0.0029,
+      "all": {
+        "value": 41.272385,
+        "ties": 5040,
+        "nodes": 22,
+        "untrained": []
+      },
+      "passed": false,
+      "forecast": "NRXOMANSS",
+      "source": "nine",
+      "excerpt": "pair_08_p1",
+      "hits": 24
+    },
+    {
+      "outer": {
+        "value": 58.341948,
+        "ties": 40320,
+        "nodes": 6,
+        "untrained": []
+      },
+      "center": 40.656274,
+      "median": -48.34201,
+      "rank": 1,
+      "p": 0.0001,
+      "all": {
+        "value": 98.998222,
+        "ties": 40320,
+        "nodes": 6,
+        "untrained": []
+      },
+      "passed": true,
+      "forecast": "CACETHEGA",
+      "source": "nine",
+      "excerpt": "pair_09_p0",
+      "hits": 29
+    },
+    {
+      "outer": {
+        "value": 56.593071,
+        "ties": 40320,
+        "nodes": 7,
+        "untrained": [
+          57
+        ]
+      },
+      "center": -9.415141,
+      "median": -45.904184,
+      "rank": 4,
+      "p": 0.0004,
+      "all": {
+        "value": 88.603288,
+        "ties": 5040,
+        "nodes": 7,
+        "untrained": []
+      },
+      "passed": false,
+      "forecast": "OTERTHEAT",
+      "source": "nine",
+      "excerpt": "pair_09_p1",
+      "hits": 26
+    },
+    {
+      "outer": {
+        "value": 8.843008,
+        "ties": 480,
+        "nodes": 1653,
+        "untrained": [
+          50,
+          51,
+          60
+        ]
+      },
+      "center": -56.355628,
+      "median": -46.98464,
+      "rank": 7648,
+      "p": 0.7648,
+      "all": {
+        "value": -22.000403,
+        "ties": 2,
+        "nodes": 193705,
+        "untrained": []
+      },
+      "passed": false,
+      "forecast": "DPITKEBSH",
+      "source": "nine",
+      "excerpt": "pair_10_p0",
+      "hits": 9
+    },
+    {
+      "outer": {
+        "value": 61.82349,
+        "ties": 40320,
+        "nodes": 6,
+        "untrained": [
+          39,
+          42
+        ]
+      },
+      "center": 25.439832,
+      "median": -46.606314,
+      "rank": 1,
+      "p": 0.0001,
+      "all": {
+        "value": 103.423223,
+        "ties": 720,
+        "nodes": 8,
+        "untrained": []
+      },
+      "passed": true,
+      "forecast": "E?LO?ERSB",
+      "source": "nine",
+      "excerpt": "pair_10_p1",
+      "hits": 27
+    },
+    {
+      "outer": {
+        "value": 48.029948,
+        "ties": 362880,
+        "nodes": 5,
+        "untrained": [
+          39,
+          44,
+          54,
+          55
+        ]
+      },
+      "center": -27.661654,
+      "median": -45.615979,
+      "rank": 648,
+      "p": 0.0648,
+      "all": {
+        "value": 81.13458,
+        "ties": 720,
+        "nodes": 8,
+        "untrained": []
+      },
+      "passed": false,
+      "forecast": "T?SLEN?TH",
+      "source": "nine",
+      "excerpt": "pair_11_p0",
+      "hits": 23
+    },
+    {
+      "outer": {
+        "value": 71.960218,
+        "ties": 40320,
+        "nodes": 6,
+        "untrained": [
+          49,
+          57
+        ]
+      },
+      "center": -25.422633,
+      "median": -47.829066,
+      "rank": 264,
+      "p": 0.0264,
+      "all": {
+        "value": 107.741775,
+        "ties": 720,
+        "nodes": 17,
+        "untrained": []
+      },
+      "passed": false,
+      "forecast": "GSODELAST",
+      "source": "nine",
+      "excerpt": "pair_11_p1",
+      "hits": 24
+    },
+    {
+      "outer": {
+        "value": 53.17443,
+        "ties": 5040,
+        "nodes": 17,
+        "untrained": [
+          57
+        ]
+      },
+      "center": 29.682515,
+      "median": -48.869921,
+      "rank": 1,
+      "p": 0.0001,
+      "all": {
+        "value": 87.962364,
+        "ties": 720,
+        "nodes": 12,
+        "untrained": []
+      },
+      "passed": true,
+      "forecast": "LTLUGGAGE",
+      "source": "nine",
+      "excerpt": "pair_12_p0",
+      "hits": 28
+    },
+    {
+      "outer": {
+        "value": 1.515789,
+        "ties": 48,
+        "nodes": 1054,
+        "untrained": [
+          38,
+          39,
+          46,
+          48,
+          49
+        ]
+      },
+      "center": -34.006196,
+      "median": -46.447395,
+      "rank": 1546,
+      "p": 0.1546,
+      "all": {
+        "value": -32.490407,
+        "ties": 2,
+        "nodes": 88861,
+        "untrained": []
+      },
+      "passed": false,
+      "forecast": "B?LRYTOR?",
+      "source": "nine",
+      "excerpt": "pair_12_p1",
+      "hits": 2
+    },
+    {
+      "outer": {
+        "value": 24.144061,
+        "ties": 5040,
+        "nodes": 18,
+        "untrained": [
+          39,
+          44,
+          45,
+          58
+        ]
+      },
+      "center": -29.998931,
+      "median": -49.378001,
+      "rank": 485,
+      "p": 0.0485,
+      "all": {
+        "value": 16.026057,
+        "ties": 24,
+        "nodes": 3331,
+        "untrained": []
+      },
+      "passed": false,
+      "forecast": "B?DHTU??O",
+      "source": "nine",
+      "excerpt": "pair_13_p0",
+      "hits": 22
+    },
+    {
+      "outer": {
+        "value": 65.620562,
+        "ties": 720,
+        "nodes": 9,
+        "untrained": [
+          39,
+          55
+        ]
+      },
+      "center": 13.479014,
+      "median": -48.172922,
+      "rank": 1,
+      "p": 0.0001,
+      "all": {
+        "value": 101.826574,
+        "ties": 120,
+        "nodes": 9,
+        "untrained": []
+      },
+      "passed": true,
+      "forecast": "O?ISOMETI",
+      "source": "nine",
+      "excerpt": "pair_13_p1",
+      "hits": 27
+    },
+    {
+      "outer": {
+        "value": 19.469802,
+        "ties": 40320,
+        "nodes": 8,
+        "untrained": [
+          37,
+          42,
+          47,
+          51,
+          57,
+          59,
+          61
+        ]
+      },
+      "center": -56.794063,
+      "median": -46.139276,
+      "rank": 7949,
+      "p": 0.7949,
+      "all": {
+        "value": 12.68022,
+        "ties": 24,
+        "nodes": 8609,
+        "untrained": []
+      },
+      "passed": false,
+      "forecast": "WFEM?REIN",
+      "source": "nine",
+      "excerpt": "pair_14_p0",
+      "hits": 12
+    },
+    {
+      "outer": {
+        "value": 66.089602,
+        "ties": 720,
+        "nodes": 8,
+        "untrained": [
+          35,
+          60
+        ]
+      },
+      "center": 14.364648,
+      "median": -47.635479,
+      "rank": 1,
+      "p": 0.0001,
+      "all": {
+        "value": 100.945605,
+        "ties": 24,
+        "nodes": 22,
+        "untrained": []
+      },
+      "passed": true,
+      "forecast": "AHATCAMET",
+      "source": "nine",
+      "excerpt": "pair_14_p1",
+      "hits": 27
+    },
+    {
+      "outer": {
+        "value": 54.264146,
+        "ties": 5040,
+        "nodes": 9,
+        "untrained": [
+          37
+        ]
+      },
+      "center": 39.279981,
+      "median": -47.510661,
+      "rank": 1,
+      "p": 0.0001,
+      "all": {
+        "value": 93.544127,
+        "ties": 720,
+        "nodes": 14,
+        "untrained": []
+      },
+      "passed": true,
+      "forecast": "NRSTHEHAD",
+      "source": "nine",
+      "excerpt": "pair_15_p0",
+      "hits": 28
+    },
+    {
+      "outer": {
+        "value": 51.348054,
+        "ties": 40320,
+        "nodes": 16,
+        "untrained": [
+          35
+        ]
+      },
+      "center": 45.125857,
+      "median": -47.0828,
+      "rank": 1,
+      "p": 0.0001,
+      "all": {
+        "value": 96.473911,
+        "ties": 5040,
+        "nodes": 57,
+        "untrained": []
+      },
+      "passed": true,
+      "forecast": "TGREATHON",
+      "source": "nine",
+      "excerpt": "pair_15_p1",
+      "hits": 28
+    },
+    {
+      "outer": {
+        "value": 24.231252,
+        "ties": 720,
+        "nodes": 192,
+        "untrained": [
+          35,
+          37,
+          38,
+          44,
+          52,
+          61
+        ]
+      },
+      "center": -76.422137,
+      "median": -45.944122,
+      "rank": 9904,
+      "p": 0.9904,
+      "all": {
+        "value": -17.583999,
+        "ties": 6,
+        "nodes": 16166,
+        "untrained": []
+      },
+      "passed": false,
+      "forecast": "OKTITI?BK",
+      "source": "nine",
+      "excerpt": "pair_16_p0",
+      "hits": 13
+    },
+    {
+      "outer": {
+        "value": 63.132686,
+        "ties": 120,
+        "nodes": 117,
+        "untrained": [
+          60,
+          61
+        ]
+      },
+      "center": 5.967554,
+      "median": -45.779653,
+      "rank": 1,
+      "p": 0.0001,
+      "all": {
+        "value": 84.318839,
+        "ties": 24,
+        "nodes": 188,
+        "untrained": []
+      },
+      "passed": false,
+      "forecast": "UEEDINMSH",
+      "source": "nine",
+      "excerpt": "pair_16_p1",
+      "hits": 26
+    },
+    {
+      "outer": {
+        "value": 71.482998,
+        "ties": 40320,
+        "nodes": 11,
+        "untrained": [
+          37,
+          42,
+          51,
+          53
+        ]
+      },
+      "center": 2.22595,
+      "median": -44.20866,
+      "rank": 1,
+      "p": 0.0001,
+      "all": {
+        "value": 105.927281,
+        "ties": 120,
+        "nodes": 27,
+        "untrained": []
+      },
+      "passed": false,
+      "forecast": "ENHI?TOPE",
+      "source": "nine",
+      "excerpt": "pair_17_p0",
+      "hits": 25
+    },
+    {
+      "outer": {
+        "value": 50.602727,
+        "ties": 40320,
+        "nodes": 6,
+        "untrained": [
+          43,
+          52,
+          61
+        ]
+      },
+      "center": -0.356178,
+      "median": -49.414281,
+      "rank": 1,
+      "p": 0.0001,
+      "all": {
+        "value": 83.787762,
+        "ties": 720,
+        "nodes": 16,
+        "untrained": []
+      },
+      "passed": false,
+      "forecast": "STHAT?OOL",
+      "source": "nine",
+      "excerpt": "pair_17_p1",
+      "hits": 26
+    },
+    {
+      "outer": {
+        "value": -21.024086,
+        "ties": 240,
+        "nodes": 402,
+        "untrained": [
+          44,
+          45,
+          55,
+          63
+        ]
+      },
+      "center": -32.486934,
+      "median": -46.377937,
+      "rank": 1227,
+      "p": 0.1227,
+      "all": {
+        "value": -40.133355,
+        "ties": 6,
+        "nodes": 31666,
+        "untrained": []
+      },
+      "passed": false,
+      "forecast": "RXZOUX??V",
+      "source": "nine",
+      "excerpt": "pair_18_p0",
+      "hits": 0
+    },
+    {
+      "outer": {
+        "value": 52.254201,
+        "ties": 720,
+        "nodes": 99,
+        "untrained": [
+          41,
+          54
+        ]
+      },
+      "center": 8.065905,
+      "median": -46.110803,
+      "rank": 1,
+      "p": 0.0001,
+      "all": {
+        "value": 77.773443,
+        "ties": 24,
+        "nodes": 283,
+        "untrained": []
+      },
+      "passed": false,
+      "forecast": "AFI?HTHID",
+      "source": "nine",
+      "excerpt": "pair_18_p1",
+      "hits": 26
+    },
+    {
+      "outer": {
+        "value": 49.256702,
+        "ties": 5040,
+        "nodes": 17,
+        "untrained": [
+          38
+        ]
+      },
+      "center": 8.903366,
+      "median": -47.22543,
+      "rank": 1,
+      "p": 0.0001,
+      "all": {
+        "value": 77.694315,
+        "ties": 720,
+        "nodes": 25,
+        "untrained": []
+      },
+      "passed": false,
+      "forecast": "SELLOWWIT",
+      "source": "nine",
+      "excerpt": "pair_19_p0",
+      "hits": 28
+    },
+    {
+      "outer": {
+        "value": 64.51132,
+        "ties": 5040,
+        "nodes": 7,
+        "untrained": [
+          51,
+          53
+        ]
+      },
+      "center": 21.111112,
+      "median": -48.57313,
+      "rank": 1,
+      "p": 0.0001,
+      "all": {
+        "value": 99.422663,
+        "ties": 120,
+        "nodes": 18,
+        "untrained": []
+      },
+      "passed": true,
+      "forecast": "EASSUREDH",
+      "source": "nine",
+      "excerpt": "pair_19_p1",
+      "hits": 27
+    },
+    {
+      "outer": {
+        "value": 54.582144,
+        "ties": 362880,
+        "nodes": 5,
+        "untrained": [
+          36,
+          45,
+          60
+        ]
+      },
+      "center": -25.776729,
+      "median": -47.854301,
+      "rank": 283,
+      "p": 0.0283,
+      "all": {
+        "value": 74.35364,
+        "ties": 720,
+        "nodes": 11,
+        "untrained": []
+      },
+      "passed": false,
+      "forecast": "?NSANVT?R",
+      "source": "nine",
+      "excerpt": "pair_20_p0",
+      "hits": 25
+    },
+    {
+      "outer": {
+        "value": 14.519559,
+        "ties": 2,
+        "nodes": 29294,
+        "untrained": [
+          37,
+          50,
+          55,
+          56,
+          58
+        ]
+      },
+      "center": -52.631776,
+      "median": -46.956678,
+      "rank": 6728,
+      "p": 0.6728,
+      "all": {
+        "value": -25.729655,
+        "ties": 1,
+        "nodes": 723823,
+        "untrained": []
+      },
+      "passed": false,
+      "forecast": "NKUCKDNEC",
+      "source": "nine",
+      "excerpt": "pair_20_p1",
+      "hits": 8
+    },
+    {
+      "outer": {
+        "value": 30.269452,
+        "ties": 362880,
+        "nodes": 5,
+        "untrained": [
+          54
+        ]
+      },
+      "center": 8.903142,
+      "median": -47.95751,
+      "rank": 1,
+      "p": 0.0001,
+      "all": {
+        "value": 44.840693,
+        "ties": 80640,
+        "nodes": 20,
+        "untrained": []
+      },
+      "passed": false,
+      "forecast": "AFEREHEIS",
+      "source": "nine",
+      "excerpt": "pair_21_p0",
+      "hits": 24
+    },
+    {
+      "outer": {
+        "value": 56.513194,
+        "ties": 720,
+        "nodes": 8,
+        "untrained": [
+          63
+        ]
+      },
+      "center": 29.082714,
+      "median": -49.940249,
+      "rank": 1,
+      "p": 0.0001,
+      "all": {
+        "value": 94.190248,
+        "ties": 120,
+        "nodes": 10,
+        "untrained": []
+      },
+      "passed": true,
+      "forecast": "RMILYAREF",
+      "source": "nine",
+      "excerpt": "pair_21_p1",
+      "hits": 28
+    },
+    {
+      "outer": {
+        "value": 45.306701,
+        "ties": 40320,
+        "nodes": 6,
+        "untrained": [
+          48
+        ]
+      },
+      "center": -7.448137,
+      "median": -44.692319,
+      "rank": 2,
+      "p": 0.0002,
+      "all": {
+        "value": 67.915943,
+        "ties": 5040,
+        "nodes": 10,
+        "untrained": []
+      },
+      "passed": false,
+      "forecast": "IISTUDONH",
+      "source": "nine",
+      "excerpt": "pair_22_p0",
+      "hits": 22
+    },
+    {
+      "outer": {
+        "value": 49.847197,
+        "ties": 5040,
+        "nodes": 13,
+        "untrained": [
+          61
+        ]
+      },
+      "center": 19.716251,
+      "median": -49.153943,
+      "rank": 1,
+      "p": 0.0001,
+      "all": {
+        "value": 69.998119,
+        "ties": 720,
+        "nodes": 60,
+        "untrained": []
+      },
+      "passed": true,
+      "forecast": "IUTASLOWR",
+      "source": "nine",
+      "excerpt": "pair_22_p1",
+      "hits": 28
+    },
+    {
+      "outer": {
+        "value": 50.145636,
+        "ties": 40320,
+        "nodes": 6,
+        "untrained": []
+      },
+      "center": 41.3795,
+      "median": -48.20082,
+      "rank": 1,
+      "p": 0.0001,
+      "all": {
+        "value": 91.525136,
+        "ties": 40320,
+        "nodes": 6,
+        "untrained": []
+      },
+      "passed": true,
+      "forecast": "KTHEMICEA",
+      "source": "nine",
+      "excerpt": "pair_23_p0",
+      "hits": 29
+    },
+    {
+      "outer": {
+        "value": 62.366571,
+        "ties": 5040,
+        "nodes": 7,
+        "untrained": [
+          45,
+          52,
+          57,
+          58
+        ]
+      },
+      "center": -13.591812,
+      "median": -48.05618,
+      "rank": 8,
+      "p": 0.0008,
+      "all": {
+        "value": 100.471335,
+        "ties": 24,
+        "nodes": 18,
+        "untrained": []
+      },
+      "passed": false,
+      "forecast": "NUTIAME?T",
+      "source": "nine",
+      "excerpt": "pair_23_p1",
+      "hits": 25
+    },
+    {
+      "outer": {
+        "value": 15.714827,
+        "ties": 5040,
+        "nodes": 59,
+        "untrained": [
+          45
+        ]
+      },
+      "center": -10.831147,
+      "median": -49.377109,
+      "rank": 2,
+      "p": 0.0002,
+      "all": {
+        "value": 14.970368,
+        "ties": 720,
+        "nodes": 194,
+        "untrained": []
+      },
+      "passed": false,
+      "forecast": "KHERAND?R",
+      "source": "sixteen",
+      "excerpt": "pair_00_p0",
+      "hits": 23
+    },
+    {
+      "outer": {
+        "value": 51.111481,
+        "ties": 3628800,
+        "nodes": 4,
+        "untrained": [
+          43,
+          49,
+          50,
+          52,
+          58,
+          61
+        ]
+      },
+      "center": -1.214328,
+      "median": -50.623548,
+      "rank": 1,
+      "p": 0.0001,
+      "all": {
+        "value": 93.594022,
+        "ties": 720,
+        "nodes": 13,
+        "untrained": []
+      },
+      "passed": false,
+      "forecast": "OEMAN?BEV",
+      "source": "sixteen",
+      "excerpt": "pair_00_p1",
+      "hits": 23
+    },
+    {
+      "outer": {
+        "value": 55.719921,
+        "ties": 5040,
+        "nodes": 7,
+        "untrained": [
+          47
+        ]
+      },
+      "center": 28.16149,
+      "median": -51.510477,
+      "rank": 1,
+      "p": 0.0001,
+      "all": {
+        "value": 96.29528,
+        "ties": 720,
+        "nodes": 8,
+        "untrained": []
+      },
+      "passed": true,
+      "forecast": "ODASIFTHE",
+      "source": "sixteen",
+      "excerpt": "pair_01_p0",
+      "hits": 28
+    },
+    {
+      "outer": {
+        "value": 53.874762,
+        "ties": 5040,
+        "nodes": 17,
+        "untrained": [
+          55,
+          59,
+          61
+        ]
+      },
+      "center": -7.926399,
+      "median": -50.8827,
+      "rank": 2,
+      "p": 0.0002,
+      "all": {
+        "value": 87.27047,
+        "ties": 24,
+        "nodes": 40,
+        "untrained": []
+      },
+      "passed": false,
+      "forecast": "TVORGINAR",
+      "source": "sixteen",
+      "excerpt": "pair_01_p1",
+      "hits": 23
+    },
+    {
+      "outer": {
+        "value": 12.857885,
+        "ties": 5040,
+        "nodes": 75,
+        "untrained": [
+          41,
+          45,
+          62
+        ]
+      },
+      "center": -36.443225,
+      "median": -48.093367,
+      "rank": 1739,
+      "p": 0.1739,
+      "all": {
+        "value": 17.539151,
+        "ties": 24,
+        "nodes": 136,
+        "untrained": []
+      },
+      "passed": false,
+      "forecast": "PPE?ASR?M",
+      "source": "sixteen",
+      "excerpt": "pair_02_p0",
+      "hits": 21
+    },
+    {
+      "outer": {
+        "value": 66.459244,
+        "ties": 40320,
+        "nodes": 7,
+        "untrained": [
+          36,
+          45
+        ]
+      },
+      "center": 9.683744,
+      "median": -48.780927,
+      "rank": 1,
+      "p": 0.0001,
+      "all": {
+        "value": 101.242513,
+        "ties": 720,
+        "nodes": 8,
+        "untrained": []
+      },
+      "passed": false,
+      "forecast": "?NTHETO?W",
+      "source": "sixteen",
+      "excerpt": "pair_02_p1",
+      "hits": 27
+    },
+    {
+      "outer": {
+        "value": 52.926373,
+        "ties": 40320,
+        "nodes": 14,
+        "untrained": [
+          44
+        ]
+      },
+      "center": 4.04895,
+      "median": -46.846906,
+      "rank": 1,
+      "p": 0.0001,
+      "all": {
+        "value": 95.004933,
+        "ties": 5040,
+        "nodes": 10,
+        "untrained": []
+      },
+      "passed": false,
+      "forecast": "AAMSTH?ST",
+      "source": "sixteen",
+      "excerpt": "pair_03_p0",
+      "hits": 26
+    },
+    {
+      "outer": {
+        "value": 56.757354,
+        "ties": 362880,
+        "nodes": 5,
+        "untrained": [
+          61
+        ]
+      },
+      "center": 14.293037,
+      "median": -48.145078,
+      "rank": 1,
+      "p": 0.0001,
+      "all": {
+        "value": 91.878117,
+        "ties": 40320,
+        "nodes": 6,
+        "untrained": []
+      },
+      "passed": true,
+      "forecast": "AENOWWENT",
+      "source": "sixteen",
+      "excerpt": "pair_03_p1",
+      "hits": 28
+    },
+    {
+      "outer": {
+        "value": 54.872987,
+        "ties": 362880,
+        "nodes": 5,
+        "untrained": [
+          39,
+          54,
+          56,
+          61
+        ]
+      },
+      "center": -2.199561,
+      "median": -50.176643,
+      "rank": 1,
+      "p": 0.0001,
+      "all": {
+        "value": 80.206799,
+        "ties": 720,
+        "nodes": 8,
+        "untrained": []
+      },
+      "passed": false,
+      "forecast": "A?ORONESO",
+      "source": "sixteen",
+      "excerpt": "pair_04_p0",
+      "hits": 25
+    },
+    {
+      "outer": {
+        "value": 47.667939,
+        "ties": 362880,
+        "nodes": 19,
+        "untrained": [
+          37,
+          56
+        ]
+      },
+      "center": 20.136419,
+      "median": -49.87946,
+      "rank": 1,
+      "p": 0.0001,
+      "all": {
+        "value": 94.880919,
+        "ties": 5040,
+        "nodes": 12,
+        "untrained": []
+      },
+      "passed": true,
+      "forecast": "LOGETHERF",
+      "source": "sixteen",
+      "excerpt": "pair_04_p1",
+      "hits": 27
+    },
+    {
+      "outer": {
+        "value": 46.333219,
+        "ties": 362880,
+        "nodes": 5,
+        "untrained": [
+          45
+        ]
+      },
+      "center": 12.675268,
+      "median": -50.619716,
+      "rank": 1,
+      "p": 0.0001,
+      "all": {
+        "value": 84.741539,
+        "ties": 40320,
+        "nodes": 6,
+        "untrained": []
+      },
+      "passed": true,
+      "forecast": "SFLIVIN?C",
+      "source": "sixteen",
+      "excerpt": "pair_05_p0",
+      "hits": 28
+    },
+    {
+      "outer": {
+        "value": 52.48544,
+        "ties": 3628800,
+        "nodes": 4,
+        "untrained": [
+          35,
+          36,
+          41,
+          44,
+          45,
+          50,
+          60
+        ]
+      },
+      "center": -27.000871,
+      "median": -49.427267,
+      "rank": 256,
+      "p": 0.0256,
+      "all": {
+        "value": 98.024253,
+        "ties": 120,
+        "nodes": 32,
+        "untrained": []
+      },
+      "passed": false,
+      "forecast": "?AN?IN??E",
+      "source": "sixteen",
+      "excerpt": "pair_05_p1",
+      "hits": 22
+    },
+    {
+      "outer": {
+        "value": 52.720138,
+        "ties": 120,
+        "nodes": 156,
+        "untrained": []
+      },
+      "center": 22.847154,
+      "median": -49.26833,
+      "rank": 1,
+      "p": 0.0001,
+      "all": {
+        "value": 82.358351,
+        "ties": 120,
+        "nodes": 54,
+        "untrained": []
+      },
+      "passed": true,
+      "forecast": "DDNEARLUY",
+      "source": "sixteen",
+      "excerpt": "pair_06_p0",
+      "hits": 26
+    },
+    {
+      "outer": {
+        "value": 50.166791,
+        "ties": 40320,
+        "nodes": 28,
+        "untrained": [
+          42,
+          43,
+          46
+        ]
+      },
+      "center": 7.757481,
+      "median": -48.706316,
+      "rank": 1,
+      "p": 0.0001,
+      "all": {
+        "value": 79.014692,
+        "ties": 120,
+        "nodes": 336,
+        "untrained": []
+      },
+      "passed": false,
+      "forecast": "FALL??UR?",
+      "source": "sixteen",
+      "excerpt": "pair_06_p1",
+      "hits": 26
+    },
+    {
+      "outer": {
+        "value": 65.55876,
+        "ties": 720,
+        "nodes": 9,
+        "untrained": [
+          47
+        ]
+      },
+      "center": 24.992455,
+      "median": -50.318445,
+      "rank": 1,
+      "p": 0.0001,
+      "all": {
+        "value": 107.726636,
+        "ties": 120,
+        "nodes": 10,
+        "untrained": []
+      },
+      "passed": true,
+      "forecast": "NTHEDATEO",
+      "source": "sixteen",
+      "excerpt": "pair_07_p0",
+      "hits": 28
+    },
+    {
+      "outer": {
+        "value": 61.851913,
+        "ties": 5040,
+        "nodes": 7,
+        "untrained": []
+      },
+      "center": 49.111972,
+      "median": -48.620284,
+      "rank": 1,
+      "p": 0.0001,
+      "all": {
+        "value": 110.963885,
+        "ties": 5040,
+        "nodes": 7,
+        "untrained": []
+      },
+      "passed": true,
+      "forecast": "IANDIKNOW",
+      "source": "sixteen",
+      "excerpt": "pair_07_p1",
+      "hits": 29
+    },
+    {
+      "outer": {
+        "value": 56.261951,
+        "ties": 720,
+        "nodes": 58,
+        "untrained": [
+          41,
+          46
+        ]
+      },
+      "center": -16.795213,
+      "median": -49.119971,
+      "rank": 20,
+      "p": 0.002,
+      "all": {
+        "value": 81.902357,
+        "ties": 24,
+        "nodes": 20,
+        "untrained": []
+      },
+      "passed": false,
+      "forecast": "ELI?BEMU?",
+      "source": "sixteen",
+      "excerpt": "pair_08_p0",
+      "hits": 25
+    },
+    {
+      "outer": {
+        "value": 31.27628,
+        "ties": 40320,
+        "nodes": 8,
+        "untrained": [
+          61
+        ]
+      },
+      "center": 22.017739,
+      "median": -48.583678,
+      "rank": 1,
+      "p": 0.0001,
+      "all": {
+        "value": 66.399022,
+        "ties": 5040,
+        "nodes": 9,
+        "untrained": []
+      },
+      "passed": true,
+      "forecast": "NRWOMANSS",
+      "source": "sixteen",
+      "excerpt": "pair_08_p1",
+      "hits": 28
+    },
+    {
+      "outer": {
+        "value": 58.341948,
+        "ties": 40320,
+        "nodes": 6,
+        "untrained": []
+      },
+      "center": 40.656274,
+      "median": -47.177825,
+      "rank": 1,
+      "p": 0.0001,
+      "all": {
+        "value": 98.998222,
+        "ties": 40320,
+        "nodes": 6,
+        "untrained": []
+      },
+      "passed": true,
+      "forecast": "CACETHEGA",
+      "source": "sixteen",
+      "excerpt": "pair_09_p0",
+      "hits": 29
+    },
+    {
+      "outer": {
+        "value": 56.593071,
+        "ties": 40320,
+        "nodes": 7,
+        "untrained": [
+          57
+        ]
+      },
+      "center": 3.209716,
+      "median": -52.155436,
+      "rank": 1,
+      "p": 0.0001,
+      "all": {
+        "value": 88.603288,
+        "ties": 5040,
+        "nodes": 7,
+        "untrained": []
+      },
+      "passed": false,
+      "forecast": "OTERTHEAT",
+      "source": "sixteen",
+      "excerpt": "pair_09_p1",
+      "hits": 26
+    },
+    {
+      "outer": {
+        "value": 38.215951,
+        "ties": 24,
+        "nodes": 10531,
+        "untrained": []
+      },
+      "center": 23.953151,
+      "median": -46.913002,
+      "rank": 1,
+      "p": 0.0001,
+      "all": {
+        "value": 74.304076,
+        "ties": 24,
+        "nodes": 206,
+        "untrained": []
+      },
+      "passed": true,
+      "forecast": "EDARTEPWH",
+      "source": "sixteen",
+      "excerpt": "pair_10_p0",
+      "hits": 27
+    },
+    {
+      "outer": {
+        "value": 61.82349,
+        "ties": 40320,
+        "nodes": 6,
+        "untrained": [
+          39,
+          42
+        ]
+      },
+      "center": 30.357197,
+      "median": -49.364219,
+      "rank": 1,
+      "p": 0.0001,
+      "all": {
+        "value": 103.423223,
+        "ties": 720,
+        "nodes": 8,
+        "untrained": []
+      },
+      "passed": true,
+      "forecast": "E?LO?ERSB",
+      "source": "sixteen",
+      "excerpt": "pair_10_p1",
+      "hits": 27
+    },
+    {
+      "outer": {
+        "value": 41.037078,
+        "ties": 40320,
+        "nodes": 22,
+        "untrained": [
+          39,
+          44,
+          54,
+          55,
+          62
+        ]
+      },
+      "center": -14.887911,
+      "median": -53.86672,
+      "rank": 8,
+      "p": 0.0008,
+      "all": {
+        "value": 35.379399,
+        "ties": 24,
+        "nodes": 1310,
+        "untrained": []
+      },
+      "passed": false,
+      "forecast": "T?SLEN?TH",
+      "source": "sixteen",
+      "excerpt": "pair_11_p0",
+      "hits": 19
+    },
+    {
+      "outer": {
+        "value": 71.960218,
+        "ties": 40320,
+        "nodes": 6,
+        "untrained": [
+          49,
+          57
+        ]
+      },
+      "center": -8.535815,
+      "median": -48.947903,
+      "rank": 1,
+      "p": 0.0001,
+      "all": {
+        "value": 107.741775,
+        "ties": 720,
+        "nodes": 17,
+        "untrained": []
+      },
+      "passed": false,
+      "forecast": "GSODELAST",
+      "source": "sixteen",
+      "excerpt": "pair_11_p1",
+      "hits": 24
+    },
+    {
+      "outer": {
+        "value": 53.17443,
+        "ties": 5040,
+        "nodes": 17,
+        "untrained": [
+          57
+        ]
+      },
+      "center": 34.787934,
+      "median": -51.933938,
+      "rank": 1,
+      "p": 0.0001,
+      "all": {
+        "value": 87.962364,
+        "ties": 720,
+        "nodes": 12,
+        "untrained": []
+      },
+      "passed": true,
+      "forecast": "LTLUGGAGE",
+      "source": "sixteen",
+      "excerpt": "pair_12_p0",
+      "hits": 28
+    },
+    {
+      "outer": {
+        "value": 1.559391,
+        "ties": 120,
+        "nodes": 2630,
+        "untrained": [
+          35,
+          41,
+          45
+        ]
+      },
+      "center": -47.985364,
+      "median": -49.23788,
+      "rank": 4620,
+      "p": 0.462,
+      "all": {
+        "value": -17.317819,
+        "ties": 24,
+        "nodes": 6826,
+        "untrained": []
+      },
+      "passed": false,
+      "forecast": "MLL?ETG?F",
+      "source": "sixteen",
+      "excerpt": "pair_12_p1",
+      "hits": 17
+    },
+    {
+      "outer": {
+        "value": 27.9273,
+        "ties": 40320,
+        "nodes": 17,
+        "untrained": [
+          44,
+          45,
+          47,
+          57,
+          58
+        ]
+      },
+      "center": -22.579134,
+      "median": -45.786891,
+      "rank": 184,
+      "p": 0.0184,
+      "all": {
+        "value": 19.166964,
+        "ties": 24,
+        "nodes": 2004,
+        "untrained": []
+      },
+      "passed": false,
+      "forecast": "BUGDTU??L",
+      "source": "sixteen",
+      "excerpt": "pair_13_p0",
+      "hits": 19
+    },
+    {
+      "outer": {
+        "value": 65.620562,
+        "ties": 720,
+        "nodes": 9,
+        "untrained": [
+          39,
+          55
+        ]
+      },
+      "center": 25.746437,
+      "median": -50.739667,
+      "rank": 1,
+      "p": 0.0001,
+      "all": {
+        "value": 101.826574,
+        "ties": 120,
+        "nodes": 9,
+        "untrained": []
+      },
+      "passed": true,
+      "forecast": "O?ISOMETI",
+      "source": "sixteen",
+      "excerpt": "pair_13_p1",
+      "hits": 27
+    },
+    {
+      "outer": {
+        "value": 46.05621,
+        "ties": 362880,
+        "nodes": 7,
+        "untrained": [
+          38,
+          39,
+          42,
+          47,
+          52,
+          57
+        ]
+      },
+      "center": -17.578429,
+      "median": -50.054858,
+      "rank": 17,
+      "p": 0.0017,
+      "all": {
+        "value": 78.265122,
+        "ties": 720,
+        "nodes": 98,
+        "untrained": []
+      },
+      "passed": false,
+      "forecast": "C?ER?REEN",
+      "source": "sixteen",
+      "excerpt": "pair_14_p0",
+      "hits": 23
+    },
+    {
+      "outer": {
+        "value": 66.089602,
+        "ties": 720,
+        "nodes": 8,
+        "untrained": [
+          35,
+          60
+        ]
+      },
+      "center": 27.037272,
+      "median": -51.908633,
+      "rank": 1,
+      "p": 0.0001,
+      "all": {
+        "value": 100.945605,
+        "ties": 24,
+        "nodes": 22,
+        "untrained": []
+      },
+      "passed": true,
+      "forecast": "AHATCAMET",
+      "source": "sixteen",
+      "excerpt": "pair_14_p1",
+      "hits": 27
+    },
+    {
+      "outer": {
+        "value": 54.264146,
+        "ties": 5040,
+        "nodes": 9,
+        "untrained": [
+          37
+        ]
+      },
+      "center": 28.876905,
+      "median": -49.623328,
+      "rank": 1,
+      "p": 0.0001,
+      "all": {
+        "value": 93.544127,
+        "ties": 720,
+        "nodes": 14,
+        "untrained": []
+      },
+      "passed": true,
+      "forecast": "NRSTHEHAD",
+      "source": "sixteen",
+      "excerpt": "pair_15_p0",
+      "hits": 28
+    },
+    {
+      "outer": {
+        "value": 51.348054,
+        "ties": 40320,
+        "nodes": 16,
+        "untrained": [
+          35
+        ]
+      },
+      "center": 45.125857,
+      "median": -46.564719,
+      "rank": 1,
+      "p": 0.0001,
+      "all": {
+        "value": 96.473911,
+        "ties": 5040,
+        "nodes": 57,
+        "untrained": []
+      },
+      "passed": true,
+      "forecast": "TGREATHON",
+      "source": "sixteen",
+      "excerpt": "pair_15_p1",
+      "hits": 28
+    },
+    {
+      "outer": {
+        "value": 3.420345,
+        "ties": 720,
+        "nodes": 755,
+        "untrained": [
+          37,
+          38,
+          44,
+          53,
+          61
+        ]
+      },
+      "center": -40.670933,
+      "median": -48.601945,
+      "rank": 2574,
+      "p": 0.2574,
+      "all": {
+        "value": -36.535675,
+        "ties": 24,
+        "nodes": 6647,
+        "untrained": []
+      },
+      "passed": false,
+      "forecast": "MNTNIP?PN",
+      "source": "sixteen",
+      "excerpt": "pair_16_p0",
+      "hits": 6
+    },
+    {
+      "outer": {
+        "value": 63.132686,
+        "ties": 120,
+        "nodes": 117,
+        "untrained": [
+          60,
+          61
+        ]
+      },
+      "center": 4.083966,
+      "median": -50.270376,
+      "rank": 1,
+      "p": 0.0001,
+      "all": {
+        "value": 84.318839,
+        "ties": 24,
+        "nodes": 188,
+        "untrained": []
+      },
+      "passed": false,
+      "forecast": "UEEDINMSH",
+      "source": "sixteen",
+      "excerpt": "pair_16_p1",
+      "hits": 26
+    },
+    {
+      "outer": {
+        "value": 71.482998,
+        "ties": 40320,
+        "nodes": 11,
+        "untrained": [
+          37,
+          42,
+          51,
+          53
+        ]
+      },
+      "center": -18.46877,
+      "median": -48.858407,
+      "rank": 35,
+      "p": 0.0035,
+      "all": {
+        "value": 105.927281,
+        "ties": 120,
+        "nodes": 27,
+        "untrained": []
+      },
+      "passed": false,
+      "forecast": "ENHI?TOPE",
+      "source": "sixteen",
+      "excerpt": "pair_17_p0",
+      "hits": 25
+    },
+    {
+      "outer": {
+        "value": 50.602727,
+        "ties": 40320,
+        "nodes": 6,
+        "untrained": [
+          43,
+          52,
+          61
+        ]
+      },
+      "center": 13.227882,
+      "median": -49.161407,
+      "rank": 1,
+      "p": 0.0001,
+      "all": {
+        "value": 83.787762,
+        "ties": 720,
+        "nodes": 16,
+        "untrained": []
+      },
+      "passed": true,
+      "forecast": "STHAT?OOL",
+      "source": "sixteen",
+      "excerpt": "pair_17_p1",
+      "hits": 26
+    },
+    {
+      "outer": {
+        "value": 24.761072,
+        "ties": 40320,
+        "nodes": 10,
+        "untrained": [
+          56,
+          61
+        ]
+      },
+      "center": -32.599723,
+      "median": -50.405429,
+      "rank": 691,
+      "p": 0.0691,
+      "all": {
+        "value": 6.380513,
+        "ties": 5040,
+        "nodes": 32,
+        "untrained": []
+      },
+      "passed": false,
+      "forecast": "EHHUARDSA",
+      "source": "sixteen",
+      "excerpt": "pair_18_p0",
+      "hits": 21
+    },
+    {
+      "outer": {
+        "value": 52.254201,
+        "ties": 720,
+        "nodes": 99,
+        "untrained": [
+          41,
+          54
+        ]
+      },
+      "center": -8.180631,
+      "median": -43.724631,
+      "rank": 4,
+      "p": 0.0004,
+      "all": {
+        "value": 77.773443,
+        "ties": 24,
+        "nodes": 283,
+        "untrained": []
+      },
+      "passed": false,
+      "forecast": "AFI?HTHID",
+      "source": "sixteen",
+      "excerpt": "pair_18_p1",
+      "hits": 26
+    },
+    {
+      "outer": {
+        "value": 49.256702,
+        "ties": 5040,
+        "nodes": 17,
+        "untrained": [
+          38
+        ]
+      },
+      "center": 24.361403,
+      "median": -50.061747,
+      "rank": 1,
+      "p": 0.0001,
+      "all": {
+        "value": 77.694315,
+        "ties": 720,
+        "nodes": 25,
+        "untrained": []
+      },
+      "passed": true,
+      "forecast": "SELLOWWIT",
+      "source": "sixteen",
+      "excerpt": "pair_19_p0",
+      "hits": 28
+    },
+    {
+      "outer": {
+        "value": 64.51132,
+        "ties": 5040,
+        "nodes": 7,
+        "untrained": [
+          51,
+          53
+        ]
+      },
+      "center": 18.339725,
+      "median": -51.754519,
+      "rank": 1,
+      "p": 0.0001,
+      "all": {
+        "value": 99.422663,
+        "ties": 120,
+        "nodes": 18,
+        "untrained": []
+      },
+      "passed": true,
+      "forecast": "EASSUREDH",
+      "source": "sixteen",
+      "excerpt": "pair_19_p1",
+      "hits": 27
+    },
+    {
+      "outer": {
+        "value": 35.946146,
+        "ties": 3628800,
+        "nodes": 4,
+        "untrained": [
+          39,
+          45,
+          53,
+          60
+        ]
+      },
+      "center": -24.025555,
+      "median": -46.900357,
+      "rank": 240,
+      "p": 0.024,
+      "all": {
+        "value": 38.121965,
+        "ties": 720,
+        "nodes": 93,
+        "untrained": []
+      },
+      "passed": false,
+      "forecast": "D?SANVT?R",
+      "source": "sixteen",
+      "excerpt": "pair_20_p0",
+      "hits": 21
+    },
+    {
+      "outer": {
+        "value": 64.080232,
+        "ties": 24,
+        "nodes": 14,
+        "untrained": []
+      },
+      "center": 45.592693,
+      "median": -48.697428,
+      "rank": 1,
+      "p": 0.0001,
+      "all": {
+        "value": 109.672925,
+        "ties": 24,
+        "nodes": 11,
+        "untrained": []
+      },
+      "passed": true,
+      "forecast": "NATMANNER",
+      "source": "sixteen",
+      "excerpt": "pair_20_p1",
+      "hits": 29
+    },
+    {
+      "outer": {
+        "value": 19.789156,
+        "ties": 5040,
+        "nodes": 134,
+        "untrained": [
+          53,
+          54,
+          62
+        ]
+      },
+      "center": -63.939802,
+      "median": -48.63521,
+      "rank": 8872,
+      "p": 0.8872,
+      "all": {
+        "value": -5.04808,
+        "ties": 24,
+        "nodes": 1146,
+        "untrained": []
+      },
+      "passed": false,
+      "forecast": "AYERUYEIF",
+      "source": "sixteen",
+      "excerpt": "pair_21_p0",
+      "hits": 16
+    },
+    {
+      "outer": {
+        "value": 56.513194,
+        "ties": 720,
+        "nodes": 8,
+        "untrained": [
+          63
+        ]
+      },
+      "center": 37.089415,
+      "median": -47.570197,
+      "rank": 1,
+      "p": 0.0001,
+      "all": {
+        "value": 94.190248,
+        "ties": 120,
+        "nodes": 10,
+        "untrained": []
+      },
+      "passed": true,
+      "forecast": "RMILYAREF",
+      "source": "sixteen",
+      "excerpt": "pair_21_p1",
+      "hits": 28
+    },
+    {
+      "outer": {
+        "value": 27.847653,
+        "ties": 5040,
+        "nodes": 79,
+        "untrained": [
+          48,
+          51,
+          52
+        ]
+      },
+      "center": 10.845428,
+      "median": -49.008736,
+      "rank": 1,
+      "p": 0.0001,
+      "all": {
+        "value": 38.693081,
+        "ties": 24,
+        "nodes": 3474,
+        "untrained": []
+      },
+      "passed": false,
+      "forecast": "IUSTIWONH",
+      "source": "sixteen",
+      "excerpt": "pair_22_p0",
+      "hits": 20
+    },
+    {
+      "outer": {
+        "value": 49.847197,
+        "ties": 5040,
+        "nodes": 13,
+        "untrained": [
+          61
+        ]
+      },
+      "center": 20.150922,
+      "median": -50.172151,
+      "rank": 1,
+      "p": 0.0001,
+      "all": {
+        "value": 69.998119,
+        "ties": 720,
+        "nodes": 60,
+        "untrained": []
+      },
+      "passed": true,
+      "forecast": "IUTASLOWR",
+      "source": "sixteen",
+      "excerpt": "pair_22_p1",
+      "hits": 28
+    },
+    {
+      "outer": {
+        "value": 32.951473,
+        "ties": 5040,
+        "nodes": 32,
+        "untrained": [
+          36
+        ]
+      },
+      "center": -6.649242,
+      "median": -52.684657,
+      "rank": 1,
+      "p": 0.0001,
+      "all": {
+        "value": 37.894836,
+        "ties": 720,
+        "nodes": 170,
+        "untrained": []
+      },
+      "passed": false,
+      "forecast": "?THEMDCEA",
+      "source": "sixteen",
+      "excerpt": "pair_23_p0",
+      "hits": 22
+    },
+    {
+      "outer": {
+        "value": 62.366571,
+        "ties": 5040,
+        "nodes": 7,
+        "untrained": [
+          45,
+          52,
+          57,
+          58
+        ]
+      },
+      "center": -8.878992,
+      "median": -49.377177,
+      "rank": 3,
+      "p": 0.0003,
+      "all": {
+        "value": 100.471335,
+        "ties": 24,
+        "nodes": 18,
+        "untrained": []
+      },
+      "passed": false,
+      "forecast": "NUTIAME?T",
+      "source": "sixteen",
+      "excerpt": "pair_23_p1",
+      "hits": 25
+    }
+  ],
+  "summary": {
+    "small": {
+      "passed": 18,
+      "hits": 1168,
+      "emitted": 1282,
+      "above_min": 42
+    },
+    "nine": {
+      "passed": 19,
+      "hits": 1126,
+      "emitted": 1279,
+      "above_min": 39
+    },
+    "sixteen": {
+      "passed": 22,
+      "hits": 1186,
+      "emitted": 1284,
+      "above_min": 37
+    }
+  },
+  "refitted": [
+    -12.3344,
+    -10.591542,
+    -6.255764,
+    -8.927226,
+    -11.946253,
+    -6.60283,
+    6.124055,
+    -8.807308,
+    -23.233483,
+    -5.947115,
+    -13.813155,
+    -9.935347,
+    -5.704335,
+    -14.272188,
+    -14.370038,
+    -3.304713,
+    -6.131989,
+    -34.747342,
+    -26.175922,
+    4.440449,
+    -13.12543,
+    -7.719565,
+    -21.574742,
+    -13.649102,
+    -0.499713,
+    -17.046212,
+    -16.484351,
+    -1.099897,
+    -7.024497,
+    -8.663968,
+    -9.467543,
+    -24.545204,
+    -12.748185,
+    -2.0415,
+    5.144342,
+    -11.903327,
+    -5.700274,
+    -7.006329,
+    3.524213,
+    -18.969716,
+    -17.269708,
+    -0.032387,
+    -19.783577,
+    -23.538897,
+    0.843461,
+    -3.698534,
+    -32.936372,
+    -0.717317,
+    -11.225989,
+    -11.768249,
+    -14.341369,
+    -27.140996,
+    -3.352227,
+    -15.899015,
+    5.478178,
+    -5.925999,
+    -7.282049,
+    -12.590295,
+    -2.737673,
+    -3.991352,
+    -8.053691,
+    -22.229351,
+    -15.890176,
+    -8.721826,
+    -9.812427,
+    -15.602232,
+    -12.118593,
+    -14.199226,
+    -13.146249,
+    -11.990707,
+    -12.58846,
+    -15.148671,
+    -14.330104,
+    -10.513913,
+    -15.20273,
+    -0.753993,
+    -7.313637,
+    -5.341877,
+    -10.37824,
+    -4.757414,
+    -16.065806,
+    -15.066547,
+    -11.610927,
+    -7.558457,
+    -5.502362,
+    -18.248168,
+    -15.303366,
+    -4.867578,
+    -5.605752,
+    -17.14994,
+    -5.131306,
+    -20.574113,
+    -14.475922,
+    2.144087,
+    -13.68816,
+    -9.971758,
+    -23.933163,
+    -9.862397,
+    -13.390208
+  ],
+  "ge": 89,
+  "p": 0.9
+}

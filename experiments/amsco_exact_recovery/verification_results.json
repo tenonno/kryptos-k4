@@ -1,0 +1,131 @@
+{
+  "tiny_oracle": [
+    {
+      "case": "K4_w3_4_5",
+      "tuples_checked": 1408,
+      "sat_tuples": 0,
+      "mismatches": 0,
+      "pass": true
+    },
+    {
+      "case": "planted_w4_SAT",
+      "tuples_checked": 320,
+      "sat_tuples": 2,
+      "mismatches": 0,
+      "pass": true
+    },
+    {
+      "case": "planted_w5_SAT",
+      "tuples_checked": 160,
+      "sat_tuples": 2,
+      "mismatches": 0,
+      "pass": true
+    }
+  ],
+  "planted_controls": [
+    {
+      "case": "w8_chk_fwd_ST_STD_Vig_p7",
+      "w": 8,
+      "period": 7,
+      "status": "SAT",
+      "solution_count": 1,
+      "nodes": 192,
+      "elapsed_ms": 0.011,
+      "found_exact_planted": true,
+      "pt_exact_97": true,
+      "ct_regen_97": true,
+      "pass": true
+    },
+    {
+      "case": "w8_seq_inv_TS_KRY_Beau_p6",
+      "w": 8,
+      "period": 6,
+      "status": "SAT",
+      "solution_count": 14,
+      "nodes": 485,
+      "elapsed_ms": 0.05,
+      "found_exact_planted": true,
+      "pt_exact_97": true,
+      "ct_regen_97": true,
+      "pass": true
+    },
+    {
+      "case": "w9_chk_fwd_TS_KRY_VarBeau_p8",
+      "w": 9,
+      "period": 8,
+      "status": "SAT",
+      "solution_count": 1,
+      "nodes": 463,
+      "elapsed_ms": 0.01,
+      "found_exact_planted": true,
+      "pt_exact_97": true,
+      "ct_regen_97": true,
+      "pass": true
+    },
+    {
+      "case": "w9_chk_inv_ST_STD_Beau_p5",
+      "w": 9,
+      "period": 5,
+      "status": "SAT",
+      "solution_count": 8,
+      "nodes": 712,
+      "elapsed_ms": 0.082,
+      "found_exact_planted": true,
+      "pt_exact_97": true,
+      "ct_regen_97": true,
+      "pass": true
+    },
+    {
+      "case": "w10_chk_fwd_ST_STD_Vig_p9",
+      "w": 10,
+      "period": 9,
+      "status": "SAT",
+      "solution_count": 1,
+      "nodes": 1502,
+      "elapsed_ms": 0.018,
+      "found_exact_planted": true,
+      "pt_exact_97": true,
+      "ct_regen_97": true,
+      "pass": true
+    },
+    {
+      "case": "w10_seq_fwd_TS_KRY_Beau_p10",
+      "w": 10,
+      "period": 10,
+      "status": "SAT",
+      "solution_count": 1,
+      "nodes": 3572,
+      "elapsed_ms": 0.028,
+      "found_exact_planted": true,
+      "pt_exact_97": true,
+      "ct_regen_97": true,
+      "pass": true
+    },
+    {
+      "case": "w10_seq_inv_ST_KRY_Vig_p7",
+      "w": 10,
+      "period": 7,
+      "status": "SAT",
+      "solution_count": 120,
+      "nodes": 6340,
+      "elapsed_ms": 0.235,
+      "found_exact_planted": true,
+      "pt_exact_97": true,
+      "ct_regen_97": true,
+      "pass": true
+    },
+    {
+      "case": "w10_chk_inv_TS_STD_VarBeau_p11",
+      "w": 10,
+      "period": 11,
+      "status": "SAT",
+      "solution_count": 96,
+      "nodes": 4112,
+      "elapsed_ms": 0.127,
+      "found_exact_planted": true,
+      "pt_exact_97": true,
+      "ct_regen_97": true,
+      "pass": true
+    }
+  ]
+}

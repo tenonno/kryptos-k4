@@ -1,0 +1,1160 @@
+{
+  "experiment": "tableau_marker_indirect_exact",
+  "elapsed_total_sec": 76.131,
+  "rust_timings_sec": {
+    "total": 69.604,
+    "part_a": 33.59,
+    "part_b": 35.8,
+    "part_c": 0.168
+  },
+  "bank_sizes": {
+    "wide_perms_97": 46016,
+    "wide_perms_98": 46014,
+    "part_b_keys_97": 269285,
+    "part_c_blank_keys_97": 1024,
+    "part_c_keys_98": 4946
+  },
+  "positive_controls_passed": "10/10",
+  "k4": {
+    "part_a97": {
+      "label": "K4",
+      "n": 97,
+      "periodic_p1_9": 0,
+      "periodic_by_p": {
+        "1": 0,
+        "2": 0,
+        "3": 0,
+        "4": 0,
+        "5": 0,
+        "6": 0,
+        "7": 0,
+        "8": 0,
+        "9": 0,
+        "10": 0,
+        "11": 0,
+        "12": 0
+      },
+      "holdout_bc_survivors": 28,
+      "holdout_max_ene": 2,
+      "holdout_ene13": 0,
+      "ak_ct_hits": 0,
+      "ak_pt_hits": 0,
+      "witnesses": []
+    },
+    "part_a98": {
+      "label": "K4",
+      "n": 98,
+      "periodic_p1_9": 0,
+      "periodic_by_p": {
+        "1": 0,
+        "2": 0,
+        "3": 0,
+        "4": 0,
+        "5": 0,
+        "6": 0,
+        "7": 0,
+        "8": 0,
+        "9": 0,
+        "10": 0,
+        "11": 0,
+        "12": 0
+      },
+      "holdout_bc_survivors": 63,
+      "holdout_max_ene": 3,
+      "holdout_ene13": 0,
+      "ak_ct_hits": 0,
+      "ak_pt_hits": 0,
+      "witnesses": []
+    },
+    "part_b": {
+      "label": "K4",
+      "full24_hits": 0,
+      "bc11_hits": 0,
+      "bc11_max_ene": 0,
+      "witnesses": []
+    },
+    "part_c97": {
+      "label": "K4",
+      "full24_hits": 0,
+      "bc11_hits": 0,
+      "bc11_max_ene": 0,
+      "witnesses": []
+    },
+    "part_c98": {
+      "label": "K4",
+      "full24_hits": 0,
+      "bc11_hits": 0,
+      "bc11_max_ene": 0,
+      "witnesses": []
+    }
+  },
+  "shuffles_summary": {
+    "part_a97_max_holdout_ene": 4,
+    "part_a97_mean_p10_12": 0.0,
+    "part_a97_p1_9_total": 0,
+    "part_a97_ak_pt_total": 0,
+    "part_a97_ak_ct_total": 0,
+    "part_a98_max_holdout_ene": 3,
+    "part_b_full24_total": 0,
+    "part_b_bc11_total": 0,
+    "part_c97_full24_total": 0,
+    "part_c98_full24_total": 0
+  },
+  "shuffles_raw": {
+    "part_a97": [
+      {
+        "label": "shuf_1",
+        "n": 97,
+        "periodic_p1_9": 0,
+        "periodic_by_p": {
+          "1": 0,
+          "2": 0,
+          "3": 0,
+          "4": 0,
+          "5": 0,
+          "6": 0,
+          "7": 0,
+          "8": 0,
+          "9": 0,
+          "10": 0,
+          "11": 0,
+          "12": 0
+        },
+        "holdout_bc_survivors": 18,
+        "holdout_max_ene": 1,
+        "holdout_ene13": 0,
+        "ak_ct_hits": 0,
+        "ak_pt_hits": 0,
+        "witnesses": []
+      },
+      {
+        "label": "shuf_2",
+        "n": 97,
+        "periodic_p1_9": 0,
+        "periodic_by_p": {
+          "1": 0,
+          "2": 0,
+          "3": 0,
+          "4": 0,
+          "5": 0,
+          "6": 0,
+          "7": 0,
+          "8": 0,
+          "9": 0,
+          "10": 0,
+          "11": 0,
+          "12": 0
+        },
+        "holdout_bc_survivors": 18,
+        "holdout_max_ene": 2,
+        "holdout_ene13": 0,
+        "ak_ct_hits": 0,
+        "ak_pt_hits": 0,
+        "witnesses": []
+      },
+      {
+        "label": "shuf_3",
+        "n": 97,
+        "periodic_p1_9": 0,
+        "periodic_by_p": {
+          "1": 0,
+          "2": 0,
+          "3": 0,
+          "4": 0,
+          "5": 0,
+          "6": 0,
+          "7": 0,
+          "8": 0,
+          "9": 0,
+          "10": 0,
+          "11": 0,
+          "12": 0
+        },
+        "holdout_bc_survivors": 33,
+        "holdout_max_ene": 2,
+        "holdout_ene13": 0,
+        "ak_ct_hits": 0,
+        "ak_pt_hits": 0,
+        "witnesses": []
+      },
+      {
+        "label": "shuf_4",
+        "n": 97,
+        "periodic_p1_9": 0,
+        "periodic_by_p": {
+          "1": 0,
+          "2": 0,
+          "3": 0,
+          "4": 0,
+          "5": 0,
+          "6": 0,
+          "7": 0,
+          "8": 0,
+          "9": 0,
+          "10": 0,
+          "11": 0,
+          "12": 0
+        },
+        "holdout_bc_survivors": 29,
+        "holdout_max_ene": 2,
+        "holdout_ene13": 0,
+        "ak_ct_hits": 0,
+        "ak_pt_hits": 0,
+        "witnesses": []
+      },
+      {
+        "label": "shuf_5",
+        "n": 97,
+        "periodic_p1_9": 0,
+        "periodic_by_p": {
+          "1": 0,
+          "2": 0,
+          "3": 0,
+          "4": 0,
+          "5": 0,
+          "6": 0,
+          "7": 0,
+          "8": 0,
+          "9": 0,
+          "10": 0,
+          "11": 0,
+          "12": 0
+        },
+        "holdout_bc_survivors": 22,
+        "holdout_max_ene": 3,
+        "holdout_ene13": 0,
+        "ak_ct_hits": 0,
+        "ak_pt_hits": 0,
+        "witnesses": []
+      },
+      {
+        "label": "shuf_6",
+        "n": 97,
+        "periodic_p1_9": 0,
+        "periodic_by_p": {
+          "1": 0,
+          "2": 0,
+          "3": 0,
+          "4": 0,
+          "5": 0,
+          "6": 0,
+          "7": 0,
+          "8": 0,
+          "9": 0,
+          "10": 0,
+          "11": 0,
+          "12": 0
+        },
+        "holdout_bc_survivors": 15,
+        "holdout_max_ene": 2,
+        "holdout_ene13": 0,
+        "ak_ct_hits": 0,
+        "ak_pt_hits": 0,
+        "witnesses": []
+      },
+      {
+        "label": "shuf_7",
+        "n": 97,
+        "periodic_p1_9": 0,
+        "periodic_by_p": {
+          "1": 0,
+          "2": 0,
+          "3": 0,
+          "4": 0,
+          "5": 0,
+          "6": 0,
+          "7": 0,
+          "8": 0,
+          "9": 0,
+          "10": 0,
+          "11": 0,
+          "12": 0
+        },
+        "holdout_bc_survivors": 37,
+        "holdout_max_ene": 4,
+        "holdout_ene13": 0,
+        "ak_ct_hits": 0,
+        "ak_pt_hits": 0,
+        "witnesses": []
+      },
+      {
+        "label": "shuf_8",
+        "n": 97,
+        "periodic_p1_9": 0,
+        "periodic_by_p": {
+          "1": 0,
+          "2": 0,
+          "3": 0,
+          "4": 0,
+          "5": 0,
+          "6": 0,
+          "7": 0,
+          "8": 0,
+          "9": 0,
+          "10": 0,
+          "11": 0,
+          "12": 0
+        },
+        "holdout_bc_survivors": 23,
+        "holdout_max_ene": 3,
+        "holdout_ene13": 0,
+        "ak_ct_hits": 0,
+        "ak_pt_hits": 0,
+        "witnesses": []
+      },
+      {
+        "label": "shuf_9",
+        "n": 97,
+        "periodic_p1_9": 0,
+        "periodic_by_p": {
+          "1": 0,
+          "2": 0,
+          "3": 0,
+          "4": 0,
+          "5": 0,
+          "6": 0,
+          "7": 0,
+          "8": 0,
+          "9": 0,
+          "10": 0,
+          "11": 0,
+          "12": 0
+        },
+        "holdout_bc_survivors": 27,
+        "holdout_max_ene": 2,
+        "holdout_ene13": 0,
+        "ak_ct_hits": 0,
+        "ak_pt_hits": 0,
+        "witnesses": []
+      },
+      {
+        "label": "shuf_10",
+        "n": 97,
+        "periodic_p1_9": 0,
+        "periodic_by_p": {
+          "1": 0,
+          "2": 0,
+          "3": 0,
+          "4": 0,
+          "5": 0,
+          "6": 0,
+          "7": 0,
+          "8": 0,
+          "9": 0,
+          "10": 0,
+          "11": 0,
+          "12": 0
+        },
+        "holdout_bc_survivors": 25,
+        "holdout_max_ene": 2,
+        "holdout_ene13": 0,
+        "ak_ct_hits": 0,
+        "ak_pt_hits": 0,
+        "witnesses": []
+      },
+      {
+        "label": "shuf_11",
+        "n": 97,
+        "periodic_p1_9": 0,
+        "periodic_by_p": {
+          "1": 0,
+          "2": 0,
+          "3": 0,
+          "4": 0,
+          "5": 0,
+          "6": 0,
+          "7": 0,
+          "8": 0,
+          "9": 0,
+          "10": 0,
+          "11": 0,
+          "12": 0
+        },
+        "holdout_bc_survivors": 31,
+        "holdout_max_ene": 2,
+        "holdout_ene13": 0,
+        "ak_ct_hits": 0,
+        "ak_pt_hits": 0,
+        "witnesses": []
+      },
+      {
+        "label": "shuf_12",
+        "n": 97,
+        "periodic_p1_9": 0,
+        "periodic_by_p": {
+          "1": 0,
+          "2": 0,
+          "3": 0,
+          "4": 0,
+          "5": 0,
+          "6": 0,
+          "7": 0,
+          "8": 0,
+          "9": 0,
+          "10": 0,
+          "11": 0,
+          "12": 0
+        },
+        "holdout_bc_survivors": 21,
+        "holdout_max_ene": 1,
+        "holdout_ene13": 0,
+        "ak_ct_hits": 0,
+        "ak_pt_hits": 0,
+        "witnesses": []
+      },
+      {
+        "label": "shuf_13",
+        "n": 97,
+        "periodic_p1_9": 0,
+        "periodic_by_p": {
+          "1": 0,
+          "2": 0,
+          "3": 0,
+          "4": 0,
+          "5": 0,
+          "6": 0,
+          "7": 0,
+          "8": 0,
+          "9": 0,
+          "10": 0,
+          "11": 0,
+          "12": 0
+        },
+        "holdout_bc_survivors": 35,
+        "holdout_max_ene": 2,
+        "holdout_ene13": 0,
+        "ak_ct_hits": 0,
+        "ak_pt_hits": 0,
+        "witnesses": []
+      },
+      {
+        "label": "shuf_14",
+        "n": 97,
+        "periodic_p1_9": 0,
+        "periodic_by_p": {
+          "1": 0,
+          "2": 0,
+          "3": 0,
+          "4": 0,
+          "5": 0,
+          "6": 0,
+          "7": 0,
+          "8": 0,
+          "9": 0,
+          "10": 0,
+          "11": 0,
+          "12": 0
+        },
+        "holdout_bc_survivors": 27,
+        "holdout_max_ene": 2,
+        "holdout_ene13": 0,
+        "ak_ct_hits": 0,
+        "ak_pt_hits": 0,
+        "witnesses": []
+      },
+      {
+        "label": "shuf_15",
+        "n": 97,
+        "periodic_p1_9": 0,
+        "periodic_by_p": {
+          "1": 0,
+          "2": 0,
+          "3": 0,
+          "4": 0,
+          "5": 0,
+          "6": 0,
+          "7": 0,
+          "8": 0,
+          "9": 0,
+          "10": 0,
+          "11": 0,
+          "12": 0
+        },
+        "holdout_bc_survivors": 30,
+        "holdout_max_ene": 3,
+        "holdout_ene13": 0,
+        "ak_ct_hits": 0,
+        "ak_pt_hits": 0,
+        "witnesses": []
+      },
+      {
+        "label": "shuf_16",
+        "n": 97,
+        "periodic_p1_9": 0,
+        "periodic_by_p": {
+          "1": 0,
+          "2": 0,
+          "3": 0,
+          "4": 0,
+          "5": 0,
+          "6": 0,
+          "7": 0,
+          "8": 0,
+          "9": 0,
+          "10": 0,
+          "11": 0,
+          "12": 0
+        },
+        "holdout_bc_survivors": 32,
+        "holdout_max_ene": 3,
+        "holdout_ene13": 0,
+        "ak_ct_hits": 0,
+        "ak_pt_hits": 0,
+        "witnesses": []
+      },
+      {
+        "label": "shuf_17",
+        "n": 97,
+        "periodic_p1_9": 0,
+        "periodic_by_p": {
+          "1": 0,
+          "2": 0,
+          "3": 0,
+          "4": 0,
+          "5": 0,
+          "6": 0,
+          "7": 0,
+          "8": 0,
+          "9": 0,
+          "10": 0,
+          "11": 0,
+          "12": 0
+        },
+        "holdout_bc_survivors": 26,
+        "holdout_max_ene": 2,
+        "holdout_ene13": 0,
+        "ak_ct_hits": 0,
+        "ak_pt_hits": 0,
+        "witnesses": []
+      },
+      {
+        "label": "shuf_18",
+        "n": 97,
+        "periodic_p1_9": 0,
+        "periodic_by_p": {
+          "1": 0,
+          "2": 0,
+          "3": 0,
+          "4": 0,
+          "5": 0,
+          "6": 0,
+          "7": 0,
+          "8": 0,
+          "9": 0,
+          "10": 0,
+          "11": 0,
+          "12": 0
+        },
+        "holdout_bc_survivors": 36,
+        "holdout_max_ene": 2,
+        "holdout_ene13": 0,
+        "ak_ct_hits": 0,
+        "ak_pt_hits": 0,
+        "witnesses": []
+      },
+      {
+        "label": "shuf_19",
+        "n": 97,
+        "periodic_p1_9": 0,
+        "periodic_by_p": {
+          "1": 0,
+          "2": 0,
+          "3": 0,
+          "4": 0,
+          "5": 0,
+          "6": 0,
+          "7": 0,
+          "8": 0,
+          "9": 0,
+          "10": 0,
+          "11": 0,
+          "12": 0
+        },
+        "holdout_bc_survivors": 20,
+        "holdout_max_ene": 2,
+        "holdout_ene13": 0,
+        "ak_ct_hits": 0,
+        "ak_pt_hits": 0,
+        "witnesses": []
+      },
+      {
+        "label": "shuf_20",
+        "n": 97,
+        "periodic_p1_9": 0,
+        "periodic_by_p": {
+          "1": 0,
+          "2": 0,
+          "3": 0,
+          "4": 0,
+          "5": 0,
+          "6": 0,
+          "7": 0,
+          "8": 0,
+          "9": 0,
+          "10": 0,
+          "11": 0,
+          "12": 0
+        },
+        "holdout_bc_survivors": 35,
+        "holdout_max_ene": 2,
+        "holdout_ene13": 0,
+        "ak_ct_hits": 0,
+        "ak_pt_hits": 0,
+        "witnesses": []
+      }
+    ],
+    "part_a98": [
+      {
+        "label": "shuf_1",
+        "n": 98,
+        "periodic_p1_9": 0,
+        "periodic_by_p": {
+          "1": 0,
+          "2": 0,
+          "3": 0,
+          "4": 0,
+          "5": 0,
+          "6": 0,
+          "7": 0,
+          "8": 0,
+          "9": 0,
+          "10": 0,
+          "11": 0,
+          "12": 0
+        },
+        "holdout_bc_survivors": 48,
+        "holdout_max_ene": 2,
+        "holdout_ene13": 0,
+        "ak_ct_hits": 0,
+        "ak_pt_hits": 0,
+        "witnesses": []
+      },
+      {
+        "label": "shuf_2",
+        "n": 98,
+        "periodic_p1_9": 0,
+        "periodic_by_p": {
+          "1": 0,
+          "2": 0,
+          "3": 0,
+          "4": 0,
+          "5": 0,
+          "6": 0,
+          "7": 0,
+          "8": 0,
+          "9": 0,
+          "10": 0,
+          "11": 0,
+          "12": 0
+        },
+        "holdout_bc_survivors": 46,
+        "holdout_max_ene": 2,
+        "holdout_ene13": 0,
+        "ak_ct_hits": 0,
+        "ak_pt_hits": 0,
+        "witnesses": []
+      },
+      {
+        "label": "shuf_3",
+        "n": 98,
+        "periodic_p1_9": 0,
+        "periodic_by_p": {
+          "1": 0,
+          "2": 0,
+          "3": 0,
+          "4": 0,
+          "5": 0,
+          "6": 0,
+          "7": 0,
+          "8": 0,
+          "9": 0,
+          "10": 0,
+          "11": 0,
+          "12": 0
+        },
+        "holdout_bc_survivors": 67,
+        "holdout_max_ene": 3,
+        "holdout_ene13": 0,
+        "ak_ct_hits": 0,
+        "ak_pt_hits": 0,
+        "witnesses": []
+      },
+      {
+        "label": "shuf_4",
+        "n": 98,
+        "periodic_p1_9": 0,
+        "periodic_by_p": {
+          "1": 0,
+          "2": 0,
+          "3": 0,
+          "4": 0,
+          "5": 0,
+          "6": 0,
+          "7": 0,
+          "8": 0,
+          "9": 0,
+          "10": 0,
+          "11": 0,
+          "12": 0
+        },
+        "holdout_bc_survivors": 60,
+        "holdout_max_ene": 2,
+        "holdout_ene13": 0,
+        "ak_ct_hits": 0,
+        "ak_pt_hits": 0,
+        "witnesses": []
+      },
+      {
+        "label": "shuf_5",
+        "n": 98,
+        "periodic_p1_9": 0,
+        "periodic_by_p": {
+          "1": 0,
+          "2": 0,
+          "3": 0,
+          "4": 0,
+          "5": 0,
+          "6": 0,
+          "7": 0,
+          "8": 0,
+          "9": 0,
+          "10": 0,
+          "11": 0,
+          "12": 0
+        },
+        "holdout_bc_survivors": 36,
+        "holdout_max_ene": 3,
+        "holdout_ene13": 0,
+        "ak_ct_hits": 0,
+        "ak_pt_hits": 0,
+        "witnesses": []
+      }
+    ],
+    "part_b": [
+      {
+        "label": "shuf_1",
+        "full24_hits": 0,
+        "bc11_hits": 0,
+        "bc11_max_ene": 0,
+        "witnesses": []
+      },
+      {
+        "label": "shuf_2",
+        "full24_hits": 0,
+        "bc11_hits": 0,
+        "bc11_max_ene": 0,
+        "witnesses": []
+      },
+      {
+        "label": "shuf_3",
+        "full24_hits": 0,
+        "bc11_hits": 0,
+        "bc11_max_ene": 0,
+        "witnesses": []
+      },
+      {
+        "label": "shuf_4",
+        "full24_hits": 0,
+        "bc11_hits": 0,
+        "bc11_max_ene": 0,
+        "witnesses": []
+      },
+      {
+        "label": "shuf_5",
+        "full24_hits": 0,
+        "bc11_hits": 0,
+        "bc11_max_ene": 0,
+        "witnesses": []
+      },
+      {
+        "label": "shuf_6",
+        "full24_hits": 0,
+        "bc11_hits": 0,
+        "bc11_max_ene": 0,
+        "witnesses": []
+      },
+      {
+        "label": "shuf_7",
+        "full24_hits": 0,
+        "bc11_hits": 0,
+        "bc11_max_ene": 0,
+        "witnesses": []
+      },
+      {
+        "label": "shuf_8",
+        "full24_hits": 0,
+        "bc11_hits": 0,
+        "bc11_max_ene": 0,
+        "witnesses": []
+      },
+      {
+        "label": "shuf_9",
+        "full24_hits": 0,
+        "bc11_hits": 0,
+        "bc11_max_ene": 0,
+        "witnesses": []
+      },
+      {
+        "label": "shuf_10",
+        "full24_hits": 0,
+        "bc11_hits": 0,
+        "bc11_max_ene": 0,
+        "witnesses": []
+      },
+      {
+        "label": "shuf_11",
+        "full24_hits": 0,
+        "bc11_hits": 0,
+        "bc11_max_ene": 0,
+        "witnesses": []
+      },
+      {
+        "label": "shuf_12",
+        "full24_hits": 0,
+        "bc11_hits": 0,
+        "bc11_max_ene": 0,
+        "witnesses": []
+      },
+      {
+        "label": "shuf_13",
+        "full24_hits": 0,
+        "bc11_hits": 0,
+        "bc11_max_ene": 0,
+        "witnesses": []
+      },
+      {
+        "label": "shuf_14",
+        "full24_hits": 0,
+        "bc11_hits": 0,
+        "bc11_max_ene": 0,
+        "witnesses": []
+      },
+      {
+        "label": "shuf_15",
+        "full24_hits": 0,
+        "bc11_hits": 0,
+        "bc11_max_ene": 0,
+        "witnesses": []
+      },
+      {
+        "label": "shuf_16",
+        "full24_hits": 0,
+        "bc11_hits": 0,
+        "bc11_max_ene": 0,
+        "witnesses": []
+      },
+      {
+        "label": "shuf_17",
+        "full24_hits": 0,
+        "bc11_hits": 0,
+        "bc11_max_ene": 0,
+        "witnesses": []
+      },
+      {
+        "label": "shuf_18",
+        "full24_hits": 0,
+        "bc11_hits": 0,
+        "bc11_max_ene": 0,
+        "witnesses": []
+      },
+      {
+        "label": "shuf_19",
+        "full24_hits": 0,
+        "bc11_hits": 0,
+        "bc11_max_ene": 0,
+        "witnesses": []
+      },
+      {
+        "label": "shuf_20",
+        "full24_hits": 0,
+        "bc11_hits": 0,
+        "bc11_max_ene": 0,
+        "witnesses": []
+      }
+    ],
+    "part_c97": [
+      {
+        "label": "shuf_1",
+        "full24_hits": 0,
+        "bc11_hits": 0,
+        "bc11_max_ene": 0,
+        "witnesses": []
+      },
+      {
+        "label": "shuf_2",
+        "full24_hits": 0,
+        "bc11_hits": 0,
+        "bc11_max_ene": 0,
+        "witnesses": []
+      },
+      {
+        "label": "shuf_3",
+        "full24_hits": 0,
+        "bc11_hits": 0,
+        "bc11_max_ene": 0,
+        "witnesses": []
+      },
+      {
+        "label": "shuf_4",
+        "full24_hits": 0,
+        "bc11_hits": 0,
+        "bc11_max_ene": 0,
+        "witnesses": []
+      },
+      {
+        "label": "shuf_5",
+        "full24_hits": 0,
+        "bc11_hits": 0,
+        "bc11_max_ene": 0,
+        "witnesses": []
+      },
+      {
+        "label": "shuf_6",
+        "full24_hits": 0,
+        "bc11_hits": 0,
+        "bc11_max_ene": 0,
+        "witnesses": []
+      },
+      {
+        "label": "shuf_7",
+        "full24_hits": 0,
+        "bc11_hits": 0,
+        "bc11_max_ene": 0,
+        "witnesses": []
+      },
+      {
+        "label": "shuf_8",
+        "full24_hits": 0,
+        "bc11_hits": 0,
+        "bc11_max_ene": 0,
+        "witnesses": []
+      },
+      {
+        "label": "shuf_9",
+        "full24_hits": 0,
+        "bc11_hits": 0,
+        "bc11_max_ene": 0,
+        "witnesses": []
+      },
+      {
+        "label": "shuf_10",
+        "full24_hits": 0,
+        "bc11_hits": 0,
+        "bc11_max_ene": 0,
+        "witnesses": []
+      },
+      {
+        "label": "shuf_11",
+        "full24_hits": 0,
+        "bc11_hits": 0,
+        "bc11_max_ene": 0,
+        "witnesses": []
+      },
+      {
+        "label": "shuf_12",
+        "full24_hits": 0,
+        "bc11_hits": 0,
+        "bc11_max_ene": 0,
+        "witnesses": []
+      },
+      {
+        "label": "shuf_13",
+        "full24_hits": 0,
+        "bc11_hits": 0,
+        "bc11_max_ene": 0,
+        "witnesses": []
+      },
+      {
+        "label": "shuf_14",
+        "full24_hits": 0,
+        "bc11_hits": 0,
+        "bc11_max_ene": 0,
+        "witnesses": []
+      },
+      {
+        "label": "shuf_15",
+        "full24_hits": 0,
+        "bc11_hits": 0,
+        "bc11_max_ene": 0,
+        "witnesses": []
+      },
+      {
+        "label": "shuf_16",
+        "full24_hits": 0,
+        "bc11_hits": 0,
+        "bc11_max_ene": 0,
+        "witnesses": []
+      },
+      {
+        "label": "shuf_17",
+        "full24_hits": 0,
+        "bc11_hits": 0,
+        "bc11_max_ene": 0,
+        "witnesses": []
+      },
+      {
+        "label": "shuf_18",
+        "full24_hits": 0,
+        "bc11_hits": 0,
+        "bc11_max_ene": 0,
+        "witnesses": []
+      },
+      {
+        "label": "shuf_19",
+        "full24_hits": 0,
+        "bc11_hits": 0,
+        "bc11_max_ene": 0,
+        "witnesses": []
+      },
+      {
+        "label": "shuf_20",
+        "full24_hits": 0,
+        "bc11_hits": 0,
+        "bc11_max_ene": 0,
+        "witnesses": []
+      }
+    ],
+    "part_c98": [
+      {
+        "label": "shuf_1",
+        "full24_hits": 0,
+        "bc11_hits": 0,
+        "bc11_max_ene": 0,
+        "witnesses": []
+      },
+      {
+        "label": "shuf_2",
+        "full24_hits": 0,
+        "bc11_hits": 0,
+        "bc11_max_ene": 0,
+        "witnesses": []
+      },
+      {
+        "label": "shuf_3",
+        "full24_hits": 0,
+        "bc11_hits": 0,
+        "bc11_max_ene": 0,
+        "witnesses": []
+      },
+      {
+        "label": "shuf_4",
+        "full24_hits": 0,
+        "bc11_hits": 0,
+        "bc11_max_ene": 0,
+        "witnesses": []
+      },
+      {
+        "label": "shuf_5",
+        "full24_hits": 0,
+        "bc11_hits": 0,
+        "bc11_max_ene": 0,
+        "witnesses": []
+      },
+      {
+        "label": "shuf_6",
+        "full24_hits": 0,
+        "bc11_hits": 0,
+        "bc11_max_ene": 0,
+        "witnesses": []
+      },
+      {
+        "label": "shuf_7",
+        "full24_hits": 0,
+        "bc11_hits": 0,
+        "bc11_max_ene": 0,
+        "witnesses": []
+      },
+      {
+        "label": "shuf_8",
+        "full24_hits": 0,
+        "bc11_hits": 0,
+        "bc11_max_ene": 0,
+        "witnesses": []
+      },
+      {
+        "label": "shuf_9",
+        "full24_hits": 0,
+        "bc11_hits": 0,
+        "bc11_max_ene": 0,
+        "witnesses": []
+      },
+      {
+        "label": "shuf_10",
+        "full24_hits": 0,
+        "bc11_hits": 0,
+        "bc11_max_ene": 0,
+        "witnesses": []
+      },
+      {
+        "label": "shuf_11",
+        "full24_hits": 0,
+        "bc11_hits": 0,
+        "bc11_max_ene": 0,
+        "witnesses": []
+      },
+      {
+        "label": "shuf_12",
+        "full24_hits": 0,
+        "bc11_hits": 0,
+        "bc11_max_ene": 0,
+        "witnesses": []
+      },
+      {
+        "label": "shuf_13",
+        "full24_hits": 0,
+        "bc11_hits": 0,
+        "bc11_max_ene": 0,
+        "witnesses": []
+      },
+      {
+        "label": "shuf_14",
+        "full24_hits": 0,
+        "bc11_hits": 0,
+        "bc11_max_ene": 0,
+        "witnesses": []
+      },
+      {
+        "label": "shuf_15",
+        "full24_hits": 0,
+        "bc11_hits": 0,
+        "bc11_max_ene": 0,
+        "witnesses": []
+      },
+      {
+        "label": "shuf_16",
+        "full24_hits": 0,
+        "bc11_hits": 0,
+        "bc11_max_ene": 0,
+        "witnesses": []
+      },
+      {
+        "label": "shuf_17",
+        "full24_hits": 0,
+        "bc11_hits": 0,
+        "bc11_max_ene": 0,
+        "witnesses": []
+      },
+      {
+        "label": "shuf_18",
+        "full24_hits": 0,
+        "bc11_hits": 0,
+        "bc11_max_ene": 0,
+        "witnesses": []
+      },
+      {
+        "label": "shuf_19",
+        "full24_hits": 0,
+        "bc11_hits": 0,
+        "bc11_max_ene": 0,
+        "witnesses": []
+      },
+      {
+        "label": "shuf_20",
+        "full24_hits": 0,
+        "bc11_hits": 0,
+        "bc11_max_ene": 0,
+        "witnesses": []
+      }
+    ]
+  }
+}

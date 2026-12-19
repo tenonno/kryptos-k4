@@ -1,0 +1,548 @@
+{
+  "validation_controls": [
+    {
+      "val_id": "VAL_P7_STD_VIG_SUB0",
+      "params": {
+        "val_id": "VAL_P7_STD_VIG_SUB0",
+        "w1": 10,
+        "w2": 11,
+        "invert": true,
+        "alphabet": "STD",
+        "mode": 0,
+        "period": 7,
+        "sub_on_ct": false,
+        "special_property": "standard_planted_control"
+      },
+      "structural_info": {
+        "ragged_col_counts": {
+          "9": 2,
+          "10": 2
+        },
+        "ragged_singletons": [],
+        "ragged_singleton_slot_collides": false,
+        "internal_col_collisions": 2
+      },
+      "planted_shard": {
+        "status": "SAT",
+        "a0": 8,
+        "a1": 4,
+        "nodes": 1347193,
+        "pruned_zero_node": 4912,
+        "elapsed_ms": 63,
+        "witness": {
+          "order_a": [
+            8,
+            4,
+            1,
+            6,
+            9,
+            5,
+            7,
+            3,
+            2,
+            0
+          ],
+          "order_b": [
+            0,
+            2,
+            7,
+            3,
+            5,
+            8,
+            4,
+            1,
+            6,
+            9,
+            10
+          ],
+          "key_nums": [
+            24,
+            2,
+            1,
+            13,
+            4,
+            15,
+            10
+          ]
+        }
+      },
+      "adjacent_shard": {
+        "status": "UNSAT",
+        "a0": 4,
+        "a1": 8,
+        "nodes": 5099276,
+        "pruned_zero_node": 25290,
+        "elapsed_ms": 259,
+        "witness": null
+      },
+      "exact_route_recovered": true,
+      "reenc_97_exact": true,
+      "crib_24_exact": true
+    },
+    {
+      "val_id": "VAL_P7_KRY_BEAU_SUB1",
+      "params": {
+        "val_id": "VAL_P7_KRY_BEAU_SUB1",
+        "w1": 10,
+        "w2": 11,
+        "invert": true,
+        "alphabet": "KRYPTOS",
+        "mode": 1,
+        "period": 7,
+        "sub_on_ct": true,
+        "special_property": "standard_planted_control"
+      },
+      "structural_info": {
+        "ragged_col_counts": {
+          "9": 1,
+          "10": 1
+        },
+        "ragged_singletons": [
+          9,
+          10
+        ],
+        "ragged_singleton_slot_collides": false,
+        "internal_col_collisions": 5
+      },
+      "planted_shard": {
+        "status": "SAT",
+        "a0": 2,
+        "a1": 1,
+        "nodes": 2868204,
+        "pruned_zero_node": 19529,
+        "elapsed_ms": 143,
+        "witness": {
+          "order_a": [
+            2,
+            1,
+            8,
+            4,
+            7,
+            9,
+            6,
+            5,
+            0,
+            3
+          ],
+          "order_b": [
+            0,
+            10,
+            1,
+            5,
+            6,
+            9,
+            2,
+            3,
+            8,
+            4,
+            7
+          ],
+          "key_nums": [
+            19,
+            13,
+            16,
+            9,
+            9,
+            17,
+            6
+          ]
+        }
+      },
+      "adjacent_shard": {
+        "status": "UNSAT",
+        "a0": 1,
+        "a1": 2,
+        "nodes": 3329130,
+        "pruned_zero_node": 25920,
+        "elapsed_ms": 185,
+        "witness": null
+      },
+      "exact_route_recovered": true,
+      "reenc_97_exact": true,
+      "crib_24_exact": true
+    },
+    {
+      "val_id": "VAL_P10_KRY_VIG_SUB0_RAGGED_SINGLETON",
+      "params": {
+        "val_id": "VAL_P10_KRY_VIG_SUB0_RAGGED_SINGLETON",
+        "w1": 10,
+        "w2": 11,
+        "invert": true,
+        "alphabet": "KRYPTOS",
+        "mode": 0,
+        "period": 10,
+        "sub_on_ct": false,
+        "special_property": "deliberately_engineered_repeated_crib_and_ragged_singleton_collision: crib uses K4 repeated letters (EASTNORTHEAST+BERLINCLOCK), planted (order_a, order_b) places exactly 1 crib (singleton) in a ragged short column (col 9 or 10, len 8) of w2=11 whose key slot collides with another crib in a different column, AND another column has an internal repeated-slot collision"
+      },
+      "structural_info": {
+        "ragged_col_counts": {
+          "9": 3,
+          "10": 1
+        },
+        "ragged_singletons": [
+          10
+        ],
+        "ragged_singleton_slot_collides": true,
+        "internal_col_collisions": 0
+      },
+      "planted_shard": {
+        "status": "SAT",
+        "a0": 7,
+        "a1": 9,
+        "nodes": 42452507,
+        "pruned_zero_node": 0,
+        "elapsed_ms": 1604,
+        "witness": {
+          "order_a": [
+            7,
+            9,
+            4,
+            0,
+            3,
+            5,
+            6,
+            8,
+            2,
+            1
+          ],
+          "order_b": [
+            10,
+            9,
+            7,
+            2,
+            3,
+            4,
+            0,
+            5,
+            8,
+            6,
+            1
+          ],
+          "key_nums": [
+            15,
+            19,
+            9,
+            5,
+            10,
+            6,
+            1,
+            17,
+            20,
+            1
+          ]
+        }
+      },
+      "adjacent_shard": {
+        "status": "UNSAT",
+        "a0": 9,
+        "a1": 7,
+        "nodes": 102625570,
+        "pruned_zero_node": 0,
+        "elapsed_ms": 3606,
+        "witness": null
+      },
+      "exact_route_recovered": true,
+      "reenc_97_exact": true,
+      "crib_24_exact": true
+    },
+    {
+      "val_id": "VAL_P10_STD_BEAU_SUB1",
+      "params": {
+        "val_id": "VAL_P10_STD_BEAU_SUB1",
+        "w1": 10,
+        "w2": 11,
+        "invert": true,
+        "alphabet": "STD",
+        "mode": 1,
+        "period": 10,
+        "sub_on_ct": true,
+        "special_property": "standard_planted_control"
+      },
+      "structural_info": {
+        "ragged_col_counts": {
+          "9": 3,
+          "10": 0
+        },
+        "ragged_singletons": [],
+        "ragged_singleton_slot_collides": false,
+        "internal_col_collisions": 0
+      },
+      "planted_shard": {
+        "status": "SAT",
+        "a0": 2,
+        "a1": 3,
+        "nodes": 51175977,
+        "pruned_zero_node": 0,
+        "elapsed_ms": 3292,
+        "witness": {
+          "order_a": [
+            2,
+            3,
+            9,
+            4,
+            0,
+            7,
+            6,
+            5,
+            1,
+            8
+          ],
+          "order_b": [
+            10,
+            4,
+            5,
+            7,
+            1,
+            9,
+            8,
+            2,
+            0,
+            6,
+            3
+          ],
+          "key_nums": [
+            15,
+            12,
+            17,
+            0,
+            23,
+            11,
+            17,
+            21,
+            10,
+            12
+          ]
+        }
+      },
+      "adjacent_shard": {
+        "status": "UNSAT",
+        "a0": 3,
+        "a1": 2,
+        "nodes": 71546809,
+        "pruned_zero_node": 0,
+        "elapsed_ms": 4530,
+        "witness": null
+      },
+      "exact_route_recovered": true,
+      "reenc_97_exact": true,
+      "crib_24_exact": true
+    },
+    {
+      "val_id": "VAL_P12_STD_VIG_SUB1",
+      "params": {
+        "val_id": "VAL_P12_STD_VIG_SUB1",
+        "w1": 10,
+        "w2": 11,
+        "invert": true,
+        "alphabet": "STD",
+        "mode": 0,
+        "period": 12,
+        "sub_on_ct": true,
+        "special_property": "standard_planted_control"
+      },
+      "structural_info": {
+        "ragged_col_counts": {
+          "9": 1,
+          "10": 2
+        },
+        "ragged_singletons": [
+          9
+        ],
+        "ragged_singleton_slot_collides": false,
+        "internal_col_collisions": 0
+      },
+      "planted_shard": {
+        "status": "SAT",
+        "a0": 2,
+        "a1": 3,
+        "nodes": 107406819,
+        "pruned_zero_node": 0,
+        "elapsed_ms": 7279,
+        "witness": {
+          "order_a": [
+            2,
+            3,
+            8,
+            1,
+            5,
+            0,
+            9,
+            6,
+            7,
+            4
+          ],
+          "order_b": [
+            4,
+            3,
+            9,
+            6,
+            0,
+            1,
+            10,
+            5,
+            7,
+            8,
+            2
+          ],
+          "key_nums": [
+            19,
+            13,
+            18,
+            7,
+            7,
+            15,
+            3,
+            20,
+            14,
+            11,
+            18,
+            16
+          ]
+        }
+      },
+      "adjacent_shard": {
+        "status": "UNSAT",
+        "a0": 3,
+        "a1": 2,
+        "nodes": 168297713,
+        "pruned_zero_node": 0,
+        "elapsed_ms": 10884,
+        "witness": null
+      },
+      "exact_route_recovered": true,
+      "reenc_97_exact": true,
+      "crib_24_exact": true
+    },
+    {
+      "val_id": "VAL_P12_KRY_BEAU_SUB0",
+      "params": {
+        "val_id": "VAL_P12_KRY_BEAU_SUB0",
+        "w1": 10,
+        "w2": 11,
+        "invert": true,
+        "alphabet": "KRYPTOS",
+        "mode": 1,
+        "period": 12,
+        "sub_on_ct": false,
+        "special_property": "standard_planted_control"
+      },
+      "structural_info": {
+        "ragged_col_counts": {
+          "9": 1,
+          "10": 1
+        },
+        "ragged_singletons": [
+          9,
+          10
+        ],
+        "ragged_singleton_slot_collides": true,
+        "internal_col_collisions": 0
+      },
+      "planted_shard": {
+        "status": "SAT",
+        "a0": 6,
+        "a1": 3,
+        "nodes": 73995531,
+        "pruned_zero_node": 6460,
+        "elapsed_ms": 2264,
+        "witness": {
+          "order_a": [
+            6,
+            3,
+            2,
+            9,
+            4,
+            0,
+            1,
+            5,
+            7,
+            8
+          ],
+          "order_b": [
+            5,
+            2,
+            8,
+            6,
+            4,
+            0,
+            9,
+            10,
+            1,
+            3,
+            7
+          ],
+          "key_nums": [
+            21,
+            2,
+            16,
+            9,
+            11,
+            6,
+            4,
+            8,
+            13,
+            13,
+            18,
+            12
+          ]
+        }
+      },
+      "adjacent_shard": {
+        "status": "UNSAT",
+        "a0": 3,
+        "a1": 6,
+        "nodes": 163854258,
+        "pruned_zero_node": 13946,
+        "elapsed_ms": 5327,
+        "witness": null
+      },
+      "exact_route_recovered": true,
+      "reenc_97_exact": true,
+      "crib_24_exact": true
+    }
+  ],
+  "synthetic_1shard_benchmark": [
+    {
+      "period": 7,
+      "one_shard_8_settings_sec": 1.74,
+      "nodes_8_settings": 32990062,
+      "pruned0_8_settings": 186413,
+      "est_90_shards_2threads_sec": 78.3
+    },
+    {
+      "period": 8,
+      "one_shard_8_settings_sec": 7.081,
+      "nodes_8_settings": 134084834,
+      "pruned0_8_settings": 65882,
+      "est_90_shards_2threads_sec": 318.6
+    },
+    {
+      "period": 9,
+      "one_shard_8_settings_sec": 11.056,
+      "nodes_8_settings": 251960726,
+      "pruned0_8_settings": 82275,
+      "est_90_shards_2threads_sec": 497.5
+    },
+    {
+      "period": 10,
+      "one_shard_8_settings_sec": 26.129,
+      "nodes_8_settings": 602881066,
+      "pruned0_8_settings": 0,
+      "est_90_shards_2threads_sec": 1175.8
+    },
+    {
+      "period": 11,
+      "one_shard_8_settings_sec": 30.071,
+      "nodes_8_settings": 602383873,
+      "pruned0_8_settings": 62965,
+      "est_90_shards_2threads_sec": 1353.2
+    },
+    {
+      "period": 12,
+      "one_shard_8_settings_sec": 48.062,
+      "nodes_8_settings": 977950714,
+      "pruned0_8_settings": 62780,
+      "est_90_shards_2threads_sec": 2162.8
+    }
+  ]
+}

@@ -1,0 +1,2504 @@
+{
+  "marks": [
+    {
+      "cipher_pos": 4,
+      "letter": "Y",
+      "plain_pos": 330,
+      "word": "ANYTHING",
+      "offset_in_word": 3
+    },
+    {
+      "cipher_pos": 5,
+      "letter": "A",
+      "plain_pos": 244,
+      "word": "CAUSED",
+      "offset_in_word": 2
+    },
+    {
+      "cipher_pos": 7,
+      "letter": "R",
+      "plain_pos": 72,
+      "word": "PART",
+      "offset_in_word": 3
+    }
+  ],
+  "key": "ANYTHINGCAUSEDPART",
+  "three_letter_test": {
+    "forward": {
+      "key": "RAY",
+      "fixed": {
+        "plaintext": "TRXKHPWXEGHIAZPJBDARUEDZUGMYQLFNTOXYVWMOCMOZCZMWVKYINIQPGSJGMOSMURUWYLMDYNUFPXXLYIYBHSXQANSHCZYOK",
+        "blocks": [
+          {
+            "start": 22,
+            "output": "EDZUGMYQLFNTO",
+            "correct": 1
+          },
+          {
+            "start": 64,
+            "output": "MURUWYLMDYN",
+            "correct": 1
+          }
+        ],
+        "pass_all": false
+      },
+      "free": {
+        "train_conflicts": [
+          [
+            22,
+            31
+          ],
+          [
+            23,
+            32
+          ],
+          [
+            24,
+            33
+          ],
+          [
+            25,
+            34
+          ]
+        ],
+        "all_conflicts": [
+          [
+            22,
+            31
+          ],
+          [
+            23,
+            32
+          ],
+          [
+            24,
+            33
+          ],
+          [
+            25,
+            34
+          ],
+          [
+            25,
+            67
+          ],
+          [
+            27,
+            72
+          ],
+          [
+            28,
+            73
+          ],
+          [
+            32,
+            74
+          ],
+          [
+            70,
+            73
+          ]
+        ],
+        "train_domains": {},
+        "completion": null
+      },
+      "controls": [
+        {
+          "positive": true,
+          "negative": false
+        },
+        {
+          "positive": true,
+          "negative": false
+        },
+        {
+          "positive": true,
+          "negative": false
+        },
+        {
+          "positive": true,
+          "negative": false
+        },
+        {
+          "positive": true,
+          "negative": false
+        },
+        {
+          "positive": true,
+          "negative": false
+        },
+        {
+          "positive": true,
+          "negative": false
+        },
+        {
+          "positive": true,
+          "negative": false
+        },
+        {
+          "positive": true,
+          "negative": false
+        },
+        {
+          "positive": true,
+          "negative": false
+        },
+        {
+          "positive": true,
+          "negative": false
+        },
+        {
+          "positive": true,
+          "negative": false
+        },
+        {
+          "positive": true,
+          "negative": false
+        },
+        {
+          "positive": true,
+          "negative": false
+        },
+        {
+          "positive": true,
+          "negative": false
+        },
+        {
+          "positive": true,
+          "negative": false
+        },
+        {
+          "positive": true,
+          "negative": false
+        },
+        {
+          "positive": true,
+          "negative": false
+        },
+        {
+          "positive": true,
+          "negative": false
+        },
+        {
+          "positive": true,
+          "negative": false
+        },
+        {
+          "positive": true,
+          "negative": false
+        },
+        {
+          "positive": true,
+          "negative": false
+        },
+        {
+          "positive": true,
+          "negative": false
+        },
+        {
+          "positive": true,
+          "negative": false
+        },
+        {
+          "positive": true,
+          "negative": false
+        },
+        {
+          "positive": true,
+          "negative": false
+        }
+      ]
+    },
+    "reverse": {
+      "key": "RAY",
+      "fixed": {
+        "plaintext": "KKAZTNSHFQNEHPAIWVXNBFJXYOWLWYUVKMRDMBUSBBQDXIWOVMWZTTOGHOGYVWPOZXFFZYGMUQIEJSAOGJXTADNGSPWXNKNST",
+        "blocks": [
+          {
+            "start": 22,
+            "output": "FJXYOWLWYUVKM",
+            "correct": 0
+          },
+          {
+            "start": 64,
+            "output": "OZXFFZYGMUQ",
+            "correct": 0
+          }
+        ],
+        "pass_all": false
+      },
+      "free": {
+        "train_conflicts": [
+          [
+            22,
+            31
+          ],
+          [
+            23,
+            32
+          ],
+          [
+            24,
+            33
+          ],
+          [
+            25,
+            34
+          ]
+        ],
+        "all_conflicts": [
+          [
+            22,
+            31
+          ],
+          [
+            22,
+            67
+          ],
+          [
+            23,
+            32
+          ],
+          [
+            24,
+            33
+          ],
+          [
+            24,
+            66
+          ],
+          [
+            25,
+            34
+          ],
+          [
+            25,
+            70
+          ],
+          [
+            27,
+            72
+          ],
+          [
+            31,
+            73
+          ],
+          [
+            70,
+            73
+          ]
+        ],
+        "train_domains": {},
+        "completion": null
+      },
+      "controls": [
+        {
+          "positive": true,
+          "negative": false
+        },
+        {
+          "positive": true,
+          "negative": false
+        },
+        {
+          "positive": true,
+          "negative": false
+        },
+        {
+          "positive": true,
+          "negative": false
+        },
+        {
+          "positive": true,
+          "negative": false
+        },
+        {
+          "positive": true,
+          "negative": false
+        },
+        {
+          "positive": true,
+          "negative": false
+        },
+        {
+          "positive": true,
+          "negative": false
+        },
+        {
+          "positive": true,
+          "negative": false
+        },
+        {
+          "positive": true,
+          "negative": false
+        },
+        {
+          "positive": true,
+          "negative": false
+        },
+        {
+          "positive": true,
+          "negative": false
+        },
+        {
+          "positive": true,
+          "negative": false
+        },
+        {
+          "positive": true,
+          "negative": false
+        },
+        {
+          "positive": true,
+          "negative": false
+        },
+        {
+          "positive": true,
+          "negative": false
+        },
+        {
+          "positive": true,
+          "negative": false
+        },
+        {
+          "positive": true,
+          "negative": false
+        },
+        {
+          "positive": true,
+          "negative": false
+        },
+        {
+          "positive": true,
+          "negative": false
+        },
+        {
+          "positive": true,
+          "negative": false
+        },
+        {
+          "positive": true,
+          "negative": false
+        },
+        {
+          "positive": true,
+          "negative": false
+        },
+        {
+          "positive": true,
+          "negative": false
+        },
+        {
+          "positive": true,
+          "negative": false
+        },
+        {
+          "positive": true,
+          "negative": false
+        }
+      ]
+    }
+  },
+  "reverse_shape_starts": [
+    4,
+    8,
+    12,
+    16,
+    20,
+    24,
+    28,
+    32,
+    36,
+    40,
+    44,
+    51,
+    55,
+    59,
+    63,
+    67,
+    71,
+    75,
+    79,
+    83,
+    87,
+    91,
+    98,
+    102,
+    106,
+    110,
+    114,
+    118,
+    122,
+    126,
+    130,
+    134,
+    138,
+    145,
+    149,
+    153,
+    157,
+    161,
+    165,
+    169,
+    173,
+    177,
+    181,
+    185,
+    189,
+    196,
+    200,
+    204,
+    208,
+    212,
+    216,
+    220,
+    224,
+    228,
+    232,
+    236,
+    243,
+    247,
+    251,
+    255,
+    259,
+    263,
+    267,
+    271,
+    275,
+    279,
+    283,
+    290,
+    294,
+    298,
+    302,
+    306,
+    310,
+    314,
+    318,
+    322,
+    326,
+    330
+  ],
+  "shape_positions_tested": 333,
+  "direction": "K3 inscription order; K4 forward",
+  "phase_at_first": 0,
+  "alphabet": "KRYPTOSABCDEFGHIJLMNQUVWXZ",
+  "indicator": "K",
+  "actual": {
+    "fixed": {
+      "plaintext": "XIXWAJOMTAKEWVYDHBRIUBPFPAEVSGYJPZTKJEMYYOGNYNTNFWRCZGHLGPCKKZZFAWEQREXBVAUCVESEUCHTTPWHGLKYCVUMB",
+      "blocks": [
+        {
+          "start": 22,
+          "output": "BPFPAEVSGYJPZ",
+          "correct": 0
+        },
+        {
+          "start": 64,
+          "output": "FAWEQREXBVA",
+          "correct": 0
+        }
+      ],
+      "pass_all": false
+    },
+    "free": {
+      "train_conflicts": [],
+      "all_conflicts": [
+        [
+          22,
+          72
+        ],
+        [
+          28,
+          73
+        ],
+        [
+          70,
+          73
+        ]
+      ],
+      "train_domains": {
+        "1": "ABCDEFGHIJKLMNOPQSUVWXYZ",
+        "2": "ABCDEFGHIJKLMNOPQRSUVWXYZ",
+        "3": "ABCDEFGHIJKLMNOPQRSTUVWXYZ",
+        "4": "ABCDFGHIJKLMNOPQRSTUVWXYZ",
+        "5": "BCDEFGHIJKLMNOPQRSTUVWXYZ",
+        "6": "ABCDEFGHIJKLMNOPQRTUVWXYZ",
+        "7": "ABCDEFGHIJKLMNOPQRSUVWXYZ",
+        "8": "ABCDEFGHIJKLMOPQRSTUVWXYZ",
+        "9": "ABCDEFGHIJKLMNPQRSTUVWXYZ",
+        "10": "ABCDEFGHIJKLMNOPQSUVWXYZ",
+        "11": "ABCDEFGHIJKLMNOPQRSUVWXYZ",
+        "12": "ABCDEFGIJKLMNOPQRSTUVWXYZ",
+        "13": "ABCDFGHIJKLMNOPQRSTUVWXYZ",
+        "14": "BCDEFGHIJKLMNOPQRSTUVWXYZ",
+        "15": "ABCDEFGHIJKLMNOPQRTUVWXYZ",
+        "16": "ABCDEFGHIJKLMNOPQSUVWXYZ",
+        "17": "ABCDEFGHIJKLMNOPQRSTUVWXYZ",
+        "18": "E",
+        "19": "ABCDEFGHIJKLMNOPQSUVWXYZ",
+        "20": "ABCDEFGHIJKLMNOPQRSUVWXYZ",
+        "21": "ABCDEFGHIJKLMNOPQRSTUVWXYZ",
+        "22": "E",
+        "23": "A",
+        "24": "S",
+        "25": "T",
+        "26": "N",
+        "27": "O",
+        "28": "R",
+        "29": "T",
+        "30": "H",
+        "31": "E",
+        "32": "A",
+        "33": "S",
+        "34": "T",
+        "35": "ABCDEFGHIJKLMNOPQRSTUVWXYZ",
+        "36": "ABCDFGHIJKLMNOPQRSTUVWXYZ",
+        "37": "ABCDEFGHIJKLMNOPQSUVWXYZ",
+        "38": "ABCDEFGHIJKLMNOPQRSUVWXYZ",
+        "39": "ABCDEFGHIJKLMNOPQRSTUVWXYZ",
+        "40": "ABCDFGHIJKLMNOPQRSTUVWXYZ",
+        "41": "BCDEFGHIJKLMNOPQRSTUVWXYZ",
+        "42": "ABCDEFGHIJKLMNOPQRTUVWXYZ",
+        "43": "ABCDEFGHIJKLMNOPQRSUVWXYZ",
+        "44": "ABCDEFGHIJKLMOPQRSTUVWXYZ",
+        "45": "ABCDEFGHIJKLMNPQRSTUVWXYZ",
+        "46": "ABCDEFGHIJKLMNOPQSUVWXYZ",
+        "47": "ABCDEFGHIJKLMNOPQRSUVWXYZ",
+        "48": "ABCDEFGIJKLMNOPQRSTUVWXYZ",
+        "49": "ABCDFGHIJKLMNOPQRSTUVWXYZ",
+        "50": "BCDEFGHIJKLMNOPQRSTUVWXYZ",
+        "51": "ABCDEFGHIJKLMNOPQRTUVWXYZ",
+        "52": "ABCDEFGHIJKLMNOPQSUVWXYZ",
+        "53": "ABCDEFGHIJKLMNOPQRSTUVWXYZ",
+        "54": "ABCDFGHIJKLMNOPQRSTUVWXYZ",
+        "55": "ABCDEFGHIJKLMNOPQSUVWXYZ",
+        "56": "ABCDEFGHIJKLMNOPQRSUVWXYZ",
+        "57": "ABCDEFGHIJKLMNOPQRSTUVWXYZ",
+        "58": "ABCDFGHIJKLMNOPQRSTUVWXYZ",
+        "59": "BCDEFGHIJKLMNOPQRSTUVWXYZ",
+        "60": "ABCDEFGHIJKLMNOPQRTUVWXYZ",
+        "61": "ABCDEFGHIJKLMNOPQRSUVWXYZ",
+        "62": "ABCDEFGHIJKLMOPQRSTUVWXYZ",
+        "63": "ABCDEFGHIJKLMNPQRSTUVWXYZ",
+        "64": "ABCDEFGHIJKLMNOPQSUVWXYZ",
+        "65": "ABCDEFGHIJKLMNOPQRSUVWXYZ",
+        "66": "ABCDEFGIJKLMNOPQRSTUVWXYZ",
+        "67": "ABCDFGHIJKLMNOPQRSTUVWXYZ",
+        "68": "BCDEFGHIJKLMNOPQRSTUVWXYZ",
+        "69": "ABCDEFGHIJKLMNOPQRTUVWXYZ",
+        "70": "ABCDEFGHIJKLMNOPQSUVWXYZ",
+        "71": "ABCDEFGHIJKLMNOPQRSTUVWXYZ",
+        "72": "E",
+        "73": "R",
+        "74": "ABCDEFGHIJKLMNOPQRSUVWXYZ",
+        "75": "ABCDEFGHIJKLMNOPQRSTUVWXYZ",
+        "76": "ABCDFGHIJKLMNOPQRSTUVWXYZ",
+        "77": "BCDEFGHIJKLMNOPQRSTUVWXYZ",
+        "78": "ABCDEFGHIJKLMNOPQRTUVWXYZ",
+        "79": "ABCDEFGHIJKLMNOPQRSUVWXYZ",
+        "80": "ABCDEFGHIJKLMOPQRSTUVWXYZ",
+        "81": "ABCDEFGHIJKLMNPQRSTUVWXYZ",
+        "82": "ABCDEFGHIJKLMNOPQSUVWXYZ",
+        "83": "ABCDEFGHIJKLMNOPQRSUVWXYZ",
+        "84": "ABCDEFGIJKLMNOPQRSTUVWXYZ",
+        "85": "ABCDFGHIJKLMNOPQRSTUVWXYZ",
+        "86": "BCDEFGHIJKLMNOPQRSTUVWXYZ",
+        "87": "ABCDEFGHIJKLMNOPQRTUVWXYZ",
+        "88": "ABCDEFGHIJKLMNOPQSUVWXYZ",
+        "89": "ABCDEFGHIJKLMNOPQRSTUVWXYZ",
+        "90": "ABCDFGHIJKLMNOPQRSTUVWXYZ",
+        "91": "ABCDEFGHIJKLMNOPQSUVWXYZ",
+        "92": "ABCDEFGHIJKLMNOPQRSUVWXYZ",
+        "93": "ABCDEFGHIJKLMNOPQRSTUVWXYZ",
+        "94": "ABCDFGHIJKLMNOPQRSTUVWXYZ",
+        "95": "BCDEFGHIJKLMNOPQRSTUVWXYZ",
+        "96": "ABCDEFGHIJKLMNOPQRTUVWXYZ",
+        "97": "ABCDEFGHIJKLMNOPQRSUVWXYZ"
+      },
+      "completion": null
+    }
+  },
+  "controls": [
+    {
+      "marks": [
+        77,
+        310,
+        329
+      ],
+      "key": "MADEEMERGEDDESPARATLY",
+      "fixed_positive": {
+        "plaintext": "MOTOFUXZJNOWDOLCNZLLKEASTNORTHEASTCJXHGYBFJIYZMPXGQCHSNWGXCGEJTBERLINCLOCKHDXLOGYLEURQMOOAMBXUQZR",
+        "blocks": [
+          {
+            "start": 22,
+            "output": "EASTNORTHEAST",
+            "correct": 13
+          },
+          {
+            "start": 64,
+            "output": "BERLINCLOCK",
+            "correct": 11
+          }
+        ],
+        "pass_all": true
+      },
+      "fixed_cipher": "DFHJWGCKPTIAUEQJQSUBYPHJITWFORVLJIINOIQSZHBVFDPUCHAQXJTPJODQIASKMEYKEQMMQDXUTQFHCUYWNRYJJZPCESTCF",
+      "free_cipher": "LFGWKYLQZGIWILELTYWDABMQZGKXWDMMQZSTSXGOZRZQAYBULNFAOQGICSLGFPEGJSDFMAVAAEOIPEFNPWNXFKTWWXBUQVKCX",
+      "free_completion": {
+        "encryption_tables": {
+          "A": "MABCJDEFGHIKLNOPQRSTUVWXYZ",
+          "D": "MABCDFGHIJEKLNOPRSQTUVWXYZ",
+          "E": "BCAEMHIJFKLDNGOPQXRZSTUVWY",
+          "G": "BCEFGHIDJKLMNOAPQRSTUVWXYZ",
+          "L": "ABCDEFGHIJKLMNOPQRSTUVWXYZ",
+          "M": "AGCDBEFHIJLNOMKPQRSTUVWXYZ",
+          "P": "ABCDEFGHIJKLMNOPQRSTUVWXYZ",
+          "R": "ABCDEFGHIJKVLMNOPQRWSTUXYZ",
+          "S": "ABCDEFGHIJKLMNOPQRSTUVWXYZ",
+          "T": "ABCDEFGHIJKLMNOPQRSTUVWXYZ",
+          "Y": "ABCDEFGHIJKLMNOPQRSTUVWXYZ"
+        },
+        "message": "KHGYJYKRZNIWGLEMVYWDAEASTNORTHEASTSTSXIOZRZQBZAUKODCOSNICSMIFPEBERLINCLOCKOGPEHOPWNXGLTYYXAWQXLDR"
+      },
+      "secret_tables": {
+        "A": "MCLWJVGNQTIXDUFEKBROAHZSPY",
+        "D": "MHFZULBOPYERTJIVKSQGXDWNAC",
+        "E": "OCAIMKPHFQRDBGWETXJZVNULSY",
+        "G": "NCULWRIDHZYXKPAJFOTEBMVQSG",
+        "L": "FZCVNRIGHPUDWYMJSBLXKQOTAE",
+        "M": "XGTRBSVPOZNWLMKUHFDCYAIJQE",
+        "P": "NYBLPHCARTKEOGWVZUDQJIFMXS",
+        "R": "AULFGBNXMOIVYTHJCREWKSPDZQ",
+        "S": "YOSZVMQKERXHCJLFWGNTUDIPBA",
+        "T": "MHGXFDVYQLUWPNCKTBSIZJAROE",
+        "Y": "MZJSURQTIFAHCPVWONYEXGBDLK"
+      },
+      "shuffled_cipher": "UISDKRKELSQWKCSXTZFBZBAASXHBALUQLFUDOKBKWONAQHUJRWWRPGTMOICTIGURKPNILZSZYUSVGWETNFJBKOTJDQTGFKOPV",
+      "negative": {
+        "synthetic_marks": {
+          "fixed_pass": false,
+          "free_pass": false,
+          "free_completion": null
+        },
+        "real_marks": {
+          "fixed_pass": false,
+          "free_pass": false,
+          "free_completion": null
+        }
+      }
+    },
+    {
+      "marks": [
+        117,
+        221,
+        290
+      ],
+      "key": "THATANDANYTHING",
+      "fixed_positive": {
+        "plaintext": "OBTKBCKYLHGXBYLSIBOCWEASTNORTHEASTXOWBLMCOIUCACQPYLJLXXDNEGBERZBERLINCLOCKYRITZONHDNHCUCRWQNBYLHZ",
+        "blocks": [
+          {
+            "start": 22,
+            "output": "EASTNORTHEAST",
+            "correct": 13
+          },
+          {
+            "start": 64,
+            "output": "BERLINCLOCK",
+            "correct": 11
+          }
+        ],
+        "pass_all": true
+      },
+      "fixed_cipher": "CVETIYDCDJLFWUTDPICJJUHZSWNJWRIUGBOXAIDQGNTHVEWRACDKXLKHAKSUIISFMQRVFEUNXNIOPEPFFXLFJGCXQDXAISXAC",
+      "free_cipher": "MNXPFHPBPWHVDMRUUFMCILZDYJWNRJNFLKOWYFPUFWQGVZXPOBPEVBAAYXQXNKGXNTWELPSWMNICUXRQLAWLWFEMTCBYFLVAF",
+      "free_completion": {
+        "encryption_tables": {
+          "A": "ZABCNDFGEHIJKMOPQRLSTUVWXY",
+          "D": "ABCDLEFGHIJWKMNOPQRSTUVXYZ",
+          "G": "ABCDEFGJHIKLMNOPQRSTUVWXYZ",
+          "H": "FABCDEGHIJKLMNWOPQRSTUVXYZ",
+          "I": "ABMCDEFGHIJKLOPQRNSTUVWXYZ",
+          "N": "ABCEFGHIJKNMOLPQSTDRUVWXYZ",
+          "T": "AXBCNDEFGHISLJMOPQRKTUVWYZ",
+          "Y": "ABPCDEFGHIJKLMNOQRSYTUVWXZ"
+        },
+        "message": "ONYQGGQCOXJWELRVVGODHEASTNORTHEASTOWYGOVHOPFVZXPPCOFWBAAYXPXEKHBERLINCLOCKJDVYSQNAXNXHFCRCCYGMWAG"
+      },
+      "secret_tables": {
+        "A": "ZFCWNHMTESYVAUQRPILXDJKOBG",
+        "D": "GXRTLCVAKEPWSJNBOHIZUDYQMF",
+        "G": "OXVSDHMJAFERZKGTWULYQBCNIP",
+        "H": "FNXPLTDHURIJGYWOZKCBEQSVMA",
+        "I": "IDMCXGVUQJOSHPRKYNZLFWTEAB",
+        "N": "ZSHXCYQAUENPOLWJKTDRGVIBMF",
+        "T": "ZXFANVHDGWPSYJMOBCUKITQELR",
+        "Y": "QCPNMGLWKDETUVZXHFOYSBJAIR"
+      },
+      "shuffled_cipher": "HQTOZGNPLDNUOVNRSIUSRULBCJUAKURGCKSLSQJZUDKWBGZKOTZFYBSWOKTAAORPHIEDEWVJIKQKIFTAGPQXWTKMBFFXWSBTL",
+      "negative": {
+        "synthetic_marks": {
+          "fixed_pass": false,
+          "free_pass": false,
+          "free_completion": null
+        },
+        "real_marks": {
+          "fixed_pass": false,
+          "free_pass": false,
+          "free_completion": null
+        }
+      }
+    },
+    {
+      "marks": [
+        25,
+        238,
+        240
+      ],
+      "key": "PEEREDREMOVEDFLAME",
+      "fixed_positive": {
+        "plaintext": "NZROBYQMWPDTWEVOHASFZEASTNORTHEASTOJFBEFZYFHXPPTPDNTHKCPBWZNUGJBERLINCLOCKUICPIVPOBXMQKUKCOKEILRD",
+        "blocks": [
+          {
+            "start": 22,
+            "output": "EASTNORTHEAST",
+            "correct": 13
+          },
+          {
+            "start": 64,
+            "output": "BERLINCLOCK",
+            "correct": 11
+          }
+        ],
+        "pass_all": true
+      },
+      "fixed_cipher": "VDFSNFUPIBSIAWGFSMCWDFMJOTWSKZUNWEWRINVGDFGZJBZIGVDESEFHNXDPVXBGAFRRDJCJFESJQGJAUDTCYSLYMQBEVJYEE",
+      "free_cipher": "XYCULHDMQTCZNGCTCWNIYFWQEXTWGABEEZTVCLJBYHBAPTVZECGZCFRNLHYLSERDOCZJGRESRFGYPEYDHHLOVHZVXPIFJYBCT",
+      "free_completion": {
+        "encryption_tables": {
+          "A": "ABRCDEFGHIJKLMNOPQSZTUVWXY",
+          "D": "ACDEBFGHIJKZLMNOPRQSTUVWXY",
+          "E": "WBDEGHIAJKFLMXSNOCPQRTUVYZ",
+          "F": "EABCDFGHJIKLMNOPQRSTUVWXYZ",
+          "L": "ABCDFHIJKLMNOGPQRSETUVWXYZ",
+          "M": "ABCDFGHIJKLEMNTOPQRSUVWXYZ",
+          "O": "ADBCEFGHIJKLMNOPQWRSTUVXYZ",
+          "P": "ABRCDEFGHIJKLMNOPQSTUVWXYZ",
+          "R": "ABCDFGHIJKLMNOPQRSTEUVWXYZ",
+          "V": "ABCDOEFHIJKLMNPQRSTGUVWXYZ"
+        },
+        "message": "XYRULHDMRUCZOGCUCAOGYEASTNORTHEASTOXDLIBYHBHQUVZDDNTCKCPLGYMRDSBERLINCLOCKEYSDYCGHLQWHZWXSJKIYBBS"
+      },
+      "secret_tables": {
+        "A": "NPRSIXDHYGOWCUTKQJBZVAMELF",
+        "D": "YUISBWDROGTZVLAEMCQKFJNPHX",
+        "E": "WLPKJIEAHVFBMXSNRCQZGDTOUY",
+        "F": "EIQCGOZVJKPWMBSLHUYNXDTRAF",
+        "L": "THSLMYPNIKZBUGDXJWEFOCAVQR",
+        "M": "LFOUDVICBRXEZATHSGNYJWQPKM",
+        "O": "ODNCAPERUKYQVSHTIWZJMGLXFB",
+        "P": "JARFZCYDVMHPSXIOGKNUEQTLBW",
+        "R": "XQATFBIVYRCWLGUMDZNESPHJKO",
+        "V": "MLHCOFPWNKIAYEZVXJQGRDTSUB"
+      },
+      "shuffled_cipher": "AKWFBUWDDNXFQMXKZPZLIEZLGAWFUOTJTALZVKKBWRUIPKROOBGLSBQUGSNTOCUISEWDJTQYRHKUGKBFSHKVNIORQCSTSTAJP",
+      "negative": {
+        "synthetic_marks": {
+          "fixed_pass": false,
+          "free_pass": true,
+          "free_completion": {
+            "encryption_tables": {
+              "A": "BCTDEFGHIJKLMNOPQRSAUVWXYZ",
+              "D": "ABCDTEFGHIJWKMNOPQLRSUVXYZ",
+              "E": "ZBCDFGIOJKHLMAYNPEQRSTUVWX",
+              "F": "JABCEFGHDIKLMNOPQRSTUVWXYZ",
+              "L": "ABCDEFGHIKLMNJOPQRTSUVWXYZ",
+              "M": "ABCDEFGHIJKQLMWNOPRSTUVXYZ",
+              "O": "AIBCDEGHJKLMNOPQRFSTUVWXYZ",
+              "P": "ABRCDEFGHIJKLMNOPQSTUVWXYZ",
+              "R": "ABCDEFHIJKLMNOPQRSTGUVWXYZ",
+              "V": "ABCDSEFGHIJKLMNOPQRUTVWXYZ"
+            },
+            "message": "AJYFBVWDDMXERMXKZQZLGEASTNORTHEASTMAVJJBYTUGRJSHPCGLTBRWFRPENCVBERLINCLOCKJUFMBETHLXOJORLCSVUSNKO"
+          }
+        },
+        "real_marks": {
+          "fixed_pass": false,
+          "free_pass": false,
+          "free_completion": null
+        }
+      }
+    },
+    {
+      "marks": [
+        73,
+        220,
+        230
+      ],
+      "key": "BREACHTHETREMBLING",
+      "fixed_positive": {
+        "plaintext": "QIBUSQJASTRKHIQPHGLFMEASTNORTHEASTIPXOIJKOGCHXEJEQIFVFSTTJMHOBQBERLINCLOCKFOJAZQRPRZHFJAWOOMWJDKG",
+        "blocks": [
+          {
+            "start": 22,
+            "output": "EASTNORTHEAST",
+            "correct": 13
+          },
+          {
+            "start": 64,
+            "output": "BERLINCLOCK",
+            "correct": 11
+          }
+        ],
+        "pass_all": true
+      },
+      "fixed_cipher": "YJNYIBQULBYESWEMAKZGPMJQBAJOOZPIWNBJSSKWCNLWZYFRPYSRIZHOIWRYCVOFFFCWDXDMLRWFZUPBFAYDSQAVJMGNBWNHL",
+      "free_cipher": "DKYTTNQCCGFMDZGPHJNXSPBIGKXUTNWQECPPHSGJODHTNNEWWDVQVHITUJPYPFVEEJAZHZMREIBGYCCNJBFODMFDTRXVHJXOH",
+      "free_completion": {
+        "encryption_tables": {
+          "A": "ABCDPEFGHIJKLMNOQRSTUVWXYZ",
+          "B": "QAEBCDFGZHIJKLMNOPRSTUVWXY",
+          "C": "BACDEFGHIJKLMNOPQRSTUVWXYZ",
+          "E": "ABCDEFGNHIKLMOXPQJRSTUVWYZ",
+          "G": "ABCDEFGHIJKLMNROPQSTUVWXYZ",
+          "H": "ABCDEFGHJLMNOKPQRSITUVWXYZ",
+          "I": "ABZDEFGHIJKLMNOPQRSCTUVWXY",
+          "L": "ABCDFGIJKLMNOHPQRSETUVWXYZ",
+          "M": "BCDEWFGHIJKALMNOPQRSTUVXYZ",
+          "N": "ABCDEFGHIJKMLNOPQRSTUVWXYZ",
+          "R": "ABCDEFGHJKILMNOPQRSTUVWXYZ",
+          "T": "AEBCDFHIJKLMNOPQRUSGTVWXYZ"
+        },
+        "message": "FJYTTLPCCTFMCIFPHJPXTEASTNORTHEASTPQJSGKODGTHMEXEFVQVHKTVKPYOFWBERLINCLOCKBHYCDLRCFNCOEDTOYVIKXMG"
+      },
+      "secret_tables": {
+        "A": "DCIEPYURSJQKVHGXFNZMTBOLWA",
+        "B": "QVETYMGAZOWNCSXJDKIBFLRHUP",
+        "C": "BKVXDFWILYOQPZSEGMTRUCAHNJ",
+        "E": "IYTFDBRNGWMASLXQVJCUPZHKEO",
+        "G": "IBLFNHJGMWKQVXRPZSUODYTACE",
+        "H": "CFTMAHWYXPOBGKDJNQIVRULZES",
+        "I": "DFZORQKMYXWLNAGPSEBCIVJHTU",
+        "L": "OZINDACYVFSPQHMLGXEJBTWURK",
+        "M": "HPBXWLQDNYCAZMGEITFSRUKVOJ",
+        "N": "RGNSEJFHPWXMAOKYQIUBDVTCLZ",
+        "R": "YBMLEXJCKNIZVRSQUFDTWPHAGO",
+        "T": "OEKXZDHSMQWIAJPBTUVGLRYNFC"
+      },
+      "shuffled_cipher": "WBBINFJURRSPTYZGAKPOTSEOLRIHVKKULDIJFGKTQOMTZTRJKAZWXGKLQPDSBWTHONNFWQSEKKIUSQBOADLZBASCWUFCGVUUX",
+      "negative": {
+        "synthetic_marks": {
+          "fixed_pass": false,
+          "free_pass": false,
+          "free_completion": null
+        },
+        "real_marks": {
+          "fixed_pass": false,
+          "free_pass": false,
+          "free_completion": null
+        }
+      }
+    },
+    {
+      "marks": [
+        17,
+        176,
+        198
+      ],
+      "key": "ESCAPINGREMAINSTHEN",
+      "fixed_positive": {
+        "plaintext": "AEVACZNQGPZJYDFITGUFZEASTNORTHEASTVPQRCVLSIVQLKIVYLOPLTMTCYDGUXBERLINCLOCKHQGNTLJJOZEYKGCCRTGAQZK",
+        "blocks": [
+          {
+            "start": 22,
+            "output": "EASTNORTHEAST",
+            "correct": 13
+          },
+          {
+            "start": 64,
+            "output": "BERLINCLOCK",
+            "correct": 11
+          }
+        ],
+        "pass_all": true
+      },
+      "fixed_cipher": "MLOHFHFAHHLWLPMNMXHWOQHCNFMYISMVZDKLOQQYKGMEGTRKHCSXCUMPWQBNQXGRXYYAKXDEGHZGXZGXNOXFFGMQXYABRMGDS",
+      "free_cipher": "WFUWYSCLALOKMZCUBIFBGJWPYCPZTPPABNDWHEFSOUNQLWBSRRKIMPBNHFRKQJPGXZAAXJMVWDGLIZWAWTIYLJNQJJEOJWLYQ",
+      "free_completion": {
+        "encryption_tables": {
+          "A": "WABCPDEFGHIJKXLMNOQRSTUVYZ",
+          "C": "ABCDJEFGHIKLMNOPQRSTUVWXYZ",
+          "E": "BCDEFGHIJKLAMNOPQRSTUVWXYZ",
+          "G": "ABCDXEFGHIJKLMPNOQRSTUVWYZ",
+          "H": "ABCEFGHIJKDLMNOPQRSTUVWXYZ",
+          "I": "ABJCDEFGHIKLMNOPQRSYTUVWXZ",
+          "M": "BCDEFGHPAIJKLMNOQRSTUVWXYZ",
+          "N": "AGDEFHIJKLNMOCPQRSBTUVWXYZ",
+          "P": "ABCDEFGHIJKLMNOQRSPTUVWXYZ",
+          "R": "ABCDEFGHIJKLMNOPQZRSTUVWXY",
+          "S": "ABCDEFGHIJKLMOVPQRSNTUWXYZ",
+          "T": "ABWCDEFGHIJKLMNOPQRSTUVXYZ"
+        },
+        "message": "WFUAYSNMAKPMMZCVBHEAGEASTNORTHEASTEWGDESOWNQJXBSRTKGMQBNFERKSJPBERLINCLOCKFJHZWBWUGYLIOSCHEPIWJYQ"
+      },
+      "secret_tables": {
+        "A": "WLGTPMQSHKCAEXJYBVUNOFZDRI",
+        "C": "XLHKJNICRGEOBDAVYPQWSUFMZT",
+        "E": "WMFXVBIGSEDANPOLHKUTCRQZJY",
+        "G": "FOUNXQVADJTWZSPGLEKHRIBMCY",
+        "H": "NTEXUMJZOLDARCYWKVGBFPSIHQ",
+        "I": "ACJENGRWVTOKBXDIZULYFQHPMS",
+        "M": "ITKFEHQPAZNGJMYCBUDXWRVSLO",
+        "N": "KGJZOXQSWYPMRCINLEBHFTDVAU",
+        "P": "ZKYDTXIFNWHAVSLEBOPUJGRQCM",
+        "R": "TESWLYAUPHBRXODVIZMCKQJFNG",
+        "S": "XLPUFCDKOIQWBZVMJEANHSYTRG",
+        "T": "JCWRYELSUVBPKGQAXFZOTDMIHN"
+      },
+      "shuffled_cipher": "BTKAILJFMZOFNRVQTKBSQZFDURRGAOXSPWEUSBTGLUOUBLHZPIGNOINSYTKFWCKAUZEISTCQWDURHXKDSGWQJKPOAKBKWTJVL",
+      "negative": {
+        "synthetic_marks": {
+          "fixed_pass": false,
+          "free_pass": false,
+          "free_completion": null
+        },
+        "real_marks": {
+          "fixed_pass": false,
+          "free_pass": false,
+          "free_completion": null
+        }
+      }
+    },
+    {
+      "marks": [
+        67,
+        116,
+        166
+      ],
+      "key": "EMERGEDTHEHOT",
+      "fixed_positive": {
+        "plaintext": "MRFPFSAEMECTNFRASQKXWEASTNORTHEASTPUSFBTUCBRQJLQGIYAINERDUJUAAZBERLINCLOCKIGTUPKAFUFXCSSXDHZOTNSW",
+        "blocks": [
+          {
+            "start": 22,
+            "output": "EASTNORTHEAST",
+            "correct": 13
+          },
+          {
+            "start": 64,
+            "output": "BERLINCLOCK",
+            "correct": 11
+          }
+        ],
+        "pass_all": true
+      },
+      "fixed_cipher": "PNWTZLLISVWCWWNMAAEBRZMQCWJNIIXMJBLSQLFIGQCHOKUBXPAEKEVYWSKZUMGGIFCKQVYIGHKRCZHMMGBWBGQLFIMDWIQNB",
+      "free_cipher": "EOVFZQNMJSVXAVOGLGKASUGOXAXOPQRGRYDUOQJPGTMPBMKNAFAECESONUMGXGACMWCCCENTQKCMXGOWGZVVAQOQQZXMNPCXR",
+      "free_completion": {
+        "encryption_tables": {
+          "D": "ABCDEFGHIJKLMNTOPQRSUVWXYZ",
+          "E": "GABDEFHICJKNLMXOQWRPSTUVYZ",
+          "G": "ABECRDFGHIJKLMNOPQSTUVWXYZ",
+          "H": "ABCDUEFGHIKJLMNPQROSTVWXYZ",
+          "M": "ABDEFGHIJKLCMNPQROSTUVWXYZ",
+          "O": "ACBDEFGHIJKLMNOPQRSXTUVWYZ",
+          "R": "ABDEFGHQIJKLMCNOPRSTUVWXYZ",
+          "T": "BCQDMEFGHIJKLANOPRSYTUVWXZ"
+        },
+        "message": "ERXEZQNELUVTNXRALHKASEASTNORTHEASTDWSQKTFVMQCMLOBGAFIDUPOWMHXAABERLINCLOCKINTHPWAZVXACSQQZYNNTNXS"
+      },
+      "secret_tables": {
+        "D": "NKUVECWZBMPSIDTYOJRHFQGALX",
+        "E": "GYTFSVAHCIKNEJXOBWQPUDRZLM",
+        "G": "IHENRZWQLDMUBFSTGPXYVOAJCK",
+        "H": "XTVZUBMHFWKRJPEDNYOCILGQSA",
+        "M": "LQHRYXKMABWCTENZDOVSGUIFJP",
+        "O": "ICYZBQNVPGWJUMFKESLXRTHDAO",
+        "R": "IMPSUZRQADBNKCEFYOLXGJVTWH",
+        "T": "EJQHMLDXIORKUAPFTCBYGWSZNV"
+      },
+      "shuffled_cipher": "JKPFSBNGIARFDUKAPQPYSLUDWZRTISDWNQZWHUWSEHKOLUOVJTAVKZKBUTCIFOSBQBAJGOKRGFCIKLTRZBSGLTOTXQWEXMNKU",
+      "negative": {
+        "synthetic_marks": {
+          "fixed_pass": false,
+          "free_pass": false,
+          "free_completion": null
+        },
+        "real_marks": {
+          "fixed_pass": false,
+          "free_pass": false,
+          "free_completion": null
+        }
+      }
+    },
+    {
+      "marks": [
+        91,
+        159,
+        165
+      ],
+      "key": "FLICKERLEFTHANDEMERGED",
+      "fixed_positive": {
+        "plaintext": "YZBZSCTPNRYZVYNNTSOYNEASTNORTHEASTTWSJXJGTCFDHKMYMJNUMIOUQYGKYNBERLINCLOCKZDPVQABALJJDFQHKBEOUWHD",
+        "blocks": [
+          {
+            "start": 22,
+            "output": "EASTNORTHEAST",
+            "correct": 13
+          },
+          {
+            "start": 64,
+            "output": "BERLINCLOCK",
+            "correct": 11
+          }
+        ],
+        "pass_all": true
+      },
+      "fixed_cipher": "HJWBSQOQTGSGPUPTVLSITUNWNYOFOOVNDMEJJRJRHLQVVOIRYPLDSTNNYGFXMGQUVEPSBMLJDLDVADRKMMCRLWWTKLWQOSXOU",
+      "free_cipher": "LQJVVFAYNTXXTVKNFAUANDILZKLYAAWIMBLXJLILXVFAUABZPSLICBHLVYXMJOVIWMFRGWUBYHQUOCKSRURLLJXEHHJSLCNAG",
+      "free_completion": {
+        "encryption_tables": {
+          "A": "ABCDEFGHIJKLMNOPQRSTUVWXYZ",
+          "C": "ABWCDEFGHIJLMKNOPQRSTUVXYZ",
+          "D": "ABCEDFGHIJKLNOPQRMSTUVWXYZ",
+          "E": "ACDEWFGHIJKLMNBOPYQRSTUVXZ",
+          "F": "IABCDEGHJKLFMNOPQRSTUVWXYZ",
+          "G": "AIBCDEFGHJKLMNOPQRSTUVWXYZ",
+          "H": "ACDEFGHIJKLMNOPQRSTBUVWXYZ",
+          "I": "ABCDEFHIJKLMNGOPQRSZTUVWXY",
+          "K": "ABCDEFGHIJKUMNLOPQRSTVWXYZ",
+          "L": "BCDEFGIARJHKMNOPQSLTUVWXYZ",
+          "M": "ABCDEFGHIJKLMNOPQRSTUVWXYZ",
+          "N": "ABCDEFGHIJKLMNOPQRSTUVWXYZ",
+          "R": "BCYDEFGHIJKLMNOPQRSATUVWXZ",
+          "T": "ABCDEFGHIJKLNOPQRSMTUVWXYZ"
+        },
+        "message": "KQIWVFTYNTXXTVKNFAVANEASTNORTHEASTLXJLILYVFAUHBZQULGBCHKVYXMJPWBERLINCLOCKSUNBKSQWRLLJYDHKITOBNHG"
+      },
+      "secret_tables": {
+        "A": "XROYJMGUNBQSDZCPKEWLVTAHIF",
+        "C": "LPWYSBQFRTUOZKNHMAEJICDGXV",
+        "D": "NRQBDAWSGIUYTKVHEMJFCOPZXL",
+        "E": "UHFGWXMDRLEPSNBTJYAKCVIZOQ",
+        "F": "IRCUXGDHNVOFBYMWATQZKEPJLS",
+        "G": "NISJDGXKPTEWQRZUFMOVLBCHAY",
+        "H": "ZPIVUHMGNEQADKLSYTOBFCJRWX",
+        "I": "VJKPISYWXOBUCGDAMQRZNLFTHE",
+        "K": "XCMNRWYTGDIUKQLJSBVAZOHEPF",
+        "L": "POTNZDJARVHXGIFYEMLCUSWBKQ",
+        "M": "OLDXMPVWQKJRTHGNZSEFYBCIUA",
+        "N": "SBWLCPQEJFNUZTDKYHGAMIXRVO",
+        "R": "JQYTPGXRWLOHEVUFSCIAZBNDKM",
+        "T": "KCPJTAEYHQWZFUVOBRMLISGNXD"
+      },
+      "shuffled_cipher": "TSKQOVRWOCEFQFBHIGKUPWPTIZKUQANWUJIZUBXMPBOUJSZDKUTLRHTNFJYGXKVGNRGKBLADEFSAIZROSWKSWLSCOQBLKDTAT",
+      "negative": {
+        "synthetic_marks": {
+          "fixed_pass": false,
+          "free_pass": false,
+          "free_completion": null
+        },
+        "real_marks": {
+          "fixed_pass": false,
+          "free_pass": false,
+          "free_completion": null
+        }
+      }
+    },
+    {
+      "marks": [
+        201,
+        235,
+        318
+      ],
+      "key": "CHAMBERDESPARATLYOF",
+      "fixed_positive": {
+        "plaintext": "GSYSTWYPTHIIZWRUBXIVGEASTNORTHEASTEECGTMWQMYJTYZXCAZSZWACQWBUSOBERLINCLOCKTIMXNWNZVEFJRYPZDSNVMUS",
+        "blocks": [
+          {
+            "start": 22,
+            "output": "EASTNORTHEAST",
+            "correct": 13
+          },
+          {
+            "start": 64,
+            "output": "BERLINCLOCK",
+            "correct": 11
+          }
+        ],
+        "pass_all": true
+      },
+      "fixed_cipher": "VQCXFBPGIQMVKTOFDPRORMZHIQIFDLMBGBYGHZGSTFKGLHGORJBSDJZFUPEIGHJCUFWMKDXCKYCRRFKIRDWUWVTCTSHWURTTQ",
+      "free_cipher": "MHSASQRQBDYJIOXRUDDXVEHRBDWLVCEPDGVBFNODORNDYJDQVTPPIGKNHSYIKRPQBLYYGCNBAVXDPZGTZCUBZKKSTPAJJUXTH",
+      "free_completion": {
+        "encryption_tables": {
+          "A": "ABCFEHIJKLMNOGPQRSDTUVWXYZ",
+          "B": "ABCDEFGHIJKLMNOPQSRTUVWXYZ",
+          "C": "ABCDEFGHIJKLMNOPQRSTUVWXYZ",
+          "D": "ACDEBFGHIJKLMNWOPQRSTUVXYZ",
+          "E": "ACDEFGHIJKMNOPQRSLTBUVWXYZ",
+          "F": "ABCDEFGHIJKLMNOPQRSTUVWXYZ",
+          "H": "ABCDEFGHIJKLMNOPQRSTUVWXYZ",
+          "L": "BCADEFGHIJKLMNOPQRSTUVWXYZ",
+          "M": "HABCDEFGIJKLMNOPQRSTUVWXYZ",
+          "O": "ABCDEFGHIJKLMNOPQRSTUVWXYZ",
+          "P": "ABDEFGHCYIJKLMNOPQRSTUVWXZ",
+          "R": "PQCABEFGHIJKLDMNORSTUVWXYZ",
+          "S": "ABCDEFGHIJKYLMNOPQRVSTUWXZ",
+          "T": "ACDEFHIJKLMNOPBQRSTGUVWXYZ",
+          "Y": "ABCDEFGHIJVKLMNOPQRSTUWXYZ"
+        },
+        "message": "MHRBRORRTDIHJMXRVDDXVEASTNORTHEASTVBFNODMRNCYJCRWTAOGGLNHSYGKSNBERLINCLOCKXDPZNTZBUEZKLRTOAJJUXTH"
+      },
+      "secret_tables": {
+        "A": "CITHEYMLJQRNKGABUZDVFWOXSP",
+        "B": "VEQKPOHGXMICNZDTWBRSULYAFJ",
+        "C": "ZJQFHVMLKAYBPNUGSIROTXDWCE",
+        "D": "VOAZBGSYRUEFXKWQPNLJIHCDTM",
+        "E": "FSNWVZOEXUIKAJPHGLRBMYQTDC",
+        "F": "IOHGWUNTDBPRXLVZKMACQYSEJF",
+        "H": "LPRAQFVNBUMEDTWJSIHXGKYZOC",
+        "L": "XKABVZYDPCMWTEIQSNJORFLUHG",
+        "M": "HSLGVBOMDQXIZYECRNAWKJTFPU",
+        "O": "NLFYHVWRZIKPQCOTMEAXSUBDGJ",
+        "P": "LGSJHTACYEDUNWZOMKFBRPIVXQ",
+        "R": "PQCMLFNKWYOSBDXTGVEAJUZHRI",
+        "S": "GHMSNUADCKXYWTIJOZPVBERLFQ",
+        "T": "ELOAKQUDFHVZNMBRSXIGTWJCYP",
+        "Y": "WULQBZHTEPVIOJMADYSXNFKCRG"
+      },
+      "shuffled_cipher": "EUKGKLKKIKPDCQDJTIEZQZPWQMOASFAHGDFUJFBKHVSYPSRAQRBZUZSWCNWTWXOVAJBBROUGISUBKNTTGKOITULLWTOXRNSFL",
+      "negative": {
+        "synthetic_marks": {
+          "fixed_pass": false,
+          "free_pass": false,
+          "free_completion": null
+        },
+        "real_marks": {
+          "fixed_pass": false,
+          "free_pass": false,
+          "free_completion": null
+        }
+      }
+    },
+    {
+      "marks": [
+        15,
+        241,
+        317
+      ],
+      "key": "ENCUMBEREDWIDENINGPASSAGE",
+      "fixed_positive": {
+        "plaintext": "UJKMGFARAFJFXNMZIBKUFEASTNORTHEASTPMSCEBFUPSXEHQGEGXAIENQBHIWRSBERLINCLOCKDOWEKBBYXZJXBFCETBNBDWW",
+        "blocks": [
+          {
+            "start": 22,
+            "output": "EASTNORTHEAST",
+            "correct": 13
+          },
+          {
+            "start": 64,
+            "output": "BERLINCLOCK",
+            "correct": 11
+          }
+        ],
+        "pass_all": true
+      },
+      "fixed_cipher": "SCCGOQMYMVGRBTEHBUPYMLHNITXDZSNMAIGIUNVRRHJCOLQRKVXLJDPROCZZQJJNTJDYVJWEJGUJJQUKJGZDKUWVQTNRSELPP",
+      "free_cipher": "FOOFGROHOWZAULWPMHFTNMFMQLGNSQUOTQOQJTVDAZLXOMUCFVEVFUEAXSWQXKZAXKYGUEZCEXBCSIWRSDGJIJFWRXQDIIQFF",
+      "free_completion": {
+        "encryption_tables": {
+          "A": "FAEBCDGHIJKLMNOPQRSTUVWXYZ",
+          "B": "ABCDUEFGHIJKLMNOPQRSTVWXYZ",
+          "C": "ABCDEFGHIJKLMOPQRNSTUVWXYZ",
+          "D": "ABCDEFGHIJKLMNOPQRSTUVWXYZ",
+          "E": "OABCDEFGHIJKMLNPRSTQUVWXYZ",
+          "G": "ABCDEFHIGJXKLNOPQRMSTUVWYZ",
+          "I": "ABCDEFGHIJLMNOPQRKSTUVWXYZ",
+          "M": "ABCDEFGQHIJKLMNOPRSTUVWXYZ",
+          "N": "ABCDXEFHIJKYLMGNOPQRSTUVWZ",
+          "P": "ABCDEFGHIJKLMUNOPQRSTVWXYZ",
+          "R": "ABCDEFGHIJKLMNOPQRTSUVWXYZ",
+          "S": "ABDEMFGHIJKZLNCOPQRSTUVWXY",
+          "U": "ABCDEFGHIJKLMNOPQRTSUVWXYZ",
+          "W": "ABCDEFGHIJKLMNOPQRSTUVWXYZ"
+        },
+        "message": "GQNFGSAHAWZAUNYONGFTNEASTNORTHEASTOQJTVDAZMXOEVEFVFXFUEAXTWQXRZBERLINCLOCKCDUIWRTEGKIJFWQEPDHIQFF"
+      },
+      "secret_tables": {
+        "A": "FGEQJSNYLXKIWDBRCHZVTUPOMA",
+        "B": "TSQFURKZBCDNLAEMVJXPHOIYWG",
+        "C": "FRCYIDHTKPOZUSEWANBGXVLMJQ",
+        "D": "PKTEDWVNQISGBHAOMCZLYJFUXR",
+        "E": "OARBVIEWMPKZHLCGXNUQFSYTDJ",
+        "G": "NHQBSPFDGOXKVIULJZMYCTAEWR",
+        "I": "DFICUAXSVROHEWYBZKJQNLTGMP",
+        "M": "IRKFEVGQMWPUTDNLOXBYCHJSAZ",
+        "N": "BDFHXNRTMOJYWEGIKUCLZPSVQA",
+        "P": "ZIJDQMEAHSFYWUCKVRXTNBLPGO",
+        "R": "YSZUKFVDCIOEAQPRLHTWBMXGNJ",
+        "S": "XVWDMNEUSYKZRPCGOHATJBFILQ",
+        "U": "KYHATOMPUZWVFLEDGCQSNBRJIX",
+        "W": "GFSETNKVDZMLQRYICUABOWXJHP"
+      },
+      "shuffled_cipher": "OOGXKYLKGAZZGUVTKBCRFIQTKRNWROIKUHWPXKTASAADIDRSWOULFFWBCSQUUPQQJEWBFBTJLDOLSHNJSTTUSBEZPKIMNVZKG",
+      "negative": {
+        "synthetic_marks": {
+          "fixed_pass": false,
+          "free_pass": false,
+          "free_completion": null
+        },
+        "real_marks": {
+          "fixed_pass": false,
+          "free_pass": false,
+          "free_completion": null
+        }
+      }
+    },
+    {
+      "marks": [
+        82,
+        174,
+        208
+      ],
+      "key": "THEANDFROM",
+      "fixed_positive": {
+        "plaintext": "KTGVGYHBZYZGYIUQFCXVXEASTNORTHEASTRFJWFOOJKMXGJNNBQSZMUNPFRPIQGBERLINCLOCKYOKNCGVUOCFTABAIIVYGCXM",
+        "blocks": [
+          {
+            "start": 22,
+            "output": "EASTNORTHEAST",
+            "correct": 13
+          },
+          {
+            "start": 64,
+            "output": "BERLINCLOCK",
+            "correct": 11
+          }
+        ],
+        "pass_all": true
+      },
+      "fixed_cipher": "TMXPSFKCTQPRGVHTXDPHYZMGWPLYCSIULEQVYXLWCTEZLWYQXKXQDZHPIGSUNBXITEPJXRUNQAUIFQHOKCJJOHNCFANDGQYBT",
+      "free_cipher": "YJXQUYGWXVRCHNNPFFCLGDGMWZRYMNUZADRWBVSHIGWUAEBGFKVEEUNZDTICFAXCMIUZFTMBKGIVOGBOEUZEKFIWAZFOHWBNH",
+      "free_completion": {
+        "encryption_tables": {
+          "A": "ACBEFHIJKLGNOPQRSTMDUVWXYZ",
+          "D": "ABCDEFGHJKLMNZOPQIRSTUVWXY",
+          "E": "GBKCDEFHIJLMNOPQRSATUVWXYZ",
+          "F": "ABCDEFGHIJKULMRNOPQSTVWXYZ",
+          "H": "ZACEDFGHIJKLMNBOPQRSTUVWXY",
+          "M": "ABTCDEFNGHIJKLMOPQRSUVWXYZ",
+          "N": "ABCDMEFGHIJKLNOPQRSWTUVXYZ",
+          "O": "ABCDEGHIJKLNOFPQRSTMUVWXYZ",
+          "R": "ABCDEFGHZIJKLMNOPYQRSTUVWX",
+          "T": "ABCDUEFGHIJMKLNOPQRSTVWXYZ"
+        },
+        "message": "YJXOVZGYXVSCHLNPFFCNHEASTNORTHEASTRXBXRJJGWUAEBGNMVDFUNNDVHDGBXBERLINCLOCKJWQGBPFVZDLFIYAZGPHWBMH"
+      },
+      "secret_tables": {
+        "A": "BCEFIOWXNRGKUAHVJZMDSQTYLP",
+        "D": "ULBMCWESJADOKZVXPIRFHQTNYG",
+        "E": "GQKBLYXRFOWCSVZDUPANITMJHE",
+        "F": "IZPAWFNGKBOUHYRDTMEQXSCLJV",
+        "H": "ZXVNDYCWFGRIQHBMAKEJUOTLSP",
+        "M": "GKTMRQONZWFXIBHCPSAYELJUVD",
+        "N": "PEBHMKUXQOYTGJFZVRDWNSLAIC",
+        "O": "AGBEVSQOZKUJRFYNTIHMLPWCDX",
+        "R": "BWFQETILZHCMKGXPUYRDOAVSJN",
+        "T": "TLJDUPCBFSYMZWIOVNQXAEHGKR"
+      },
+      "shuffled_cipher": "TZFQFOZOCRSMHBIPRQKKQUBFOIGLHISPKXCBVWTBKADNYJEKKQWTUXTGUIUNVKAOFLSDJUAWTJDZWASTUGNPBSZSRLREGKWLO",
+      "negative": {
+        "synthetic_marks": {
+          "fixed_pass": false,
+          "free_pass": true,
+          "free_completion": {
+            "encryption_tables": {
+              "A": "AOBCDEGHIKJLMNPQRSFXTUVWYZ",
+              "D": "ABCDEFGHJKMNOIPQRLSTUVWXYZ",
+              "E": "BATCDEFGHIJLMNOPQRKSUVWXYZ",
+              "F": "ABCDEFHIJKLSMNGOPQRTUVWXYZ",
+              "H": "PABCUDEFGHIJKLWMNOQRSTVXYZ",
+              "M": "ABUCDEFIGHJKLMNOPQRSTVWXYZ",
+              "N": "ABCDFEGHIJKLMNPQRSTOUVWXYZ",
+              "O": "ABCDEFGIKLMNOJPQRSTHUVWXYZ",
+              "R": "ABCEFGHIDJKMNOPQRLSTUVWXYZ",
+              "T": "BCDESFGHIJKALMNOPQRTUVWXYZ"
+            },
+            "message": "TZGPEMZNCSEPICIOSPILREASTNORTHEASTCBVWSBKBENYIEKIRWVUTSGUHUOVMBBERLINCLOCKDZWARUUINOBSZSQMSGHJWRP"
+          }
+        },
+        "real_marks": {
+          "fixed_pass": false,
+          "free_pass": false,
+          "free_completion": null
+        }
+      }
+    },
+    {
+      "marks": [
+        37,
+        67,
+        259
+      ],
+      "key": "INSERTEDEMERGEDEMERGED",
+      "fixed_positive": {
+        "plaintext": "BCMREZSFVXDUYICNGPVSGEASTNORTHEASTPMPKXAUUEDKEXCDZAARBLUMSUWQILBERLINCLOCKMUJEAFTIQDLZZOQYQGEPUBA",
+        "blocks": [
+          {
+            "start": 22,
+            "output": "EASTNORTHEAST",
+            "correct": 13
+          },
+          {
+            "start": 64,
+            "output": "BERLINCLOCK",
+            "correct": 11
+          }
+        ],
+        "pass_all": true
+      },
+      "fixed_cipher": "WYXFFPLVAJUVIKNTOHWNXUVZDTSOIXVZLOJPGEJMVBVQITTQEPMLFKYVOLOBFKMUVESBZQMCQDPGRFQWHKFUMFDICUKXFASMM",
+      "free_cipher": "UCOPLYTRCUYMLMASCQDXLSZOTSVZZKIQTEVOHVUUMJINWNKWPYUYPNDMYTUBGMTOICGYEWTVWFOHELUAGMGYTCGBMLILLSHTU",
+      "free_completion": {
+        "encryption_tables": {
+          "D": "ABDESGHKIJFLMNOPQCRTUVWXYZ",
+          "E": "ABWCIDEFGHJKLSMNOPTZQRUVXY",
+          "G": "AOBCDEFGHIJKLMNPQRSTUVWXYZ",
+          "I": "ZABCDEFHIJKGLMNOPQRSTUVWXY",
+          "M": "QABCDEFGHIJKLMNOPRSTUVWXYZ",
+          "N": "ABCDEFGHYIJKLMNPQROSTUVWXZ",
+          "R": "ABCDFGHIJKLTMNVOPQRESUWXYZ",
+          "S": "ABCDFGHIJKLMNEOPQRSTUVWXYZ",
+          "T": "ABCDEFGHIJKLMNVOPZQRSTUWXY"
+        },
+        "message": "VCORKZSSDUZMMOANDUDXMEASTNORTHEASTVQGXUWMKENXOJCQZWYROFMYSUBHOLBERLINCLOCKQIGKUAFOHZLDIBNMHMKUJTW"
+      },
+      "secret_tables": {
+        "D": "YTANSRLKJWFVZPBHICOGUQXDEM",
+        "E": "UFWYIALKMEVDOSNQJPTZHCBRXG",
+        "G": "UOSKBDWMFNAIYRHVEPXZJGTQLC",
+        "I": "ZUTEORVSPCWGXKABMDLQIFNJYH",
+        "M": "QNSTKYCIEWMLJRXAGDOZHBFUVP",
+        "N": "HTCINVKEYFSMURZXDJOQPBWGLA",
+        "R": "OYIPLAWCSUQTJGVFNXREMDBHKZ",
+        "S": "QGPJRMCYVZBHOEFLIUDTSWNKXA",
+        "T": "HTMRXUGFOENJAWVSBZCPLDIKQY"
+      },
+      "shuffled_cipher": "ZTLIUUWCLFBUKOWRKTAKFBFITFUZWDRUEOQJGCSWXKTSVQHOLZKJARTPUNYNKHROZQKOQATGSGDEJBNSMLVPPGSXKABDBSIIW",
+      "negative": {
+        "synthetic_marks": {
+          "fixed_pass": false,
+          "free_pass": false,
+          "free_completion": null
+        },
+        "real_marks": {
+          "fixed_pass": false,
+          "free_pass": false,
+          "free_completion": null
+        }
+      }
+    },
+    {
+      "marks": [
+        157,
+        193,
+        308
+      ],
+      "key": "MISTFLAMEUPPER",
+      "fixed_positive": {
+        "plaintext": "MAFMGYQLNEGAOQQQNKENGEASTNORTHEASTVSZYPZQIDPYUYJXEWTKJVQKDIRJIXBERLINCLOCKDRTFVTENFLZJPUXIIFFSJZF",
+        "blocks": [
+          {
+            "start": 22,
+            "output": "EASTNORTHEAST",
+            "correct": 13
+          },
+          {
+            "start": 64,
+            "output": "BERLINCLOCK",
+            "correct": 11
+          }
+        ],
+        "pass_all": true
+      },
+      "fixed_cipher": "DVMVZNRCTSJDJUFCZTWDQPMRAVJYVPLEMUPXDWSYOJYMBZHAOPBZPNAUMZUOYSOKVVQMTDCQITVMETAZHVWMLOCZDSVTWRNYW",
+      "free_cipher": "DAQWCYVFCEKPKBBZDBADWVNAFMKVUOALJMGWYCAVWPIKMAFVSVJDGQUBMQSHUOSCXKITCMFYZBYJKRUDOMFXHLUALOHRFAQVF",
+      "free_completion": {
+        "encryption_tables": {
+          "A": "ABCDEFGHIJKLMNOPQRSTUVWXYZ",
+          "E": "NABDXEFGHIJLMCKOPQRSTUVWYZ",
+          "F": "ABCDEFGHIKLMNOPQRSJTUVWXYZ",
+          "I": "ABCDEFGOHIJKLMYNPQRSTUVWXZ",
+          "L": "ABCDEFGHIJKLNOPQRSTMUVWXYZ",
+          "M": "ACBDVEGHIJKFLMNOPQRUSTWXYZ",
+          "P": "ABCDEGHJTKLINMOPQRSFUVWXYZ",
+          "R": "ABMCDEFGHIJKLNOPQVRSTUWXYZ",
+          "S": "BCZDAEFGHIJKLMNOPQRSTUVWXY",
+          "T": "LACDEFGHIJBKMNOPQRSTUVWXYZ",
+          "U": "BCDEFGHIJLMNOPQRSKATUVWXYZ"
+        },
+        "message": "DARWCYVLNDJPOBCZDKADWEASTNORTHEASTGWYBAVXPILNBFVSEKCFQVBNRTHUNSBERLINCLOCKYJKSVCONGXHMVBKNHSGSQVG"
+      },
+      "secret_tables": {
+        "A": "NYARPZWOHDTLMBFJVEQKXGUSIC",
+        "E": "NMPLXFOHVBDZRCKSWAQGIUJETY",
+        "F": "VODYASCRMUBHTNIZWGJPEQKLFX",
+        "I": "AUHQEVTOXLRBGSYKZCFNDJMWIP",
+        "L": "QCRUHZSPOVLIEDFXNJBMTKGWYA",
+        "M": "NCXIVRPEJSMFDKLGBTWUQOZYAH",
+        "P": "PHZYOBKJTQGIUMSALCEFRDXNWV",
+        "R": "HYMCUGNTPRDXEZASBVOKFQWLJI",
+        "S": "YTZKAQOWSFEPIDGURLVXBNJHMC",
+        "T": "LNVCJEXUYPBQWMZGTHRIAODKFS",
+        "U": "XGIJEQZYSNPRHMLOBKADTFVUCW"
+      },
+      "shuffled_cipher": "XNARNJUFACIKRFQNVGSOWAJPRIRLUSQKTGEKLITLOSTFPFTBZBKTWEUKXICZKDTGQWUZQBBAWVWKSKPJOLUSOBUZSHGYDOMDH",
+      "negative": {
+        "synthetic_marks": {
+          "fixed_pass": false,
+          "free_pass": false,
+          "free_completion": null
+        },
+        "real_marks": {
+          "fixed_pass": false,
+          "free_pass": false,
+          "free_completion": null
+        }
+      }
+    },
+    {
+      "marks": [
+        147,
+        202,
+        285
+      ],
+      "key": "WIDENINGCORNERREMOVED",
+      "fixed_positive": {
+        "plaintext": "NXHBRMTQMLVKRGNNWOKXNEASTNORTHEASTSSXEQSOXPVMCFJYFJKVPAIMAISRMUBERLINCLOCKKSSMMVBYTALXKZMFZZWUGSU",
+        "blocks": [
+          {
+            "start": 22,
+            "output": "EASTNORTHEAST",
+            "correct": 13
+          },
+          {
+            "start": 64,
+            "output": "BERLINCLOCK",
+            "correct": 11
+          }
+        ],
+        "pass_all": true
+      },
+      "fixed_cipher": "JGXNQAWARVWNFHQTIDVCPBVJIFQQLWJBZIAACPZYJBKEYQOOUZZOWVMJNMAEWPOOKEYBBYTHHRNLANPHGXILHGDDERMFSKHZS",
+      "free_cipher": "RWYIXRRGKVASBVXEWAXWNDIDQATXOIJNMQMMWXGJFRKLJSNHPUPFAFTIZTISZZLEOAYDMBTETFSUMZZUOCQFGWCPKZZEORVMH",
+      "free_completion": {
+        "encryption_tables": {
+          "C": "ABCDFGHIJKLMNOEPQRSTUVWXYZ",
+          "D": "BCEFGHIJKLMNOPQRSADTUVWXYZ",
+          "E": "ABCDEFGHIJKYLMNOPRSQTUVWXZ",
+          "G": "ABCDEFGHIJKTLMNPQRSOUVWXYZ",
+          "I": "IABCODEFGHJKLMTNPQRSUVWXYZ",
+          "M": "ABCDEFGHIJKLMNOPQRSTUVWXYZ",
+          "N": "CEBFGHIJDKLNOAPQRXMSTUVWYZ",
+          "O": "ABTCJDEFGHIKLMNOPQRSUVWXYZ",
+          "R": "NABCDEGHIJFKLMOPQRSTUVWXYZ",
+          "V": "ABCDEFGHIJKLMNOPQRSTUVWXYZ",
+          "W": "AEBCDFGHIJKLMNOPQRSTUVWXYZ"
+        },
+        "message": "RWYIRSQGJVBTBVXEWAXXLEASTNORTHEASTNNXXIJFPKMHSLJOUPHBDUIZUITZZJBERLINCLOCKTVNZZUPCTDGWBQJZZENSVSH"
+      },
+      "secret_tables": {
+        "C": "DVHQZXSITPGAKBEUJCMLWYORFN",
+        "D": "FSBITEKYOUCGJNXVPADMLZWRHQ",
+        "E": "TISLRKAJMCGYZEFDOBUQHVNWXP",
+        "G": "WHQDBUNCKPMTLRSIGVXOAZFJYE",
+        "I": "IJSCOZFXYHEDRMTVGUKPALQWNB",
+        "M": "HBFEXOKQIZGTNPMYAVCDSUWLRJ",
+        "N": "VQBLGNCWDESHKAJFOXMRUIYTPZ",
+        "O": "UOTHJIXZLEFVMYAWGPSCRNQKBD",
+        "R": "NBYTDLVQIOFWZXKCESMUHAJRPG",
+        "V": "FRAWNQSEOKXUHVTIYZJGMLDBCP",
+        "W": "VETYDJNBUALGMRWKCXPFIQZSHO"
+      },
+      "shuffled_cipher": "QLIZQFJNRVJUYGOSMUBKUIRWACISOEKDTFALRBTDUCLSJWAXBKRAQWSLKPKZNOHHNSZPDTFGBKSBUXZOEKGTKGPIQTWTFWOUV",
+      "negative": {
+        "synthetic_marks": {
+          "fixed_pass": false,
+          "free_pass": false,
+          "free_completion": null
+        },
+        "real_marks": {
+          "fixed_pass": false,
+          "free_pass": false,
+          "free_completion": null
+        }
+      }
+    },
+    {
+      "marks": [
+        17,
+        136,
+        310
+      ],
+      "key": "ESCAPINGWITHEMERGED",
+      "fixed_positive": {
+        "plaintext": "IDSHUXXQMRBIWFNDXJCQWEASTNORTHEASTSYWUKYWPSMXARDMNIZFFJJELHAFQWBERLINCLOCKJDYRUDMBXGLPMHFKLKTLDEX",
+        "blocks": [
+          {
+            "start": 22,
+            "output": "EASTNORTHEAST",
+            "correct": 13
+          },
+          {
+            "start": 64,
+            "output": "BERLINCLOCK",
+            "correct": 11
+          }
+        ],
+        "pass_all": true
+      },
+      "fixed_cipher": "KJIUXGLAIJFPBTTEERNOPQHCNFMXNMZMXIAIBOEBSDCALQXZVAKLWGPRUYQJNWFRXXSNAQCJDGRQGATLUWLKHMVYWMYRLYQVT",
+      "free_cipher": "MIJLFMRFJWHUKBHUNLAEVXOCJIDMJUQBEDVEKVVXCMCHRWMAYAMVRQSLEAEBEKNOIMECASUCNRLJNMSTRPRLISYNRAAJMAJIS",
+      "free_completion": {
+        "encryption_tables": {
+          "A": "OABCDEFGHIJKLMNPQRSTUVWXYZ",
+          "C": "ABCDXEFGHIJKLMNOPQRSTUVWYZ",
+          "D": "ABCDEFGHIJKLMNOPQRSTUVWXYZ",
+          "E": "BASEFGHIJKLMNOCPQRTDUVWXYZ",
+          "G": "ABCEIFGHJKRLMNDOPQSTUVWXYZ",
+          "H": "BCDEQFGHIJKLMANOPRSTUVWXYZ",
+          "I": "ABCDFGHIKLMENOPQRSTJUVWXYZ",
+          "M": "ABCDFGHIJKLUMNOPQRESTVWXYZ",
+          "N": "AOBCDEFGHJKLMINPQRSTUVWXYZ",
+          "P": "ABDEFGHIJKLMNOPQRSCTUVWXYZ",
+          "R": "ABNCDEFGHIJKLMOPQRSTUVWXYZ",
+          "S": "ABCDEFGHIJKLMNOPQRSTUVWXYZ",
+          "T": "ABDEFGHUCIJKLMNOPQRSTVWXYZ",
+          "W": "ABCDEFGHIJKLNOPQRMSTUVWXYZ"
+        },
+        "message": "LIKMEKRFJWGUJBGUNKADVEASTNORTHEASTVDJVVXCNSGRWRAYNLVRQSKEBEBFJMBERLINCLOCKKJMMTTQORLIRYORABKMBJHS"
+      },
+      "secret_tables": {
+        "A": "OYVTKEHLICWNJFXMADUZSBQPRG",
+        "C": "BAPGXVUOMTQDHZWLFKJYSICENR",
+        "D": "FPAJEDXNMUWKSRIGHCTYVLZBOQ",
+        "E": "BOSQIRYJMLVAXHCGEPFDWZKUNT",
+        "G": "WXHPIULBOSRYQGDJFAZMKCVNET",
+        "H": "WLOFQXGNUBTZMARCJPSVHKEYID",
+        "I": "BPOAXGZYTVDEHIUSFWRJLKNMCQ",
+        "M": "MSGCPBHJFLAURDKQNWETOIYXZV",
+        "N": "XONYAGEMZSLQCITPVWKBDJFRUH",
+        "P": "PTWOHVYEULBDRQZXKNCGFMAJIS",
+        "R": "GMNUHQEIWKJLAFZDOBVPSXRTCY",
+        "S": "JKZIAFQEDOLHNBTRUMGPCWVSXY",
+        "T": "XHZJLQFUCVMBYIWDTKRAEONSPG",
+        "W": "CTQABYXKELZIJSWGFMRUODHNPV"
+      },
+      "shuffled_cipher": "TWUSGEXFKBSQUZSRBTHMGJPJIFHGEFWBZLQTKKUUTDACOOIKBKDWWZQIUPLSBRZDRTNONPGISJUVTSNQXVCLFRKOKKLWAAYOA",
+      "negative": {
+        "synthetic_marks": {
+          "fixed_pass": false,
+          "free_pass": false,
+          "free_completion": null
+        },
+        "real_marks": {
+          "fixed_pass": false,
+          "free_pass": false,
+          "free_completion": null
+        }
+      }
+    },
+    {
+      "marks": [
+        9,
+        46,
+        153
+      ],
+      "key": "CHAMBERWASYOU",
+      "fixed_positive": {
+        "plaintext": "XBDMKIZWUPOBTPSHCWCTIEASTNORTHEASTQMOLTKQVGUKCHZMTSMDONIWJBVWZFBERLINCLOCKDISUPULPUHVAQHDASIGQHIO",
+        "blocks": [
+          {
+            "start": 22,
+            "output": "EASTNORTHEAST",
+            "correct": 13
+          },
+          {
+            "start": 64,
+            "output": "BERLINCLOCK",
+            "correct": 11
+          }
+        ],
+        "pass_all": true
+      },
+      "fixed_cipher": "AVLDBKKQYCAGZFQUROQOFMGBCHHIESNMARRXAVZCBPOPEDESXSEGNNKAORCNTOHGSDOVELYSSAJLEJFCXUPZWTRQFFRXRRSWJ",
+      "free_cipher": "KVZEOARBMEPNYOPWQUNZUFNWWLGWPCDJNEAWPPYINGFRPBDNWGLWWXBNUVJNKCANIZMCIWKCTSMVLVOQYVRMAIAGRUKJSACEL",
+      "free_completion": {
+        "encryption_tables": {
+          "A": "ABDEFGHICJSKLMNOQRTPUVWXYZ",
+          "B": "ABWCDEFGHIJKLMNOPQRSTUVXYZ",
+          "C": "ABCDEFHIJKLMNOGPQZRSTUVWXY",
+          "E": "JABCDEFGHILKMNOPQRSTUVWXYZ",
+          "H": "ABCDEFGHIJKMLNOPQWRSTUVXYZ",
+          "M": "ABDEFGHCJKLMNIOPQRSTUVWXYZ",
+          "O": "ANBCDEFGHIJKLMOPQRSWTUVXYZ",
+          "R": "ABDEFGHIJKLMOPCQRSNTUVWXYZ",
+          "S": "NABCDEFGHIJKLMOPQRSTUVWXYZ",
+          "U": "ABCDIEFGHJKMNLOPQRSTUVWXYZ",
+          "W": "ABTCDFGHIJKLMNOPQRSEUVWXYZ",
+          "Y": "ABCDEFGHIJKLMNOPQRWSTUVXYZ"
+        },
+        "message": "JWZDPBQBNFPBYNPWQVNZUEASTNORTHEASTAWPPYHNFESPBEOWGMWXXBMVVINLDABERLINCLOCKNWMVNQYVSMAIAHRVKITAHFK"
+      },
+      "secret_tables": {
+        "A": "LVIZFDJWCOSYHBXUARQPMGKTEN",
+        "B": "BXWNDFACESOMYHQITJLVRZUPGK",
+        "C": "FYSWHLURJTIVXDGOBZQNAEPKCM",
+        "E": "JYNFRQUMAVPKXWLGCZHOIESDTB",
+        "H": "DVOKTLSCYZAMJUXGNWPIQBFRHE",
+        "M": "OTQBWKFCNAPDEIGVXRYMSLHJUZ",
+        "O": "UNSVOFABRGDPXIZMTCLWJHQKYE",
+        "R": "XJBFVTLPEUQOYSCKWGNZDAHIMR",
+        "S": "NRUMYKZGXPAIWHJEQFBDLSVTOC",
+        "U": "EHCAITDMSFOQWLRGBNKYVJXZPU",
+        "W": "IRTOGSYDUPLXMKWCJHFEANBQVZ",
+        "Y": "NZMREADKVXFOQIPJCLWGYBUSTH"
+      },
+      "shuffled_cipher": "RDKCNJQXHAUKHWOREPFESUZSPRKBCSWGDMNPQSOILSZKLKUBGBWBBZLOJISQOTGFKJWVTNUAFTGATLIFKYQZUORTATKWVIUDX",
+      "negative": {
+        "synthetic_marks": {
+          "fixed_pass": false,
+          "free_pass": true,
+          "free_completion": {
+            "encryption_tables": {
+              "A": "ABDEUFGHVITJKLMNOPQCRSWXYZ",
+              "B": "ABNCWDEFGHIJKLMOPQRSTUVXYZ",
+              "C": "ABCDEFGHILMNOPKQRJSTUVWXYZ",
+              "E": "GABCDEFHIJKULMNOPQRSTVWXYZ",
+              "H": "ACDEFGHIJKLWMNOPQBRSTUVXYZ",
+              "M": "ABCDEFGSHIJKLTMNOPQRUVWXYZ",
+              "O": "AFBCDEGHIJKLMNOQRSTPUVWXYZ",
+              "R": "BCEFGHIJKLMNOPAQRSDTUVWXYZ",
+              "S": "ZABCDEFGHIJKLMNOPQRSTUVWXY",
+              "U": "ABCDKEFGHIJLMRNOPQSTUVWXYZ",
+              "W": "ABFCDEGHIJKLNOPQRSTMUVWXYZ",
+              "Y": "ABCDEFGHIJKLMNOPQRSTUVWXYZ"
+            },
+            "message": "QCMCCJPXHBUKIWOUEQGCREASTNORTHEASTPQQRPIKVZMMIUBHBWBBZNQLIRPQUGBERLINCLOCKHASLIEMYRZUNUUASEWWJUFX"
+          }
+        },
+        "real_marks": {
+          "fixed_pass": false,
+          "free_pass": false,
+          "free_completion": null
+        }
+      }
+    },
+    {
+      "marks": [
+        140,
+        154,
+        322
+      ],
+      "key": "REMOVEDCHAMBERDETAILS",
+      "fixed_positive": {
+        "plaintext": "NSVUPPBRDTWBNOCKFDAZHEASTNORTHEASTVYTMPJKPFMUJHXUOTODPHOVOMDGFKBERLINCLOCKJGHFJFMLCQMRGSMBPEDBITT",
+        "blocks": [
+          {
+            "start": 22,
+            "output": "EASTNORTHEAST",
+            "correct": 13
+          },
+          {
+            "start": 64,
+            "output": "BERLINCLOCK",
+            "correct": 11
+          }
+        ],
+        "pass_all": true
+      },
+      "fixed_cipher": "QLHKZHMDXEIJTSNEJLVJQFMXCIJEGYMZHIWFIVDOLCGPGUDCOHMFYEZSSJVLYPSCVNVETNKNJMXXIVRJZSKKNFOEHNGQXIAFI",
+      "free_cipher": "LXMQLYHEOKVHVXNBVUWMORJQRAFZQAPFYLZVLDXZBHOMWKIQGYHEBITXLFDUYTMIKJCCVNDYQCSIMFGVLENGGRUPWNIIOJROL",
+      "free_completion": {
+        "encryption_tables": {
+          "A": "ABQCPDEFGHIJKLMNORSTUVWXYZ",
+          "B": "ABCDEFGHIJKLMNOPQRYSTUVWXZ",
+          "C": "ABCEFGHIJKLDMNOPRSTQUVWXYZ",
+          "D": "ABNCDEFGHIJKLMOPQZRSTUVWXY",
+          "E": "JABCKDEGHIMNOVFPQRSLTUWXYZ",
+          "H": "BCDEFGHAIJKLMNYOPQRSTUVWXZ",
+          "I": "ABCDEFGHIJKLMNOPQRSTUVWXYZ",
+          "L": "ABCDEFGHIJKLMNOPQRSTUVWXYZ",
+          "M": "FABDEGHIKLCMNOPRSJQTUVWXYZ",
+          "O": "ABDEFGHIJKLCMNOPQSTRUVWXYZ",
+          "R": "AIBCRDEFGHJKLMNOPQSTUVWXYZ",
+          "S": "ABCDEFGHIJKLMNOPQRSTUVWXYZ",
+          "T": "ABCDEFGHIJKLMNOPQRSTUVWXYZ",
+          "V": "BDEFGHIJCKLMNAOPQRSTUVWXYZ"
+        },
+        "message": "MXLQKYIDPMVHNXCCVUWMOEASTNORTHEASTZWTDXZBHPKWJGQHYGGCIUXMODUYTMBERLINCLOCKTJNGHVNENGIRUPWLJHPLPOT"
+      },
+      "secret_tables": {
+        "A": "MJQUPICBYFZDLAEXRNTKVHWOSG",
+        "B": "ZHFRVPBXWSTLQGNICDYOJKEMUA",
+        "C": "WKOTIXJCLUFDNGYPAESQHMZBVR",
+        "D": "UHNQDFSOKBEJCYXITZPWGLMAVR",
+        "E": "JNDEKWITSGBUMVFYCRXLOZPQHA",
+        "H": "SEXOCLMAGINKUTYQPDJHRWVBFZ",
+        "I": "WVJOGQYARZTEKCLPSHBFIMUXDN",
+        "L": "IUNGJTRZCABSDXLVYHPQFEWOKM",
+        "M": "FKOBSGUERHCANXIPZJQYWMVLTD",
+        "O": "OLFNUBMWAKHCGSIVYEPRQTDXJZ",
+        "R": "CIFPRODMJTKUGLXQEWAVHZNSYB",
+        "S": "QNDWVFROZBMCSTKHGXPJLEYIUA",
+        "T": "QAGTYVKZOLUPDRXCNBWFJHMISE",
+        "V": "PNHOUTEICKJDWAQLXMVFGZSYRB"
+      },
+      "shuffled_cipher": "KKBTBUIEKZSTFQIJEQZUSKKLDPPLZNDJFXJTLUKGBOORNGAVULBZGOWWSSFWARKAOPTOBKFCUSQDXISYTGAHVNTMUIRQHWWCR",
+      "negative": {
+        "synthetic_marks": {
+          "fixed_pass": false,
+          "free_pass": true,
+          "free_completion": {
+            "encryption_tables": {
+              "A": "ABUCDEFGHIJKLMNOPQRSTVWXYZ",
+              "B": "ABCDEGHIJKLMNOPQRSFTUVWXYZ",
+              "C": "ABCDEGHIJKLFMNOPQRSZTUVWXY",
+              "D": "ABKCDEFGHIJMNOPQRLSTUVWXYZ",
+              "E": "KACDOEFGHIJLMBPNQRSXTUVWYZ",
+              "H": "ABDEFGHNIJKLMOCPQRSTUVWXYZ",
+              "I": "ABCDEFGHIJKLMNOPQRSTUVWXYZ",
+              "L": "ABCDEFGHIJKLMNOPQRSTUVWXYZ",
+              "M": "JABCDEFGHISKMNOQRPLTUVWXYZ",
+              "O": "ABCEFGHIJKLTMNOPQRSDUVWXYZ",
+              "R": "BACDKEFGHIJLMNOPQRSTUVWXYZ",
+              "S": "ABCDEFGHIJKLMNOPQRSTUVWXYZ",
+              "T": "ABCDEFGHIJKLMNOPQRSTUVWXYZ",
+              "V": "ABCDEFGHOIJKLPMNQRSTUVWXYZ"
+            },
+            "message": "EACLBVJEKZKTGQJKERZUSEASTNORTHEASTKTLULGBOORNFAWUKBZHNXWSSFWARKBERLINCLOCKPDXJSYUGAHVPTMUJQQGWWCR"
+          }
+        },
+        "real_marks": {
+          "fixed_pass": false,
+          "free_pass": false,
+          "free_completion": null
+        }
+      }
+    },
+    {
+      "marks": [
+        110,
+        160,
+        185
+      ],
+      "key": "THEENCUMBEREDBUT",
+      "fixed_positive": {
+        "plaintext": "FMGKGCZVDNMOYEHPXQUXYEASTNORTHEASTBZPORBHZAVQAABRERZUHYRWUIMSANBERLINCLOCKCKVBBMOHAZNRXKUVEKGHSRD",
+        "blocks": [
+          {
+            "start": 22,
+            "output": "EASTNORTHEAST",
+            "correct": 13
+          },
+          {
+            "start": 64,
+            "output": "BERLINCLOCK",
+            "correct": 11
+          }
+        ],
+        "pass_all": true
+      },
+      "fixed_cipher": "JSXESMQHMTNJFNCAYBSCUQYXFTSFHVSEDMNDVHVKVDBATIYFOZFDHWWNOSJPJIHFIIYKFMFWLEDESJPVCYMDFDNMPAFEWVROH",
+      "free_cipher": "GWFPMJKIIQBUZJXNTSCGBVNSLQXJTQDWVNTSGBOUQSLWYCNHOVJSNWZYXCVLQCTHBAHYXJLGMPHPUNVYFZBSXTPQEWRPSQYOS",
+      "free_completion": {
+        "encryption_tables": {
+          "B": "ABMCDEFQGHIJKNOPRSTLUVWXYZ",
+          "C": "ABJCVDEFGHIKLMNOPQRSTUWXYZ",
+          "D": "ABCDEFGHIJKLMNOPQRSTUVWXYZ",
+          "E": "ABCDEFGIYKPHLQMNOJRSTUVWXZ",
+          "H": "BCDEFGHIJKLMOPQRSATNUVWXYZ",
+          "M": "ABCDEFHIJKLMNOGPQRSTUVWXYZ",
+          "N": "ABCDEFGHIJKLMXNOPQRSTUVWYZ",
+          "R": "ABCDEFGHIJKLMNXOPQRSTUVWYZ",
+          "T": "WHACBDEFGIJKLMNOPQVRSTUXYZ",
+          "U": "NABCDEFGHIJLKMOPQRSTUVWXYZ"
+        },
+        "message": "IWFKMCMHKNBVZLXOVQCGBEASTNORTHEASTUTGBOUHTLXYDABPVRTOWZYXCWMQDTBERLINCLOCKHKUNVYHZBTNUPQFXSKSHYPU"
+      },
+      "secret_tables": {
+        "B": "CNMIJDVQWYHARGOKUTPLEZXSBF",
+        "C": "UMJDVFLWZAGQRCBKHTENSOYXPI",
+        "D": "GWXPLBSOKFAMCVINYJQTRUDHZE",
+        "E": "BTINZDFAYOPHLQURMJXECWKGVS",
+        "H": "ELFKVPTZBCJOWUXHSAMNYGQRID",
+        "M": "WUJCMNAZFPQOXTGLHYSEBIKRDV",
+        "N": "PEAZHDMFOLCKTXVGJRYWNQUSBI",
+        "R": "LMHKRFSAVENUBIXQCDZYGJTWOP",
+        "T": "WHCSBGDQMILZYUFNAOVRPJXTEK",
+        "U": "NVBHDSMXCIWLQTFEAOYRUGJPZK"
+      },
+      "shuffled_cipher": "NSFOBXKZDWEQLIYZKJTFGROBHKIZASKQTDPNQQGTSURELVAWWPPWOLUUKTFKZCGRVKDUJKSBMCSILXTUHUBFAAJOGIWNRTOBS",
+      "negative": {
+        "synthetic_marks": {
+          "fixed_pass": false,
+          "free_pass": false,
+          "free_completion": null
+        },
+        "real_marks": {
+          "fixed_pass": false,
+          "free_pass": false,
+          "free_completion": null
+        }
+      }
+    },
+    {
+      "marks": [
+        11,
+        181,
+        241
+      ],
+      "key": "LOWERPRESENTLYWIDENING",
+      "fixed_positive": {
+        "plaintext": "QILJNZIJPOLHPHOVJEHITEASTNORTHEASTXXCVXFHNDBBXANIBTLRZMVXNWRRFMBERLINCLOCKBRCKVNKUFIQSYAKKKWXUIBG",
+        "blocks": [
+          {
+            "start": 22,
+            "output": "EASTNORTHEAST",
+            "correct": 13
+          },
+          {
+            "start": 64,
+            "output": "BERLINCLOCK",
+            "correct": 11
+          }
+        ],
+        "pass_all": true
+      },
+      "fixed_cipher": "EQHRQYJRCJDMQJYEKVATWXXERTSTOZLMZBIKSEBWABPUZPTTJEOYADEKIUQJEWEWTHBQJQMBDEHFYTGUWDVKGUUQLOWBZXJNN",
+      "free_cipher": "BQLRYLVRWNVFDFWQBXTTUXHDBMXAQDIUEPYWCQZHTHGEIGSMVSQYQZYXYDXBTHYCNATQOWGYKFYPAWSDTPPQHYWVZWTVHGVCP",
+      "free_completion": {
+        "encryption_tables": {
+          "D": "ABCDEFGHIJKLMNOPQRSTUVWXYZ",
+          "E": "UAWBCEGDHIFJKMLNOPQRSTVXYZ",
+          "G": "BCDEXFGHIJKLMNOPQARSTUVWYZ",
+          "I": "ACBDEFGHIJKLMNOPQRSTUVWXYZ",
+          "L": "HABCDEFGIJKTLMNOPQRSUVWXYZ",
+          "N": "ABCDNFGHIJKLMOPQRSETUVWXYZ",
+          "O": "ABCEFGHIQJKLMNOPRSDTUVWXYZ",
+          "P": "BCDEFGHIJKLMNOYPQARSTUVWXZ",
+          "R": "ABKCDEFHIJLGMNXOPRSQTUVWYZ",
+          "S": "ABCDIEFGHJKLMNOPQRSTUVWXYZ",
+          "T": "ABCDEFGHIJKLMNOQRSTPUVWXYZ",
+          "W": "ACDEFGHIJKLMNOPQRSTBUVWXYZ",
+          "Y": "ABCDEFGHIJKLMNOPQRSTUVWXYZ"
+        },
+        "message": "CIKTYKWTWPVFEFWQBXTTUEASTNORTHEASTYWBQZITHGDIFRNWTTYQZYXYDXCTIYBERLINCLOCKYRAWTDSPPSHYWWZWSWHFWEP"
+      },
+      "secret_tables": {
+        "D": "RWXLSPMIQBYHAOVEGTUCJDNZKF",
+        "E": "UCWKXHJDQRFYGMNTBPOAISVELZ",
+        "G": "VERKXQJOUPSHDIYGCABNWZFLTM",
+        "I": "RCLSDIAFTXVNMHEZKBYJPQGOUW",
+        "L": "HIKJFACGQNZTWLMDBRUEXSPYOV",
+        "N": "JDAGNIOTBRQVYZLSHPEUXMFKWC",
+        "O": "IUYKZAPLQXWMHEJSRTDNCVBGOF",
+        "P": "BSKDIWPUHTVOXJYZMAFQGNECRL",
+        "R": "CUKJAILNVRWGBYXFOMPQZDSHET",
+        "S": "CYXOIZPDEARGJFBWLQNVUMTHKS",
+        "T": "ZYDNAROFLUWHQBKJSVEPIXMTGC",
+        "W": "SHCUJVPYANTLEOWIKRDBQGXZFM",
+        "Y": "BCGOMAXFQESJNDKTVUIYZHPWRL"
+      },
+      "shuffled_cipher": "OHVUBNRBOURETOXWUUWYEGLSPUIDQRASSQQLABKANWTPAWLKKIUTXZZJJGWDKSJGZTGBFNBMDFKHFVZSKCIIQOFRTSCKOLPKT",
+      "negative": {
+        "synthetic_marks": {
+          "fixed_pass": false,
+          "free_pass": true,
+          "free_completion": {
+            "encryption_tables": {
+              "D": "ABCDEFGHIJKLMNOPQRSTUVWXYZ",
+              "E": "SANBCDERGHFIJUKLMOPQTVWXYZ",
+              "G": "ABCDGEFHIJKLMNOPQTRSUVWXYZ",
+              "I": "AGBCDEFHIJKLMNOPQRSTUVWXYZ",
+              "L": "LABCDEFHIJKGMNOPQRSTUVWXYZ",
+              "N": "ABCDZEFGHIJKLMNOPQSRTUVWXY",
+              "O": "ACDEFGHIBJKLMNOPQRSTUVWXYZ",
+              "P": "ABCEFGHIJKLNOPMQRDSTUVWXYZ",
+              "R": "ACDEFGHJKLMBNOIPRSTQUVWXYZ",
+              "S": "BCDEAFGHIJKLMNOPQRSTUVWXYZ",
+              "T": "ABCDEFGHIJKLMNOPRSTQUVWXYZ",
+              "W": "ABCDEGHIJKLMNFOQRSTPUVWXYZ",
+              "Y": "ABCDEFGHIJKLMNOPQRSTUVWXYZ"
+            },
+            "message": "OGVNLLQDONTETOXWUNXYFEASTNORTHEASTQLACKBOWUPBWKOIHUUXZEJJGWEKAKBERLINCLOCKKJGVZSJDILROGSTSCONKPOT"
+          }
+        },
+        "real_marks": {
+          "fixed_pass": false,
+          "free_pass": false,
+          "free_completion": null
+        }
+      }
+    },
+    {
+      "marks": [
+        59,
+        290,
+        327
+      ],
+      "key": "XANYTHINGINSERTED",
+      "fixed_positive": {
+        "plaintext": "INCZTLGYJFJWKTAUKVRDSEASTNORTHEASTVMMIJRBORTUFKDHKREHUZATAGATNMBERLINCLOCKRAGVLXDDPIJRKNSHJWVZEZA",
+        "blocks": [
+          {
+            "start": 22,
+            "output": "EASTNORTHEAST",
+            "correct": 13
+          },
+          {
+            "start": 64,
+            "output": "BERLINCLOCK",
+            "correct": 11
+          }
+        ],
+        "pass_all": true
+      },
+      "fixed_cipher": "GKYRBOYUPRCPEOESDQBPBIUUWSQQDZFELHQZELQIWXHNHMEEMEECUHREMVSQNFXNFOYZLJDAGHJKKEDTUEAKKZAFBMTFIFKMG",
+      "free_cipher": "JJVFWEPSRZZDRWTSLKURRSYUHLAXEMMTJTKHAZECKPVHGZRYARWDYGFTGXDZHYFTMOVMSVFLKNYJECFVDYCIITCYRAOFLFJTO",
+      "free_completion": {
+        "encryption_tables": {
+          "A": "ABVCDEFGHIJKLMNOPQRSTUWXYZ",
+          "D": "ABCDEFGHMIJKLNOPQRSTUVWXYZ",
+          "E": "ATBCDEFMGHIVKLNOPQJRSUWXYZ",
+          "G": "ABCDEFGHIJKMNLOPQRSTUVWXYZ",
+          "H": "YABCDEFGHINJKLMOPQRSTUVWXZ",
+          "I": "BCDEFGHIJKLMNOAPQRUSTVWXYZ",
+          "N": "ABCDEGIJKLMFNOPQRXSHTUVWYZ",
+          "R": "ABCDMEFGHIJKLNOPQRSTUVWXYZ",
+          "S": "ABCDFGHIJKLMNOPQRSTEUVWXYZ",
+          "T": "TAKBSCDEFGHIJLMNPOQRUVWXYZ",
+          "X": "ABCDEFGHIJKLMSNOPQRTUVWXYZ",
+          "Y": "ABCDEFGHIJKMNOLPQRSTUVWXYZ"
+        },
+        "message": "JKWFWFPSRZZDTWAUMKVQREASTNORTHEASTKIAZHDJOVGFZTYBTWDYFFAHXDZGYEBERLINCLOCKYHEBLVEYFKJTDYRBPEJFIUN"
+      },
+      "secret_tables": {
+        "A": "FZVOMNLYASCDHJXIQUBWTEPGRK",
+        "D": "KAVSGXOQMILFBEPHZWRTYUDNCJ",
+        "E": "LTGDNKWMIURVZHXABOJCSFEPYQ",
+        "G": "ZTNHAWEJSRGMULCQXVIDBYOPKF",
+        "H": "YLUMDTZJPONEFASXBCVGKRIWQH",
+        "I": "XKWMJZPVNSIBOEATQYUHLCFGRD",
+        "N": "JWVRBIDOUZKFAYPNQXCHGLMEST",
+        "R": "BKSYMNGFXCJULRQDIPEWVTHOAZ",
+        "S": "OHJGXZUYTBQLFCRKWSMENPDVAI",
+        "T": "TQKBSFDAPEZMINLCUOGWRVYJHX",
+        "X": "BCRUDVHIJWFZPSGYMTNXAKELQO",
+        "Y": "YOJGUCEDZVTPKALBMQRIWHNSXF"
+      },
+      "shuffled_cipher": "KRSGIEUZTQKAFKFZKGBTAQSAOIAGCSFDPEUJSWHOSRPTGLFVYSTWHOJKBXTUQBCLQNUUTBMBNZKRUDODOZLKJVXKRILNWWPWI",
+      "negative": {
+        "synthetic_marks": {
+          "fixed_pass": false,
+          "free_pass": false,
+          "free_completion": null
+        },
+        "real_marks": {
+          "fixed_pass": false,
+          "free_pass": false,
+          "free_completion": null
+        }
+      }
+    },
+    {
+      "marks": [
+        107,
+        108,
+        123
+      ],
+      "key": "THECORNERPEERED",
+      "fixed_positive": {
+        "plaintext": "ZIZQMJGDBPHVXVHIHXXYSEASTNORTHEASTIJJRNXTFXGCGQFDZJRYKSPKOVICAEBERLINCLOCKDMXEEQPBQDEUTDZIXAOURSV",
+        "blocks": [
+          {
+            "start": 22,
+            "output": "EASTNORTHEAST",
+            "correct": 13
+          },
+          {
+            "start": 64,
+            "output": "BERLINCLOCK",
+            "correct": 11
+          }
+        ],
+        "pass_all": true
+      },
+      "fixed_cipher": "PPDPWLSUCSZAZAXNYCAAATMAATJYIXIULGQLCFQRIWZXNLBWNTLQGRCHESAZGUVLJYDKQFYJDEQVFVQZTROEHSIEDZYUJTSAI",
+      "free_cipher": "POTTLXKFSWJXUXJERWYXEEOEAPSNZJFHVNKXGAOYZEUGYKIESJXMYZSDNIXCJHIRYNLROIQSBNDHGIUIDDBGXHZGTCSHSKOEJ",
+      "free_completion": {
+        "encryption_tables": {
+          "C": "ARBCDEFGHIJKLMOPQSTNUVWXYZ",
+          "D": "ABCDEFGJHIKLMNOPQRSTUVWXYZ",
+          "E": "OABCDEFGRHNQIPSJKLVZMTUWXY",
+          "H": "HABCDEFGIJKLMNOPQRSTUVWXYZ",
+          "N": "ABCDEFGHIJKLMNOPQRSTUVWXYZ",
+          "O": "ABCDYEFGHIJKLMNOPQRSTUVWXZ",
+          "P": "BCIDEFGHJKLMNOPQRSTAUVWXYZ",
+          "R": "ACBDFGHIJKLMPOQRSNETUVWXYZ",
+          "T": "ABCDFEGHIJKLMNOPQRSTUVWXYZ"
+        },
+        "message": "POVSMXKGQWPYUYHFRXYYSEASTNORTHEASTLXGBNYTFUHYKIFRKXMZZREKHYCJAMBERLINCLOCKDHHMUJDDCFXJTFVCSAOLPSJ"
+      },
+      "secret_tables": {
+        "C": "IRBSUZCWEAGODQLMTJVNKFPYXH",
+        "D": "GUYDXFHJCZBAWRMLQIVNSTPOKE",
+        "E": "OMCFIEGJRUNQLPSDBAVZHXKWYT",
+        "H": "HUSVYXCRONQWFPMLIATKEBJGDZ",
+        "N": "SDAPEHKTFGYLUNCWOMVIBJXZQR",
+        "O": "FRNSYGMDKBVELQZUIOPATWHCXJ",
+        "P": "CHIVXQBFGMJETDLWOKSAURZYNP",
+        "R": "MSBGPJFKLXZRQOIDYNETHVWUAC",
+        "T": "OQJZFMKYETDIHRLGBXCUVANSWP"
+      },
+      "shuffled_cipher": "SIOTBBEHZKUAXTKPUINGCUXPZBKORFWWLSJLBTSVKWAAVQKSCKRLQFEOKGYKBDTSWTGGRIWRQUQSJPONHNDZOZMFTLUAFUJDI",
+      "negative": {
+        "synthetic_marks": {
+          "fixed_pass": false,
+          "free_pass": false,
+          "free_completion": null
+        },
+        "real_marks": {
+          "fixed_pass": false,
+          "free_pass": false,
+          "free_completion": null
+        }
+      }
+    },
+    {
+      "marks": [
+        100,
+        163,
+        254
+      ],
+      "key": "WIDENINGUPPERENCUMBERED",
+      "fixed_positive": {
+        "plaintext": "DFPIATRFIHGTRSMNLCFRQEASTNORTHEASTDKPLUBFZZSNMBDTXWGOWDRHEWCLQFBERLINCLOCKITDMCGCFEZMBZEQHMZRWVNL",
+        "blocks": [
+          {
+            "start": 22,
+            "output": "EASTNORTHEAST",
+            "correct": 13
+          },
+          {
+            "start": 64,
+            "output": "BERLINCLOCK",
+            "correct": 11
+          }
+        ],
+        "pass_all": true
+      },
+      "fixed_cipher": "ARGKKNQZDLJIYLEYFRQFUVLPNPJQNAXYCAURHDTPTADATYOZHCJYXDOTLVXQDPAKNFMKPSSIQNTWWGFJQGVMRPLNOIPCXFSTD",
+      "free_cipher": "CHOUZIGNHAFFUNEGROEQALKHIABGIVXIZYCYAPBXPAVQRLFFIJMRQACWALPSPZMDMQNUAZPQSICTGEGFSSLUUXHMILXXKBYRP",
+      "free_completion": {
+        "encryption_tables": {
+          "B": "ABCDMEFGHIJKLNOPQRSTUVWXYZ",
+          "C": "ABCDEFGHIJKLMNOPQRSTUVWXYZ",
+          "D": "KBCDEFGHIJLMNAQOPRSTUVWXYZ",
+          "E": "ACSDLEFGUHIJKMBNOQPRTVWXYZ",
+          "G": "ABCDXEFGHIJKLMNOPQRSTUVWYZ",
+          "I": "ABCDEFGHJKLPMNOQRSTIUVWXYZ",
+          "M": "ADBCEFGHIJKLMNOPQRSTUVWXYZ",
+          "N": "ABCDEFHVJKILMNOPQGRSTUWXYZ",
+          "P": "ABCDEFGHIJKLMNOPQRZYSTUVWX",
+          "R": "ABCDEFGHIJKNLMOPQRSTUVWXYZ",
+          "U": "IABCDEFGHJKLMNOPQRSTUVWXYZ",
+          "W": "ABZCDEFGIJKLMNOPQRHSTUVWXY"
+        },
+        "message": "DHPIZTROIAFGUPEGROFRAEASTNORTHEASTBYAPBXPAVQTKGFILMQQADYAEPCPZMBERLINCLOCKCUHFGFCSEVUXHEKMXXKBYTP"
+      },
+      "secret_tables": {
+        "B": "FPUYMEVKBQIGSWOJNLDTXHZCRA",
+        "C": "TKPNIFAEWCSRUGVJZXHQBLODMY",
+        "D": "KPNDTJVEUBFCLAQOSHRIWYMZGX",
+        "E": "THSCLYWDUPEMXRBAIQNFKGOJZV",
+        "G": "KWVGXNEYFSIOUBQCMLRHZDATPJ",
+        "I": "AMDFLHRYCTVPGJEKZQXIWSBUNO",
+        "M": "WDOBLPYAGUIXSKQNZRCTMVFJEH",
+        "N": "ZFSHAJCVWLIPEKQNBGXTROMDYU",
+        "P": "EOGIXUFAVRDKLQCMJWZYTNPBSH",
+        "R": "JMITDSHLCWYNOFVZAUQRXBPKGE",
+        "U": "IXUCQMDOHVAREWPBFSGNLTKYZJ",
+        "W": "IFZCBDVUTAEQMLNJWKHPYSRGOX"
+      },
+      "shuffled_cipher": "UTOJRKOSTOZZWUSBSLFKTXCPFQREXJIUURNGSZJKTAWBKLTAONFHPEIIABKIKWDKFVADDBPCHZLWGGSTGSNOKVMQBURQYQULW",
+      "negative": {
+        "synthetic_marks": {
+          "fixed_pass": false,
+          "free_pass": false,
+          "free_completion": null
+        },
+        "real_marks": {
+          "fixed_pass": false,
+          "free_pass": false,
+          "free_completion": null
+        }
+      }
+    },
+    {
+      "marks": [
+        149,
+        169,
+        186
+      ],
+      "key": "ANYTHINGWITHINLITTLE",
+      "fixed_positive": {
+        "plaintext": "PHECALCQZVHDSRVHZAZHJEASTNORTHEASTONIZAIDBDSQVZKETIABGCZXQFOTQSBERLINCLOCKVZCOOYJCKCNHLBYRYZDUXDC",
+        "blocks": [
+          {
+            "start": 22,
+            "output": "EASTNORTHEAST",
+            "correct": 13
+          },
+          {
+            "start": 64,
+            "output": "BERLINCLOCK",
+            "correct": 11
+          }
+        ],
+        "pass_all": true
+      },
+      "fixed_cipher": "DAGGUSYAVEMXUQGPPEJZWTCDMBXHRPIUUWVBNPXKLRFDBEMGBNNUWSKHYXPJEGBFZJDYJXUNXNGHGCVGWYYGAPDUZJSGZHIZG",
+      "free_cipher": "AKDHEEGKMGGYLBPJPIUILHVVNDXDKJLELQRDUPZBZEUVAGIROAUEWZXVMYBDWMIWGOCGPNCHNYPVHFRWLGXHPJCHGOSKSPHSH",
+      "free_completion": {
+        "encryption_tables": {
+          "A": "ABCDEFGHIJKLMNOPQRSTUVWXYZ",
+          "E": "ABCDEFGHIJKLMNOPQRSTUVWXYZ",
+          "G": "ABCEFHIJGKLMNOPQRDSTUVWXYZ",
+          "H": "EABCGDFIJKLMOPHQRSTNUVWXYZ",
+          "I": "ABNCEFGJHIKMPDQRSOLTUVWXYZ",
+          "L": "ABCDEFGHIJKLMNOPQRSTUVWXYZ",
+          "N": "ABDEHFGIJKYCLMXNOPRQSTUVWZ",
+          "T": "AWBDLEFGHIJCKMNOPQVRSTUXYZ",
+          "W": "ABCDEFGHIJLMNPOQRSTKUVWXYZ",
+          "Y": "VABCDEFGHIJKLMNOPQRSTUWXYZ"
+        },
+        "message": "AJEIAEGJLGHYSBPHQJUILEASTNORTHEASTRNWQZBZDVSBGHQOAWAWZXVNYBDWNJBERLINCLOCKPVIGRWLGXINHLFGRUJQRHQI"
+      },
+      "secret_tables": {
+        "A": "JUNZSTYKILQEOGHAPCDWRFXVMB",
+        "E": "QHNMFYZIBTLOKVDPSGRJCXAEWU",
+        "G": "WHMCNSAXGQRVPUOFKDZJLBYIET",
+        "H": "EQTYGUJLIBSRWPHCAXFNMDZVOK",
+        "I": "XWNSKZUJQRHEMDICFOLAPGBTYV",
+        "L": "ZKXQEBJLVDNWYARGOTIFCPSHMU",
+        "N": "UEGJHSZKRWYCLAXTMBFQPOVNDI",
+        "T": "IWHELQKGUAXCRTFOYNVZJBDMSP",
+        "W": "HBESOFYICVNAQPXRZDWKTUJLGM",
+        "Y": "VZQUDCKGNYXFBESJAHIRMOPLTW"
+      },
+      "shuffled_cipher": "PWAKSDBFSLGQFFGJPQNBFPOZSBWOHIIOUKDZKHRKDTGLZUWSBXITIUSNJCTOWJZURNKCKQRTBTSAVYEXQUVAMRKAUOKGTLLWE",
+      "negative": {
+        "synthetic_marks": {
+          "fixed_pass": false,
+          "free_pass": false,
+          "free_completion": null
+        },
+        "real_marks": {
+          "fixed_pass": false,
+          "free_pass": false,
+          "free_completion": null
+        }
+      }
+    },
+    {
+      "marks": [
+        86,
+        246,
+        292
+      ],
+      "key": "SLOWLYOFWIDENING",
+      "fixed_positive": {
+        "plaintext": "HIBVEGAMPLNJKKYUNTIWBEASTNORTHEASTXGCTIEFDIOTROINPFJGZUZIDDELSDBERLINCLOCKJJCVFLBHBMMNIYLYSUOHKBX",
+        "blocks": [
+          {
+            "start": 22,
+            "output": "EASTNORTHEAST",
+            "correct": 13
+          },
+          {
+            "start": 64,
+            "output": "BERLINCLOCK",
+            "correct": 11
+          }
+        ],
+        "pass_all": true
+      },
+      "fixed_cipher": "QSGNYIFTKSPRNIUBZUQQZGFMRBIFWPTQFUPDKSQWCZZJWJXYZQLGTRKEFZQVDUPULMVFDEVLSIKRYEOTHOGICUQHHLJSXPNUT",
+      "free_cipher": "ZTMNQMUXYIDRIUSCWALDCHURECYDCSMGJAZFRXLWMQRZCMKFWWHUMZQYVQLPNYWWIVNVHRNOWUWREOBALSMPGILURZKOKSIWD",
+      "free_completion": {
+        "encryption_tables": {
+          "D": "ABCDEFGHIJKLMNYOPQRSTUVWXZ",
+          "E": "ABCEFGHIJKLMNOPQRDSTUVWXYZ",
+          "F": "ABCDEFGHIJKLMNOPQSRTUVWXYZ",
+          "G": "GWABCDEFHIJKLMNOPQRSTUVXYZ",
+          "I": "ABDEFGHSIJUKLCMNOPQRTVWXYZ",
+          "L": "BCDEFGIJKLMNOHPQRVSATUWXYZ",
+          "N": "ABDEMFGHIJKLNOPQRSTCUVWXYZ",
+          "O": "UABCDEFGHIJNKLMOPQRSTVWXYZ",
+          "S": "ABCDIEFGHKLMNOPQRSJTUVWXYZ",
+          "W": "ABWCDFGHVIJKLMNOPQRESTUXYZ",
+          "Y": "ABRCHDEFGIJKLMNOPQSTUVWXYZ"
+        },
+        "message": "ZUOOPNAXYIDQIKREWTNEBEASTNORTHEASTZFQXNWNSSZTOKHWWIWKZRYISLOMYWBERLINCLOCKXQDQBCKSOQFJNUSZKNKHIBD"
+      },
+      "secret_tables": {
+        "D": "UQFLNEASRWTZPDYMCVKJGHBIOX",
+        "E": "FJXQPIHNMRBAKWZVGDSCOLUTYE",
+        "F": "MNCJWLKHBEPSXVOIQARZTDFGUY",
+        "G": "GWBDXLEOFHIAQUYZNTMPCSRJKV",
+        "I": "HJEQPRGSDVUINCKWTMYFLOAXZB",
+        "L": "XCRLQNMSTBFDGHYWPVJAUKOEIZ",
+        "N": "VHEWMBXPGRINUTKADYZCQLOJSF",
+        "O": "UMWVJHKYLAENPOBXDCRIQSFZTG",
+        "S": "PLTCIQGZURSFVWEOMBJNAXYDKH",
+        "W": "SHWQXMFIVUJRPGOYZBCELNDATK",
+        "Y": "ACRDHOMBFWVNQISLTUPXKJGEYZ"
+      },
+      "shuffled_cipher": "SUFCKHLLNGHKZWKPZUKKTJWTIBQUPFKAAQGRRJFSUIZATWKNSWRLEBDALTJBOIZRVSYXTOOIQNOOFUBEBMGTSUKDPWVGQXCDS",
+      "negative": {
+        "synthetic_marks": {
+          "fixed_pass": false,
+          "free_pass": false,
+          "free_completion": null
+        },
+        "real_marks": {
+          "fixed_pass": false,
+          "free_pass": false,
+          "free_completion": null
+        }
+      }
+    },
+    {
+      "marks": [
+        35,
+        184,
+        219
+      ],
+      "key": "THEDESPARATLYPASSAGE",
+      "fixed_positive": {
+        "plaintext": "FVCHKOBBWJTELTVDHVENREASTNORTHEASTFKPUREYPZQPARWMCGMBFPZHNJDGIMBERLINCLOCKURYBOPWDFISDBNXXLPNVWGT",
+        "blocks": [
+          {
+            "start": 22,
+            "output": "EASTNORTHEAST",
+            "correct": 13
+          },
+          {
+            "start": 64,
+            "output": "BERLINCLOCK",
+            "correct": 11
+          }
+        ],
+        "pass_all": true
+      },
+      "fixed_cipher": "JDQXEEEIXWBYNAPJQPXTOZMJIZBBOUIXBANSCYHVSLDTHGTTNJLCDIDOQKPULPPMVAQVQJUVEPYABIMHRXWZLJEKZOUQUZTND",
+      "free_cipher": "XGLLNFKNRBISRGFVYFPYDRQYHEDUKWRZYGVSIZVRFKSKZUNOEMTOCJXBYCRGTXWMRPSGHMVAEQZPJNEZQWIPUVKCPKVIWHOKN",
+      "free_completion": {
+        "encryption_tables": {
+          "A": "ABMCDEFWGHIJKLNOPUQRSTVXYZ",
+          "D": "AMBCDEFGHIJKLNOPQRYSTUVWXZ",
+          "E": "QABCRDEFGIJKLMNOPSTHUVWXYZ",
+          "G": "ABCDEFGHIJKLMNOPQRSTUVWXYZ",
+          "H": "ABCDREFGHIJKLMNOPQSTUVWXYZ",
+          "L": "ZBCDEFGHIJKLMNAOPQRSTUVWXY",
+          "P": "ABCEFHIJKLQSMNDOPRTGUVWXYZ",
+          "R": "ABCDEFGIJLMNOHPQRSTKUVWXYZ",
+          "S": "ABCDFGHIJKLMNEOQRPSTUVWXYZ",
+          "T": "ABCDREFGHIJVKLMNOPQSTUWXYZ",
+          "Y": "ABECDFGHIJKLMNOPQRYSTUVWXZ"
+        },
+        "message": "XHMMOEIOQBJTRTGVYGPYDEASTNORTHEASTWSHZVEGLRLZUNPECUPDHXBYDRIUXWBERLINCLOCKZRIOEZSWJPUVIDOMLIXFPJM"
+      },
+      "secret_tables": {
+        "A": "DNMHIVTWGBYEACLXJURSZFOKPQ",
+        "D": "UMQAOSDLPRBGXTEWKIYCJFVNZH",
+        "E": "QELGRIDAFXNBWYTZOJUHKMCVPS",
+        "G": "YUBHPFCSQRZOGLEKTVAWNDJXIM",
+        "H": "UQMWRDHVXJLONYAKSBICFGTPEZ",
+        "L": "ZHTBSCRGKDXUOLAIWEPFNYQMVJ",
+        "P": "ZKYETJOVIMQSBUDRFNCGAHWLPX",
+        "R": "NGLBWMSFTYJOEHUCAVXKQDRPIZ",
+        "S": "UMHVODKYGZSLCEFITPANWXRQJB",
+        "T": "JOUBRXTSNYLVMWGHADKIECQPFZ",
+        "Y": "XCEKVQJSNMFRAWHDBPYLOIGTUZ"
+      },
+      "shuffled_cipher": "UZTBNVEBWQLFZJATQJKQLLGBKKUPTOFGFGSRWWAZDIKRLXSFDXWUAITSUOJOPTIWAGBZSQKKSYNBNPRHOTIHKSUCOKRVEDMUC",
+      "negative": {
+        "synthetic_marks": {
+          "fixed_pass": false,
+          "free_pass": true,
+          "free_completion": {
+            "encryption_tables": {
+              "A": "ABQCDEFOZGHIJKLMNPRSTUVWXY",
+              "D": "AWCDEFGHIJKLMNOPQRBSTUVXYZ",
+              "E": "GBCDAEFHIJLMNOPQRSTKUVWXYZ",
+              "G": "ABCDEFGHIJKLMNOPQRSTUVWXYZ",
+              "H": "ABCDLEFGHIJKMNOPQRSTUVWXYZ",
+              "L": "GABCDEFHIJLMNOKPQRSTUVWXYZ",
+              "P": "ACDEFHIJKLYBMNUOPQRGSTVWXZ",
+              "R": "ABCDEFGHIJKLMSNOPQRTUVWXYZ",
+              "S": "ABCDEFHIJLMNOKPQRGSTUVWXYZ",
+              "T": "ABCDFEGHIJLKMNOPQRSTUVWXYZ",
+              "Y": "ABSCDEGHIJKLMNOPQRFTUVWXYZ"
+            },
+            "message": "UZSSMVDBWCKGZHATPMKPKEASTNORTHEASTTQWXAZDJTRKXUGDYWUAGUSUHJNPTIBERLINCLOCKQBLRRHOTIHTSODPNRVFCPUC"
+          }
+        },
+        "real_marks": {
+          "fixed_pass": false,
+          "free_pass": false,
+          "free_completion": null
+        }
+      }
+    },
+    {
+      "marks": [
+        171,
+        175,
+        215
+      ],
+      "key": "TINYMADEDEBRIS",
+      "fixed_positive": {
+        "plaintext": "EBODJLTCVCXYLMVYRFUIXEASTNORTHEASTBMKNUDNRSDBPBOWRCOJNXCGXDTTLPBERLINCLOCKZWVDAKLVGYXMVMRGNRYOZBN",
+        "blocks": [
+          {
+            "start": 22,
+            "output": "EASTNORTHEAST",
+            "correct": 13
+          },
+          {
+            "start": 64,
+            "output": "BERLINCLOCK",
+            "correct": 11
+          }
+        ],
+        "pass_all": true
+      },
+      "fixed_cipher": "IWXFBXHQSQSPSXKLQHGVBVLLFQQABPTCXEMPDTPEBADZROKFAFNJXQGILGPSVXGNUFZJBIUQYYLTSULEZWYBYAIQNQPFFJACB",
+      "free_cipher": "UAGQAULXHXGYYMFIAJEZTWSMVIKAKVPUZNNYFRBSDAGPVKQDAJQGDIWHEWLRFUKHUJWFDHVKHXWLHBSUWVUXQQFOVHWJCGAKD",
+      "free_completion": {
+        "encryption_tables": {
+          "A": "ABCDEFGHIJKLMOPQRSTNUVWXYZ",
+          "B": "ABCDEFGHIJKWLMNOPQRVSTUXYZ",
+          "D": "SABCUDEFGHIJKLMNOPQRTVWXYZ",
+          "E": "AHBCWDEFGIKLNOPQRJMSTUVXYZ",
+          "I": "ABCEFGHVIJLMNDKOPQRSTUWXYZ",
+          "M": "ABCDEFGHIJKLMNOPQRZSTUVWXY",
+          "N": "ABHCPDEFGIJKLMNOQRSTUVWXYZ",
+          "R": "ABCDEGHJFKLMNIOPQRSTUVWXYZ",
+          "S": "BCHDEFGIJKLMNOPQRASTUVWXYZ",
+          "T": "ABCDEFGHIJLVMNOPQRSKTUWXYZ",
+          "Y": "UABCDEFGHIXJKLMNOPQRSTVWYZ"
+        },
+        "message": "VAISAUNXJXGYYLFIALEZUEASTNORTHEASTPYHQBSNRGQVMQDBRSIDNWCEWMTFUMBERLINCLOCKXLJCAVLVVXQRHQWHWRDIAJN"
+      },
+      "secret_tables": {
+        "A": "VWJQFXHBZPSUEODTIAGNYKLCRM",
+        "B": "XIORCHULTDPWYJMNQFZVBKSGEA",
+        "D": "SNQIUBPXRVFMGWOKZDELJHATCY",
+        "E": "OHXBWQKTCZUDYRGEVJMAIFLPNS",
+        "I": "RAZPXMUVFGEYQDKBJTSOHNCWIL",
+        "M": "KQRONBJDLAXGHCIMYVZFEUPTSW",
+        "N": "RVHLPXEDJTSMYBGIZAKQCFNUOW",
+        "R": "EKOSCRLUFHTDMIBNJXQWPVGAYZ",
+        "S": "LOHUGCRKTSVWMIPFEADZJQBYXN",
+        "T": "AYNXUZELHPIVMCTSOJGKBFDQWR",
+        "Y": "UVZQWJDLGEXCOIMKBNARPYHFTS"
+      },
+      "shuffled_cipher": "OLZTUTRPUMQAKBFZGCZCTSJEOKPROBXLLVTUDQBJSYSTFEIKGPNZJKAKIAWTKUVNGUIKAGUHXIWOQLDSFBQFSNKWWRHORWBDS",
+      "negative": {
+        "synthetic_marks": {
+          "fixed_pass": false,
+          "free_pass": false,
+          "free_completion": null
+        },
+        "real_marks": {
+          "fixed_pass": false,
+          "free_pass": false,
+          "free_completion": null
+        }
+      }
+    },
+    {
+      "marks": [
+        142,
+        198,
+        236
+      ],
+      "key": "TOTHENFLICKER",
+      "fixed_positive": {
+        "plaintext": "UWSKGVPNAZSDXMYPEJNRWEASTNORTHEASTXASJRAENRNODOIPLPRJOMRKYTVCUFBERLINCLOCKFCRCYRRCCUQVQOEDYMKAZDW",
+        "blocks": [
+          {
+            "start": 22,
+            "output": "EASTNORTHEAST",
+            "correct": 13
+          },
+          {
+            "start": 64,
+            "output": "BERLINCLOCK",
+            "correct": 11
+          }
+        ],
+        "pass_all": true
+      },
+      "fixed_cipher": "ZYDHXIIDVBSUZVAAZRFGHKJSIQCSBYVKMUGJSRYEJWITXVVTFLHYQDVIEUJGXTFNFOVNAQDLKIUCFDSSOWQHSGCHEUPVOEGUJ",
+      "free_cipher": "FHDAWSNTTBAPAHPLXXUPGONARSSINNKGHEDNAXJAWRKBKFRZFCTJGCHKIEIOACGFIKLVBETYUQPOGBEIKSENWOPDNPMHRAIPX",
+      "free_completion": {
+        "encryption_tables": {
+          "C": "NABCDEFGHIJKLMOPQRSTUVWXYZ",
+          "E": "AFEBKCDGHIJLMNOPQSTRUVWXYZ",
+          "F": "ABCDEFGIJKLMNOYPQRHSTUVWXZ",
+          "H": "ACDEFGHNIJKLMBOPQRSTUVWXYZ",
+          "I": "ABCDOEFGHIQJKLMNPRSTUVWXYZ",
+          "K": "BCDEFGHIJKLMNOPQRSATUVWXYZ",
+          "L": "ABUCDFGHIJKLMNOPQRSETVWXYZ",
+          "N": "GABCDEFHIJKTLMNOPQRSUVWXYZ",
+          "O": "ABCDEFGHJKMLNOPQRISTUVWXYZ",
+          "R": "ABCDIEFGHJKLMSNOPQRTUVWXYZ",
+          "T": "ABCDEFGHVIJLMOSPQKRNTUWXYZ"
+        },
+        "message": "FHDAWTMUTCSPAHOLXXUPGEASTNORTHEASTDASXJAWSKDKFRZGBSJGCHKJFHOADFBERLINCLOCKPNHBERRSCOXOQEMPMHQAIPX"
+      },
+      "secret_tables": {
+        "C": "NLRWHPQZKTVIAUDFXEJOCMSGYB",
+        "E": "ZFEPKHWAOXIVMBLTNGDRQUSCYJ",
+        "F": "RVJFMKACBXEGSUYNWPHILTOQDZ",
+        "H": "GZSUXTYNWLAHRBDMJKVQFECPOI",
+        "I": "TVAEOKHSZUQIRNGLPCMJXWFDBY",
+        "K": "DSOYNGKRZHICWFVMXTABEJPLUQ",
+        "L": "HJULCWYBPSIQFTRANDMEKOGZXV",
+        "N": "GIMWFZRCYADTQUKHLPVONSXBEJ",
+        "O": "NAZTWDXUGFRLSMCOVIQKBJHEPY",
+        "R": "LXBGIZRHTYPVESDCNJFUKQWAMO",
+        "T": "AXIJTBWYVGQMHRSLUKDNFCZOEP"
+      },
+      "shuffled_cipher": "UUTALKRBDIVBZXGISJNGCSSWFQJQNQPOSWBDUGZGKTEKPWATFZZTRSLKROKATKXFYSFLOCOBTEKQBJHKWLNODUAURPWIUVIHM",
+      "negative": {
+        "synthetic_marks": {
+          "fixed_pass": false,
+          "free_pass": false,
+          "free_completion": null
+        },
+        "real_marks": {
+          "fixed_pass": false,
+          "free_pass": false,
+          "free_completion": null
+        }
+      }
+    }
+  ]
+}

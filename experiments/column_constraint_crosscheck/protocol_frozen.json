@@ -1,0 +1,98 @@
+{
+  "protocol_version": "1.0",
+  "study_name": "column_constraint_crosscheck",
+  "independence_declaration": "Frozen prior to running any solver on K4 or controls, and without reading experiments/exact_calibration_routes/.",
+  "model_conventions": {
+    "source_reference": "experiments/column_calibration/generate_dataset.py (lines 136-220)",
+    "length_N": 97,
+    "crib_positions_0idx": [
+      21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33,
+      63, 64, 65, 66, 67, 68, 69, 70, 71, 72, 73
+    ],
+    "k4_crib_text": "EASTNORTHEASTBERLINCLOCK",
+    "route_definition": "a = columnar_perm(N, w1, order_a); b = columnar_perm(N, w2, order_b); f = [a[b[i]] for i in 0..N]; if invert: f = invert_perm(f)",
+    "encryption_definition": "for i in 0..N: pos = f[i] if sub_on_ct else i; ct[f[i]] = sub(pt[i], key[pos % P], alphabet, mode)",
+    "modes": {
+      "0": "vig: c = (p + k) % 26",
+      "1": "beau: c = (k - p) % 26",
+      "2": "var: c = (p - k) % 26"
+    },
+    "alphabets": {
+      "STD": "ABCDEFGHIJKLMNOPQRSTUVWXYZ",
+      "KRYPTOS": "KRYPTOSABCDEFGHIJLMNQUVWXZ"
+    },
+    "existence_question": "Does there exist (order_a, order_b, key[0..P-1]) matching all 24 known crib positions exactly? No ad hoc scoring."
+  },
+  "exact_reductions": {
+    "invert_false": "Lossless enumeration of only crib-contributing column tuples of order_b (4 columns for w2 in {8,10,11}; 5 columns for w2=9) plus prefix long-column counts, paired with exact column-by-column constraint-propagating backtracking over order_a.",
+    "invert_true": "Exact enumeration over order_a (w1!) paired with exact column-by-column constraint-propagating backtracking over order_b (fixing f[i] = b_inv[a_inv[i]] as each column of order_b is placed)."
+  },
+  "predeclared_tuples": [
+    {
+      "tuple_id": "W78_T1",
+      "w1": 7, "w2": 8,
+      "alphabet": "KRYPTOS", "mode": 0, "mode_name": "vig",
+      "period": 6, "sub_on_ct": false, "invert": false
+    },
+    {
+      "tuple_id": "W78_T2",
+      "w1": 7, "w2": 8,
+      "alphabet": "STD", "mode": 1, "mode_name": "beau",
+      "period": 7, "sub_on_ct": true, "invert": true
+    },
+    {
+      "tuple_id": "W89_T1",
+      "w1": 8, "w2": 9,
+      "alphabet": "STD", "mode": 0, "mode_name": "vig",
+      "period": 7, "sub_on_ct": true, "invert": false
+    },
+    {
+      "tuple_id": "W89_T2",
+      "w1": 8, "w2": 9,
+      "alphabet": "KRYPTOS", "mode": 2, "mode_name": "var",
+      "period": 6, "sub_on_ct": false, "invert": true
+    },
+    {
+      "tuple_id": "W910_T1",
+      "w1": 9, "w2": 10,
+      "alphabet": "KRYPTOS", "mode": 1, "mode_name": "beau",
+      "period": 7, "sub_on_ct": false, "invert": false
+    },
+    {
+      "tuple_id": "W910_T2",
+      "w1": 9, "w2": 10,
+      "alphabet": "STD", "mode": 0, "mode_name": "vig",
+      "period": 6, "sub_on_ct": true, "invert": true
+    },
+    {
+      "tuple_id": "W1011_T1",
+      "w1": 10, "w2": 11,
+      "alphabet": "STD", "mode": 2, "mode_name": "var",
+      "period": 8, "sub_on_ct": true, "invert": false
+    },
+    {
+      "tuple_id": "W1011_T2",
+      "w1": 10, "w2": 11,
+      "alphabet": "KRYPTOS", "mode": 0, "mode_name": "vig",
+      "period": 7, "sub_on_ct": false, "invert": true
+    }
+  ],
+  "tiny_analog_verification": {
+    "description": "Exhaustive naive brute-force vs exact constrained solver across all 12 (invert x sub_on_ct x mode) settings on tiny widths (3,4) with N=17 and (4,5) with N=20, including planted positives, UNSAT counterexamples, and layer-order/inversion swap checks.",
+    "seed": 2026120799
+  },
+  "controls_97": {
+    "description": "For each of the 8 predeclared tuples, 1 planted 97-letter positive (exact column_calibration conventions) + 1 paired fixed-composition shuffled-CT null control + 1 real K4 instance (24 large instances total).",
+    "seed": 2026120788
+  },
+  "solver_limits": {
+    "max_cores": 1,
+    "per_case_time_limit_sec": 120.0,
+    "per_case_node_limit": 1000000000,
+    "status_semantics": {
+      "SAT": "Exact witness (order_a, order_b, key) recovered and independently verified to match all 24 crib positions.",
+      "UNSAT": "Complete lossless search space exhausted with zero solutions within limits.",
+      "UNKNOWN": "Time limit or node limit reached before exhaustion; NEVER treated as UNSAT."
+    }
+  }
+}

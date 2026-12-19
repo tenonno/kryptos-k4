@@ -1,0 +1,260 @@
+{
+  "public_hash": "2cfe78cfeb7c9d041ed9f2ae24bd514e331712ed953741b68cc1bdab37f5660e",
+  "answers_hash": "6d946dc685f1e86fd7bddb0096271eac3b5878ea855ee3f80200c911bb73706f",
+  "predictions_hash": "1531613c1925e8183eb40062e223dea581a014b728e072d8a1c18bc7cafe4040",
+  "raw_status": "Invalid observation in the frozen run: thread-local mutex shadowed the shared maximum.",
+  "totals": {
+    "clock": {
+      "count": 10,
+      "accepted": 10,
+      "accepted_exact": 3,
+      "accepted_hidden_mean": 42.4,
+      "accepted_hidden_range": [
+        5,
+        73
+      ]
+    },
+    "columns": {
+      "count": 10,
+      "accepted": 10,
+      "accepted_exact": 4,
+      "accepted_hidden_mean": 37.8,
+      "accepted_hidden_range": [
+        0,
+        73
+      ]
+    },
+    "random": {
+      "count": 10,
+      "accepted": 10
+    }
+  },
+  "cases": {
+    "clock": [
+      {
+        "id": "bm9_af9ce432",
+        "family": "clock",
+        "accepted": true,
+        "called_family": "clock",
+        "accepted_hidden": 57,
+        "accepted_exact": false
+      },
+      {
+        "id": "bm9_f6612e70",
+        "family": "clock",
+        "accepted": true,
+        "called_family": "clock",
+        "accepted_hidden": 12,
+        "accepted_exact": false
+      },
+      {
+        "id": "bm9_5a3262b7",
+        "family": "clock",
+        "accepted": true,
+        "called_family": "clock",
+        "accepted_hidden": 5,
+        "accepted_exact": false
+      },
+      {
+        "id": "bm9_1b3acb00",
+        "family": "clock",
+        "accepted": true,
+        "called_family": "clock",
+        "accepted_hidden": 73,
+        "accepted_exact": true
+      },
+      {
+        "id": "bm9_258b10f3",
+        "family": "clock",
+        "accepted": true,
+        "called_family": "clock",
+        "accepted_hidden": 73,
+        "accepted_exact": true
+      },
+      {
+        "id": "bm9_a7c8f7fb",
+        "family": "clock",
+        "accepted": true,
+        "called_family": "clock",
+        "accepted_hidden": 18,
+        "accepted_exact": false
+      },
+      {
+        "id": "bm9_d30bbf21",
+        "family": "clock",
+        "accepted": true,
+        "called_family": "clock",
+        "accepted_hidden": 35,
+        "accepted_exact": false
+      },
+      {
+        "id": "bm9_731f5934",
+        "family": "clock",
+        "accepted": true,
+        "called_family": "clock",
+        "accepted_hidden": 73,
+        "accepted_exact": true
+      },
+      {
+        "id": "bm9_e0d06569",
+        "family": "clock",
+        "accepted": true,
+        "called_family": "clock",
+        "accepted_hidden": 61,
+        "accepted_exact": false
+      },
+      {
+        "id": "bm9_40602768",
+        "family": "clock",
+        "accepted": true,
+        "called_family": "clock",
+        "accepted_hidden": 17,
+        "accepted_exact": false
+      }
+    ],
+    "columns": [
+      {
+        "id": "bm9_8d380ebf",
+        "family": "columns",
+        "accepted": true,
+        "called_family": "clock",
+        "accepted_hidden": 5,
+        "accepted_exact": false
+      },
+      {
+        "id": "bm9_56173266",
+        "family": "columns",
+        "accepted": true,
+        "called_family": "clock",
+        "accepted_hidden": 4,
+        "accepted_exact": false
+      },
+      {
+        "id": "bm9_a0ee8247",
+        "family": "columns",
+        "accepted": true,
+        "called_family": "clock",
+        "accepted_hidden": 6,
+        "accepted_exact": false
+      },
+      {
+        "id": "bm9_cca02c6a",
+        "family": "columns",
+        "accepted": true,
+        "called_family": "columns",
+        "accepted_hidden": 73,
+        "accepted_exact": true
+      },
+      {
+        "id": "bm9_028ef446",
+        "family": "columns",
+        "accepted": true,
+        "called_family": "columns",
+        "accepted_hidden": 34,
+        "accepted_exact": false
+      },
+      {
+        "id": "bm9_2991fcb4",
+        "family": "columns",
+        "accepted": true,
+        "called_family": "columns",
+        "accepted_hidden": 73,
+        "accepted_exact": true
+      },
+      {
+        "id": "bm9_f2479111",
+        "family": "columns",
+        "accepted": true,
+        "called_family": "clock",
+        "accepted_hidden": 0,
+        "accepted_exact": false
+      },
+      {
+        "id": "bm9_2f88925b",
+        "family": "columns",
+        "accepted": true,
+        "called_family": "columns",
+        "accepted_hidden": 37,
+        "accepted_exact": false
+      },
+      {
+        "id": "bm9_03abb48a",
+        "family": "columns",
+        "accepted": true,
+        "called_family": "columns",
+        "accepted_hidden": 73,
+        "accepted_exact": true
+      },
+      {
+        "id": "bm9_e6dbabc3",
+        "family": "columns",
+        "accepted": true,
+        "called_family": "columns",
+        "accepted_hidden": 73,
+        "accepted_exact": true
+      }
+    ],
+    "random": [
+      {
+        "id": "bm9_d1a5a382",
+        "family": "random",
+        "accepted": true,
+        "called_family": "clock"
+      },
+      {
+        "id": "bm9_d5a0e010",
+        "family": "random",
+        "accepted": true,
+        "called_family": "clock"
+      },
+      {
+        "id": "bm9_fa5ec9c5",
+        "family": "random",
+        "accepted": true,
+        "called_family": "clock"
+      },
+      {
+        "id": "bm9_0fcbdd18",
+        "family": "random",
+        "accepted": true,
+        "called_family": "clock"
+      },
+      {
+        "id": "bm9_cb494af2",
+        "family": "random",
+        "accepted": true,
+        "called_family": "clock"
+      },
+      {
+        "id": "bm9_c4420e27",
+        "family": "random",
+        "accepted": true,
+        "called_family": "clock"
+      },
+      {
+        "id": "bm9_0b0d1ea9",
+        "family": "random",
+        "accepted": true,
+        "called_family": "clock"
+      },
+      {
+        "id": "bm9_f3336037",
+        "family": "random",
+        "accepted": true,
+        "called_family": "clock"
+      },
+      {
+        "id": "bm9_29c77ee9",
+        "family": "random",
+        "accepted": true,
+        "called_family": "clock"
+      },
+      {
+        "id": "bm9_d7013da1",
+        "family": "random",
+        "accepted": true,
+        "called_family": "clock"
+      }
+    ]
+  }
+}

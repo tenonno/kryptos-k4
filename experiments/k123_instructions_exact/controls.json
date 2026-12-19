@@ -1,0 +1,247 @@
+{
+ "positive": [
+  {
+   "family": "R1",
+   "truth": {
+    "trans": "k3rot:N=105 5x21:CW->15x7:CCW [pad(0,8)/skip_pad]",
+    "alph": "KA",
+    "k1": "k=pt",
+    "k2": "k=pt",
+    "s": -1,
+    "o1": 8,
+    "o2": 7
+   },
+   "recovered": true,
+   "hits": 1
+  },
+  {
+   "family": "R1",
+   "truth": {
+    "trans": "k3rot:N=102 6x17:CW->6x17:CCW [pad(0,5)/skip_pad]",
+    "alph": "KA",
+    "k1": "k=pt",
+    "k2": "k=pt",
+    "s": 1,
+    "o1": 9,
+    "o2": 2
+   },
+   "recovered": true,
+   "hits": 1
+  },
+  {
+   "family": "R1",
+   "truth": {
+    "trans": "k3rot:N=104 2x52:CCW [pad(4,3)/pt_tail]",
+    "alph": "KA",
+    "k1": "k=pt",
+    "k2": "k=ct",
+    "s": -1,
+    "o1": 3,
+    "o2": 4
+   },
+   "recovered": true,
+   "hits": 1
+  },
+  {
+   "family": "R1",
+   "truth": {
+    "trans": "k3rot:N=104 52x2:CCW [pad(7,0)/pt_head]",
+    "alph": "STD",
+    "k1": "k=pt",
+    "k2": "k=pt",
+    "s": -1,
+    "o1": 6,
+    "o2": 2
+   },
+   "recovered": true,
+   "hits": 1
+  },
+  {
+   "family": "R1",
+   "truth": {
+    "trans": "k3rot:N=108 2x54:CW->36x3:CCW [pad(7,4)/skip_pad]",
+    "alph": "KA",
+    "k1": "k=pt",
+    "k2": "k=pt",
+    "s": 1,
+    "o1": 3,
+    "o2": 5
+   },
+   "recovered": true,
+   "hits": 1
+  },
+  {
+   "family": "R2",
+   "truth": {
+    "trans": "k3rot:N=102 2x51:CW->2x51:CCW [pad(4,1)/pt_head]",
+    "alph": "kw:BREACH",
+    "key": "IQLUSION",
+    "k": "k=pt",
+    "mode": "vig",
+    "offset": 0
+   },
+   "recovered": true,
+   "hits": 1
+  },
+  {
+   "family": "R2",
+   "truth": {
+    "trans": "k3rot:N=108 9x12:CW [pad(8,3)/skip_pad]",
+    "alph": "kw:LANGLEY",
+    "key": "UPPERLEFTHANDCORNER",
+    "k": "k=pt",
+    "mode": "beau",
+    "offset": 5
+   },
+   "recovered": true,
+   "hits": 1
+  },
+  {
+   "family": "R2",
+   "truth": {
+    "trans": "k3rot:N=100 4x25:CW [pad(0,3)/pt_head]",
+    "alph": "kw:UPPERLEFTHANDCORNER",
+    "key": "LANGLEY",
+    "k": "k=ct",
+    "mode": "vig",
+    "offset": 3
+   },
+   "recovered": true,
+   "hits": 2
+  },
+  {
+   "family": "R2",
+   "truth": {
+    "trans": "k3rot:N=100 20x5:CCW [pad(0,3)/skip_pad]",
+    "alph": "KA",
+    "key": "PALIMPSEST",
+    "k": "k=pt",
+    "mode": "beau",
+    "offset": 9
+   },
+   "recovered": true,
+   "hits": 2
+  },
+  {
+   "family": "R2",
+   "truth": {
+    "trans": "k3rot:N=108 27x4:CW->54x2:CCW [pad(6,5)/skip_pad]",
+    "alph": "kw:MAGNETICFIELD",
+    "key": "UNDERGRUUND",
+    "k": "k=ct",
+    "mode": "vig",
+    "offset": 2
+   },
+   "recovered": true,
+   "hits": 1
+  },
+  {
+   "family": "R3",
+   "truth": {
+    "trans": "diag:col6:zig_ur:fwd",
+    "alph": "STD",
+    "k": "k=ct",
+    "mode": "var",
+    "p": 4
+   },
+   "recovered": true,
+   "hits": 16
+  },
+  {
+   "family": "R3",
+   "truth": {
+    "trans": "diag:row41:dl:fwd",
+    "alph": "KA",
+    "k": "k=ct",
+    "mode": "var",
+    "p": 3
+   },
+   "recovered": true,
+   "hits": 16
+  },
+  {
+   "family": "R3",
+   "truth": {
+    "trans": "diag:row48:zig_ur:inv",
+    "alph": "STD",
+    "k": "k=pt",
+    "mode": "beau",
+    "p": 4
+   },
+   "recovered": true,
+   "hits": 6
+  },
+  {
+   "family": "R3",
+   "truth": {
+    "trans": "diag:col29:zig_ur:fwd",
+    "alph": "STD",
+    "k": "k=ct",
+    "mode": "beau",
+    "p": 11
+   },
+   "recovered": true,
+   "hits": 2
+  },
+  {
+   "family": "R3",
+   "truth": {
+    "trans": "diag:col47:zig_dl:fwd",
+    "alph": "KA",
+    "k": "k=ct",
+    "mode": "var",
+    "p": 10
+   },
+   "recovered": true,
+   "hits": 4
+  }
+ ],
+ "positive_passed": 15,
+ "negative": [
+  {
+   "ct": "KKNZJWBWDZLJNDSTBAPHCKASKEZWXTLUGRBGYSWUISFSUZGEMKPBJFGVQUOOWTXBOURRTDAFVQLPINLAQCHUITKIFOTKRKSOQ",
+   "R1": {
+    "hits": 0,
+    "best": 8
+   },
+   "R2": {
+    "hits": 0,
+    "best": 9
+   },
+   "R3": {
+    "hits": 0,
+    "best": null
+   }
+  },
+  {
+   "ct": "TEWZBXWUXZDKTLNFLOGKOAPSFRKTGAKLOJJPIUPSSWKSWZTOUNCSTQSFBWGAMRDUUJIVRKOIHQBYCQGTBNBDVKREKFUHZIQAL",
+   "R1": {
+    "hits": 0,
+    "best": 9
+   },
+   "R2": {
+    "hits": 0,
+    "best": 9
+   },
+   "R3": {
+    "hits": 0,
+    "best": null
+   }
+  },
+  {
+   "ct": "CTJSKLUIINKHOKOUSDXGKGTBFQLGBRKJDWZFRKMKTSUSCOQFKPNANBIBVIAZRXWQZTDTWYLEELUWSZOASPPJOTBUAQGWUHRVF",
+   "R1": {
+    "hits": 0,
+    "best": 9
+   },
+   "R2": {
+    "hits": 0,
+    "best": 10
+   },
+   "R3": {
+    "hits": 0,
+    "best": null
+   }
+  }
+ ]
+}

@@ -1,0 +1,35 @@
+{
+  "experiment": "H92",
+  "total_elapsed_sec": 0.843,
+  "total_tested": 46208352,
+  "exact_24_hits": 0,
+  "crib_best": 18,
+  "best_ioc": 0.049828,
+  "status": "ruled_out",
+  "part_a": {
+    "unique_perms": 68956,
+    "tested": 8274720,
+    "exact_24_hits": 0,
+    "crib_best": 17,
+    "best_ioc": 0.046177,
+    "elapsed_sec": 0.162
+  },
+  "part_b": {
+    "unique_perms": 234862,
+    "tested": 33820128,
+    "exact_24_hits": 0,
+    "crib_best": 18,
+    "best_ioc": 0.048110,
+    "elapsed_sec": 0.600
+  },
+  "part_c": {
+    "ordered_pairs": 19044,
+    "tested": 4113504,
+    "exact_24_hits": 0,
+    "crib_best": 18,
+    "best_ioc": 0.049828,
+    "sandwich_crib_best": 18,
+    "sandwich_best_ioc": 0.049828,
+    "elapsed_sec": 0.077
+  }
+}

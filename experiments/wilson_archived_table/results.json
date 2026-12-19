@@ -1,0 +1,102 @@
+{
+  "target_positions": [
+    26,
+    34
+  ],
+  "expected": "NORTHEAST",
+  "captures": {
+    "20031121165229": {
+      "url": "https://web.archive.org/web/20031121165229id_/http://members.aol.com:80/SciRealm/KryptosPart4.html",
+      "cdx_digest": "WNKGTT2CWNMZASJOBMCD2A3FT6U2XUUJ",
+      "has_vane_ne_annotation": false,
+      "tables": [
+        {
+          "left_rotations": [
+            0,
+            0,
+            0
+          ],
+          "window": "QQPRNGKSS",
+          "matches": 1,
+          "full_match": false
+        },
+        {
+          "left_rotations": [
+            9,
+            4,
+            14
+          ],
+          "window": "OUOXOGHUL",
+          "matches": 0,
+          "full_match": false
+        }
+      ]
+    },
+    "20040813122728": {
+      "url": "https://web.archive.org/web/20040813122728id_/http://members.aol.com:80/SciRealm/KryptosPart4.html",
+      "cdx_digest": "2LS2K4DNH262TEJMAU5NLFKECWPMXZWL",
+      "has_vane_ne_annotation": true,
+      "tables": [
+        {
+          "left_rotations": [
+            0,
+            0,
+            0
+          ],
+          "window": "QQPRNGKSS",
+          "matches": 1,
+          "full_match": false
+        },
+        {
+          "left_rotations": [
+            9,
+            4,
+            14
+          ],
+          "window": "OUOXOGHUL",
+          "matches": 0,
+          "full_match": false
+        }
+      ]
+    },
+    "20050204142453": {
+      "url": "https://web.archive.org/web/20050204142453id_/http://members.aol.com:80/SciRealm/KryptosPart4.html",
+      "cdx_digest": "IR7A664YPIJLQIJNRV2MVEBB7IXKIPP6",
+      "has_vane_ne_annotation": true,
+      "tables": [
+        {
+          "left_rotations": [
+            0,
+            0,
+            0
+          ],
+          "window": "QQPRNGKSS",
+          "matches": 1,
+          "full_match": false
+        },
+        {
+          "left_rotations": [
+            9,
+            4,
+            14
+          ],
+          "window": "OUOXOGHUL",
+          "matches": 0,
+          "full_match": false
+        }
+      ]
+    }
+  },
+  "controls": {
+    "positive": {
+      "window": "NORTHEAST",
+      "matches": 9,
+      "full_match": true
+    },
+    "shuffled": {
+      "window": "FTUTEABOD",
+      "matches": 1,
+      "full_match": false
+    }
+  }
+}

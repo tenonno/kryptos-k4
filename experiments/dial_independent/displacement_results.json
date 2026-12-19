@@ -1,0 +1,126 @@
+{
+  "spec_file": "experiments/dial_independent/SPEC.md",
+  "synthetic_validation": {
+    "planted_per_family": 20,
+    "passed": {
+      "F1": 20,
+      "F2": 20,
+      "F3": 20,
+      "F4": 20
+    },
+    "all_passed": true
+  },
+  "k4_results": {
+    "F1": {
+      "configs": 3000,
+      "best_score": 14,
+      "max_possible": 24,
+      "survivors_count": 0,
+      "survivors": [],
+      "best_cfg": {
+        "alphabet": "STD",
+        "sign": 1,
+        "trigger": "AEIOU",
+        "period": 7,
+        "delta": 25,
+        "gap_shift": 11,
+        "score": 14
+      }
+    },
+    "F2": {
+      "configs": 288,
+      "best_score": 3,
+      "max_possible": 10,
+      "survivors_count": 0,
+      "survivors": [],
+      "best_cfg": {
+        "alphabet": "KRYPTOS",
+        "a0": 9,
+        "a1": 11,
+        "local_eqs_satisfied": 3
+      }
+    },
+    "F3": {
+      "configs": 216,
+      "best_score": 3,
+      "max_possible": 10,
+      "survivors_count": 0,
+      "survivors": [],
+      "best_cfg": {
+        "alphabet": "KRYPTOS",
+        "period": 5,
+        "mask": [
+          -1,
+          -1,
+          1,
+          -1,
+          1
+        ],
+        "local_eqs_satisfied": 3
+      }
+    },
+    "F4": {
+      "configs": 67600,
+      "best_score": 7,
+      "max_possible": 22,
+      "survivors_count": 0,
+      "survivors": [],
+      "best_cfg": {
+        "alphabet": "STD",
+        "sign": 1,
+        "alpha": 23,
+        "beta": 20,
+        "gamma": 4,
+        "transitions_matched": 7
+      }
+    }
+  },
+  "null_controls": {
+    "n_controls": 1000,
+    "seed": 20261207,
+    "elapsed_sec": 26.599,
+    "families": {
+      "F1": {
+        "k4_best": 14,
+        "k4_survivors": 0,
+        "ctrl_mean_best": 13.703,
+        "ctrl_median_best": 14,
+        "ctrl_p95_best": 15,
+        "ctrl_max_best": 17,
+        "ctrl_with_any_survivor": 0,
+        "empirical_p_ge": 0.63237
+      },
+      "F2": {
+        "k4_best": 3,
+        "k4_survivors": 0,
+        "ctrl_mean_best": 2.72,
+        "ctrl_median_best": 3,
+        "ctrl_p95_best": 4,
+        "ctrl_max_best": 5,
+        "ctrl_with_any_survivor": 0,
+        "empirical_p_ge": 0.64036
+      },
+      "F3": {
+        "k4_best": 3,
+        "k4_survivors": 0,
+        "ctrl_mean_best": 2.428,
+        "ctrl_median_best": 2,
+        "ctrl_p95_best": 4,
+        "ctrl_max_best": 5,
+        "ctrl_with_any_survivor": 0,
+        "empirical_p_ge": 0.43257
+      },
+      "F4": {
+        "k4_best": 7,
+        "k4_survivors": 0,
+        "ctrl_mean_best": 6.574,
+        "ctrl_median_best": 7,
+        "ctrl_p95_best": 8,
+        "ctrl_max_best": 9,
+        "ctrl_with_any_survivor": 0,
+        "empirical_p_ge": 0.51349
+      }
+    }
+  },
+  "total_elapsed_sec": 27.356
+}

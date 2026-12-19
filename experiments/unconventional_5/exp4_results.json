@@ -1,0 +1,426 @@
+{
+  "experiment": "exp4_masking_coords",
+  "elapsed_seconds": 13.55,
+  "num_alphabets": 32,
+  "alphabet_names": [
+    "STD",
+    "KRYPTOS",
+    "PALIMPSEST",
+    "ABSCISSA",
+    "BERLIN",
+    "BERLINCLOCK",
+    "EASTNORTHEAST",
+    "CLOCK",
+    "SANBORN",
+    "SCHEIDT",
+    "LANGLEY",
+    "SHADOW",
+    "ILLUSION",
+    "IQLUSION",
+    "DESPARATLY",
+    "UNDERGRUUND",
+    "VIRTUALLY",
+    "INVISIBLE",
+    "LUCID",
+    "MEMORY",
+    "COMPASS",
+    "LODESTONE",
+    "MAGNETIC",
+    "ENIGMA",
+    "CIPHER",
+    "SECRET",
+    "WELTZEITUHR",
+    "ALEXANDERPLATZ",
+    "EGYPT",
+    "CARTER",
+    "TUTANKHAMUN",
+    "MASKING"
+  ],
+  "synthetic_positive_tests": {
+    "A1_closed_vc": {
+      "passed": true,
+      "crossings": 0
+    },
+    "A2_1_ct_stream_sep": {
+      "passed": true,
+      "recovered_c_stream_len": 87
+    },
+    "A2_2_pt_first_2block": {
+      "passed": true,
+      "key": "PALIMPS",
+      "v_tot": 37
+    },
+    "A2_2_ct_first_2block": {
+      "passed": true,
+      "key": "BCCBBDDCB"
+    },
+    "B1_2x13_shift": {
+      "passed": true,
+      "recovered_100pct": true
+    },
+    "B2_2x13_periodic": {
+      "passed": true,
+      "recovered_100pct": true
+    },
+    "B3_2x13_block_op": {
+      "passed": true,
+      "recovered_100pct": true
+    },
+    "C1_5x5_merge_ij_periodic": {
+      "passed": true,
+      "recovered_100pct": true
+    },
+    "C1_5x5_keep_j_fixed_rev": {
+      "passed": true,
+      "recovered_100pct": true
+    },
+    "C2_3x9_periodic": {
+      "passed": true,
+      "recovered_100pct": true
+    }
+  },
+  "part_a": {
+    "A1_closed_vc_AEIOU": {
+      "v_to_v": 0,
+      "v_to_c": 8,
+      "c_to_v": 0,
+      "c_to_c": 16,
+      "crossings": 8,
+      "possible_closed_vc": false,
+      "ct_total_vowels": 21,
+      "ct_crib_vowels": 0,
+      "pt_crib_vowels": 8
+    },
+    "A1_closed_vc_AEIOUY": {
+      "v_to_v": 1,
+      "v_to_c": 7,
+      "c_to_v": 0,
+      "c_to_c": 16,
+      "crossings": 7,
+      "possible_closed_vc": false,
+      "ct_total_vowels": 22,
+      "ct_crib_vowels": 1,
+      "pt_crib_vowels": 8
+    },
+    "A2_1_ct_stream_sep_AEIOU": {
+      "v_stream": {
+        "stream_len": 21,
+        "crib_count": 0,
+        "underconstrained": true,
+        "exact_hits": [],
+        "best_matches": 0,
+        "configs_tested": 0
+      },
+      "c_stream": {
+        "stream_len": 76,
+        "crib_count": 24,
+        "unconstrained": false,
+        "exact_hits": [],
+        "best_matches": 16,
+        "best_info": {
+          "alphabet": "KRYPTOS",
+          "rev": false,
+          "shift": 70,
+          "mode": "vigenere",
+          "period": 12,
+          "matches": 16,
+          "total": 24,
+          "key": "GCZDYTIDEGGT"
+        },
+        "configs_tested": 7296
+      },
+      "configs_tested": 7296
+    },
+    "A2_1_ct_stream_sep_AEIOUY": {
+      "v_stream": {
+        "stream_len": 22,
+        "crib_count": 1,
+        "underconstrained": true,
+        "exact_hits": [],
+        "best_matches": 1,
+        "configs_tested": 0
+      },
+      "c_stream": {
+        "stream_len": 75,
+        "crib_count": 23,
+        "unconstrained": false,
+        "exact_hits": [],
+        "best_matches": 15,
+        "best_info": {
+          "alphabet": "STD",
+          "rev": false,
+          "shift": 33,
+          "mode": "beaufort",
+          "period": 12,
+          "matches": 15,
+          "total": 23,
+          "key": "PCJBFIDHKFBJ"
+        },
+        "configs_tested": 7200
+      },
+      "configs_tested": 7200
+    },
+    "A2_2_ct_first_2block_AEIOU": {
+      "configs_tested": 640,
+      "best_matches": 20,
+      "best_info": {
+        "alphabet": "KRYPTOS",
+        "order": "VC",
+        "rev_v": false,
+        "rev_c": false,
+        "mode": "vigenere",
+        "period": 17,
+        "matches": 20,
+        "key": "NZYWQNUQQCJTMSOYT"
+      },
+      "exact_hits": []
+    },
+    "A2_2_ct_first_2block_AEIOUY": {
+      "configs_tested": 640,
+      "best_matches": 19,
+      "best_info": {
+        "alphabet": "STD",
+        "order": "VC",
+        "rev_v": false,
+        "rev_c": true,
+        "mode": "vigenere",
+        "period": 17,
+        "matches": 19,
+        "key": "JRHEIRKRUWPKPFBFG"
+      },
+      "exact_hits": []
+    },
+    "A2_2_pt_first_2block_AEIOU": {
+      "configs_tested": 2534400,
+      "crib_only_hits": 0,
+      "structural_hits_count": 0,
+      "structural_hits": []
+    },
+    "A2_2_pt_first_2block_AEIOUY": {
+      "configs_tested": 2534400,
+      "crib_only_hits": 0,
+      "structural_hits_count": 0,
+      "structural_hits": []
+    }
+  },
+  "part_b": {
+    "B1_shift_rev": {
+      "configs_tested": 24704,
+      "best_matches": 7,
+      "best_info": {
+        "alphabet": "SANBORN",
+        "layout": "col",
+        "op": "c_shift",
+        "shift": 7,
+        "matches": 7
+      },
+      "exact_hits": []
+    },
+    "B2_periodic": {
+      "configs_tested": 18432,
+      "best_r_matches": 22,
+      "best_c_matches": 16,
+      "best_joint_matches": 14,
+      "best_joint_info": {
+        "alphabet": "LODESTONE",
+        "layout": "col",
+        "c_mode": "add_sub",
+        "p_r": 12,
+        "p_c": 12,
+        "r_matches": 21,
+        "c_matches": 14,
+        "joint_matches": 14
+      },
+      "exact_hits": []
+    },
+    "B3_block_ops": {
+      "configs_tested": 25920,
+      "best_matches": 6,
+      "best_info": {
+        "alphabet": "STD",
+        "layout": "row",
+        "target": "c_only",
+        "op": "rev_B15_tr",
+        "matches": 6
+      },
+      "exact_hits": []
+    },
+    "B1_shift_rev_std_kryptos": 6,
+    "B2_periodic_std_kryptos": 12,
+    "B3_block_ops_std_kryptos": 6
+  },
+  "part_c": {
+    "C1_5x5_merge_ij": {
+      "j_mode": "merge_ij",
+      "j_positions_in_ct": [],
+      "active_len": 97,
+      "unique_25_alphabets": 32,
+      "shift_rev": {
+        "configs_tested": 24704,
+        "best_matches": 6,
+        "best_info": {
+          "alphabet": "LANGLEY",
+          "layout": "row",
+          "op": "c_rev_shift",
+          "shift": 34,
+          "matches": 6
+        },
+        "exact_hits": []
+      },
+      "periodic_mod5": {
+        "configs_tested": 25600,
+        "best_joint_matches": 13,
+        "best_info": {
+          "alphabet": "BERLIN",
+          "layout": "row",
+          "r_mode": "beaufort",
+          "c_mode": "beaufort",
+          "p_r": 10,
+          "p_c": 10,
+          "r_matches": 15,
+          "c_matches": 14,
+          "joint_matches": 13
+        },
+        "exact_hits": []
+      }
+    },
+    "C1_5x5_keep_j_fixed": {
+      "j_mode": "keep_j_fixed",
+      "j_positions_in_ct": [
+        40,
+        51,
+        81
+      ],
+      "active_len": 94,
+      "unique_25_alphabets": 32,
+      "shift_rev": {
+        "configs_tested": 23936,
+        "best_matches": 7,
+        "best_info": {
+          "alphabet": "TUTANKHAMUN",
+          "layout": "row",
+          "op": "c_rev_shift",
+          "shift": 63,
+          "matches": 7
+        },
+        "exact_hits": []
+      },
+      "periodic_mod5": {
+        "configs_tested": 25600,
+        "best_joint_matches": 13,
+        "best_info": {
+          "alphabet": "ABSCISSA",
+          "layout": "row",
+          "r_mode": "beaufort",
+          "c_mode": "add_sub",
+          "p_r": 6,
+          "p_c": 9,
+          "r_matches": 15,
+          "c_matches": 15,
+          "joint_matches": 13
+        },
+        "exact_hits": []
+      }
+    },
+    "C2_3x9": {
+      "shift_rev": {
+        "configs_tested": 49408,
+        "best_matches": 7,
+        "best_info": {
+          "alphabet": "EASTNORTHEAST",
+          "empty": "start",
+          "layout": "col",
+          "op": "c_shift",
+          "shift": 35,
+          "matches": 7
+        },
+        "exact_hits": []
+      },
+      "periodic_mod3_mod9": {
+        "configs_tested": 51200,
+        "best_joint_matches": 15,
+        "best_info": {
+          "alphabet": "SCHEIDT",
+          "empty": "end",
+          "layout": "col",
+          "r_mode": "beaufort",
+          "c_mode": "beaufort",
+          "p_r": 8,
+          "p_c": 8,
+          "r_matches": 19,
+          "c_matches": 15,
+          "joint_matches": 15
+        },
+        "exact_hits": []
+      }
+    },
+    "C1_5x5_shift_std_kryptos": 5,
+    "C1_5x5_per_std_kryptos": 9,
+    "C2_3x9_shift_std_kryptos": 6,
+    "C2_3x9_per_std_kryptos": 11
+  },
+  "shuffled_negative_controls_200": {
+    "n_trials": 200,
+    "seed": 20261206,
+    "alphabets_in_control": [
+      "STD",
+      "KRYPTOS"
+    ],
+    "B1_2x13_shift_rev": {
+      "n_trials": 200,
+      "mean": 5.15,
+      "std": 0.74,
+      "min": 4,
+      "max": 8,
+      "p95": 6.0
+    },
+    "B2_2x13_periodic": {
+      "n_trials": 200,
+      "mean": 13.105,
+      "std": 0.764,
+      "min": 12,
+      "max": 16,
+      "p95": 14.0
+    },
+    "B3_2x13_block_ops": {
+      "n_trials": 200,
+      "mean": 4.46,
+      "std": 0.78,
+      "min": 3,
+      "max": 6,
+      "p95": 6.0
+    },
+    "C1_5x5_shift_rev": {
+      "n_trials": 200,
+      "mean": 4.755,
+      "std": 0.846,
+      "min": 3,
+      "max": 7,
+      "p95": 6.0
+    },
+    "C1_5x5_periodic": {
+      "n_trials": 200,
+      "mean": 11.15,
+      "std": 0.817,
+      "min": 10,
+      "max": 14,
+      "p95": 13.0
+    },
+    "C2_3x9_shift_rev": {
+      "n_trials": 200,
+      "mean": 5.325,
+      "std": 0.748,
+      "min": 4,
+      "max": 8,
+      "p95": 6.05
+    },
+    "C2_3x9_periodic": {
+      "n_trials": 200,
+      "mean": 12.09,
+      "std": 0.826,
+      "min": 10,
+      "max": 14,
+      "p95": 13.0
+    }
+  }
+}

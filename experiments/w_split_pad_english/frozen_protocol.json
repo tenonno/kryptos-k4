@@ -1,0 +1,43 @@
+{
+  "experiment": "w_split_pad_english",
+  "scope": "same_ordinal ONLY from w_split_pad_reuse; both public cribs used as inputs (ENE 22..34 -> 1..13; BC 64..74 -> 87..97).",
+  "rules_4_deduped": [
+    "STD|vig",
+    "STD|beau",
+    "KRY|vig",
+    "KRY|beau"
+  ],
+  "language_model": {
+    "type": "Contiguous-segment character trigram log2-likelihood with Laplace add-1 smoothing and segment reset.",
+    "formula": "Score(prefix_13, suffix_11) = LL(prefix_13) + LL(suffix_11), where LL(s) = log2 P1(s0) + log2 P2(s1|s0) + sum_{t=2..L-1} log2 P3(s_t|s_{t-2}, s_{t-1}).",
+    "train_works_disjoint": [
+      "pg11.txt",
+      "pg76.txt",
+      "pg84.txt",
+      "pg98.txt"
+    ],
+    "extract_slice": "Interior 15%..85% of uppercase A-Z letters per work (excludes PG headers/footers).",
+    "tuning_or_key_fitting": "NONE (frozen before scoring K4)."
+  },
+  "matched_null": {
+    "B": 9999,
+    "seed": 2026120788,
+    "model": "Independent within-stream permutations of Stream A (46) and Stream B (46), preserving W positions [21,37,49,59,75] and both stream multisets.",
+    "test_statistic": "Family maximum over the 4 candidate rules: T_max = max_{r in 4 rules} Score_r.",
+    "alpha_nomination_threshold": 0.05
+  },
+  "planted_english_positives": {
+    "n_total": 48,
+    "n_per_rule": 12,
+    "test_works_disjoint": [
+      "pg103.txt",
+      "pg174.txt",
+      "pg219.txt",
+      "pg345.txt"
+    ],
+    "seed": 2026120789,
+    "w_collision_handling": "For each pair k in 1..46, sample shared pad K_k uniformly from allowed pad values yielding neither C_A='W' nor C_B='W' (24 or 25 allowed values per pair), preserving exact 5 W positions without hiding extra Ws.",
+    "marginal_caveat": "Because non-W pad rejection and natural English plaintext marginals govern synthetic CT, planted CT letter marginals may differ from K4's exact multiset."
+  },
+  "decision_rule": "If K4 family-max plus-one p <= 0.05 under matched null, nominate for separate verification (never promote to plaintext from LM alone); otherwise close. Weak power or non-detection is NOT an algebraic exclusion."
+}

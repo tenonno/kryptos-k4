@@ -1,0 +1,55 @@
+{
+  "routes": 33,
+  "families": {
+    "CC": {
+      "settings": 1406080,
+      "best": 5,
+      "ties": 9,
+      "exact": 0,
+      "distinct_predictions": 9,
+      "holdout_histogram": {
+        "0": 6,
+        "1": 2,
+        "2": 1
+      }
+    },
+    "CP": {
+      "settings": 1406080,
+      "best": 6,
+      "ties": 3,
+      "exact": 0,
+      "distinct_predictions": 2,
+      "holdout_histogram": {
+        "0": 1,
+        "1": 1
+      }
+    },
+    "PC": {
+      "settings": 1406080,
+      "best": 6,
+      "ties": 1,
+      "exact": 0,
+      "distinct_predictions": 1,
+      "holdout_histogram": {
+        "0": 1
+      }
+    },
+    "PP": {
+      "settings": 1406080,
+      "best": 5,
+      "ties": 40,
+      "exact": 0,
+      "distinct_predictions": 40,
+      "holdout_histogram": {
+        "0": 25,
+        "1": 11,
+        "2": 3,
+        "3": 1
+      }
+    }
+  },
+  "distinct_predictions": 52,
+  "max_holdout": 3,
+  "shuffles": 9999,
+  "shuffled_at_least": 4074
+}

@@ -1,0 +1,24 @@
+{
+  "frozen_at_jst": "2026-12-07T08:59:03.750096+09:00",
+  "spec_sha256": "78c5b1bd302db85086e54b73718e607f257e11842d147308b6e8401f5a26536f",
+  "direct_models": [
+    "STD/vig",
+    "STD/beau",
+    "STD/var",
+    "STD/neg_beau",
+    "KRY/vig",
+    "KRY/beau",
+    "KRY/var",
+    "KRY/neg_beau"
+  ],
+  "common_adjacency_route_family": "48 rk_then_trans maps x 8 variants = 384 models",
+  "ranking_metric": "log2 P(C, BC)",
+  "holdout_metric": "log2 P(ENE | C, BC) = log2 P(C, BC, ENE) - log2 P(C, BC)",
+  "survival_rule": "p(log2 P(C, BC)) <= 0.01 AND p(log2 P(ENE | C, BC)) <= 0.01 vs ctrl_k4_shuffle",
+  "seeds": {
+    "SEED_STAGE1": 2026120761,
+    "SEED_STAGE2_K4_SHUF": 2026120762
+  },
+  "real_k4_evaluated": true,
+  "real_k4_evaluated_at_jst": "2026-12-07T09:03:08.260119+09:00"
+}

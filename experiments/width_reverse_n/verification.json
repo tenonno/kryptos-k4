@@ -1,0 +1,843 @@
+{
+  "counts": {
+    "masked_checks": 52,
+    "windows": 22826146,
+    "distributions": 768,
+    "main_secrets": 48597,
+    "additional_secrets": 12657
+  },
+  "main": {
+    "hidden_none": {
+      "positive": {
+        "n": 6144,
+        "true_N": 439,
+        "available": 6144,
+        "hit": 846,
+        "same_pattern": 199,
+        "same_hit": 35,
+        "same_N": 10
+      },
+      "negative": {
+        "n": 6144,
+        "true_N": 439,
+        "available": 6144,
+        "hit": 747,
+        "same_pattern": 183,
+        "same_hit": 28,
+        "same_N": 10
+      },
+      "paired": {
+        "unchanged_bits": 1165,
+        "gain": 290,
+        "loss": 191
+      }
+    },
+    "hidden_T": {
+      "positive": {
+        "n": 6144,
+        "true_N": 595,
+        "available": 6144,
+        "hit": 971,
+        "same_pattern": 428,
+        "same_hit": 57,
+        "same_N": 47
+      },
+      "negative": {
+        "n": 6144,
+        "true_N": 595,
+        "available": 6144,
+        "hit": 971,
+        "same_pattern": 367,
+        "same_hit": 55,
+        "same_N": 41
+      },
+      "paired": {
+        "unchanged_bits": 1911
+      }
+    },
+    "hidden_ST": {
+      "positive": {
+        "n": 6144,
+        "true_N": 358,
+        "available": 6144,
+        "hit": 1210,
+        "same_pattern": 800,
+        "same_hit": 173,
+        "same_N": 31
+      },
+      "negative": {
+        "n": 6144,
+        "true_N": 358,
+        "available": 6144,
+        "hit": 1178,
+        "same_pattern": 775,
+        "same_hit": 142,
+        "same_N": 53
+      },
+      "paired": {
+        "unchanged_bits": 2972,
+        "gain": 319,
+        "loss": 287
+      }
+    },
+    "hidden_DT": {
+      "positive": {
+        "n": 6144,
+        "true_N": 2233,
+        "available": 6144,
+        "hit": 2764,
+        "guess_N": 2392,
+        "correct_N": 927,
+        "same_pattern": 702,
+        "same_hit": 307,
+        "same_N": 276
+      },
+      "negative": {
+        "n": 6144,
+        "true_N": 2233,
+        "available": 6144,
+        "hit": 2505,
+        "guess_N": 1560,
+        "correct_N": 559,
+        "same_pattern": 716,
+        "same_hit": 287,
+        "same_N": 290
+      },
+      "paired": {
+        "unchanged_bits": 2953,
+        "gain": 1021,
+        "loss": 762
+      }
+    },
+    "A_none": {
+      "positive": {
+        "n": 6144,
+        "true_N": 1285,
+        "available": 6144,
+        "hit": 1334,
+        "guess_N": 4922,
+        "correct_N": 1068,
+        "same_pattern": 181,
+        "same_hit": 39,
+        "same_N": 39
+      },
+      "negative": {
+        "n": 6144,
+        "true_N": 1285,
+        "available": 6144,
+        "hit": 1217,
+        "guess_N": 5054,
+        "correct_N": 1032,
+        "same_pattern": 148,
+        "same_hit": 32,
+        "same_N": 32
+      },
+      "paired": {
+        "unchanged_bits": 1128,
+        "gain": 283,
+        "loss": 166
+      }
+    },
+    "A_T": {
+      "positive": {
+        "n": 6144,
+        "true_N": 2010,
+        "available": 6144,
+        "hit": 1983,
+        "guess_N": 6026,
+        "correct_N": 1975,
+        "same_pattern": 383,
+        "same_hit": 119,
+        "same_N": 119
+      },
+      "negative": {
+        "n": 6144,
+        "true_N": 2010,
+        "available": 6144,
+        "hit": 1983,
+        "guess_N": 6026,
+        "correct_N": 1975,
+        "same_pattern": 304,
+        "same_hit": 104,
+        "same_N": 104
+      },
+      "paired": {
+        "unchanged_bits": 1799
+      }
+    },
+    "A_ST": {
+      "positive": {
+        "n": 5589,
+        "true_N": 465,
+        "available": 5589,
+        "hit": 1461,
+        "same_pattern": 572,
+        "same_hit": 222,
+        "same_N": 57
+      },
+      "negative": {
+        "n": 5589,
+        "true_N": 465,
+        "available": 5589,
+        "hit": 1094,
+        "same_pattern": 584,
+        "same_hit": 148,
+        "same_N": 57
+      },
+      "paired": {
+        "unchanged_bits": 2730,
+        "gain": 683,
+        "loss": 316
+      }
+    },
+    "A_DT": {
+      "positive": {
+        "n": 6144,
+        "true_N": 4970,
+        "available": 6144,
+        "hit": 4970,
+        "guess_N": 6144,
+        "correct_N": 4970,
+        "same_pattern": 643,
+        "same_hit": 557,
+        "same_N": 557
+      },
+      "negative": {
+        "n": 6144,
+        "true_N": 4970,
+        "available": 6144,
+        "hit": 4970,
+        "guess_N": 6144,
+        "correct_N": 4970,
+        "same_pattern": 679,
+        "same_hit": 550,
+        "same_N": 550
+      },
+      "paired": {
+        "unchanged_bits": 2904
+      }
+    }
+  },
+  "additional": {
+    "A_none": {
+      "positive": {
+        "n": 6144,
+        "true_N": 1066,
+        "available": 6144,
+        "hit": 1174,
+        "guess_N": 3050,
+        "correct_N": 618,
+        "same_pattern": 399,
+        "same_hit": 72,
+        "same_N": 55
+      },
+      "negative": {
+        "n": 6144,
+        "true_N": 1066,
+        "available": 6144,
+        "hit": 899,
+        "guess_N": 3540,
+        "correct_N": 590,
+        "same_pattern": 315,
+        "same_hit": 46,
+        "same_N": 57
+      },
+      "paired": {
+        "unchanged_bits": 1801,
+        "gain": 620,
+        "loss": 345
+      }
+    },
+    "A_T": {
+      "positive": {
+        "n": 4588,
+        "true_N": 1203,
+        "available": 4588,
+        "hit": 1216,
+        "guess_N": 3291,
+        "correct_N": 899,
+        "same_pattern": 708,
+        "same_hit": 127,
+        "same_N": 131
+      },
+      "negative": {
+        "n": 4588,
+        "true_N": 1203,
+        "available": 4588,
+        "hit": 1102,
+        "guess_N": 3405,
+        "correct_N": 895,
+        "same_pattern": 533,
+        "same_hit": 111,
+        "same_N": 146
+      },
+      "paired": {
+        "unchanged_bits": 2188,
+        "gain": 194,
+        "loss": 80
+      }
+    },
+    "A_ST": {
+      "positive": {
+        "n": 526,
+        "true_N": 27,
+        "available": 526,
+        "hit": 121,
+        "same_pattern": 178,
+        "same_hit": 18,
+        "same_N": 5
+      },
+      "negative": {
+        "n": 526,
+        "true_N": 27,
+        "available": 526,
+        "hit": 119,
+        "same_pattern": 136,
+        "same_hit": 13,
+        "same_N": 6
+      },
+      "paired": {
+        "unchanged_bits": 376,
+        "gain": 12,
+        "loss": 10
+      }
+    },
+    "A_DT": {
+      "positive": {
+        "n": 1399,
+        "true_N": 1288,
+        "available": 1399,
+        "hit": 1288,
+        "guess_N": 1399,
+        "correct_N": 1288,
+        "same_pattern": 315,
+        "same_hit": 270,
+        "same_N": 270
+      },
+      "negative": {
+        "n": 1399,
+        "true_N": 1288,
+        "available": 1399,
+        "hit": 1288,
+        "guess_N": 1399,
+        "correct_N": 1288,
+        "same_pattern": 381,
+        "same_hit": 351,
+        "same_N": 351
+      },
+      "paired": {
+        "unchanged_bits": 1017
+      }
+    }
+  },
+  "boundaries": {
+    "test_pt": {
+      "ANDT": {
+        "occurrences": 4636,
+        "mass": 41508181,
+        "end_40": 35997533,
+        "end_43": 41491736,
+        "word_41_43": 35997533
+      },
+      "AUST": {
+        "occurrences": 32,
+        "mass": 685828,
+        "end_40": 529958,
+        "end_44": 35750
+      },
+      "LANDT": {
+        "occurrences": 267,
+        "mass": 1678248,
+        "end_43": 1673243,
+        "end_40": 993135,
+        "word_41_43": 993135
+      },
+      "ARDT": {
+        "occurrences": 367,
+        "mass": 3735732,
+        "end_43": 3735732
+      },
+      "ANST": {
+        "occurrences": 168,
+        "mass": 2299726,
+        "end_42": 1322321,
+        "end_43": 727870,
+        "end_40": 19448,
+        "word_41_42": 19448,
+        "end_44": 213785
+      },
+      "ASST": {
+        "occurrences": 555,
+        "mass": 9708127,
+        "end_42": 8732867,
+        "end_43": 975260,
+        "end_40": 574431,
+        "word_41_42": 574431,
+        "end_41": 11440
+      },
+      "AIST": {
+        "occurrences": 143,
+        "mass": 2319746,
+        "end_41": 121836,
+        "end_43": 157586,
+        "end_44": 1206920,
+        "end_42": 72930
+      },
+      "ABST": {
+        "occurrences": 28,
+        "mass": 614757,
+        "end_40": 468897,
+        "end_42": 145860
+      },
+      "LABST": {
+        "occurrences": 1,
+        "mass": 24310,
+        "end_40": 24310
+      },
+      "APST": {
+        "occurrences": 12,
+        "mass": 208065,
+        "end_42": 40755,
+        "end_43": 143000
+      },
+      "LAPST": {
+        "occurrences": 5,
+        "mass": 82940,
+        "end_42": 24310,
+        "end_43": 58630
+      },
+      "ARST": {
+        "occurrences": 100,
+        "mass": 1768624,
+        "end_43": 1401543,
+        "end_42": 319891
+      },
+      "AYST": {
+        "occurrences": 209,
+        "mass": 3406689,
+        "end_42": 995709,
+        "end_43": 2342340,
+        "end_44": 92950
+      },
+      "ALST": {
+        "occurrences": 107,
+        "mass": 1801800,
+        "end_42": 963534,
+        "end_43": 838266
+      },
+      "LASST": {
+        "occurrences": 39,
+        "mass": 401115,
+        "end_43": 401115
+      },
+      "LARST": {
+        "occurrences": 30,
+        "mass": 227370,
+        "end_43": 96525,
+        "end_42": 130845
+      },
+      "ATST": {
+        "occurrences": 36,
+        "mass": 591162,
+        "end_42": 464321,
+        "end_43": 146289,
+        "end_40": 376233,
+        "end_44": 291720,
+        "word_41_42": 376233,
+        "end_41": 8008
+      },
+      "LATST": {
+        "occurrences": 7,
+        "mass": 86515,
+        "end_42": 50765,
+        "end_43": 35750,
+        "end_40": 11440,
+        "end_44": 11440,
+        "word_41_42": 11440
+      },
+      "LAYST": {
+        "occurrences": 33,
+        "mass": 570570,
+        "end_43": 106535,
+        "end_42": 464035
+      },
+      "AIDT": {
+        "occurrences": 107,
+        "mass": 950378,
+        "end_43": 950378,
+        "end_40": 2002,
+        "word_41_43": 2002
+      },
+      "LAIDT": {
+        "occurrences": 31,
+        "mass": 287287,
+        "end_43": 287287
+      },
+      "AWST": {
+        "occurrences": 13,
+        "mass": 180895,
+        "end_43": 169455,
+        "end_42": 11440
+      },
+      "LAWST": {
+        "occurrences": 7,
+        "mass": 92950,
+        "end_42": 11440,
+        "end_43": 81510
+      },
+      "AMST": {
+        "occurrences": 8,
+        "mass": 136565,
+        "end_40": 113685,
+        "end_42": 52195,
+        "word_41_42": 40755,
+        "end_43": 11440
+      },
+      "LANST": {
+        "occurrences": 9,
+        "mass": 96525,
+        "end_43": 85085,
+        "end_42": 11440
+      },
+      "AHST": {
+        "occurrences": 1,
+        "mass": 5005,
+        "end_43": 5005
+      },
+      "AGST": {
+        "occurrences": 9,
+        "mass": 113971,
+        "end_42": 11440,
+        "end_43": 78221
+      },
+      "LAGST": {
+        "occurrences": 5,
+        "mass": 50765,
+        "end_42": 11440,
+        "end_43": 39325
+      },
+      "AAST": {
+        "occurrences": 8,
+        "mass": 109109,
+        "end_41": 97669,
+        "end_43": 104104,
+        "end_42": 5005
+      },
+      "AKST": {
+        "occurrences": 2,
+        "mass": 16445,
+        "end_43": 16445
+      },
+      "AUDT": {
+        "occurrences": 6,
+        "mass": 30030,
+        "end_43": 30030
+      },
+      "LAUDT": {
+        "occurrences": 4,
+        "mass": 20020,
+        "end_43": 20020
+      },
+      "ADST": {
+        "occurrences": 12,
+        "mass": 169455,
+        "end_42": 35750,
+        "end_43": 87945
+      },
+      "LADST": {
+        "occurrences": 9,
+        "mass": 141570,
+        "end_42": 24310,
+        "end_43": 71500
+      },
+      "AXST": {
+        "occurrences": 1,
+        "mass": 11440,
+        "end_42": 11440
+      },
+      "ADDT": {
+        "occurrences": 8,
+        "mass": 50479,
+        "end_40": 50479,
+        "end_43": 50479,
+        "word_41_43": 50479
+      },
+      "ALDT": {
+        "occurrences": 3,
+        "mass": 35893,
+        "end_43": 35893
+      },
+      "AEST": {
+        "occurrences": 5,
+        "mass": 128128,
+        "end_40": 24310,
+        "end_41": 68068,
+        "end_44": 43758,
+        "end_42": 11440,
+        "end_43": 24310
+      },
+      "LAEST": {
+        "occurrences": 2,
+        "mass": 35750,
+        "end_40": 24310,
+        "end_42": 11440
+      },
+      "AKDT": {
+        "occurrences": 1,
+        "mass": 8008,
+        "end_43": 8008
+      },
+      "AWDT": {
+        "occurrences": 2,
+        "mass": 13442,
+        "end_43": 13442
+      },
+      "LAIST": {
+        "occurrences": 4,
+        "mass": 39325,
+        "end_43": 11440
+      },
+      "AYDT": {
+        "occurrences": 2,
+        "mass": 10010,
+        "end_43": 10010
+      },
+      "LAYDT": {
+        "occurrences": 2,
+        "mass": 10010,
+        "end_43": 10010
+      },
+      "LAAST": {
+        "occurrences": 1,
+        "mass": 5005,
+        "end_41": 5005,
+        "end_42": 5005
+      }
+    },
+    "test_key": {
+      "ANDT": {
+        "occurrences": 3787,
+        "mass": 34490742,
+        "end_40": 28586987,
+        "end_43": 34490742,
+        "word_41_43": 28586987
+      },
+      "LANDT": {
+        "occurrences": 297,
+        "mass": 2217501,
+        "end_43": 2217501,
+        "end_40": 746317,
+        "word_41_43": 746317
+      },
+      "ARDT": {
+        "occurrences": 448,
+        "mass": 4693546,
+        "end_43": 4693546
+      },
+      "AIST": {
+        "occurrences": 57,
+        "mass": 957671,
+        "end_44": 584870,
+        "end_43": 156156,
+        "end_41": 91091,
+        "end_40": 63206
+      },
+      "ALST": {
+        "occurrences": 195,
+        "mass": 2699554,
+        "end_43": 1668810,
+        "end_42": 1030744
+      },
+      "ANST": {
+        "occurrences": 123,
+        "mass": 1883310,
+        "end_42": 1134705,
+        "end_43": 737165,
+        "end_44": 35750
+      },
+      "ADDT": {
+        "occurrences": 12,
+        "mass": 85514,
+        "end_40": 85514,
+        "end_43": 85514,
+        "word_41_43": 85514
+      },
+      "ASST": {
+        "occurrences": 442,
+        "mass": 7438574,
+        "end_42": 6316596,
+        "end_43": 1141426,
+        "end_40": 317746,
+        "word_41_42": 298298,
+        "end_44": 22880,
+        "word_41_43": 19448
+      },
+      "ARST": {
+        "occurrences": 126,
+        "mass": 2171884,
+        "end_43": 2042469,
+        "end_42": 129415
+      },
+      "LANST": {
+        "occurrences": 10,
+        "mass": 101530,
+        "end_43": 101530
+      },
+      "AIDT": {
+        "occurrences": 94,
+        "mass": 688831,
+        "end_43": 688831
+      },
+      "AYST": {
+        "occurrences": 197,
+        "mass": 3207776,
+        "end_43": 2380378,
+        "end_42": 793078,
+        "end_44": 42328
+      },
+      "LASST": {
+        "occurrences": 45,
+        "mass": 469755,
+        "end_43": 421135,
+        "end_42": 48620
+      },
+      "ATST": {
+        "occurrences": 19,
+        "mass": 346203,
+        "end_43": 65208,
+        "end_42": 280995,
+        "end_40": 215930,
+        "end_44": 60203,
+        "word_41_42": 215930
+      },
+      "LAIDT": {
+        "occurrences": 21,
+        "mass": 208065,
+        "end_43": 208065
+      },
+      "LAYST": {
+        "occurrences": 18,
+        "mass": 257400,
+        "end_42": 132990,
+        "end_43": 112970
+      },
+      "LARST": {
+        "occurrences": 34,
+        "mass": 247390,
+        "end_42": 85085,
+        "end_43": 162305
+      },
+      "ALDT": {
+        "occurrences": 1,
+        "mass": 11440,
+        "end_43": 11440
+      },
+      "AXST": {
+        "occurrences": 1,
+        "mass": 11440,
+        "end_43": 11440
+      },
+      "AUST": {
+        "occurrences": 18,
+        "mass": 299156,
+        "end_40": 123266,
+        "end_44": 80080
+      },
+      "ABST": {
+        "occurrences": 40,
+        "mass": 617903,
+        "end_40": 523523,
+        "end_42": 47190,
+        "end_43": 47190
+      },
+      "AMST": {
+        "occurrences": 31,
+        "mass": 431860,
+        "end_40": 316030,
+        "end_42": 150150,
+        "word_41_42": 91520,
+        "end_43": 57200
+      },
+      "LATST": {
+        "occurrences": 4,
+        "mass": 52195,
+        "end_42": 40755,
+        "end_43": 11440,
+        "end_40": 24310,
+        "end_44": 24310,
+        "word_41_42": 24310
+      },
+      "ADST": {
+        "occurrences": 11,
+        "mass": 138710,
+        "end_42": 47190,
+        "end_43": 11440
+      },
+      "LADST": {
+        "occurrences": 8,
+        "mass": 91520,
+        "end_42": 11440
+      },
+      "APST": {
+        "occurrences": 3,
+        "mass": 47190,
+        "end_43": 22880,
+        "end_42": 24310
+      },
+      "AGST": {
+        "occurrences": 3,
+        "mass": 34320,
+        "end_43": 11440,
+        "end_42": 22880
+      },
+      "LAGST": {
+        "occurrences": 2,
+        "mass": 22880,
+        "end_42": 22880
+      },
+      "AUDT": {
+        "occurrences": 2,
+        "mass": 10010,
+        "end_43": 10010
+      },
+      "LAUDT": {
+        "occurrences": 2,
+        "mass": 10010,
+        "end_43": 10010
+      },
+      "AWST": {
+        "occurrences": 57,
+        "mass": 1076790,
+        "end_43": 1076790
+      },
+      "LAWST": {
+        "occurrences": 57,
+        "mass": 1076790,
+        "end_43": 1076790
+      },
+      "AYDT": {
+        "occurrences": 1,
+        "mass": 5005,
+        "end_43": 5005
+      },
+      "AEST": {
+        "occurrences": 3,
+        "mass": 30888,
+        "end_42": 11440,
+        "end_43": 8008
+      },
+      "AAST": {
+        "occurrences": 6,
+        "mass": 76648,
+        "end_41": 76648,
+        "end_43": 65208,
+        "end_42": 11440
+      },
+      "LAPST": {
+        "occurrences": 1,
+        "mass": 11440,
+        "end_43": 11440
+      }
+    }
+  }
+}

@@ -1,0 +1,82 @@
+[
+  {
+    "name": "Exp 1: Linguistic Masking & Sparse Nulls x Transposition",
+    "elapsed_sec": 13.12,
+    "total_evals": 386928,
+    "best_local": {
+      "matches": 16,
+      "cv": 4,
+      "ioc": 0.03995,
+      "ll": -3.6657,
+      "meta": "KRY/vig/S->T/p=11",
+      "key": "CROASQPKYDQ",
+      "sample": "PVPRSUHOTXWFGBXMEMRXXEMSTNORTUFESTHOYDDUZXKNHZXONXRTQNBDAAFCPTIBEWLIZKLOVKCVFEIRGXPROTVSTMVVHKNRI",
+      "evals": 144,
+      "transform": "rev_halves_cut22"
+    },
+    "best_null": {
+      "matches": 15,
+      "nulls": [
+        74
+      ],
+      "col": "kw:IQLUSION/inv",
+      "meta": "STD/beau/p=10"
+    }
+  },
+  {
+    "name": "Exp 2: Sandwich Transposition (Trans1 -> Sub -> Trans2)",
+    "elapsed_sec": 3.87,
+    "total_evals": 105840,
+    "best": {
+      "matches": -1,
+      "cv": -1,
+      "ioc": 0.0,
+      "meta": ""
+    }
+  },
+  {
+    "name": "Exp 3: Sculpture Right-Tableau Strip Slides x Transposition",
+    "elapsed_sec": 0.37,
+    "total_evals": 1878240,
+    "best": {
+      "matches": 7,
+      "ioc": 0.04124,
+      "ll": -3.6347,
+      "strip": "kw:TUTANKHAMEN",
+      "trans": "col_PALIMPSEST_inv",
+      "meta": "KRY/vbeau/off=0",
+      "sample": "EKWIZISYJZWFBRWFZOEGRNTAXNOBTHMFZURFDZCCXGLQDHTFPECFWATSMUVNDFEFEVLDLJBOERLAPJUEHSTLSVERZVRUGREEL"
+    }
+  },
+  {
+    "name": "Exp 4: Weltzeituhr Irregular Stepping & City-Name Acrostics",
+    "elapsed_sec": 0.35,
+    "total_evals": 72576,
+    "best": {
+      "matches": 7,
+      "ioc": 0.03544,
+      "ll": -3.8078,
+      "keystream": "int_CLOCK_CCW_s11",
+      "trans": "identity",
+      "meta": "STD/vig",
+      "sample": "MQWPSDJMWFJXZIMAUDRZLDADTGONGZEAQHARMROHVOIQTIOLUYIVIBSSUYUXZDZCKNLRRBLDFILSBAXVIVATGEZGFKYSTWAQP"
+    }
+  },
+  {
+    "name": "Exp 5: Compass-Point & 2D-Vector Geometric Routes x Periodic Sub",
+    "elapsed_sec": 7.16,
+    "unique_routes": 1168,
+    "total_evals": 154176,
+    "best": {
+      "matches": 17,
+      "cv": 5,
+      "ioc": 0.04081,
+      "ll": -3.6165,
+      "meta": "STD/beau/S->T/p=12",
+      "key": "MBGJDNRSHJFO",
+      "sample": "CSNJHOSIDNXBHATLOSYHPTMSTNORTHEAHEQEQVDZEQYJFQLFWLLSSIVRGEXDYKOBEFLINCLOSXWHDWOGETQWLQMCXZUENSVNY",
+      "evals": 132,
+      "route": "spiral_w14_cw_out"
+    }
+  }
+]

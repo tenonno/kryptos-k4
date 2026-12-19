@@ -1,0 +1,28 @@
+{
+  "frozen_at_jst": "2026-12-07T09:09:17.773271+09:00",
+  "spec_sha256": "9fc5c5cf346713e96ce5fb03991ba12ce82c2b92f9382edbd9caf9c474386f50",
+  "exact_w2_tier": {
+    "maps": 8,
+    "models": 64,
+    "labels": [
+      "ragged_4_31x3/row_rl_tb/fwd|trans_then_rk|fwd",
+      "ragged_4_31x3/row_rl_tb/fwd|trans_then_rk|rev",
+      "ragged_4_31x3/row_lr_bt/fwd|trans_then_rk|fwd",
+      "ragged_4_31x3/row_lr_bt/fwd|trans_then_rk|rev",
+      "ragged_4_31x3/row_lr_bt/inv|trans_then_rk|fwd",
+      "ragged_4_31x3/row_lr_bt/inv|trans_then_rk|rev",
+      "ragged_4_31x3/row_snake_tb/fwd|trans_then_rk|fwd",
+      "ragged_4_31x3/row_snake_tb/fwd|trans_then_rk|rev"
+    ]
+  },
+  "wide_smc_tier": {
+    "maps": 36,
+    "models": 288
+  },
+  "smc_resolution_policy": {
+    "mcse_max_bits": 1.5,
+    "ess_min_req": 25.0
+  },
+  "real_k4_evaluated": true,
+  "real_k4_evaluated_at_jst": "2026-12-07T09:27:41.289301+09:00"
+}

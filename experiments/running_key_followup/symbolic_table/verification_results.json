@@ -1,0 +1,332 @@
+{
+  "k1_k2_sign_check": {
+    "k1_len": 63,
+    "k1_exact_match": true,
+    "k2_len": 369,
+    "k2_exact_match": true
+  },
+  "n6_exhaustive_oracle": {
+    "oracle_n": 6,
+    "total_random": 300,
+    "sat": 28,
+    "unsat": 272,
+    "domain_checks": 28,
+    "non_unit_planted_ok": 36,
+    "status": "PASS"
+  },
+  "n10_z3_crosscheck": {
+    "total": 40,
+    "z3_decided_and_agreed": 40,
+    "sat": 15,
+    "unsat": 25,
+    "z3_timeout": 0,
+    "status": "PASS"
+  },
+  "n26_planted_20": {
+    "total": 20,
+    "sat_recovered": 20,
+    "first_witness_gauge_equiv_to_true": 7,
+    "cases": [
+      {
+        "label": "random_nonunit",
+        "true_rA": 0,
+        "true_d": 3,
+        "status": "SAT",
+        "nullity_p": 5,
+        "active_vars": 24,
+        "nodes": 3044,
+        "distinct_witnesses_found_cap5": 3,
+        "first_witness_gauge_equiv_to_true": false
+      },
+      {
+        "label": "random_nonunit",
+        "true_rA": 1,
+        "true_d": 10,
+        "status": "SAT",
+        "nullity_p": 3,
+        "active_vars": 24,
+        "nodes": 54,
+        "distinct_witnesses_found_cap5": 1,
+        "first_witness_gauge_equiv_to_true": true
+      },
+      {
+        "label": "random_nonunit",
+        "true_rA": 2,
+        "true_d": 17,
+        "status": "SAT",
+        "nullity_p": 2,
+        "active_vars": 24,
+        "nodes": 15,
+        "distinct_witnesses_found_cap5": 1,
+        "first_witness_gauge_equiv_to_true": true
+      },
+      {
+        "label": "random_nonunit",
+        "true_rA": 13,
+        "true_d": 24,
+        "status": "SAT",
+        "nullity_p": 2,
+        "active_vars": 22,
+        "nodes": 15,
+        "distinct_witnesses_found_cap5": 1,
+        "first_witness_gauge_equiv_to_true": false
+      },
+      {
+        "label": "random_nonunit",
+        "true_rA": 14,
+        "true_d": 5,
+        "status": "SAT",
+        "nullity_p": 3,
+        "active_vars": 24,
+        "nodes": 56,
+        "distinct_witnesses_found_cap5": 1,
+        "first_witness_gauge_equiv_to_true": false
+      },
+      {
+        "label": "random_nonunit",
+        "true_rA": 24,
+        "true_d": 12,
+        "status": "SAT",
+        "nullity_p": 3,
+        "active_vars": 23,
+        "nodes": 41,
+        "distinct_witnesses_found_cap5": 1,
+        "first_witness_gauge_equiv_to_true": true
+      },
+      {
+        "label": "random_nonunit",
+        "true_rA": 0,
+        "true_d": 19,
+        "status": "SAT",
+        "nullity_p": 3,
+        "active_vars": 24,
+        "nodes": 28,
+        "distinct_witnesses_found_cap5": 1,
+        "first_witness_gauge_equiv_to_true": true
+      },
+      {
+        "label": "random_nonunit",
+        "true_rA": 2,
+        "true_d": 0,
+        "status": "SAT",
+        "nullity_p": 8,
+        "active_vars": 23,
+        "nodes": 224,
+        "distinct_witnesses_found_cap5": 5,
+        "first_witness_gauge_equiv_to_true": false
+      },
+      {
+        "label": "random_nonunit",
+        "true_rA": 13,
+        "true_d": 7,
+        "status": "SAT",
+        "nullity_p": 2,
+        "active_vars": 23,
+        "nodes": 15,
+        "distinct_witnesses_found_cap5": 1,
+        "first_witness_gauge_equiv_to_true": true
+      },
+      {
+        "label": "random_nonunit",
+        "true_rA": 4,
+        "true_d": 14,
+        "status": "SAT",
+        "nullity_p": 3,
+        "active_vars": 21,
+        "nodes": 28,
+        "distinct_witnesses_found_cap5": 1,
+        "first_witness_gauge_equiv_to_true": false
+      },
+      {
+        "label": "random_nonunit",
+        "true_rA": 6,
+        "true_d": 21,
+        "status": "SAT",
+        "nullity_p": 2,
+        "active_vars": 22,
+        "nodes": 15,
+        "distinct_witnesses_found_cap5": 1,
+        "first_witness_gauge_equiv_to_true": false
+      },
+      {
+        "label": "random_nonunit",
+        "true_rA": 8,
+        "true_d": 2,
+        "status": "SAT",
+        "nullity_p": 3,
+        "active_vars": 24,
+        "nodes": 30,
+        "distinct_witnesses_found_cap5": 1,
+        "first_witness_gauge_equiv_to_true": false
+      },
+      {
+        "label": "random_nonunit",
+        "true_rA": 10,
+        "true_d": 9,
+        "status": "SAT",
+        "nullity_p": 4,
+        "active_vars": 25,
+        "nodes": 1902,
+        "distinct_witnesses_found_cap5": 1,
+        "first_witness_gauge_equiv_to_true": true
+      },
+      {
+        "label": "random_nonunit",
+        "true_rA": 12,
+        "true_d": 16,
+        "status": "SAT",
+        "nullity_p": 2,
+        "active_vars": 23,
+        "nodes": 15,
+        "distinct_witnesses_found_cap5": 1,
+        "first_witness_gauge_equiv_to_true": false
+      },
+      {
+        "label": "random_nonunit",
+        "true_rA": 16,
+        "true_d": 23,
+        "status": "SAT",
+        "nullity_p": 2,
+        "active_vars": 24,
+        "nodes": 15,
+        "distinct_witnesses_found_cap5": 1,
+        "first_witness_gauge_equiv_to_true": false
+      },
+      {
+        "label": "random_nonunit",
+        "true_rA": 20,
+        "true_d": 4,
+        "status": "SAT",
+        "nullity_p": 5,
+        "active_vars": 23,
+        "nodes": 1177,
+        "distinct_witnesses_found_cap5": 5,
+        "first_witness_gauge_equiv_to_true": false
+      },
+      {
+        "label": "alias_kryptos_rot7",
+        "true_rA": 0,
+        "true_d": 7,
+        "status": "SAT",
+        "nullity_p": 3,
+        "active_vars": 24,
+        "nodes": 184,
+        "distinct_witnesses_found_cap5": 1,
+        "first_witness_gauge_equiv_to_true": false
+      },
+      {
+        "label": "alias_kryptos_scale5",
+        "true_rA": 17,
+        "true_d": 15,
+        "status": "SAT",
+        "nullity_p": 4,
+        "active_vars": 25,
+        "nodes": 144,
+        "distinct_witnesses_found_cap5": 5,
+        "first_witness_gauge_equiv_to_true": false
+      },
+      {
+        "label": "alias_palimpsest_d11",
+        "true_rA": 1,
+        "true_d": 11,
+        "status": "SAT",
+        "nullity_p": 1,
+        "active_vars": 19,
+        "nodes": 2,
+        "distinct_witnesses_found_cap5": 1,
+        "first_witness_gauge_equiv_to_true": false
+      },
+      {
+        "label": "alias_abscissa_d19",
+        "true_rA": 0,
+        "true_d": 19,
+        "status": "SAT",
+        "nullity_p": 4,
+        "active_vars": 25,
+        "nodes": 145,
+        "distinct_witnesses_found_cap5": 4,
+        "first_witness_gauge_equiv_to_true": true
+      }
+    ],
+    "status": "PASS"
+  },
+  "n26_z3_crosscheck": {
+    "total": 10,
+    "agreed": 5,
+    "z3_timeout": 5,
+    "details": [
+      {
+        "label": "planted_0",
+        "rust": "SAT",
+        "reason": "SAT_WITNESS",
+        "z3": "UNKNOWN",
+        "nodes": 1078
+      },
+      {
+        "label": "planted_1",
+        "rust": "SAT",
+        "reason": "SAT_WITNESS",
+        "z3": "UNKNOWN",
+        "nodes": 37
+      },
+      {
+        "label": "planted_2",
+        "rust": "SAT",
+        "reason": "SAT_WITNESS",
+        "z3": "UNKNOWN",
+        "nodes": 4
+      },
+      {
+        "label": "planted_3",
+        "rust": "SAT",
+        "reason": "SAT_WITNESS",
+        "z3": "UNKNOWN",
+        "nodes": 14
+      },
+      {
+        "label": "planted_4",
+        "rust": "SAT",
+        "reason": "SAT_WITNESS",
+        "z3": "UNKNOWN",
+        "nodes": 16
+      },
+      {
+        "label": "smith_off1000",
+        "rust": "UNSAT",
+        "reason": "F0_PAIR_COLLISION",
+        "z3": "UNSAT",
+        "nodes": 0
+      },
+      {
+        "label": "smith_off4000",
+        "rust": "UNSAT",
+        "reason": "F0_PAIR_COLLISION",
+        "z3": "UNSAT",
+        "nodes": 0
+      },
+      {
+        "label": "smith_off7000",
+        "rust": "UNSAT",
+        "reason": "F0_DOUBLE_ZERO",
+        "z3": "UNSAT",
+        "nodes": 0
+      },
+      {
+        "label": "smith_off10000",
+        "rust": "UNSAT",
+        "reason": "F0_PAIR_COLLISION",
+        "z3": "UNSAT",
+        "nodes": 0
+      },
+      {
+        "label": "smith_off13000",
+        "rust": "UNSAT",
+        "reason": "F0_PAIR_COLLISION",
+        "z3": "UNSAT",
+        "nodes": 0
+      }
+    ],
+    "status": "PASS"
+  },
+  "elapsed_sec": 48.591
+}

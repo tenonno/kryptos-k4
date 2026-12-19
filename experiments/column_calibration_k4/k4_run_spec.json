@@ -1,0 +1,79 @@
+{
+  "spec_version": "1.0",
+  "frozen_at_utc": "2026-12-06T20:24:21.236207+00:00",
+  "chronology_note": "Frozen prior to executing col_only_sa.exe on real K4 and prior to reading any reports/summaries in experiments/column_calibration/.",
+  "source_protocol": {
+    "path": "experiments/column_calibration/protocol_frozen.json",
+    "sha256": "efc928b315c7c83981e94597a98df7e1fec63a1b08276a8a9027d7b43e46da4f",
+    "protocol_frozen_at_utc": "2026-12-06T20:11:45.727157+00:00"
+  },
+  "verified_hashes_sha256": {
+    "upstream_common_rs": "e7107613d2131f6163e65d24462fdae963e509bec1abd496fe34700a4cfed26f",
+    "col_only_sa_rs": "bd27aa7036d5c6c95cde0cb85dbe1ecebe16224df22eeeda4171f6d468ec157e",
+    "compiled_col_only_sa_exe": "10bc208990d1c20dffc0d5eeaca001d0d7bb8b9cb1f60cd937c01c39a79289d6"
+  },
+  "frozen_exe_path": "%TEMP%\\col_cal_build\\col_only_sa.exe",
+  "target": {
+    "name": "K4_REAL",
+    "ciphertext": "OBKRUOXOGHULBSOLIFBBWFLRVQQPRNGKSSOTWTQSJQSSEKZZWATJKLUDIAWINFBNYPVTTMZFPKWGDKZXTJCDIGKUHUAUEKCAR",
+    "ciphertext_sha256": "eea813570c7f1fd3b34674e47b5c3da8948026f5cefee612a0b38ffaa515ceab",
+    "crib_24": "EASTNORTHEASTBERLINCLOCK",
+    "crib_positions": "21..33 (EASTNORTHEAST), 63..73 (BERLINCLOCK)"
+  },
+  "runs_exact_once_each": {
+    "primary": {
+      "threads": 1,
+      "steps_per_restart": 100000,
+      "restarts_per_schedule": 2,
+      "evals_per_case": 153601536,
+      "base_seed": 13843116376002134017,
+      "base_seed_hex": "0xc01ca10000000001"
+    },
+    "rep1": {
+      "threads": 1,
+      "steps_per_restart": 50000,
+      "restarts_per_schedule": 1,
+      "evals_per_case": 38400768,
+      "base_seed": 13843116376002134018,
+      "base_seed_hex": "0xc01ca10000000002"
+    },
+    "rep2": {
+      "threads": 1,
+      "steps_per_restart": 50000,
+      "restarts_per_schedule": 1,
+      "evals_per_case": 38400768,
+      "base_seed": 13843116376002134019,
+      "base_seed_hex": "0xc01ca10000000003"
+    }
+  },
+  "pre_frozen_acceptance_rules": {
+    "orig_col_gate": {
+      "source": "experiments/goal_lab/k4_rust_lab/src/english_guided_sa.rs line 380",
+      "definition": "sc >= 21 && (bg97 > -6.3 || ioc97 > 0.052) on accepted SA states, selecting max energy97"
+    },
+    "fixed_eng73": {
+      "candidate": "raw (global max energy97 across all 768 schedules)",
+      "unexposed_positions": "0..21, 34..63, 74..97 (73 letters; 70 within-segment bigrams)",
+      "eng73_formula": "12.0 * (bg73 + 8.5) + 160.0 * ioc73",
+      "definition": "sc == 24 && bg73 > -6.15 && ioc73 > 0.050 && eng73 >= 38.0"
+    },
+    "eng73_only_38": {
+      "candidate": "raw (global max energy97 across all 768 schedules)",
+      "definition": "eng73 >= 38.0 (unexposed 73 letters only, no crib gate)"
+    }
+  },
+  "dedicated_k4_composition_shuffle_spec": {
+    "num_shuffles": 40,
+    "method": "Fisher-Yates permutation of 97-char K4_CIPHERTEXT preserving exact letter multiplicities, retaining actual 24-letter crib EASTNORTHEASTBERLINCLOCK",
+    "prng": "Python random.Random(0x4B34540F20260040) deterministic shuffle",
+    "budgets": [
+      "primary",
+      "rep1",
+      "rep2"
+    ],
+    "seeds_per_case": "exact same base_seed per budget as real K4",
+    "aggregation_rule": "Distinguish 3 runs on same input from independent observations; compute max-across-3-seeds (and any-gate-across-3-seeds) identically on real K4 and on each of the 40 control shuffles.",
+    "max_threads_combined": 2,
+    "checkpoint_policy": "atomic checkpoint after every case"
+  }
+}

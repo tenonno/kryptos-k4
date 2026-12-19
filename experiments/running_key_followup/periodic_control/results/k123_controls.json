@@ -1,0 +1,121 @@
+{
+  "evaluated_at_utc": "2026-12-07T00:34:06.254822+00:00",
+  "cases": [
+    {
+      "case": "K1_historical_p10",
+      "length": 63,
+      "crib_span": [
+        25,
+        36
+      ],
+      "crib_str": "EABSENCEOFL",
+      "ln_bf_rk_vs_null": 4.1363,
+      "ln_bf_per_eng_vs_null": 27.6956,
+      "ln_bf_per_uni_vs_null": 22.5838,
+      "ln_bf_ak_vs_null": 0.758,
+      "ln_bf_per_vs_rk": 23.5593,
+      "winner_4way": "H_PER",
+      "posterior_4way_rk_per_ak_null": [
+        0.0,
+        1.0,
+        0.0,
+        0.0
+      ],
+      "best_per_config_and_p": [
+        "KRYPTOS/vigenere",
+        10
+      ],
+      "holdout_true": "BETWEENSUBTLESHADINGANDTH",
+      "holdout_pred_under_best_per": "BETWEENSUBTLESHADINGANDTH",
+      "holdout_top1_hits": "25/25",
+      "holdout_log_loss_bits": 0.0
+    },
+    {
+      "case": "K2_win0_97_historical_p8",
+      "length": 97,
+      "crib_span": [
+        63,
+        74
+      ],
+      "crib_str": "IELDXTHEINF",
+      "ln_bf_rk_vs_null": -6.9913,
+      "ln_bf_per_eng_vs_null": 68.3737,
+      "ln_bf_per_uni_vs_null": 66.8082,
+      "ln_bf_ak_vs_null": -68.1602,
+      "ln_bf_per_vs_rk": 75.3649,
+      "winner_4way": "H_PER",
+      "posterior_4way_rk_per_ak_null": [
+        0.0,
+        1.0,
+        0.0,
+        0.0
+      ],
+      "best_per_config_and_p": [
+        "KRYPTOS/vigenere",
+        8
+      ],
+      "holdout_true": "HOWSTHATPOSSI",
+      "holdout_pred_under_best_per": "HOWSTHATPOSSI",
+      "holdout_top1_hits": "13/13",
+      "holdout_log_loss_bits": 0.0
+    },
+    {
+      "case": "K2_win100_197_historical_p8",
+      "length": 97,
+      "crib_span": [
+        63,
+        74
+      ],
+      "crib_str": "HEYSHOULDIT",
+      "ln_bf_rk_vs_null": -2.2303,
+      "ln_bf_per_eng_vs_null": 51.6859,
+      "ln_bf_per_uni_vs_null": 53.9859,
+      "ln_bf_ak_vs_null": -75.3207,
+      "ln_bf_per_vs_rk": 53.9162,
+      "winner_4way": "H_PER",
+      "posterior_4way_rk_per_ak_null": [
+        0.0,
+        1.0,
+        0.0,
+        0.0
+      ],
+      "best_per_config_and_p": [
+        "KRYPTOS/vigenere",
+        8
+      ],
+      "holdout_true": "NUNKNOWNLOCAT",
+      "holdout_pred_under_best_per": "NUNKNOWNLOCAT",
+      "holdout_top1_hits": "13/13",
+      "holdout_log_loss_bits": 0.0
+    },
+    {
+      "case": "K3_win0_97_out_of_family_transposition",
+      "length": 97,
+      "crib_span": [
+        63,
+        74
+      ],
+      "crib_str": "ELOWERPARTO",
+      "ln_bf_rk_vs_null": -14.707,
+      "ln_bf_per_eng_vs_null": -87.3643,
+      "ln_bf_per_uni_vs_null": -64.055,
+      "ln_bf_ak_vs_null": -85.3803,
+      "ln_bf_per_vs_rk": -72.6573,
+      "winner_4way": "H_NULL",
+      "posterior_4way_rk_per_ak_null": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "best_per_config_and_p": [
+        "STD/variant",
+        20
+      ],
+      "holdout_true": "YTHEREMAINSOF",
+      "holdout_pred_under_best_per": "IEXXZILLHBEEV",
+      "holdout_top1_hits": "0/13",
+      "holdout_log_loss_bits": 36.8405
+    }
+  ]
+}

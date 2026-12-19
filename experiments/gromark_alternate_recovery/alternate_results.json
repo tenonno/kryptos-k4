@@ -1,0 +1,1219 @@
+{
+  "stage1_full_blind_primer_selection": [
+    {
+      "tag": "blind_B10_L4",
+      "base": 10,
+      "length": 4,
+      "true_primer": "3,3,0,1",
+      "blind_raw_feasible_primers": 35,
+      "blind_unique_primers_tested": 35,
+      "top1_primer": "3,3,0,1",
+      "true_branch_ranked_1": true,
+      "top1_score": -1090.478,
+      "top2_score": -1206.05,
+      "hidden_73_exact": 73,
+      "forced_noncrib": 22,
+      "free_hidden": 51,
+      "free_exact": 51,
+      "free_pct": 100.0,
+      "free_top2_agree": 19,
+      "word_cov_73": 56,
+      "true_word_cov_73": 56,
+      "elapsed_sec": 21.085
+    },
+    {
+      "tag": "blind_B9_L5",
+      "base": 9,
+      "length": 5,
+      "true_primer": "4,1,7,2,5",
+      "blind_raw_feasible_primers": 435,
+      "blind_unique_primers_tested": 435,
+      "top1_primer": "4,1,7,2,5",
+      "true_branch_ranked_1": true,
+      "top1_score": -1104.114,
+      "top2_score": -1283.966,
+      "hidden_73_exact": 67,
+      "forced_noncrib": 13,
+      "free_hidden": 60,
+      "free_exact": 54,
+      "free_pct": 90.0,
+      "free_top2_agree": 15,
+      "word_cov_73": 40,
+      "true_word_cov_73": 47,
+      "elapsed_sec": 245.399
+    }
+  ],
+  "stage2_tier1_b10l4": {
+    "k4": {
+      "tag": "K4_REAL",
+      "max_score": -1284.494,
+      "results": [
+        {
+          "label": "K4_REAL_B10L4_3301",
+          "base": 10,
+          "primer": "3,3,0,1",
+          "feasible": true,
+          "num_packings": 364,
+          "forced_noncrib": 8,
+          "free_hidden": 65,
+          "best_score": -1284.494,
+          "free_top2_agree": 15,
+          "restart_scores": [
+            -1284.49,
+            -1294.58,
+            -1295.54,
+            -1298.89,
+            -1301.28,
+            -1301.81
+          ],
+          "best_pt": "HSLRBHEYDIRLSCROPUSTBEASTNORTHEASTSOVAPSUNIVEOILBXGENTERINMADEIBERLINCLOCKMEIFTHODWHAUXWAEOMEOFUR",
+          "alpha_p": "EQJUXNFGPOKALIVTSYCMRHBZDW",
+          "alpha_c": "MXUNYJCGEFAQKITVZHLBSRDWOP",
+          "word_cov_73": 18,
+          "word_seg_words": [
+            "DIRLS",
+            "CROP",
+            "ENTER",
+            "MADE"
+          ]
+        },
+        {
+          "label": "K4_REAL_B10L4_9903",
+          "base": 10,
+          "primer": "9,9,0,3",
+          "feasible": true,
+          "num_packings": 444,
+          "forced_noncrib": 7,
+          "free_hidden": 66,
+          "best_score": -1300.217,
+          "free_top2_agree": 14,
+          "restart_scores": [
+            -1300.22,
+            -1305.8,
+            -1313.52,
+            -1319.05,
+            -1331.79,
+            -1333.56
+          ],
+          "best_pt": "EIPROESGCCTDIMORDPIREEASTNORTHEASTNOAVBSENDGARULEETHYSIGCVHSEEMBERLINCLOCKHEOFHIONITSPUZSINGARMOR",
+          "alpha_p": "EHLVBNZOGIMTQXSDRFJKCUAWYP",
+          "alpha_c": "EGYWZNJFAOCVTQDUSXBRIPHLMK",
+          "word_cov_73": 29,
+          "word_seg_words": [
+            "ROES",
+            "SEND",
+            "RULE",
+            "SEEM",
+            "NITS",
+            "SING",
+            "ARMOR"
+          ]
+        },
+        {
+          "label": "K4_REAL_B10L4_6740",
+          "base": 10,
+          "primer": "6,7,4,0",
+          "feasible": true,
+          "num_packings": 527,
+          "forced_noncrib": 8,
+          "free_hidden": 65,
+          "best_score": -1302.532,
+          "free_top2_agree": 11,
+          "restart_scores": [
+            -1302.53,
+            -1319.17,
+            -1321.04,
+            -1322.08,
+            -1323.17,
+            -1334.29
+          ],
+          "best_pt": "NODDEEAYCAMANTOFFECONEASTNORTHEASTEMEMIBNWGSSPLDISYEAFRITTYALBYBERLINCLOCKICKSDSMEINDLAYFULICFDTD",
+          "alpha_p": "EGRJCBQLTHSVPXDAFWKZINMOYU",
+          "alpha_c": "JOWUBMFYGPSVENRAZIKXHCLDQT",
+          "word_cov_73": 12,
+          "word_seg_words": [
+            "MAN",
+            "TOFF",
+            "AFRIT"
+          ]
+        }
+      ],
+      "elapsed_sec": 5.124
+    },
+    "shuffles_3": [
+      {
+        "tag": "SHUF_1",
+        "max_score": -1340.138,
+        "results": [
+          {
+            "label": "SHUF_1_B10L4_6740",
+            "base": 10,
+            "primer": "6,7,4,0",
+            "feasible": true,
+            "num_packings": 527,
+            "forced_noncrib": 3,
+            "free_hidden": 70,
+            "best_score": -1340.138,
+            "free_top2_agree": 2,
+            "restart_scores": [
+              -1340.14,
+              -1372.0,
+              -1379.9,
+              -1390.12,
+              -1391.24,
+              -1393.3
+            ],
+            "best_pt": "LDCNMDPICEHOPAGOANGITEASTNORTHEASTASMYHUXXVIFWAYASAILIFMUPTBRWMBERLINCLOCKUPONEWHYUDANYPROMCOFMBP",
+            "alpha_p": "EGAMJKBFXRHCUQLTWSZPINYODV",
+            "alpha_c": "JADWHKFYGLXEMONIPSVCURBZQT",
+            "word_cov_73": 19,
+            "word_seg_words": [
+              "PICE",
+              "WAY",
+              "SAIL",
+              "UPON",
+              "PROM"
+            ]
+          },
+          {
+            "label": "SHUF_1_B10L4_3301",
+            "base": 10,
+            "primer": "3,3,0,1",
+            "feasible": true,
+            "num_packings": 364,
+            "forced_noncrib": 8,
+            "free_hidden": 65,
+            "best_score": -1358.099,
+            "free_top2_agree": 9,
+            "restart_scores": [
+              -1358.1,
+              -1369.05,
+              -1370.07,
+              -1380.19,
+              -1382.12,
+              -1405.03
+            ],
+            "best_pt": "CONYWATOGULERFUMBISTZEASTNORTHEASTTHWAGSEVESKENDSPSHIDNDRNONEALBERLINCLOCKBOTHPUPGROKVQUGHDIFTHRL",
+            "alpha_p": "EXZWFNQDUOKALIMTSHBCYRGPJV",
+            "alpha_c": "PMOBYIHGEFJQKCTVZXLASRUWDN",
+            "word_cov_73": 24,
+            "word_seg_words": [
+              "CONY",
+              "WAGS",
+              "EVES",
+              "ENDS",
+              "NONE",
+              "BOTH"
+            ]
+          },
+          {
+            "label": "SHUF_1_B10L4_9903",
+            "base": 10,
+            "primer": "9,9,0,3",
+            "feasible": true,
+            "num_packings": 444,
+            "forced_noncrib": 4,
+            "free_hidden": 69,
+            "best_score": -1379.837,
+            "free_top2_agree": 3,
+            "restart_scores": [
+              -1379.84,
+              -1384.0,
+              -1390.22,
+              -1396.75,
+              -1403.16,
+              -1422.81
+            ],
+            "best_pt": "NGAMXTCHIDYBREDVAGIASEASTNORTHEASTDIFTASIMESKEDUPPLIOPHPUNTHUPIBERLINCLOCKFHDKHYGMVOKOMYOFWORMYVQ",
+            "alpha_p": "EPQTYNSOMIGUFKVRADJCLHZWBX",
+            "alpha_c": "EGYVXCHFSBJRTQUOILAKPWZMDN",
+            "word_cov_73": 21,
+            "word_seg_words": [
+              "CHID",
+              "BRED",
+              "VAGI",
+              "PUNT",
+              "WORMY"
+            ]
+          }
+        ],
+        "elapsed_sec": 5.986
+      },
+      {
+        "tag": "SHUF_2",
+        "max_score": -1321.988,
+        "results": [
+          {
+            "label": "SHUF_2_B10L4_6740",
+            "base": 10,
+            "primer": "6,7,4,0",
+            "feasible": true,
+            "num_packings": 527,
+            "forced_noncrib": 12,
+            "free_hidden": 61,
+            "best_score": -1321.988,
+            "free_top2_agree": 9,
+            "restart_scores": [
+              -1321.99,
+              -1327.73,
+              -1333.59,
+              -1337.23,
+              -1343.03,
+              -1351.48
+            ],
+            "best_pt": "MMKMIVFFWASIFICROUSSAEASTNORTHEASTEIGHTTOKOFOVEIEHPRAYMELYCLXNMBERLINCLOCKSEVIDESKERFRUGHNCEARHYL",
+            "alpha_p": "EKZXMYGDWLTFSVRJCPBUINHOAQ",
+            "alpha_c": "NKXJELFYGUCBSVWARMZDOPIHQT",
+            "word_cov_73": 21,
+            "word_seg_words": [
+              "WAS",
+              "EIGHT",
+              "PRAY",
+              "ESKER",
+              "FRUG"
+            ]
+          },
+          {
+            "label": "SHUF_2_B10L4_3301",
+            "base": 10,
+            "primer": "3,3,0,1",
+            "feasible": true,
+            "num_packings": 364,
+            "forced_noncrib": 2,
+            "free_hidden": 71,
+            "best_score": -1341.148,
+            "free_top2_agree": 11,
+            "restart_scores": [
+              -1341.15,
+              -1344.13,
+              -1346.69,
+              -1351.08,
+              -1357.51,
+              -1361.88
+            ],
+            "best_pt": "NIPEPOONGUNICAIFYFPOSEASTNORTHEASTBESBOYJMWHYHDRYIKQDITSSTICHBWBERLINCLOCKILVECONDDWHYDIDDHYMEEXC",
+            "alpha_p": "EMWZJNYQFOHBDICVRKAGLXUTSP",
+            "alpha_c": "JESRYHXGCFAQWDTUBONKIPMVZL",
+            "word_cov_73": 16,
+            "word_seg_words": [
+              "PEPO",
+              "DITS",
+              "STICH",
+              "DID"
+            ]
+          },
+          {
+            "label": "SHUF_2_B10L4_9903",
+            "base": 10,
+            "primer": "9,9,0,3",
+            "feasible": true,
+            "num_packings": 444,
+            "forced_noncrib": 1,
+            "free_hidden": 72,
+            "best_score": -1370.794,
+            "free_top2_agree": 1,
+            "restart_scores": [
+              -1370.79,
+              -1378.12,
+              -1383.62,
+              -1388.36,
+              -1391.24,
+              -1394.05
+            ],
+            "best_pt": "YEXTSUPKMDECHFACYFZPLEASTNORTHEASTVILTUTIKSMYVOYDCVHDECLATATUTIBERLINCLOCKANHORYEDDYGTSEUSWITPEOR",
+            "alpha_p": "EMPTFNSOYIWUQRGHJCBKLVAXDZ",
+            "alpha_c": "JGYVDAEFSBIRTQHXUCPNWMZLOK",
+            "word_cov_73": 9,
+            "word_seg_words": [
+              "ECLAT",
+              "EDDY"
+            ]
+          }
+        ],
+        "elapsed_sec": 6.778
+      },
+      {
+        "tag": "SHUF_3",
+        "max_score": -1322.282,
+        "results": [
+          {
+            "label": "SHUF_3_B10L4_9903",
+            "base": 10,
+            "primer": "9,9,0,3",
+            "feasible": true,
+            "num_packings": 444,
+            "forced_noncrib": 9,
+            "free_hidden": 64,
+            "best_score": -1322.282,
+            "free_top2_agree": 5,
+            "restart_scores": [
+              -1322.28,
+              -1340.58,
+              -1349.92,
+              -1356.76,
+              -1370.21,
+              -1371.31
+            ],
+            "best_pt": "FESPINVXTDICRKMICESSREASTNORTHEASTALMUDYWOUPSOAKIDNDIVEWREQUARUBERLINCLOCKBORAAFTREGAGKXITIVEREJU",
+            "alpha_p": "EZDTUNSOVIKWGAMRPQJCLHFXBY",
+            "alpha_c": "HGYVDJIFSXWRTQLBKUCAPEZMON",
+            "word_cov_73": 25,
+            "word_seg_words": [
+              "SPIN",
+              "MICE",
+              "ALMUD",
+              "SOAK",
+              "DIVE",
+              "BORA"
+            ]
+          },
+          {
+            "label": "SHUF_3_B10L4_3301",
+            "base": 10,
+            "primer": "3,3,0,1",
+            "feasible": true,
+            "num_packings": 364,
+            "forced_noncrib": 8,
+            "free_hidden": 65,
+            "best_score": -1334.711,
+            "free_top2_agree": 28,
+            "restart_scores": [
+              -1334.71,
+              -1343.38,
+              -1370.78,
+              -1372.01,
+              -1377.25,
+              -1378.5
+            ],
+            "best_pt": "IWDFEDEURDYUNKMYYGGSOEASTNORTHEASTBEAMBYPCOFGORKISMPTYIPHAVENIMBERLINCLOCKORIWAITNESUWKXEDIWANISM",
+            "alpha_p": "EUFYPNQZMOKAXIWDJCLRGTSHBV",
+            "alpha_c": "SRWAYNUGOFCQKHTIJXLDEVZBPM",
+            "word_cov_73": 18,
+            "word_seg_words": [
+              "BEAM",
+              "HAVEN",
+              "WAIT",
+              "DIWAN"
+            ]
+          },
+          {
+            "label": "SHUF_3_B10L4_6740",
+            "base": 10,
+            "primer": "6,7,4,0",
+            "feasible": true,
+            "num_packings": 527,
+            "forced_noncrib": 7,
+            "free_hidden": 66,
+            "best_score": -1349.668,
+            "free_top2_agree": 16,
+            "restart_scores": [
+              -1349.67,
+              -1367.75,
+              -1370.59,
+              -1376.69,
+              -1376.88,
+              -1380.41
+            ],
+            "best_pt": "OSOFIRSDBOWMELDFLZRFPEASTNORTHEASTHOUNSUBDITIFLOWWEDYWEIFHEIRVYBERLINCLOCKRAPOLYLKASMRSHYGWFIAGOD",
+            "alpha_p": "EMXUFZDALTKSPRGCVWBYINHOJQ",
+            "alpha_c": "NIDJAEFYGOKSVBLRMZXCPHWUQT",
+            "word_cov_73": 20,
+            "word_seg_words": [
+              "FIRS",
+              "MELD",
+              "FLOW",
+              "HEIR",
+              "POLY"
+            ]
+          }
+        ],
+        "elapsed_sec": 6.392
+      }
+    ]
+  },
+  "stage3_full_79_alternate": {
+    "k4": {
+      "tag": "K4_REAL",
+      "elapsed_sec": 28.59,
+      "stageA_79_max_score": -1296.439,
+      "stageB_deep5_max_score": -1276.909,
+      "stageB_deep5_best": {
+        "label": "K4_REAL_deep_K4_REAL_B12_L5_A8329",
+        "base": 12,
+        "primer": "10,8,3,2,9",
+        "feasible": true,
+        "num_packings": 1102,
+        "forced_noncrib": 13,
+        "free_hidden": 60,
+        "best_score": -1276.909,
+        "free_top2_agree": 1,
+        "restart_scores": [
+          -1276.91,
+          -1289.47,
+          -1296.32,
+          -1309.2,
+          -1311.17,
+          -1314.3
+        ],
+        "best_pt": "MORHOATQXISASLRGANDECEASTNORTHEASTANANTSECLSABLYFLIEAMHENTOFOWNBERLINCLOCKQDPBTRYLATFOUNLESSARRUP",
+        "alpha_p": "ESHTPBKLUGMVRIAQXJCWFDNOYZ",
+        "alpha_c": "YGFQRBUNZSDJAVXKHCLPOEIWTM",
+        "word_cov_73": 21,
+        "word_seg_words": [
+          "AND",
+          "ANTS",
+          "ABLY",
+          "HENT",
+          "UNLESS"
+        ]
+      },
+      "stageB_deep5_all": [
+        {
+          "label": "K4_REAL_deep_K4_REAL_B12_L5_A8329",
+          "base": 12,
+          "primer": "10,8,3,2,9",
+          "feasible": true,
+          "num_packings": 1102,
+          "forced_noncrib": 13,
+          "free_hidden": 60,
+          "best_score": -1276.909,
+          "free_top2_agree": 1,
+          "restart_scores": [
+            -1276.91,
+            -1289.47,
+            -1296.32,
+            -1309.2,
+            -1311.17,
+            -1314.3
+          ],
+          "best_pt": "MORHOATQXISASLRGANDECEASTNORTHEASTANANTSECLSABLYFLIEAMHENTOFOWNBERLINCLOCKQDPBTRYLATFOUNLESSARRUP",
+          "alpha_p": "ESHTPBKLUGMVRIAQXJCWFDNOYZ",
+          "alpha_c": "YGFQRBUNZSDJAVXKHCLPOEIWTM",
+          "word_cov_73": 21,
+          "word_seg_words": [
+            "AND",
+            "ANTS",
+            "ABLY",
+            "HENT",
+            "UNLESS"
+          ]
+        },
+        {
+          "label": "K4_REAL_deep_K4_REAL_B10_L4_6740",
+          "base": 10,
+          "primer": "6,7,4,0",
+          "feasible": true,
+          "num_packings": 527,
+          "forced_noncrib": 8,
+          "free_hidden": 65,
+          "best_score": -1277.372,
+          "free_top2_agree": 34,
+          "restart_scores": [
+            -1277.37,
+            -1283.61,
+            -1303.22,
+            -1309.09,
+            -1316.18,
+            -1326.92
+          ],
+          "best_pt": "NOGIVERUMETANTOLDEMONEASTNORTHEASTEDEDIGNYRSSCLIIRUEALIETHUNPHUBERLINCLOCKIMURIFDEABIRASBYMAXLWHI",
+          "alpha_p": "EBFPMHWRZCXGALTKSYVQINDOUJ",
+          "alpha_c": "JOWDBHFYGNMXACPKSVELRUZIQT",
+          "word_cov_73": 15,
+          "word_seg_words": [
+            "OGIVE",
+            "TANTO",
+            "DEMON"
+          ]
+        },
+        {
+          "label": "K4_REAL_deep_K4_REAL_B10_L4_3301",
+          "base": 10,
+          "primer": "3,3,0,1",
+          "feasible": true,
+          "num_packings": 364,
+          "forced_noncrib": 8,
+          "free_hidden": 65,
+          "best_score": -1286.9,
+          "free_top2_agree": 15,
+          "restart_scores": [
+            -1286.9,
+            -1292.9,
+            -1298.06,
+            -1303.89,
+            -1304.65,
+            -1312.19
+          ],
+          "best_pt": "ESIESESSMYWISMGRFUSTHEASTNORTHEASTTOCKCSUNDWERDLHEFEYHEHAVIRDEDBERLINCLOCKIEOFTBOMIBRUNGPENDERWGE",
+          "alpha_p": "EVJUPNYFCORKAIZXHBLDWTSQMG",
+          "alpha_c": "SRUOYJAGEFHQIKTPMWDLCVZXNB",
+          "word_cov_73": 17,
+          "word_seg_words": [
+            "ESES",
+            "YWIS",
+            "RUNG",
+            "ENDER"
+          ]
+        },
+        {
+          "label": "K4_REAL_deep_K4_REAL_B12_L5_60018",
+          "base": 12,
+          "primer": "6,0,0,1,8",
+          "feasible": true,
+          "num_packings": 1048,
+          "forced_noncrib": 7,
+          "free_hidden": 66,
+          "best_score": -1291.422,
+          "free_top2_agree": 10,
+          "restart_scores": [
+            -1291.42,
+            -1292.51,
+            -1301.67,
+            -1305.11,
+            -1313.9,
+            -1330.58
+          ],
+          "best_pt": "DFJURDLIBBEVEXCEENATAEASTNORTHEASTINREWHWNAUSEDHORRUNREPTMVXQOSBERLINCLOCKEDLIGHEMYDOROOKSPITATWQ",
+          "alpha_p": "EOXASJVTHZFGQUYLCPDBWKMIRN",
+          "alpha_c": "PQGTYKULFWBIESRXVCZNDHMJOA",
+          "word_cov_73": 17,
+          "word_seg_words": [
+            "USED",
+            "EMYD",
+            "ROOKS",
+            "PITA"
+          ]
+        },
+        {
+          "label": "K4_REAL_deep_K4_REAL_B10_L4_9903",
+          "base": 10,
+          "primer": "9,9,0,3",
+          "feasible": true,
+          "num_packings": 444,
+          "forced_noncrib": 7,
+          "free_hidden": 66,
+          "best_score": -1300.217,
+          "free_top2_agree": 14,
+          "restart_scores": [
+            -1300.22,
+            -1305.8,
+            -1313.52,
+            -1319.05,
+            -1331.79,
+            -1333.56
+          ],
+          "best_pt": "EIPROESGCCTDIMORDPIREEASTNORTHEASTNOAVBSENDGARULEETHYSIGCVHSEEMBERLINCLOCKHEOFHIONITSPUZSINGARMOR",
+          "alpha_p": "EHLVBNZOGIMTQXSDRFJKCUAWYP",
+          "alpha_c": "EGYWZNJFAOCVTQDUSXBRIPHLMK",
+          "word_cov_73": 29,
+          "word_seg_words": [
+            "ROES",
+            "SEND",
+            "RULE",
+            "SEEM",
+            "NITS",
+            "SING",
+            "ARMOR"
+          ]
+        }
+      ],
+      "stageA_top10": [
+        {
+          "base": 12,
+          "primer": "6,0,0,1,8",
+          "score": -1296.439,
+          "forced": 7,
+          "free_agree": 12
+        },
+        {
+          "base": 12,
+          "primer": "10,8,3,2,9",
+          "score": -1299.316,
+          "forced": 13,
+          "free_agree": 20
+        },
+        {
+          "base": 10,
+          "primer": "9,9,0,3",
+          "score": -1300.217,
+          "forced": 7,
+          "free_agree": 8
+        },
+        {
+          "base": 10,
+          "primer": "3,3,0,1",
+          "score": -1301.284,
+          "forced": 8,
+          "free_agree": 7
+        },
+        {
+          "base": 10,
+          "primer": "6,7,4,0",
+          "score": -1302.532,
+          "forced": 8,
+          "free_agree": 13
+        },
+        {
+          "base": 12,
+          "primer": "2,4,9,10,3",
+          "score": -1311.071,
+          "forced": 13,
+          "free_agree": 11
+        },
+        {
+          "base": 12,
+          "primer": "8,4,3,7,9",
+          "score": -1311.692,
+          "forced": 12,
+          "free_agree": 0
+        },
+        {
+          "base": 9,
+          "primer": "0,0,0,1,8",
+          "score": -1311.922,
+          "forced": 5,
+          "free_agree": 5
+        },
+        {
+          "base": 9,
+          "primer": "7,2,0,3,2",
+          "score": -1313.522,
+          "forced": 8,
+          "free_agree": 5
+        },
+        {
+          "base": 12,
+          "primer": "10,0,1,11,3",
+          "score": -1314.181,
+          "forced": 5,
+          "free_agree": 19
+        }
+      ]
+    },
+    "shuffles_2": [
+      {
+        "tag": "SHUF_1",
+        "elapsed_sec": 29.14,
+        "stageA_79_max_score": -1284.329,
+        "stageB_deep5_max_score": -1283.926,
+        "stageB_deep5_best": {
+          "label": "SHUF_1_deep_SHUF_1_B9_L5_00027",
+          "base": 9,
+          "primer": "0,0,0,2,7",
+          "feasible": true,
+          "num_packings": 1457,
+          "forced_noncrib": 12,
+          "free_hidden": 61,
+          "best_score": -1283.926,
+          "free_top2_agree": 5,
+          "restart_scores": [
+            -1283.93,
+            -1300.24,
+            -1306.21,
+            -1324.67,
+            -1328.75,
+            -1330.57
+          ],
+          "best_pt": "FMRTRELPROTIFTOWAITIVEASTNORTHEASTKSVRDFSCOFBYAREMASTSDNTSANTLYBERLINCLOCKPUSAUGGETANENNSLYPOMOFJ",
+          "alpha_p": "EKVBYAMWUXJPSLFTCZGQIDHRNO",
+          "alpha_c": "TGYNFEKXBWLCJZUSDROMAVHIPQ",
+          "word_cov_73": 21,
+          "word_seg_words": [
+            "ROTI",
+            "WAIT",
+            "YARE",
+            "MASTS",
+            "GETA"
+          ]
+        },
+        "stageB_deep5_all": [
+          {
+            "label": "SHUF_1_deep_SHUF_1_B9_L5_00027",
+            "base": 9,
+            "primer": "0,0,0,2,7",
+            "feasible": true,
+            "num_packings": 1457,
+            "forced_noncrib": 12,
+            "free_hidden": 61,
+            "best_score": -1283.926,
+            "free_top2_agree": 5,
+            "restart_scores": [
+              -1283.93,
+              -1300.24,
+              -1306.21,
+              -1324.67,
+              -1328.75,
+              -1330.57
+            ],
+            "best_pt": "FMRTRELPROTIFTOWAITIVEASTNORTHEASTKSVRDFSCOFBYAREMASTSDNTSANTLYBERLINCLOCKPUSAUGGETANENNSLYPOMOFJ",
+            "alpha_p": "EKVBYAMWUXJPSLFTCZGQIDHRNO",
+            "alpha_c": "TGYNFEKXBWLCJZUSDROMAVHIPQ",
+            "word_cov_73": 21,
+            "word_seg_words": [
+              "ROTI",
+              "WAIT",
+              "YARE",
+              "MASTS",
+              "GETA"
+            ]
+          },
+          {
+            "label": "SHUF_1_deep_SHUF_1_B12_L5_186B6",
+            "base": 12,
+            "primer": "1,8,6,11,6",
+            "feasible": true,
+            "num_packings": 1733,
+            "forced_noncrib": 7,
+            "free_hidden": 66,
+            "best_score": -1295.626,
+            "free_top2_agree": 6,
+            "restart_scores": [
+              -1295.63,
+              -1310.4,
+              -1310.87,
+              -1322.61,
+              -1328.48,
+              -1346.48
+            ],
+            "best_pt": "YDARDLETRUSITYBBAQUAVEASTNORTHEASTBORDCPURCEOFMIREATCWHYSIANIWRBERLINCLOCKTCLYNDALORILEGOBTWARIDM",
+            "alpha_p": "ELGWKDOYIXUBARQMJHSZVPCTFN",
+            "alpha_c": "YGZSVBMDUQTFOKJHLWIXACNPRE",
+            "word_cov_73": 23,
+            "word_seg_words": [
+              "LET",
+              "AQUA",
+              "MIRE",
+              "WHYS",
+              "RILE",
+              "ARID"
+            ]
+          },
+          {
+            "label": "SHUF_1_deep_SHUF_1_B12_L5_34A12",
+            "base": 12,
+            "primer": "3,4,10,1,2",
+            "feasible": true,
+            "num_packings": 731,
+            "forced_noncrib": 8,
+            "free_hidden": 65,
+            "best_score": -1297.607,
+            "free_top2_agree": 10,
+            "restart_scores": [
+              -1297.61,
+              -1317.11,
+              -1324.39,
+              -1336.81,
+              -1338.74,
+              -1347.96
+            ],
+            "best_pt": "YIHADPUBSTSHEEMDUCEOFEASTNORTHEASTFAITOFTSETGHUIGNSWUZBBYAUNDAYBERLINCLOCKMSIFOPACTIKEYOTHYSAVEYA",
+            "alpha_p": "EBODCRSFWLUKXTYAMPIJZGVNQH",
+            "alpha_c": "HXDQYFAGBINPZWMSRUVOECKLTJ",
+            "word_cov_73": 30,
+            "word_seg_words": [
+              "HAD",
+              "PUBS",
+              "SHE",
+              "DUCE",
+              "TOFTS",
+              "DAY",
+              "PACT",
+              "SAVE"
+            ]
+          },
+          {
+            "label": "SHUF_1_deep_SHUF_1_B12_L5_600B4",
+            "base": 12,
+            "primer": "6,0,0,11,4",
+            "feasible": true,
+            "num_packings": 951,
+            "forced_noncrib": 7,
+            "free_hidden": 66,
+            "best_score": -1310.319,
+            "free_top2_agree": 19,
+            "restart_scores": [
+              -1310.32,
+              -1332.23,
+              -1334.12,
+              -1335.96,
+              -1349.11,
+              -1379.27
+            ],
+            "best_pt": "XTCREIIANATTYEHARAMEPEASTNORTHEASTEUNKLNILLYREAXLFMPTOMUBSAWBILBERLINCLOCKENGWECIFICKONCEOVEDMRSJ",
+            "alpha_p": "EPVYMJAWLDRQHBKNTICSZUFXGO",
+            "alpha_c": "OHJUFDEBYAGWXNLCKZIVPRSTMQ",
+            "word_cov_73": 13,
+            "word_seg_words": [
+              "NATTY",
+              "NILL",
+              "ONCE"
+            ]
+          },
+          {
+            "label": "SHUF_1_deep_SHUF_1_B12_L5_94775",
+            "base": 12,
+            "primer": "9,4,7,7,5",
+            "feasible": true,
+            "num_packings": 825,
+            "forced_noncrib": 8,
+            "free_hidden": 65,
+            "best_score": -1316.458,
+            "free_top2_agree": 10,
+            "restart_scores": [
+              -1316.46,
+              -1318.51,
+              -1335.05,
+              -1345.07,
+              -1352.35,
+              -1361.51
+            ],
+            "best_pt": "YIESPKKRASLOCESISVORYEASTNORTHEASTDOWSITEANNYOFAMPWATLYJURSPACKBERLINCLOCKTEKDUKMYEXTENOLYPSIORRU",
+            "alpha_p": "EJZQYOPAFNWSTIDKUCBHLXGVRM",
+            "alpha_c": "ZPXOYAHIBEGFQUWLTKRDSNCVMJ",
+            "word_cov_73": 12,
+            "word_seg_words": [
+              "DOWS",
+              "PACK",
+              "ENOL"
+            ]
+          }
+        ],
+        "stageA_top10": [
+          {
+            "base": 12,
+            "primer": "9,4,7,7,5",
+            "score": -1284.329,
+            "forced": 8,
+            "free_agree": 2
+          },
+          {
+            "base": 9,
+            "primer": "0,0,0,2,7",
+            "score": -1300.962,
+            "forced": 12,
+            "free_agree": 9
+          },
+          {
+            "base": 12,
+            "primer": "3,4,10,1,2",
+            "score": -1306.032,
+            "forced": 8,
+            "free_agree": 5
+          },
+          {
+            "base": 12,
+            "primer": "6,0,0,11,4",
+            "score": -1308.096,
+            "forced": 7,
+            "free_agree": 4
+          },
+          {
+            "base": 12,
+            "primer": "1,8,6,11,6",
+            "score": -1310.319,
+            "forced": 7,
+            "free_agree": 3
+          },
+          {
+            "base": 12,
+            "primer": "3,0,0,10,8",
+            "score": -1313.275,
+            "forced": 5,
+            "free_agree": 5
+          },
+          {
+            "base": 9,
+            "primer": "7,2,0,3,2",
+            "score": -1316.148,
+            "forced": 11,
+            "free_agree": 6
+          },
+          {
+            "base": 12,
+            "primer": "9,8,2,11,10",
+            "score": -1321.283,
+            "forced": 8,
+            "free_agree": 8
+          },
+          {
+            "base": 12,
+            "primer": "7,8,6,5,6",
+            "score": -1321.347,
+            "forced": 5,
+            "free_agree": 10
+          },
+          {
+            "base": 12,
+            "primer": "10,8,3,2,9",
+            "score": -1324.455,
+            "forced": 6,
+            "free_agree": 13
+          }
+        ]
+      },
+      {
+        "tag": "SHUF_2",
+        "elapsed_sec": 29.63,
+        "stageA_79_max_score": -1295.534,
+        "stageB_deep5_max_score": -1312.762,
+        "stageB_deep5_best": {
+          "label": "SHUF_2_deep_SHUF_2_B12_L5_70117",
+          "base": 12,
+          "primer": "7,0,1,1,7",
+          "feasible": true,
+          "num_packings": 515,
+          "forced_noncrib": 7,
+          "free_hidden": 66,
+          "best_score": -1312.762,
+          "free_top2_agree": 7,
+          "restart_scores": [
+            -1312.76,
+            -1331.49,
+            -1335.72,
+            -1349.21,
+            -1349.7,
+            -1353.09
+          ],
+          "best_pt": "GORTYWAITAIXTSTYOUTAKEASTNORTHEASTCOMPRIADSOIALTTGPLECHAIDHOABTBERLINCLOCKWSXNPILEIOFLOSLROUTMUSC",
+          "alpha_p": "EMSOYTDVFQHBWLUPAIJRKNCXGZ",
+          "alpha_c": "KMPBQCERYFGHISVONAJWLXTZUD",
+          "word_cov_73": 24,
+          "word_seg_words": [
+            "WAIT",
+            "YOU",
+            "COMP",
+            "LECH",
+            "PILEI",
+            "ROUT"
+          ]
+        },
+        "stageB_deep5_all": [
+          {
+            "label": "SHUF_2_deep_SHUF_2_B12_L5_70117",
+            "base": 12,
+            "primer": "7,0,1,1,7",
+            "feasible": true,
+            "num_packings": 515,
+            "forced_noncrib": 7,
+            "free_hidden": 66,
+            "best_score": -1312.762,
+            "free_top2_agree": 7,
+            "restart_scores": [
+              -1312.76,
+              -1331.49,
+              -1335.72,
+              -1349.21,
+              -1349.7,
+              -1353.09
+            ],
+            "best_pt": "GORTYWAITAIXTSTYOUTAKEASTNORTHEASTCOMPRIADSOIALTTGPLECHAIDHOABTBERLINCLOCKWSXNPILEIOFLOSLROUTMUSC",
+            "alpha_p": "EMSOYTDVFQHBWLUPAIJRKNCXGZ",
+            "alpha_c": "KMPBQCERYFGHISVONAJWLXTZUD",
+            "word_cov_73": 24,
+            "word_seg_words": [
+              "WAIT",
+              "YOU",
+              "COMP",
+              "LECH",
+              "PILEI",
+              "ROUT"
+            ]
+          },
+          {
+            "label": "SHUF_2_deep_SHUF_2_B12_L5_249A3",
+            "base": 12,
+            "primer": "2,4,9,10,3",
+            "feasible": true,
+            "num_packings": 1032,
+            "forced_noncrib": 5,
+            "free_hidden": 68,
+            "best_score": -1316.772,
+            "free_top2_agree": 7,
+            "restart_scores": [
+              -1316.77,
+              -1341.96,
+              -1348.55,
+              -1348.93,
+              -1352.11,
+              -1364.73
+            ],
+            "best_pt": "VTYGUATYWASERSONKFZSPEASTNORTHEASTDOFNOIGUETHANEDMYDATANACQUIRTBERLINCLOCKOXVUFKVERYCHASIFFFKSRJX",
+            "alpha_p": "EMDONKBQFHUGLIJXTVSCZWYAPR",
+            "alpha_c": "YRIWPLJOKQFGXHTUNAVCBESZMD",
+            "word_cov_73": 26,
+            "word_seg_words": [
+              "SERS",
+              "ETHANE",
+              "DATA",
+              "QUIRT",
+              "VERY",
+              "HAS"
+            ]
+          },
+          {
+            "label": "SHUF_2_deep_SHUF_2_B12_L5_60957",
+            "base": 12,
+            "primer": "6,0,9,5,7",
+            "feasible": true,
+            "num_packings": 1291,
+            "forced_noncrib": 9,
+            "free_hidden": 64,
+            "best_score": -1319.644,
+            "free_top2_agree": 6,
+            "restart_scores": [
+              -1319.64,
+              -1349.85,
+              -1355.74,
+              -1356.94,
+              -1363.78,
+              -1369.79
+            ],
+            "best_pt": "ARDEMWINTLNKDENDMIGHYEASTNORTHEASTKEYITFCTFRODAUTYTHOLIFFELLBUMBERLINCLOCKBYSUPLEIURNMOHRRMNEREUW",
+            "alpha_p": "EGFSJVTQZCLWHRKNBDAPIMOYXU",
+            "alpha_c": "LIHAFESGYXZJMBRVNWDOPUQTCK",
+            "word_cov_73": 8,
+            "word_seg_words": [
+              "DAUT",
+              "FELL"
+            ]
+          },
+          {
+            "label": "SHUF_2_deep_SHUF_2_B12_L5_0417B",
+            "base": 12,
+            "primer": "0,4,1,7,11",
+            "feasible": true,
+            "num_packings": 427,
+            "forced_noncrib": 7,
+            "free_hidden": 66,
+            "best_score": -1333.422,
+            "free_top2_agree": 3,
+            "restart_scores": [
+              -1333.42,
+              -1337.03,
+              -1348.3,
+              -1351.97,
+              -1355.74,
+              -1358.73
+            ],
+            "best_pt": "ENVISFEEITGAMPHWNASIVEASTNORTHEASTELYTHERKKNTYALDMRJKAFICUREEDYBERLINCLOCKOYPUNTKANSEHHEOVHZDSIGN",
+            "alpha_p": "EZANFJUSTVIGRWCPLYDBQMOHKX",
+            "alpha_c": "CGFKYAQBWULJXTRPSEHVDMZOIN",
+            "word_cov_73": 24,
+            "word_seg_words": [
+              "GAMP",
+              "THE",
+              "YALD",
+              "REEDY",
+              "PUNT",
+              "SIGN"
+            ]
+          },
+          {
+            "label": "SHUF_2_deep_SHUF_2_B12_L5_94775",
+            "base": 12,
+            "primer": "9,4,7,7,5",
+            "feasible": true,
+            "num_packings": 825,
+            "forced_noncrib": 6,
+            "free_hidden": 67,
+            "best_score": -1343.395,
+            "free_top2_agree": 5,
+            "restart_scores": [
+              -1343.39,
+              -1348.32,
+              -1357.02,
+              -1363.25,
+              -1372.7,
+              -1375.64
+            ],
+            "best_pt": "CLDISPULLGHSDUCINCLUREASTNORTHEASTTULABSOFFLOTTMGKOXIVILGVLLYSUBERLINCLOCKISOCKTHUMBESWEURNSGUNHW",
+            "alpha_p": "EZVLPOJGCNFADIQRWUMKSTYBHX",
+            "alpha_c": "NRASYWVBXZGFQJOMTCPLEKUIDH",
+            "word_cov_73": 25,
+            "word_seg_words": [
+              "PULL",
+              "DUCI",
+              "LABS",
+              "SOCK",
+              "THUMB",
+              "URNS"
+            ]
+          }
+        ],
+        "stageA_top10": [
+          {
+            "base": 12,
+            "primer": "2,4,9,10,3",
+            "score": -1295.534,
+            "forced": 5,
+            "free_agree": 6
+          },
+          {
+            "base": 12,
+            "primer": "0,4,1,7,11",
+            "score": -1304.418,
+            "forced": 7,
+            "free_agree": 5
+          },
+          {
+            "base": 12,
+            "primer": "9,4,7,7,5",
+            "score": -1310.303,
+            "forced": 6,
+            "free_agree": 6
+          },
+          {
+            "base": 12,
+            "primer": "6,0,9,5,7",
+            "score": -1319.127,
+            "forced": 9,
+            "free_agree": 7
+          },
+          {
+            "base": 12,
+            "primer": "7,0,1,1,7",
+            "score": -1319.356,
+            "forced": 7,
+            "free_agree": 2
+          },
+          {
+            "base": 12,
+            "primer": "10,8,9,2,3",
+            "score": -1319.37,
+            "forced": 5,
+            "free_agree": 16
+          },
+          {
+            "base": 12,
+            "primer": "3,8,2,11,10",
+            "score": -1319.656,
+            "forced": 5,
+            "free_agree": 4
+          },
+          {
+            "base": 12,
+            "primer": "9,8,2,5,10",
+            "score": -1323.267,
+            "forced": 3,
+            "free_agree": 6
+          },
+          {
+            "base": 12,
+            "primer": "2,4,9,4,3",
+            "score": -1323.949,
+            "forced": 7,
+            "free_agree": 3
+          },
+          {
+            "base": 10,
+            "primer": "6,7,4,0",
+            "score": -1327.729,
+            "forced": 12,
+            "free_agree": 8
+          }
+        ]
+      }
+    ]
+  },
+  "total_elapsed_sec": 379.79
+}

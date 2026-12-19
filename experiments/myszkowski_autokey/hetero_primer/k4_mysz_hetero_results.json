@@ -1,0 +1,64 @@
+{
+  "controls": [
+    {
+      "control": 1,
+      "route": "arb_w7_0202101",
+      "w": 7,
+      "lag": 11,
+      "ak_type": "PT",
+      "order": "Sub->Trans",
+      "dir": "fwd",
+      "alpha": "KRYPTOS",
+      "mode": "Vig",
+      "elapsed_s": 0.692,
+      "total_survivors": 1
+    },
+    {
+      "control": 2,
+      "route": "dict_w10_PALIMPSEST",
+      "w": 10,
+      "lag": 6,
+      "ak_type": "CT",
+      "order": "Trans->Sub",
+      "dir": "inv",
+      "alpha": "STD",
+      "mode": "Beau",
+      "elapsed_s": 0.672,
+      "total_survivors": 1
+    },
+    {
+      "control": 3,
+      "route": "arb_w6_211210",
+      "w": 6,
+      "lag": 13,
+      "ak_type": "PT",
+      "order": "Trans->Sub",
+      "dir": "fwd",
+      "alpha": "STD",
+      "mode": "VarBeau",
+      "elapsed_s": 0.662,
+      "total_survivors": 1
+    },
+    {
+      "control": 4,
+      "route": "dict_w12_ABANDONMENTS",
+      "w": 12,
+      "lag": 5,
+      "ak_type": "CT",
+      "order": "Sub->Trans",
+      "dir": "inv",
+      "alpha": "KRYPTOS",
+      "mode": "Vig",
+      "elapsed_s": 0.669,
+      "total_survivors": 1
+    }
+  ],
+  "real_k4": {
+    "n_routes": 150311,
+    "max_lag": 16,
+    "total_checks": 115438848,
+    "elapsed_s": 0.662,
+    "survivor_count": 0,
+    "survivors": []
+  }
+}

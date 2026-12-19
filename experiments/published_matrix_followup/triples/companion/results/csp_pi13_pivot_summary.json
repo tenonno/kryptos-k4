@@ -1,0 +1,516 @@
+{
+  "completed_at_utc": "2026-12-07T01:27:14.445607+00:00",
+  "total_compute_sec": 18.85,
+  "step1_z6_exact_blind_csp": {
+    "status": "SAT_WITNESS",
+    "elapsed_sec": 0.0,
+    "nodes": 16,
+    "backtracks": 14
+  },
+  "step2_z26_blind_planted_csp": {
+    "status": "BOUNDED_TIMEOUT_UNKNOWN",
+    "elapsed_sec": 1.593,
+    "nodes": 150001,
+    "backtracks": 574499
+  },
+  "step3_k4_bounded_pivot_csp_top5_per_offset": {
+    "0": [
+      {
+        "class_rank": 0,
+        "A2": [
+          [
+            0,
+            0,
+            1
+          ],
+          [
+            1,
+            1,
+            0
+          ],
+          [
+            0,
+            1,
+            1
+          ]
+        ],
+        "b2": [
+          0,
+          0,
+          1
+        ],
+        "mod2_balanced_count": 1,
+        "csp_status": "BOUNDED_TIMEOUT_UNKNOWN",
+        "nodes": 60001,
+        "elapsed_sec": 0.311
+      },
+      {
+        "class_rank": 1,
+        "A2": [
+          [
+            0,
+            0,
+            1
+          ],
+          [
+            1,
+            1,
+            0
+          ],
+          [
+            0,
+            1,
+            1
+          ]
+        ],
+        "b2": [
+          0,
+          1,
+          0
+        ],
+        "mod2_balanced_count": 1,
+        "csp_status": "BOUNDED_TIMEOUT_UNKNOWN",
+        "nodes": 60001,
+        "elapsed_sec": 0.296
+      },
+      {
+        "class_rank": 2,
+        "A2": [
+          [
+            0,
+            0,
+            1
+          ],
+          [
+            1,
+            1,
+            0
+          ],
+          [
+            1,
+            0,
+            1
+          ]
+        ],
+        "b2": [
+          0,
+          0,
+          0
+        ],
+        "mod2_balanced_count": 1,
+        "csp_status": "BOUNDED_TIMEOUT_UNKNOWN",
+        "nodes": 60001,
+        "elapsed_sec": 0.293
+      },
+      {
+        "class_rank": 3,
+        "A2": [
+          [
+            0,
+            0,
+            1
+          ],
+          [
+            1,
+            1,
+            0
+          ],
+          [
+            1,
+            0,
+            1
+          ]
+        ],
+        "b2": [
+          0,
+          1,
+          1
+        ],
+        "mod2_balanced_count": 1,
+        "csp_status": "BOUNDED_TIMEOUT_UNKNOWN",
+        "nodes": 60001,
+        "elapsed_sec": 0.313
+      },
+      {
+        "class_rank": 4,
+        "A2": [
+          [
+            0,
+            1,
+            1
+          ],
+          [
+            0,
+            0,
+            1
+          ],
+          [
+            1,
+            1,
+            0
+          ]
+        ],
+        "b2": [
+          0,
+          0,
+          1
+        ],
+        "mod2_balanced_count": 1,
+        "csp_status": "BOUNDED_TIMEOUT_UNKNOWN",
+        "nodes": 60001,
+        "elapsed_sec": 0.311
+      }
+    ],
+    "1": [
+      {
+        "class_rank": 0,
+        "A2": [
+          [
+            0,
+            0,
+            1
+          ],
+          [
+            0,
+            1,
+            1
+          ],
+          [
+            1,
+            1,
+            1
+          ]
+        ],
+        "b2": [
+          1,
+          0,
+          0
+        ],
+        "mod2_balanced_count": 1,
+        "csp_status": "BOUNDED_TIMEOUT_UNKNOWN",
+        "nodes": 60001,
+        "elapsed_sec": 0.791
+      },
+      {
+        "class_rank": 1,
+        "A2": [
+          [
+            0,
+            0,
+            1
+          ],
+          [
+            0,
+            1,
+            1
+          ],
+          [
+            1,
+            1,
+            1
+          ]
+        ],
+        "b2": [
+          1,
+          1,
+          0
+        ],
+        "mod2_balanced_count": 1,
+        "csp_status": "BOUNDED_TIMEOUT_UNKNOWN",
+        "nodes": 60001,
+        "elapsed_sec": 0.775
+      },
+      {
+        "class_rank": 2,
+        "A2": [
+          [
+            0,
+            1,
+            0
+          ],
+          [
+            0,
+            0,
+            1
+          ],
+          [
+            1,
+            1,
+            0
+          ]
+        ],
+        "b2": [
+          1,
+          0,
+          0
+        ],
+        "mod2_balanced_count": 1,
+        "csp_status": "BOUNDED_TIMEOUT_UNKNOWN",
+        "nodes": 60001,
+        "elapsed_sec": 0.782
+      },
+      {
+        "class_rank": 3,
+        "A2": [
+          [
+            0,
+            1,
+            0
+          ],
+          [
+            0,
+            0,
+            1
+          ],
+          [
+            1,
+            1,
+            0
+          ]
+        ],
+        "b2": [
+          1,
+          0,
+          1
+        ],
+        "mod2_balanced_count": 1,
+        "csp_status": "BOUNDED_TIMEOUT_UNKNOWN",
+        "nodes": 60001,
+        "elapsed_sec": 0.786
+      },
+      {
+        "class_rank": 4,
+        "A2": [
+          [
+            0,
+            1,
+            1
+          ],
+          [
+            0,
+            0,
+            1
+          ],
+          [
+            1,
+            1,
+            0
+          ]
+        ],
+        "b2": [
+          0,
+          0,
+          0
+        ],
+        "mod2_balanced_count": 1,
+        "csp_status": "BOUNDED_TIMEOUT_UNKNOWN",
+        "nodes": 60001,
+        "elapsed_sec": 0.723
+      }
+    ],
+    "2": [
+      {
+        "class_rank": 0,
+        "A2": [
+          [
+            0,
+            1,
+            1
+          ],
+          [
+            1,
+            0,
+            0
+          ],
+          [
+            0,
+            1,
+            0
+          ]
+        ],
+        "b2": [
+          0,
+          0,
+          0
+        ],
+        "mod2_balanced_count": 1,
+        "csp_status": "BOUNDED_TIMEOUT_UNKNOWN",
+        "nodes": 60001,
+        "elapsed_sec": 0.543
+      },
+      {
+        "class_rank": 1,
+        "A2": [
+          [
+            0,
+            1,
+            1
+          ],
+          [
+            1,
+            0,
+            0
+          ],
+          [
+            0,
+            1,
+            0
+          ]
+        ],
+        "b2": [
+          1,
+          0,
+          0
+        ],
+        "mod2_balanced_count": 1,
+        "csp_status": "BOUNDED_TIMEOUT_UNKNOWN",
+        "nodes": 60001,
+        "elapsed_sec": 0.557
+      },
+      {
+        "class_rank": 2,
+        "A2": [
+          [
+            0,
+            1,
+            1
+          ],
+          [
+            1,
+            0,
+            0
+          ],
+          [
+            1,
+            1,
+            0
+          ]
+        ],
+        "b2": [
+          0,
+          0,
+          1
+        ],
+        "mod2_balanced_count": 1,
+        "csp_status": "BOUNDED_TIMEOUT_UNKNOWN",
+        "nodes": 60001,
+        "elapsed_sec": 0.56
+      },
+      {
+        "class_rank": 3,
+        "A2": [
+          [
+            0,
+            1,
+            1
+          ],
+          [
+            1,
+            0,
+            0
+          ],
+          [
+            1,
+            1,
+            0
+          ]
+        ],
+        "b2": [
+          1,
+          0,
+          0
+        ],
+        "mod2_balanced_count": 1,
+        "csp_status": "BOUNDED_TIMEOUT_UNKNOWN",
+        "nodes": 60001,
+        "elapsed_sec": 0.535
+      },
+      {
+        "class_rank": 4,
+        "A2": [
+          [
+            0,
+            1,
+            1
+          ],
+          [
+            1,
+            0,
+            1
+          ],
+          [
+            1,
+            1,
+            1
+          ]
+        ],
+        "b2": [
+          0,
+          1,
+          1
+        ],
+        "mod2_balanced_count": 1,
+        "csp_status": "BOUNDED_TIMEOUT_UNKNOWN",
+        "nodes": 60001,
+        "elapsed_sec": 0.503
+      }
+    ]
+  },
+  "step4_matched_shuffles_bounded_pivot_csp": [
+    {
+      "shuffle_idx": 0,
+      "csp_status": "BOUNDED_TIMEOUT_UNKNOWN",
+      "nodes": 60001,
+      "elapsed_sec": 0.549
+    },
+    {
+      "shuffle_idx": 0,
+      "csp_status": "BOUNDED_TIMEOUT_UNKNOWN",
+      "nodes": 60001,
+      "elapsed_sec": 0.498
+    },
+    {
+      "shuffle_idx": 0,
+      "csp_status": "BOUNDED_TIMEOUT_UNKNOWN",
+      "nodes": 60001,
+      "elapsed_sec": 0.356
+    },
+    {
+      "shuffle_idx": 1,
+      "csp_status": "BOUNDED_TIMEOUT_UNKNOWN",
+      "nodes": 60001,
+      "elapsed_sec": 0.543
+    },
+    {
+      "shuffle_idx": 1,
+      "csp_status": "BOUNDED_TIMEOUT_UNKNOWN",
+      "nodes": 60001,
+      "elapsed_sec": 0.543
+    },
+    {
+      "shuffle_idx": 1,
+      "csp_status": "BOUNDED_TIMEOUT_UNKNOWN",
+      "nodes": 60001,
+      "elapsed_sec": 0.556
+    },
+    {
+      "shuffle_idx": 2,
+      "csp_status": "BOUNDED_TIMEOUT_UNKNOWN",
+      "nodes": 52224,
+      "elapsed_sec": 2.015
+    },
+    {
+      "shuffle_idx": 2,
+      "csp_status": "BOUNDED_TIMEOUT_UNKNOWN",
+      "nodes": 49152,
+      "elapsed_sec": 2.01
+    },
+    {
+      "shuffle_idx": 2,
+      "csp_status": "BOUNDED_TIMEOUT_UNKNOWN",
+      "nodes": 40960,
+      "elapsed_sec": 2.011
+    }
+  ],
+  "honest_interpretation": "Direct pi_13 Pivot-CSP verifies exact Z_6 recovery, but at Z_26 (13!^2 / 156 ~ 2.5e17 coupled pi_13 states per pi_2) the 60k-150k node budget times out on BOTH planted Z_26 positives and K4/shuffles -> honestly labeled BOUNDED_TIMEOUT_UNKNOWN."
+}

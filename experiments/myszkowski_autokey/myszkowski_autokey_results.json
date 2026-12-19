@@ -1,0 +1,177 @@
+{
+  "prior_overlap_note": "Strictly excludes all no-tie columnar permutations (exact_autokey_columns, H09) and all-equal identity baseline (also noted in myszkowski_recovery).",
+  "n_tied_keywords_L4_to_L16": 135585,
+  "n_notie_excluded": 33858,
+  "synthetic_blind_controls": {
+    "control1_APPARATUS_pt_vig_KRY_SubTrans_fwd": [
+      {
+        "keyword": "APPARATUS",
+        "L": 9,
+        "alphabet": "KRYPTOS",
+        "ak_type": "pt",
+        "mode": "vig",
+        "order": "Sub->Trans",
+        "dir": "fwd",
+        "bc_hits": 11,
+        "ene_hits": 13,
+        "total_24": 24
+      }
+    ],
+    "control2_APPARATUS_ct_beau_STD_TransSub_inv": [
+      {
+        "keyword": "APPARATUS",
+        "L": 9,
+        "alphabet": "STD",
+        "ak_type": "ct",
+        "mode": "beau",
+        "order": "Trans->Sub",
+        "dir": "inv",
+        "bc_hits": 11,
+        "ene_hits": 13,
+        "total_24": 24
+      }
+    ]
+  },
+  "k4_same_keyword_coupled_48_settings": {
+    "total_exact_evaluations": 6508080,
+    "max_bc_hits": 6,
+    "max_joint_24_hits": 8,
+    "exact_24_hits_count": 0,
+    "exact_24_hits": [],
+    "top10_bc_selected": [
+      {
+        "keyword": "PROSOPOGRAPHIES",
+        "L": 15,
+        "alphabet": "KRYPTOS",
+        "ak_type": "pt",
+        "mode": "var",
+        "order": "Sub->Trans",
+        "dir": "inv",
+        "bc_hits": 6,
+        "ene_hits": 2,
+        "total_24": 8
+      },
+      {
+        "keyword": "LAICISM",
+        "L": 7,
+        "alphabet": "STD",
+        "ak_type": "pt",
+        "mode": "vig",
+        "order": "Sub->Trans",
+        "dir": "fwd",
+        "bc_hits": 6,
+        "ene_hits": 1,
+        "total_24": 7
+      },
+      {
+        "keyword": "PERSECUTED",
+        "L": 10,
+        "alphabet": "STD",
+        "ak_type": "pt",
+        "mode": "vig",
+        "order": "Sub->Trans",
+        "dir": "inv",
+        "bc_hits": 6,
+        "ene_hits": 1,
+        "total_24": 7
+      },
+      {
+        "keyword": "BASICS",
+        "L": 6,
+        "alphabet": "STD",
+        "ak_type": "pt",
+        "mode": "var",
+        "order": "Sub->Trans",
+        "dir": "inv",
+        "bc_hits": 6,
+        "ene_hits": 0,
+        "total_24": 6
+      },
+      {
+        "keyword": "DEICTIC",
+        "L": 7,
+        "alphabet": "KRYPTOS",
+        "ak_type": "ct",
+        "mode": "vig",
+        "order": "Trans->Sub",
+        "dir": "fwd",
+        "bc_hits": 5,
+        "ene_hits": 2,
+        "total_24": 7
+      },
+      {
+        "keyword": "FORWARD",
+        "L": 7,
+        "alphabet": "KRYPTOS",
+        "ak_type": "ct",
+        "mode": "vig",
+        "order": "Trans->Sub",
+        "dir": "fwd",
+        "bc_hits": 5,
+        "ene_hits": 2,
+        "total_24": 7
+      },
+      {
+        "keyword": "RAPACIOUS",
+        "L": 9,
+        "alphabet": "STD",
+        "ak_type": "pt",
+        "mode": "var",
+        "order": "Trans->Sub",
+        "dir": "inv",
+        "bc_hits": 5,
+        "ene_hits": 2,
+        "total_24": 7
+      },
+      {
+        "keyword": "MOTHERLESS",
+        "L": 10,
+        "alphabet": "KRYPTOS",
+        "ak_type": "ct",
+        "mode": "vig",
+        "order": "Sub->Trans",
+        "dir": "fwd",
+        "bc_hits": 5,
+        "ene_hits": 2,
+        "total_24": 7
+      },
+      {
+        "keyword": "POSSESSORY",
+        "L": 10,
+        "alphabet": "KRYPTOS",
+        "ak_type": "ct",
+        "mode": "vig",
+        "order": "Sub->Trans",
+        "dir": "fwd",
+        "bc_hits": 5,
+        "ene_hits": 2,
+        "total_24": 7
+      },
+      {
+        "keyword": "COCKSUCKERS",
+        "L": 11,
+        "alphabet": "KRYPTOS",
+        "ak_type": "pt",
+        "mode": "var",
+        "order": "Sub->Trans",
+        "dir": "inv",
+        "bc_hits": 5,
+        "ene_hits": 2,
+        "total_24": 7
+      }
+    ]
+  },
+  "k4_unknown_primer_ct_autokey_w7": {
+    "tag": "w7_all_42252_arbitrary_tied",
+    "n_tied_weak_orders": 42252,
+    "total_map_x_setting_checks_covering_all_26_pow_w_primers": 1014048,
+    "exact_24crib_survivors": 0
+  },
+  "k4_unknown_primer_ct_autokey_w8_16": {
+    "tag": "w8_16_all_dict_tied",
+    "n_tied_weak_orders": 103627,
+    "total_map_x_setting_checks_covering_all_26_pow_w_primers": 2487048,
+    "exact_24crib_survivors": 0
+  },
+  "elapsed_seconds": 10.79
+}

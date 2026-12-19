@@ -1,0 +1,90 @@
+{
+  "verified_random_witnesses": {
+    "split_ct_out": {
+      "source_book": "pg120 (Treasure Island, unrelated to K4)",
+      "offset": 55,
+      "key_ene_21_33": "ACCORDANCEWIT",
+      "key_bc_63_73": "GNARRATIVEH",
+      "alpha_in": "EIWCFABGJSHMVLPQUXTONYZKRD",
+      "alpha_out": "GABPCFDKLESVRNZHIJQOYMUWXT",
+      "active_in_letters": 17,
+      "free_in_letters": "FJMPQUXYZ",
+      "active_out_letters": 14,
+      "free_out_letters": "ABCDEHIJOUWX",
+      "nullity_p": 7,
+      "nodes": 44,
+      "verified_reencrypt_24cribs": true
+    },
+    "aca_quag4_pt_out": {
+      "source_book": "pg120 (Treasure Island, unrelated to K4)",
+      "offset": 27,
+      "key_ene_21_33": "NDTOSLOANAMER",
+      "key_bc_63_73": "WHOSECLASSI",
+      "alpha_in": "FMCBDHETISRAJPQNYVOZKUGLXW",
+      "alpha_out": "HIDSCNFGLJMEKPQUBOVAWRXYZT",
+      "active_in_letters": 22,
+      "free_in_letters": "BJUX",
+      "active_out_letters": 13,
+      "free_out_letters": "DFGJMPQUVWXYZ",
+      "nullity_p": 11,
+      "nodes": 1362,
+      "verified_reencrypt_24cribs": true
+    }
+  },
+  "bcsat_unrelated_ene_holdout": {
+    "split_ct_out": {
+      "cases": 20,
+      "total_ene_slots": 260,
+      "mean_feasible_domain": 19.3423,
+      "mean_excluded_domain": 2.9115,
+      "mean_unknown_domain": 3.7462,
+      "forced_slots": 9,
+      "forced_correct": 1,
+      "true_ene_feasible": 184,
+      "true_ene_excluded": 46,
+      "true_ene_unknown": 30,
+      "mean_feasible_by_ene_pos": [
+        20.75,
+        20.05,
+        19.15,
+        20.45,
+        19.45,
+        20.25,
+        15.35,
+        20.5,
+        15.6,
+        19.85,
+        20.85,
+        19.35,
+        19.85
+      ]
+    },
+    "aca_quag4_pt_out": {
+      "cases": 20,
+      "total_ene_slots": 260,
+      "mean_feasible_domain": 19.6962,
+      "mean_excluded_domain": 2.1192,
+      "mean_unknown_domain": 4.1846,
+      "forced_slots": 5,
+      "forced_correct": 1,
+      "true_ene_feasible": 188,
+      "true_ene_excluded": 36,
+      "true_ene_unknown": 36,
+      "mean_feasible_by_ene_pos": [
+        19.95,
+        20.35,
+        20.7,
+        19.05,
+        19.75,
+        20.05,
+        17.5,
+        20.5,
+        16.65,
+        20.6,
+        20.55,
+        20.0,
+        20.4
+      ]
+    }
+  }
+}

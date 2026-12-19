@@ -1,0 +1,1137 @@
+{
+  "column_calibration_3x80": {
+    "primary": {
+      "batch": "primary",
+      "complete_80": true,
+      "n_pairs": 80,
+      "duplicate_pairs": [],
+      "missing_pairs": [],
+      "raw_exact97": {
+        "k": 44,
+        "n": 80,
+        "rate": 0.55,
+        "wilson95_lo": 0.441195,
+        "wilson95_hi": 0.654223
+      },
+      "raw_true_schedule": {
+        "k": 41,
+        "n": 80,
+        "rate": 0.5125,
+        "wilson95_lo": 0.404933,
+        "wilson95_hi": 0.618921
+      },
+      "gates": {
+        "orig_col_gate": {
+          "pos_accept": {
+            "k": 66,
+            "n": 80,
+            "rate": 0.825,
+            "wilson95_lo": 0.727425,
+            "wilson95_hi": 0.892794
+          },
+          "pos_accept_exact97": {
+            "k": 44,
+            "n": 80,
+            "rate": 0.55,
+            "wilson95_lo": 0.441195,
+            "wilson95_hi": 0.654223
+          },
+          "pos_false_decryption_of_all_pos": {
+            "k": 22,
+            "n": 80,
+            "rate": 0.275,
+            "wilson95_lo": 0.189178,
+            "wilson95_hi": 0.381441
+          },
+          "pos_false_decryption_given_gate_accept": {
+            "k": 22,
+            "n": 66,
+            "rate": 0.333333,
+            "wilson95_lo": 0.231564,
+            "wilson95_hi": 0.453437
+          },
+          "pos_false_decryption_hidden73_values": [
+            2,
+            8,
+            15,
+            19,
+            20,
+            24,
+            25,
+            27,
+            29,
+            29,
+            32,
+            32,
+            33,
+            35,
+            37,
+            51,
+            55,
+            55,
+            63,
+            64,
+            64,
+            65
+          ],
+          "pos_false_decryption_pair_ids": [
+            "pair_02",
+            "pair_06",
+            "pair_07",
+            "pair_08",
+            "pair_13",
+            "pair_15",
+            "pair_21",
+            "pair_33",
+            "pair_35",
+            "pair_38",
+            "pair_41",
+            "pair_44",
+            "pair_50",
+            "pair_51",
+            "pair_59",
+            "pair_60",
+            "pair_61",
+            "pair_64",
+            "pair_70",
+            "pair_74",
+            "pair_75",
+            "pair_76"
+          ],
+          "null_false_positive": {
+            "k": 7,
+            "n": 80,
+            "rate": 0.0875,
+            "wilson95_lo": 0.043032,
+            "wilson95_hi": 0.169768
+          },
+          "null_false_positive_pair_ids": [
+            "pair_10",
+            "pair_13",
+            "pair_24",
+            "pair_37",
+            "pair_57",
+            "pair_72",
+            "pair_75"
+          ]
+        },
+        "fixed_eng73": {
+          "pos_accept": {
+            "k": 56,
+            "n": 80,
+            "rate": 0.7,
+            "wilson95_lo": 0.592318,
+            "wilson95_hi": 0.789354
+          },
+          "pos_accept_exact97": {
+            "k": 43,
+            "n": 80,
+            "rate": 0.5375,
+            "wilson95_lo": 0.429044,
+            "wilson95_hi": 0.64252
+          },
+          "pos_false_decryption_of_all_pos": {
+            "k": 13,
+            "n": 80,
+            "rate": 0.1625,
+            "wilson95_lo": 0.097498,
+            "wilson95_hi": 0.258429
+          },
+          "pos_false_decryption_given_gate_accept": {
+            "k": 13,
+            "n": 56,
+            "rate": 0.232143,
+            "wilson95_lo": 0.140994,
+            "wilson95_hi": 0.357682
+          },
+          "pos_false_decryption_hidden73_values": [
+            24,
+            29,
+            29,
+            32,
+            32,
+            33,
+            35,
+            37,
+            51,
+            55,
+            64,
+            64,
+            65
+          ],
+          "pos_false_decryption_pair_ids": [
+            "pair_02",
+            "pair_06",
+            "pair_07",
+            "pair_15",
+            "pair_44",
+            "pair_50",
+            "pair_59",
+            "pair_60",
+            "pair_61",
+            "pair_64",
+            "pair_70",
+            "pair_74",
+            "pair_76"
+          ],
+          "null_false_positive": {
+            "k": 0,
+            "n": 80,
+            "rate": 0.0,
+            "wilson95_lo": 0.0,
+            "wilson95_hi": 0.045818
+          },
+          "null_false_positive_pair_ids": []
+        },
+        "eng73_only_38": {
+          "pos_accept": {
+            "k": 59,
+            "n": 80,
+            "rate": 0.7375,
+            "wilson95_lo": 0.63181,
+            "wilson95_hi": 0.821426
+          },
+          "pos_accept_exact97": {
+            "k": 43,
+            "n": 80,
+            "rate": 0.5375,
+            "wilson95_lo": 0.429044,
+            "wilson95_hi": 0.64252
+          },
+          "pos_false_decryption_of_all_pos": {
+            "k": 16,
+            "n": 80,
+            "rate": 0.2,
+            "wilson95_lo": 0.127028,
+            "wilson95_hi": 0.300462
+          },
+          "pos_false_decryption_given_gate_accept": {
+            "k": 16,
+            "n": 59,
+            "rate": 0.271186,
+            "wilson95_lo": 0.17437,
+            "wilson95_hi": 0.395978
+          },
+          "pos_false_decryption_hidden73_values": [
+            24,
+            27,
+            29,
+            29,
+            32,
+            32,
+            33,
+            35,
+            37,
+            48,
+            51,
+            55,
+            55,
+            64,
+            64,
+            65
+          ],
+          "pos_false_decryption_pair_ids": [
+            "pair_02",
+            "pair_06",
+            "pair_07",
+            "pair_10",
+            "pair_15",
+            "pair_21",
+            "pair_33",
+            "pair_44",
+            "pair_50",
+            "pair_59",
+            "pair_60",
+            "pair_61",
+            "pair_64",
+            "pair_70",
+            "pair_74",
+            "pair_76"
+          ],
+          "null_false_positive": {
+            "k": 0,
+            "n": 80,
+            "rate": 0.0,
+            "wilson95_lo": 0.0,
+            "wilson95_hi": 0.045818
+          },
+          "null_false_positive_pair_ids": []
+        }
+      },
+      "by_width": {
+        "7x8": {
+          "n": 20,
+          "raw_exact": 17,
+          "f73_pos": 20,
+          "f73_pos_exact97": 17,
+          "f73_pos_wrong_pt": 3,
+          "f73_null": 0,
+          "orig_pos": 20,
+          "orig_null": 1
+        },
+        "8x9": {
+          "n": 20,
+          "raw_exact": 13,
+          "f73_pos": 17,
+          "f73_pos_exact97": 12,
+          "f73_pos_wrong_pt": 5,
+          "f73_null": 0,
+          "orig_pos": 19,
+          "orig_null": 2
+        },
+        "9x10": {
+          "n": 20,
+          "raw_exact": 7,
+          "f73_pos": 9,
+          "f73_pos_exact97": 7,
+          "f73_pos_wrong_pt": 2,
+          "f73_null": 0,
+          "orig_pos": 15,
+          "orig_null": 2
+        },
+        "10x11": {
+          "n": 20,
+          "raw_exact": 7,
+          "f73_pos": 10,
+          "f73_pos_exact97": 7,
+          "f73_pos_wrong_pt": 3,
+          "f73_null": 0,
+          "orig_pos": 12,
+          "orig_null": 2
+        }
+      }
+    },
+    "rep1": {
+      "batch": "rep1",
+      "complete_80": true,
+      "n_pairs": 80,
+      "duplicate_pairs": [],
+      "missing_pairs": [],
+      "raw_exact97": {
+        "k": 34,
+        "n": 80,
+        "rate": 0.425,
+        "wilson95_lo": 0.322566,
+        "wilson95_hi": 0.534307
+      },
+      "raw_true_schedule": {
+        "k": 35,
+        "n": 80,
+        "rate": 0.4375,
+        "wilson95_lo": 0.334139,
+        "wilson95_hi": 0.546589
+      },
+      "gates": {
+        "orig_col_gate": {
+          "pos_accept": {
+            "k": 52,
+            "n": 80,
+            "rate": 0.65,
+            "wilson95_lo": 0.5408,
+            "wilson95_hi": 0.745454
+          },
+          "pos_accept_exact97": {
+            "k": 34,
+            "n": 80,
+            "rate": 0.425,
+            "wilson95_lo": 0.322566,
+            "wilson95_hi": 0.534307
+          },
+          "pos_false_decryption_of_all_pos": {
+            "k": 18,
+            "n": 80,
+            "rate": 0.225,
+            "wilson95_lo": 0.147332,
+            "wilson95_hi": 0.327868
+          },
+          "pos_false_decryption_given_gate_accept": {
+            "k": 18,
+            "n": 52,
+            "rate": 0.346154,
+            "wilson95_lo": 0.23151,
+            "wilson95_hi": 0.481964
+          },
+          "pos_false_decryption_hidden73_values": [
+            15,
+            17,
+            19,
+            24,
+            29,
+            32,
+            32,
+            33,
+            35,
+            37,
+            37,
+            51,
+            55,
+            55,
+            63,
+            64,
+            64,
+            65
+          ],
+          "pos_false_decryption_pair_ids": [
+            "pair_02",
+            "pair_06",
+            "pair_07",
+            "pair_08",
+            "pair_13",
+            "pair_15",
+            "pair_21",
+            "pair_33",
+            "pair_38",
+            "pair_41",
+            "pair_44",
+            "pair_59",
+            "pair_60",
+            "pair_61",
+            "pair_64",
+            "pair_70",
+            "pair_74",
+            "pair_76"
+          ],
+          "null_false_positive": {
+            "k": 2,
+            "n": 80,
+            "rate": 0.025,
+            "wilson95_lo": 0.006883,
+            "wilson95_hi": 0.086644
+          },
+          "null_false_positive_pair_ids": [
+            "pair_37",
+            "pair_60"
+          ]
+        },
+        "fixed_eng73": {
+          "pos_accept": {
+            "k": 47,
+            "n": 80,
+            "rate": 0.5875,
+            "wilson95_lo": 0.47804,
+            "wilson95_hi": 0.688941
+          },
+          "pos_accept_exact97": {
+            "k": 34,
+            "n": 80,
+            "rate": 0.425,
+            "wilson95_lo": 0.322566,
+            "wilson95_hi": 0.534307
+          },
+          "pos_false_decryption_of_all_pos": {
+            "k": 13,
+            "n": 80,
+            "rate": 0.1625,
+            "wilson95_lo": 0.097498,
+            "wilson95_hi": 0.258429
+          },
+          "pos_false_decryption_given_gate_accept": {
+            "k": 13,
+            "n": 47,
+            "rate": 0.276596,
+            "wilson95_lo": 0.169366,
+            "wilson95_hi": 0.417586
+          },
+          "pos_false_decryption_hidden73_values": [
+            24,
+            29,
+            32,
+            32,
+            33,
+            35,
+            37,
+            37,
+            51,
+            55,
+            64,
+            64,
+            65
+          ],
+          "pos_false_decryption_pair_ids": [
+            "pair_02",
+            "pair_06",
+            "pair_07",
+            "pair_15",
+            "pair_33",
+            "pair_44",
+            "pair_59",
+            "pair_60",
+            "pair_61",
+            "pair_64",
+            "pair_70",
+            "pair_74",
+            "pair_76"
+          ],
+          "null_false_positive": {
+            "k": 0,
+            "n": 80,
+            "rate": 0.0,
+            "wilson95_lo": 0.0,
+            "wilson95_hi": 0.045818
+          },
+          "null_false_positive_pair_ids": []
+        },
+        "eng73_only_38": {
+          "pos_accept": {
+            "k": 51,
+            "n": 80,
+            "rate": 0.6375,
+            "wilson95_lo": 0.528108,
+            "wilson95_hi": 0.734292
+          },
+          "pos_accept_exact97": {
+            "k": 34,
+            "n": 80,
+            "rate": 0.425,
+            "wilson95_lo": 0.322566,
+            "wilson95_hi": 0.534307
+          },
+          "pos_false_decryption_of_all_pos": {
+            "k": 17,
+            "n": 80,
+            "rate": 0.2125,
+            "wilson95_lo": 0.137124,
+            "wilson95_hi": 0.314222
+          },
+          "pos_false_decryption_given_gate_accept": {
+            "k": 17,
+            "n": 51,
+            "rate": 0.333333,
+            "wilson95_lo": 0.219699,
+            "wilson95_hi": 0.470316
+          },
+          "pos_false_decryption_hidden73_values": [
+            13,
+            24,
+            28,
+            29,
+            32,
+            32,
+            33,
+            35,
+            37,
+            37,
+            41,
+            51,
+            55,
+            55,
+            64,
+            64,
+            65
+          ],
+          "pos_false_decryption_pair_ids": [
+            "pair_02",
+            "pair_06",
+            "pair_07",
+            "pair_15",
+            "pair_21",
+            "pair_33",
+            "pair_44",
+            "pair_50",
+            "pair_51",
+            "pair_56",
+            "pair_59",
+            "pair_60",
+            "pair_61",
+            "pair_64",
+            "pair_70",
+            "pair_74",
+            "pair_76"
+          ],
+          "null_false_positive": {
+            "k": 0,
+            "n": 80,
+            "rate": 0.0,
+            "wilson95_lo": 0.0,
+            "wilson95_hi": 0.045818
+          },
+          "null_false_positive_pair_ids": []
+        }
+      },
+      "by_width": {
+        "7x8": {
+          "n": 20,
+          "raw_exact": 16,
+          "f73_pos": 19,
+          "f73_pos_exact97": 16,
+          "f73_pos_wrong_pt": 3,
+          "f73_null": 0,
+          "orig_pos": 19,
+          "orig_null": 0
+        },
+        "8x9": {
+          "n": 20,
+          "raw_exact": 10,
+          "f73_pos": 15,
+          "f73_pos_exact97": 10,
+          "f73_pos_wrong_pt": 5,
+          "f73_null": 0,
+          "orig_pos": 16,
+          "orig_null": 2
+        },
+        "9x10": {
+          "n": 20,
+          "raw_exact": 3,
+          "f73_pos": 5,
+          "f73_pos_exact97": 3,
+          "f73_pos_wrong_pt": 2,
+          "f73_null": 0,
+          "orig_pos": 8,
+          "orig_null": 0
+        },
+        "10x11": {
+          "n": 20,
+          "raw_exact": 5,
+          "f73_pos": 8,
+          "f73_pos_exact97": 5,
+          "f73_pos_wrong_pt": 3,
+          "f73_null": 0,
+          "orig_pos": 9,
+          "orig_null": 0
+        }
+      }
+    },
+    "rep2": {
+      "batch": "rep2",
+      "complete_80": true,
+      "n_pairs": 80,
+      "duplicate_pairs": [],
+      "missing_pairs": [],
+      "raw_exact97": {
+        "k": 31,
+        "n": 80,
+        "rate": 0.3875,
+        "wilson95_lo": 0.288246,
+        "wilson95_hi": 0.497063
+      },
+      "raw_true_schedule": {
+        "k": 27,
+        "n": 80,
+        "rate": 0.3375,
+        "wilson95_lo": 0.243456,
+        "wilson95_hi": 0.446435
+      },
+      "gates": {
+        "orig_col_gate": {
+          "pos_accept": {
+            "k": 50,
+            "n": 80,
+            "rate": 0.625,
+            "wilson95_lo": 0.515487,
+            "wilson95_hi": 0.723058
+          },
+          "pos_accept_exact97": {
+            "k": 31,
+            "n": 80,
+            "rate": 0.3875,
+            "wilson95_lo": 0.288246,
+            "wilson95_hi": 0.497063
+          },
+          "pos_false_decryption_of_all_pos": {
+            "k": 19,
+            "n": 80,
+            "rate": 0.2375,
+            "wilson95_lo": 0.157647,
+            "wilson95_hi": 0.341408
+          },
+          "pos_false_decryption_given_gate_accept": {
+            "k": 19,
+            "n": 50,
+            "rate": 0.38,
+            "wilson95_lo": 0.258628,
+            "wilson95_hi": 0.518496
+          },
+          "pos_false_decryption_hidden73_values": [
+            2,
+            18,
+            20,
+            24,
+            25,
+            29,
+            32,
+            32,
+            33,
+            35,
+            37,
+            37,
+            51,
+            55,
+            55,
+            63,
+            64,
+            64,
+            65
+          ],
+          "pos_false_decryption_pair_ids": [
+            "pair_02",
+            "pair_06",
+            "pair_07",
+            "pair_13",
+            "pair_15",
+            "pair_21",
+            "pair_30",
+            "pair_33",
+            "pair_35",
+            "pair_41",
+            "pair_44",
+            "pair_50",
+            "pair_59",
+            "pair_60",
+            "pair_61",
+            "pair_64",
+            "pair_70",
+            "pair_74",
+            "pair_76"
+          ],
+          "null_false_positive": {
+            "k": 1,
+            "n": 80,
+            "rate": 0.0125,
+            "wilson95_lo": 0.00221,
+            "wilson95_hi": 0.067463
+          },
+          "null_false_positive_pair_ids": [
+            "pair_23"
+          ]
+        },
+        "fixed_eng73": {
+          "pos_accept": {
+            "k": 43,
+            "n": 80,
+            "rate": 0.5375,
+            "wilson95_lo": 0.429044,
+            "wilson95_hi": 0.64252
+          },
+          "pos_accept_exact97": {
+            "k": 30,
+            "n": 80,
+            "rate": 0.375,
+            "wilson95_lo": 0.276942,
+            "wilson95_hi": 0.484513
+          },
+          "pos_false_decryption_of_all_pos": {
+            "k": 13,
+            "n": 80,
+            "rate": 0.1625,
+            "wilson95_lo": 0.097498,
+            "wilson95_hi": 0.258429
+          },
+          "pos_false_decryption_given_gate_accept": {
+            "k": 13,
+            "n": 43,
+            "rate": 0.302326,
+            "wilson95_lo": 0.18602,
+            "wilson95_hi": 0.451054
+          },
+          "pos_false_decryption_hidden73_values": [
+            24,
+            29,
+            32,
+            32,
+            33,
+            35,
+            37,
+            37,
+            51,
+            55,
+            64,
+            64,
+            65
+          ],
+          "pos_false_decryption_pair_ids": [
+            "pair_02",
+            "pair_06",
+            "pair_07",
+            "pair_15",
+            "pair_33",
+            "pair_44",
+            "pair_59",
+            "pair_60",
+            "pair_61",
+            "pair_64",
+            "pair_70",
+            "pair_74",
+            "pair_76"
+          ],
+          "null_false_positive": {
+            "k": 0,
+            "n": 80,
+            "rate": 0.0,
+            "wilson95_lo": 0.0,
+            "wilson95_hi": 0.045818
+          },
+          "null_false_positive_pair_ids": []
+        },
+        "eng73_only_38": {
+          "pos_accept": {
+            "k": 46,
+            "n": 80,
+            "rate": 0.575,
+            "wilson95_lo": 0.465693,
+            "wilson95_hi": 0.677434
+          },
+          "pos_accept_exact97": {
+            "k": 30,
+            "n": 80,
+            "rate": 0.375,
+            "wilson95_lo": 0.276942,
+            "wilson95_hi": 0.484513
+          },
+          "pos_false_decryption_of_all_pos": {
+            "k": 16,
+            "n": 80,
+            "rate": 0.2,
+            "wilson95_lo": 0.127028,
+            "wilson95_hi": 0.300462
+          },
+          "pos_false_decryption_given_gate_accept": {
+            "k": 16,
+            "n": 46,
+            "rate": 0.347826,
+            "wilson95_lo": 0.22681,
+            "wilson95_hi": 0.492299
+          },
+          "pos_false_decryption_hidden73_values": [
+            18,
+            24,
+            29,
+            32,
+            32,
+            33,
+            35,
+            37,
+            37,
+            51,
+            52,
+            55,
+            55,
+            64,
+            64,
+            65
+          ],
+          "pos_false_decryption_pair_ids": [
+            "pair_02",
+            "pair_06",
+            "pair_07",
+            "pair_15",
+            "pair_21",
+            "pair_33",
+            "pair_44",
+            "pair_50",
+            "pair_59",
+            "pair_60",
+            "pair_61",
+            "pair_64",
+            "pair_70",
+            "pair_74",
+            "pair_76",
+            "pair_79"
+          ],
+          "null_false_positive": {
+            "k": 0,
+            "n": 80,
+            "rate": 0.0,
+            "wilson95_lo": 0.0,
+            "wilson95_hi": 0.045818
+          },
+          "null_false_positive_pair_ids": []
+        }
+      },
+      "by_width": {
+        "7x8": {
+          "n": 20,
+          "raw_exact": 14,
+          "f73_pos": 17,
+          "f73_pos_exact97": 14,
+          "f73_pos_wrong_pt": 3,
+          "f73_null": 0,
+          "orig_pos": 17,
+          "orig_null": 1
+        },
+        "8x9": {
+          "n": 20,
+          "raw_exact": 11,
+          "f73_pos": 15,
+          "f73_pos_exact97": 10,
+          "f73_pos_wrong_pt": 5,
+          "f73_null": 0,
+          "orig_pos": 17,
+          "orig_null": 0
+        },
+        "9x10": {
+          "n": 20,
+          "raw_exact": 4,
+          "f73_pos": 6,
+          "f73_pos_exact97": 4,
+          "f73_pos_wrong_pt": 2,
+          "f73_null": 0,
+          "orig_pos": 11,
+          "orig_null": 0
+        },
+        "10x11": {
+          "n": 20,
+          "raw_exact": 2,
+          "f73_pos": 5,
+          "f73_pos_exact97": 2,
+          "f73_pos_wrong_pt": 3,
+          "f73_null": 0,
+          "orig_pos": 5,
+          "orig_null": 0
+        }
+      }
+    }
+  },
+  "official_summary_files_present": [
+    "per_pair_details.json",
+    "summary.json"
+  ],
+  "actual_crib_power_32": {
+    "n_pairs": 32,
+    "raw_exact97": {
+      "k": 17,
+      "n": 32,
+      "rate": 0.53125,
+      "wilson95_lo": 0.364495,
+      "wilson95_hi": 0.691306
+    },
+    "gates": {
+      "orig_col_gate": {
+        "pos_accept": {
+          "k": 24,
+          "n": 32,
+          "rate": 0.75,
+          "wilson95_lo": 0.578934,
+          "wilson95_hi": 0.867476
+        },
+        "pos_accept_exact97": {
+          "k": 17,
+          "n": 32,
+          "rate": 0.53125,
+          "wilson95_lo": 0.364495,
+          "wilson95_hi": 0.691306
+        },
+        "pos_false_decryption_of_all_pos": {
+          "k": 7,
+          "n": 32,
+          "rate": 0.21875,
+          "wilson95_lo": 0.110238,
+          "wilson95_hi": 0.38755
+        },
+        "pos_false_decryption_given_gate_accept": {
+          "k": 7,
+          "n": 24,
+          "rate": 0.291667,
+          "wilson95_lo": 0.149146,
+          "wilson95_hi": 0.491677
+        },
+        "pos_false_decryption_hidden73_values": [
+          13,
+          15,
+          21,
+          33,
+          37,
+          44,
+          54
+        ],
+        "null_false_positive": {
+          "k": 1,
+          "n": 32,
+          "rate": 0.03125,
+          "wilson95_lo": 0.005538,
+          "wilson95_hi": 0.157443
+        }
+      },
+      "fixed_eng73": {
+        "pos_accept": {
+          "k": 22,
+          "n": 32,
+          "rate": 0.6875,
+          "wilson95_lo": 0.514333,
+          "wilson95_hi": 0.820475
+        },
+        "pos_accept_exact97": {
+          "k": 17,
+          "n": 32,
+          "rate": 0.53125,
+          "wilson95_lo": 0.364495,
+          "wilson95_hi": 0.691306
+        },
+        "pos_false_decryption_of_all_pos": {
+          "k": 5,
+          "n": 32,
+          "rate": 0.15625,
+          "wilson95_lo": 0.068644,
+          "wilson95_hi": 0.317541
+        },
+        "pos_false_decryption_given_gate_accept": {
+          "k": 5,
+          "n": 22,
+          "rate": 0.227273,
+          "wilson95_lo": 0.10123,
+          "wilson95_hi": 0.4344
+        },
+        "pos_false_decryption_hidden73_values": [
+          21,
+          33,
+          37,
+          44,
+          54
+        ],
+        "null_false_positive": {
+          "k": 0,
+          "n": 32,
+          "rate": 0.0,
+          "wilson95_lo": 0.0,
+          "wilson95_hi": 0.107179
+        }
+      },
+      "eng73_only_38": {
+        "pos_accept": {
+          "k": 23,
+          "n": 32,
+          "rate": 0.71875,
+          "wilson95_lo": 0.546255,
+          "wilson95_hi": 0.844354
+        },
+        "pos_accept_exact97": {
+          "k": 17,
+          "n": 32,
+          "rate": 0.53125,
+          "wilson95_lo": 0.364495,
+          "wilson95_hi": 0.691306
+        },
+        "pos_false_decryption_of_all_pos": {
+          "k": 6,
+          "n": 32,
+          "rate": 0.1875,
+          "wilson95_lo": 0.088895,
+          "wilson95_hi": 0.353092
+        },
+        "pos_false_decryption_given_gate_accept": {
+          "k": 6,
+          "n": 23,
+          "rate": 0.26087,
+          "wilson95_lo": 0.125486,
+          "wilson95_hi": 0.4647
+        },
+        "pos_false_decryption_hidden73_values": [
+          15,
+          21,
+          33,
+          37,
+          44,
+          54
+        ],
+        "null_false_positive": {
+          "k": 0,
+          "n": 32,
+          "rate": 0.0,
+          "wilson95_lo": 0.0,
+          "wilson95_hi": 0.107179
+        }
+      }
+    }
+  },
+  "real_k4_and_40_shuffles": {
+    "n_k4_runs": 3,
+    "k4_any_gate_passed": false,
+    "all_recorded_gates_match_recomputed": true,
+    "per_run": [
+      {
+        "batch": "primary",
+        "raw_score": 20,
+        "raw_eng73": 16.6248,
+        "raw_bg73": -7.6625,
+        "raw_ioc73": 0.0411,
+        "gates_recomputed": {
+          "orig_col_gate": false,
+          "fixed_eng73": false,
+          "eng73_only_38": false
+        },
+        "gates_recorded": {
+          "orig_col_gate": false,
+          "fixed_eng73": false,
+          "eng73_only_38": false,
+          "any_gate_passed": false
+        },
+        "gates_match": true
+      },
+      {
+        "batch": "rep1",
+        "raw_score": 21,
+        "raw_eng73": 17.6281,
+        "raw_bg73": -7.5586,
+        "raw_ioc73": 0.0396,
+        "gates_recomputed": {
+          "orig_col_gate": false,
+          "fixed_eng73": false,
+          "eng73_only_38": false
+        },
+        "gates_recorded": {
+          "orig_col_gate": false,
+          "fixed_eng73": false,
+          "eng73_only_38": false,
+          "any_gate_passed": false
+        },
+        "gates_match": true
+      },
+      {
+        "batch": "rep2",
+        "raw_score": 20,
+        "raw_eng73": 22.0944,
+        "raw_bg73": -7.2626,
+        "raw_ioc73": 0.0453,
+        "gates_recomputed": {
+          "orig_col_gate": false,
+          "fixed_eng73": false,
+          "eng73_only_38": false
+        },
+        "gates_recorded": {
+          "orig_col_gate": false,
+          "fixed_eng73": false,
+          "eng73_only_38": false,
+          "any_gate_passed": false
+        },
+        "gates_match": true
+      }
+    ],
+    "k4_shuffles_40": {
+      "n_independent_trials": 40,
+      "any_across_3_seeds": {
+        "orig_col_gate": {
+          "k": 4,
+          "n": 40,
+          "rate": 0.1,
+          "wilson95_lo": 0.03958,
+          "wilson95_hi": 0.230518
+        },
+        "fixed_eng73": {
+          "k": 0,
+          "n": 40,
+          "rate": 0.0,
+          "wilson95_lo": 0.0,
+          "wilson95_hi": 0.087622
+        },
+        "eng73_only_38": {
+          "k": 0,
+          "n": 40,
+          "rate": 0.0,
+          "wilson95_lo": 0.0,
+          "wilson95_hi": 0.087622
+        }
+      }
+    }
+  },
+  "exact_solver_union_snapshot": {
+    "canonical": {
+      "SAT": 0,
+      "UNSAT": 504,
+      "UNKNOWN": 8
+    },
+    "full": {
+      "SAT": 0,
+      "UNSAT": 756,
+      "UNKNOWN": 12
+    }
+  }
+}

@@ -1,0 +1,645 @@
+{
+  "experiment": "ciphertext_error_autokey_columns",
+  "threads_used": 4,
+  "total_elapsed_sec": 184.08,
+  "scope": {
+    "base_w_range": [
+      2,
+      14
+    ],
+    "one_error_w_range": [
+      2,
+      12
+    ],
+    "l_range": [
+      1,
+      12
+    ],
+    "settings_per_w_l": 48,
+    "error_kinds": {
+      "base": 1,
+      "ct_sub": 97,
+      "pt_sub": 24,
+      "del": 294,
+      "ins": 291,
+      "total_variants": 707
+    },
+    "node_cap_per_job": 100000000
+  },
+  "small_modulus_oracle": {
+    "checks": 2448,
+    "discrepancies": 0,
+    "passed": true
+  },
+  "prior_exact_autokey_columns_crosscheck_w5_12": {
+    "jobs": 4608,
+    "solutions": 0,
+    "capped": 0,
+    "matched_exact": true
+  },
+  "blind_planted_positives": {
+    "n_planted": 20,
+    "recovered_count": 20,
+    "cases": [
+      {
+        "label": "planted_base_1",
+        "kind": "base",
+        "x_true": -1,
+        "shifts_true": [
+          0,
+          0
+        ],
+        "drop_true": -1,
+        "w": 8,
+        "l": 9,
+        "alphabet": "KRYPTOS",
+        "mode": "Beau",
+        "autokey": "PT",
+        "order": "Sub->Trans",
+        "dir": "inv",
+        "elapsed_sec": 0.583,
+        "jobs_with_sol": 1,
+        "rep_witness_unknown_chars_matched": 46,
+        "unknown_chars_total": 73,
+        "recovered_exact_variant_and_setting": true
+      },
+      {
+        "label": "planted_base_2",
+        "kind": "base",
+        "x_true": -1,
+        "shifts_true": [
+          0,
+          0
+        ],
+        "drop_true": -1,
+        "w": 6,
+        "l": 5,
+        "alphabet": "KRYPTOS",
+        "mode": "Vig",
+        "autokey": "CT",
+        "order": "Sub->Trans",
+        "dir": "fwd",
+        "elapsed_sec": 0.5877,
+        "jobs_with_sol": 1,
+        "rep_witness_unknown_chars_matched": 68,
+        "unknown_chars_total": 73,
+        "recovered_exact_variant_and_setting": true
+      },
+      {
+        "label": "planted_base_3",
+        "kind": "base",
+        "x_true": -1,
+        "shifts_true": [
+          0,
+          0
+        ],
+        "drop_true": -1,
+        "w": 6,
+        "l": 5,
+        "alphabet": "KRYPTOS",
+        "mode": "Var",
+        "autokey": "PT",
+        "order": "Trans->Sub",
+        "dir": "inv",
+        "elapsed_sec": 0.589,
+        "jobs_with_sol": 1,
+        "rep_witness_unknown_chars_matched": 73,
+        "unknown_chars_total": 73,
+        "recovered_exact_variant_and_setting": true
+      },
+      {
+        "label": "planted_base_4",
+        "kind": "base",
+        "x_true": -1,
+        "shifts_true": [
+          0,
+          0
+        ],
+        "drop_true": -1,
+        "w": 10,
+        "l": 5,
+        "alphabet": "KRYPTOS",
+        "mode": "Beau",
+        "autokey": "CT",
+        "order": "Trans->Sub",
+        "dir": "fwd",
+        "elapsed_sec": 0.5792,
+        "jobs_with_sol": 1,
+        "rep_witness_unknown_chars_matched": 69,
+        "unknown_chars_total": 73,
+        "recovered_exact_variant_and_setting": true
+      },
+      {
+        "label": "planted_ct_sub_1",
+        "kind": "ct_sub",
+        "x_true": 5,
+        "shifts_true": [
+          0,
+          0
+        ],
+        "drop_true": -1,
+        "w": 8,
+        "l": 7,
+        "alphabet": "KRYPTOS",
+        "mode": "Var",
+        "autokey": "PT",
+        "order": "Sub->Trans",
+        "dir": "inv",
+        "elapsed_sec": 2.1304,
+        "jobs_with_sol": 97,
+        "rep_witness_unknown_chars_matched": 51,
+        "unknown_chars_total": 73,
+        "recovered_exact_variant_and_setting": true
+      },
+      {
+        "label": "planted_ct_sub_2",
+        "kind": "ct_sub",
+        "x_true": 19,
+        "shifts_true": [
+          0,
+          0
+        ],
+        "drop_true": -1,
+        "w": 6,
+        "l": 2,
+        "alphabet": "KRYPTOS",
+        "mode": "Beau",
+        "autokey": "CT",
+        "order": "Sub->Trans",
+        "dir": "fwd",
+        "elapsed_sec": 2.0614,
+        "jobs_with_sol": 97,
+        "rep_witness_unknown_chars_matched": 69,
+        "unknown_chars_total": 73,
+        "recovered_exact_variant_and_setting": true
+      },
+      {
+        "label": "planted_ct_sub_3",
+        "kind": "ct_sub",
+        "x_true": 30,
+        "shifts_true": [
+          0,
+          0
+        ],
+        "drop_true": -1,
+        "w": 11,
+        "l": 2,
+        "alphabet": "KRYPTOS",
+        "mode": "Vig",
+        "autokey": "PT",
+        "order": "Trans->Sub",
+        "dir": "inv",
+        "elapsed_sec": 2.1471,
+        "jobs_with_sol": 3,
+        "rep_witness_unknown_chars_matched": 23,
+        "unknown_chars_total": 73,
+        "recovered_exact_variant_and_setting": true
+      },
+      {
+        "label": "planted_ct_sub_4",
+        "kind": "ct_sub",
+        "x_true": 61,
+        "shifts_true": [
+          0,
+          0
+        ],
+        "drop_true": -1,
+        "w": 10,
+        "l": 2,
+        "alphabet": "KRYPTOS",
+        "mode": "Var",
+        "autokey": "CT",
+        "order": "Trans->Sub",
+        "dir": "fwd",
+        "elapsed_sec": 2.1407,
+        "jobs_with_sol": 2,
+        "rep_witness_unknown_chars_matched": 71,
+        "unknown_chars_total": 73,
+        "recovered_exact_variant_and_setting": true
+      },
+      {
+        "label": "planted_pt_sub_1",
+        "kind": "pt_sub",
+        "x_true": -1,
+        "shifts_true": [
+          0,
+          0
+        ],
+        "drop_true": 6,
+        "w": 9,
+        "l": 3,
+        "alphabet": "KRYPTOS",
+        "mode": "Vig",
+        "autokey": "PT",
+        "order": "Sub->Trans",
+        "dir": "inv",
+        "elapsed_sec": 0.5493,
+        "jobs_with_sol": 1,
+        "rep_witness_unknown_chars_matched": 51,
+        "unknown_chars_total": 73,
+        "recovered_exact_variant_and_setting": true
+      },
+      {
+        "label": "planted_pt_sub_2",
+        "kind": "pt_sub",
+        "x_true": -1,
+        "shifts_true": [
+          0,
+          0
+        ],
+        "drop_true": 6,
+        "w": 10,
+        "l": 7,
+        "alphabet": "KRYPTOS",
+        "mode": "Var",
+        "autokey": "CT",
+        "order": "Sub->Trans",
+        "dir": "fwd",
+        "elapsed_sec": 0.5352,
+        "jobs_with_sol": 1,
+        "rep_witness_unknown_chars_matched": 67,
+        "unknown_chars_total": 73,
+        "recovered_exact_variant_and_setting": true
+      },
+      {
+        "label": "planted_pt_sub_3",
+        "kind": "pt_sub",
+        "x_true": -1,
+        "shifts_true": [
+          0,
+          0
+        ],
+        "drop_true": 13,
+        "w": 9,
+        "l": 6,
+        "alphabet": "KRYPTOS",
+        "mode": "Beau",
+        "autokey": "PT",
+        "order": "Trans->Sub",
+        "dir": "inv",
+        "elapsed_sec": 0.5439,
+        "jobs_with_sol": 24,
+        "rep_witness_unknown_chars_matched": 3,
+        "unknown_chars_total": 73,
+        "recovered_exact_variant_and_setting": true
+      },
+      {
+        "label": "planted_pt_sub_4",
+        "kind": "pt_sub",
+        "x_true": -1,
+        "shifts_true": [
+          0,
+          0
+        ],
+        "drop_true": 16,
+        "w": 6,
+        "l": 6,
+        "alphabet": "KRYPTOS",
+        "mode": "Vig",
+        "autokey": "CT",
+        "order": "Trans->Sub",
+        "dir": "fwd",
+        "elapsed_sec": 0.5685,
+        "jobs_with_sol": 1,
+        "rep_witness_unknown_chars_matched": 70,
+        "unknown_chars_total": 73,
+        "recovered_exact_variant_and_setting": true
+      },
+      {
+        "label": "planted_del_1",
+        "kind": "del",
+        "x_true": 3,
+        "shifts_true": [
+          1,
+          1
+        ],
+        "drop_true": -1,
+        "w": 11,
+        "l": 7,
+        "alphabet": "KRYPTOS",
+        "mode": "Beau",
+        "autokey": "PT",
+        "order": "Sub->Trans",
+        "dir": "inv",
+        "elapsed_sec": 5.651,
+        "jobs_with_sol": 1,
+        "rep_witness_unknown_chars_matched": 54,
+        "unknown_chars_total": 74,
+        "recovered_exact_variant_and_setting": true
+      },
+      {
+        "label": "planted_del_2",
+        "kind": "del",
+        "x_true": 39,
+        "shifts_true": [
+          0,
+          1
+        ],
+        "drop_true": -1,
+        "w": 10,
+        "l": 9,
+        "alphabet": "KRYPTOS",
+        "mode": "Vig",
+        "autokey": "CT",
+        "order": "Sub->Trans",
+        "dir": "fwd",
+        "elapsed_sec": 5.3901,
+        "jobs_with_sol": 5,
+        "rep_witness_unknown_chars_matched": 65,
+        "unknown_chars_total": 74,
+        "recovered_exact_variant_and_setting": true
+      },
+      {
+        "label": "planted_del_3",
+        "kind": "del",
+        "x_true": 96,
+        "shifts_true": [
+          0,
+          0
+        ],
+        "drop_true": -1,
+        "w": 9,
+        "l": 8,
+        "alphabet": "KRYPTOS",
+        "mode": "Var",
+        "autokey": "PT",
+        "order": "Trans->Sub",
+        "dir": "inv",
+        "elapsed_sec": 5.6896,
+        "jobs_with_sol": 9,
+        "rep_witness_unknown_chars_matched": 73,
+        "unknown_chars_total": 74,
+        "recovered_exact_variant_and_setting": true
+      },
+      {
+        "label": "planted_del_4",
+        "kind": "del",
+        "x_true": 9,
+        "shifts_true": [
+          1,
+          1
+        ],
+        "drop_true": -1,
+        "w": 10,
+        "l": 5,
+        "alphabet": "KRYPTOS",
+        "mode": "Beau",
+        "autokey": "CT",
+        "order": "Trans->Sub",
+        "dir": "fwd",
+        "elapsed_sec": 5.5364,
+        "jobs_with_sol": 5,
+        "rep_witness_unknown_chars_matched": 69,
+        "unknown_chars_total": 74,
+        "recovered_exact_variant_and_setting": true
+      },
+      {
+        "label": "planted_ins_1",
+        "kind": "ins",
+        "x_true": 1,
+        "shifts_true": [
+          -1,
+          -1
+        ],
+        "drop_true": -1,
+        "w": 9,
+        "l": 5,
+        "alphabet": "KRYPTOS",
+        "mode": "Var",
+        "autokey": "PT",
+        "order": "Sub->Trans",
+        "dir": "inv",
+        "elapsed_sec": 9.6722,
+        "jobs_with_sol": 6,
+        "rep_witness_unknown_chars_matched": 72,
+        "unknown_chars_total": 72,
+        "recovered_exact_variant_and_setting": true
+      },
+      {
+        "label": "planted_ins_2",
+        "kind": "ins",
+        "x_true": 60,
+        "shifts_true": [
+          0,
+          -1
+        ],
+        "drop_true": -1,
+        "w": 6,
+        "l": 3,
+        "alphabet": "KRYPTOS",
+        "mode": "Beau",
+        "autokey": "CT",
+        "order": "Sub->Trans",
+        "dir": "fwd",
+        "elapsed_sec": 9.6296,
+        "jobs_with_sol": 1,
+        "rep_witness_unknown_chars_matched": 69,
+        "unknown_chars_total": 72,
+        "recovered_exact_variant_and_setting": true
+      },
+      {
+        "label": "planted_ins_3",
+        "kind": "ins",
+        "x_true": 91,
+        "shifts_true": [
+          0,
+          0
+        ],
+        "drop_true": -1,
+        "w": 6,
+        "l": 3,
+        "alphabet": "KRYPTOS",
+        "mode": "Vig",
+        "autokey": "PT",
+        "order": "Trans->Sub",
+        "dir": "inv",
+        "elapsed_sec": 9.822,
+        "jobs_with_sol": 1,
+        "rep_witness_unknown_chars_matched": 26,
+        "unknown_chars_total": 72,
+        "recovered_exact_variant_and_setting": true
+      },
+      {
+        "label": "planted_ins_4",
+        "kind": "ins",
+        "x_true": 9,
+        "shifts_true": [
+          -1,
+          -1
+        ],
+        "drop_true": -1,
+        "w": 11,
+        "l": 6,
+        "alphabet": "KRYPTOS",
+        "mode": "Var",
+        "autokey": "CT",
+        "order": "Trans->Sub",
+        "dir": "fwd",
+        "elapsed_sec": 9.6408,
+        "jobs_with_sol": 3,
+        "rep_witness_unknown_chars_matched": 69,
+        "unknown_chars_total": 72,
+        "recovered_exact_variant_and_setting": true
+      }
+    ]
+  },
+  "k4_and_shuffles_by_kind": {
+    "base": {
+      "total_cells": 156,
+      "identifiable_cells_shuf_lt_0_1": 156,
+      "identifiable_k4_jobs_with_sol": 0,
+      "jobs": 7488,
+      "k4_jobs_with_sol": 0,
+      "k4_total_routes": 0,
+      "k4_capped_jobs": 0,
+      "k4_nodes": 9043350,
+      "shuffle_mean_jobs_with_sol": 0.0,
+      "shuffle_per_run_jobs_with_sol": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "shuffle_mean_total_routes": 0.0,
+      "shuffle_total_capped": 0,
+      "k4_best_unknown_bigram_ll": null,
+      "shuffle_best_unknown_bigram_lls": [
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    "ct_sub": {
+      "total_cells": 132,
+      "identifiable_cells_shuf_lt_0_1": 132,
+      "identifiable_k4_jobs_with_sol": 0,
+      "jobs": 614592,
+      "k4_jobs_with_sol": 0,
+      "k4_total_routes": 0,
+      "k4_capped_jobs": 0,
+      "k4_nodes": 22816060,
+      "shuffle_mean_jobs_with_sol": 0.0,
+      "shuffle_per_run_jobs_with_sol": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "shuffle_mean_total_routes": 0.0,
+      "shuffle_total_capped": 0,
+      "k4_best_unknown_bigram_ll": null,
+      "shuffle_best_unknown_bigram_lls": [
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    "pt_sub": {
+      "total_cells": 132,
+      "identifiable_cells_shuf_lt_0_1": 132,
+      "identifiable_k4_jobs_with_sol": 0,
+      "jobs": 152064,
+      "k4_jobs_with_sol": 0,
+      "k4_total_routes": 0,
+      "k4_capped_jobs": 0,
+      "k4_nodes": 7731705,
+      "shuffle_mean_jobs_with_sol": 0.0,
+      "shuffle_per_run_jobs_with_sol": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "shuffle_mean_total_routes": 0.0,
+      "shuffle_total_capped": 0,
+      "k4_best_unknown_bigram_ll": null,
+      "shuffle_best_unknown_bigram_lls": [
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    "del": {
+      "total_cells": 132,
+      "identifiable_cells_shuf_lt_0_1": 132,
+      "identifiable_k4_jobs_with_sol": 0,
+      "jobs": 1862784,
+      "k4_jobs_with_sol": 0,
+      "k4_total_routes": 0,
+      "k4_capped_jobs": 0,
+      "k4_nodes": 47707464,
+      "shuffle_mean_jobs_with_sol": 0.0,
+      "shuffle_per_run_jobs_with_sol": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "shuffle_mean_total_routes": 0.0,
+      "shuffle_total_capped": 0,
+      "k4_best_unknown_bigram_ll": null,
+      "shuffle_best_unknown_bigram_lls": [
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    "ins": {
+      "total_cells": 132,
+      "identifiable_cells_shuf_lt_0_1": 132,
+      "identifiable_k4_jobs_with_sol": 0,
+      "jobs": 1843776,
+      "k4_jobs_with_sol": 0,
+      "k4_total_routes": 0,
+      "k4_capped_jobs": 0,
+      "k4_nodes": 191520623,
+      "shuffle_mean_jobs_with_sol": 0.0,
+      "shuffle_per_run_jobs_with_sol": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "shuffle_mean_total_routes": 0.0,
+      "shuffle_total_capped": 0,
+      "k4_best_unknown_bigram_ll": null,
+      "shuffle_best_unknown_bigram_lls": [
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    }
+  },
+  "k4_totals": {
+    "jobs": 4480704,
+    "jobs_with_sol": 0,
+    "total_routes": 0,
+    "capped": 0,
+    "nodes": 278819202
+  },
+  "k4_elapsed_sec": 18.1093,
+  "k4_top_verified_solutions": [],
+  "shuffle_top_verified_solutions_per_run": [
+    [],
+    [],
+    [],
+    [],
+    []
+  ],
+  "newly_recovered_k4_letters": 0
+}

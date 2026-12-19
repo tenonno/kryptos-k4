@@ -1,0 +1,14 @@
+{
+  "total_calibration_schedules_verified": 768,
+  "unique_non_redundant_solver_settings": 512,
+  "all_768_schedules_mapped_exact": true,
+  "operator_mapping_summary": {
+    "invert=True": "w1=w_a, w2=w_b, dir=fwd_fwd (T1=E_{w_a,order_a}, T2=E_{w_b,order_b})",
+    "invert=False": "w1=w_b, w2=w_a, dir=inv_inv (T1=D_{w_b,order_b}, T2=D_{w_a,order_a})",
+    "sub_on_ct=False": "layer=S_T1_T2 (key residue = plaintext index u mod p)",
+    "sub_on_ct=True": "layer=T1_T2_S (key residue = ciphertext index z mod p)",
+    "mode=0 (Vig) & mode=2 (Var)": "solver_mode=0 (Vig), via K_vig = -K_var mod 26",
+    "mode=1 (Beau)": "solver_mode=1 (Beau)"
+  },
+  "gaps_in_768_mapping": []
+}

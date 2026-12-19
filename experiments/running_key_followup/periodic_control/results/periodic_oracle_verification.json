@@ -1,0 +1,25 @@
+{
+  "verified_at_utc": "2026-12-07T00:33:20.219404+00:00",
+  "test1_bruteforce_A4_N10": {
+    "cases_checked": 30,
+    "max_log_p_err": 3.553e-15,
+    "max_marginal_err": 5.551e-16
+  },
+  "test2_near_N_degeneracy_theorem_A4_N7": {
+    "H_PER_pN_english_vs_H_RK_max_err": 1.776e-15,
+    "H_PER_pN_uniform_vs_H_NULL_max_err": 0.0
+  },
+  "test3_exact_normalization_all_2187_ciphertexts_A3_N7": {
+    "H_PER_english_p1": 1.0,
+    "H_PER_english_p2": 1.0,
+    "H_PER_english_p3": 1.0,
+    "H_PER_english_p4": 1.0,
+    "H_PER_uniform_p1": 1.0,
+    "H_PER_uniform_p2": 1.0,
+    "H_PER_uniform_p3": 1.0,
+    "H_PER_uniform_p4": 1.0,
+    "H_PER_RESET_english_p1": 1.0,
+    "H_PER_RESET_english_p2": 1.0
+  },
+  "all_checks_passed": true
+}

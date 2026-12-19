@@ -1,0 +1,61 @@
+{
+  "protocol_version": "3.0",
+  "study_name": "w10x11_inv1_p7_12_closure",
+  "scope": "Remaining (10, 11) invert=True for P=7..12 ONLY (48 canonical settings = 72 full-grid schedules; W1011_T2 = KRYPTOS Vig P=7 sub_on_ct=False already certified UNSAT earlier, 47 remaining). P=5 and P=6 are explicitly excluded to avoid duplicating the other worker.",
+  "optimizations": [
+    "Zero-allocation stack-only inner loops (ColBGroup fixed stack arrays)",
+    "Shared order_a -> by_col_b[11] computation across all 8 canonical settings per period",
+    "Precomputed L1-resident shift_tbl[24][97]",
+    "Exact within-column self-consistency u128 bitmask pruning over the 29 reachable offsets of w2=11 (valid_off[col_b] == 0 or empty rank union prunes order_a at 0 nodes)",
+    "Resumable 90-shard (prefix pair (a0,a1) of 10!) JSONL checkpoints under p7_12_checkpoints/",
+    "2-thread shard parallelism (<= 2 cores)"
+  ],
+  "planned_validation_controls": [
+    {
+      "val_id": "VAL_P7_STD_VIG_SUB0",
+      "w1": 10, "w2": 11, "invert": true, "alphabet": "STD", "mode": 0, "period": 7, "sub_on_ct": false,
+      "special_property": "standard_planted_control"
+    },
+    {
+      "val_id": "VAL_P7_KRY_BEAU_SUB1",
+      "w1": 10, "w2": 11, "invert": true, "alphabet": "KRYPTOS", "mode": 1, "period": 7, "sub_on_ct": true,
+      "special_property": "standard_planted_control"
+    },
+    {
+      "val_id": "VAL_P10_KRY_VIG_SUB0_RAGGED_SINGLETON",
+      "w1": 10, "w2": 11, "invert": true, "alphabet": "KRYPTOS", "mode": 0, "period": 10, "sub_on_ct": false,
+      "special_property": "deliberately_engineered_repeated_crib_and_ragged_singleton_collision: crib uses K4 repeated letters (EASTNORTHEAST+BERLINCLOCK), planted (order_a, order_b) places exactly 1 crib (singleton) in a ragged short column (col 9 or 10, len 8) of w2=11 whose key slot collides with another crib in a different column, AND another column has an internal repeated-slot collision"
+    },
+    {
+      "val_id": "VAL_P10_STD_BEAU_SUB1",
+      "w1": 10, "w2": 11, "invert": true, "alphabet": "STD", "mode": 1, "period": 10, "sub_on_ct": true,
+      "special_property": "standard_planted_control"
+    },
+    {
+      "val_id": "VAL_P12_STD_VIG_SUB1",
+      "w1": 10, "w2": 11, "invert": true, "alphabet": "STD", "mode": 0, "period": 12, "sub_on_ct": true,
+      "special_property": "standard_planted_control"
+    },
+    {
+      "val_id": "VAL_P12_KRY_BEAU_SUB0",
+      "w1": 10, "w2": 11, "invert": true, "alphabet": "KRYPTOS", "mode": 1, "period": 12, "sub_on_ct": false,
+      "special_property": "standard_planted_control"
+    }
+  ],
+  "validation_seed": 2026120901,
+  "k4_execution_plan": {
+    "periods_in_order": [7, 8, 9, 10, 11, 12],
+    "threads": 2,
+    "global_budget_sec": 3600,
+    "per_period_soft_cap_sec": {
+      "7": 600,
+      "8": 600,
+      "9": 600,
+      "10": 600,
+      "11": 600,
+      "12": 600
+    },
+    "resumable_checkpoint_dir": "experiments/column_constraint_crosscheck/p7_12_checkpoints",
+    "status_semantics": "UNSAT strictly requires 90/90 shards completed with 0 witnesses; any <90/90 is strictly UNKNOWN with exact shard coverage."
+  }
+}

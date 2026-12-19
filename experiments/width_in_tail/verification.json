@@ -1,0 +1,1593 @@
+{
+  "counts": {
+    "witnesses": 17756,
+    "contradictions": 15600,
+    "short_checks": 464,
+    "matches": 8507,
+    "secrets": 24,
+    "shuffle": 102,
+    "initially_impossible": 12
+  },
+  "auxiliary": {
+    "first": {
+      "actual": {
+        "test_pt": {
+          "IN": 4,
+          "IN_word": 0,
+          "IN_end97": 0,
+          "IN_inside": 2,
+          "book_holdout": 24,
+          "IN_after_holdout": 20
+        },
+        "test_key": {
+          "IN": 3,
+          "IN_word": 0,
+          "IN_end97": 1,
+          "IN_inside": 2,
+          "book_holdout": 24,
+          "IN_after_holdout": 0
+        }
+      },
+      "test_pt_in": {
+        "test_pt": {
+          "IN": 1,
+          "IN_word": 0,
+          "IN_end97": 0,
+          "IN_inside": 1,
+          "book_holdout": 23,
+          "IN_after_holdout": 23
+        },
+        "test_key": {
+          "book_holdout": 0,
+          "IN_after_holdout": 0
+        }
+      },
+      "test_pt_in_shuffle": {
+        "test_pt": {
+          "book_holdout": 0,
+          "IN_after_holdout": 0
+        },
+        "test_key": {
+          "book_holdout": 0,
+          "IN_after_holdout": 0
+        }
+      },
+      "test_pt_other": {
+        "test_pt": {
+          "IN": 2,
+          "IN_word": 0,
+          "IN_end97": 0,
+          "IN_inside": 2,
+          "book_holdout": 24,
+          "IN_after_holdout": 0
+        },
+        "test_key": {
+          "IN": 4,
+          "IN_word": 0,
+          "IN_end97": 0,
+          "IN_inside": 4,
+          "book_holdout": 24,
+          "IN_after_holdout": 0
+        }
+      },
+      "test_key_in": {
+        "test_pt": {
+          "book_holdout": 0,
+          "IN_after_holdout": 0
+        },
+        "test_key": {
+          "IN": 1,
+          "IN_word": 0,
+          "IN_end97": 0,
+          "IN_inside": 1,
+          "book_holdout": 23,
+          "IN_after_holdout": 23
+        }
+      },
+      "test_key_in_shuffle": {
+        "test_pt": {
+          "book_holdout": 0,
+          "IN_after_holdout": 0
+        },
+        "test_key": {
+          "book_holdout": 0,
+          "IN_after_holdout": 0
+        }
+      },
+      "test_key_other": {
+        "test_pt": {
+          "book_holdout": 0,
+          "IN_after_holdout": 0
+        },
+        "test_key": {
+          "book_holdout": 23,
+          "IN_after_holdout": 0
+        }
+      },
+      "test_key_other_shuffle": {
+        "test_pt": {
+          "book_holdout": 0,
+          "IN_after_holdout": 0
+        },
+        "test_key": {
+          "book_holdout": 0,
+          "IN_after_holdout": 0
+        }
+      },
+      "actual_shuffle1": {
+        "test_pt": {
+          "IN": 5,
+          "IN_word": 2,
+          "IN_end97": 1,
+          "IN_inside": 3,
+          "book_holdout": 24,
+          "IN_after_holdout": 0
+        },
+        "test_key": {
+          "IN": 14,
+          "IN_word": 2,
+          "IN_end97": 1,
+          "IN_inside": 11,
+          "book_holdout": 24,
+          "IN_after_holdout": 24
+        }
+      },
+      "actual_shuffle2": {
+        "test_pt": {
+          "book_holdout": 24,
+          "IN_after_holdout": 0
+        },
+        "test_key": {
+          "IN": 6,
+          "IN_word": 0,
+          "IN_end97": 3,
+          "IN_inside": 5,
+          "book_holdout": 24,
+          "IN_after_holdout": 1
+        }
+      },
+      "actual_shuffle3": {
+        "test_pt": {
+          "IN": 10,
+          "IN_word": 1,
+          "IN_end97": 1,
+          "IN_inside": 9,
+          "book_holdout": 24,
+          "IN_after_holdout": 0
+        },
+        "test_key": {
+          "IN": 12,
+          "IN_word": 1,
+          "IN_end97": 2,
+          "IN_inside": 10,
+          "book_holdout": 24,
+          "IN_after_holdout": 0
+        }
+      },
+      "actual_shuffle4": {
+        "test_pt": {
+          "IN": 1,
+          "IN_word": 0,
+          "IN_end97": 0,
+          "IN_inside": 1,
+          "book_holdout": 24,
+          "IN_after_holdout": 1
+        },
+        "test_key": {
+          "IN": 2,
+          "IN_word": 0,
+          "IN_end97": 0,
+          "IN_inside": 2,
+          "book_holdout": 24,
+          "IN_after_holdout": 0
+        }
+      },
+      "actual_shuffle5": {
+        "test_pt": {
+          "book_holdout": 24,
+          "IN_after_holdout": 0
+        },
+        "test_key": {
+          "IN": 1,
+          "IN_word": 0,
+          "IN_end97": 0,
+          "IN_inside": 1,
+          "book_holdout": 24,
+          "IN_after_holdout": 0
+        }
+      },
+      "actual_shuffle6": {
+        "test_pt": {
+          "book_holdout": 24,
+          "IN_after_holdout": 0
+        },
+        "test_key": {
+          "book_holdout": 23,
+          "IN_after_holdout": 0
+        }
+      },
+      "actual_shuffle7": {
+        "test_pt": {
+          "IN": 23,
+          "IN_word": 0,
+          "IN_end97": 4,
+          "IN_inside": 18,
+          "book_holdout": 24,
+          "IN_after_holdout": 23
+        },
+        "test_key": {
+          "IN": 5,
+          "IN_word": 0,
+          "IN_end97": 1,
+          "IN_inside": 5,
+          "book_holdout": 24,
+          "IN_after_holdout": 2
+        }
+      },
+      "actual_shuffle8": {
+        "test_pt": {
+          "book_holdout": 24,
+          "IN_after_holdout": 0
+        },
+        "test_key": {
+          "book_holdout": 23,
+          "IN_after_holdout": 0
+        }
+      },
+      "actual_shuffle9": {
+        "test_pt": {
+          "book_holdout": 0,
+          "IN_after_holdout": 0
+        },
+        "test_key": {
+          "book_holdout": 0,
+          "IN_after_holdout": 0
+        }
+      },
+      "test_pt_in2": {
+        "test_pt": {
+          "IN": 1,
+          "IN_word": 0,
+          "IN_end97": 1,
+          "IN_inside": 1,
+          "book_holdout": 23,
+          "IN_after_holdout": 23
+        },
+        "test_key": {
+          "book_holdout": 0,
+          "IN_after_holdout": 0
+        }
+      },
+      "test_pt_in2_shuffle": {
+        "test_pt": {
+          "book_holdout": 0,
+          "IN_after_holdout": 0
+        },
+        "test_key": {
+          "book_holdout": 0,
+          "IN_after_holdout": 0
+        }
+      },
+      "test_pt_other2": {
+        "test_pt": {
+          "book_holdout": 23,
+          "IN_after_holdout": 0
+        },
+        "test_key": {
+          "book_holdout": 24,
+          "IN_after_holdout": 0
+        }
+      },
+      "test_pt_other2_shuffle": {
+        "test_pt": {
+          "book_holdout": 0,
+          "IN_after_holdout": 0
+        },
+        "test_key": {
+          "book_holdout": 24,
+          "IN_after_holdout": 0
+        }
+      },
+      "test_key_in2": {
+        "test_pt": {
+          "book_holdout": 0,
+          "IN_after_holdout": 0
+        },
+        "test_key": {
+          "IN": 1,
+          "IN_word": 0,
+          "IN_end97": 0,
+          "IN_inside": 0,
+          "book_holdout": 23,
+          "IN_after_holdout": 23
+        }
+      },
+      "test_key_in2_shuffle": {
+        "test_pt": {
+          "book_holdout": 0,
+          "IN_after_holdout": 0
+        },
+        "test_key": {
+          "book_holdout": 0,
+          "IN_after_holdout": 0
+        }
+      },
+      "test_key_other2": {
+        "test_pt": {
+          "book_holdout": 23,
+          "IN_after_holdout": 0
+        },
+        "test_key": {
+          "book_holdout": 23,
+          "IN_after_holdout": 0
+        }
+      },
+      "test_key_other2_shuffle": {
+        "test_pt": {
+          "book_holdout": 0,
+          "IN_after_holdout": 0
+        },
+        "test_key": {
+          "book_holdout": 0,
+          "IN_after_holdout": 0
+        }
+      },
+      "test_pt_in3": {
+        "test_pt": {
+          "IN": 1,
+          "IN_word": 0,
+          "IN_end97": 0,
+          "IN_inside": 1,
+          "book_holdout": 23,
+          "IN_after_holdout": 23
+        },
+        "test_key": {
+          "book_holdout": 0,
+          "IN_after_holdout": 0
+        }
+      },
+      "test_pt_in3_shuffle": {
+        "test_pt": {
+          "book_holdout": 0,
+          "IN_after_holdout": 0
+        },
+        "test_key": {
+          "book_holdout": 0,
+          "IN_after_holdout": 0
+        }
+      },
+      "test_pt_other3": {
+        "test_pt": {
+          "book_holdout": 24,
+          "IN_after_holdout": 0
+        },
+        "test_key": {
+          "book_holdout": 24,
+          "IN_after_holdout": 0
+        }
+      },
+      "test_pt_other3_shuffle": {
+        "test_pt": {
+          "book_holdout": 24,
+          "IN_after_holdout": 0
+        },
+        "test_key": {
+          "book_holdout": 24,
+          "IN_after_holdout": 0
+        }
+      },
+      "test_key_in3": {
+        "test_pt": {
+          "book_holdout": 0,
+          "IN_after_holdout": 0
+        },
+        "test_key": {
+          "IN": 1,
+          "IN_word": 0,
+          "IN_end97": 0,
+          "IN_inside": 1,
+          "book_holdout": 23,
+          "IN_after_holdout": 23
+        }
+      },
+      "test_key_in3_shuffle": {
+        "test_pt": {
+          "book_holdout": 0,
+          "IN_after_holdout": 0
+        },
+        "test_key": {
+          "book_holdout": 0,
+          "IN_after_holdout": 0
+        }
+      },
+      "test_key_other3": {
+        "test_pt": {
+          "book_holdout": 0,
+          "IN_after_holdout": 0
+        },
+        "test_key": {
+          "book_holdout": 23,
+          "IN_after_holdout": 0
+        }
+      },
+      "test_key_other3_shuffle": {
+        "test_pt": {
+          "book_holdout": 0,
+          "IN_after_holdout": 0
+        },
+        "test_key": {
+          "book_holdout": 0,
+          "IN_after_holdout": 0
+        }
+      },
+      "actual_shuffle10": {
+        "test_pt": {
+          "IN": 10,
+          "IN_word": 1,
+          "IN_end97": 3,
+          "IN_inside": 6,
+          "book_holdout": 24,
+          "IN_after_holdout": 0
+        },
+        "test_key": {
+          "IN": 10,
+          "IN_word": 2,
+          "IN_end97": 2,
+          "IN_inside": 7,
+          "book_holdout": 24,
+          "IN_after_holdout": 0
+        }
+      },
+      "actual_shuffle12": {
+        "test_pt": {
+          "IN": 7,
+          "IN_word": 0,
+          "IN_end97": 1,
+          "IN_inside": 7,
+          "book_holdout": 24,
+          "IN_after_holdout": 0
+        },
+        "test_key": {
+          "IN": 12,
+          "IN_word": 0,
+          "IN_end97": 5,
+          "IN_inside": 7,
+          "book_holdout": 24,
+          "IN_after_holdout": 24
+        }
+      },
+      "actual_shuffle13": {
+        "test_pt": {
+          "book_holdout": 0,
+          "IN_after_holdout": 0
+        },
+        "test_key": {
+          "book_holdout": 0,
+          "IN_after_holdout": 0
+        }
+      },
+      "actual_shuffle15": {
+        "test_pt": {
+          "book_holdout": 23,
+          "IN_after_holdout": 0
+        },
+        "test_key": {
+          "book_holdout": 24,
+          "IN_after_holdout": 0
+        }
+      },
+      "actual_shuffle16": {
+        "test_pt": {
+          "IN": 14,
+          "IN_word": 0,
+          "IN_end97": 0,
+          "IN_inside": 11,
+          "book_holdout": 24,
+          "IN_after_holdout": 21
+        },
+        "test_key": {
+          "IN": 7,
+          "IN_word": 0,
+          "IN_end97": 0,
+          "IN_inside": 6,
+          "book_holdout": 24,
+          "IN_after_holdout": 6
+        }
+      },
+      "actual_shuffle17": {
+        "test_pt": {
+          "IN": 7,
+          "IN_word": 0,
+          "IN_end97": 1,
+          "IN_inside": 7,
+          "book_holdout": 24,
+          "IN_after_holdout": 0
+        },
+        "test_key": {
+          "IN": 10,
+          "IN_word": 0,
+          "IN_end97": 0,
+          "IN_inside": 9,
+          "book_holdout": 24,
+          "IN_after_holdout": 23
+        }
+      },
+      "actual_shuffle19": {
+        "test_pt": {
+          "book_holdout": 24,
+          "IN_after_holdout": 0
+        },
+        "test_key": {
+          "book_holdout": 24,
+          "IN_after_holdout": 0
+        }
+      },
+      "actual_shuffle20": {
+        "test_pt": {
+          "IN": 23,
+          "IN_word": 0,
+          "IN_end97": 1,
+          "IN_inside": 19,
+          "book_holdout": 24,
+          "IN_after_holdout": 23
+        },
+        "test_key": {
+          "IN": 10,
+          "IN_word": 1,
+          "IN_end97": 0,
+          "IN_inside": 5,
+          "book_holdout": 24,
+          "IN_after_holdout": 2
+        }
+      },
+      "actual_shuffle21": {
+        "test_pt": {
+          "IN": 18,
+          "IN_word": 2,
+          "IN_end97": 4,
+          "IN_inside": 11,
+          "book_holdout": 24,
+          "IN_after_holdout": 0
+        },
+        "test_key": {
+          "IN": 12,
+          "IN_word": 1,
+          "IN_end97": 5,
+          "IN_inside": 10,
+          "book_holdout": 24,
+          "IN_after_holdout": 0
+        }
+      },
+      "actual_shuffle22": {
+        "test_pt": {
+          "book_holdout": 24,
+          "IN_after_holdout": 0
+        },
+        "test_key": {
+          "book_holdout": 24,
+          "IN_after_holdout": 0
+        }
+      },
+      "actual_shuffle24": {
+        "test_pt": {
+          "book_holdout": 24,
+          "IN_after_holdout": 0
+        },
+        "test_key": {
+          "book_holdout": 24,
+          "IN_after_holdout": 0
+        }
+      },
+      "actual_shuffle25": {
+        "test_pt": {
+          "IN": 2,
+          "IN_word": 0,
+          "IN_end97": 0,
+          "IN_inside": 2,
+          "book_holdout": 24,
+          "IN_after_holdout": 1
+        },
+        "test_key": {
+          "IN": 3,
+          "IN_word": 0,
+          "IN_end97": 0,
+          "IN_inside": 3,
+          "book_holdout": 24,
+          "IN_after_holdout": 23
+        }
+      },
+      "actual_shuffle26": {
+        "test_pt": {
+          "book_holdout": 23,
+          "IN_after_holdout": 0
+        },
+        "test_key": {
+          "book_holdout": 24,
+          "IN_after_holdout": 0
+        }
+      },
+      "actual_shuffle27": {
+        "test_pt": {
+          "IN": 8,
+          "IN_word": 0,
+          "IN_end97": 4,
+          "IN_inside": 7,
+          "book_holdout": 24,
+          "IN_after_holdout": 0
+        },
+        "test_key": {
+          "IN": 9,
+          "IN_word": 2,
+          "IN_end97": 3,
+          "IN_inside": 6,
+          "book_holdout": 24,
+          "IN_after_holdout": 1
+        }
+      },
+      "actual_shuffle28": {
+        "test_pt": {
+          "IN": 7,
+          "IN_word": 0,
+          "IN_end97": 1,
+          "IN_inside": 7,
+          "book_holdout": 24,
+          "IN_after_holdout": 0
+        },
+        "test_key": {
+          "IN": 10,
+          "IN_word": 0,
+          "IN_end97": 0,
+          "IN_inside": 9,
+          "book_holdout": 24,
+          "IN_after_holdout": 23
+        }
+      },
+      "actual_shuffle30": {
+        "test_pt": {
+          "book_holdout": 23,
+          "IN_after_holdout": 0
+        },
+        "test_key": {
+          "book_holdout": 24,
+          "IN_after_holdout": 0
+        }
+      },
+      "actual_shuffle32": {
+        "test_pt": {
+          "book_holdout": 24,
+          "IN_after_holdout": 0
+        },
+        "test_key": {
+          "book_holdout": 24,
+          "IN_after_holdout": 0
+        }
+      },
+      "actual_shuffle33": {
+        "test_pt": {
+          "IN": 13,
+          "IN_word": 1,
+          "IN_end97": 4,
+          "IN_inside": 6,
+          "book_holdout": 24,
+          "IN_after_holdout": 0
+        },
+        "test_key": {
+          "IN": 10,
+          "IN_word": 2,
+          "IN_end97": 3,
+          "IN_inside": 6,
+          "book_holdout": 24,
+          "IN_after_holdout": 21
+        }
+      },
+      "actual_shuffle35": {
+        "test_pt": {
+          "book_holdout": 24,
+          "IN_after_holdout": 0
+        },
+        "test_key": {
+          "IN": 1,
+          "IN_word": 0,
+          "IN_end97": 0,
+          "IN_inside": 0,
+          "book_holdout": 24,
+          "IN_after_holdout": 1
+        }
+      },
+      "actual_shuffle36": {
+        "test_pt": {
+          "book_holdout": 23,
+          "IN_after_holdout": 0
+        },
+        "test_key": {
+          "book_holdout": 0,
+          "IN_after_holdout": 0
+        }
+      },
+      "actual_shuffle37": {
+        "test_pt": {
+          "book_holdout": 0,
+          "IN_after_holdout": 0
+        },
+        "test_key": {
+          "book_holdout": 0,
+          "IN_after_holdout": 0
+        }
+      },
+      "actual_shuffle38": {
+        "test_pt": {
+          "book_holdout": 23,
+          "IN_after_holdout": 0
+        },
+        "test_key": {
+          "book_holdout": 24,
+          "IN_after_holdout": 0
+        }
+      },
+      "actual_shuffle39": {
+        "test_pt": {
+          "book_holdout": 24,
+          "IN_after_holdout": 0
+        },
+        "test_key": {
+          "book_holdout": 0,
+          "IN_after_holdout": 0
+        }
+      }
+    },
+    "second": {
+      "actual": {
+        "test_pt": {
+          "IN": 12,
+          "IN_word": 3,
+          "IN_end97": 3,
+          "IN_inside": 6,
+          "book_holdout": 24,
+          "IN_after_holdout": 24
+        },
+        "test_key": {
+          "IN": 11,
+          "IN_word": 0,
+          "IN_end97": 6,
+          "IN_inside": 9,
+          "book_holdout": 24,
+          "IN_after_holdout": 23
+        }
+      },
+      "test_pt_in": {
+        "test_pt": {
+          "IN": 9,
+          "IN_word": 2,
+          "IN_end97": 1,
+          "IN_inside": 4,
+          "book_holdout": 24,
+          "IN_after_holdout": 23
+        },
+        "test_key": {
+          "IN": 6,
+          "IN_word": 1,
+          "IN_end97": 0,
+          "IN_inside": 4,
+          "book_holdout": 24,
+          "IN_after_holdout": 24
+        }
+      },
+      "test_pt_in_shuffle": {
+        "test_pt": {
+          "book_holdout": 23,
+          "IN_after_holdout": 0
+        },
+        "test_key": {
+          "IN": 1,
+          "IN_word": 0,
+          "IN_end97": 0,
+          "IN_inside": 1,
+          "book_holdout": 23,
+          "IN_after_holdout": 23
+        }
+      },
+      "test_pt_other": {
+        "test_pt": {
+          "book_holdout": 23,
+          "IN_after_holdout": 0
+        },
+        "test_key": {
+          "book_holdout": 0,
+          "IN_after_holdout": 0
+        }
+      },
+      "test_pt_other_shuffle": {
+        "test_pt": {
+          "book_holdout": 24,
+          "IN_after_holdout": 0
+        },
+        "test_key": {
+          "book_holdout": 24,
+          "IN_after_holdout": 0
+        }
+      },
+      "test_key_in": {
+        "test_pt": {
+          "book_holdout": 0,
+          "IN_after_holdout": 0
+        },
+        "test_key": {
+          "IN": 1,
+          "IN_word": 1,
+          "IN_end97": 0,
+          "IN_inside": 0,
+          "book_holdout": 23,
+          "IN_after_holdout": 23
+        }
+      },
+      "test_key_in_shuffle": {
+        "test_pt": {
+          "book_holdout": 0,
+          "IN_after_holdout": 0
+        },
+        "test_key": {
+          "book_holdout": 0,
+          "IN_after_holdout": 0
+        }
+      },
+      "test_key_other": {
+        "test_pt": {
+          "book_holdout": 0,
+          "IN_after_holdout": 0
+        },
+        "test_key": {
+          "book_holdout": 23,
+          "IN_after_holdout": 0
+        }
+      },
+      "test_key_other_shuffle": {
+        "test_pt": {
+          "book_holdout": 0,
+          "IN_after_holdout": 0
+        },
+        "test_key": {
+          "book_holdout": 0,
+          "IN_after_holdout": 0
+        }
+      },
+      "actual_shuffle1": {
+        "test_pt": {
+          "IN": 15,
+          "IN_word": 0,
+          "IN_end97": 3,
+          "IN_inside": 11,
+          "book_holdout": 24,
+          "IN_after_holdout": 0
+        },
+        "test_key": {
+          "IN": 18,
+          "IN_word": 3,
+          "IN_end97": 4,
+          "IN_inside": 13,
+          "book_holdout": 24,
+          "IN_after_holdout": 0
+        }
+      },
+      "actual_shuffle2": {
+        "test_pt": {
+          "IN": 29,
+          "IN_word": 2,
+          "IN_end97": 7,
+          "IN_inside": 26,
+          "book_holdout": 24,
+          "IN_after_holdout": 24
+        },
+        "test_key": {
+          "IN": 15,
+          "IN_word": 2,
+          "IN_end97": 4,
+          "IN_inside": 13,
+          "book_holdout": 24,
+          "IN_after_holdout": 2
+        }
+      },
+      "actual_shuffle3": {
+        "test_pt": {
+          "IN": 1,
+          "IN_word": 0,
+          "IN_end97": 1,
+          "IN_inside": 1,
+          "book_holdout": 24,
+          "IN_after_holdout": 0
+        },
+        "test_key": {
+          "IN": 5,
+          "IN_word": 2,
+          "IN_end97": 0,
+          "IN_inside": 3,
+          "book_holdout": 24,
+          "IN_after_holdout": 0
+        }
+      },
+      "actual_shuffle4": {
+        "test_pt": {
+          "book_holdout": 0,
+          "IN_after_holdout": 0
+        },
+        "test_key": {
+          "book_holdout": 0,
+          "IN_after_holdout": 0
+        }
+      },
+      "actual_shuffle6": {
+        "test_pt": {
+          "book_holdout": 0,
+          "IN_after_holdout": 0
+        },
+        "test_key": {
+          "book_holdout": 23,
+          "IN_after_holdout": 0
+        }
+      },
+      "actual_shuffle7": {
+        "test_pt": {
+          "book_holdout": 0,
+          "IN_after_holdout": 0
+        },
+        "test_key": {
+          "book_holdout": 0,
+          "IN_after_holdout": 0
+        }
+      },
+      "actual_shuffle9": {
+        "test_pt": {
+          "IN": 10,
+          "IN_word": 1,
+          "IN_end97": 3,
+          "IN_inside": 6,
+          "book_holdout": 24,
+          "IN_after_holdout": 21
+        },
+        "test_key": {
+          "IN": 11,
+          "IN_word": 0,
+          "IN_end97": 6,
+          "IN_inside": 7,
+          "book_holdout": 24,
+          "IN_after_holdout": 0
+        }
+      },
+      "test_pt_in2": {
+        "test_pt": {
+          "IN": 1,
+          "IN_word": 1,
+          "IN_end97": 0,
+          "IN_inside": 0,
+          "book_holdout": 23,
+          "IN_after_holdout": 23
+        },
+        "test_key": {
+          "book_holdout": 23,
+          "IN_after_holdout": 0
+        }
+      },
+      "test_pt_in2_shuffle": {
+        "test_pt": {
+          "IN": 1,
+          "IN_word": 0,
+          "IN_end97": 0,
+          "IN_inside": 1,
+          "book_holdout": 24,
+          "IN_after_holdout": 0
+        },
+        "test_key": {
+          "IN": 1,
+          "IN_word": 0,
+          "IN_end97": 0,
+          "IN_inside": 1,
+          "book_holdout": 24,
+          "IN_after_holdout": 0
+        }
+      },
+      "test_pt_other2": {
+        "test_pt": {
+          "book_holdout": 23,
+          "IN_after_holdout": 0
+        },
+        "test_key": {
+          "book_holdout": 24,
+          "IN_after_holdout": 0
+        }
+      },
+      "test_pt_other2_shuffle": {
+        "test_pt": {
+          "book_holdout": 23,
+          "IN_after_holdout": 0
+        },
+        "test_key": {
+          "book_holdout": 23,
+          "IN_after_holdout": 0
+        }
+      },
+      "test_key_in2": {
+        "test_pt": {
+          "IN": 38,
+          "IN_word": 2,
+          "IN_end97": 8,
+          "IN_inside": 32,
+          "book_holdout": 24,
+          "IN_after_holdout": 24
+        },
+        "test_key": {
+          "IN": 26,
+          "IN_word": 1,
+          "IN_end97": 8,
+          "IN_inside": 21,
+          "book_holdout": 24,
+          "IN_after_holdout": 24
+        }
+      },
+      "test_key_in2_shuffle": {
+        "test_pt": {
+          "IN": 52,
+          "IN_word": 5,
+          "IN_end97": 7,
+          "IN_inside": 41,
+          "book_holdout": 24,
+          "IN_after_holdout": 23
+        },
+        "test_key": {
+          "IN": 48,
+          "IN_word": 9,
+          "IN_end97": 8,
+          "IN_inside": 31,
+          "book_holdout": 24,
+          "IN_after_holdout": 1
+        }
+      },
+      "test_key_other2": {
+        "test_pt": {
+          "book_holdout": 0,
+          "IN_after_holdout": 0
+        },
+        "test_key": {
+          "book_holdout": 23,
+          "IN_after_holdout": 0
+        }
+      },
+      "test_key_other2_shuffle": {
+        "test_pt": {
+          "book_holdout": 0,
+          "IN_after_holdout": 0
+        },
+        "test_key": {
+          "book_holdout": 0,
+          "IN_after_holdout": 0
+        }
+      },
+      "test_pt_in3": {
+        "test_pt": {
+          "IN": 1,
+          "IN_word": 0,
+          "IN_end97": 1,
+          "IN_inside": 0,
+          "book_holdout": 23,
+          "IN_after_holdout": 23
+        },
+        "test_key": {
+          "book_holdout": 0,
+          "IN_after_holdout": 0
+        }
+      },
+      "test_pt_in3_shuffle": {
+        "test_pt": {
+          "book_holdout": 0,
+          "IN_after_holdout": 0
+        },
+        "test_key": {
+          "book_holdout": 0,
+          "IN_after_holdout": 0
+        }
+      },
+      "test_pt_other3": {
+        "test_pt": {
+          "book_holdout": 23,
+          "IN_after_holdout": 0
+        },
+        "test_key": {
+          "book_holdout": 0,
+          "IN_after_holdout": 0
+        }
+      },
+      "test_pt_other3_shuffle": {
+        "test_pt": {
+          "book_holdout": 23,
+          "IN_after_holdout": 0
+        },
+        "test_key": {
+          "book_holdout": 24,
+          "IN_after_holdout": 0
+        }
+      },
+      "test_key_in3": {
+        "test_pt": {
+          "book_holdout": 0,
+          "IN_after_holdout": 0
+        },
+        "test_key": {
+          "IN": 1,
+          "IN_word": 0,
+          "IN_end97": 1,
+          "IN_inside": 0,
+          "book_holdout": 23,
+          "IN_after_holdout": 23
+        }
+      },
+      "test_key_in3_shuffle": {
+        "test_pt": {
+          "book_holdout": 0,
+          "IN_after_holdout": 0
+        },
+        "test_key": {
+          "book_holdout": 0,
+          "IN_after_holdout": 0
+        }
+      },
+      "test_key_other3": {
+        "test_pt": {
+          "book_holdout": 0,
+          "IN_after_holdout": 0
+        },
+        "test_key": {
+          "book_holdout": 24,
+          "IN_after_holdout": 0
+        }
+      },
+      "test_key_other3_shuffle": {
+        "test_pt": {
+          "book_holdout": 0,
+          "IN_after_holdout": 0
+        },
+        "test_key": {
+          "book_holdout": 0,
+          "IN_after_holdout": 0
+        }
+      },
+      "actual_shuffle10": {
+        "test_pt": {
+          "IN": 23,
+          "IN_word": 3,
+          "IN_end97": 7,
+          "IN_inside": 19,
+          "book_holdout": 24,
+          "IN_after_holdout": 24
+        },
+        "test_key": {
+          "IN": 33,
+          "IN_word": 2,
+          "IN_end97": 10,
+          "IN_inside": 24,
+          "book_holdout": 24,
+          "IN_after_holdout": 24
+        }
+      },
+      "actual_shuffle12": {
+        "test_pt": {
+          "IN": 20,
+          "IN_word": 0,
+          "IN_end97": 6,
+          "IN_inside": 15,
+          "book_holdout": 24,
+          "IN_after_holdout": 1
+        },
+        "test_key": {
+          "IN": 24,
+          "IN_word": 1,
+          "IN_end97": 13,
+          "IN_inside": 19,
+          "book_holdout": 24,
+          "IN_after_holdout": 24
+        }
+      },
+      "actual_shuffle13": {
+        "test_pt": {
+          "book_holdout": 23,
+          "IN_after_holdout": 0
+        },
+        "test_key": {
+          "book_holdout": 24,
+          "IN_after_holdout": 0
+        }
+      },
+      "actual_shuffle14": {
+        "test_pt": {
+          "IN": 23,
+          "IN_word": 3,
+          "IN_end97": 7,
+          "IN_inside": 19,
+          "book_holdout": 24,
+          "IN_after_holdout": 20
+        },
+        "test_key": {
+          "IN": 33,
+          "IN_word": 2,
+          "IN_end97": 10,
+          "IN_inside": 24,
+          "book_holdout": 24,
+          "IN_after_holdout": 24
+        }
+      },
+      "actual_shuffle15": {
+        "test_pt": {
+          "book_holdout": 24,
+          "IN_after_holdout": 0
+        },
+        "test_key": {
+          "book_holdout": 24,
+          "IN_after_holdout": 0
+        }
+      },
+      "actual_shuffle16": {
+        "test_pt": {
+          "book_holdout": 0,
+          "IN_after_holdout": 0
+        },
+        "test_key": {
+          "book_holdout": 0,
+          "IN_after_holdout": 0
+        }
+      },
+      "actual_shuffle17": {
+        "test_pt": {
+          "IN": 15,
+          "IN_word": 0,
+          "IN_end97": 3,
+          "IN_inside": 11,
+          "book_holdout": 24,
+          "IN_after_holdout": 0
+        },
+        "test_key": {
+          "IN": 18,
+          "IN_word": 3,
+          "IN_end97": 4,
+          "IN_inside": 13,
+          "book_holdout": 24,
+          "IN_after_holdout": 0
+        }
+      },
+      "actual_shuffle18": {
+        "test_pt": {
+          "IN": 14,
+          "IN_word": 0,
+          "IN_end97": 5,
+          "IN_inside": 10,
+          "book_holdout": 24,
+          "IN_after_holdout": 0
+        },
+        "test_key": {
+          "IN": 13,
+          "IN_word": 0,
+          "IN_end97": 8,
+          "IN_inside": 11,
+          "book_holdout": 24,
+          "IN_after_holdout": 0
+        }
+      },
+      "actual_shuffle19": {
+        "test_pt": {
+          "IN": 25,
+          "IN_word": 0,
+          "IN_end97": 3,
+          "IN_inside": 20,
+          "book_holdout": 24,
+          "IN_after_holdout": 24
+        },
+        "test_key": {
+          "IN": 19,
+          "IN_word": 0,
+          "IN_end97": 4,
+          "IN_inside": 16,
+          "book_holdout": 24,
+          "IN_after_holdout": 24
+        }
+      },
+      "actual_shuffle20": {
+        "test_pt": {
+          "IN": 40,
+          "IN_word": 3,
+          "IN_end97": 9,
+          "IN_inside": 28,
+          "book_holdout": 24,
+          "IN_after_holdout": 0
+        },
+        "test_key": {
+          "IN": 38,
+          "IN_word": 1,
+          "IN_end97": 16,
+          "IN_inside": 32,
+          "book_holdout": 24,
+          "IN_after_holdout": 0
+        }
+      },
+      "actual_shuffle21": {
+        "test_pt": {
+          "IN": 55,
+          "IN_word": 4,
+          "IN_end97": 11,
+          "IN_inside": 43,
+          "book_holdout": 24,
+          "IN_after_holdout": 24
+        },
+        "test_key": {
+          "IN": 38,
+          "IN_word": 1,
+          "IN_end97": 9,
+          "IN_inside": 31,
+          "book_holdout": 24,
+          "IN_after_holdout": 24
+        }
+      },
+      "actual_shuffle22": {
+        "test_pt": {
+          "IN": 17,
+          "IN_word": 1,
+          "IN_end97": 3,
+          "IN_inside": 14,
+          "book_holdout": 24,
+          "IN_after_holdout": 24
+        },
+        "test_key": {
+          "IN": 22,
+          "IN_word": 1,
+          "IN_end97": 6,
+          "IN_inside": 20,
+          "book_holdout": 24,
+          "IN_after_holdout": 24
+        }
+      },
+      "actual_shuffle23": {
+        "test_pt": {
+          "book_holdout": 24,
+          "IN_after_holdout": 0
+        },
+        "test_key": {
+          "book_holdout": 24,
+          "IN_after_holdout": 0
+        }
+      },
+      "actual_shuffle24": {
+        "test_pt": {
+          "IN": 56,
+          "IN_word": 4,
+          "IN_end97": 11,
+          "IN_inside": 44,
+          "book_holdout": 24,
+          "IN_after_holdout": 24
+        },
+        "test_key": {
+          "IN": 38,
+          "IN_word": 1,
+          "IN_end97": 9,
+          "IN_inside": 31,
+          "book_holdout": 24,
+          "IN_after_holdout": 24
+        }
+      },
+      "actual_shuffle25": {
+        "test_pt": {
+          "IN": 3,
+          "IN_word": 0,
+          "IN_end97": 2,
+          "IN_inside": 3,
+          "book_holdout": 24,
+          "IN_after_holdout": 0
+        },
+        "test_key": {
+          "IN": 2,
+          "IN_word": 0,
+          "IN_end97": 0,
+          "IN_inside": 2,
+          "book_holdout": 24,
+          "IN_after_holdout": 0
+        }
+      },
+      "actual_shuffle26": {
+        "test_pt": {
+          "book_holdout": 0,
+          "IN_after_holdout": 0
+        },
+        "test_key": {
+          "book_holdout": 0,
+          "IN_after_holdout": 0
+        }
+      },
+      "actual_shuffle27": {
+        "test_pt": {
+          "book_holdout": 0,
+          "IN_after_holdout": 0
+        },
+        "test_key": {
+          "book_holdout": 0,
+          "IN_after_holdout": 0
+        }
+      },
+      "actual_shuffle28": {
+        "test_pt": {
+          "IN": 14,
+          "IN_word": 2,
+          "IN_end97": 3,
+          "IN_inside": 11,
+          "book_holdout": 24,
+          "IN_after_holdout": 0
+        },
+        "test_key": {
+          "IN": 17,
+          "IN_word": 0,
+          "IN_end97": 6,
+          "IN_inside": 16,
+          "book_holdout": 24,
+          "IN_after_holdout": 0
+        }
+      },
+      "actual_shuffle29": {
+        "test_pt": {
+          "IN": 4,
+          "IN_word": 0,
+          "IN_end97": 1,
+          "IN_inside": 4,
+          "book_holdout": 24,
+          "IN_after_holdout": 0
+        },
+        "test_key": {
+          "IN": 2,
+          "IN_word": 0,
+          "IN_end97": 0,
+          "IN_inside": 2,
+          "book_holdout": 24,
+          "IN_after_holdout": 0
+        }
+      },
+      "actual_shuffle30": {
+        "test_pt": {
+          "IN": 29,
+          "IN_word": 2,
+          "IN_end97": 7,
+          "IN_inside": 26,
+          "book_holdout": 24,
+          "IN_after_holdout": 24
+        },
+        "test_key": {
+          "IN": 16,
+          "IN_word": 2,
+          "IN_end97": 4,
+          "IN_inside": 14,
+          "book_holdout": 24,
+          "IN_after_holdout": 22
+        }
+      },
+      "actual_shuffle31": {
+        "test_pt": {
+          "IN": 7,
+          "IN_word": 0,
+          "IN_end97": 1,
+          "IN_inside": 7,
+          "book_holdout": 24,
+          "IN_after_holdout": 0
+        },
+        "test_key": {
+          "IN": 8,
+          "IN_word": 1,
+          "IN_end97": 1,
+          "IN_inside": 7,
+          "book_holdout": 24,
+          "IN_after_holdout": 0
+        }
+      },
+      "actual_shuffle32": {
+        "test_pt": {
+          "IN": 3,
+          "IN_word": 0,
+          "IN_end97": 0,
+          "IN_inside": 0,
+          "book_holdout": 24,
+          "IN_after_holdout": 0
+        },
+        "test_key": {
+          "IN": 5,
+          "IN_word": 2,
+          "IN_end97": 2,
+          "IN_inside": 2,
+          "book_holdout": 24,
+          "IN_after_holdout": 0
+        }
+      },
+      "actual_shuffle33": {
+        "test_pt": {
+          "IN": 21,
+          "IN_word": 0,
+          "IN_end97": 6,
+          "IN_inside": 15,
+          "book_holdout": 24,
+          "IN_after_holdout": 0
+        },
+        "test_key": {
+          "IN": 27,
+          "IN_word": 1,
+          "IN_end97": 13,
+          "IN_inside": 20,
+          "book_holdout": 24,
+          "IN_after_holdout": 4
+        }
+      },
+      "actual_shuffle34": {
+        "test_pt": {
+          "IN": 21,
+          "IN_word": 0,
+          "IN_end97": 6,
+          "IN_inside": 15,
+          "book_holdout": 24,
+          "IN_after_holdout": 0
+        },
+        "test_key": {
+          "IN": 27,
+          "IN_word": 1,
+          "IN_end97": 13,
+          "IN_inside": 20,
+          "book_holdout": 24,
+          "IN_after_holdout": 4
+        }
+      },
+      "actual_shuffle35": {
+        "test_pt": {
+          "book_holdout": 24,
+          "IN_after_holdout": 0
+        },
+        "test_key": {
+          "book_holdout": 23,
+          "IN_after_holdout": 0
+        }
+      },
+      "actual_shuffle36": {
+        "test_pt": {
+          "IN": 41,
+          "IN_word": 7,
+          "IN_end97": 8,
+          "IN_inside": 23,
+          "book_holdout": 24,
+          "IN_after_holdout": 24
+        },
+        "test_key": {
+          "IN": 37,
+          "IN_word": 7,
+          "IN_end97": 6,
+          "IN_inside": 22,
+          "book_holdout": 24,
+          "IN_after_holdout": 24
+        }
+      },
+      "actual_shuffle38": {
+        "test_pt": {
+          "IN": 2,
+          "IN_word": 0,
+          "IN_end97": 1,
+          "IN_inside": 2,
+          "book_holdout": 24,
+          "IN_after_holdout": 1
+        },
+        "test_key": {
+          "IN": 5,
+          "IN_word": 0,
+          "IN_end97": 1,
+          "IN_inside": 5,
+          "book_holdout": 24,
+          "IN_after_holdout": 23
+        }
+      },
+      "actual_shuffle39": {
+        "test_pt": {
+          "book_holdout": 24,
+          "IN_after_holdout": 0
+        },
+        "test_key": {
+          "book_holdout": 23,
+          "IN_after_holdout": 0
+        }
+      }
+    }
+  }
+}

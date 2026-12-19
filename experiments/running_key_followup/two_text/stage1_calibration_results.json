@@ -1,0 +1,564 @@
+{
+  "timestamp_jst": "2026-12-07T08:59:03.748095+09:00",
+  "elapsed_sec": 197.629,
+  "denominators": {
+    "N_POS": 160,
+    "N_CAL_SHUF": 160,
+    "N_EVAL_SHUF": 160,
+    "N_CTRL": 120
+  },
+  "two_text_engines": {
+    "order1_two_text": {
+      "elapsed_sec": 20.357,
+      "model_recovery_acc": {
+        "clean_prose": 1.0,
+        "planted_crib_raw": 1.0,
+        "unlike_register": 1.0
+      },
+      "ct_only_unconditioned_auc": {
+        "clean_vs_k4_shuffle": {
+          "auc": 0.80043,
+          "thr_alpha05": -452.5241,
+          "tpr_alpha05": 0.575,
+          "thr_alpha01": -451.22293,
+          "tpr_alpha01": 0.475
+        },
+        "unlike_vs_k4_shuffle": {
+          "auc": 0.80414,
+          "thr_alpha05": -452.5241,
+          "tpr_alpha05": 0.59375,
+          "thr_alpha01": -451.22293,
+          "tpr_alpha01": 0.4125
+        },
+        "clean_vs_fixed_comp_en": {
+          "auc": 0.72089,
+          "thr_alpha05": -449.57503,
+          "tpr_alpha05": 0.21875,
+          "thr_alpha01": -447.42256,
+          "tpr_alpha01": 0.0625
+        },
+        "clean_vs_en_reversed": {
+          "auc": 0.67422,
+          "thr_alpha05": -448.81903,
+          "tpr_alpha05": 0.14375,
+          "thr_alpha01": -446.48457,
+          "tpr_alpha01": 0.04375
+        },
+        "clean_vs_periodic_kw": {
+          "auc": 0.60693,
+          "thr_alpha05": -447.09309,
+          "tpr_alpha05": 0.05,
+          "thr_alpha01": -446.1038,
+          "tpr_alpha01": 0.0375
+        }
+      },
+      "gates_vs_k4_shuffle": {
+        "clean_prose_power": {
+          "n_pos": 160,
+          "n_cal": 160,
+          "n_eval": 160,
+          "thr_r": -493.2018,
+          "thr_h": -44.3409,
+          "single_rank_tpr": 0.9375,
+          "single_rank_auc": 0.99109,
+          "single_hold_tpr": 0.95625,
+          "single_hold_auc": 0.99938,
+          "conj_tpr": 0.9,
+          "conj_hits": 144,
+          "eval_conj_fpr": 0.0,
+          "eval_conj_hits": 0,
+          "loo_rank_fpr": 0.01875,
+          "loo_hold_fpr": 0.0125,
+          "loo_conj_fpr": 0.0
+        },
+        "planted_crib_raw": {
+          "n_pos": 160,
+          "n_cal": 160,
+          "n_eval": 160,
+          "thr_r": -493.2018,
+          "thr_h": -44.3409,
+          "single_rank_tpr": 0.95,
+          "single_rank_auc": 0.99863,
+          "single_hold_tpr": 1.0,
+          "single_hold_auc": 1.0,
+          "conj_tpr": 0.95,
+          "conj_hits": 152,
+          "eval_conj_fpr": 0.0,
+          "eval_conj_hits": 0,
+          "loo_rank_fpr": 0.01875,
+          "loo_hold_fpr": 0.0125,
+          "loo_conj_fpr": 0.0
+        },
+        "planted_crib_splice_reset": {
+          "n_pos": 160,
+          "n_cal": 160,
+          "n_eval": 160,
+          "thr_r": -493.2018,
+          "thr_h": -44.3409,
+          "single_rank_tpr": 0.9625,
+          "single_rank_auc": 0.99871,
+          "single_hold_tpr": 1.0,
+          "single_hold_auc": 1.0,
+          "conj_tpr": 0.9625,
+          "conj_hits": 154,
+          "eval_conj_fpr": 0.0,
+          "eval_conj_hits": 0,
+          "loo_rank_fpr": 0.01875,
+          "loo_hold_fpr": 0.0125,
+          "loo_conj_fpr": 0.0
+        },
+        "unlike_register_clean": {
+          "n_pos": 160,
+          "n_cal": 160,
+          "n_eval": 160,
+          "thr_r": -493.2018,
+          "thr_h": -44.3409,
+          "single_rank_tpr": 0.96875,
+          "single_rank_auc": 0.99922,
+          "single_hold_tpr": 0.90625,
+          "single_hold_auc": 0.99855,
+          "conj_tpr": 0.8875,
+          "conj_hits": 142,
+          "eval_conj_fpr": 0.0,
+          "eval_conj_hits": 0,
+          "loo_rank_fpr": 0.01875,
+          "loo_hold_fpr": 0.0125,
+          "loo_conj_fpr": 0.0
+        }
+      },
+      "vs_other_controls": {
+        "clean_vs_fixed_comp_en_rank_auc": 0.93948,
+        "clean_vs_en_reversed_rank_auc": 0.89401,
+        "clean_vs_periodic_kw_rank_auc": 0.67146,
+        "clean_vs_periodic_kw_hold_auc": 0.6651
+      },
+      "splice_penalty": {
+        "clean_vs_spliced_raw_log2_p_c_bc_diff": -2.2226,
+        "clean_vs_spliced_raw_ene_diff": 4.4468,
+        "spliced_reset_vs_raw_log2_p_c_bc_diff": 0.1483,
+        "spliced_reset_vs_raw_ene_diff": 0.2647
+      },
+      "heldout_marginals": {
+        "clean_prose": {
+          "n": 80,
+          "mean_top1_rate": 0.23077,
+          "mean_log_loss_bits": 3.47067,
+          "east1_mean_log_loss_bits": 3.36063,
+          "east2_mean_log_loss_bits": 3.54899
+        },
+        "planted_crib_raw": {
+          "n": 80,
+          "mean_top1_rate": 0.29135,
+          "mean_log_loss_bits": 2.94364,
+          "east1_mean_log_loss_bits": 2.92388,
+          "east2_mean_log_loss_bits": 2.80169
+        },
+        "planted_crib_splice_reset": {
+          "n": 80,
+          "mean_top1_rate": 0.34519,
+          "mean_log_loss_bits": 2.90502,
+          "east1_mean_log_loss_bits": 2.84194,
+          "east2_mean_log_loss_bits": 2.76019
+        },
+        "unlike_register": {
+          "n": 80,
+          "mean_top1_rate": 0.24135,
+          "mean_log_loss_bits": 3.37634,
+          "east1_mean_log_loss_bits": 3.37768,
+          "east2_mean_log_loss_bits": 3.3873
+        },
+        "k4_shuffle": {
+          "n": 80,
+          "mean_top1_rate": 0.12404,
+          "mean_log_loss_bits": 4.84996,
+          "east1_mean_log_loss_bits": 4.6237,
+          "east2_mean_log_loss_bits": 4.72889
+        }
+      },
+      "author_clusters_log2_p_c_bc": {
+        "power_en": [
+          {
+            "author": "Mary Shelley",
+            "title": "Frankenstein",
+            "n": 27,
+            "mean": -481.3971,
+            "std": 6.3256
+          },
+          {
+            "author": "Robert Louis Stevenson",
+            "title": "Treasure Island",
+            "n": 27,
+            "mean": -480.3292,
+            "std": 6.7039
+          },
+          {
+            "author": "H. G. Wells",
+            "title": "The War of the Worlds",
+            "n": 27,
+            "mean": -482.0986,
+            "std": 7.4214
+          },
+          {
+            "author": "Charlotte Bronte",
+            "title": "Jane Eyre",
+            "n": 27,
+            "mean": -483.66,
+            "std": 10.6445
+          },
+          {
+            "author": "Joseph Conrad",
+            "title": "Heart of Darkness",
+            "n": 26,
+            "mean": -484.448,
+            "std": 8.313
+          },
+          {
+            "author": "Henry David Thoreau",
+            "title": "Walden",
+            "n": 26,
+            "mean": -479.1555,
+            "std": 6.6952
+          }
+        ],
+        "confirm_en_unlike": [
+          {
+            "author": "Hamilton/Madison/Jay",
+            "title": "The Federalist Papers",
+            "n": 40,
+            "mean": -480.5397,
+            "std": 7.1159
+          },
+          {
+            "author": "Adam Smith",
+            "title": "The Wealth of Nations",
+            "n": 40,
+            "mean": -481.5094,
+            "std": 6.134
+          },
+          {
+            "author": "John Stuart Mill",
+            "title": "On Liberty",
+            "n": 40,
+            "mean": -479.9713,
+            "std": 6.0987
+          },
+          {
+            "author": "Thomas Henry Huxley",
+            "title": "Evolution and Ethics and Other Essays",
+            "n": 40,
+            "mean": -479.5066,
+            "std": 7.2705
+          }
+        ]
+      }
+    },
+    "order2_two_text": {
+      "elapsed_sec": 176.765,
+      "model_recovery_acc": {
+        "clean_prose": 1.0,
+        "planted_crib_raw": 1.0,
+        "unlike_register": 1.0
+      },
+      "ct_only_unconditioned_auc": {
+        "clean_vs_k4_shuffle": {
+          "auc": 0.855,
+          "thr_alpha05": -451.76656,
+          "tpr_alpha05": 0.56875,
+          "thr_alpha01": -450.70061,
+          "tpr_alpha01": 0.4125
+        },
+        "unlike_vs_k4_shuffle": {
+          "auc": 0.87023,
+          "thr_alpha05": -451.76656,
+          "tpr_alpha05": 0.58125,
+          "thr_alpha01": -450.70061,
+          "tpr_alpha01": 0.45625
+        },
+        "clean_vs_fixed_comp_en": {
+          "auc": 0.79208,
+          "thr_alpha05": -449.71897,
+          "tpr_alpha05": 0.3125,
+          "thr_alpha01": -448.61427,
+          "tpr_alpha01": 0.21875
+        },
+        "clean_vs_en_reversed": {
+          "auc": 0.74411,
+          "thr_alpha05": -448.71625,
+          "tpr_alpha05": 0.21875,
+          "thr_alpha01": -447.09453,
+          "tpr_alpha01": 0.11875
+        },
+        "clean_vs_periodic_kw": {
+          "auc": 0.66531,
+          "thr_alpha05": -447.28607,
+          "tpr_alpha05": 0.125,
+          "thr_alpha01": -444.68051,
+          "tpr_alpha01": 0.04375
+        }
+      },
+      "gates_vs_k4_shuffle": {
+        "clean_prose_power": {
+          "n_pos": 160,
+          "n_cal": 160,
+          "n_eval": 160,
+          "thr_r": -497.0803,
+          "thr_h": -55.5171,
+          "single_rank_tpr": 0.9875,
+          "single_rank_auc": 0.99578,
+          "single_hold_tpr": 1.0,
+          "single_hold_auc": 1.0,
+          "conj_tpr": 0.9875,
+          "conj_hits": 158,
+          "eval_conj_fpr": 0.0,
+          "eval_conj_hits": 0,
+          "loo_rank_fpr": 0.01875,
+          "loo_hold_fpr": 0.0125,
+          "loo_conj_fpr": 0.0
+        },
+        "planted_crib_raw": {
+          "n_pos": 160,
+          "n_cal": 160,
+          "n_eval": 160,
+          "thr_r": -497.0803,
+          "thr_h": -55.5171,
+          "single_rank_tpr": 1.0,
+          "single_rank_auc": 0.99984,
+          "single_hold_tpr": 1.0,
+          "single_hold_auc": 1.0,
+          "conj_tpr": 1.0,
+          "conj_hits": 160,
+          "eval_conj_fpr": 0.0,
+          "eval_conj_hits": 0,
+          "loo_rank_fpr": 0.01875,
+          "loo_hold_fpr": 0.0125,
+          "loo_conj_fpr": 0.0
+        },
+        "planted_crib_splice_reset": {
+          "n_pos": 160,
+          "n_cal": 160,
+          "n_eval": 160,
+          "thr_r": -497.0803,
+          "thr_h": -55.5171,
+          "single_rank_tpr": 1.0,
+          "single_rank_auc": 0.99996,
+          "single_hold_tpr": 1.0,
+          "single_hold_auc": 1.0,
+          "conj_tpr": 1.0,
+          "conj_hits": 160,
+          "eval_conj_fpr": 0.0,
+          "eval_conj_hits": 0,
+          "loo_rank_fpr": 0.01875,
+          "loo_hold_fpr": 0.0125,
+          "loo_conj_fpr": 0.0
+        },
+        "unlike_register_clean": {
+          "n_pos": 160,
+          "n_cal": 160,
+          "n_eval": 160,
+          "thr_r": -497.0803,
+          "thr_h": -55.5171,
+          "single_rank_tpr": 1.0,
+          "single_rank_auc": 0.99984,
+          "single_hold_tpr": 0.99375,
+          "single_hold_auc": 0.99996,
+          "conj_tpr": 0.99375,
+          "conj_hits": 159,
+          "eval_conj_fpr": 0.0,
+          "eval_conj_hits": 0,
+          "loo_rank_fpr": 0.01875,
+          "loo_hold_fpr": 0.0125,
+          "loo_conj_fpr": 0.0
+        }
+      },
+      "vs_other_controls": {
+        "clean_vs_fixed_comp_en_rank_auc": 0.98906,
+        "clean_vs_en_reversed_rank_auc": 0.96406,
+        "clean_vs_periodic_kw_rank_auc": 0.75854,
+        "clean_vs_periodic_kw_hold_auc": 0.75198
+      },
+      "splice_penalty": {
+        "clean_vs_spliced_raw_log2_p_c_bc_diff": -1.6126,
+        "clean_vs_spliced_raw_ene_diff": 3.6735,
+        "spliced_reset_vs_raw_log2_p_c_bc_diff": 0.3498,
+        "spliced_reset_vs_raw_ene_diff": 0.4646
+      },
+      "heldout_marginals": {
+        "clean_prose": {
+          "n": 80,
+          "mean_top1_rate": 0.25,
+          "mean_log_loss_bits": 3.23869,
+          "east1_mean_log_loss_bits": 3.17673,
+          "east2_mean_log_loss_bits": 3.27846
+        },
+        "planted_crib_raw": {
+          "n": 80,
+          "mean_top1_rate": 0.35385,
+          "mean_log_loss_bits": 2.78857,
+          "east1_mean_log_loss_bits": 2.83238,
+          "east2_mean_log_loss_bits": 2.57774
+        },
+        "planted_crib_splice_reset": {
+          "n": 80,
+          "mean_top1_rate": 0.39423,
+          "mean_log_loss_bits": 2.72585,
+          "east1_mean_log_loss_bits": 2.70187,
+          "east2_mean_log_loss_bits": 2.51819
+        },
+        "unlike_register": {
+          "n": 80,
+          "mean_top1_rate": 0.28269,
+          "mean_log_loss_bits": 3.13837,
+          "east1_mean_log_loss_bits": 3.08623,
+          "east2_mean_log_loss_bits": 3.19595
+        },
+        "k4_shuffle": {
+          "n": 80,
+          "mean_top1_rate": 0.10769,
+          "mean_log_loss_bits": 5.20441,
+          "east1_mean_log_loss_bits": 4.86751,
+          "east2_mean_log_loss_bits": 5.24077
+        }
+      },
+      "author_clusters_log2_p_c_bc": {
+        "power_en": [
+          {
+            "author": "Mary Shelley",
+            "title": "Frankenstein",
+            "n": 27,
+            "mean": -472.6658,
+            "std": 6.0107
+          },
+          {
+            "author": "Robert Louis Stevenson",
+            "title": "Treasure Island",
+            "n": 27,
+            "mean": -472.2308,
+            "std": 8.2368
+          },
+          {
+            "author": "H. G. Wells",
+            "title": "The War of the Worlds",
+            "n": 27,
+            "mean": -472.7938,
+            "std": 7.7425
+          },
+          {
+            "author": "Charlotte Bronte",
+            "title": "Jane Eyre",
+            "n": 27,
+            "mean": -475.5988,
+            "std": 14.0828
+          },
+          {
+            "author": "Joseph Conrad",
+            "title": "Heart of Darkness",
+            "n": 26,
+            "mean": -476.3245,
+            "std": 11.1055
+          },
+          {
+            "author": "Henry David Thoreau",
+            "title": "Walden",
+            "n": 26,
+            "mean": -470.5059,
+            "std": 5.5728
+          }
+        ],
+        "confirm_en_unlike": [
+          {
+            "author": "Hamilton/Madison/Jay",
+            "title": "The Federalist Papers",
+            "n": 40,
+            "mean": -469.4112,
+            "std": 9.5229
+          },
+          {
+            "author": "Adam Smith",
+            "title": "The Wealth of Nations",
+            "n": 40,
+            "mean": -470.2548,
+            "std": 6.0894
+          },
+          {
+            "author": "John Stuart Mill",
+            "title": "On Liberty",
+            "n": 40,
+            "mean": -470.4597,
+            "std": 7.1082
+          },
+          {
+            "author": "Thomas Henry Huxley",
+            "title": "Evolution and Ethics and Other Essays",
+            "n": 40,
+            "mean": -470.3117,
+            "std": 9.1572
+          }
+        ]
+      }
+    }
+  },
+  "paired_key_only_order2": {
+    "model_recovery_acc_clean": 1.0,
+    "gates_vs_k4_shuffle": {
+      "clean_prose_power": {
+        "n_pos": 160,
+        "n_cal": 160,
+        "n_eval": 160,
+        "thr_r": -49.8343,
+        "thr_h": -77.4614,
+        "single_rank_tpr": 1.0,
+        "single_rank_auc": 0.99957,
+        "single_hold_tpr": 1.0,
+        "single_hold_auc": 1.0,
+        "conj_tpr": 1.0,
+        "conj_hits": 160,
+        "eval_conj_fpr": 0.0,
+        "eval_conj_hits": 0,
+        "loo_rank_fpr": 0.0125,
+        "loo_hold_fpr": 0.0125,
+        "loo_conj_fpr": 0.0
+      },
+      "planted_crib_raw": {
+        "n_pos": 160,
+        "n_cal": 160,
+        "n_eval": 160,
+        "thr_r": -49.8343,
+        "thr_h": -77.4614,
+        "single_rank_tpr": 1.0,
+        "single_rank_auc": 0.99957,
+        "single_hold_tpr": 1.0,
+        "single_hold_auc": 1.0,
+        "conj_tpr": 1.0,
+        "conj_hits": 160,
+        "eval_conj_fpr": 0.0,
+        "eval_conj_hits": 0,
+        "loo_rank_fpr": 0.0125,
+        "loo_hold_fpr": 0.0125,
+        "loo_conj_fpr": 0.0
+      },
+      "unlike_register_clean": {
+        "n_pos": 160,
+        "n_cal": 160,
+        "n_eval": 160,
+        "thr_r": -49.8343,
+        "thr_h": -77.4614,
+        "single_rank_tpr": 1.0,
+        "single_rank_auc": 0.99961,
+        "single_hold_tpr": 1.0,
+        "single_hold_auc": 1.0,
+        "conj_tpr": 1.0,
+        "conj_hits": 160,
+        "eval_conj_fpr": 0.0,
+        "eval_conj_hits": 0,
+        "loo_rank_fpr": 0.0125,
+        "loo_hold_fpr": 0.0125,
+        "loo_conj_fpr": 0.0
+      }
+    },
+    "vs_other_controls": {
+      "clean_vs_fixed_comp_en_rank_auc": 0.99734,
+      "clean_vs_en_reversed_rank_auc": 0.98505,
+      "clean_vs_periodic_kw_rank_auc": 0.82078
+    }
+  }
+}

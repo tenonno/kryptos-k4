@@ -1,0 +1,71 @@
+{
+ "source": {
+  "archive": "https://www.gutenberg.org/cache/epub/feeds/txt-files.tar.zip",
+  "last_modified": "Mon, 09 Nov 2026 00:14:45 GMT",
+  "bytes": 11333943015,
+  "catalog": "https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv",
+  "txt_members_seen": 78240,
+  "english_text_books_scanned": 61730
+ },
+ "scan": {
+  "batches": 115,
+  "books": 61730,
+  "windows": 17163348530,
+  "configs_per_window": 552,
+  "settings": 9474168388560,
+  "hits": 0,
+  "scan_hours_12_threads": 9.03
+ },
+ "negative_controls": {
+  "book_batch": "batch_0000 (504 books)",
+  "shuffle_seeds": [
+   2026120860,
+   2026120861,
+   2026120862
+  ],
+  "runs": [
+   {
+    "windows": 149980523,
+    "hits": 0
+   },
+   {
+    "windows": 149980523,
+    "hits": 0
+   },
+   {
+    "windows": 149980523,
+    "hits": 0
+   }
+  ]
+ },
+ "positive_controls": {
+  "carter_vol1": "positive_controls_results.json (12/12)",
+  "gutenberg_book_10005": "positive_controls_gutenberg_results.json (8/8)"
+ },
+ "stage2": {
+  "model": "any shared alphabet + offset, 92 maps, vig/beau/var (symbolic_routes solver)",
+  "batches": 115,
+  "books": 61730,
+  "letters": 17169274610,
+  "sat_windows": 911,
+  "in_book_hits": 911,
+  "unknown": 0,
+  "solver_hours_2_threads_each": 151.3,
+  "k4_hits_crib_verified": 911,
+  "k4_score_max": -4.343,
+  "k4_score_median": -5.397,
+  "control_batch0_hits": [
+   8,
+   23,
+   8
+  ],
+  "k4_batch0_hits": 9,
+  "control_score_max": -4.346,
+  "reference": {
+   "english_97_min": -3.021,
+   "english_97_median": -2.588,
+   "random_max": -3.909,
+   "random_median": -5.335
+  }
+ }
+}

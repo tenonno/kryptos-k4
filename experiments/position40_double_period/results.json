@@ -1,0 +1,1746 @@
+{
+  "K4": {
+    "counts": {
+      "T_impossible": 179,
+      "T_optional": 2009,
+      "T_forced": 2
+    },
+    "minimum_sum": 23,
+    "minimal": [
+      {
+        "layers": "STD(Vig)->KRY(Vig)",
+        "periods": [
+          10,
+          13
+        ],
+        "domain": "Q",
+        "key_pairs": 1
+      }
+    ],
+    "examples": {
+      "Q": {
+        "layers": "STD(Vig)->KRY(Vig)",
+        "periods": [
+          10,
+          13
+        ],
+        "shifts": [
+          [
+            17,
+            3,
+            2,
+            14,
+            25,
+            11,
+            22,
+            3,
+            14,
+            15
+          ],
+          [
+            20,
+            8,
+            13,
+            22,
+            17,
+            16,
+            11,
+            18,
+            24,
+            8,
+            14,
+            16,
+            18
+          ]
+        ],
+        "plaintext": "NHEAUXKDUDJOHRXIRRYHXEASTNORTHEASTBKGEKQKXBUVXEOUYQUQOCWBIRHDQOBERLINCLOCKJOUYAUUNKCUJCDWZRONSHYI"
+      },
+      "W": {
+        "layers": "STD(Vig)->KRY(Vig)",
+        "periods": [
+          11,
+          13
+        ],
+        "shifts": [
+          [
+            0,
+            4,
+            16,
+            18,
+            0,
+            6,
+            15,
+            18,
+            5,
+            12,
+            16
+          ],
+          [
+            15,
+            5,
+            12,
+            20,
+            23,
+            8,
+            17,
+            2,
+            17,
+            10,
+            4,
+            6,
+            8
+          ]
+        ],
+        "plaintext": "JLRIXQLXQHVEGVSOOTSGIEASTNORTHEASTDAVXZWMWTMPYGJGJIJZTMJIJAGSJBBERLINCLOCKBQDMZXUVZJFZQODEJASBTLI"
+      },
+      "D": {
+        "layers": "STD(Vig)->KRY(Beau)",
+        "periods": [
+          11,
+          13
+        ],
+        "shifts": [
+          [
+            10,
+            12,
+            23,
+            14,
+            22,
+            17,
+            4,
+            23,
+            21,
+            6,
+            20
+          ],
+          [
+            20,
+            18,
+            25,
+            4,
+            12,
+            13,
+            24,
+            16,
+            14,
+            17,
+            12,
+            16,
+            2
+          ]
+        ],
+        "plaintext": "YRCBPKGHWJRPEKSFRGROHEASTNORTHEASTQJUJKDBTRYOLOUUXBIVLZGKVDVDKWBERLINCLOCKVTYOITGLYLFUBBNIXLEIQRK"
+      },
+      "S": {
+        "layers": "STD(Vig)->KRY(Beau)",
+        "periods": [
+          11,
+          13
+        ],
+        "shifts": [
+          [
+            24,
+            14,
+            21,
+            16,
+            10,
+            11,
+            17,
+            3,
+            0,
+            20,
+            22
+          ],
+          [
+            22,
+            12,
+            1,
+            19,
+            24,
+            21,
+            11,
+            7,
+            19,
+            19,
+            14,
+            1,
+            4
+          ]
+        ],
+        "plaintext": "NFWWFYPVSURFHOKTIODPJEASTNORTHEASTTNVMSSSAMQFQGALPFEVAWEOMRCZJPBERLINCLOCKVXPVIMGFXNSQTBMEBBHGMIQ"
+      },
+      "X": {
+        "layers": "STD(Vig)->KRY(Beau)",
+        "periods": [
+          11,
+          13
+        ],
+        "shifts": [
+          [
+            7,
+            4,
+            14,
+            8,
+            19,
+            8,
+            1,
+            6,
+            10,
+            3,
+            23
+          ],
+          [
+            8,
+            2,
+            22,
+            12,
+            18,
+            10,
+            9,
+            13,
+            20,
+            5,
+            24,
+            10,
+            16
+          ]
+        ],
+        "plaintext": "IMHWDGDVQISGXKOVORSHGEASTNORTHEASTEDJZNXZOPISYTMIDRERBURLBXEJMDBERLINCLOCKRBNCYFECUJKANGWEOYSNOYS"
+      },
+      "E": {
+        "layers": "STD(Beau)->KRY(Beau)",
+        "periods": [
+          11,
+          13
+        ],
+        "shifts": [
+          [
+            7,
+            4,
+            7,
+            24,
+            18,
+            0,
+            3,
+            25,
+            2,
+            6,
+            15
+          ],
+          [
+            5,
+            19,
+            1,
+            25,
+            15,
+            13,
+            4,
+            11,
+            3,
+            5,
+            19,
+            1,
+            11
+          ]
+        ],
+        "plaintext": "XAQBCZLHTVSEPIRPXOLHZEASTNORTHEASTHQDWPEKCTNJLCFRVHFOIXZUPYXXQVBERLINCLOCKBOEDMNCQIORFRMTMOVRJUYX"
+      },
+      "V": {
+        "layers": "STD(Beau)->KRY(Beau)",
+        "periods": [
+          11,
+          13
+        ],
+        "shifts": [
+          [
+            17,
+            2,
+            18,
+            13,
+            15,
+            9,
+            16,
+            3,
+            25,
+            3,
+            16
+          ],
+          [
+            2,
+            9,
+            25,
+            16,
+            9,
+            10,
+            8,
+            8,
+            4,
+            18,
+            1,
+            21,
+            1
+          ]
+        ],
+        "plaintext": "VLTFIVNOOKYYPXUOSUFPZEASTNORTHEASTDLUEJVQLABSBQZVTFZBRXZMDJCFYQBERLINCLOCKFWMANOTFZGQFKULSCNSKQFX"
+      },
+      "T": {
+        "layers": "KRY(Vig)->STD(Beau)",
+        "periods": [
+          11,
+          13
+        ],
+        "shifts": [
+          [
+            20,
+            8,
+            13,
+            12,
+            2,
+            25,
+            24,
+            14,
+            22,
+            2,
+            7
+          ],
+          [
+            16,
+            25,
+            15,
+            11,
+            6,
+            12,
+            24,
+            15,
+            17,
+            2,
+            24,
+            6,
+            4
+          ]
+        ],
+        "plaintext": "IQZCJPDQUQTYYIOCEDPYYEASTNORTHEASTYPWLSTSPYXUWAQEPUBLPIUQOWFFKDBERLINCLOCKLTPRNVEAFMSQFBADXEQGMZK"
+      },
+      "A": {
+        "layers": "KRY(Beau)->STD(Beau)",
+        "periods": [
+          11,
+          13
+        ],
+        "shifts": [
+          [
+            20,
+            10,
+            9,
+            9,
+            11,
+            23,
+            1,
+            17,
+            5,
+            19,
+            5
+          ],
+          [
+            8,
+            10,
+            13,
+            2,
+            22,
+            15,
+            17,
+            1,
+            21,
+            17,
+            10,
+            9,
+            25
+          ]
+        ],
+        "plaintext": "ZQZMYISXYNEMBIFYYKFEAEASTNORTHEASTVATLAACANQPVKFIWAWPQRUOSGABCRBERLINCLOCKCBMLQJHAYCRCYADADTXGQQP"
+      },
+      "H": {
+        "layers": "KRY(Vig)->STD(Vig)",
+        "periods": [
+          13,
+          11
+        ],
+        "shifts": [
+          [
+            8,
+            4,
+            17,
+            10,
+            3,
+            12,
+            6,
+            23,
+            21,
+            19,
+            14,
+            23,
+            23
+          ],
+          [
+            1,
+            1,
+            4,
+            7,
+            10,
+            1,
+            23,
+            16,
+            25,
+            23,
+            13
+          ]
+        ],
+        "plaintext": "EPVJWARONAKPDWDLTFOPYEASTNORTHEASTXDINSHKDFCXDZEZEKACRWZEEWOWVPBERLINCLOCKOYWNQKRIORKLXUZAKELZYWQ"
+      },
+      "F": {
+        "layers": "KRY(Beau)->STD(Beau)",
+        "periods": [
+          13,
+          11
+        ],
+        "shifts": [
+          [
+            11,
+            2,
+            11,
+            8,
+            1,
+            7,
+            13,
+            18,
+            4,
+            12,
+            4,
+            17,
+            8
+          ],
+          [
+            25,
+            14,
+            1,
+            24,
+            8,
+            6,
+            17,
+            3,
+            15,
+            20,
+            18
+          ]
+        ],
+        "plaintext": "QCDQVRMIHNYFIUYGSCXBJEASTNORTHEASTWWUHHFAFZQEYCOQLIGZFCEHZTEKQUBERLINCLOCKBZHOBLZCJYLYTDXVKKLHOLO"
+      },
+      "K": {
+        "layers": "STD(Beau)->KRY(Vig)",
+        "periods": [
+          7,
+          18
+        ],
+        "shifts": [
+          [
+            23,
+            9,
+            4,
+            20,
+            7,
+            4,
+            17
+          ],
+          [
+            20,
+            0,
+            0,
+            8,
+            1,
+            9,
+            14,
+            25,
+            0,
+            22,
+            16,
+            10,
+            6,
+            5,
+            3,
+            15,
+            7,
+            16
+          ]
+        ],
+        "plaintext": "TIUHRJOFDSGHGAZLDZADVEASTNORTHEASTUQULEKWNLJABFWGZSNHQNOPKJCTYQBERLINCLOCKLQPMFFBRRHVIICHQLDFSTKY"
+      },
+      "M": {
+        "layers": "KRY(Vig)->STD(Vig)",
+        "periods": [
+          7,
+          18
+        ],
+        "shifts": [
+          [
+            19,
+            25,
+            14,
+            14,
+            21,
+            13,
+            3
+          ],
+          [
+            19,
+            3,
+            0,
+            12,
+            19,
+            1,
+            9,
+            9,
+            4,
+            22,
+            21,
+            7,
+            7,
+            16,
+            1,
+            7,
+            22,
+            12
+          ]
+        ],
+        "plaintext": "PPFXGSYNDPEJBSKFTJQIQEASTNORTHEASTPUESSMAKWLNLJNKAAULTUTVSVKJDUBERLINCLOCKYBWWULIXRQIUYOVYEBFHYTY"
+      },
+      "P": {
+        "layers": "KRY(Vig)->STD(Beau)",
+        "periods": [
+          7,
+          18
+        ],
+        "shifts": [
+          [
+            4,
+            10,
+            21,
+            19,
+            19,
+            9,
+            9
+          ],
+          [
+            8,
+            23,
+            0,
+            13,
+            22,
+            8,
+            17,
+            21,
+            23,
+            18,
+            18,
+            10,
+            24,
+            20,
+            17,
+            24,
+            19,
+            13
+          ]
+        ],
+        "plaintext": "LGZTJFFDLVCSIKSCVVUHYEASTNORTHEASTPLBJAPDWUKCVEBKLMBWJVFYCFHMEHBERLINCLOCKMOUXVAMWEOJUNMZUSSGIYVX"
+      },
+      "R": {
+        "layers": "KRY(Vig)->STD(Beau)",
+        "periods": [
+          7,
+          18
+        ],
+        "shifts": [
+          [
+            15,
+            2,
+            13,
+            24,
+            23,
+            12,
+            20
+          ],
+          [
+            10,
+            7,
+            0,
+            15,
+            13,
+            4,
+            19,
+            25,
+            1,
+            9,
+            4,
+            22,
+            3,
+            24,
+            7,
+            1,
+            17,
+            5
+          ]
+        ],
+        "plaintext": "BEATABPYQVYQWNIMPCNRLEASTNORTHEASTJPPMYRZENFERIFQGPNJXBLLRHZJCGBERLINCLOCKHTSSNVLDWDATEJPOSTUZNHW"
+      },
+      "G": {
+        "layers": "KRY(Beau)->STD(Vig)",
+        "periods": [
+          7,
+          18
+        ],
+        "shifts": [
+          [
+            0,
+            20,
+            22,
+            21,
+            9,
+            13,
+            6
+          ],
+          [
+            9,
+            16,
+            0,
+            23,
+            5,
+            8,
+            10,
+            7,
+            15,
+            1,
+            22,
+            21,
+            2,
+            3,
+            3,
+            16,
+            23,
+            23
+          ]
+        ],
+        "plaintext": "HPVKSKGFNCNIHPCXOSPVCEASTNORTHEASTOPRFRGYLEPNOZYEYKMYTVGEDUHZEHBERLINCLOCKFWTLLYDQKLGDBDCIOICPWPZ"
+      },
+      "Y": {
+        "layers": "KRY(Beau)->STD(Vig)",
+        "periods": [
+          7,
+          18
+        ],
+        "shifts": [
+          [
+            14,
+            11,
+            3,
+            25,
+            11,
+            22,
+            22
+          ],
+          [
+            25,
+            11,
+            0,
+            16,
+            18,
+            21,
+            1,
+            4,
+            5,
+            21,
+            14,
+            17,
+            20,
+            24,
+            4,
+            6,
+            3,
+            13
+          ]
+        ],
+        "plaintext": "ELPLYMZHPEFJBRHZLNYYZEASTNORTHEASTORGHOYUKGSTVQAGOBNECKJZEMSNHZBERLINCLOCKHYOECZQSLTCVJQKBHXKBZZY"
+      },
+      "L": {
+        "layers": "STD(Vig)->KRY(Vig)",
+        "periods": [
+          8,
+          17
+        ],
+        "shifts": [
+          [
+            23,
+            15,
+            2,
+            24,
+            0,
+            23,
+            9,
+            3
+          ],
+          [
+            11,
+            19,
+            4,
+            11,
+            4,
+            1,
+            5,
+            2,
+            11,
+            0,
+            0,
+            23,
+            8,
+            20,
+            16,
+            3,
+            17
+          ]
+        ],
+        "plaintext": "TTTLLWEMBSSSKIZEACGVFEASTNORTHEASTOGNQALHXSUESCLDEEQAJUPKJSVNIVBERLINCLOCKKGZNQOYGLCXBRISWQLCLTXW"
+      },
+      "J": {
+        "layers": "STD(Vig)->KRY(Beau)",
+        "periods": [
+          8,
+          17
+        ],
+        "shifts": [
+          [
+            12,
+            3,
+            9,
+            17,
+            0,
+            17,
+            24,
+            23
+          ],
+          [
+            23,
+            22,
+            15,
+            3,
+            8,
+            19,
+            4,
+            8,
+            14,
+            18,
+            18,
+            5,
+            21,
+            22,
+            24,
+            17,
+            3
+          ]
+        ],
+        "plaintext": "AEZHGQUSFQNQGSPNVBYJSEASTNORTHEASTDVMIJJVESOAXXZFAQJVGDAHTVIZBYBERLINCLOCKRDTVPDZPZJHMXTWDWLWQEHH"
+      },
+      "Z": {
+        "layers": "STD(Beau)->KRY(Beau)",
+        "periods": [
+          8,
+          17
+        ],
+        "shifts": [
+          [
+            3,
+            11,
+            2,
+            9,
+            0,
+            3,
+            11,
+            23
+          ],
+          [
+            23,
+            0,
+            6,
+            2,
+            11,
+            8,
+            13,
+            22,
+            22,
+            25,
+            9,
+            15,
+            16,
+            1,
+            24,
+            23,
+            12
+          ]
+        ],
+        "plaintext": "RZKSRODMBHVMZJYFHHQMMEASTNORTHEASTQOYGAZHNTWDVAZMCBJQVLGQTDJIHLBERLINCLOCKTHVEIMYHUDEABTWCLXWICZW"
+      },
+      "N": {
+        "layers": "KRY(Vig)->STD(Beau)",
+        "periods": [
+          8,
+          17
+        ],
+        "shifts": [
+          [
+            17,
+            0,
+            13,
+            17,
+            0,
+            10,
+            9,
+            16
+          ],
+          [
+            6,
+            25,
+            9,
+            25,
+            25,
+            20,
+            12,
+            15,
+            3,
+            2,
+            1,
+            10,
+            10,
+            22,
+            6,
+            14,
+            11
+          ]
+        ],
+        "plaintext": "IYFXFPQMAVRBJRWQNBIXDEASTNORTHEASTNVNPANNZTCXWBBCONAPMPARMLOPGABERLINCLOCKAZAVKPDNXKDWQGIFBILQXMG"
+      },
+      "B": {
+        "layers": "STD(Vig)->KRY(Vig)",
+        "periods": [
+          9,
+          16
+        ],
+        "shifts": [
+          [
+            23,
+            15,
+            17,
+            5,
+            2,
+            9,
+            19,
+            0,
+            25
+          ],
+          [
+            24,
+            14,
+            2,
+            4,
+            7,
+            22,
+            8,
+            19,
+            4,
+            1,
+            1,
+            24,
+            12,
+            17,
+            23,
+            17
+          ]
+        ],
+        "plaintext": "DBGRFTQFDJBWQGSRLYVESEASTNORTHEASTPLMMOBDEVBAFJKULPMNVJWNNTCHUFBERLINCLOCKEDVTFATBLBWJDFDRVHIXDAW"
+      },
+      "I": {
+        "layers": "STD(Vig)->KRY(Vig)",
+        "periods": [
+          9,
+          16
+        ],
+        "shifts": [
+          [
+            7,
+            14,
+            1,
+            0,
+            21,
+            11,
+            9,
+            8,
+            6
+          ],
+          [
+            22,
+            23,
+            5,
+            20,
+            2,
+            1,
+            21,
+            17,
+            13,
+            24,
+            25,
+            1,
+            13,
+            4,
+            2,
+            4
+          ]
+        ],
+        "plaintext": "VQTASIGZECHIUDEXFCITTEASTNORTHEASTCXNBYIUKRGROITRIOMPDDZXCCWJTMBERLINCLOCKWFBKNIVGFIGKDKJQUCWVFEF"
+      },
+      "C": {
+        "layers": "STD(Vig)->KRY(Beau)",
+        "periods": [
+          9,
+          16
+        ],
+        "shifts": [
+          [
+            17,
+            22,
+            16,
+            21,
+            25,
+            23,
+            11,
+            0,
+            24
+          ],
+          [
+            9,
+            17,
+            9,
+            18,
+            4,
+            11,
+            16,
+            4,
+            7,
+            13,
+            12,
+            18,
+            4,
+            17,
+            12,
+            25
+          ]
+        ],
+        "plaintext": "CGMQDVBZSIPBAFDQQQAHKEASTNORTHEASTTJJEFCMQHFPUKUKERNTSDUWXJSTOVBERLINCLOCKSTROVRQAOLNYMRNOXAXQQPQ"
+      },
+      "O": {
+        "layers": "STD(Vig)->KRY(Beau)",
+        "periods": [
+          9,
+          16
+        ],
+        "shifts": [
+          [
+            21,
+            9,
+            10,
+            15,
+            9,
+            16,
+            21,
+            16,
+            5
+          ],
+          [
+            21,
+            11,
+            3,
+            5,
+            14,
+            16,
+            7,
+            16,
+            1,
+            4,
+            24,
+            21,
+            10,
+            20,
+            17,
+            16
+          ]
+        ],
+        "plaintext": "OGFEEOHOCOGJJYPECUZNBEASTNORTHEASTHMQWWOVNRSUVDBIKJNRUKJVHICQLXBERLINCLOCKHMBARWGZHKKGKZQXQBPBSMV"
+      },
+      "U": {
+        "layers": "STD(Vig)->KRY(Beau)",
+        "periods": [
+          9,
+          16
+        ],
+        "shifts": [
+          [
+            13,
+            20,
+            15,
+            19,
+            23,
+            5,
+            10,
+            24,
+            18
+          ],
+          [
+            4,
+            16,
+            7,
+            16,
+            10,
+            10,
+            15,
+            25,
+            6,
+            11,
+            7,
+            14,
+            20,
+            16,
+            11,
+            24
+          ]
+        ],
+        "plaintext": "MHLPLJBSVJLHMGNQKBMHREASTNORTHEASTANTYFUMGHDKWLKHFKAFVDOWAGUHVXBERLINCLOCKOYGEVMSXDDBZDJORXTNQBGF"
+      }
+    },
+    "forcing_T": [
+      {
+        "layers": "KRY(Beau)->STD(Beau)",
+        "periods": [
+          2,
+          26
+        ],
+        "key_pairs": 456976
+      },
+      {
+        "layers": "KRY(Beau)->STD(Beau)",
+        "periods": [
+          26,
+          2
+        ],
+        "key_pairs": 456976
+      }
+    ],
+    "holdout": {
+      "minimum_sum": 11,
+      "predictions": {},
+      "exact_hits": 0,
+      "position40": "ABDEFGHIJKLMNPQRTUVWXYZ"
+    }
+  },
+  "controls": [
+    {
+      "group": "synthetic",
+      "trial": 1,
+      "possible": "ABCDEFGHIJKLMNOPQRSTUVWXYZ",
+      "planted": [
+        "KRY(Beau)->STD(Vig)",
+        [
+          4,
+          8
+        ],
+        "T"
+      ],
+      "counts": {
+        "plant_checked": 1,
+        "T_forced": 8,
+        "T_impossible": 170,
+        "T_optional": 2013
+      },
+      "minimum_sum": 12,
+      "minimal": [
+        {
+          "layers": "KRY(Beau)->STD(Vig)",
+          "periods": [
+            4,
+            8
+          ],
+          "domain": "T",
+          "key_pairs": 1
+        }
+      ],
+      "forcing_T": [
+        {
+          "layers": "KRY(Beau)->STD(Vig)",
+          "periods": [
+            4,
+            8
+          ],
+          "key_pairs": 1
+        },
+        {
+          "layers": "KRY(Beau)->STD(Vig)",
+          "periods": [
+            8,
+            8
+          ],
+          "key_pairs": 36
+        },
+        {
+          "layers": "KRY(Beau)->STD(Vig)",
+          "periods": [
+            4,
+            16
+          ],
+          "key_pairs": 2
+        },
+        {
+          "layers": "KRY(Beau)->STD(Vig)",
+          "periods": [
+            12,
+            8
+          ],
+          "key_pairs": 2
+        },
+        {
+          "layers": "KRY(Beau)->STD(Vig)",
+          "periods": [
+            8,
+            16
+          ],
+          "key_pairs": 35152
+        },
+        {
+          "layers": "KRY(Beau)->STD(Vig)",
+          "periods": [
+            16,
+            8
+          ],
+          "key_pairs": 35152
+        },
+        {
+          "layers": "STD(Vig)->KRY(Vig)",
+          "periods": [
+            14,
+            11
+          ],
+          "key_pairs": 26
+        },
+        {
+          "layers": "STD(Beau)->KRY(Beau)",
+          "periods": [
+            17,
+            8
+          ],
+          "key_pairs": 26
+        }
+      ],
+      "holdout": {
+        "minimum_sum": 9,
+        "predictions": {},
+        "exact_hits": 0,
+        "position40": "LX"
+      }
+    },
+    {
+      "group": "shuffle",
+      "trial": 1,
+      "possible": "ABCDEFGHIJKLMNOPQRSTUVWXYZ",
+      "planted": null,
+      "counts": {
+        "T_impossible": 176,
+        "T_forced": 3,
+        "T_optional": 2000
+      },
+      "minimum_sum": 23,
+      "minimal": [
+        {
+          "layers": "KRY(Vig)->STD(Beau)",
+          "periods": [
+            6,
+            17
+          ],
+          "domain": "P",
+          "key_pairs": 1
+        },
+        {
+          "layers": "KRY(Beau)->STD(Beau)",
+          "periods": [
+            8,
+            15
+          ],
+          "domain": "S",
+          "key_pairs": 1
+        },
+        {
+          "layers": "KRY(Beau)->STD(Vig)",
+          "periods": [
+            15,
+            8
+          ],
+          "domain": "V",
+          "key_pairs": 1
+        }
+      ],
+      "forcing_T": [
+        {
+          "layers": "STD(Vig)->KRY(Vig)",
+          "periods": [
+            17,
+            7
+          ],
+          "key_pairs": 26
+        },
+        {
+          "layers": "KRY(Beau)->STD(Vig)",
+          "periods": [
+            7,
+            18
+          ],
+          "key_pairs": 26
+        },
+        {
+          "layers": "KRY(Beau)->STD(Beau)",
+          "periods": [
+            7,
+            18
+          ],
+          "key_pairs": 26
+        }
+      ],
+      "holdout": {
+        "minimum_sum": 10,
+        "predictions": {},
+        "exact_hits": 0,
+        "position40": "DX"
+      }
+    },
+    {
+      "group": "synthetic",
+      "trial": 2,
+      "possible": "ABCDEFGHIJKLMNOPQRSTUVWXYZ",
+      "planted": [
+        "KRY(Beau)->STD(Beau)",
+        [
+          2,
+          12
+        ],
+        "T"
+      ],
+      "counts": {
+        "plant_checked": 1,
+        "T_forced": 11,
+        "T_impossible": 167,
+        "T_optional": 2024
+      },
+      "minimum_sum": 14,
+      "minimal": [
+        {
+          "layers": "KRY(Beau)->STD(Beau)",
+          "periods": [
+            2,
+            12
+          ],
+          "domain": "T",
+          "key_pairs": 1
+        }
+      ],
+      "forcing_T": [
+        {
+          "layers": "KRY(Beau)->STD(Beau)",
+          "periods": [
+            2,
+            12
+          ],
+          "key_pairs": 1
+        },
+        {
+          "layers": "KRY(Beau)->STD(Beau)",
+          "periods": [
+            4,
+            12
+          ],
+          "key_pairs": 1
+        },
+        {
+          "layers": "KRY(Beau)->STD(Beau)",
+          "periods": [
+            6,
+            12
+          ],
+          "key_pairs": 6
+        },
+        {
+          "layers": "KRY(Beau)->STD(Beau)",
+          "periods": [
+            8,
+            12
+          ],
+          "key_pairs": 1
+        },
+        {
+          "layers": "KRY(Beau)->STD(Beau)",
+          "periods": [
+            10,
+            12
+          ],
+          "key_pairs": 2
+        },
+        {
+          "layers": "KRY(Beau)->STD(Beau)",
+          "periods": [
+            13,
+            11
+          ],
+          "key_pairs": 1
+        },
+        {
+          "layers": "STD(Vig)->KRY(Beau)",
+          "periods": [
+            17,
+            8
+          ],
+          "key_pairs": 26
+        },
+        {
+          "layers": "KRY(Beau)->STD(Beau)",
+          "periods": [
+            2,
+            24
+          ],
+          "key_pairs": 11881376
+        },
+        {
+          "layers": "KRY(Vig)->STD(Beau)",
+          "periods": [
+            9,
+            17
+          ],
+          "key_pairs": 676
+        },
+        {
+          "layers": "KRY(Vig)->STD(Vig)",
+          "periods": [
+            9,
+            18
+          ],
+          "key_pairs": 4218240
+        },
+        {
+          "layers": "STD(Beau)->KRY(Beau)",
+          "periods": [
+            17,
+            11
+          ],
+          "key_pairs": 456976
+        }
+      ],
+      "holdout": {
+        "minimum_sum": 10,
+        "predictions": {},
+        "exact_hits": 0,
+        "position40": "DWY"
+      }
+    },
+    {
+      "group": "shuffle",
+      "trial": 2,
+      "possible": "ABCDEFGHIJKLMNOPQRSTUVWXYZ",
+      "planted": null,
+      "counts": {
+        "T_impossible": 165,
+        "T_optional": 1992,
+        "T_forced": 2
+      },
+      "minimum_sum": 23,
+      "minimal": [
+        {
+          "layers": "KRY(Beau)->STD(Beau)",
+          "periods": [
+            8,
+            15
+          ],
+          "domain": "V",
+          "key_pairs": 1
+        },
+        {
+          "layers": "KRY(Vig)->STD(Vig)",
+          "periods": [
+            10,
+            13
+          ],
+          "domain": "GH",
+          "key_pairs": 2
+        },
+        {
+          "layers": "KRY(Vig)->STD(Beau)",
+          "periods": [
+            10,
+            13
+          ],
+          "domain": "H",
+          "key_pairs": 1
+        },
+        {
+          "layers": "KRY(Vig)->STD(Vig)",
+          "periods": [
+            12,
+            11
+          ],
+          "domain": "D",
+          "key_pairs": 1
+        }
+      ],
+      "forcing_T": [
+        {
+          "layers": "KRY(Vig)->STD(Beau)",
+          "periods": [
+            15,
+            12
+          ],
+          "key_pairs": 17576
+        },
+        {
+          "layers": "KRY(Beau)->STD(Vig)",
+          "periods": [
+            15,
+            12
+          ],
+          "key_pairs": 17576
+        }
+      ],
+      "holdout": {
+        "minimum_sum": 10,
+        "predictions": {
+          "22": "C",
+          "23": "Y",
+          "24": "B",
+          "25": "S",
+          "26": "K",
+          "27": "C",
+          "28": "J",
+          "29": "J",
+          "30": "O",
+          "31": "M",
+          "32": "V",
+          "33": "C",
+          "34": "G"
+        },
+        "exact_hits": 0,
+        "position40": "I"
+      }
+    },
+    {
+      "group": "synthetic",
+      "trial": 3,
+      "possible": "ABCDEFGHIJKLMNOPQRSTUVWXYZ",
+      "planted": [
+        "STD(Beau)->KRY(Beau)",
+        [
+          4,
+          2
+        ],
+        "Y"
+      ],
+      "counts": {
+        "plant_checked": 1,
+        "T_impossible": 235,
+        "T_optional": 2053,
+        "T_forced": 3
+      },
+      "minimum_sum": 6,
+      "minimal": [
+        {
+          "layers": "STD(Beau)->KRY(Beau)",
+          "periods": [
+            4,
+            2
+          ],
+          "domain": "Y",
+          "key_pairs": 1
+        }
+      ],
+      "forcing_T": [
+        {
+          "layers": "KRY(Vig)->STD(Vig)",
+          "periods": [
+            18,
+            7
+          ],
+          "key_pairs": 26
+        },
+        {
+          "layers": "KRY(Beau)->STD(Beau)",
+          "periods": [
+            15,
+            12
+          ],
+          "key_pairs": 17576
+        },
+        {
+          "layers": "STD(Vig)->KRY(Vig)",
+          "periods": [
+            18,
+            9
+          ],
+          "key_pairs": 703040
+        }
+      ],
+      "holdout": {
+        "minimum_sum": 6,
+        "predictions": {
+          "22": "E",
+          "23": "A",
+          "24": "S",
+          "25": "T",
+          "26": "N",
+          "27": "O",
+          "28": "R",
+          "29": "T",
+          "30": "H",
+          "31": "E",
+          "32": "A",
+          "33": "S",
+          "34": "T"
+        },
+        "exact_hits": 13,
+        "position40": "Y"
+      }
+    },
+    {
+      "group": "shuffle",
+      "trial": 3,
+      "possible": "ABCDEFGHIJKLMNOPQRSTUVWXYZ",
+      "planted": null,
+      "counts": {
+        "T_impossible": 165,
+        "T_forced": 2,
+        "T_optional": 2007
+      },
+      "minimum_sum": 23,
+      "minimal": [
+        {
+          "layers": "STD(Vig)->KRY(Vig)",
+          "periods": [
+            6,
+            17
+          ],
+          "domain": "H",
+          "key_pairs": 1
+        },
+        {
+          "layers": "KRY(Beau)->STD(Beau)",
+          "periods": [
+            8,
+            15
+          ],
+          "domain": "L",
+          "key_pairs": 1
+        },
+        {
+          "layers": "STD(Beau)->KRY(Vig)",
+          "periods": [
+            12,
+            11
+          ],
+          "domain": "Z",
+          "key_pairs": 1
+        },
+        {
+          "layers": "KRY(Vig)->STD(Vig)",
+          "periods": [
+            13,
+            10
+          ],
+          "domain": "P",
+          "key_pairs": 1
+        },
+        {
+          "layers": "KRY(Beau)->STD(Vig)",
+          "periods": [
+            13,
+            10
+          ],
+          "domain": "N",
+          "key_pairs": 1
+        },
+        {
+          "layers": "STD(Vig)->KRY(Vig)",
+          "periods": [
+            17,
+            6
+          ],
+          "domain": "DU",
+          "key_pairs": 2
+        },
+        {
+          "layers": "STD(Beau)->KRY(Vig)",
+          "periods": [
+            17,
+            6
+          ],
+          "domain": "T",
+          "key_pairs": 1
+        }
+      ],
+      "forcing_T": [
+        {
+          "layers": "STD(Beau)->KRY(Vig)",
+          "periods": [
+            17,
+            6
+          ],
+          "key_pairs": 1
+        },
+        {
+          "layers": "STD(Vig)->KRY(Beau)",
+          "periods": [
+            17,
+            11
+          ],
+          "key_pairs": 456976
+        }
+      ],
+      "holdout": {
+        "minimum_sum": 10,
+        "predictions": {
+          "22": "L",
+          "23": "J",
+          "24": "E",
+          "25": "Y",
+          "26": "R",
+          "27": "U",
+          "28": "N",
+          "29": "N",
+          "30": "C",
+          "31": "G",
+          "32": "F",
+          "33": "U",
+          "34": "E"
+        },
+        "exact_hits": 0,
+        "position40": "W"
+      }
+    },
+    {
+      "group": "synthetic",
+      "trial": 4,
+      "possible": "ABCDEFGHIJKLMNOPQRSTUVWXYZ",
+      "planted": [
+        "STD(Beau)->KRY(Beau)",
+        [
+          4,
+          6
+        ],
+        "I"
+      ],
+      "counts": {
+        "plant_checked": 1,
+        "T_impossible": 172,
+        "T_forced": 2,
+        "T_optional": 2013
+      },
+      "minimum_sum": 10,
+      "minimal": [
+        {
+          "layers": "STD(Beau)->KRY(Beau)",
+          "periods": [
+            4,
+            6
+          ],
+          "domain": "I",
+          "key_pairs": 1
+        }
+      ],
+      "forcing_T": [
+        {
+          "layers": "KRY(Beau)->STD(Vig)",
+          "periods": [
+            12,
+            11
+          ],
+          "key_pairs": 1
+        },
+        {
+          "layers": "STD(Beau)->KRY(Beau)",
+          "periods": [
+            24,
+            8
+          ],
+          "key_pairs": 15035548649472
+        }
+      ],
+      "holdout": {
+        "minimum_sum": 10,
+        "predictions": {
+          "24": "S"
+        },
+        "exact_hits": 1,
+        "position40": "IQ"
+      }
+    },
+    {
+      "group": "shuffle",
+      "trial": 4,
+      "possible": "ABCDEFGHIJKLMNOPQRSTUVWXYZ",
+      "planted": null,
+      "counts": {
+        "T_impossible": 178,
+        "T_forced": 3,
+        "T_optional": 2004
+      },
+      "minimum_sum": 22,
+      "minimal": [
+        {
+          "layers": "KRY(Vig)->STD(Beau)",
+          "periods": [
+            10,
+            12
+          ],
+          "domain": "O",
+          "key_pairs": 1
+        }
+      ],
+      "forcing_T": [
+        {
+          "layers": "KRY(Vig)->STD(Vig)",
+          "periods": [
+            13,
+            11
+          ],
+          "key_pairs": 1
+        },
+        {
+          "layers": "STD(Beau)->KRY(Beau)",
+          "periods": [
+            17,
+            9
+          ],
+          "key_pairs": 676
+        },
+        {
+          "layers": "KRY(Beau)->STD(Beau)",
+          "periods": [
+            17,
+            9
+          ],
+          "key_pairs": 676
+        }
+      ],
+      "holdout": {
+        "minimum_sum": 11,
+        "predictions": {},
+        "exact_hits": 0,
+        "position40": "ABDEFGHIJKMNQRSTUVXYZ"
+      }
+    }
+  ]
+}

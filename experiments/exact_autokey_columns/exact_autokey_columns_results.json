@@ -1,0 +1,41 @@
+{
+  "scope": {
+    "widths": [5, 6, 7, 8, 9, 10, 11, 12],
+    "primer_lengths_L": "1..12",
+    "settings_per_w_L": 48,
+    "total_tuples": 4608,
+    "w5_9_tuples": 2880,
+    "w10_12_tuples": 1728,
+    "node_cap_w5_9": 50000000,
+    "node_cap_w10_12": 25000000,
+    "threads_cap": 2,
+    "scan_elapsed_sec": 0.75,
+    "total_elapsed_sec": 0.76
+  },
+  "validation": {
+    "small_modulus_M5_oracle_checks": 72,
+    "small_modulus_mismatches": 0,
+    "synthetic_K4_positives_passed": 24,
+    "synthetic_K4_positives_total": 24
+  },
+  "summary_counts": {
+    "w5_to_9": {"total": 2880, "proven_empty": 2880, "witness": 0, "unresolved": 0},
+    "w10_to_12": {"total": 1728, "proven_empty": 1728, "witness": 0, "unresolved": 0}
+  },
+  "by_width": [
+    {"w": 5, "proven_empty": 576, "witness": 0, "unresolved": 0, "route_count": 0, "dfs_nodes": 7989},
+    {"w": 6, "proven_empty": 576, "witness": 0, "unresolved": 0, "route_count": 0, "dfs_nodes": 5983},
+    {"w": 7, "proven_empty": 576, "witness": 0, "unresolved": 0, "route_count": 0, "dfs_nodes": 13179},
+    {"w": 8, "proven_empty": 576, "witness": 0, "unresolved": 0, "route_count": 0, "dfs_nodes": 17752},
+    {"w": 9, "proven_empty": 576, "witness": 0, "unresolved": 0, "route_count": 0, "dfs_nodes": 98492},
+    {"w": 10, "proven_empty": 576, "witness": 0, "unresolved": 0, "route_count": 0, "dfs_nodes": 342427},
+    {"w": 11, "proven_empty": 576, "witness": 0, "unresolved": 0, "route_count": 0, "dfs_nodes": 1133617},
+    {"w": 12, "proven_empty": 576, "witness": 0, "unresolved": 0, "route_count": 0, "dfs_nodes": 13112759}
+  ],
+  "unresolved_summary": [
+
+  ],
+  "witnesses": [
+
+  ]
+}

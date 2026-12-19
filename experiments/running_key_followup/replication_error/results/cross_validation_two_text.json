@@ -1,0 +1,213 @@
+{
+  "verified_at_utc": "2026-12-06T23:58:58.473322+00:00",
+  "sibling_module_read_only": "experiments/running_key_followup/two_text/two_text_dp.py",
+  "gemini_module": "experiments/running_key_followup/identification/exact_models.py",
+  "exact_equivalence_confirmed": true,
+  "max_joint_log2_err_all_18_cases": 2.274e-13,
+  "max_marginal_97x26_err_all_18_cases": 1.715e-14,
+  "synthetic_full_alphabet_symmetric_prior": [
+    {
+      "config": "STD/vig",
+      "log2_joint_gemini": -555.901342,
+      "log2_joint_two_text": -555.901342,
+      "log2_joint_abs_err": 0.0,
+      "log2_cond_abs_err": 5.684e-14,
+      "max_marginal_97x26_abs_err": 1.538e-14,
+      "ene_log_loss_bits_gemini": 7.994393,
+      "ene_log_loss_abs_err": 4.441e-15,
+      "ene_top1_match": "3/13"
+    },
+    {
+      "config": "STD/beau",
+      "log2_joint_gemini": -540.63206,
+      "log2_joint_two_text": -540.63206,
+      "log2_joint_abs_err": 1.137e-13,
+      "log2_cond_abs_err": 5.684e-14,
+      "max_marginal_97x26_abs_err": 1.266e-14,
+      "ene_log_loss_bits_gemini": 6.927177,
+      "ene_log_loss_abs_err": 1.332e-14,
+      "ene_top1_match": "0/13"
+    },
+    {
+      "config": "STD/var",
+      "log2_joint_gemini": -549.194634,
+      "log2_joint_two_text": -549.194634,
+      "log2_joint_abs_err": 0.0,
+      "log2_cond_abs_err": 0.0,
+      "max_marginal_97x26_abs_err": 1.449e-14,
+      "ene_log_loss_bits_gemini": 5.974509,
+      "ene_log_loss_abs_err": 1.599e-14,
+      "ene_top1_match": "0/13"
+    },
+    {
+      "config": "KRY/vig",
+      "log2_joint_gemini": -528.646608,
+      "log2_joint_two_text": -528.646608,
+      "log2_joint_abs_err": 1.137e-13,
+      "log2_cond_abs_err": 1.137e-13,
+      "max_marginal_97x26_abs_err": 1.138e-14,
+      "ene_log_loss_bits_gemini": 7.808947,
+      "ene_log_loss_abs_err": 1.066e-14,
+      "ene_top1_match": "0/13"
+    },
+    {
+      "config": "KRY/beau",
+      "log2_joint_gemini": -547.397492,
+      "log2_joint_two_text": -547.397492,
+      "log2_joint_abs_err": 1.137e-13,
+      "log2_cond_abs_err": 1.137e-13,
+      "max_marginal_97x26_abs_err": 1.443e-14,
+      "ene_log_loss_bits_gemini": 5.539911,
+      "ene_log_loss_abs_err": 1.066e-14,
+      "ene_top1_match": "2/13"
+    },
+    {
+      "config": "KRY/var",
+      "log2_joint_gemini": -581.354713,
+      "log2_joint_two_text": -581.354713,
+      "log2_joint_abs_err": 1.137e-13,
+      "log2_cond_abs_err": 1.137e-13,
+      "max_marginal_97x26_abs_err": 1.257e-14,
+      "ene_log_loss_bits_gemini": 5.205292,
+      "ene_log_loss_abs_err": 1.599e-14,
+      "ene_top1_match": "0/13"
+    }
+  ],
+  "synthetic_full_alphabet_asymmetric_prior": [
+    {
+      "config": "STD/vig",
+      "log2_joint_gemini": -531.188668,
+      "log2_joint_two_text": -531.188668,
+      "log2_joint_abs_err": 1.137e-13,
+      "log2_cond_abs_err": 1.137e-13,
+      "max_marginal_97x26_abs_err": 1.055e-14,
+      "ene_log_loss_bits_gemini": 5.828231,
+      "ene_log_loss_abs_err": 0.0,
+      "ene_top1_match": "0/13"
+    },
+    {
+      "config": "STD/beau",
+      "log2_joint_gemini": -534.972269,
+      "log2_joint_two_text": -534.972269,
+      "log2_joint_abs_err": 2.274e-13,
+      "log2_cond_abs_err": 2.274e-13,
+      "max_marginal_97x26_abs_err": 1.155e-14,
+      "ene_log_loss_bits_gemini": 5.713836,
+      "ene_log_loss_abs_err": 1.776e-14,
+      "ene_top1_match": "0/13"
+    },
+    {
+      "config": "STD/var",
+      "log2_joint_gemini": -543.439619,
+      "log2_joint_two_text": -543.439619,
+      "log2_joint_abs_err": 1.137e-13,
+      "log2_cond_abs_err": 1.137e-13,
+      "max_marginal_97x26_abs_err": 7.244e-15,
+      "ene_log_loss_bits_gemini": 5.597788,
+      "ene_log_loss_abs_err": 1.421e-14,
+      "ene_top1_match": "1/13"
+    },
+    {
+      "config": "KRY/vig",
+      "log2_joint_gemini": -520.78888,
+      "log2_joint_two_text": -520.78888,
+      "log2_joint_abs_err": 1.137e-13,
+      "log2_cond_abs_err": 5.684e-14,
+      "max_marginal_97x26_abs_err": 9.048e-15,
+      "ene_log_loss_bits_gemini": 5.532241,
+      "ene_log_loss_abs_err": 6.217e-15,
+      "ene_top1_match": "0/13"
+    },
+    {
+      "config": "KRY/beau",
+      "log2_joint_gemini": -523.489673,
+      "log2_joint_two_text": -523.489673,
+      "log2_joint_abs_err": 0.0,
+      "log2_cond_abs_err": 5.684e-14,
+      "max_marginal_97x26_abs_err": 8.854e-15,
+      "ene_log_loss_bits_gemini": 6.009993,
+      "ene_log_loss_abs_err": 1.243e-14,
+      "ene_top1_match": "0/13"
+    },
+    {
+      "config": "KRY/var",
+      "log2_joint_gemini": -514.755835,
+      "log2_joint_two_text": -514.755835,
+      "log2_joint_abs_err": 0.0,
+      "log2_cond_abs_err": 5.684e-14,
+      "max_marginal_97x26_abs_err": 1.213e-14,
+      "ene_log_loss_bits_gemini": 5.078117,
+      "ene_log_loss_abs_err": 4.441e-15,
+      "ene_top1_match": "0/13"
+    }
+  ],
+  "real_k4_same_prior_lm_bigram": [
+    {
+      "config": "STD/vig",
+      "log2_joint_gemini": -513.674042,
+      "log2_joint_two_text": -513.674042,
+      "log2_joint_abs_err": 1.137e-13,
+      "log2_cond_abs_err": 1.705e-13,
+      "max_marginal_97x26_abs_err": 1.632e-14,
+      "ene_log_loss_bits_gemini": 6.033168,
+      "ene_log_loss_abs_err": 1.954e-14,
+      "ene_top1_match": "0/13"
+    },
+    {
+      "config": "STD/beau",
+      "log2_joint_gemini": -518.861508,
+      "log2_joint_two_text": -518.861508,
+      "log2_joint_abs_err": 0.0,
+      "log2_cond_abs_err": 0.0,
+      "max_marginal_97x26_abs_err": 1.443e-14,
+      "ene_log_loss_bits_gemini": 5.174469,
+      "ene_log_loss_abs_err": 2.665e-14,
+      "ene_top1_match": "1/13"
+    },
+    {
+      "config": "STD/var",
+      "log2_joint_gemini": -553.066833,
+      "log2_joint_two_text": -553.066833,
+      "log2_joint_abs_err": 1.137e-13,
+      "log2_cond_abs_err": 1.705e-13,
+      "max_marginal_97x26_abs_err": 1.449e-14,
+      "ene_log_loss_bits_gemini": 5.895846,
+      "ene_log_loss_abs_err": 0.0,
+      "ene_top1_match": "0/13"
+    },
+    {
+      "config": "KRY/vig",
+      "log2_joint_gemini": -526.077864,
+      "log2_joint_two_text": -526.077864,
+      "log2_joint_abs_err": 0.0,
+      "log2_cond_abs_err": 5.684e-14,
+      "max_marginal_97x26_abs_err": 1.144e-14,
+      "ene_log_loss_bits_gemini": 3.597011,
+      "ene_log_loss_abs_err": 3.109e-15,
+      "ene_top1_match": "4/13"
+    },
+    {
+      "config": "KRY/beau",
+      "log2_joint_gemini": -529.589428,
+      "log2_joint_two_text": -529.589428,
+      "log2_joint_abs_err": 0.0,
+      "log2_cond_abs_err": 0.0,
+      "max_marginal_97x26_abs_err": 1.227e-14,
+      "ene_log_loss_bits_gemini": 5.751418,
+      "ene_log_loss_abs_err": 2.398e-14,
+      "ene_top1_match": "0/13"
+    },
+    {
+      "config": "KRY/var",
+      "log2_joint_gemini": -522.488024,
+      "log2_joint_two_text": -522.488024,
+      "log2_joint_abs_err": 1.137e-13,
+      "log2_cond_abs_err": 1.137e-13,
+      "max_marginal_97x26_abs_err": 1.715e-14,
+      "ene_log_loss_bits_gemini": 6.328931,
+      "ene_log_loss_abs_err": 2.043e-14,
+      "ene_top1_match": "0/13"
+    }
+  ],
+  "prior_difference_note": "Any numerical difference between identification/ and two_text/ standalone reports arises strictly from differing training corpora and smoothing priors (identification: 8-author Lidstone alpha=0.05; two_text: 6-author hierarchical Dirichlet alpha1=0.5, lam2=1.0), NOT from any algorithmic or sign discrepancy."
+}

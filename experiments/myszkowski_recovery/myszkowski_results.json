@@ -1,0 +1,42 @@
+{
+  "aca_worked_example": {
+    "keyword": "BANANA",
+    "weak_order_1b": [
+      2,
+      1,
+      3,
+      1,
+      3,
+      1
+    ],
+    "length": 89,
+    "exact_89char_ct_match": true,
+    "exact_roundtrip_pt_match": true
+  },
+  "prior_overlap_audit": {
+    "H09": "Ordinary no-tie single columnar transposition (w=9..14, p=2..16) \u2014 excluded via strict tie filter.",
+    "H17_partA": "Myszkowski widths w=4..6 (4,435 tied weak orders) + 18 Kryptos keywords \u2014 not repeated here.",
+    "H58": "Myszkowski x non-periodic (Autokey/Progressive) \u2014 distinct from periodic p=2..12."
+  },
+  "synthetic_controls": {
+    "PALIMPSEST_w10_KRYPTOS_p8_SubThenTrans_recovered": true,
+    "PALIMPSEST_w10_KRYPTOS_p8_TransThenSub_recovered": true
+  },
+  "k4_w7_arbitrary_tied_weak_orders": {
+    "n_tied_weak_orders": 42252,
+    "n_unique_dir_maps": 72489,
+    "n_models_per_map": 88,
+    "total_exact_evaluations": 6379032,
+    "exact_24crib_hits": 0,
+    "elapsed_s": 5.37
+  },
+  "k4_wide_w8_16_tied_dictionary": {
+    "no_tie_words_excluded_h09_overlap": 10164,
+    "n_unique_tied_weak_orders": 103627,
+    "n_unique_dir_maps": 195557,
+    "total_exact_evaluations": 17209016,
+    "exact_24crib_hits": 0,
+    "elapsed_s": 14.84
+  },
+  "elapsed_seconds": 23.63
+}

@@ -1,0 +1,316 @@
+{
+  "stage3_final_fwd_pass": {
+    "pending_fwd_input": 457,
+    "sat_first": 0,
+    "newly_resolved_unsat": 300,
+    "still_unknown": 157,
+    "unknown_cap_reasons": {
+      "max_ms": 142,
+      "max_nodes": 15
+    },
+    "total_nodes": 5884214305,
+    "total_fc_prunes": 1056615997,
+    "sum_tuple_ms": 295244.59,
+    "by_wp": {
+      "w16_p9": {
+        "w": 16,
+        "p": 9,
+        "total": 32,
+        "sat": 0,
+        "unsat": 32,
+        "unknown": 0
+      },
+      "w15_p11": {
+        "w": 15,
+        "p": 11,
+        "total": 16,
+        "sat": 0,
+        "unsat": 16,
+        "unknown": 0
+      },
+      "w16_p10": {
+        "w": 16,
+        "p": 10,
+        "total": 32,
+        "sat": 0,
+        "unsat": 32,
+        "unknown": 0
+      },
+      "w14_p13": {
+        "w": 14,
+        "p": 13,
+        "total": 32,
+        "sat": 0,
+        "unsat": 32,
+        "unknown": 0
+      },
+      "w15_p12": {
+        "w": 15,
+        "p": 12,
+        "total": 16,
+        "sat": 0,
+        "unsat": 16,
+        "unknown": 0
+      },
+      "w16_p11": {
+        "w": 16,
+        "p": 11,
+        "total": 32,
+        "sat": 0,
+        "unsat": 32,
+        "unknown": 0
+      },
+      "w14_p14": {
+        "w": 14,
+        "p": 14,
+        "total": 16,
+        "sat": 0,
+        "unsat": 16,
+        "unknown": 0
+      },
+      "w15_p13": {
+        "w": 15,
+        "p": 13,
+        "total": 16,
+        "sat": 0,
+        "unsat": 16,
+        "unknown": 0
+      },
+      "w16_p12": {
+        "w": 16,
+        "p": 12,
+        "total": 29,
+        "sat": 0,
+        "unsat": 21,
+        "unknown": 8
+      },
+      "w14_p15": {
+        "w": 14,
+        "p": 15,
+        "total": 32,
+        "sat": 0,
+        "unsat": 25,
+        "unknown": 7
+      },
+      "w15_p14": {
+        "w": 15,
+        "p": 14,
+        "total": 16,
+        "sat": 0,
+        "unsat": 8,
+        "unknown": 8
+      },
+      "w16_p13": {
+        "w": 16,
+        "p": 13,
+        "total": 32,
+        "sat": 0,
+        "unsat": 13,
+        "unknown": 19
+      },
+      "w14_p16": {
+        "w": 14,
+        "p": 16,
+        "total": 32,
+        "sat": 0,
+        "unsat": 20,
+        "unknown": 12
+      },
+      "w15_p15": {
+        "w": 15,
+        "p": 15,
+        "total": 12,
+        "sat": 0,
+        "unsat": 4,
+        "unknown": 8
+      },
+      "w16_p14": {
+        "w": 16,
+        "p": 14,
+        "total": 32,
+        "sat": 0,
+        "unsat": 11,
+        "unknown": 21
+      },
+      "w15_p16": {
+        "w": 15,
+        "p": 16,
+        "total": 16,
+        "sat": 0,
+        "unsat": 5,
+        "unknown": 11
+      },
+      "w16_p15": {
+        "w": 16,
+        "p": 15,
+        "total": 32,
+        "sat": 0,
+        "unsat": 0,
+        "unknown": 32
+      },
+      "w16_p16": {
+        "w": 16,
+        "p": 16,
+        "total": 32,
+        "sat": 0,
+        "unsat": 1,
+        "unknown": 31
+      }
+    }
+  },
+  "verified_witnesses": [],
+  "readonly_union_totals": {
+    "unique_tuples": 5952,
+    "sat": 0,
+    "unsat": 5373,
+    "unknown": 579,
+    "unknown_fwd": 157,
+    "unknown_inv": 422
+  },
+  "readonly_union_by_w_dir": {
+    "w8_fwd": {
+      "w": 8,
+      "dir": "fwd",
+      "total": 352,
+      "sat": 0,
+      "unsat": 352,
+      "unknown": 0
+    },
+    "w8_inv": {
+      "w": 8,
+      "dir": "inv",
+      "total": 352,
+      "sat": 0,
+      "unsat": 352,
+      "unknown": 0
+    },
+    "w9_fwd": {
+      "w": 9,
+      "dir": "fwd",
+      "total": 176,
+      "sat": 0,
+      "unsat": 176,
+      "unknown": 0
+    },
+    "w9_inv": {
+      "w": 9,
+      "dir": "inv",
+      "total": 176,
+      "sat": 0,
+      "unsat": 176,
+      "unknown": 0
+    },
+    "w10_fwd": {
+      "w": 10,
+      "dir": "fwd",
+      "total": 352,
+      "sat": 0,
+      "unsat": 352,
+      "unknown": 0
+    },
+    "w10_inv": {
+      "w": 10,
+      "dir": "inv",
+      "total": 352,
+      "sat": 0,
+      "unsat": 352,
+      "unknown": 0
+    },
+    "w11_fwd": {
+      "w": 11,
+      "dir": "fwd",
+      "total": 176,
+      "sat": 0,
+      "unsat": 176,
+      "unknown": 0
+    },
+    "w11_inv": {
+      "w": 11,
+      "dir": "inv",
+      "total": 176,
+      "sat": 0,
+      "unsat": 176,
+      "unknown": 0
+    },
+    "w12_fwd": {
+      "w": 12,
+      "dir": "fwd",
+      "total": 480,
+      "sat": 0,
+      "unsat": 480,
+      "unknown": 0
+    },
+    "w12_inv": {
+      "w": 12,
+      "dir": "inv",
+      "total": 480,
+      "sat": 0,
+      "unsat": 448,
+      "unknown": 32
+    },
+    "w13_fwd": {
+      "w": 13,
+      "dir": "fwd",
+      "total": 240,
+      "sat": 0,
+      "unsat": 240,
+      "unknown": 0
+    },
+    "w13_inv": {
+      "w": 13,
+      "dir": "inv",
+      "total": 240,
+      "sat": 0,
+      "unsat": 208,
+      "unknown": 32
+    },
+    "w14_fwd": {
+      "w": 14,
+      "dir": "fwd",
+      "total": 480,
+      "sat": 0,
+      "unsat": 461,
+      "unknown": 19
+    },
+    "w14_inv": {
+      "w": 14,
+      "dir": "inv",
+      "total": 480,
+      "sat": 0,
+      "unsat": 349,
+      "unknown": 131
+    },
+    "w15_fwd": {
+      "w": 15,
+      "dir": "fwd",
+      "total": 240,
+      "sat": 0,
+      "unsat": 213,
+      "unknown": 27
+    },
+    "w15_inv": {
+      "w": 15,
+      "dir": "inv",
+      "total": 240,
+      "sat": 0,
+      "unsat": 163,
+      "unknown": 77
+    },
+    "w16_fwd": {
+      "w": 16,
+      "dir": "fwd",
+      "total": 480,
+      "sat": 0,
+      "unsat": 369,
+      "unknown": 111
+    },
+    "w16_inv": {
+      "w": 16,
+      "dir": "inv",
+      "total": 480,
+      "sat": 0,
+      "unsat": 330,
+      "unknown": 150
+    }
+  }
+}

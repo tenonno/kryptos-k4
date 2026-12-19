@@ -1,0 +1,117 @@
+{
+  "zero_plain": "T",
+  "k4": {
+    "positions": {
+      "25": {
+        "cipher": "V",
+        "neighbors": {
+          "N": "T",
+          "NE": "V",
+          "E": "Q"
+        },
+        "ne_zero": true,
+        "any_zero_possible": true
+      },
+      "29": {
+        "cipher": "R",
+        "neighbors": {
+          "N": "H",
+          "NE": "W",
+          "E": "N"
+        },
+        "ne_zero": false,
+        "any_zero_possible": false
+      },
+      "34": {
+        "cipher": "S",
+        "neighbors": {
+          "N": "K",
+          "NE": "R",
+          "E": "O"
+        },
+        "ne_zero": false,
+        "any_zero_possible": false
+      },
+      "40": {
+        "cipher": "S",
+        "neighbors": {
+          "N": "G",
+          "NE": "H",
+          "E": "J"
+        },
+        "ne_zero": false,
+        "any_zero_possible": false
+      }
+    },
+    "anchor_matches": true,
+    "fixed_NE_fails": [
+      29,
+      34
+    ],
+    "free_direction_fails": [
+      29,
+      34
+    ]
+  },
+  "motifs": {
+    "Kryptos": {
+      "N": "RR",
+      "NE": "VV",
+      "E": "QQ"
+    },
+    "copy1": {
+      "N": "RS",
+      "NE": "VT",
+      "E": "QQ"
+    },
+    "copy2": {
+      "N": "RS",
+      "NE": "VT",
+      "E": "QQ"
+    }
+  },
+  "controls": {
+    "planted": 20,
+    "shuffled": 0
+  },
+  "controls_each": 20,
+  "repeat_step": {
+    "pairs": [
+      {
+        "positions": [
+          26,
+          27
+        ],
+        "cipher": "QQ",
+        "plain": "NO",
+        "step": 1
+      },
+      {
+        "positions": [
+          33,
+          34
+        ],
+        "cipher": "SS",
+        "plain": "ST",
+        "step": 1
+      },
+      {
+        "positions": [
+          68,
+          69
+        ],
+        "cipher": "TT",
+        "plain": "IN",
+        "step": 5
+      }
+    ],
+    "testable": true,
+    "passes": false
+  },
+  "repeat_step_controls": {
+    "planted_passes": 20,
+    "shuffle_testable": 0,
+    "shuffle_passes": 0,
+    "fixed_pairs_shuffle_passes": 1
+  }
+}

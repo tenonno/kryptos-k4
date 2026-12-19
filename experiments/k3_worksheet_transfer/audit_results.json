@@ -1,0 +1,48 @@
+{
+  "k3_verification_337": {
+    "k3_raw_length": 337,
+    "k3_alpha_length": 336,
+    "trailing_question_mark_index_1based": 337,
+    "plaintext_prefix": "SLOWLYDESPARATLYSLOWLYTHEREMAI",
+    "plaintext_suffix": "HEMISTXCANYOUSEEANYTHINGQ",
+    "ciphertext_prefix": "ENDYAHROHNLSRHEOCPTEOIBIDYSHNA",
+    "ciphertext_suffix": "CDMRIPFEIMEHNLSSTTRTVDOHW?",
+    "enc_8x42_ccw_24x14_ccw_exact_336": true,
+    "dec_14x24_cw_42x8_cw_exact_336": true,
+    "mod337_step192_dec_exact_336": true,
+    "mod337_step251_enc_exact_336": true,
+    "question_mark_is_fixed_point_outside_336": true
+  },
+  "coverage_and_novelty_audit": {
+    "existing_counts": {
+      "k3_window_order": 366,
+      "h43_full97_bijections": 2414,
+      "h66_k3_widths_subset": 308,
+      "carter_rk_routes": 24,
+      "union_checked": 3094
+    },
+    "candidates_audit": {
+      "F1_336sheet_blank_preserving_linear_windows": {
+        "total_unique_perms": 366,
+        "in_k3_window_order": 366,
+        "novel_vs_all_existing": 0
+      },
+      "F2_k3_widths_ragged_1stage_and_2stage": {
+        "total_unique_perms": 308,
+        "in_h66_part_b": 308,
+        "novel_vs_all_existing": 0
+      },
+      "F3_N98_with_question_mark_double_rot90": {
+        "total_unique_perms": 66,
+        "in_h43_part_a": 66,
+        "novel_vs_all_existing": 0
+      },
+      "F4_14x7_subblock_inside_14x24_336sheet": {
+        "total_unique_perms": 8,
+        "in_existing_covered": 0,
+        "novel_vs_all_existing": 8,
+        "note": "No visible Sanborn worksheet marking specifies a 14x7 sub-block inside K3's 14x24 sheet; audited purely to verify whether 2D sub-embedding differs mathematically."
+      }
+    }
+  }
+}

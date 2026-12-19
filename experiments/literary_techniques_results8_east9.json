@@ -1,0 +1,131 @@
+[
+  {
+    "name": "Exp 36: EAST Distance-9 Significance & Full-K4 Lag Proximity Scan",
+    "elapsed_sec": 0.02,
+    "total_evals": 200096,
+    "p_max_le3_single": 0.00527,
+    "p_max_le3_2alpha": 0.01051,
+    "p_sum_le6_single": 0.0029,
+    "p_sum_le6_2alpha": 0.00579,
+    "full_k4_lag_proximity": {
+      "STD": {
+        "lag9": {
+          "mean_dist": 6.034,
+          "frac_le3": 0.318
+        },
+        "lag19": {
+          "mean_dist": 6.795,
+          "frac_le3": 0.192
+        },
+        "lag38": {
+          "mean_dist": 6.169,
+          "frac_le3": 0.322
+        },
+        "top3_closest_lags": [
+          {
+            "lag": 29,
+            "mean_dist": 5.735,
+            "frac_le3": 0.368
+          },
+          {
+            "lag": 31,
+            "mean_dist": 5.773,
+            "frac_le3": 0.333
+          },
+          {
+            "lag": 43,
+            "mean_dist": 5.963,
+            "frac_le3": 0.296
+          }
+        ]
+      },
+      "KRY": {
+        "lag9": {
+          "mean_dist": 7.011,
+          "frac_le3": 0.193
+        },
+        "lag19": {
+          "mean_dist": 6.885,
+          "frac_le3": 0.231
+        },
+        "lag38": {
+          "mean_dist": 6.339,
+          "frac_le3": 0.288
+        },
+        "top3_closest_lags": [
+          {
+            "lag": 43,
+            "mean_dist": 5.444,
+            "frac_le3": 0.296
+          },
+          {
+            "lag": 44,
+            "mean_dist": 5.792,
+            "frac_le3": 0.302
+          },
+          {
+            "lag": 41,
+            "mean_dist": 5.875,
+            "frac_le3": 0.304
+          }
+        ]
+      }
+    }
+  },
+  {
+    "name": "Exp 37: Width-7..12 Grid Column-Key + Row Slow-Drift & Counter-Rotating Gears",
+    "elapsed_sec": 0.84,
+    "total_evals": 372078,
+    "best_gear": {
+      "matches": -1,
+      "cv": -1,
+      "ioc": 0.0,
+      "meta": ""
+    },
+    "best_w9_3pow9_signs": {
+      "matches": 14,
+      "cv": 4,
+      "ioc": 0.04102,
+      "meta": "STD/vbeau/w=9_exact_3^9_signs/d=3/signs=[-1, -1, -1, -1, 0, -1, 1, 1, -1]",
+      "key": "LBDFPHSRE",
+      "sample": "ZCNWJVPFKPSLDHSGCGGWTEASTNORJHCZQTOOVIHLYLWVWGLNMPLQQANMTNLXXONDEXFIFZLOCNBNSTPMZTCFMVQNZXHRDLRDN"
+    }
+  },
+  {
+    "name": "Exp 38: Distance-38 Overlap (p=19 & p=38 + Block Drift) Exact Check",
+    "elapsed_sec": 0.07,
+    "total_evals": 312,
+    "top5": [
+      {
+        "meta": "STD/vig/p=19",
+        "best_matches": 17,
+        "cv_out_of_9": 2,
+        "drift_d": 0
+      },
+      {
+        "meta": "STD/vig/p=38",
+        "best_matches": 17,
+        "cv_out_of_9": 2,
+        "drift_d": 0
+      },
+      {
+        "meta": "STD/beau/p=19",
+        "best_matches": 17,
+        "cv_out_of_9": 2,
+        "drift_d": 0
+      },
+      {
+        "meta": "STD/beau/p=38",
+        "best_matches": 17,
+        "cv_out_of_9": 2,
+        "drift_d": 0
+      },
+      {
+        "meta": "STD/vbeau/p=19",
+        "best_matches": 17,
+        "cv_out_of_9": 2,
+        "drift_d": 0
+      }
+    ]
+  }
+]
