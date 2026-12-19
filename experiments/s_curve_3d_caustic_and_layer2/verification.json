@@ -1,0 +1,114 @@
+{
+  "experiment_id": "H284",
+  "all_assertions_passed": true,
+  "c1_oracle_216_passed": true,
+  "c2_oracle_960_passed": true,
+  "positive_controls_97char_reencrypted": 7,
+  "verified_controls": [
+    {
+      "target": "pos_0",
+      "mechanism": "A1_caustic_full_key",
+      "reencrypted_97_match": true,
+      "stage2_hits": 1,
+      "stage1_bc_matches": 10
+    },
+    {
+      "target": "pos_1",
+      "mechanism": "A2_caustic_row_invert_periodic",
+      "reencrypted_97_match": true,
+      "stage2_hits": 4,
+      "stage1_bc_matches": 11
+    },
+    {
+      "target": "pos_2",
+      "mechanism": "B1_solar_terminator_key",
+      "reencrypted_97_match": true,
+      "stage2_hits": 1,
+      "stage1_bc_matches": 11
+    },
+    {
+      "target": "pos_3",
+      "mechanism": "B2_solar_diurnal_sweep_key",
+      "reencrypted_97_match": true,
+      "stage2_hits": 1,
+      "stage1_bc_matches": 11
+    },
+    {
+      "target": "pos_4",
+      "mechanism": "C1_layer2_3d_visual_x_matrix_periodic",
+      "reencrypted_97_match": true,
+      "stage2_hits": 4,
+      "stage1_bc_matches": 11
+    },
+    {
+      "target": "pos_5",
+      "mechanism": "C2_layer2_3d_visual_x_matrix_rk",
+      "reencrypted_97_match": true,
+      "stage2_hits": 1,
+      "stage1_bc_matches": 0
+    }
+  ],
+  "s26_control_verified": true,
+  "real_k4_and_shuffles_audit": {
+    "A1_caustic_full_keys": {
+      "real_k4_s1_found": false,
+      "real_k4_s1_bc_matches": 0,
+      "shuffle_max_s1_bc_matches": 0,
+      "real_k4_s2_hits": 0,
+      "shuffle_max_s2_hits": 0,
+      "shuffle_total_s2_hits": 0,
+      "unresolved": 0
+    },
+    "A1_caustic_partial_keys": {
+      "real_k4_s1_found": false,
+      "real_k4_s1_bc_matches": 0,
+      "shuffle_max_s1_bc_matches": 0,
+      "real_k4_s2_hits": 0,
+      "shuffle_max_s2_hits": 0,
+      "shuffle_total_s2_hits": 0,
+      "unresolved": 0
+    },
+    "A2_caustic_ground_orders": {
+      "real_k4_s1_found": false,
+      "real_k4_s1_bc_matches": 0,
+      "shuffle_max_s1_bc_matches": 0,
+      "real_k4_s2_hits": 0,
+      "shuffle_max_s2_hits": 0,
+      "shuffle_total_s2_hits": 0,
+      "unresolved": 0
+    },
+    "B_diurnal_time_varying_solar_keys": {
+      "real_k4_s1_found": false,
+      "real_k4_s1_bc_matches": 0,
+      "shuffle_max_s1_bc_matches": 0,
+      "real_k4_s2_hits": 0,
+      "shuffle_max_s2_hits": 0,
+      "shuffle_total_s2_hits": 0,
+      "unresolved": 0
+    },
+    "A1_B_arbitrary_S26_symbolic_routes": {
+      "real_k4_s2_hits": 0,
+      "shuffle_max_s2_hits": 0,
+      "shuffle_total_s2_hits": 0,
+      "unresolved": 0
+    },
+    "C1_layer2_3d_visual_x_matrix_periodic": {
+      "real_k4_s1_found": false,
+      "real_k4_s1_bc_matches": 0,
+      "shuffle_max_s1_bc_matches": 0,
+      "real_k4_s2_hits": 0,
+      "shuffle_max_s2_hits": 0,
+      "shuffle_total_s2_hits": 0,
+      "unresolved": 0
+    },
+    "C2_layer2_3d_visual_x_matrix_rk": {
+      "real_k4_s1_found": false,
+      "real_k4_s1_bc_matches": 0,
+      "shuffle_max_s1_bc_matches": 0,
+      "real_k4_s2_hits": 0,
+      "shuffle_max_s2_hits": 0,
+      "shuffle_total_s2_hits": 0,
+      "unresolved": 0
+    }
+  }
+}

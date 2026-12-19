@@ -1,0 +1,128 @@
+{
+  "experiment_id": "H283",
+  "all_assertions_passed": true,
+  "godot_4_7_trimesh_crosscheck_passed": true,
+  "h148_flat_452_reproduced": true,
+  "positive_controls_97char_reencrypted": 9,
+  "verified_controls": [
+    {
+      "target": "pos_0",
+      "mechanism": "M1_full_ray",
+      "reencrypted_97_match": true,
+      "stage2_hits": 1,
+      "stage1_bc_matches": 11
+    },
+    {
+      "target": "pos_1",
+      "mechanism": "M1_partial_ray",
+      "reencrypted_97_match": true,
+      "stage2_hits": 1,
+      "stage1_bc_matches": 9
+    },
+    {
+      "target": "pos_2",
+      "mechanism": "M2_3d_shadow_mono_S26",
+      "reencrypted_97_match": true,
+      "stage2_hits": 23,
+      "stage1_bc_matches": 4
+    },
+    {
+      "target": "pos_3",
+      "mechanism": "M2_3d_shadow_hetero_periodic",
+      "reencrypted_97_match": true,
+      "stage2_hits": 56,
+      "stage1_bc_matches": 11
+    },
+    {
+      "target": "pos_4",
+      "mechanism": "M2_3d_shadow_primary_rk",
+      "reencrypted_97_match": true,
+      "stage2_hits": 1,
+      "stage1_bc_matches": 5
+    },
+    {
+      "target": "pos_5",
+      "mechanism": "M3_justified_cylinder_wrap",
+      "reencrypted_97_match": true,
+      "stage2_hits": 5,
+      "stage1_bc_matches": 11
+    },
+    {
+      "target": "pos_6",
+      "mechanism": "M4a_3d_occlusion_sieve_rk",
+      "reencrypted_97_match": true,
+      "stage2_hits": 8,
+      "stage1_bc_matches": 11
+    },
+    {
+      "target": "pos_7",
+      "mechanism": "M4b_3d_shadow_dual_channel",
+      "reencrypted_97_match": true,
+      "stage2_hits": 9,
+      "stage1_bc_matches": 11
+    }
+  ],
+  "s26_control_verified": true,
+  "real_k4_and_shuffles_audit": {
+    "M1_cross_lobe_full_rays": {
+      "real_k4_s1_found": false,
+      "real_k4_s1_bc_matches": 0,
+      "shuffle_max_s1_bc_matches": 0,
+      "real_k4_s2_hits": 0,
+      "shuffle_max_s2_hits": 0,
+      "shuffle_total_s2_hits": 0,
+      "unresolved": 0
+    },
+    "M1_cross_lobe_partial_rays": {
+      "real_k4_s1_found": false,
+      "real_k4_s1_bc_matches": 0,
+      "shuffle_max_s1_bc_matches": 0,
+      "real_k4_s2_hits": 0,
+      "shuffle_max_s2_hits": 0,
+      "shuffle_total_s2_hits": 0,
+      "unresolved": 0
+    },
+    "M2_curved_shadow_ribbons_and_grille": {
+      "real_k4_s1_found": false,
+      "real_k4_s1_bc_matches": 0,
+      "shuffle_max_s1_bc_matches": 0,
+      "real_k4_s2_hits": 0,
+      "shuffle_max_s2_hits": 0,
+      "shuffle_total_s2_hits": 0,
+      "unresolved": 0
+    },
+    "M3_justified_cylinder_wrap": {
+      "real_k4_s1_found": false,
+      "real_k4_s1_bc_matches": 0,
+      "shuffle_max_s1_bc_matches": 0,
+      "real_k4_s2_hits": 0,
+      "shuffle_max_s2_hits": 0,
+      "shuffle_total_s2_hits": 0,
+      "unresolved": 0
+    },
+    "M1_M3_arbitrary_S26_symbolic_routes": {
+      "real_k4_s2_hits": 0,
+      "shuffle_max_s2_hits": 0,
+      "shuffle_total_s2_hits": 0,
+      "unresolved": 0
+    },
+    "M4a_occlusion_sieved_rk": {
+      "real_k4_s1_found": false,
+      "real_k4_s1_bc_matches": 0,
+      "shuffle_max_s1_bc_matches": 0,
+      "real_k4_s2_hits": 0,
+      "shuffle_max_s2_hits": 0,
+      "shuffle_total_s2_hits": 0,
+      "unresolved": 0
+    },
+    "M4b_dual_channel_shadow_mask": {
+      "real_k4_s1_found": false,
+      "real_k4_s1_bc_matches": 0,
+      "shuffle_max_s1_bc_matches": 0,
+      "real_k4_s2_hits": 0,
+      "shuffle_max_s2_hits": 0,
+      "shuffle_total_s2_hits": 0,
+      "unresolved": 0
+    }
+  }
+}
