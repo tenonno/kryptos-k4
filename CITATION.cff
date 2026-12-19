@@ -1,0 +1,26 @@
+cff-version: 1.2.0
+message: "If you reference these cryptanalytic proofs, 3D optical models, or experimental bounds in your research, please cite this archive as below."
+title: "Kryptos K4 — Exhaustive Cryptanalysis & 3D Physical-Optics Research Archive"
+type: software
+authors:
+  - alias: "tenonno"
+repository-code: "https://github.com/tenonno/kryptos-k4"
+url: "https://github.com/tenonno/kryptos-k4"
+license: MIT
+date-released: "2026-12-20"
+keywords:
+  - kryptos
+  - kryptos-k4
+  - cryptanalysis
+  - classical-ciphers
+  - constraint-satisfaction
+  - branch-and-bound
+  - 3d-optics
+  - rust
+abstract: >-
+  Reproducible cryptanalytic research archive comprising 285 controlled experiments
+  (H01-H285 plus baseline H00) on the unsolved 97-character K4 passage of the Kryptos
+  sculpture at CIA headquarters, including multi-threaded Rust CSP and bit-parallel
+  branch-and-bound solvers, 61,730-book Project Gutenberg running-key scans, full-scale
+  3D S-curve physical-optics and specular-caustic models cross-checked in Godot 4.7,
+  and exact N=98 (7x14 complete-rectangle) dropped-character proofs.
