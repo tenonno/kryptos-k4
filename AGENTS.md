@@ -1,6 +1,6 @@
 # K4 作業ルール
 
-Kryptos K4 の未知73文字を、暗号解析だけで読むためのリポジトリ。人間・Claude・Codex・Gemini のどれが作業しても、このファイルに従う。現在の研究状況と次の候補は [GEMINI_HANDOFF.md](GEMINI_HANDOFF.md) にある。
+Kryptos K4 の未知73文字を、暗号解析だけで読むためのリポジトリ。人間・Claude・Codex・Gemini のどれが作業しても、このファイルに従う。現在の研究状況と未検証領域の全体像は [README.md](README.md)（日本語版：[README.ja.md](README.ja.md)）にある。
 
 ## 入力
 
