@@ -1,0 +1,109 @@
+{
+  "experiment_id": "H285",
+  "verified": true,
+  "startup_n14_oracles_all_400_of_400": true,
+  "real_k4_stage1_global_bc_matches": 0,
+  "real_k4_stage2_total_hits": 0,
+  "real_k4_stage2_unresolved": 0,
+  "positive_controls_verified": "6/6",
+  "positive_control_checks": [
+    {
+      "name": "pos_0_partA2_k3rot_per7",
+      "kind": "A2_periodic",
+      "shift_id": 0,
+      "drop_pos": 51,
+      "dropped_char": "B",
+      "reencrypt_98_exact_match": true,
+      "delete_1char_97_exact_match": true,
+      "stage2_matching_witness_count": 3,
+      "best_witness_pt98_char_matches": "98/98"
+    },
+    {
+      "name": "pos_1_partA3_rect_hetero_ptak",
+      "kind": "A3_autokey",
+      "shift_id": 1,
+      "drop_pos": 28,
+      "dropped_char": "L",
+      "reencrypt_98_exact_match": true,
+      "delete_1char_97_exact_match": true,
+      "stage2_matching_witness_count": 1,
+      "best_witness_pt98_char_matches": "98/98"
+    },
+    {
+      "name": "pos_2_partA4_rect_primary_rk",
+      "kind": "A4_primary_rk",
+      "shift_id": 2,
+      "drop_pos": 71,
+      "dropped_char": "W",
+      "reencrypt_98_exact_match": true,
+      "delete_1char_97_exact_match": true,
+      "stage2_matching_witness_count": 1,
+      "best_witness_pt98_char_matches": "97/98"
+    },
+    {
+      "name": "pos_3_partB1_col9_hetero_per",
+      "kind": "B1_hetero_periodic",
+      "shift_id": 1,
+      "drop_pos": 39,
+      "dropped_char": "T",
+      "reencrypt_98_exact_match": true,
+      "delete_1char_97_exact_match": true,
+      "stage2_matching_witness_count": 4,
+      "best_witness_pt98_char_matches": "75/98"
+    },
+    {
+      "name": "pos_4_partB2_col8_hetero_ctak",
+      "kind": "B2_hetero_autokey",
+      "shift_id": 2,
+      "drop_pos": 14,
+      "dropped_char": "X",
+      "reencrypt_98_exact_match": true,
+      "delete_1char_97_exact_match": true,
+      "stage2_matching_witness_count": 1,
+      "best_witness_pt98_char_matches": "93/98"
+    },
+    {
+      "name": "pos_5_partC_exact7x7_dblcol",
+      "kind": "C_double_col_7x7_exact_rect",
+      "shift_id": 0,
+      "drop_pos": 66,
+      "dropped_char": "Z",
+      "reencrypt_98_exact_match": true,
+      "delete_1char_97_exact_match": true,
+      "stage2_matching_witness_count": 4,
+      "best_witness_pt98_char_matches": "98/98"
+    }
+  ],
+  "shuffle_negative_control_checks": [
+    {
+      "name": "shuf_0",
+      "exact_97char_frequency_preserved": true,
+      "stage1_global_bc_matches": 0,
+      "stage2_total_hits": 0
+    },
+    {
+      "name": "shuf_1",
+      "exact_97char_frequency_preserved": true,
+      "stage1_global_bc_matches": 0,
+      "stage2_total_hits": 0
+    },
+    {
+      "name": "shuf_2",
+      "exact_97char_frequency_preserved": true,
+      "stage1_global_bc_matches": 0,
+      "stage2_total_hits": 0
+    },
+    {
+      "name": "shuf_3",
+      "exact_97char_frequency_preserved": true,
+      "stage1_global_bc_matches": 0,
+      "stage2_total_hits": 0
+    },
+    {
+      "name": "shuf_4",
+      "exact_97char_frequency_preserved": true,
+      "stage1_global_bc_matches": 0,
+      "stage2_total_hits": 0
+    }
+  ]
+}
