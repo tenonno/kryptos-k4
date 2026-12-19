@@ -1,0 +1,193 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Kryptos K4 暗号解読ワークベンチ</title>
+  <link rel="stylesheet" href="/styles.css" />
+</head>
+<body>
+  <div class="app-shell">
+    <header class="topbar">
+      <div class="topbar-title-group">
+        <svg class="brand-mark" width="22" height="22" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+          <rect x="3" y="3" width="18" height="18" rx="3" stroke="currentColor" stroke-width="1.75"/>
+          <path d="M8 7v10M8 12l5-5M10.5 9.5L15 17" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"/>
+          <circle cx="17.5" cy="7.5" r="1.25" fill="currentColor"/>
+        </svg>
+        <h1>Kryptos 暗号解読ワークベンチ</h1>
+        <nav class="view-nav" aria-label="表示切替">
+          <button type="button" class="view-tab active" data-view="k4">K4 検証一覧</button>
+          <button type="button" class="view-tab" data-view="paper">手計算での実行性</button>
+          <button type="button" class="view-tab" data-view="k123">K1〜K3 仕組みガイド</button>
+          <button type="button" class="view-tab" data-view="panel">彫刻パネル配置（28行）</button>
+          <button type="button" class="view-tab" data-view="matrix">異常位置・行列シフト</button>
+          <button type="button" class="view-tab" data-view="clues">前提・エビデンス</button>
+          <button type="button" class="view-tab" data-view="berlin">ベルリン時計</button>
+        </nav>
+      </div>
+
+      <div class="topbar-controls">
+        <div class="summary-strip" id="summary-strip" aria-label="実験サマリー">
+          <span class="summary-item"><span class="summary-label">登録手法</span><strong id="stat-total" class="mono">0</strong></span>
+          <span class="summary-sep" aria-hidden="true"></span>
+          <span class="summary-item"><span class="summary-label">実行中</span><strong id="stat-running" class="mono">0</strong></span>
+          <span class="summary-sep" aria-hidden="true"></span>
+          <span class="summary-item"><span class="summary-label">有望</span><strong id="stat-promising" class="mono">0</strong></span>
+          <span class="summary-sep" aria-hidden="true"></span>
+          <span class="summary-item"><span class="summary-label">単層棄却</span><strong id="stat-ruled-standalone" class="mono">0</strong></span>
+          <span class="summary-sep" aria-hidden="true"></span>
+          <span class="summary-item"><span class="summary-label">完全棄却</span><strong id="stat-ruled-out" class="mono">0</strong></span>
+          <span class="summary-sep" aria-hidden="true"></span>
+          <span class="summary-item"><span class="summary-label">最大クリブ一致</span><strong id="stat-best-crib" class="mono">— / 24</strong></span>
+        </div>
+
+        <label class="toggle-control" title="5秒ごとに最新状態を取得">
+          <input type="checkbox" id="auto-refresh" checked />
+          <span>自動更新</span>
+        </label>
+
+        <button type="button" id="refresh-btn" class="btn-secondary">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+            <path d="M21 12a9 9 0 1 1-2.64-6.36M21 3v6h-6" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+          <span>更新</span>
+        </button>
+      </div>
+    </header>
+
+    <div id="view-k4" class="view-panel">
+      <section class="cipher-band" aria-label="K4暗号文と公式クリブ">
+      <div class="cipher-band-head">
+        <div class="cipher-meta">
+          <span class="cipher-label">K4 暗号文（97文字）</span>
+          <span class="meta-pill mono" id="k4-ioc">IoC —</span>
+          <span class="meta-pill crib-legend"><span class="swatch-crib" aria-hidden="true"></span>公式クリブ（24文字）</span>
+        </div>
+        <div class="cipher-cursor mono" id="cipher-cursor">文字にカーソルを合わせると位置とクリブ対応を表示</div>
+      </div>
+      <div class="cipher-grid" id="cipher-grid" role="list"></div>
+    </section>
+
+    <main class="workspace">
+      <section class="table-pane" aria-label="検証手法一覧">
+        <div class="filter-bar">
+          <div class="search-wrap">
+            <svg class="search-icon" width="15" height="15" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+              <circle cx="11" cy="11" r="7" stroke="currentColor" stroke-width="1.8"/>
+              <path d="M20 20l-3.5-3.5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
+            </svg>
+            <input type="search" id="search-input" placeholder="手法名・ID・タグ・メモで絞り込み…" aria-label="手法を検索" />
+          </div>
+
+          <div class="status-select-wrap">
+            <select id="status-filter" aria-label="ステータスで絞り込み">
+              <option value="all">ステータス: すべて</option>
+              <option value="promising">有望</option>
+              <option value="running">実行中</option>
+              <option value="pending">未実施</option>
+              <option value="ruled_out_standalone">単層棄却（組合せ余地）</option>
+              <option value="ruled_out">棄却</option>
+              <option value="reference">基礎分析</option>
+              <option value="solved">解読成功</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="category-pills" id="category-pills" role="tablist" aria-label="カテゴリ絞り込み"></div>
+
+        <div class="table-scroll">
+          <table class="exp-table">
+            <thead>
+              <tr>
+                <th class="col-id"><button type="button" class="sort-btn" data-sort="id">ID</button></th>
+                <th class="col-title"><button type="button" class="sort-btn" data-sort="title">手法・仮説</button></th>
+                <th class="col-cat"><button type="button" class="sort-btn" data-sort="category">カテゴリ</button></th>
+                <th class="col-status"><button type="button" class="sort-btn" data-sort="status">状態</button></th>
+                <th class="col-crib"><button type="button" class="sort-btn" data-sort="crib_best">クリブ</button></th>
+                <th class="col-updated"><button type="button" class="sort-btn" data-sort="updated_at">更新</button></th>
+              </tr>
+            </thead>
+            <tbody id="exp-tbody"></tbody>
+          </table>
+          <div class="empty-state" id="empty-state" hidden>
+            条件に一致する手法がありません。フィルタを解除してください。
+          </div>
+        </div>
+      </section>
+
+      <aside class="inspector-pane" aria-label="詳細インスペクタ">
+        <div class="inspector-content" id="inspector-content">
+          <div class="inspector-empty">左の一覧から手法を選択すると、検証メモやスクリプト情報を表示します。</div>
+        </div>
+
+        <section class="git-panel" aria-label="最近のGitコミット">
+          <div class="git-panel-head">
+            <h2>Git履歴</h2>
+            <span class="mono git-branch">main</span>
+          </div>
+          <ul class="git-list" id="git-list"></ul>
+        </section>
+      </aside>
+    </main>
+    </div>
+
+    <main id="view-paper" class="view-panel paper-view" hidden>
+      <h2>手計算での実行性</h2>
+      <p class="paper-intro">鍵と手順を知る受取人が、K4 の97文字を紙や道具で復号するときの負担を比較します。研究側の総当たりや焼きなましの回数は集計から除いています。</p>
+      <details class="paper-guide">
+        <summary>判定の根拠と読み方</summary>
+        <p>軽い手順は、表引きや短い鍵の反復が中心です。準備・転記が多い手順は、複数の表、状態の更新、反復する計算などを必要とします。「手作業では非現実的」は、受取人に必須の作業量を具体的に示せる場合に使います。所要時間は未計測です。</p>
+        <p>「手掛かり候補」は資料や形状との対応を提案できる段階です。正しい鍵の特定や暗号学的な棄却は、検証一覧で確認できます。</p>
+        <p>2003年の面談をまとめた記録には、紙と鉛筆で解ける設計だったという趣旨の記述があります。Scheidt は後の取材で、Sanborn が変更した可能性にも触れています。<a href="https://scirealm.org/KryptosHints.html">面談記録</a> · <a href="https://www.wired.com/2005/01/solving-the-enigma-of-kryptos/">WIRED の取材</a></p>
+      </details>
+      <div class="paper-filters">
+        <label>手法を検索<input id="paper-search" type="search" placeholder="H35、ストリップ、転置…"></label>
+        <label>準備・本文の負担<select id="paper-load">
+          <option value="">すべて</option><option value="light">軽い手順</option><option value="heavy">準備・転記が多い</option><option value="impractical">手作業では非現実的</option><option value="unknown">情報不足</option><option value="na">評価対象外</option>
+        </select></label>
+        <label>鍵の手掛かり<select id="paper-clue">
+          <option value="">すべて</option><option value="candidate">手掛かり候補あり</option><option value="unknown">由来が未特定</option><option value="na">評価対象外</option>
+        </select></label>
+        <button type="button" class="btn-secondary" id="paper-reset">絞り込みを解除</button>
+      </div>
+      <p id="paper-count" class="paper-count" role="status"></p>
+      <div id="paper-results"></div>
+    </main>
+
+    <div id="view-k123" class="view-panel k123-shell" hidden>
+      <div class="k123-subnav" role="tablist" aria-label="K1〜K3セクション選択">
+        <button type="button" class="pill-btn active" data-ksec="k1" role="tab" aria-selected="true">K1 · Quagmire III（63文字）</button>
+        <button type="button" class="pill-btn" data-ksec="k2" role="tab" aria-selected="false">K2 · Quagmire III（369文字）</button>
+        <button type="button" class="pill-btn" data-ksec="k3" role="tab" aria-selected="false">K3 · 2段階行列転置（336文字）</button>
+      </div>
+      <div id="k123-body" class="k123-body">読み込み中…</div>
+    </div>
+
+    <div id="view-panel" class="view-panel k123-shell" hidden>
+      <div id="sculpture-body" class="k123-body">読み込み中…</div>
+    </div>
+
+    <div id="view-matrix" class="view-panel k123-shell" hidden>
+      <div id="matrix-body" class="k123-body">読み込み中…</div>
+    </div>
+
+    <div id="view-clues" class="view-panel k123-shell" hidden>
+      <div id="clues-body" class="k123-body">読み込み中…</div>
+    </div>
+
+    <div id="view-berlin" class="view-panel k123-shell" hidden>
+      <div id="berlin-body" class="k123-body">読み込み中…</div>
+    </div>
+
+    <footer class="statusbar">
+      <span id="connection-status">接続中…</span>
+      <span class="mono" id="last-sync">最終同期: —</span>
+    </footer>
+  </div>
+
+  <script src="/paper-methods.js"></script>
+  <script src="/matrix-shifts.js"></script>
+  <script src="/app.js"></script>
+</body>
+</html>

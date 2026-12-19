@@ -1,0 +1,205 @@
+{
+  "sources": {
+    "cia": [
+      "CIA・設置作品の解説",
+      "https://www.cia.gov/legacy/headquarters/kryptos-sculpture/"
+    ],
+    "clues": [
+      "Dunin・公開時期と彫刻上の配置",
+      "https://www.elonka.com/kryptos/"
+    ],
+    "nyt14": [
+      "NYT・2014年の作者取材",
+      "https://www.nytimes.com/2014/11/21/us/another-kryptos-clue-is-offered-in-a-24-year-old-mystery-at-the-cia.html"
+    ],
+    "nyt20": [
+      "NYT・2020年1月の発表",
+      "https://www.nytimes.com/interactive/2020/01/29/climate/kryptos-sculpture-final-clue.html"
+    ],
+    "letter": [
+      "Sanborn・2025年8月の公開書簡",
+      "https://www.elonka.com/kryptos/OpenLetterAug2025.html"
+    ],
+    "interview": [
+      "Scheidt・2003年面談の要約（追記あり）",
+      "https://scirealm.org/KryptosHints.html#:~:text=from%20Elonka%20Dunin%27s%202003%20roadtrip"
+    ],
+    "wired": [
+      "WIRED・2005年の本人取材",
+      "https://www.wired.com/2005/01/solving-the-enigma-of-kryptos/"
+    ],
+    "timeline": [
+      "Dunin・拓本と調査年表",
+      "https://www.elonka.com/kryptos/KryptosTimeline.html"
+    ],
+    "antipodes": [
+      "Dunin・両作品の刻字比較",
+      "https://www.elonka.com/kryptos/sanborn/antipodes.html#:~:text=Differences%20between%20Antipodes%20and%20Kryptos"
+    ],
+    "k2": [
+      "Dunin・作者確認を含む2006年の訂正記録",
+      "https://www.elonka.com/kryptos/CorrectedK2Announcement.html"
+    ],
+    "video": [
+      "Sanborn の会見映像",
+      "https://www.youtube.com/watch?v=QTGcaCPIYl4"
+    ],
+    "report": [
+      "Scientific American・当日の取材",
+      "https://www.scientificamerican.com/article/cia-kryptos-puzzle-creator-releases-final-clues/"
+    ],
+    "world": [
+      "ベルリン市・世界時計の構造と改修",
+      "https://www.berlin.de/sehenswuerdigkeiten/3561749-3558930-weltzeituhr.html"
+    ],
+    "wired14": [
+      "WIRED・同時期の Binninger への言及",
+      "https://www.wired.com/2014/11/second-kryptos-clue/"
+    ]
+  },
+  "stat_facts": [
+    {
+      "label": "文字数",
+      "value": "97（素数）"
+    },
+    {
+      "label": "既知の平文",
+      "value": "24 / 97 字"
+    },
+    {
+      "label": "一致指数 IoC",
+      "value": "0.03608"
+    },
+    {
+      "label": "使用文字種",
+      "value": "26 / 26"
+    },
+    {
+      "label": "既知部分の不動点",
+      "value": "33字目 S・74字目 K"
+    }
+  ],
+  "tiers": [
+    {
+      "id": "tier_a",
+      "badge": "公表",
+      "title": "作者が明かした文字と位置",
+      "subtitle": "先頭の O を1文字目と数える。直前の疑問符は範囲外。",
+      "items": [
+        {
+          "heading": "2010年11月 → 2014年11月　BERLIN と CLOCK",
+          "body": "64–69字目 NYPVTT → BERLIN、70–74字目 MZFPK → CLOCK。NYT で Sanborn は特定の時計を調べるよう促した。同時期の WIRED 取材では集合論時計の設計者 Dieter にも言及し、記事は集合論時計を紹介した。これが当時その候補を調べる具体的な根拠だった。",
+          "sources": [
+            "clues",
+            "nyt14",
+            "wired14"
+          ]
+        },
+        {
+          "heading": "2020年1月 → 8月　NORTHEAST と EAST",
+          "body": "26–34字目 QQPRNGKSS → NORTHEAST。直前の22–25字目 FLRV → EAST は4月の私信で伝えられ、8月に公開が認められた。方位を測る起点や読み進む方向は、この13文字からは決まらない。",
+          "sources": [
+            "nyt20",
+            "clues"
+          ]
+        },
+        {
+          "heading": "2025年8月　“what’s the point?”",
+          "body": "公開書簡で作者が CLUE と添えた問い。前後では秘密を守る意味を論じている。point を方位点・座標・句読点のどれと読むかは未確定。",
+          "sources": [
+            "letter"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tier_b",
+      "badge": "証言",
+      "title": "Scheidt が語った設計意図",
+      "subtitle": "最終版を暗号化したのは Sanborn。",
+      "items": [
+        {
+          "heading": "「紙と鉛筆」の出典と使い方",
+          "body": "Dunin の2003年の面談要約は、K4 を紙と鉛筆で解けるよう設計したと伝える。逐語録ではなく Warzin の補足を含む。候補の手順を人が一通実行する負担と、研究者が未知の鍵を総当たりする負担は別々に評価できる。",
+          "sources": [
+            "interview"
+          ]
+        },
+        {
+          "heading": "英語を覆い隠すという説明",
+          "body": "同じ記録は英語の特徴を隠す狙いに触れる。具体的な換字表、転置の順序、層数までは特定できない。2005年の取材で Scheidt 自身も、Sanborn が最終段階で変更した可能性を認めている。",
+          "sources": [
+            "interview",
+            "wired"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tier_c",
+      "badge": "実物",
+      "title": "原彫刻と姉妹作品の観察",
+      "subtitle": "文字配置と装置の存在を確かめた記録。",
+      "items": [
+        {
+          "heading": "K4 の改行は 4 ＋ 31 ＋ 31 ＋ 31",
+          "body": "25行目の末尾に OBKR があり、続く3行に93字。既知平文を対応する刻字に重ねると、BER｜LINCLOCK が27行目と28行目をまたぐ。改行を鍵のリセットに使うかは仮説。",
+          "sources": [
+            "clues",
+            "cia"
+          ]
+        },
+        {
+          "heading": "Y・A・R のずれと、表の余分な L",
+          "body": "Dunin は2002年の拓本調査で K3 冒頭の3文字のずれを記録。表の行末の余分な L は2003年に Anderson が指摘した。これらから Hill 暗号や鍵語を確定することはできない。",
+          "sources": [
+            "timeline",
+            "antipodes"
+          ]
+        },
+        {
+          "heading": "入口の方位図と磁石",
+          "body": "CIA は、石に刻んだ方位図とそのそばの天然磁石、入口のモールス符号を作品の構成要素として説明している。K4 の EASTNORTHEAST に磁北と真北のどちらを適用するかは未確定。",
+          "sources": [
+            "cia"
+          ]
+        }
+      ]
+    }
+  ],
+  "debunked": [
+    {
+      "claim": "Antipodes に K4 はあるか",
+      "verdict": "暗号文が2回ある",
+      "reason": "Dunin の刻字比較では、K3 → K4 → 空白 → K1 → K2 → K3 → K4 と続く。比較で確認できるのは暗号文の反復で、復号鍵や平文の掲載を示す記録はない。",
+      "sources": [
+        "antipodes"
+      ]
+    },
+    {
+      "claim": "K2 末尾の ID BY ROWS は行読みの指示か",
+      "verdict": "2006年に訂正",
+      "reason": "暗号文末尾から9番目に S を補うと、平文は X LAYER TWO になる。研究グループが復元し、Sanborn が確認した。",
+      "sources": [
+        "k2"
+      ]
+    },
+    {
+      "claim": "自己暗号化しない方式は使えるか",
+      "verdict": "単層・同位置なら矛盾",
+      "reason": "公表24文字を暗号文と重ねると33字目は S → S、74字目は K → K。1文字も自分自身に写せない方式をそのまま適用する案は成立しない。転置などを合成した場合は別途検証が必要。",
+      "sources": [
+        "clues"
+      ]
+    }
+  ],
+  "later": {
+    "heading": "2025年11月12日　BERLINCLOCK が指す時計",
+    "body": "Sanborn はベルリンの世界時計と明示した。アレクサンダー広場の Weltzeituhr に当たる。この特定だけでは鍵の時刻、都市、回転方向は決まらない。",
+    "sources": [
+      "video",
+      "report",
+      "world"
+    ]
+  }
+}

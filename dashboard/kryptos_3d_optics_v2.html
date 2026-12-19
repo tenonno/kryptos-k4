@@ -1,0 +1,933 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Kryptos K4 — 実物鏡像S字銅板・3点貫通視線＆鏡面コースティック3D検証ラボ</title>
+<style>
+  *, *::before, *::after { box-sizing: border-box; }
+  html, body {
+    margin: 0;
+    padding: 0;
+    background: var(--background, #ffffff);
+    color: var(--foreground, #171717);
+    font-family: var(--font-sans, system-ui, -apple-system, sans-serif);
+    font-size: 13px;
+    line-height: 1.45;
+  }
+  .sim-root {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+  }
+  .viewport-wrap {
+    position: relative;
+    width: 100%;
+    height: 520px;
+    border-radius: var(--radius, 8px);
+    overflow: hidden;
+    background: #141c28;
+    border: 1px solid var(--border, #e2e8f0);
+  }
+  #glCanvas {
+    width: 100%;
+    height: 100%;
+    display: block;
+    cursor: grab;
+  }
+  #glCanvas:active { cursor: grabbing; }
+  .vp-badge {
+    position: absolute;
+    top: 10px;
+    left: 12px;
+    padding: 6px 10px;
+    border-radius: 6px;
+    background: rgba(15, 23, 42, 0.80);
+    color: #f8fafc;
+    font-size: 12px;
+    pointer-events: none;
+    backdrop-filter: blur(4px);
+  }
+  .vp-legend {
+    position: absolute;
+    bottom: 10px;
+    left: 12px;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    padding: 6px 10px;
+    border-radius: 6px;
+    background: rgba(15, 23, 42, 0.80);
+    color: #e2e8f0;
+    font-size: 11px;
+    pointer-events: none;
+  }
+  .dot {
+    display: inline-block;
+    width: 9px;
+    height: 9px;
+    border-radius: 50%;
+    margin-right: 4px;
+    vertical-align: middle;
+  }
+  .controls-panel {
+    padding: 16px;
+    border-radius: var(--radius, 8px);
+    background: var(--card, #f8fafc);
+    color: var(--card-foreground, #171717);
+    border: 1px solid var(--border, #e2e8f0);
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+  }
+  .preset-bar {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+  }
+  button.btn {
+    padding: 6px 11px;
+    border-radius: 6px;
+    border: 1px solid var(--border, #cbd5e1);
+    background: var(--secondary, #f1f5f9);
+    color: var(--secondary-foreground, #0f172a);
+    font-size: 12px;
+    font-weight: 500;
+    cursor: pointer;
+    transition: background 0.12s, color 0.12s;
+  }
+  button.btn:hover {
+    background: var(--accent, #e2e8f0);
+    color: var(--accent-foreground, #0f172a);
+  }
+  button.btn.primary {
+    background: var(--primary, #2563eb);
+    color: var(--primary-foreground, #ffffff);
+    border-color: transparent;
+  }
+  .sliders-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 10px 16px;
+  }
+  .ctrl-item {
+    display: flex;
+    flex-direction: column;
+    gap: 3px;
+  }
+  .ctrl-label {
+    display: flex;
+    justify-content: space-between;
+    font-size: 12px;
+    color: var(--muted-foreground, #475569);
+  }
+  .ctrl-val {
+    font-family: var(--font-mono, monospace);
+    color: var(--foreground, #0f172a);
+    font-weight: 600;
+  }
+  input[type="range"] {
+    width: 100%;
+    margin: 0;
+    accent-color: var(--primary, #2563eb);
+  }
+  .toggles-row {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 16px;
+    align-items: center;
+    padding-top: 2px;
+  }
+  .toggles-row label {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    cursor: pointer;
+    font-size: 12px;
+  }
+  .telemetry-box {
+    padding: 16px;
+    border-radius: var(--radius, 8px);
+    background: var(--muted, #f1f5f9);
+    color: var(--foreground, #0f172a);
+    border: 1px solid var(--border, #e2e8f0);
+    font-family: var(--font-mono, ui-monospace, SFMono-Regular, Consolas, monospace);
+    font-size: 12px;
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+  }
+  .tele-row {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px 12px;
+    align-items: baseline;
+  }
+  .tele-tag {
+    font-weight: 700;
+    min-width: 240px;
+  }
+  .tele-val {
+    word-break: break-all;
+  }
+</style>
+</head>
+<body>
+<div class="sim-root">
+  <div class="viewport-wrap">
+    <canvas id="glCanvas"></canvas>
+    <div class="vp-badge">左ドラッグ: 回転 ／ 右ドラッグ: 平行移動 ／ ホイール: ズーム （実物準拠：右タブロー表裏鏡像反転・余分なLは中央継ぎ目直近）</div>
+    <div class="vp-legend">
+      <span><i class="dot" style="background:#38bdf8"></i>EASTNORTHEAST (22..34)</span>
+      <span><i class="dot" style="background:#fbbf24"></i>BERLINCLOCK (64..74)</span>
+      <span><i class="dot" style="background:#fb7185"></i>YAR(15,4/5/7)→余分なL(15,32)→表(15,6..8) 3点貫通</span>
+      <span><i class="dot" style="background:#e879f9"></i>K4 → 右タブロー命中レイ</span>
+      <span><i class="dot" style="background:#34d399"></i>鏡面コースティック反射レイ (H284)</span>
+    </div>
+  </div>
+
+  <div class="controls-panel">
+    <div class="preset-bar">
+      <button class="btn primary" id="btnYarL">① YAR→余分なL→右表LMN 3点貫通視線</button>
+      <button class="btn" id="btnCaustic">② 凹面鏡コースティック焦点交差 (H284)</button>
+      <button class="btn" id="btnVFold">③ 曲面V字折り返し影リボン角 (H283)</button>
+      <button class="btn" id="btnK4Tab">④ K4→右タブロー直接照射角</button>
+      <button class="btn" id="btnDunin">⑤ 10/18 16:15 + NHB窓反射 (白い石)</button>
+      <button class="btn" id="btnCamBack">📷 裏面(右タブロー正読側)</button>
+      <button class="btn" id="btnCamTop">📷 真上(S字断面＆焦線)</button>
+      <button class="btn" id="btnCamReset">📷 正面リセット</button>
+    </div>
+
+    <div class="sliders-grid">
+      <div class="ctrl-item">
+        <div class="ctrl-label"><span>太陽方位角 Azimuth (0°=北, 90°=東)</span><span class="ctrl-val" id="valAz">67.5°</span></div>
+        <input type="range" id="sldAz" min="0" max="360" step="0.5" value="67.5" />
+      </div>
+      <div class="ctrl-item">
+        <div class="ctrl-label"><span>太陽仰角 Elevation</span><span class="ctrl-val" id="valEl">14.0°</span></div>
+        <input type="range" id="sldEl" min="1.5" max="82" step="0.5" value="14.0" />
+      </div>
+      <div class="ctrl-item">
+        <div class="ctrl-label"><span>Langley暦日 (月/日連動)</span><span class="ctrl-val" id="valDoy">11月3日</span></div>
+        <input type="range" id="sldDoy" min="1" max="365" step="1" value="307" />
+      </div>
+      <div class="ctrl-item">
+        <div class="ctrl-label"><span>Langley太陽時 (日周移動スイープ)</span><span class="ctrl-val" id="valHr">10:30</span></div>
+        <input type="range" id="sldHr" min="6.0" max="18.25" step="0.1" value="10.5" />
+      </div>
+      <div class="ctrl-item">
+        <div class="ctrl-label"><span>S字曲面の奥行き振幅 A</span><span class="ctrl-val" id="valAmp">0.85 m</span></div>
+        <input type="range" id="sldAmp" min="0.0" max="1.35" step="0.02" value="0.85" />
+      </div>
+      <div class="ctrl-item">
+        <div class="ctrl-label"><span>中庭での彫刻設置ヨー角</span><span class="ctrl-val" id="valYaw">-22.0°</span></div>
+        <input type="range" id="sldYaw" min="-90" max="90" step="1" value="-22" />
+      </div>
+    </div>
+
+    <div class="toggles-row">
+      <label><input type="checkbox" id="chkMirror" checked /> 実物CIA写真準拠：右タブロー表裏鏡像配置（余分なLが中央継ぎ目）</label>
+      <label><input type="checkbox" id="chkCaustic" /> 銅板鏡面反射コースティックモード (H284)</label>
+      <label><input type="checkbox" id="chkNhb" /> NHBビル窓反射光</label>
+      <label><input type="checkbox" id="chkRays" checked /> 3D光線表示</label>
+    </div>
+  </div>
+
+  <div class="telemetry-box">
+    <div class="tele-row">
+      <span class="tele-tag">YAR(15,4/5/7) → 余分なL(15,32) 3点貫通:</span>
+      <span class="tele-val" id="outYar">—</span>
+    </div>
+    <div class="tele-row">
+      <span class="tele-tag">K4 → 右タブロー命中 (H283/H284):</span>
+      <span class="tele-val" id="outTab">—</span>
+    </div>
+    <div class="tele-row">
+      <span class="tele-tag">白い石 (White Stone) 投影像:</span>
+      <span class="tele-val" id="outStone">—</span>
+    </div>
+    <div class="tele-row">
+      <span class="tele-tag">地面スポット走査順 (行反転/折り返し確認):</span>
+      <span class="tele-val" id="outGround">—</span>
+    </div>
+  </div>
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.min.js"></script>
+<script>
+(() => {
+  const CIPHER_ROWS = ["EMUFPHZLRFAXYUSDJKZLDKRNSHGNFIVJ", "YQTQUXQBQVYUVLLTREVJYQTMKYRDMFD", "VFPJUDEEHZWETZYVGWHKKQETGFQJNCE", "GGWHKK?DQMCPFQZDQMMIAGPFXHQRLG", "TIMVMZJANQLVKQEDAGDVFRPJUNGEUNA", "QZGZLECGYUXUEENJTBJLBQCRTBJDFHRR", "YIZETKZEMVDUFKSJHKFWHKUWQLSZFTI", "HHDDDUVH?DWKBFUFPWNTDFIYCUQZERE", "EVLDKFEZMOQQJLTTUGSYQPFEUNLAVIDX", "FLGGTEZ?FKZBSFDQVGOGIPUFXHHDRKF", "FHQNTGPUAECNUVPDJMQCLQUMUNEDFQ", "ELZZVRRGKFFVOEEXBDMVPNFQXEZLGRE", "DNQFMPNZGLFLPMRJQYALMGNUVPDXVKP", "DQUMEBEDMHDAFMJGZNUPLGEWJLLAETG", "ENDYAHROHNLSRHEOCPTEOIBIDYSHNAIA", "CHTNREYULDSLLSLLNOHSNOSMRWXMNE", "TPRNGATIHNRARPESLNNELEBLPIIACAE", "WMTWNDITEENRAHCTENEUDRETNHAEOE", "TFOLSEDTIWENHAEIOYTEYQHEENCTAYCR", "EIFTBRSPAMHHEWENATAMATEGYEERLB", "TEEFOASFIOTUETUAEOTOARMAEERTNRTI", "BSEDDNIAAHTTMSTEWPIEROAGRIEWFEB", "AECTDDHILCEIHSITEGOEAOSDDRYDLORIT", "RKLMLEHAGTDHARDPNEOHMGFMFEUHE", "ECDMRIPFEIMEHNLSSTTRTVDOHW?OBKR", "UOXOGHULBSOLIFBBWFLRVQQPRNGKSSO", "TWTQSJQSSEKZZWATJKLUDIAWINFBNYP", "VTTMZFPKWGDKZXTJCDIGKUHUAUEKCAR"];
+  const TABLEAU_ROWS = [" ABCDEFGHIJKLMNOPQRSTUVWXYZABCD", "AKRYPTOSABCDEFGHIJLMNQUVWXZKRYP", "BRYPTOSABCDEFGHIJLMNQUVWXZKRYPT", "CYPTOSABCDEFGHIJLMNQUVWXZKRYPTO", "DPTOSABCDEFGHIJLMNQUVWXZKRYPTOS", "ETOSABCDEFGHIJLMNQUVWXZKRYPTOSA", "FOSABCDEFGHIJLMNQUVWXZKRYPTOSAB", "GSABCDEFGHIJLMNQUVWXZKRYPTOSABC", "HABCDEFGHIJLMNQUVWXZKRYPTOSABCD", "IBCDEFGHIJLMNQUVWXZKRYPTOSABCDE", "JCDEFGHIJLMNQUVWXZKRYPTOSABCDEF", "KDEFGHIJLMNQUVWXZKRYPTOSABCDEFG", "LEFGHIJLMNQUVWXZKRYPTOSABCDEFGH", "MFGHIJLMNQUVWXZKRYPTOSABCDEFGHI", "NGHIJLMNQUVWXZKRYPTOSABCDEFGHIJL", "OHIJLMNQUVWXZKRYPTOSABCDEFGHIJL", "PIJLMNQUVWXZKRYPTOSABCDEFGHIJLM", "QJLMNQUVWXZKRYPTOSABCDEFGHIJLMN", "RLMNQUVWXZKRYPTOSABCDEFGHIJLMNQ", "SMNQUVWXZKRYPTOSABCDEFGHIJLMNQU", "TNQUVWXZKRYPTOSABCDEFGHIJLMNQUV", "UQUVWXZKRYPTOSABCDEFGHIJLMNQUVW", "VUVWXZKRYPTOSABCDEFGHIJLMNQUVWX", "WVWXZKRYPTOSABCDEFGHIJLMNQUVWXZ", "XWXZKRYPTOSABCDEFGHIJLMNQUVWXZK", "YXZKRYPTOSABCDEFGHIJLMNQUVWXZKR", "ZZKRYPTOSABCDEFGHIJLMNQUVWXZKRY", " ABCDEFGHIJKLMNOPQRSTUVWXYZABCD"];
+
+  const CHORD_W = 5.40;
+  const SCREEN_H = 3.40;
+  const LANGLEY_LAT = 38.95225;
+
+  const state = {
+    az: 67.5,
+    el: 14.0,
+    amp: 0.85,
+    yaw: -22.0,
+    mirrorSeam: true,
+    caustic: false,
+    nhb: false,
+    rays: true,
+  };
+
+  const k4Map = new Map();
+  const k4Cells = [];
+  let kIdx = 0;
+  for (let r1 = 25; r1 <= 28; r1++) {
+    const rs = CIPHER_ROWS[r1 - 1];
+    const cs = (r1 === 25) ? 28 : 1;
+    for (let c1 = cs; c1 <= rs.length; c1++) {
+      k4Map.set(`${r1},${c1}`, kIdx);
+      k4Cells.push({ idx: kIdx, r1, c1, rlen: rs.length, ch: rs[c1 - 1] });
+      kIdx++;
+    }
+  }
+
+  function buildCopperCanvas(mirrorRight) {
+    const W = 4096, H = 1408;
+    const cv = document.createElement('canvas');
+    cv.width = W; cv.height = H;
+    const ctx = cv.getContext('2d');
+
+    for (let r = 0; r < 28; r++) {
+      const y0 = Math.floor(H * (r / 28));
+      const y1 = Math.floor(H * ((r + 1) / 28));
+      const sh = (r % 2 === 0) ? 4 : -4;
+      ctx.fillStyle = `rgb(${152 + sh}, ${95 + (sh >> 1)}, 64)`;
+      ctx.fillRect(0, y0, W, y1 - y0 + 1);
+    }
+    ctx.fillStyle = 'rgb(112, 68, 46)';
+    ctx.fillRect((W >> 1) - 7, 0, 14, H);
+
+    const borderY = 24;
+    const usableH = H - 2 * borderY;
+    const rowH = usableH / 28.0;
+
+    function punchSide(rows, x0, x1, isLeft) {
+      for (let r0 = 0; r0 < 28; r0++) {
+        const r1 = r0 + 1;
+        const rs = rows[r0];
+        const nCols = rs.length;
+        const ycBase = borderY + (r0 + 0.5) * rowH;
+
+        for (let c0 = 0; c0 < nCols; c0++) {
+          const ch = rs[c0];
+          if (ch === ' ') continue;
+          const c1 = c0 + 1;
+          const frac = c0 / Math.max(nCols - 1, 1);
+          const uFrac = (!isLeft && mirrorRight) ? (1.0 - frac) : frac;
+          const xc = x0 + uFrac * (x1 - x0);
+          let yc = ycBase;
+          if (isLeft && r1 === 15 && (c1 === 4 || c1 === 5 || c1 === 7)) {
+            yc -= rowH * 0.26;
+          }
+
+          let col = null;
+          const key = `${r1},${c1}`;
+          if (isLeft && k4Map.has(key)) {
+            const ki = k4Map.get(key);
+            if (ki >= 21 && ki < 34) col = '#38bdf8';
+            else if (ki >= 63 && ki < 74) col = '#fbbf24';
+            else col = 'rgba(215,155,115,0.8)';
+          }
+          if (isLeft && r1 === 15 && (c1 === 4 || c1 === 5 || c1 === 7)) col = '#fb7185';
+          if (isLeft && ((r1 === 2 && c1 === 25) || (r1 === 6 && c1 === 25) || (r1 === 17 && c1 === 28))) col = '#a3e635';
+          if (!isLeft && r1 === 15 && c1 === 32) col = '#fb7185';
+
+          if (col) {
+            ctx.strokeStyle = col;
+            ctx.lineWidth = 3;
+            ctx.strokeRect(xc - 20, yc - 20, 40, 40);
+          }
+
+          ctx.save();
+          ctx.globalCompositeOperation = 'destination-out';
+          ctx.translate(xc, yc + 1);
+          if (!isLeft && mirrorRight) ctx.scale(-1, 1);
+          ctx.font = 'bold 37px Consolas, "Courier New", monospace';
+          ctx.textAlign = 'center';
+          ctx.textBaseline = 'middle';
+          ctx.fillStyle = '#000';
+          ctx.fillText(ch, 0, 0);
+          ctx.restore();
+        }
+      }
+    }
+
+    punchSide(CIPHER_ROWS, Math.floor(W * 0.02), Math.floor(W * 0.485), true);
+    punchSide(TABLEAU_ROWS, Math.floor(W * 0.515), Math.floor(W * 0.98), false);
+    return cv;
+  }
+
+  const canvas = document.getElementById('glCanvas');
+  const renderer = new THREE.WebGLRenderer({ canvas, antialias: true });
+  renderer.setPixelRatio(Math.min(window.devicePixelRatio || 1, 2));
+  renderer.shadowMap.enabled = true;
+  renderer.shadowMap.type = THREE.PCFSoftShadowMap;
+
+  const scene = new THREE.Scene();
+  scene.background = new THREE.Color(0x162234);
+
+  const camera = new THREE.PerspectiveCamera(45, 16 / 9, 0.1, 100);
+  const camTarget = new THREE.Vector3(0.0, 1.35, 0.15);
+  let camYaw = 0.32, camPitch = -0.38, camDist = 7.4;
+
+  function syncCamera() {
+    const cp = Math.cos(camPitch);
+    camera.position.set(
+      camTarget.x + Math.sin(camYaw) * cp * camDist,
+      camTarget.y - Math.sin(camPitch) * camDist,
+      camTarget.z + Math.cos(camYaw) * cp * camDist
+    );
+    camera.lookAt(camTarget);
+  }
+  syncCamera();
+
+  let dragMode = 0, lastX = 0, lastY = 0;
+  canvas.addEventListener('contextmenu', e => e.preventDefault());
+  canvas.addEventListener('pointerdown', e => {
+    dragMode = (e.button === 2 || e.button === 1 || e.shiftKey) ? 2 : 1;
+    lastX = e.clientX; lastY = e.clientY;
+    canvas.setPointerCapture(e.pointerId);
+  });
+  canvas.addEventListener('pointermove', e => {
+    if (!dragMode) return;
+    const dx = e.clientX - lastX, dy = e.clientY - lastY;
+    lastX = e.clientX; lastY = e.clientY;
+    if (dragMode === 1) {
+      camYaw -= dx * 0.007;
+      camPitch = Math.max(-1.50, Math.min(0.06, camPitch - dy * 0.007));
+    } else {
+      const forward = new THREE.Vector3();
+      camera.getWorldDirection(forward);
+      const right = new THREE.Vector3().crossVectors(forward, camera.up).normalize();
+      const up = new THREE.Vector3().crossVectors(right, forward).normalize();
+      const scale = camDist * 0.0016;
+      camTarget.addScaledVector(right, -dx * scale);
+      camTarget.addScaledVector(up, dy * scale);
+    }
+    syncCamera();
+  });
+  canvas.addEventListener('pointerup', () => { dragMode = 0; });
+  canvas.addEventListener('wheel', e => {
+    e.preventDefault();
+    camDist = Math.max(1.4, Math.min(19.0, camDist * (e.deltaY > 0 ? 1.1 : 0.9)));
+    syncCamera();
+  }, { passive: false });
+
+  scene.add(new THREE.HemisphereLight(0xbad4ff, 0x3a322b, 0.52));
+
+  const sunLight = new THREE.DirectionalLight(0xfff3dc, 2.5);
+  sunLight.castShadow = true;
+  sunLight.shadow.mapSize.set(4096, 4096);
+  sunLight.shadow.camera.near = 0.5;
+  sunLight.shadow.camera.far = 28;
+  const dCam = 6.2;
+  sunLight.shadow.camera.left = -dCam;
+  sunLight.shadow.camera.right = dCam;
+  sunLight.shadow.camera.top = dCam;
+  sunLight.shadow.camera.bottom = -dCam;
+  sunLight.shadow.bias = -0.0007;
+  scene.add(sunLight);
+
+  const ground = new THREE.Mesh(
+    new THREE.PlaneGeometry(24, 24),
+    new THREE.MeshStandardMaterial({ color: 0xc8c3b8, roughness: 0.92 })
+  );
+  ground.rotation.x = -Math.PI / 2;
+  ground.receiveShadow = true;
+  scene.add(ground);
+
+  const ring = new THREE.Mesh(
+    new THREE.RingGeometry(0.65, 0.72, 32),
+    new THREE.MeshBasicMaterial({ color: 0x64748b, side: THREE.DoubleSide })
+  );
+  ring.rotation.x = -Math.PI / 2;
+  ring.position.set(-3.9, 0.01, -2.8);
+  scene.add(ring);
+  const nBar = new THREE.Mesh(new THREE.BoxGeometry(0.08, 0.02, 0.9), new THREE.MeshBasicMaterial({ color: 0xef4444 }));
+  nBar.position.set(-3.9, 0.015, -3.25);
+  scene.add(nBar);
+
+  const pool = new THREE.Mesh(
+    new THREE.CylinderGeometry(1.12, 1.12, 0.04, 36),
+    new THREE.MeshStandardMaterial({ color: 0x26596b, roughness: 0.16, metalness: 0.25 })
+  );
+  pool.position.set(-2.72, 0.02, 0.55);
+  pool.receiveShadow = true;
+  scene.add(pool);
+
+  const wood = new THREE.Mesh(
+    new THREE.CylinderGeometry(0.33, 0.39, 3.85, 20),
+    new THREE.MeshStandardMaterial({ color: 0x734230, roughness: 0.88 })
+  );
+  wood.position.set(-2.78, 1.85, 0.05);
+  wood.rotation.set(0.07, 0, -0.08);
+  wood.castShadow = true;
+  wood.receiveShadow = true;
+  scene.add(wood);
+
+  const whiteStonePos = new THREE.Vector3(-1.15, 0.29, 1.25);
+  const whiteStone = new THREE.Mesh(
+    new THREE.BoxGeometry(1.35, 0.58, 0.92),
+    new THREE.MeshStandardMaterial({ color: 0xf1efe9, roughness: 0.76 })
+  );
+  whiteStone.position.copy(whiteStonePos);
+  whiteStone.rotation.set(0.10, 0.24, -0.06);
+  whiteStone.castShadow = true;
+  whiteStone.receiveShadow = true;
+  scene.add(whiteStone);
+
+  const redStone = new THREE.Mesh(
+    new THREE.BoxGeometry(1.50, 0.36, 1.10),
+    new THREE.MeshStandardMaterial({ color: 0x995c4d, roughness: 0.86 })
+  );
+  redStone.position.set(-2.10, 0.18, 1.50);
+  redStone.rotation.set(0, -0.31, 0.03);
+  redStone.castShadow = true;
+  redStone.receiveShadow = true;
+  scene.add(redStone);
+
+  const texMirror = new THREE.CanvasTexture(buildCopperCanvas(true));
+  const texFlat = new THREE.CanvasTexture(buildCopperCanvas(false));
+  texMirror.anisotropy = 8;
+  texFlat.anisotropy = 8;
+
+  const copperMat = new THREE.MeshStandardMaterial({
+    map: texMirror,
+    alphaTest: 0.45,
+    side: THREE.DoubleSide,
+    metalness: 0.52,
+    roughness: 0.42,
+  });
+  const copperDepthMat = new THREE.MeshDepthMaterial({
+    depthPacking: THREE.RGBADepthPacking,
+    map: texMirror,
+    alphaTest: 0.45,
+  });
+
+  const screenMesh = new THREE.Mesh(new THREE.BufferGeometry(), copperMat);
+  screenMesh.customDepthMaterial = copperDepthMat;
+  screenMesh.castShadow = true;
+  screenMesh.receiveShadow = true;
+  scene.add(screenMesh);
+
+  const raysGroup = new THREE.Group();
+  scene.add(raysGroup);
+
+  // Physical chirality: left ciphertext lobe (u < 0.5) bulges toward +Z (front courtyard/white stone),
+  // right tableau lobe (u > 0.5) bulges toward -Z (convex from back).
+  function localSPos(u, y) {
+    return new THREE.Vector3(
+      CHORD_W * (u - 0.5),
+      y,
+      state.amp * Math.sin(Math.PI * 2.0 * (0.5 - u))
+    );
+  }
+
+  function localUnitNormalXZ(u) {
+    const eps = 1e-4;
+    const p0 = localSPos(Math.max(0, u - eps), 0);
+    const p1 = localSPos(Math.min(1, u + eps), 0);
+    const tx = p1.x - p0.x, tz = p1.z - p0.z;
+    const nrm = Math.hypot(tx, tz) || 1.0;
+    return { nx: -tz / nrm, nz: tx / nrm };
+  }
+
+  function worldSPos(u, y) {
+    const p = localSPos(u, y);
+    p.applyAxisAngle(new THREE.Vector3(0, 1, 0), THREE.MathUtils.degToRad(state.yaw));
+    return p;
+  }
+
+  function cellUvY(isLeft, r1, c1, rlen) {
+    const fc = (c1 - 1) / Math.max(rlen - 1, 1);
+    const u = isLeft
+      ? (0.02 + 0.465 * fc)
+      : (state.mirrorSeam ? (0.515 + 0.465 * (1.0 - fc)) : (0.515 + 0.465 * fc));
+    const bFrac = 24.0 / 1408.0;
+    const usable = 1.0 - 2.0 * bFrac;
+    let vNorm = bFrac + ((r1 - 1 + 0.5) / 28.0) * usable;
+    if (isLeft && r1 === 15 && (c1 === 4 || c1 === 5 || c1 === 7)) {
+      vNorm -= (usable / 28.0) * 0.26;
+    }
+    return { u, y: SCREEN_H * (1.0 - vNorm) };
+  }
+
+  function traceSheetHitLocal(u0, y0, dirLoc, tMin = 0.035) {
+    if (Math.abs(dirLoc.x) < 1e-5 && Math.abs(dirLoc.z) < 1e-5) return null;
+    const p0 = localSPos(u0, y0);
+    let bestT = 1e9, bestU = -1;
+    let prevF = 0, hasPrev = false, prevU = 0;
+    const denom = Math.max(dirLoc.x * dirLoc.x + dirLoc.z * dirLoc.z, 1e-8);
+    for (let st = 0; st <= 260; st++) {
+      const us = st / 260.0;
+      if (Math.abs(us - u0) < 0.011) { hasPrev = false; continue; }
+      const xs = CHORD_W * (us - 0.5);
+      const zs = state.amp * Math.sin(Math.PI * 2.0 * (0.5 - us));
+      const fVal = (xs - p0.x) * dirLoc.z - (zs - p0.z) * dirLoc.x;
+      if (hasPrev && prevF * fVal <= 0) {
+        const frac = Math.abs(prevF) / Math.max(Math.abs(prevF - fVal), 1e-8);
+        const uHit = prevU + (us - prevU) * frac;
+        const xh = CHORD_W * (uHit - 0.5);
+        const zh = state.amp * Math.sin(Math.PI * 2.0 * (0.5 - uHit));
+        const tCand = ((xh - p0.x) * dirLoc.x + (zh - p0.z) * dirLoc.z) / denom;
+        const yh = p0.y + tCand * dirLoc.y;
+        if (tCand > tMin && tCand < bestT && yh >= 0.0 && yh <= SCREEN_H) {
+          bestT = tCand;
+          bestU = uHit;
+        }
+      }
+      prevF = fVal; prevU = us; hasPrev = true;
+    }
+    if (bestU < 0) return null;
+    return { t: bestT, u: bestU, posLoc: p0.clone().addScaledVector(dirLoc, bestT) };
+  }
+
+  function lookupRightCell(uHit, yHit) {
+    const bFrac = 24.0 / 1408.0;
+    const usable = 1.0 - 2.0 * bFrac;
+    const vNorm = 1.0 - yHit / SCREEN_H;
+    const tRow = Math.max(1, Math.min(28, Math.floor(((vNorm - bFrac) / usable) * 28.0) + 1));
+    const tStr = TABLEAU_ROWS[tRow - 1];
+    const fc = state.mirrorSeam ? (1.0 - (uHit - 0.515) / 0.465) : ((uHit - 0.515) / 0.465);
+    const tCol = Math.max(1, Math.min(tStr.length, Math.round(fc * (tStr.length - 1)) + 1));
+    return { row: tRow, col: tCol, ch: tStr[tCol - 1] };
+  }
+
+  function rebuildScreenGeometry() {
+    const segs = 180;
+    const pos = new Float32Array((segs + 1) * 2 * 3);
+    const uvs = new Float32Array((segs + 1) * 2 * 2);
+    const idx = [];
+    for (let i = 0; i <= segs; i++) {
+      const u = i / segs;
+      const pTop = localSPos(u, SCREEN_H);
+      const pBot = localSPos(u, 0.0);
+      const vi = i * 2;
+      pos[vi * 3] = pTop.x; pos[vi * 3 + 1] = pTop.y; pos[vi * 3 + 2] = pTop.z;
+      pos[(vi + 1) * 3] = pBot.x; pos[(vi + 1) * 3 + 1] = pBot.y; pos[(vi + 1) * 3 + 2] = pBot.z;
+      uvs[vi * 2] = u; uvs[vi * 2 + 1] = 1.0;
+      uvs[(vi + 1) * 2] = u; uvs[(vi + 1) * 2 + 1] = 0.0;
+      if (i < segs) {
+        const a = vi, b = vi + 1, c = vi + 2, d = vi + 3;
+        idx.push(a, b, c, c, b, d);
+      }
+    }
+    const geo = new THREE.BufferGeometry();
+    geo.setAttribute('position', new THREE.BufferAttribute(pos, 3));
+    geo.setAttribute('uv', new THREE.BufferAttribute(uvs, 2));
+    geo.setIndex(idx);
+    geo.computeVertexNormals();
+    screenMesh.geometry.dispose();
+    screenMesh.geometry = geo;
+    screenMesh.rotation.y = THREE.MathUtils.degToRad(state.yaw);
+  }
+
+  function activeLightDirection() {
+    const az = THREE.MathUtils.degToRad(state.az);
+    const el = THREE.MathUtils.degToRad(Math.max(state.el, 0.8));
+    const fromSun = new THREE.Vector3(
+      Math.sin(az) * Math.cos(el),
+      Math.sin(el),
+      -Math.cos(az) * Math.cos(el)
+    );
+    let rayDir = fromSun.clone().negate().normalize();
+    if (state.nhb) {
+      const nrm = new THREE.Vector3(-0.88, 0.0, 0.47).normalize();
+      rayDir.reflect(nrm).normalize();
+      if (rayDir.y > -0.05) { rayDir.y = -0.18; rayDir.normalize(); }
+      sunLight.color.setHex(0xcbe7ff);
+    } else {
+      sunLight.color.setHex(0xfff3dc);
+    }
+    sunLight.position.copy(rayDir.clone().multiplyScalar(-11.0));
+    return rayDir;
+  }
+
+  function updateSimulation() {
+    const activeTex = state.mirrorSeam ? texMirror : texFlat;
+    copperMat.map = activeTex;
+    copperDepthMat.map = activeTex;
+    copperMat.needsUpdate = true;
+    copperDepthMat.needsUpdate = true;
+
+    rebuildScreenGeometry();
+    const rayDir = activeLightDirection();
+    const yawRad = THREE.MathUtils.degToRad(state.yaw);
+    const localInDir = rayDir.clone().applyAxisAngle(new THREE.Vector3(0, 1, 0), -yawRad);
+
+    while (raysGroup.children.length) {
+      const ch = raysGroup.children.pop();
+      ch.geometry.dispose();
+      ch.material.dispose();
+    }
+
+    const linePts = [];
+    const lineCols = [];
+    function pushSeg(p1, p2, r, g, b) {
+      linePts.push(p1.x, p1.y, p1.z, p2.x, p2.y, p2.z);
+      lineCols.push(r, g, b, r, g, b);
+    }
+
+    // 1. 3-Point Gunsight Audit: Y(15,4), A(15,5), R(15,7) -> Extra L(15,32) -> 3rd hit on Right Tableau!
+    const uvyExL = cellUvY(false, 15, 32, TABLEAU_ROWS[14].length);
+    const pExLLoc = localSPos(uvyExL.u, uvyExL.y);
+    const gunsightSummary = [];
+    for (const [lbl, col] of [['Y', 4], ['A', 5], ['R', 7]]) {
+      const uvyY = cellUvY(true, 15, col, CIPHER_ROWS[14].length);
+      const pYLoc = localSPos(uvyY.u, uvyY.y);
+      const dLoc = pExLLoc.clone().sub(pYLoc).normalize();
+      const firstHit = traceSheetHitLocal(uvyY.u, uvyY.y, dLoc, 0.03);
+      if (firstHit && Math.abs(firstHit.u - uvyExL.u) < 0.025) {
+        const thirdHit = traceSheetHitLocal(firstHit.u, firstHit.posLoc.y, dLoc, 0.03);
+        const p1W = pYLoc.clone().applyAxisAngle(new THREE.Vector3(0, 1, 0), yawRad);
+        const pEndW = (thirdHit ? thirdHit.posLoc : pExLLoc).clone().applyAxisAngle(new THREE.Vector3(0, 1, 0), yawRad);
+        if (state.rays) pushSeg(p1W, pEndW, 1.0, 0.36, 0.50);
+        if (thirdHit && thirdHit.u >= 0.515) {
+          const tc = lookupRightCell(thirdHit.u, thirdHit.posLoc.y);
+          gunsightSummary.push(`${lbl}(15,${col})→余分L→表(${tc.row},${tc.col})='${tc.ch}'`);
+        } else {
+          gunsightSummary.push(`${lbl}(15,${col})→余分L (貫通OK)`);
+        }
+      } else {
+        const p1W = pYLoc.clone().applyAxisAngle(new THREE.Vector3(0, 1, 0), yawRad);
+        const pBlkW = (firstHit ? firstHit.posLoc : pExLLoc).clone().applyAxisAngle(new THREE.Vector3(0, 1, 0), yawRad);
+        if (state.rays) pushSeg(p1W, pBlkW, 0.65, 0.25, 0.30);
+        gunsightSummary.push(`${lbl}(15,${col})→[途中ローブ自己遮蔽!]`);
+      }
+    }
+
+    // 2. Trace all 97 K4 rays (either straight cutout transmission H283 or specular copper caustic reflection H284!)
+    const tabHits = [];
+    const stoneHits = [];
+    const groundRow26 = [];
+    const groundRow28 = [];
+    let selfLeftCount = 0;
+
+    for (const cell of k4Cells) {
+      const uvy = cellUvY(true, cell.r1, cell.c1, cell.rlen);
+      const p0Loc = localSPos(uvy.u, uvy.y);
+      const p0W = worldSPos(uvy.u, uvy.y);
+
+      let stepDirLoc = localInDir.clone();
+      if (state.caustic && state.amp > 0.01) {
+        const { nx, nz } = localUnitNormalXZ(uvy.u);
+        const dot = stepDirLoc.x * nx + stepDirLoc.z * nz;
+        stepDirLoc.x -= 2.0 * dot * nx;
+        stepDirLoc.z -= 2.0 * dot * nz;
+      }
+      const stepDirW = stepDirLoc.clone().applyAxisAngle(new THREE.Vector3(0, 1, 0), yawRad);
+
+      const sheetHit = traceSheetHitLocal(uvy.u, uvy.y, stepDirLoc, 0.035);
+      let hitEndW = p0W.clone().addScaledVector(stepDirW, 6.0);
+      let kind = 'sky';
+
+      if (sheetHit) {
+        hitEndW = sheetHit.posLoc.clone().applyAxisAngle(new THREE.Vector3(0, 1, 0), yawRad);
+        if (sheetHit.u >= 0.515 && sheetHit.u <= 0.985) {
+          kind = 'tableau';
+          const tc = lookupRightCell(sheetHit.u, sheetHit.posLoc.y);
+          tabHits.push(`#${String(cell.idx + 1).padStart(2, '0')}(${cell.ch})→表[${tc.row},${tc.col}]='${tc.ch}'`);
+        } else {
+          kind = 'self';
+          selfLeftCount++;
+        }
+      } else if (stepDirW.y < -1e-4) {
+        const tWs = (whiteStonePos.y + 0.28 - p0W.y) / stepDirW.y;
+        let hitWs = false;
+        if (tWs > 0.05) {
+          const pw = p0W.clone().addScaledVector(stepDirW, tWs);
+          if (Math.abs(pw.x - whiteStonePos.x) < 0.72 && Math.abs(pw.z - whiteStonePos.z) < 0.50) {
+            hitWs = true;
+            kind = 'stone';
+            hitEndW = pw;
+            stoneHits.push(`#${cell.idx + 1}:${cell.ch}`);
+          }
+        }
+        if (!hitWs) {
+          const tg = -p0W.y / stepDirW.y;
+          if (tg > 0) {
+            kind = 'ground';
+            hitEndW = p0W.clone().addScaledVector(stepDirW, tg);
+            if (cell.r1 === 26) groundRow26.push({ c: cell.c1, ch: cell.ch, x: hitEndW.x });
+            if (cell.r1 === 28) groundRow28.push({ c: cell.c1, ch: cell.ch, x: hitEndW.x });
+          }
+        }
+      }
+
+      const isENE = cell.idx >= 21 && cell.idx < 34;
+      const isBC = cell.idx >= 63 && cell.idx < 74;
+      if (state.rays && (state.caustic || isENE || isBC || kind === 'tableau' || kind === 'stone')) {
+        if (kind === 'tableau') pushSeg(p0W, hitEndW, 0.91, 0.47, 0.98);
+        else if (state.caustic) pushSeg(p0W, hitEndW, 0.20, 0.83, 0.60);
+        else if (isENE) pushSeg(p0W, hitEndW, 0.22, 0.74, 0.97);
+        else if (isBC) pushSeg(p0W, hitEndW, 0.98, 0.75, 0.14);
+        else pushSeg(p0W, hitEndW, 0.98, 0.93, 0.72);
+      }
+    }
+
+    if (state.rays && linePts.length > 0) {
+      const lGeo = new THREE.BufferGeometry();
+      lGeo.setAttribute('position', new THREE.Float32BufferAttribute(linePts, 3));
+      lGeo.setAttribute('color', new THREE.Float32BufferAttribute(lineCols, 3));
+      const lMat = new THREE.LineBasicMaterial({ vertexColors: true, transparent: true, opacity: 0.74 });
+      raysGroup.add(new THREE.LineSegments(lGeo, lMat));
+    }
+
+    groundRow26.sort((a, b) => a.x - b.x);
+    groundRow28.sort((a, b) => a.x - b.x);
+    const r26s = groundRow26.slice(0, 18).map(g => g.ch).join('');
+    const r28s = groundRow28.slice(0, 18).map(g => g.ch).join('');
+
+    document.getElementById('outYar').textContent = gunsightSummary.join(' ／ ');
+    document.getElementById('outTab').textContent =
+      tabHits.length > 0
+        ? `${tabHits.length}/97字が右タブロー命中 (左自己遮蔽 ${selfLeftCount}字) — ${tabHits.slice(0, 7).join(', ')}${tabHits.length > 7 ? ' ...' : ''}`
+        : `0/97字 (左自己遮蔽 ${selfLeftCount}字)`;
+    document.getElementById('outStone').textContent =
+      stoneHits.length > 0 ? `${stoneHits.length}字命中: ${stoneHits.join(' ')}` : '0字';
+    document.getElementById('outGround').textContent =
+      (r26s || r28s)
+        ? `26行(上段): ${r26s || '—'}...  |  28行(最下段): ${r28s || '—'}...`
+        : '地面到達なし';
+  }
+
+  function applyLangleySolar(doy, hour) {
+    const decl = THREE.MathUtils.degToRad(23.44) * Math.sin((Math.PI * 2 * (284 + doy)) / 365.0);
+    const lat = THREE.MathUtils.degToRad(LANGLEY_LAT);
+    const hra = THREE.MathUtils.degToRad(15.0 * (hour - 12.0));
+    const sinEl = Math.sin(lat) * Math.sin(decl) + Math.cos(lat) * Math.cos(decl) * Math.cos(hra);
+    const el = Math.asin(Math.max(-1, Math.min(1, sinEl)));
+    const cosAz = (Math.sin(decl) - Math.sin(lat) * Math.sin(el)) / Math.max(Math.cos(lat) * Math.cos(el), 1e-5);
+    let az = Math.acos(Math.max(-1, Math.min(1, cosAz)));
+    if (hra > 0) az = Math.PI * 2 - az;
+    state.az = THREE.MathUtils.radToDeg(az);
+    state.el = Math.max(1.5, THREE.MathUtils.radToDeg(el));
+    syncControls();
+    updateSimulation();
+  }
+
+  function doyToDateLabel(doy) {
+    const dt = new Date(1990, 0, doy);
+    return `${dt.getMonth() + 1}月${dt.getDate()}日`;
+  }
+
+  function hourToLabel(h) {
+    const hh = Math.floor(h);
+    const mm = Math.round((h - hh) * 60);
+    return `${String(hh).padStart(2, '0')}:${String(mm).padStart(2, '0')}`;
+  }
+
+  const sldAz = document.getElementById('sldAz');
+  const sldEl = document.getElementById('sldEl');
+  const sldDoy = document.getElementById('sldDoy');
+  const sldHr = document.getElementById('sldHr');
+  const sldAmp = document.getElementById('sldAmp');
+  const sldYaw = document.getElementById('sldYaw');
+  const chkMirror = document.getElementById('chkMirror');
+  const chkCaustic = document.getElementById('chkCaustic');
+  const chkNhb = document.getElementById('chkNhb');
+  const chkRays = document.getElementById('chkRays');
+
+  function syncControls() {
+    sldAz.value = state.az;
+    sldEl.value = state.el;
+    sldAmp.value = state.amp;
+    sldYaw.value = state.yaw;
+    chkMirror.checked = state.mirrorSeam;
+    chkCaustic.checked = state.caustic;
+    chkNhb.checked = state.nhb;
+    chkRays.checked = state.rays;
+    document.getElementById('valAz').textContent = `${Number(state.az).toFixed(1)}°`;
+    document.getElementById('valEl').textContent = `${Number(state.el).toFixed(1)}°`;
+    document.getElementById('valAmp').textContent = `${Number(state.amp).toFixed(2)} m`;
+    document.getElementById('valYaw').textContent = `${Number(state.yaw).toFixed(1)}°`;
+    document.getElementById('valDoy').textContent = doyToDateLabel(Number(sldDoy.value));
+    document.getElementById('valHr').textContent = hourToLabel(Number(sldHr.value));
+  }
+
+  sldAz.addEventListener('input', () => { state.az = Number(sldAz.value); syncControls(); updateSimulation(); });
+  sldEl.addEventListener('input', () => { state.el = Number(sldEl.value); syncControls(); updateSimulation(); });
+  sldAmp.addEventListener('input', () => { state.amp = Number(sldAmp.value); syncControls(); updateSimulation(); });
+  sldYaw.addEventListener('input', () => { state.yaw = Number(sldYaw.value); syncControls(); updateSimulation(); });
+  sldDoy.addEventListener('input', () => { applyLangleySolar(Number(sldDoy.value), Number(sldHr.value)); });
+  sldHr.addEventListener('input', () => { applyLangleySolar(Number(sldDoy.value), Number(sldHr.value)); });
+  chkMirror.addEventListener('change', () => { state.mirrorSeam = chkMirror.checked; updateSimulation(); });
+  chkCaustic.addEventListener('change', () => { state.caustic = chkCaustic.checked; updateSimulation(); });
+  chkNhb.addEventListener('change', () => { state.nhb = chkNhb.checked; updateSimulation(); });
+  chkRays.addEventListener('change', () => { state.rays = chkRays.checked; updateSimulation(); });
+
+  document.getElementById('btnYarL').addEventListener('click', () => {
+    state.mirrorSeam = true; state.caustic = false; state.nhb = false;
+    const uvyYar = cellUvY(true, 15, 5, CIPHER_ROWS[14].length);
+    const uvyExL = cellUvY(false, 15, 32, TABLEAU_ROWS[14].length);
+    const d = worldSPos(uvyExL.u, uvyExL.y).sub(worldSPos(uvyYar.u, uvyYar.y)).normalize();
+    state.az = ((THREE.MathUtils.radToDeg(Math.atan2(-d.x, d.z)) % 360) + 360) % 360;
+    state.el = 5.0;
+    syncControls(); updateSimulation();
+  });
+  document.getElementById('btnCaustic').addEventListener('click', () => {
+    state.mirrorSeam = true; state.caustic = true; state.nhb = false;
+    state.az = 195.0; state.el = 11.0;
+    camTarget.set(-1.3, 0.25, -0.4);
+    camYaw = 0.08; camPitch = -0.78; camDist = 6.2;
+    syncCamera(); syncControls(); updateSimulation();
+  });
+  document.getElementById('btnVFold').addEventListener('click', () => {
+    state.mirrorSeam = true; state.caustic = false; state.nhb = false;
+    state.az = 248.0; state.el = 18.0;
+    syncControls(); updateSimulation();
+  });
+  document.getElementById('btnK4Tab').addEventListener('click', () => {
+    state.mirrorSeam = true; state.caustic = false; state.nhb = false;
+    state.az = ((270.0 - state.yaw + 14.0) % 360 + 360) % 360;
+    state.el = 9.0;
+    syncControls(); updateSimulation();
+  });
+  document.getElementById('btnDunin').addEventListener('click', () => {
+    state.caustic = false; state.nhb = true; sldDoy.value = 291; sldHr.value = 16.25;
+    applyLangleySolar(291, 16.25);
+  });
+  document.getElementById('btnCamBack').addEventListener('click', () => {
+    camTarget.set(0.5, 1.4, -0.2);
+    camYaw = Math.PI - 0.25; camPitch = -0.32; camDist = 6.8;
+    syncCamera();
+  });
+  document.getElementById('btnCamTop').addEventListener('click', () => {
+    camTarget.set(0, 0.2, 0.1);
+    camYaw = 0.0; camPitch = -1.48; camDist = 8.6;
+    syncCamera();
+  });
+  document.getElementById('btnCamReset').addEventListener('click', () => {
+    camTarget.set(0.0, 1.35, 0.15);
+    camYaw = 0.32; camPitch = -0.38; camDist = 7.4;
+    syncCamera();
+  });
+
+  function resize() {
+    const rect = canvas.parentElement.getBoundingClientRect();
+    if (rect.width > 0 && rect.height > 0) {
+      renderer.setSize(rect.width, rect.height, false);
+      camera.aspect = rect.width / rect.height;
+      camera.updateProjectionMatrix();
+    }
+  }
+  window.addEventListener('resize', resize);
+  resize();
+  syncControls();
+  updateSimulation();
+
+  function animate() {
+    requestAnimationFrame(animate);
+    renderer.render(scene, camera);
+  }
+  animate();
+})();
+</script>
+</body>
+</html>
