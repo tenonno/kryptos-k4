@@ -7,7 +7,7 @@ authors:
 repository-code: "https://github.com/tenonno/kryptos-k4"
 url: "https://github.com/tenonno/kryptos-k4"
 license: MIT
-date-released: "2026-12-20"
+date-released: "2026-12-23"
 keywords:
   - kryptos
   - kryptos-k4
@@ -18,9 +18,11 @@ keywords:
   - 3d-optics
   - rust
 abstract: >-
-  Reproducible cryptanalytic research archive comprising 285 controlled experiments
-  (H01-H285 plus baseline H00) on the unsolved 97-character K4 passage of the Kryptos
+  Reproducible cryptanalytic research archive comprising 312 controlled experiments
+  (H01-H312 plus baseline H00) on the unsolved 97-character K4 passage of the Kryptos
   sculpture at CIA headquarters, including multi-threaded Rust CSP and bit-parallel
   branch-and-bound solvers, 61,730-book Project Gutenberg running-key scans, full-scale
   3D S-curve physical-optics and specular-caustic models cross-checked in Godot 4.7,
-  and exact N=98 (7x14 complete-rectangle) dropped-character proofs.
+  exact N=98 (7x14) and rule-driven null/effective-length proofs, Fleissner 4^25 and
+  2-turn 2^49 turning-grille closures, Weltzeituhr 24! x 24^3 cylinder proofs, and
+  ACA word-interrupted key / arbitrary 26! mixed-alphabet Quagmire III closures.

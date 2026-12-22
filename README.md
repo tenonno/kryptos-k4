@@ -4,9 +4,9 @@
 
 A reproducible, strictly controlled research archive investigating **K4**—the final unsolved 97-character passage on the **Kryptos** sculpture in the CIA headquarters courtyard (Langley, Virginia).
 
-Across **286 registry entries (`H00` baseline + `H01`–`H285` controlled experiments)**, this repository pairs classical cryptanalysis, multi-threaded **Rust branch-and-bound / CSP / state-DAG solvers**, corpus-scale running-key scanners (**61,730 English Project Gutenberg books** + primary historical transcripts), **full-scale 3D S-curve physical optics & specular caustics** (cross-checked in **Godot 4.7** headless 3D physics raycasting to `< 0.15 mm`), and **exact `N = 98` (`7 × 14` complete-rectangle) 1-dropped-character proofs** (`u128` 98-drop bit-parallel branch-and-bound).
+Across **313 registry entries (`H00` baseline + `H01`–`H312` controlled experiments)**, this repository pairs classical cryptanalysis, multi-threaded **Rust branch-and-bound / CSP / state-DAG solvers**, corpus-scale running-key scanners (**61,730 English Project Gutenberg books** + 41 primary historical transcripts), **full-scale 3D S-curve physical optics & specular caustics** (cross-checked in **Godot 4.7** headless 3D physics raycasting to `< 0.15 mm`), **exact `N = 98` (`7 × 14` complete-rectangle) & rule-driven null/effective-length proofs**, and **exact closures of Fleissner `10 × 10` ($4^{25}$) & `180°`/folding ($2^{49}$) grilles, Weltzeituhr 24-gon cylinders ($24! \times 24^3$), M-138-A/Chaocipher/tableau state machines, ACA word-boundary interrupted keys, and arbitrary $26!$ mixed-alphabet Quagmire III**.
 
-> **Current Bottom Line (`H00`–`H285`)**  
+> **Current Bottom Line (`H00`–`H312`)**  
 > **Unconditionally recovered unknown K4 plaintext characters: `0 / 73`.**  
 > Every investigated hypothesis is machine-classified in [`experiments/registry.json`](experiments/registry.json) so researchers can immediately distinguish **mathematically proven zero-solution closures (`exact`)** from **matched-control statistical non-identifiability (`statistical`)** and **bounded search non-detections (`heuristic_search`)**—preventing redundant searches and separating genuine structural constraints from 24-crib overfitting.
 
@@ -17,15 +17,16 @@ Across **286 registry entries (`H00` baseline + `H01`–`H285` controlled experi
 1. [Registry Summary & Evidence Taxonomy](#1-registry-summary--evidence-taxonomy)
 2. [Canonical Dataset & Physical Sculpture Geometry](#2-canonical-dataset--physical-sculpture-geometry)
 3. [Experimental Protocol & Anti-Overfitting Controls](#3-experimental-protocol--anti-overfitting-controls)
-4. [Exhaustive Map of Investigated Domains (`H00`–`H285`)](#4-exhaustive-map-of-investigated-domains-h00h285)
+4. [Exhaustive Map of Investigated Domains (`H00`–`H312`)](#4-exhaustive-map-of-investigated-domains-h00h312)
    - [4.1 Classical Polyalphabetic, Wide Transposition CSP & Fractionation](#41-classical-polyalphabetic-wide-transposition-csp--fractionation)
-   - [4.2 Double Incomplete Columnar Transposition Closure (`H125`, `H279`–`H282`)](#42-double-incomplete-columnar-transposition-closure-h125-h279h282)
+   - [4.2 Double Incomplete Columnar Transposition Closure (`H125`, `H279`–`H282`, `H287`)](#42-double-incomplete-columnar-transposition-closure-h125-h279h282-h287)
    - [4.3 Matrix / Affine Hill Ciphers & Secret Letter Bijections](#43-matrix--affine-hill-ciphers--secret-letter-bijections)
-   - [4.4 Corpus-Scale (61,730 Books) & Primary-Source Running Keys](#44-corpus-scale-61730-books--primary-source-running-keys)
+   - [4.4 Corpus-Scale (61,730 Books) & Primary-Source Running Keys (`H300`)](#44-corpus-scale-61730-books--primary-source-running-keys-h300)
    - [4.5 Engraving Error Robustness & Exact `N = 98` (`7 × 14`) Dropped-Character Proofs (`H285`)](#45-engraving-error-robustness--exact-n--98-7--14-dropped-character-proofs-h285)
    - [4.6 Full-Scale 3D S-Curve Physical Optics, Specular Caustics & `X LAYER TWO` (`H283`–`H284`)](#46-full-scale-3d-s-curve-physical-optics-specular-caustics--x-layer-two-h283h284)
    - [4.7 Crib Parity, Width-9 Progression, Digraph Couplings & Conditional Equivalences (`H143`–`H278`)](#47-crib-parity-width-9-progression-digraph-couplings--conditional-equivalences-h143h278)
    - [4.8 Statistical Baselines & Published Literature Audits](#48-statistical-baselines--published-literature-audits)
+   - [4.9 Physical Devices, Stateful/Tableau Masking, Effective-Length Nulls, Turning Grilles, Weltzeituhr 24-Gon & Arbitrary $26!$ / Word-Interrupted Closures (`H286`–`H312`)](#49-physical-devices-statefultableau-masking-effective-length-nulls-turning-grilles-weltzeituhr-24-gon--arbitrary-26--word-interrupted-closures-h286h312)
 5. [Unfalsified Frontier (What Remains Genuinely Open)](#5-unfalsified-frontier-what-remains-genuinely-open)
 6. [Repository Architecture & Guide for Non-Japanese Readers](#6-repository-architecture--guide-for-non-japanese-readers)
 7. [Quick Start, Independent Verification & 3D Simulators](#7-quick-start-independent-verification--3d-simulators)
@@ -35,16 +36,16 @@ Across **286 registry entries (`H00` baseline + `H01`–`H285` controlled experi
 
 ## 1. Registry Summary & Evidence Taxonomy
 
-All 286 entries in [`experiments/registry.json`](experiments/registry.json) carry both an outcome `status` and a strict `evidence` classification (rules defined in [`AGENTS.md`](AGENTS.md)):
+All 313 entries in [`experiments/registry.json`](experiments/registry.json) carry both an outcome `status` and a strict `evidence` classification (rules defined in [`AGENTS.md`](AGENTS.md)):
 
 | Field | Value | Count | Meaning |
 | --- | --- | ---: | --- |
-| **`evidence`** | `exact` | **172** | Exhaustive / mathematically lossless proof over the stated parameter space (`0` solutions, or exact forced-letter equivalence proof, with `0` timeouts/cutoffs). |
-| **`evidence`** | `statistical` | **73** | Out-of-sample / holdout statistical test calibrated against planted positive controls and frequency-preserving shuffle negative controls. |
-| **`evidence`** | `mixed` | **28** | Combines an `exact` algebraic/CSP domain reduction with `statistical` holdout evaluation on surviving candidates. |
-| **`evidence`** | `heuristic_search` | **9** | Bounded beam search, simulated annealing, or compute-capped exploration (non-detection does **not** constitute a mathematical exclusion). |
+| **`evidence`** | `exact` | **191** | Exhaustive / mathematically lossless proof over the stated parameter space (`0` solutions, or exact forced-letter equivalence proof, with `0` timeouts/cutoffs). |
+| **`evidence`** | `statistical` | **74** | Out-of-sample / holdout statistical test calibrated against planted positive controls and frequency-preserving shuffle negative controls. |
+| **`evidence`** | `mixed` | **35** | Combines an `exact` algebraic/CSP domain reduction with `statistical` holdout or Hungarian global-maximum evaluation on surviving candidates. |
+| **`evidence`** | `heuristic_search` | **9** | Bounded beam search, simulated annealing, or compute-capped exploration (non-detection does **not** constitute a mathematical exclusion; major SA families subsequently closed via exact proofs in `H286`–`H312`). |
 | **`evidence`** | `analysis` | **4** | Baseline statistical profiling and primary-source archival verification. |
-| **`status`** | `ruled_out` | **120** | Hypothesis family rejected across its entire specified scope. |
+| **`status`** | `ruled_out` | **147** | Hypothesis family rejected across its entire specified scope. |
 | **`status`** | `ruled_out_standalone` | **23** | Ruled out as a standalone single-stage mechanism (leaves multi-layer compositions to dedicated follow-up proofs). |
 | **`status`** | `reference` | **143** | Foundational baseline, conditional forced-letter equivalence, identifiability bound, or statistical calibration study. |
 
@@ -102,16 +103,17 @@ High-degree-of-freedom classical ciphers easily produce spurious 24/24 crib matc
 
 ---
 
-## 4. Exhaustive Map of Investigated Domains (`H00`–`H285`)
+## 4. Exhaustive Map of Investigated Domains (`H00`–`H312`)
 
 | Domain | Representative IDs | Scope & Key Scale | Outcome & Evidence |
 | --- | --- | --- | --- |
-| **Wide Single Transposition & Classical Systems** | `H01`–`H101`, `H105`, `H116`–`H120`, `H124` | Wide columnar $w=10..16$ ($2.23\times 10^{13}$), block $B=2..14$ ($4.06\times 10^{13}$), VIC staircase $w=7..10$, Nicodemus, AMSCO $w=3..16$, Myszkowski+Autokey, $132,989$ keyed Q3 ($6.53\times 10^{14}$), $5\times 5$ Bifid ($25! \times 96$ periods), dual-keyword ($7.74\times 10^{48}$) | **`0` solutions (`exact`)** |
-| **Double Incomplete Columnar Closure** | `H92`, `H125`, `H279`–`H282` | Arbitrary $(\pi_1,\pi_2) \in S_{w_1}\times S_{w_2}$ (up to $1.46\times 10^{11}$ pairs) × all 4 directions × all 3 layers (incl. middle sandwich `T1→Sub→T2`) × periodic, unknown-primer `PT/CT-Autokey` ($L=1..12$), primary RK ($w=2..14$), and heterogeneous `STD×KRYPTOS` | **`0` solutions (`exact`)** |
+| **Wide Single Transposition & Classical Systems** | `H01`–`H101`, `H105`, `H116`–`H120`, `H124`, `H295` | Wide columnar $w=10..16$ ($2.23\times 10^{13}$), block $B=2..14$ ($4.06\times 10^{13}$), VIC staircase $w=7..10$, Nicodemus, AMSCO $w=3..16$, progressive/Autokey×$w=9..14!$, $132,989$ keyed Q3 ($6.53\times 10^{14}$), $5\times 5$ Bifid ($25! \times 96$ periods), dual-keyword ($7.74\times 10^{48}$) | **`0` solutions (`exact`)** |
+| **Double Incomplete Columnar & 3-Layer Sandwiches** | `H92`, `H125`, `H279`–`H282`, `H286`–`H287`, `H297` | Arbitrary $(\pi_1,\pi_2) \in S_{w_1}\times S_{w_2}$ × all 4 directions × all 3 layers (`T1→Sub→T2`), `PolySub1→Trans(105,982)→PolySub2` ($p_1+p_2\le 21$), and reverse `Trans1→PolySub→Trans2` ($15,362^2 = 2.36\times 10^8$ pairs) | **`0` solutions (`exact` / `mixed`)** |
 | **Matrix / Invertible Affine Hill** | `H04`, `H104`, `published_matrix_followup` | Arbitrary secret $S_{26}$ bijection $2\times 2$ affine Hill & chaining modes; all $132,989^2 \times 3 = 5.306\times 10^{10}$ ordered dictionary pairs for $3\times 3$ affine Hill | **`0` solutions (`exact`)** |
-| **Gutenberg & Primary Running Keys** | `H107`–`H115`, `H121`–`H123`, `H126`–`H129` | **61,730 English Gutenberg books** (fixed tables + periodic $p\le 12$: $9.5\times 10^{12}$; arbitrary $S_{26}$: $1.716\times 10^{10}$ windows; word-initials: $2.1\times 10^{12}$); Carter Vols. 1–3 & 14 excavation diaries; Berlin docs; K0 Morse | **Fixed: `0` (`exact`); Free $S_{26}$: noise (`statistical`)** |
-| **1-Char Error & `N = 98` (`7×14`) Proofs** | `H102`, `H103`, `H106`, `H109`, `H285` | 1-char insertion/deletion/substitution on columnar & AMSCO × periodic/Autokey; **all 294 `N=98` drop hypotheses** × 6,137 K3 factor-rectangle rotations, hetero columnar, & 8 double-columnar pairs incl. exact `7×7` (`1.516\times 10^{13}$ equiv. nodes) | **`0` solutions (`exact`)** |
+| **Gutenberg, Gapped & Primary Running Keys** | `H107`–`H115`, `H121`–`H123`, `H126`–`H129`, `H300` | **61,730 English Gutenberg books**; gapped / interrupted 41 primary-source streams (2.21M chars) × **105,982 routes** × 832 shift-equations & arbitrary $S_{26}$ | **Fixed/Gapped: `0` (`exact`); Free $S_{26}$: noise (`statistical`)** |
+| **1-Char Error, `N = 98` (`7×14`) & Effective-Length Nulls** | `H102`, `H103`, `H106`, `H109`, `H285`, `H307`–`H309` | 1-char error proofs; **all 294 `N=98` drop hypotheses** (`1.516\times 10^{13}$ nodes); phantom word-space key-stepping; 6 frame-stripped composite cores (`98,96,93,92`); **all 78 rule-driven non-crib null removals** × all $25!$ `5×5` Bifid & primary RK | **`0` solutions (`exact`)** |
 | **3D S-Curve Optics, Caustics & `LAYER TWO`** | `H148`, `H283`, `H284` | Godot 4.7 `<0.145 mm` 3D mesh raycast; **20,794,967** 3D shadow-ribbon orders; **1,180,790** concave specular caustic focal-inversion orders; **21,759** diurnal solar keys; 360 3D-visual × $w=2..9!$ matrix `LAYER TWO` compositions | **`0` solutions (`exact`)** |
+| **Turning Grilles, Weltzeituhr 24-Gon, Devices & $S_{26}$ Q3** | `H288`–`H299`, `H301`–`H306`, `H310`–`H312` | Fleissner `10×10` ($4^{25}\times 16$) & `180°`/flip ($2^{49}\times 104$ = **$7.59\times 10^{16}$ grilles**); Weltzeituhr **all $24!$ faces × $24^3$ ring rotations**; M-138-A/Chaocipher/Phillips/Wheatstone; `Extra L` tableau chain & cross-keys; ACA word-interrupted & **all $26!$ Q3** × 107,490 routes | **`0` solutions (`exact`; underdetermined tails = noise `mixed`)** |
 | **Crib Parity, Width-9 & Digraph Equivalences** | `H143`–`H278` | 136 experiments testing mod-2 crib parity, width-9 progression (`36=O, 40..42=LAN`), digraph repeats (`43..44=ST`), and remote equivalence `45=H ⇔ 48=R ⇔ P[3]=P[39]=P[75]` against blind holdouts & 48-book corpora | **Conditional proofs (`exact`) + indistinguishable in blind holdouts (`statistical`)** |
 
 ---
@@ -135,7 +137,7 @@ High-degree-of-freedom classical ciphers easily produce spurious 24/24 crib matc
 
 ---
 
-### 4.2 Double Incomplete Columnar Transposition Closure (`H125`, `H279`–`H282`)
+### 4.2 Double Incomplete Columnar Transposition Closure (`H125`, `H279`–`H282`, `H287`)
 
 Motivated by K3's 2-stage transposition, K1/K2 keyword lengths (`PALIMPSEST`=10, `ABSCISSA`=8, `KRYPTOS`=7, `BERLIN`=6), and K2's `X LAYER TWO`, this series closed padding-free double incomplete columnar transposition $T_1(w_1, \pi_1) \circ T_2(w_2, \pi_2)$ over **all arbitrary permutation pairs $(\pi_1, \pi_2) \in S_{w_1} \times S_{w_2}$**, **all 4 transposition directions** (`fwd_fwd`, `inv_inv`, `fwd_inv`, `inv_fwd`), and **all 3 substitution layers**—explicitly including the middle sandwich layer **`T1 → Sub → T2`**:
 
@@ -162,7 +164,7 @@ Motivated by K3's 2-stage transposition, K1/K2 keyword lengths (`PALIMPSEST`=10,
 
 ---
 
-### 4.4 Corpus-Scale (61,730 Books) & Primary-Source Running Keys
+### 4.4 Corpus-Scale (61,730 Books) & Primary-Source Running Keys (`H300`)
 
 - **Full English Project Gutenberg Running-Key Sweep ([`H126`–`H128`](experiments/gutenberg_rk/REPORT.md), [`experiments/initials_rk/REPORT.md`](experiments/initials_rk/REPORT.md))**:
   - **`H126` (Fixed `STD` / `KRYPTOS` Tables + Periodic Superencipherment $p \le 12$)**: Rust streaming archive scanner over **61,730 English Gutenberg books** × 92 routes ($\approx 9.5 \times 10^{12}$ settings): **`0` hits (`exact`)**.
@@ -228,6 +230,23 @@ Synthesized in [`notes/anchors_20261219.md`](notes/anchors_20261219.md) and [`no
 
 ---
 
+### 4.9 Physical Devices, Stateful/Tableau Masking, Effective-Length Nulls, Turning Grilles, Weltzeituhr 24-Gon & Arbitrary $26!$ / Word-Interrupted Closures (`H286`–`H312`)
+
+To eliminate heuristic blind spots left by earlier simulated-annealing explorations (`H33D`, `H38`, `H41`, `H48`, `H55`, `H57`), 27 exact multi-threaded Rust solvers closed the remaining manual device, multi-layer tableau, effective-length null, turning-grille, and Weltzeituhr families across the deduplicated **105,982-route transposition bank**:
+
+- **3-Layer Sandwiches, Stateful Stepping, Cut-and-Paste Strips & Scrambled Plaintext Audits (`H286`–`H300`)**:
+  - `PolySub1 → Trans(105,982) → PolySub2` for $p_1 + p_2 \le 21$ ([`H286`](experiments/sandwich_medium_exact/REPORT.md)), reverse `Trans1 → PolySub(p=2..12) → Trans2` over $15,362^2 = 235,991,044$ route pairs & arbitrary per-block shift/mode resets ([`H297`](experiments/block_reset_and_rev_sandwich_exact/REPORT.md)), cut-and-paste paper strips $k = 4..16$ ([`H294`](experiments/cut_and_paste_strips_exact/REPORT.md)), progressive/Autokey × $w = 9..14!$ ([`H295`](experiments/trans_nonperiodic_autokey_prog_exact/REPORT.md)), plaintext/ciphertext-triggered irregular stepping, mod-26 carry arithmetic, & dual-key multiplexers ([`H288`](experiments/stateful_mask_trans_exact/REPORT.md), [`H290`](experiments/reverse_stateful_mux_trans_exact/REPORT.md), [`H291`](experiments/keyed_alpha_stateful_and_affine_trans_exact/REPORT.md)), outer polyalphabetic × all $25!$ Playfair/Four-Square ([`H296`](experiments/vig_digraph_5x5_exact/REPORT.md)), occurrence-consuming sculpture running-homophonic pointers ([`H298`](experiments/sculpture_running_homophonic_exact/REPORT.md)), scrambled-plaintext survivor bounds ([`H299`](experiments/scrambled_plaintext_survivor_audit/REPORT.md)), and gapped/interrupted 41-stream (2.21M-char) primary running keys ([`H300`](experiments/gapped_running_key_primary_exact/REPORT.md)): **`0` solutions (`exact` / `mixed`)**.
+- **Hand Cipher Devices & Multi-Layer Right-Tableau (`Extra L`) Operations (`H301`–`H306`)**:
+  - US Army M-138-A / Bazeries strip frames, Alberti sliding disks, & 1-rotor ([`H301`](experiments/paper_strip_m138_alberti_trans_exact/REPORT.md)); Chaocipher, dynamic MTF/swap strips, ACA Phillips 8-square, & Wheatstone 27:26 clock ([`H302`](experiments/dynamic_strip_chaocipher_phillips_trans_exact/REPORT.md)); 26-letter visual matrices, all-$26!$ `2×13` & CM-Bifid, and `Extra L` block-cascade fractionation ([`H303`](experiments/visual_matrix_26_fractionation_trans_exact/REPORT.md)); nonlinear/linear tableau chain-addition key expansion ([`H304`](experiments/tableau_chain_addition_trans_exact/REPORT.md)); 2-layer `434 = 434` (`YAR ⇔ Extra L`) cross-tableau keys ([`H305`](experiments/sculpture_two_layer_cross_key_exact/REPORT.md)); and progressive shifted-matrix / sheared-K3 key generators ([`H306`](experiments/progressive_matrix_shift_key_exact/REPORT.md)): all **`0` solutions (`exact` / `mixed`)**.
+- **Phantom Word Spaces & Effective-Length Null Removals (`H307`–`H309`)**:
+  - Invisible word spaces consuming $+1/+2$ key steps before removal ([`H307`](experiments/phantom_space_key_stepping_exact/REPORT.md)), 6 composite frame/delimiter-stripped cores (`98` with `?`, `96` head/tail-1, `93` `OBKR`-free `3×31`, `92` `5-W`-free `4×23`, [`H308`](experiments/composite_effective_length_nulls_exact/REPORT.md)), and **all 78 single & pair non-crib letter-type null removals** (`86..95` chars) × 4,608 `5×5` digraphs, **all $25! = 1.55\times 10^{25}$ `5×5` Delastelle Bifid squares**, mod-25 Q3/Autokey, and 41-stream primary RK ([`H309`](experiments/rule_driven_null_alphabet_exact/REPORT.md)): **`0` solutions (`exact`)**.
+- **Weltzeituhr 24-Gon Cylinder, Fleissner / Folding Turning Grilles & Arbitrary $26!$ / Word-Interrupted Closures (`H292`–`H293`, `H310`–`H312`)**:
+  - **Alexanderplatz Weltzeituhr (`97 = 4×24 + 1` & `96 + 1`)** ([`H292`](experiments/weltzeituhr_24facet_exact/REPORT.md), [`H310`](experiments/weltzeituhr_24gon_cylinder_exact/REPORT.md)): 61,348 physical 24-gon routes and **all $24! = 6.20\times 10^{23}$ arbitrary face permutations × all $24^3 = 13,824$ 4-ring rotations** across 1989 pre-renovation Weltzeituhr city names (`CHABAROWSK`, `MAGADAN`, `SACHALIN`, etc.), Autokey, 41-stream RK, and $p \le 6$ (`0` solutions; $p=6..8$ tail audited via exact `24×24` Hungarian global maximum = noise).
+  - **Fleissner `10×10` 4-Turn ($4^{25} \approx 1.13\times 10^{15}$) & `180°`/H-Flip/V-Flip 2-Turn ($2^{49} \approx 5.63\times 10^{14}$) Stencils** ([`H293`](experiments/fleissner_turning_grille_exact/REPORT.md), [`H311`](experiments/fleissner_2turn_folding_autokey_rk_exact/REPORT.md)): Exact concentric onion-peeling frontier & 50-bit single-register DP over **$7.59\times 10^{16}$ (75.9 quadrillion) grilles** (including all 98 single dead-cell sites `dead_pos = 0..97`, 3-pinhole/misspelling/`YAR` patterns, `Grille → CT-Autokey` $L \le 12$, and all 41 primary RK streams in both orders): **strictly `0` solutions (`exact`)**.
+  - **ACA Word-Boundary Interrupted Keys & Arbitrary $26! = 4.03\times 10^{26}$ Mixed-Alphabet Quagmire III** ([`H312`](experiments/word_interrupted_key_and_s26_q3_exact/REPORT.md)): Exact $\mathbb{Z}_{26} \cong \mathbb{Z}_2 \times \mathbb{Z}_{13}$ cycle-RREF + disjoint bitmask component packing across 107,490 routes (closing `H41` Frontier A & B: `0` solutions across all word-interrupted keys incl. unbounded non-periodic phrase keys $p = \infty$ and all $26!$ Q3 for $p = 2..4$; `26×26` Hungarian global-max audit confirms $p=5..6$ tail is beaten by 7/10 shuffles).
+
+---
+
 ## 5. Unfalsified Frontier (What Remains Genuinely Open)
 
 Researchers looking to build on this archive without duplicating proven-empty territory should focus on the following **unfalsified regions**:
@@ -257,8 +276,8 @@ kryptos-k4/
 │   ├── ciphers.py              # Vigenère, Beaufort, Variant Beaufort, Autokey, Quagmire III primitives
 │   ├── stats.py                # Friedman IoC, periodic IoC, chi-squared, monogram log-likelihood, autocorrelation
 │   └── registry.py             # Programmatic loader/updater for experiments/registry.json
-├── experiments/                # All 285 experimental directories/scripts + master ledger
-│   ├── registry.json           # Master structured index of H00..H285 (status, evidence, crib_best, script, tags)
+├── experiments/                # All 312 experimental directories/scripts + master ledger
+│   ├── registry.json           # Master structured index of H00..H312 (status, evidence, crib_best, script, tags)
 │   └── <experiment_name>/      # Standard per-experiment reproducible bundle:
 │       ├── SPEC.md             # Pre-registered scope, predicted positions, holdout protocol, and thread budget
 │       ├── run_experiment.py   # Driver script (compiles any local *.rs solver into OS temp dir, runs controls)
@@ -279,7 +298,7 @@ kryptos-k4/
 
 ### Querying `experiments/registry.json` Programmatically (Python)
 
-You can filter and inspect all 286 entries in English without reading Japanese prose:
+You can filter and inspect all 313 entries in English without reading Japanese prose:
 
 ```python
 import json
