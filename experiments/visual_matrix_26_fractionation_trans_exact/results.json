@@ -1,0 +1,301 @@
+{
+  "experiment_id": "H303",
+  "title": "Exact Verification of 26-Letter Visual Matrix Digraphs (Playfair/Two-Square/Four-Square), 2x13 26! & CM-Bifid, and Extra-L Tableau Cascade x 105,982 Routes",
+  "elapsed_sec": 14.454,
+  "threads": 6,
+  "oracle_checks_passed": 5302,
+  "n_routes": 105982,
+  "n_digraph_tables": 4608,
+  "n_bifid_schedules": 120,
+  "n_cascade_schemes": 5720,
+  "k4": {
+    "id": "K4",
+    "a1_playfair_26_hits": 0,
+    "a2_twosquare_26_hits": 0,
+    "a3_foursquare_26_hits": 0,
+    "a_holdout_bc_hits": 0,
+    "a_holdout_best_ene": 0,
+    "b1_bifid_2x13_26fact_hits": 0,
+    "b2_cmbifid_fixed_pairs_hits": 0,
+    "b2_cmbifid_any_26fact_pair_survivors": 16,
+    "c_tableau_cascade_hits": 0,
+    "c_holdout_bc_hits": 0,
+    "c_holdout_best_ene": 0,
+    "best_a": null,
+    "best_b": null,
+    "best_c": null
+  },
+  "positive_controls": [
+    {
+      "id": "pos_A1_1_playfair_6x5_sub_trans",
+      "kind": "A1",
+      "detected": true,
+      "exact_97_recovered": true,
+      "holdout_ene_hits": null,
+      "best_witness": {
+        "family": "PartA1_Playfair26_SubTrans",
+        "desc": "A/SubTrans/PF/6x5/STD_PALIMPSEST/br0/s1_rem0/rt=col_w7_5062314",
+        "key_spec": "digraph=PF/6x5/STD_PALIMPSEST/br0;pair=s1_rem0;order=SubTrans",
+        "ene_hits": 13,
+        "bc_hits": 11,
+        "unk_ll": -188.550983,
+        "pt": "ASPULLEDOUTBYTHEROOTSEASTNORTHEASTEDATHERANDMRPHILLIPSGLAREDSOSBERLINCLOCKUBYBEGANTOCRYGILBERTHAD"
+      }
+    },
+    {
+      "id": "pos_A1_2_seriated_playfair_s5_2x13_trans_sub",
+      "kind": "A1",
+      "detected": true,
+      "exact_97_recovered": true,
+      "holdout_ene_hits": null,
+      "best_witness": {
+        "family": "PartA1_Playfair26_TransSub",
+        "desc": "A/TransSub/PF/2x13/KRYPTOS/br0/s5_rem96/rt=amsco_w5_s2_seq_04132",
+        "key_spec": "digraph=PF/2x13/KRYPTOS/br0;pair=s5_rem96;order=TransSub",
+        "ene_hits": 13,
+        "bc_hits": 11,
+        "unk_ll": -184.166731,
+        "pt": "RSKIRTSISHALLFEELTHATEASTNORTHEASTTOTHEMANDBEVERYDIGNIFIEDITWONBERLINCLOCKLIEVEINFAIRIESTHENIMAFR"
+      }
+    },
+    {
+      "id": "pos_A2_1_twosquare_6x5_H_sub_trans",
+      "kind": "A2",
+      "detected": true,
+      "exact_97_recovered": true,
+      "holdout_ene_hits": null,
+      "best_witness": {
+        "family": "PartA2_TwoSquare26_SubTrans",
+        "desc": "A/SubTrans/2SQ/6x5/H/STD_PALIMPSEST/STD_ABSCISSA/s1_rem96/rt=kwcol_PLAINTEXT_9",
+        "key_spec": "digraph=2SQ/6x5/H/STD_PALIMPSEST/STD_ABSCISSA;pair=s1_rem96;order=SubTrans",
+        "ene_hits": 13,
+        "bc_hits": 11,
+        "unk_ll": -179.161883,
+        "pt": "HEGRASSWASSOTHICKANDSEASTNORTHEASTOOKEDASIFTHEYHADNOROOMTOBREATBERLINCLOCKLACEFORTHEMIDONTEVENKNO"
+      }
+    },
+    {
+      "id": "pos_A2_2_twosquare_2x13_V_trans_sub",
+      "kind": "A2",
+      "detected": true,
+      "exact_97_recovered": true,
+      "holdout_ene_hits": null,
+      "best_witness": {
+        "family": "PartA2_TwoSquare26_TransSub",
+        "desc": "A/TransSub/2SQ/2x13/V/KRYPTOS/STD_BERLINCLOCK/s1_rem0/rt=spiral_ccw_rev_w3_inv",
+        "key_spec": "digraph=2SQ/2x13/V/KRYPTOS/STD_BERLINCLOCK;pair=s1_rem0;order=TransSub",
+        "ene_hits": 13,
+        "bc_hits": 11,
+        "unk_ll": -189.291776,
+        "pt": "HOWBEENLEDINTOAPPEARIEASTNORTHEASTETINGORDINARILYHEWASVERYFIXEDBERLINCLOCKHECALLEDAGENPRAYERMEETI"
+      }
+    },
+    {
+      "id": "pos_A3_1_foursquare_6x5_sub_trans_holdout",
+      "kind": "A3_hold",
+      "detected": true,
+      "exact_97_recovered": true,
+      "holdout_ene_hits": 13,
+      "best_witness": {
+        "family": "PartA3_FourSquare26_SubTrans",
+        "desc": "A/SubTrans/4SQ/6x5/KRYPTOS/STD_PALIMPSEST/STD_ABSCISSA/KRYPTOS/s1_rem96/rt=col_w8_74261530",
+        "key_spec": "digraph=4SQ/6x5/KRYPTOS/STD_PALIMPSEST/STD_ABSCISSA/KRYPTOS;pair=s1_rem96;order=SubTrans",
+        "ene_hits": 13,
+        "bc_hits": 11,
+        "unk_ll": -184.152693,
+        "pt": "ATPAIDNOHEEDTOHISDOLEEASTNORTHEASTCHESHEWASRUNNINGHEREANDTHEREOBERLINCLOCKINSPECTINGROOMSANDCUPBO"
+      }
+    },
+    {
+      "id": "pos_A3_2_foursquare_5x6_trans_sub",
+      "kind": "A3",
+      "detected": true,
+      "exact_97_recovered": true,
+      "holdout_ene_hits": null,
+      "best_witness": {
+        "family": "PartA3_FourSquare26_TransSub",
+        "desc": "A/TransSub/4SQ/5x6/STD/STD_EASTNORTHEAST/STD_SANBORN/STD/s1_rem0/rt=rail_r22_o18",
+        "key_spec": "digraph=4SQ/5x6/STD/STD_EASTNORTHEAST/STD_SANBORN/STD;pair=s1_rem0;order=TransSub",
+        "ene_hits": 13,
+        "bc_hits": 11,
+        "unk_ll": -183.076282,
+        "pt": "DMIRATIONTOADAGAINTOAEASTNORTHEASTOUTONTHETOPWHOWASITGOTTHEMTOGBERLINCLOCKWHOMANAGEDTOGETONTHEFRO"
+      }
+    },
+    {
+      "id": "pos_B1_bifid_2x13_rand26fact_sub_trans",
+      "kind": "B1",
+      "detected": true,
+      "exact_97_recovered": false,
+      "holdout_ene_hits": null,
+      "best_witness": {
+        "family": "PartB1_Bifid2x13_26Fact_SubTrans",
+        "desc": "B1/SubTrans/2x13_26Fact/B7_shift_col1/rt=col_w7_0314625_inv",
+        "key_spec": "grid2x13=RPZOKNSMTUVXYBCEHWLQADFGIJ;sched=B7_shift_col1;order=SubTrans",
+        "ene_hits": 13,
+        "bc_hits": 11,
+        "unk_ll": -289.968014,
+        "pt": "EABTPEYERCROWPEYERTHEEASTNORTHEASTSJLWAMSTHXSTHAYHESFGNJLLZVHISBERLINCLOCKERTHEMWHISPERZVJNVIAYHZ"
+      }
+    },
+    {
+      "id": "pos_B2_cmbifid_2x13_trans_sub",
+      "kind": "B2",
+      "detected": true,
+      "exact_97_recovered": true,
+      "holdout_ene_hits": null,
+      "best_witness": {
+        "family": "PartB2_CMBifid_TransSub",
+        "desc": "B2/TransSub/2x13/STD_PALIMPSEST/KRYPTOS/B9_rev_col/rt=mysz_w6_001220_inv",
+        "key_spec": "geom=2x13;s1=STD_PALIMPSEST;s2=KRYPTOS;sched=B9_rev_col;order=TransSub",
+        "ene_hits": 13,
+        "bc_hits": 11,
+        "unk_ll": -176.788179,
+        "pt": "HOOKORMETHISTIMEHEHADEASTNORTHEASTHATHENOWWENTONTICKINGWITHOUTKBERLINCLOCKEWASDOINGITHADHEKNOWNHE"
+      }
+    },
+    {
+      "id": "pos_C1_extral_tableau_cascade_B6_holdout",
+      "kind": "C_hold",
+      "detected": true,
+      "exact_97_recovered": true,
+      "holdout_ene_hits": 13,
+      "best_witness": {
+        "family": "PartC_TableauCascade_SubTrans",
+        "desc": "C/SubTrans/ExtraL_RightEdge/RowSTD_ScanBody/B=6/fwd/rt=col_w6_430521",
+        "key_spec": "op=ExtraL_RightEdge/RowSTD_ScanBody;B=6;dir=fwd;order=SubTrans",
+        "ene_hits": 13,
+        "bc_hits": 11,
+        "unk_ll": -190.122169,
+        "pt": "THESCARECROWTHELIONWAEASTNORTHEASTRADEFORONESOCOWARDLYBUTLETUSGBERLINCLOCKIEDTHESLEEPINGGIRLTOAPR"
+      }
+    },
+    {
+      "id": "pos_C2_full97_tableau_cascade_trans_sub",
+      "kind": "C",
+      "detected": true,
+      "exact_97_recovered": true,
+      "holdout_ene_hits": null,
+      "best_witness": {
+        "family": "PartC_TableauCascade_TransSub",
+        "desc": "C/TransSub/Tab_KRYPTOS/RowSTD_ScanBody/B=97/rev/rt=row_boust_w30_s1",
+        "key_spec": "op=Tab_KRYPTOS/RowSTD_ScanBody;B=97;dir=rev;order=TransSub",
+        "ene_hits": 13,
+        "bc_hits": 11,
+        "unk_ll": -184.780631,
+        "pt": "INTOPROPERSHAPETHEGIREASTNORTHEASTTLYTOGETHERFIRSTTHEREWASASTRIBERLINCLOCKENSILKTHENASTRIPOFDARKG"
+      }
+    }
+  ],
+  "negative_shuffles": {
+    "count": 10,
+    "a1_playfair_26_hits": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "a2_twosquare_26_hits": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "a3_foursquare_26_hits": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "a_holdout_best_ene": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "b1_bifid_2x13_26fact_hits": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "b2_cmbifid_fixed_pairs_hits": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "b2_cmbifid_any_26fact_pair_survivors": [
+      18,
+      15,
+      6,
+      13,
+      13,
+      137,
+      20,
+      24,
+      26,
+      6
+    ],
+    "c_tableau_cascade_hits": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "c_holdout_best_ene": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  }
+}

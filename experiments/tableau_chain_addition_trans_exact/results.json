@@ -1,0 +1,274 @@
+{
+  "experiment_id": "H304",
+  "title": "Exact Verification of Sculpture-Tableau Non-Linear & Linear Chain-Addition Key Expansion (Tableau-Gromark) x 105,982 Routes",
+  "elapsed_sec": 15.323,
+  "threads": 6,
+  "oracle_checks_passed": 260,
+  "n_routes": 105982,
+  "n_key_bank": 171411,
+  "n_alpha_long_seeds": 1779,
+  "n_digit_long_seeds": 63,
+  "k4": {
+    "id": "K4",
+    "a_sub_trans_nl_L2_13_hits": 0,
+    "a_sub_trans_lin_L2_13_hits": 0,
+    "a_holdout_L2_7_bc_hits": 8,
+    "a_holdout_L2_7_best_ene": 0,
+    "b_trans_sub_short_all26_2_3_hits": 0,
+    "b_anomaly_bank_both_orders_hits": 0,
+    "c_base10_sub_trans_L2_13_hits": 0,
+    "c_base10_trans_sub_hits": 0,
+    "best_a": null,
+    "best_b": null,
+    "best_c": null
+  },
+  "positive_controls": [
+    {
+      "id": "pos_A1_nl_std2kry_XKLE_sub_trans",
+      "kind": "A_nl",
+      "detected": true,
+      "exact_97_recovered": true,
+      "holdout_ene_hits": null,
+      "best_witness": {
+        "family": "PartA_NonlinearTableauChain_SubTrans",
+        "desc": "A/SubTrans/NL_STD_to_KRY_sum/L=4/seed=XKLE/KRY_KRY_STD_Vig/rt=col_w7_6105324",
+        "key_spec": "rule=NL_STD_to_KRY_sum;seed=XKLE;model=KRY_KRY_STD_Vig;order=SubTrans;base=26",
+        "ene_hits": 13,
+        "bc_hits": 11,
+        "unk_ll": -188.550983,
+        "pt": "ASPULLEDOUTBYTHEROOTSEASTNORTHEASTEDATHERANDMRPHILLIPSGLAREDSOSBERLINCLOCKUBYBEGANTOCRYGILBERTHAD"
+      }
+    },
+    {
+      "id": "pos_A2_nl_randL7_sub_trans_holdout",
+      "kind": "A_hold",
+      "detected": true,
+      "exact_97_recovered": true,
+      "holdout_ene_hits": 13,
+      "best_witness": {
+        "family": "PartA_NonlinearTableauChain_SubTrans",
+        "desc": "A/SubTrans/NL_STD_to_KRY_sum/L=7/seed=HTPZOJR/KRY_STD_KRY_Beau/rt=amsco_w5_s2_seq_42130_inv",
+        "key_spec": "rule=NL_STD_to_KRY_sum;seed=HTPZOJR;model=KRY_STD_KRY_Beau;order=SubTrans;base=26",
+        "ene_hits": 13,
+        "bc_hits": 11,
+        "unk_ll": -184.166731,
+        "pt": "RSKIRTSISHALLFEELTHATEASTNORTHEASTTOTHEMANDBEVERYDIGNIFIEDITWONBERLINCLOCKLIEVEINFAIRIESTHENIMAFR"
+      }
+    },
+    {
+      "id": "pos_A3_nl_scan_randL11_sub_trans",
+      "kind": "A_nl",
+      "detected": true,
+      "exact_97_recovered": true,
+      "holdout_ene_hits": null,
+      "best_witness": {
+        "family": "PartA_NonlinearTableauChain_SubTrans",
+        "desc": "A/SubTrans/NL_STD_scan_KRY_diff1/L=11/seed=VOZRXJHWUCF/STD_KRY_STD_Vig/rt=kwcol_GRADOBJEKT_10_inv",
+        "key_spec": "rule=NL_STD_scan_KRY_diff1;seed=VOZRXJHWUCF;model=STD_KRY_STD_Vig;order=SubTrans;base=26",
+        "ene_hits": 13,
+        "bc_hits": 11,
+        "unk_ll": -179.161883,
+        "pt": "HEGRASSWASSOTHICKANDSEASTNORTHEASTOOKEDASIFTHEYHADNOROOMTOBREATBERLINCLOCKLACEFORTHEMIDONTEVENKNO"
+      }
+    },
+    {
+      "id": "pos_A4_nl_extral_randL5_sub_trans",
+      "kind": "A_nl",
+      "detected": true,
+      "exact_97_recovered": true,
+      "holdout_ene_hits": null,
+      "best_witness": {
+        "family": "PartA_NonlinearTableauChain_SubTrans",
+        "desc": "A/SubTrans/NL_ExtraL_sum/L=5/seed=GBINW/KRY_KRY_KRY_Vig/rt=spiral_ccw_rev_w22_inv",
+        "key_spec": "rule=NL_ExtraL_sum;seed=GBINW;model=KRY_KRY_KRY_Vig;order=SubTrans;base=26",
+        "ene_hits": 13,
+        "bc_hits": 11,
+        "unk_ll": -189.291776,
+        "pt": "HOWBEENLEDINTOAPPEARIEASTNORTHEASTETINGORDINARILYHEWASVERYFIXEDBERLINCLOCKHECALLEDAGENPRAYERMEETI"
+      }
+    },
+    {
+      "id": "pos_A5_lin_randL9_sub_trans",
+      "kind": "A_lin",
+      "detected": true,
+      "exact_97_recovered": true,
+      "holdout_ene_hits": null,
+      "best_witness": {
+        "family": "PartA_LinearChain_SubTrans",
+        "desc": "A/SubTrans/LIN_STD_sum/L=9/seed=JDMKEAIHV/KRY_KRY_KRY_Beau/rt=col_w8_65203174",
+        "key_spec": "rule=LIN_STD_sum;seed=JDMKEAIHV;model=KRY_KRY_KRY_Beau;order=SubTrans;base=26",
+        "ene_hits": 13,
+        "bc_hits": 11,
+        "unk_ll": -184.152693,
+        "pt": "ATPAIDNOHEEDTOHISDOLEEASTNORTHEASTCHESHEWASRUNNINGHEREANDTHEREOBERLINCLOCKINSPECTINGROOMSANDCUPBO"
+      }
+    },
+    {
+      "id": "pos_B1_trans_sub_YAR_nl",
+      "kind": "B_short",
+      "detected": true,
+      "exact_97_recovered": true,
+      "holdout_ene_hits": null,
+      "best_witness": {
+        "family": "PartB_TableauChain_TransSub",
+        "desc": "B/TransSub/NL_STD_to_KRY_sum/L=3/seed=YAR/KRY_KRY_STD_Vig/rt=rail_r22_o26",
+        "key_spec": "rule=NL_STD_to_KRY_sum;seed=YAR;model=KRY_KRY_STD_Vig;order=TransSub;base=26",
+        "ene_hits": 13,
+        "bc_hits": 11,
+        "unk_ll": -183.076282,
+        "pt": "DMIRATIONTOADAGAINTOAEASTNORTHEASTOUTONTHETOPWHOWASITGOTTHEMTOGBERLINCLOCKWHOMANAGEDTOGETONTHEFRO"
+      }
+    },
+    {
+      "id": "pos_B2_trans_sub_CHBR_extral_scan",
+      "kind": "B_anom",
+      "detected": true,
+      "exact_97_recovered": true,
+      "holdout_ene_hits": null,
+      "best_witness": {
+        "family": "PartB_TableauChain_TransSub",
+        "desc": "B/TransSub/NL_ExtraL_scan/L=4/seed=CHBR/STD_STD_KRY_Beau/rt=mysz_w6_010234",
+        "key_spec": "rule=NL_ExtraL_scan;seed=CHBR;model=STD_STD_KRY_Beau;order=TransSub;base=26",
+        "ene_hits": 13,
+        "bc_hits": 11,
+        "unk_ll": -170.202471,
+        "pt": "EARDPETERCROWPETERTHEEASTNORTHEASTSALWAYSTHUSTHATHESIGNALLEDHISBERLINCLOCKERTHEYWHISPEREDANDGATHE"
+      }
+    },
+    {
+      "id": "pos_B3_longL14_ALEXANDERPLATZ_sub_trans",
+      "kind": "B_anom",
+      "detected": true,
+      "exact_97_recovered": true,
+      "holdout_ene_hits": null,
+      "best_witness": {
+        "family": "PartB_TableauChain_LongSeed_SubTrans",
+        "desc": "B/SubTrans/NL_KRY_to_STD_sum/L=14/seed=ALEXANDERPLATZ/KRY_STD_STD_Vig/rt=col_w6_305142",
+        "key_spec": "rule=NL_KRY_to_STD_sum;seed=ALEXANDERPLATZ;model=KRY_STD_STD_Vig;order=SubTrans;base=26",
+        "ene_hits": 13,
+        "bc_hits": 11,
+        "unk_ll": -176.788179,
+        "pt": "HOOKORMETHISTIMEHEHADEASTNORTHEASTHATHENOWWENTONTICKINGWITHOUTKBERLINCLOCKEWASDOINGITHADHEKNOWNHE"
+      }
+    },
+    {
+      "id": "pos_C1_base10_randL8_sub_trans",
+      "kind": "C_sub",
+      "detected": true,
+      "exact_97_recovered": true,
+      "holdout_ene_hits": null,
+      "best_witness": {
+        "family": "PartC_Base10Gromark_SubTrans",
+        "desc": "C/SubTrans/Base10/L=8/seed=63238850/KRY_KRY_STD_Vig/rt=col_w7_5064132_inv",
+        "key_spec": "rule=Base10;seed=63238850;model=KRY_KRY_STD_Vig;order=SubTrans;base=10",
+        "ene_hits": 13,
+        "bc_hits": 11,
+        "unk_ll": -190.122169,
+        "pt": "THESCARECROWTHELIONWAEASTNORTHEASTRADEFORONESOCOWARDLYBUTLETUSGBERLINCLOCKIEDTHESLEEPINGGIRLTOAPR"
+      }
+    },
+    {
+      "id": "pos_C2_base10_385765_trans_sub",
+      "kind": "C_trans",
+      "detected": true,
+      "exact_97_recovered": true,
+      "holdout_ene_hits": null,
+      "best_witness": {
+        "family": "PartC_Base10Gromark_TransSub",
+        "desc": "C/TransSub/Base10/L=6/seed=385765/KRY_KRY_STD_Beau/rt=row_boust_w19_s0",
+        "key_spec": "rule=Base10;seed=385765;model=KRY_KRY_STD_Beau;order=TransSub;base=10",
+        "ene_hits": 13,
+        "bc_hits": 11,
+        "unk_ll": -184.780631,
+        "pt": "INTOPROPERSHAPETHEGIREASTNORTHEASTTLYTOGETHERFIRSTTHEREWASASTRIBERLINCLOCKENSILKTHENASTRIPOFDARKG"
+      }
+    }
+  ],
+  "negative_shuffles": {
+    "count": 10,
+    "a_sub_trans_nl_L2_13_hits": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "a_sub_trans_lin_L2_13_hits": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "a_holdout_L2_7_best_ene": [
+      2,
+      2,
+      2,
+      2,
+      2,
+      1,
+      1,
+      4,
+      1,
+      2
+    ],
+    "b_trans_sub_short_all26_2_3_hits": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "b_anomaly_bank_both_orders_hits": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "c_base10_sub_trans_L2_13_hits": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "c_base10_trans_sub_hits": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  }
+}

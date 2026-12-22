@@ -1,0 +1,818 @@
+{
+  "experiment_id": "H294",
+  "title": "Cut-and-Paste Paper Strips (Equal k=4..16, Arbitrary Var k=4..5, Physical 24) Exact Verification",
+  "elapsed_sec": 91.371,
+  "rust_solver_sec": 89.2387,
+  "threads": 6,
+  "oracle_checks_passed": 18,
+  "reencryption_candidates_verified": 66,
+  "physical_cuts_catalog": {
+    "count": 24,
+    "sha16": "a8c7dbae48dc3a8b",
+    "items": [
+      {
+        "name": "phys_panel_4row",
+        "cuts": [
+          0,
+          4,
+          35,
+          66,
+          97
+        ]
+      },
+      {
+        "name": "phys_panel_4row_rev",
+        "cuts": [
+          0,
+          31,
+          62,
+          93,
+          97
+        ]
+      },
+      {
+        "name": "phys_panel_halfA_k7",
+        "cuts": [
+          0,
+          4,
+          19,
+          35,
+          50,
+          66,
+          81,
+          97
+        ]
+      },
+      {
+        "name": "phys_panel_halfB_k7",
+        "cuts": [
+          0,
+          4,
+          20,
+          35,
+          51,
+          66,
+          82,
+          97
+        ]
+      },
+      {
+        "name": "phys_panel_half_rev_k7",
+        "cuts": [
+          0,
+          15,
+          31,
+          46,
+          62,
+          77,
+          93,
+          97
+        ]
+      },
+      {
+        "name": "phys_panel_thirdA_k10",
+        "cuts": [
+          0,
+          4,
+          14,
+          24,
+          35,
+          45,
+          55,
+          66,
+          76,
+          86,
+          97
+        ]
+      },
+      {
+        "name": "phys_panel_third_rev_k10",
+        "cuts": [
+          0,
+          10,
+          20,
+          31,
+          41,
+          51,
+          62,
+          72,
+          82,
+          93,
+          97
+        ]
+      },
+      {
+        "name": "phys_panel_qtr_k13",
+        "cuts": [
+          0,
+          4,
+          12,
+          20,
+          28,
+          35,
+          43,
+          51,
+          59,
+          66,
+          74,
+          82,
+          90,
+          97
+        ]
+      },
+      {
+        "name": "phys_4x24_plus1_k5",
+        "cuts": [
+          0,
+          24,
+          48,
+          72,
+          96,
+          97
+        ]
+      },
+      {
+        "name": "phys_1_plus_4x24_k5",
+        "cuts": [
+          0,
+          1,
+          25,
+          49,
+          73,
+          97
+        ]
+      },
+      {
+        "name": "phys_8x12_plus1_k9",
+        "cuts": [
+          0,
+          12,
+          24,
+          36,
+          48,
+          60,
+          72,
+          84,
+          96,
+          97
+        ]
+      },
+      {
+        "name": "phys_1_plus_8x12_k9",
+        "cuts": [
+          0,
+          1,
+          13,
+          25,
+          37,
+          49,
+          61,
+          73,
+          85,
+          97
+        ]
+      },
+      {
+        "name": "phys_12x8_plus1_k13",
+        "cuts": [
+          0,
+          8,
+          16,
+          24,
+          32,
+          40,
+          48,
+          56,
+          64,
+          72,
+          80,
+          88,
+          96,
+          97
+        ]
+      },
+      {
+        "name": "phys_1_plus_12x8_k13",
+        "cuts": [
+          0,
+          1,
+          9,
+          17,
+          25,
+          33,
+          41,
+          49,
+          57,
+          65,
+          73,
+          81,
+          89,
+          97
+        ]
+      },
+      {
+        "name": "phys_7x14_topshort_k7",
+        "cuts": [
+          0,
+          13,
+          27,
+          41,
+          55,
+          69,
+          83,
+          97
+        ]
+      },
+      {
+        "name": "phys_14x7_topshort_k14",
+        "cuts": [
+          0,
+          6,
+          13,
+          20,
+          27,
+          34,
+          41,
+          48,
+          55,
+          62,
+          69,
+          76,
+          83,
+          90,
+          97
+        ]
+      },
+      {
+        "name": "phys_10x10_botshort_k10",
+        "cuts": [
+          0,
+          10,
+          20,
+          30,
+          40,
+          50,
+          60,
+          70,
+          80,
+          90,
+          97
+        ]
+      },
+      {
+        "name": "phys_10x10_topshort_k10",
+        "cuts": [
+          0,
+          7,
+          17,
+          27,
+          37,
+          47,
+          57,
+          67,
+          77,
+          87,
+          97
+        ]
+      },
+      {
+        "name": "phys_9x11_botshort_k9",
+        "cuts": [
+          0,
+          11,
+          22,
+          33,
+          44,
+          55,
+          66,
+          77,
+          88,
+          97
+        ]
+      },
+      {
+        "name": "phys_9x11_topshort_k9",
+        "cuts": [
+          0,
+          9,
+          20,
+          31,
+          42,
+          53,
+          64,
+          75,
+          86,
+          97
+        ]
+      },
+      {
+        "name": "phys_11x9_botshort_k11",
+        "cuts": [
+          0,
+          9,
+          18,
+          27,
+          36,
+          45,
+          54,
+          63,
+          72,
+          81,
+          90,
+          97
+        ]
+      },
+      {
+        "name": "phys_5x20_botshort_k5",
+        "cuts": [
+          0,
+          20,
+          40,
+          60,
+          80,
+          97
+        ]
+      },
+      {
+        "name": "phys_6x16_plus1_k7",
+        "cuts": [
+          0,
+          16,
+          32,
+          48,
+          64,
+          80,
+          96,
+          97
+        ]
+      },
+      {
+        "name": "phys_crib_5blocks_k5",
+        "cuts": [
+          0,
+          21,
+          34,
+          63,
+          74,
+          97
+        ]
+      }
+    ]
+  },
+  "k4": {
+    "a1_equal_fwd_k4_16_by_p_1_to_14": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "a1_equal_fwd_total": 0,
+    "a1_holdout_bc_p2_to_5_sat": 0,
+    "a1_holdout_best": null,
+    "a2_equal_rev_k4_14_by_p_1_to_12": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "a2_equal_rev_total": 0,
+    "part_a_top": [],
+    "b1_var4_min2_fwd_by_p_1_to_12": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "b1_var4_min2_fwd_total": 0,
+    "b1_var4_min2_rev_by_p_1_to_10": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "b1_var4_min2_rev_total": 0,
+    "b1_var5_min6_fwd_by_p_1_to_10": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "b1_var5_min6_fwd_total": 0,
+    "b1_var5_min6_rev_by_p_1_to_8": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "b1_var5_min6_rev_total": 0,
+    "b2_phys24_fwd_by_p_1_to_14": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "b2_phys24_fwd_total": 0,
+    "b2_phys24_rev_by_p_1_to_12": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "b2_phys24_rev_total": 0,
+    "part_b_top": []
+  },
+  "positive_controls": {
+    "total": 12,
+    "detected": 12,
+    "exact_pt_top1": 4,
+    "records": [
+      {
+        "id": "pos_A1_eq_k9_fwd_st_p3",
+        "sub_part": "A1",
+        "k": 9,
+        "p": 3,
+        "direction": "fwd",
+        "layer_order": "Sub->Strips",
+        "alpha": "STD",
+        "mode": "Vig",
+        "sat_count_at_planted_p": 1,
+        "detected": true,
+        "exact_pt_top1": false,
+        "exact_pt_in_top": false,
+        "holdout_ene_hits": 0,
+        "top1_unk_ll": -212.142455
+      },
+      {
+        "id": "pos_A2_eq_k11_inv_ts_p4",
+        "sub_part": "A1",
+        "k": 11,
+        "p": 4,
+        "direction": "inv",
+        "layer_order": "Strips->Sub",
+        "alpha": "KRYPTOS",
+        "mode": "Beau",
+        "sat_count_at_planted_p": 1,
+        "detected": true,
+        "exact_pt_top1": false,
+        "exact_pt_in_top": false,
+        "holdout_ene_hits": 0,
+        "top1_unk_ll": -179.722608
+      },
+      {
+        "id": "pos_A3_eq_k16_fwd_st_p13",
+        "sub_part": "A1",
+        "k": 16,
+        "p": 13,
+        "direction": "fwd",
+        "layer_order": "Sub->Strips",
+        "alpha": "STD",
+        "mode": "Var",
+        "sat_count_at_planted_p": 4,
+        "detected": true,
+        "exact_pt_top1": false,
+        "exact_pt_in_top": false,
+        "holdout_ene_hits": null,
+        "top1_unk_ll": -182.429946
+      },
+      {
+        "id": "pos_A4_eqrev_k9_inv_st_p8",
+        "sub_part": "A2",
+        "k": 9,
+        "p": 8,
+        "direction": "inv",
+        "layer_order": "Sub->Strips",
+        "alpha": "KRYPTOS",
+        "mode": "Vig",
+        "sat_count_at_planted_p": 1,
+        "detected": true,
+        "exact_pt_top1": false,
+        "exact_pt_in_top": false,
+        "holdout_ene_hits": null,
+        "top1_unk_ll": -225.140694
+      },
+      {
+        "id": "pos_A5_eqrev_k12_fwd_ts_p10",
+        "sub_part": "A2",
+        "k": 12,
+        "p": 10,
+        "direction": "fwd",
+        "layer_order": "Strips->Sub",
+        "alpha": "STD",
+        "mode": "Beau",
+        "sat_count_at_planted_p": 2,
+        "detected": true,
+        "exact_pt_top1": false,
+        "exact_pt_in_top": false,
+        "holdout_ene_hits": null,
+        "top1_unk_ll": -183.647114
+      },
+      {
+        "id": "pos_A6_eqrev_k14_inv_st_p11",
+        "sub_part": "A2",
+        "k": 14,
+        "p": 11,
+        "direction": "inv",
+        "layer_order": "Sub->Strips",
+        "alpha": "KRYPTOS",
+        "mode": "Var",
+        "sat_count_at_planted_p": 1,
+        "detected": true,
+        "exact_pt_top1": false,
+        "exact_pt_in_top": false,
+        "holdout_ene_hits": null,
+        "top1_unk_ll": -235.179995
+      },
+      {
+        "id": "pos_B1_var4_rev_inv_st_p9",
+        "sub_part": "B1_4R",
+        "k": 4,
+        "p": 9,
+        "direction": "inv",
+        "layer_order": "Sub->Strips",
+        "alpha": "STD",
+        "mode": "Beau",
+        "sat_count_at_planted_p": 88,
+        "detected": true,
+        "exact_pt_top1": true,
+        "exact_pt_in_top": true,
+        "holdout_ene_hits": null,
+        "top1_unk_ll": -170.202471
+      },
+      {
+        "id": "pos_B2_var5_fwd_fwd_ts_p9",
+        "sub_part": "B1_5F",
+        "k": 5,
+        "p": 9,
+        "direction": "fwd",
+        "layer_order": "Strips->Sub",
+        "alpha": "KRYPTOS",
+        "mode": "Vig",
+        "sat_count_at_planted_p": 2,
+        "detected": true,
+        "exact_pt_top1": true,
+        "exact_pt_in_top": true,
+        "holdout_ene_hits": null,
+        "top1_unk_ll": -176.788179
+      },
+      {
+        "id": "pos_B3_var5_rev_inv_st_p7",
+        "sub_part": "B1_5R",
+        "k": 5,
+        "p": 7,
+        "direction": "inv",
+        "layer_order": "Sub->Strips",
+        "alpha": "KRYPTOS",
+        "mode": "Var",
+        "sat_count_at_planted_p": 58,
+        "detected": true,
+        "exact_pt_top1": true,
+        "exact_pt_in_top": true,
+        "holdout_ene_hits": null,
+        "top1_unk_ll": -190.122169
+      },
+      {
+        "id": "pos_B4_phys_panel4_rev_fwd_p10",
+        "sub_part": "B2_R",
+        "k": 4,
+        "p": 10,
+        "direction": "fwd",
+        "layer_order": "Strips->Sub",
+        "alpha": "STD",
+        "mode": "Vig",
+        "sat_count_at_planted_p": 18,
+        "detected": true,
+        "exact_pt_top1": false,
+        "exact_pt_in_top": false,
+        "holdout_ene_hits": null,
+        "top1_unk_ll": -182.57598
+      },
+      {
+        "id": "pos_B5_phys_10x10_norev_inv_p13",
+        "sub_part": "B2_F",
+        "k": 10,
+        "p": 13,
+        "direction": "inv",
+        "layer_order": "Sub->Strips",
+        "alpha": "KRYPTOS",
+        "mode": "Beau",
+        "sat_count_at_planted_p": 1,
+        "detected": true,
+        "exact_pt_top1": true,
+        "exact_pt_in_top": true,
+        "holdout_ene_hits": null,
+        "top1_unk_ll": -180.620915
+      },
+      {
+        "id": "pos_B6_phys_panel13_rev_inv_p11",
+        "sub_part": "B2_R",
+        "k": 13,
+        "p": 11,
+        "direction": "inv",
+        "layer_order": "Sub->Strips",
+        "alpha": "STD",
+        "mode": "Var",
+        "sat_count_at_planted_p": 1,
+        "detected": true,
+        "exact_pt_top1": false,
+        "exact_pt_in_top": false,
+        "holdout_ene_hits": null,
+        "top1_unk_ll": -244.032158
+      }
+    ]
+  },
+  "negative_shuffles": {
+    "count": 10,
+    "a1_equal_fwd_totals": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "a1_holdout_ene_hits": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "a2_equal_rev_totals": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "part_a_best_unk_lls": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    "b1_var4_fwd_totals": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "b1_var4_rev_totals": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "b1_var5_fwd_totals": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "b1_var5_rev_totals": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "b2_phys_fwd_totals": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "b2_phys_rev_totals": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "part_b_best_unk_lls": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ]
+  }
+}

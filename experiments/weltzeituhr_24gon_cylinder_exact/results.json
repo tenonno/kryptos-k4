@@ -1,0 +1,592 @@
+{
+  "experiment_id": "H310",
+  "title": "Exact Verification of the Alexanderplatz Weltzeituhr 24-Gon Cylinder (97 = 4x24+1 & 96+1) x Physical Circular 4-Ring Bank & ALL 24! Arbitrary 24-Face Permutations x ALL 24^3 Independent 4-Ring Rotations",
+  "elapsed_sec": 93.997,
+  "threads": 6,
+  "oracle_checks_passed": 61378,
+  "physical_weltzeituhr_routes": 61348,
+  "all_rot_cylinder_layouts": 27648,
+  "kw48_shifted_phases": 5680,
+  "corpus_indexed_positions": 4424124,
+  "k4": {
+    "id": "K4",
+    "a1_phys_periodic_q3_hits": 0,
+    "a1_phys_holdout_best_ene": 0,
+    "a2_phys_autokey_hits": 0,
+    "a3_phys_primary_rk_hits": 0,
+    "b1_24fact_struct47_p1to8_hits": 8,
+    "b1_hits_by_p": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      7
+    ],
+    "b1_24fact_holdout_best_ene": 0,
+    "b2_24fact_all13824_periodic_hits": 330,
+    "b2_per_hits_by_p": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      8,
+      39,
+      283
+    ],
+    "b2_24fact_all13824_kw48_hits": 0,
+    "b2_24fact_all13824_pt_autokey_hits": 0,
+    "b3_24fact_primary_rk_hits": 0,
+    "best_24fact_witness": {
+      "part": "B2",
+      "model": "Q3_KRYPTOS_Vig",
+      "p": 8,
+      "key_idx": [
+        1,
+        19,
+        4,
+        19,
+        2,
+        15,
+        15,
+        0
+      ],
+      "geom": "g97",
+      "rots": [
+        0,
+        19,
+        16,
+        10
+      ],
+      "perm24": [
+        17,
+        19,
+        12,
+        15,
+        7,
+        20,
+        22,
+        16,
+        23,
+        9,
+        14,
+        6,
+        3,
+        10,
+        2,
+        11,
+        0,
+        8,
+        4,
+        13,
+        5,
+        1,
+        18,
+        21
+      ],
+      "pt": "RQETXRVILTVKEERBKFLYUEASTNORTHEASTOADDILEUURTTNAFALOIMOOUYNEEUDBERLINCLOCKGETYERDFWBRIIHHWSVWNHSP",
+      "l1_unk73": -232.9964,
+      "l2_unk73": -301.4272
+    },
+    "sample_hit": {
+      "part": "PartB2_All24Fact_13824Rot_Periodic",
+      "desc": "Q3_KRYPTOS_Vig/p=7/key_idx=ETUQQCZ/rot=r_2_0_15/g97_k=15"
+    }
+  },
+  "positive_controls": [
+    {
+      "id": "pos_1_phys_ccw_4ring_Q3_PALIMPSEST",
+      "layer": "a1",
+      "detected": true,
+      "reencrypt_97_verified": true,
+      "holdout_ene_hits": null,
+      "best_l1_unk73": -239.3912,
+      "best_l2_unk73": -306.8156,
+      "exact_pt_recovered": false,
+      "sample_hit": {
+        "part": "PartB1_All24Fact_StructPeriodic",
+        "desc": "Q3_KRYPTOS_Vig/p=8/key_idx=VPUAYEWO/rot=prog_5/g97_k=1"
+      }
+    },
+    {
+      "id": "pos_2_phys_kunsch_sf9_PT_autokey",
+      "layer": "a2",
+      "detected": true,
+      "reencrypt_97_verified": true,
+      "holdout_ene_hits": null,
+      "best_l1_unk73": -245.2242,
+      "best_l2_unk73": -310.7133,
+      "exact_pt_recovered": false,
+      "sample_hit": {
+        "part": "PartA2_PhysPTAutokey_SubTrans",
+        "desc": "AK_KRYPTOS_KRYPTOS_KRYPTOS_Vig/L=7/rt=kunschA_g97_cw_sf9_h14"
+      }
+    },
+    {
+      "id": "pos_3_phys_prog5_upward_tail1_berlin_RK",
+      "layer": "a3",
+      "detected": true,
+      "reencrypt_97_verified": true,
+      "holdout_ene_hits": null,
+      "best_l1_unk73": -233.2887,
+      "best_l2_unk73": -275.8578,
+      "exact_pt_recovered": false,
+      "sample_hit": {
+        "part": "PartB1_All24Fact_StructPeriodic",
+        "desc": "Q3_KRYPTOS_Vig/p=7/key_idx=YEVXCJV/rot=w24_0_0_0/g97_k=14"
+      }
+    },
+    {
+      "id": "pos_4_rand24fact_pure_w24_p8_ABSCISSA",
+      "layer": "b1",
+      "detected": true,
+      "reencrypt_97_verified": true,
+      "holdout_ene_hits": null,
+      "best_l1_unk73": -212.8837,
+      "best_l2_unk73": -216.11,
+      "exact_pt_recovered": false,
+      "sample_hit": {
+        "part": "PartB1_All24Fact_StructPeriodic",
+        "desc": "Q3_KRYPTOS_Vig/p=8/key_idx=HIGBNGGH/rot=w24_0_0_0/g97_k=4"
+      }
+    },
+    {
+      "id": "pos_5_rand24fact_kunsch9_p4_YARL_holdout",
+      "layer": "b1_hold",
+      "detected": true,
+      "reencrypt_97_verified": true,
+      "holdout_ene_hits": 13,
+      "best_l1_unk73": -206.2446,
+      "best_l2_unk73": -206.149,
+      "exact_pt_recovered": false,
+      "sample_hit": {
+        "part": "PartB2_All24Fact_13824Rot_Periodic",
+        "desc": "Q3_KRYPTOS_Vig/p=8/key_idx=COBWWXLY/rot=r_3_3_22/g97_k=17"
+      }
+    },
+    {
+      "id": "pos_6_rand24fact_rand4ring_tail1_p4_Beau",
+      "layer": "b2_per",
+      "detected": true,
+      "reencrypt_97_verified": true,
+      "holdout_ene_hits": null,
+      "best_l1_unk73": -204.0049,
+      "best_l2_unk73": -219.8637,
+      "exact_pt_recovered": false,
+      "sample_hit": {
+        "part": "PartB1_All24Fact_StructPeriodic",
+        "desc": "Q3_STD_BERLINCLOCK_Vig/p=8/key_idx=LBULTFKK/rot=w24_0_0_0/tail1"
+      }
+    },
+    {
+      "id": "pos_7_rand24fact_rand4ring_1989city_CHABAROWSK",
+      "layer": "b2_kw",
+      "detected": true,
+      "reencrypt_97_verified": true,
+      "holdout_ene_hits": null,
+      "best_l1_unk73": -238.9311,
+      "best_l2_unk73": -297.6123,
+      "exact_pt_recovered": false,
+      "sample_hit": {
+        "part": "PartB1_All24Fact_StructPeriodic",
+        "desc": "Q3_KRYPTOS_Vig/p=7/key_idx=JXDGOJE/rot=prog_5/g97_k=8"
+      }
+    },
+    {
+      "id": "pos_8_rand24fact_rand4ring_head1_WELTZEITUHR",
+      "layer": "b2_kw",
+      "detected": true,
+      "reencrypt_97_verified": true,
+      "holdout_ene_hits": null,
+      "best_l1_unk73": -245.4976,
+      "best_l2_unk73": -276.5153,
+      "exact_pt_recovered": false,
+      "sample_hit": {
+        "part": "PartB2_All24Fact_13824Rot_Periodic",
+        "desc": "Q3_KRYPTOS_Beau/p=6/key_idx=KCUCOD/rot=r_4_20_1/g97_k=10"
+      }
+    },
+    {
+      "id": "pos_9_rand24fact_rand4ring_PT_autokey_L3",
+      "layer": "b2_ak",
+      "detected": true,
+      "reencrypt_97_verified": true,
+      "holdout_ene_hits": null,
+      "best_l1_unk73": -247.5724,
+      "best_l2_unk73": -308.5151,
+      "exact_pt_recovered": false,
+      "sample_hit": {
+        "part": "PartB1_All24Fact_StructPeriodic",
+        "desc": "Q3_STD_Beau/p=8/key_idx=OOLOENGF/rot=prog_5_head1/head1"
+      }
+    },
+    {
+      "id": "pos_10_rand24fact_ene9_carter_vol1_RK",
+      "layer": "b3_rk",
+      "detected": true,
+      "reencrypt_97_verified": true,
+      "holdout_ene_hits": null,
+      "best_l1_unk73": -232.5451,
+      "best_l2_unk73": -270.0795,
+      "exact_pt_recovered": false,
+      "sample_hit": {
+        "part": "PartB2_All24Fact_13824Rot_Periodic",
+        "desc": "Q3_STD_Beau/p=7/key_idx=OFPMWMW/rot=r_7_9_21/tail1"
+      }
+    }
+  ],
+  "negative_shuffles": {
+    "count": 10,
+    "a1_phys_periodic_q3_hits": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "a1_phys_holdout_best_ene": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "a2_phys_autokey_hits": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "a3_phys_primary_rk_hits": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "b1_24fact_struct47_p1to8_hits": [
+      1,
+      24,
+      9,
+      12,
+      3,
+      9,
+      15,
+      7,
+      14,
+      14
+    ],
+    "b1_hits_by_p": [
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        23
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        9
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        12
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        2
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        9
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        15
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        2,
+        5
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        14
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        13
+      ]
+    ],
+    "b1_24fact_holdout_best_ene": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "b2_24fact_all13824_periodic_hits": [
+      116,
+      647,
+      524,
+      165,
+      243,
+      723,
+      282,
+      704,
+      657,
+      807
+    ],
+    "b2_per_hits_by_p": [
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        7,
+        109
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        2,
+        70,
+        575
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        148,
+        376
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        13,
+        13,
+        139
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        115,
+        128
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        97,
+        626
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        38,
+        244
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        4,
+        118,
+        582
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        419,
+        238
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        62,
+        744
+      ]
+    ],
+    "b2_24fact_all13824_kw48_hits": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "b2_24fact_all13824_pt_autokey_hits": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "b3_24fact_primary_rk_hits": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "best_l1_unk73_list": [
+      -237.179,
+      -246.0315,
+      -237.5942,
+      -245.4643,
+      -243.9361,
+      -242.253,
+      -242.8665,
+      -241.3781,
+      -245.4979,
+      -229.9121
+    ],
+    "best_l2_unk73_list": [
+      -282.7228,
+      -332.1879,
+      -290.6346,
+      -306.0586,
+      -308.5566,
+      -280.4336,
+      -285.051,
+      -305.0455,
+      -293.4249,
+      -279.3599
+    ]
+  }
+}

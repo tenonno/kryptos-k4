@@ -1,0 +1,699 @@
+{
+  "experiment_id": "H296",
+  "title": "Outer PolySub (p=2..7) x ALL 25! Playfair/Four-Square & Keyworded Digraphs x 105,982-Route Bank Exact Verification",
+  "elapsed_sec": 406.891,
+  "rust_solver_sec": 403.6977,
+  "threads": 6,
+  "oracle_checks_passed": 36,
+  "reencryption_candidates_verified": 128,
+  "squares_96": {
+    "count": 96,
+    "top32_pair_names": [
+      "STD",
+      "KRYPTOS",
+      "PALIMPSEST",
+      "ABSCISSA",
+      "BERLINCLOCK",
+      "EASTNORTHEAST",
+      "WELTZEITUHR",
+      "MENGENLEHREUHR",
+      "ALEXANDERPLATZ",
+      "SHADOW",
+      "FORCES",
+      "LUCID",
+      "MEMORY",
+      "VIRTUALLY",
+      "INVISIBLE",
+      "TUTANKHAMUN",
+      "CARTER",
+      "HOWARDCARTER",
+      "SANBORN",
+      "JIMSANBORN",
+      "SCHEIDT",
+      "EDSCHEIDT",
+      "WEBSTER",
+      "LANGLEY",
+      "COMPASS",
+      "LODESTONE",
+      "MAGNETIC",
+      "QUARTZ",
+      "HIRSHHORN",
+      "ANTIPODES",
+      "CYRILLIC",
+      "ENIGMA"
+    ],
+    "sha16": "046dd715a095b5b4"
+  },
+  "route_bank": {
+    "total_routes": 105982,
+    "family_counts": {
+      "identity_rev": 2,
+      "col_w2_all": 4,
+      "col_w3_all": 12,
+      "col_w4_all": 48,
+      "col_w5_all": 240,
+      "col_w6_all": 1440,
+      "col_w7_all": 10080,
+      "col_w8_all": 80640,
+      "amsco_w2_6": 6472,
+      "amsco_kw_w7_14": 388,
+      "myszkowski_w4_6": 510,
+      "rail_fence": 1096,
+      "grid_routes_w2_32": 709,
+      "physical_routes24": 22,
+      "k3_double_rot_w4_24": 3409,
+      "wide_kw_col_w9_20": 910
+    }
+  },
+  "k4": {
+    "a1_playfair_25fact_noncrib_p2_to_7": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "a1_playfair_25fact_noncrib_total": 0,
+    "a1_playfair_25fact_cribomit_p2_to_5": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "a1_playfair_25fact_cribomit_total": 0,
+    "a2_foursquare_exact_noncrib_p2_to_5": [
+      0,
+      0,
+      144,
+      0
+    ],
+    "a2_foursquare_exact_noncrib_total": 144,
+    "part_a_top": [
+      {
+        "part": "PartA2_OuterPoly_FourSquareExact",
+        "desc": "A2_FS/STD/Beau/p=4/off=0/omit=G/merge=A",
+        "param": 4,
+        "offset": 0,
+        "omitted": "G",
+        "route_id": -1,
+        "unk_ll": -315.051353,
+        "unk_ioc": 0.039193,
+        "ene_hits": 13,
+        "bc_hits": 11,
+        "outer_key": [
+          8,
+          5,
+          10,
+          1
+        ],
+        "board1": "EKZATBJCDMFUPLHIRNQOSVWXY",
+        "board2": "AOTBRICVSDWEFPHKJNMQLUXYZ",
+        "pt": "MMATUESSJXUTNUZSADFBFEASTNORTHEASTVIJUMRDNWQCFMJIPTHWZTYCOSEVBHBERLINCLOCKSKNFMOLNTVEYEOFVEMCFTAR"
+      },
+      {
+        "part": "PartA2_OuterPoly_FourSquareExact",
+        "desc": "A2_FS/STD/Beau/p=4/off=0/omit=G/merge=A",
+        "param": 4,
+        "offset": 0,
+        "omitted": "G",
+        "route_id": -1,
+        "unk_ll": -322.885579,
+        "unk_ioc": 0.037291,
+        "ene_hits": 13,
+        "bc_hits": 11,
+        "outer_key": [
+          8,
+          1,
+          10,
+          18
+        ],
+        "board1": "EKZATBJCDMFUPLHIRNQOSVWXY",
+        "board2": "FWPAIZCROENHKLQBSJDMTUVXY",
+        "pt": "OBATQPUIHXRONUWNBDIHHEASTNORTHEASTVIKEOBDNYACFLYFUSRZPSDATSPWBFBERLINCLOCKUUNFNYMSSACYEYHLEWCFRQR"
+      },
+      {
+        "part": "PartA2_OuterPoly_FourSquareExact",
+        "desc": "A2_FS/STD/Beau/p=4/off=0/omit=G/merge=A",
+        "param": 4,
+        "offset": 0,
+        "omitted": "G",
+        "route_id": -1,
+        "unk_ll": -327.802936,
+        "unk_ioc": 0.039954,
+        "ene_hits": 13,
+        "bc_hits": 11,
+        "outer_key": [
+          8,
+          14,
+          10,
+          10
+        ],
+        "board1": "EKZATBJCDMFUPLHIRNQOSVWXY",
+        "board2": "JXCDARHEBIFKLYMTNWVZOPQSU",
+        "pt": "MRATUESSHIUTNUZSADFBFEASTNORTHEASTVIJUOWDNYVCFNOFZTHYERJAYSEVBHBERLINCLOCKSKNFMTLNRFEJCYKVCWCFRLR"
+      },
+      {
+        "part": "PartA2_OuterPoly_FourSquareExact",
+        "desc": "A2_FS/STD/Beau/p=4/off=0/omit=F/merge=A",
+        "param": 4,
+        "offset": 0,
+        "omitted": "F",
+        "route_id": -1,
+        "unk_ll": -339.764018,
+        "unk_ioc": 0.036149,
+        "ene_hits": 13,
+        "bc_hits": 11,
+        "outer_key": [
+          7,
+          4,
+          9,
+          0
+        ],
+        "board1": "DJYASBICELGTOKHNQMPRUVWXZ",
+        "board2": "NZSAQHBURCVDEOGJIMLPKTWXY",
+        "pt": "MMVUUASSJVUTNQZRWEHBHEASTNORTHEASTVHJUMRDNRUCGMJIPTHWYTYXPSAWAGBERLINCLOCKSGIJMOLNOZZZZPAYEMCGOEQ"
+      },
+      {
+        "part": "PartA2_OuterPoly_FourSquareExact",
+        "desc": "A2_FS/STD/Beau/p=4/off=0/omit=G/merge=A",
+        "param": 4,
+        "offset": 0,
+        "omitted": "G",
+        "route_id": -1,
+        "unk_ll": -342.234572,
+        "unk_ioc": 0.035008,
+        "ene_hits": 13,
+        "bc_hits": 11,
+        "outer_key": [
+          17,
+          1,
+          19,
+          18
+        ],
+        "board1": "NTIBCESFHVJDYUKLAWZMOPQRX",
+        "board2": "FWPAIZCROENHKLQBSJDMTUVXY",
+        "pt": "OBLQVPUIRVROXSHNMAIHHEASTNORTHEASTFIKEOBDNDDCFLYFUSRKOSDLQXPHAFBERLINCLOCKZUXFNYMSXDNVPVMPEWCFWTA"
+      },
+      {
+        "part": "PartA2_OuterPoly_FourSquareExact",
+        "desc": "A2_FS/STD/Vig/p=4/off=0/omit=F/merge=A",
+        "param": 4,
+        "offset": 0,
+        "omitted": "F",
+        "route_id": -1,
+        "unk_ll": -344.950222,
+        "unk_ioc": 0.045282,
+        "ene_hits": 13,
+        "bc_hits": 11,
+        "outer_key": [
+          6,
+          3,
+          8,
+          25
+        ],
+        "board1": "YSDAJBTCEQGINRHKLPMOUVWXZ",
+        "board2": "COJALUBHKDGEINRSTPQMVWXYZ",
+        "pt": "OWGSUESSBOUTXRPQGCGBGEASTNORTHEASTLGJUMRDNRQCGODIZTHIOROIXSELEHBERLINCLOCKSKXJOYLNWLKIGXKLAWCGWGL"
+      },
+      {
+        "part": "PartA2_OuterPoly_FourSquareExact",
+        "desc": "A2_FS/STD/Beau/p=4/off=0/omit=G/merge=A",
+        "param": 4,
+        "offset": 0,
+        "omitted": "G",
+        "route_id": -1,
+        "unk_ll": -345.946896,
+        "unk_ioc": 0.040715,
+        "ene_hits": 13,
+        "bc_hits": 11,
+        "outer_key": [
+          17,
+          5,
+          19,
+          1
+        ],
+        "board1": "NTIBCESFHVJDYUKLAWZMOPQRX",
+        "board2": "AOTBRICVSDWEFPHKJNMQLUXYZ",
+        "pt": "MMLQZESSTVUTXSKSLAFBFEASTNORTHEASTFIJUMRDNBTCFMJIPTHHYTYNLXEFAHBERLINCLOCKXKXFMOLNYYPVPLLZEMCFYDA"
+      },
+      {
+        "part": "PartA2_OuterPoly_FourSquareExact",
+        "desc": "A2_FS/STD/Beau/p=4/off=0/omit=G/merge=A",
+        "param": 4,
+        "offset": 0,
+        "omitted": "G",
+        "route_id": -1,
+        "unk_ll": -349.276347,
+        "unk_ioc": 0.039574,
+        "ene_hits": 13,
+        "bc_hits": 11,
+        "outer_key": [
+          8,
+          8,
+          10,
+          4
+        ],
+        "board1": "EKZATBJCDMFUPLHIRNQOSVWXY",
+        "board2": "DRWAULBYVCZEFSHNIQPTJKMOX",
+        "pt": "PMATUESSHIUTNUZSADFBFEASTNORTHEASTVIJUNWDNXVCFNOHUTHZZRJBTSEVBHBERLINCLOCKSKNFPOLNRFEJBYJVBWCFRLR"
+      }
+    ],
+    "b1_playfair96_x_routes_sat": 0,
+    "b1_holdout_bc_sat": 0,
+    "b1_holdout_best": null,
+    "b2_twosquare2048_x_routes_sat": 0,
+    "b3_foursquare2048_x_routes_sat": 0,
+    "part_b_top": []
+  },
+  "positive_controls": {
+    "total": 12,
+    "detected": 12,
+    "exact_pt_top1": 7,
+    "records": [
+      {
+        "id": "pos_A1_pf_std_vig_p4_off0_omitJ",
+        "sub_part": "A1",
+        "p": 4,
+        "offset": 0,
+        "omit": "J",
+        "alpha": "STD",
+        "mode": "Vig",
+        "sat_count_at_planted_setting": 3,
+        "detected": true,
+        "exact_pt_top1": true,
+        "exact_pt_in_top": true,
+        "holdout_ene_hits": null,
+        "top1_unk_ll": -195.686465
+      },
+      {
+        "id": "pos_A2_pf_kry_beau_p5_off1_omitQ",
+        "sub_part": "A1",
+        "p": 5,
+        "offset": 1,
+        "omit": "Q",
+        "alpha": "KRYPTOS",
+        "mode": "Beau",
+        "sat_count_at_planted_setting": 4,
+        "detected": true,
+        "exact_pt_top1": false,
+        "exact_pt_in_top": false,
+        "holdout_ene_hits": null,
+        "top1_unk_ll": -216.998176
+      },
+      {
+        "id": "pos_A3_pf_std_var_p6_off0_omitZ",
+        "sub_part": "A1",
+        "p": 6,
+        "offset": 0,
+        "omit": "Z",
+        "alpha": "STD",
+        "mode": "Var",
+        "sat_count_at_planted_setting": 2,
+        "detected": true,
+        "exact_pt_top1": true,
+        "exact_pt_in_top": true,
+        "holdout_ene_hits": null,
+        "top1_unk_ll": -191.678954
+      },
+      {
+        "id": "pos_A4_pf_kry_vig_p7_off1_omitJ",
+        "sub_part": "A1",
+        "p": 7,
+        "offset": 1,
+        "omit": "J",
+        "alpha": "KRYPTOS",
+        "mode": "Vig",
+        "sat_count_at_planted_setting": 1,
+        "detected": true,
+        "exact_pt_top1": false,
+        "exact_pt_in_top": false,
+        "holdout_ene_hits": null,
+        "top1_unk_ll": -255.929749
+      },
+      {
+        "id": "pos_A5_fs_std_beau_p4_off0_omitJ",
+        "sub_part": "A2",
+        "p": 4,
+        "offset": 0,
+        "omit": "J",
+        "alpha": "STD",
+        "mode": "Beau",
+        "sat_count_at_planted_setting": 2610,
+        "detected": true,
+        "exact_pt_top1": false,
+        "exact_pt_in_top": false,
+        "holdout_ene_hits": null,
+        "top1_unk_ll": -236.571892
+      },
+      {
+        "id": "pos_A6_fs_kry_var_p5_off1_omitX",
+        "sub_part": "A2",
+        "p": 5,
+        "offset": 1,
+        "omit": "X",
+        "alpha": "KRYPTOS",
+        "mode": "Var",
+        "sat_count_at_planted_setting": 666,
+        "detected": true,
+        "exact_pt_top1": false,
+        "exact_pt_in_top": false,
+        "holdout_ene_hits": null,
+        "top1_unk_ll": -264.650482
+      },
+      {
+        "id": "pos_B1_pf_dt_off0_PALIMPSEST",
+        "sub_part": "B1",
+        "p": 0,
+        "offset": 0,
+        "omit": "J",
+        "alpha": "Playfair",
+        "mode": "Digraph->Trans",
+        "sat_count_at_planted_setting": 3,
+        "detected": true,
+        "exact_pt_top1": true,
+        "exact_pt_in_top": true,
+        "holdout_ene_hits": 3,
+        "top1_unk_ll": -188.260146
+      },
+      {
+        "id": "pos_B2_pf_td_off1_WELTZEITUHR",
+        "sub_part": "B1",
+        "p": 0,
+        "offset": 1,
+        "omit": "J",
+        "alpha": "Playfair",
+        "mode": "Trans->Digraph",
+        "sat_count_at_planted_setting": 1,
+        "detected": true,
+        "exact_pt_top1": true,
+        "exact_pt_in_top": true,
+        "holdout_ene_hits": 13,
+        "top1_unk_ll": -186.637017
+      },
+      {
+        "id": "pos_B3_twosqH_dt_off0_KRYPTOS_BERLINCLOCK",
+        "sub_part": "B2",
+        "p": 0,
+        "offset": 0,
+        "omit": "J",
+        "alpha": "TwoSqH",
+        "mode": "Digraph->Trans",
+        "sat_count_at_planted_setting": 1,
+        "detected": true,
+        "exact_pt_top1": true,
+        "exact_pt_in_top": true,
+        "holdout_ene_hits": null,
+        "top1_unk_ll": -190.122169
+      },
+      {
+        "id": "pos_B4_twosqV_td_off1_ABSCISSA_SHADOW",
+        "sub_part": "B2",
+        "p": 0,
+        "offset": 1,
+        "omit": "J",
+        "alpha": "TwoSqV",
+        "mode": "Trans->Digraph",
+        "sat_count_at_planted_setting": 1,
+        "detected": true,
+        "exact_pt_top1": true,
+        "exact_pt_in_top": true,
+        "holdout_ene_hits": null,
+        "top1_unk_ll": -184.780631
+      },
+      {
+        "id": "pos_B5_foursqSTD_dt_off1_SANBORN_SCHEIDT",
+        "sub_part": "B3",
+        "p": 0,
+        "offset": 1,
+        "omit": "J",
+        "alpha": "FourSqSTD",
+        "mode": "Digraph->Trans",
+        "sat_count_at_planted_setting": 1,
+        "detected": true,
+        "exact_pt_top1": true,
+        "exact_pt_in_top": true,
+        "holdout_ene_hits": null,
+        "top1_unk_ll": -180.620915
+      },
+      {
+        "id": "pos_B6_foursqKRY_td_off0_CARTER_TUTANKHAMUN",
+        "sub_part": "B3",
+        "p": 0,
+        "offset": 0,
+        "omit": "J",
+        "alpha": "FourSqKRY",
+        "mode": "Trans->Digraph",
+        "sat_count_at_planted_setting": 12,
+        "detected": true,
+        "exact_pt_top1": false,
+        "exact_pt_in_top": true,
+        "holdout_ene_hits": null,
+        "top1_unk_ll": -184.0214
+      }
+    ]
+  },
+  "negative_shuffles": {
+    "count": 10,
+    "a1_pf_noncrib_p2_7_per_shuffle": [
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    ],
+    "a1_pf_noncrib_totals": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "a1_pf_cribomit_totals": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "a2_fs_noncrib_p2_5_per_shuffle": [
+      [
+        0,
+        0,
+        0,
+        330
+      ],
+      [
+        0,
+        0,
+        0,
+        14
+      ],
+      [
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        10
+      ],
+      [
+        0,
+        0,
+        0,
+        702
+      ],
+      [
+        0,
+        0,
+        0,
+        696
+      ],
+      [
+        0,
+        0,
+        0,
+        246
+      ],
+      [
+        0,
+        0,
+        0,
+        492
+      ],
+      [
+        0,
+        0,
+        0,
+        0
+      ]
+    ],
+    "a2_fs_noncrib_totals": [
+      330,
+      14,
+      0,
+      0,
+      10,
+      702,
+      696,
+      246,
+      492,
+      0
+    ],
+    "part_a_best_unk_lls": [
+      -310.553096,
+      -301.464046,
+      null,
+      null,
+      -364.828389,
+      -290.079146,
+      -316.713927,
+      -295.849037,
+      -290.323021,
+      null
+    ],
+    "b1_pf_totals": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "b1_holdout_ene_hits": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "b2_twosq_totals": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "b3_foursq_totals": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  }
+}

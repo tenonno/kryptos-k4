@@ -1,0 +1,701 @@
+{
+  "experiment_id": "H308",
+  "title": "Exact Verification of Composite Effective-Length Cores (98 ?-incl, 96x2, 93 OBKR/Tail4, 92 Drop-5W) x Dedicated Route Banks x 4 Cipher/Fractionation Layers",
+  "elapsed_sec": 15.802,
+  "threads": 6,
+  "oracle_checks_passed": 84229,
+  "route_counts_98_96_93_92": [
+    20329,
+    20678,
+    20828,
+    21939
+  ],
+  "n_digraph_tables": 448,
+  "core_names": [
+    "Core0_98_Qmark",
+    "Core1_96_DropHead1",
+    "Core2_96_DropTail1",
+    "Core3_93_DropOBKR",
+    "Core4_93_DropTail4",
+    "Core5_92_Drop5W"
+  ],
+  "k4": {
+    "id": "K4",
+    "a_periodic_q3_hits_per_core": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "a_holdout_best_ene_per_core": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "b_autokey_hits_per_core": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "c_primary_rk_hits_per_core": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "d_digraph_26_hits_per_core": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "d_bifid_2x13_26fact_hits_per_core": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "sample_hit": null
+  },
+  "positive_controls": [
+    {
+      "id": "pos_1_core98_trailingQ_Q3_PALIMPSEST",
+      "core_idx": 0,
+      "layer": "A",
+      "detected": true,
+      "reencrypt_97_verified": true,
+      "holdout_ene_hits": null,
+      "sample_hit": {
+        "core": "Core0_98_Qmark",
+        "layer": "PartA_Periodic_SubTrans",
+        "desc": "Q3_KRYPTOS_Vig/p=10/qstep=true/rt=reverse"
+      }
+    },
+    {
+      "id": "pos_2_core98_midQ_skipkey_YARL_holdout",
+      "core_idx": 0,
+      "layer": "A_hold",
+      "detected": true,
+      "reencrypt_97_verified": true,
+      "holdout_ene_hits": 13,
+      "sample_hit": {
+        "core": "Core0_98_Qmark",
+        "layer": "PartA_Periodic_SubTrans",
+        "desc": "Q3_KRYPTOS_Vig/p=4/qstep=false/rt=rail_r19_o12_inv"
+      }
+    },
+    {
+      "id": "pos_3_core96_head1_dblrot_48pair_4SQ",
+      "core_idx": 1,
+      "layer": "D_dg",
+      "detected": true,
+      "reencrypt_97_verified": true,
+      "holdout_ene_hits": null,
+      "sample_hit": {
+        "core": "Core1_96_DropHead1",
+        "layer": "PartD_Digraph26_SubTrans",
+        "desc": "4SQ_6x5_KRYPTOS_STD_PALIMPSEST_STD_ABSCISSA/off=0/rt=dbl_transpose_12x8__rot_cw_2x48"
+      }
+    },
+    {
+      "id": "pos_4_core96_tail1_carter_RK",
+      "core_idx": 2,
+      "layer": "C",
+      "detected": true,
+      "reencrypt_97_verified": true,
+      "holdout_ene_hits": null,
+      "sample_hit": {
+        "core": "Core2_96_DropTail1",
+        "layer": "PartC_PrimaryRK_SubTrans",
+        "desc": "carter_vol1_doran_raw/pos=1421/gap=42/ac=KRY/ap=KRY/ak=KRY/sp=1/sk=1/d=0/rt=kwcol_kry_EASTNORTHEASTBERLINCLOCK_w14_inv"
+      }
+    },
+    {
+      "id": "pos_5_core93_OBKR_3x31_PT_autokey",
+      "core_idx": 3,
+      "layer": "B",
+      "detected": true,
+      "reencrypt_97_verified": true,
+      "holdout_ene_hits": null,
+      "sample_hit": {
+        "core": "Core3_93_DropOBKR",
+        "layer": "PartB_PTAutokey_SubTrans",
+        "desc": "AK_KRYPTOS_KRYPTOS_KRYPTOS_Vig/L=7/rt=rect_3x31_rp021_sh17_col_inv"
+      }
+    },
+    {
+      "id": "pos_6_core93_OBKR_rand26fact_2x13_bifid",
+      "core_idx": 3,
+      "layer": "D_bf",
+      "detected": true,
+      "reencrypt_97_verified": true,
+      "holdout_ene_hits": null,
+      "sample_hit": {
+        "core": "Core3_93_DropOBKR",
+        "layer": "PartD_Bifid2x13_26Fact_SubTrans",
+        "desc": "B6_shift_col1/rt=col_w7_3206541_inv"
+      }
+    },
+    {
+      "id": "pos_7_core93_tail4_trans_CT_autokey",
+      "core_idx": 4,
+      "layer": "B",
+      "detected": true,
+      "reencrypt_97_verified": true,
+      "holdout_ene_hits": null,
+      "sample_hit": {
+        "core": "Core4_93_DropTail4",
+        "layer": "PartB_CTAutokey_TransSub",
+        "desc": "AK_STD_STD_STD_Vig/L=6/rt=col_w7_3162540"
+      }
+    },
+    {
+      "id": "pos_8_core92_drop5W_46pair_6x5_playfair",
+      "core_idx": 5,
+      "layer": "D_dg",
+      "detected": true,
+      "reencrypt_97_verified": true,
+      "holdout_ene_hits": null,
+      "sample_hit": {
+        "core": "Core5_92_Drop5W",
+        "layer": "PartD_Digraph26_SubTrans",
+        "desc": "PF_6x5_STD_PALIMPSEST/off=0/rt=rect_4x23_rp1032_sh18_col_inv"
+      }
+    },
+    {
+      "id": "pos_9_core92_drop5W_keyedQ3_ABSCISSA",
+      "core_idx": 5,
+      "layer": "A",
+      "detected": true,
+      "reencrypt_97_verified": true,
+      "holdout_ene_hits": null,
+      "sample_hit": {
+        "core": "Core5_92_Drop5W",
+        "layer": "PartA_Periodic_SubTrans",
+        "desc": "Q3_STD_WELTZEITUHR_Vig/p=8/qstep=true/rt=amsco_w5_s2_30124_inv"
+      }
+    },
+    {
+      "id": "pos_10_core92_drop5W_berlin_RK",
+      "core_idx": 5,
+      "layer": "C",
+      "detected": true,
+      "reencrypt_97_verified": true,
+      "holdout_ene_hits": null,
+      "sample_hit": {
+        "core": "Core5_92_Drop5W",
+        "layer": "PartC_PrimaryRK_SubTrans",
+        "desc": "berlin_reagan_1987/pos=420/gap=39/ac=STD/ap=STD/ak=STD/sp=1/sk=1/d=0/rt=spiral_cw_w5"
+      }
+    }
+  ],
+  "negative_shuffles": {
+    "count": 10,
+    "a_periodic_q3_hits_per_core": [
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    ],
+    "a_holdout_best_ene_per_core": [
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    ],
+    "b_autokey_hits_per_core": [
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    ],
+    "c_primary_rk_hits_per_core": [
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    ],
+    "d_digraph_26_hits_per_core": [
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    ],
+    "d_bifid_2x13_26fact_hits_per_core": [
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    ]
+  }
+}

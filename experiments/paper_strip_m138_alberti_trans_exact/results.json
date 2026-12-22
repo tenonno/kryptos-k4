@@ -1,0 +1,476 @@
+{
+  "experiment_id": "H301",
+  "title": "Exact Verification of Paper-Strip Frame (M-138-A/Bazeries), Alberti Sliding Strip/Disk & Hebern 1-Rotor x 105,982 Routes",
+  "elapsed_sec": 68.066,
+  "threads": 6,
+  "oracle_checks_passed": 76,
+  "n_routes": 105982,
+  "n_strips_in_box": 64,
+  "m138_realigned_widths": [
+    10,
+    12,
+    15,
+    20,
+    24,
+    25,
+    26,
+    28,
+    30
+  ],
+  "k4": {
+    "id": "K4",
+    "a1_fixed_m138_b2_12": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "a1_holdout_b2_6_bc_hits": 5,
+    "a1_holdout_b2_6_best_ene": 1,
+    "a2_realigned_m138_9widths": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "b1_alberti_per_26fact_hits": 0,
+    "b1_alberti_per_64pair_ph_hits": 0,
+    "b2_alberti_ct_trig_26fact_hits": 0,
+    "b2_alberti_pt_trig_hits": 0,
+    "c_hebern_1rotor_26fact_hits": 0,
+    "best_a": null,
+    "best_b": null,
+    "best_c": null
+  },
+  "positive_controls": [
+    {
+      "id": "pos_A1_m138_fixed_b5_holdout",
+      "kind": "A1_hold",
+      "detected": true,
+      "exact_97_recovered": true,
+      "holdout_ene_hits": 10,
+      "best_witness": {
+        "family": "PartA1_M138_FixedOffset",
+        "desc": "A1/B=5/d=9/ord=SubTrans/rt=col_w7_6302154_inv",
+        "ene_hits": 13,
+        "bc_hits": 11,
+        "unk_ll": -188.550983,
+        "pt": "ASPULLEDOUTBYTHEROOTSEASTNORTHEASTEDATHERANDMRPHILLIPSGLAREDSOSBERLINCLOCKUBYBEGANTOCRYGILBERTHAD"
+      }
+    },
+    {
+      "id": "pos_A1_m138_fixed_b8_trans_sub",
+      "kind": "A1",
+      "detected": true,
+      "exact_97_recovered": false,
+      "holdout_ene_hits": null,
+      "best_witness": {
+        "family": "PartA1_M138_FixedOffset",
+        "desc": "A1/B=8/d=17/ord=TransSub/rt=amsco_w5_s2_seq_21403_inv",
+        "ene_hits": 13,
+        "bc_hits": 11,
+        "unk_ll": -228.676615,
+        "pt": "RSKIRTSISKALEFEELOHATEASTNORTHEASTOOTHEMANDBIVECYDFGNLFFEDITWWNBERLINCLOCKBIEVIINFQIRLESOHENIMAFR"
+      }
+    },
+    {
+      "id": "pos_A2_m138_b25_realigned_sub_trans",
+      "kind": "A2",
+      "detected": true,
+      "exact_97_recovered": true,
+      "holdout_ene_hits": null,
+      "best_witness": {
+        "family": "PartA2_M138_PerBlockRealigned",
+        "desc": "A2/B=25/kw=stdbox_ALEXANDERPLATZ/ord=SubTrans/rt=kwcol_DECLASSIFIED_12_inv",
+        "ene_hits": 13,
+        "bc_hits": 11,
+        "unk_ll": -179.161883,
+        "pt": "HEGRASSWASSOTHICKANDSEASTNORTHEASTOOKEDASIFTHEYHADNOROOMTOBREATBERLINCLOCKLACEFORTHEMIDONTEVENKNO"
+      }
+    },
+    {
+      "id": "pos_A2_m138_b30_realigned_trans_sub",
+      "kind": "A2",
+      "detected": true,
+      "exact_97_recovered": false,
+      "holdout_ene_hits": null,
+      "best_witness": {
+        "family": "PartA2_M138_PerBlockRealigned",
+        "desc": "A2/B=30/kw=krybox_WELTZEITUHR/ord=TransSub/rt=spiral_cw_w27_inv",
+        "ene_hits": 13,
+        "bc_hits": 11,
+        "unk_ll": -197.664645,
+        "pt": "HOWBEENLEDINTOAPPEARIEASTNORTHEASTETINGORDINARILYHEWASVITDRYIYDBERLINCLOCKHECALLEDAGENPRAYERMEETI"
+      }
+    },
+    {
+      "id": "pos_B1a_alberti_per_26fact_inner",
+      "kind": "B1a",
+      "detected": true,
+      "exact_97_recovered": false,
+      "holdout_ene_hits": null,
+      "best_witness": {
+        "family": "PartB1a_PeriodicAlberti_26FactInner",
+        "desc": "B1a/out=KRYPTOS/sign=0/ord=1/k=6/step=5/rt=col_w6_120453",
+        "ene_hits": 13,
+        "bc_hits": 11,
+        "unk_ll": -252.231005,
+        "pt": "NTGAIDGOHEEQTOHISDOLTEASTNORTHEASTUHTZHTWASRUNNINWKERTAGVTKERWOBERLINCLOCKICSPACTIIAROOMSANDCUPBO"
+      }
+    },
+    {
+      "id": "pos_B1b_alberti_per_nonzero_phase",
+      "kind": "B1b",
+      "detected": true,
+      "exact_97_recovered": true,
+      "holdout_ene_hits": null,
+      "best_witness": {
+        "family": "PartB1b_PeriodicAlberti_64PairsAllPhases",
+        "desc": "B1b/out=STD_PALIMPSEST/in=STD_ABSCISSA/sign=0/k=7/ph=3/step=9/r0=14/rt=rail_r17_o0_inv",
+        "ene_hits": 13,
+        "bc_hits": 11,
+        "unk_ll": -183.076282,
+        "pt": "DMIRATIONTOADAGAINTOAEASTNORTHEASTOUTONTHETOPWHOWASITGOTTHEMTOGBERLINCLOCKWHOMANAGEDTOGETONTHEFRO"
+      }
+    },
+    {
+      "id": "pos_B2a_alberti_ct_trig_26fact",
+      "kind": "B2a",
+      "detected": true,
+      "exact_97_recovered": false,
+      "holdout_ene_hits": null,
+      "best_witness": {
+        "family": "PartB2a_CT_Triggered_Alberti_26FactInner",
+        "desc": "B2a/out=STD/trig=AEIOU/post=1/sign=1/step=19/rt=col_w7_3061524",
+        "ene_hits": 13,
+        "bc_hits": 11,
+        "unk_ll": -234.688726,
+        "pt": "PARZPDTERCROWPETERTHDEASTNORTHEASTKADNAYFSWERDZAUDKLTHERLKDZHIKBERLINCLOCKDETHEYWHITHUSTHATHEWIGN"
+      }
+    },
+    {
+      "id": "pos_B2b_alberti_pt_trig_yarl",
+      "kind": "B2b",
+      "detected": true,
+      "exact_97_recovered": false,
+      "holdout_ene_hits": null,
+      "best_witness": {
+        "family": "PartB2b_PT_Triggered_Alberti",
+        "desc": "B2b/out=KRYPTOS/in=STD_PALIMPSEST/trig=YARL/post=1/step=3/m_mid=1/rt=mysz_w6_012100",
+        "ene_hits": 13,
+        "bc_hits": 11,
+        "unk_ll": -196.966206,
+        "pt": "EYYWYUIBREFPRFIBEBETDEASTNORTHEASTHATHENOWWENTONTICKINGWITHOUTKBERLINCLOCKEWASDOINGITHADHEKNOWNHE"
+      }
+    },
+    {
+      "id": "pos_C1_hebern_1rotor_ord0",
+      "kind": "C",
+      "detected": true,
+      "exact_97_recovered": false,
+      "holdout_ene_hits": null,
+      "best_witness": {
+        "family": "PartC_Hebern1Rotor_26Fact",
+        "desc": "C/stator=KRYPTOS/ord=0/step=19/rt=col_w8_25317604_inv",
+        "ene_hits": 13,
+        "bc_hits": 11,
+        "unk_ll": -272.627576,
+        "pt": "VHESCARECRXWTHTLIONWAEASTNORTHEASTRIDEUORWNNCOCOWAQPDYBUTFETHSGBERLINCLOCKBQDTHPSZEEVIFGGIRCAWAPR"
+      }
+    },
+    {
+      "id": "pos_C2_hebern_1rotor_ord1",
+      "kind": "C",
+      "detected": true,
+      "exact_97_recovered": false,
+      "holdout_ene_hits": null,
+      "best_witness": {
+        "family": "PartC_Hebern1Rotor_26Fact",
+        "desc": "C/stator=STD/ord=1/step=7/rt=row_boust_w5_s0",
+        "ene_hits": 13,
+        "bc_hits": 11,
+        "unk_ll": -261.469082,
+        "pt": "IHTOPRVPYRSHAPEBHEFIREASTNORTHEASTTLMAOGENHEPFIRSBTHSRLWASAQTRIBERLINCLOCKEHZILKTHEVASERIPIMDAMKG"
+      }
+    }
+  ],
+  "negative_shuffles": {
+    "count": 10,
+    "a1_fixed_b2_8_totals": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "a1_fixed_b2_12_per_shuffle": [
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    ],
+    "a1_holdout_best_ene": [
+      0,
+      1,
+      1,
+      0,
+      0,
+      1,
+      1,
+      1,
+      0,
+      1
+    ],
+    "a2_realigned_totals": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "b1_per_26fact_hits": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "b1_per_64pair_ph_hits": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "b2_ct_trig_26fact_hits": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "b2_pt_trig_hits": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "c_hebern_1rotor_26fact_hits": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "best_a_unk_lls": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    "best_b_unk_lls": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    "best_c_unk_lls": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ]
+  }
+}

@@ -1,0 +1,224 @@
+{
+  "experiment_id": "H307",
+  "title": "Exact Verification of Phantom Word-Space Key-Stepping x Periodic/64-Q3, 41-Stream Primary RK & Autokey x 105,982 Routes",
+  "elapsed_sec": 12.336,
+  "threads": 6,
+  "oracle_checks_passed": 114,
+  "n_routes": 105982,
+  "n_primary_streams": 41,
+  "total_primary_chars": 2214276,
+  "k4": {
+    "id": "K4",
+    "a_periodic_p2_11_hits": 0,
+    "a_periodic_p12_hits": 0,
+    "a_periodic_p13_hits": 0,
+    "a_q3_64strips_p2_10_hits": 0,
+    "a_holdout_p2_5_bc_hits": 0,
+    "a_holdout_p2_5_best_ene": 0,
+    "b_primary_rk_41streams_hits": 0,
+    "c_pt_autokey_L1_8_hits": 0,
+    "c_ct_autokey_L1_7_hits": 0,
+    "sample_hit": null
+  },
+  "positive_controls": [
+    {
+      "id": "pos_A1_spaced_Q3_YARL_p4_holdout",
+      "kind": "A_hold",
+      "detected": true,
+      "holdout_ene_hits": 13,
+      "sample_hit": {
+        "part": "PartA_Core36",
+        "desc": "A/Q3_KRYPTOS_Vig/p=4/g=(1,0,1)/phi=2/rt=col_w7_6041532"
+      }
+    },
+    {
+      "id": "pos_A2_spaced_Q3_PALIMPSEST_p10",
+      "kind": "A_core",
+      "detected": true,
+      "holdout_ene_hits": null,
+      "sample_hit": {
+        "part": "PartA_Core36",
+        "desc": "A/Q3_KRYPTOS_Vig/p=10/g=(1,1,1)/phi=1/rt=amsco_w5_s1_seq_14203_inv"
+      }
+    },
+    {
+      "id": "pos_A3_spaced_keyedQ3_ABSCISSA_p8",
+      "kind": "A_q3",
+      "detected": true,
+      "holdout_ene_hits": null,
+      "sample_hit": {
+        "part": "PartA_Core36",
+        "desc": "A/Q3_STD_WELTZEITUHR_Beau/p=8/g=(1,0,1)/phi=2/rt=kwcol_UHLANDSTRA_10"
+      }
+    },
+    {
+      "id": "pos_A4_spaced_Vig_p12",
+      "kind": "A_p12",
+      "detected": true,
+      "holdout_ene_hits": null,
+      "sample_hit": {
+        "part": "PartA_Core36",
+        "desc": "A/Q3_STD_Vig/p=12/g=(1,1,1)/phi=3/rt=spiral_ccw_rev_w16"
+      }
+    },
+    {
+      "id": "pos_B1_spaced_RK_carter_vol1",
+      "kind": "B",
+      "detected": true,
+      "holdout_ene_hits": null,
+      "sample_hit": {
+        "part": "PartB_PrimaryRK",
+        "desc": "B/carter_vol1_doran_raw/t=1760/g=(1,0,1)/wmid=7/ac=KRY/ap=KRY/ak=KRY/sp=1/sk=-1/d=0/rt=col_w8_65213470_inv"
+      }
+    },
+    {
+      "id": "pos_B2_spaced_RK_berlin_speech",
+      "kind": "B",
+      "detected": true,
+      "holdout_ene_hits": null,
+      "sample_hit": {
+        "part": "PartB_PrimaryRK",
+        "desc": "B/berlin_reagan_1987/t=526/g=(1,1,1)/wmid=7/ac=STD/ap=STD/ak=STD/sp=1/sk=1/d=7/rt=rail_r21_o15_inv"
+      }
+    },
+    {
+      "id": "pos_B3_spaced_RK_sculpture_panel",
+      "kind": "B",
+      "detected": true,
+      "holdout_ene_hits": null,
+      "sample_hit": {
+        "part": "PartB_PrimaryRK",
+        "desc": "B/sculp_left_rows/t=71/g=(1,0,1)/wmid=7/ac=KRY/ap=STD/ak=KRY/sp=-1/sk=1/d=13/rt=mysz_w6_011202_inv"
+      }
+    },
+    {
+      "id": "pos_B4_spaced_RK_carter_journal",
+      "kind": "B",
+      "detected": true,
+      "holdout_ene_hits": null,
+      "sample_hit": {
+        "part": "PartB_PrimaryRK",
+        "desc": "B/journal_season-1_journal/t=346/g=(1,0,0)/wmid=7/ac=KRY/ap=KRY/ak=STD/sp=1/sk=1/d=0/rt=col_w6_350412_inv"
+      }
+    },
+    {
+      "id": "pos_C1_spaced_PT_autokey_L7_sepX",
+      "kind": "C_pt",
+      "detected": true,
+      "holdout_ene_hits": null,
+      "sample_hit": {
+        "part": "PartC_PT_Autokey",
+        "desc": "C_PT/AK_KRYPTOS_KRYPTOS_KRYPTOS_Vig/L=7/two_sp=false/sep=X/rt=col_w7_0132654"
+      }
+    },
+    {
+      "id": "pos_C2_spaced_CT_autokey_L4_sepE",
+      "kind": "C_ct",
+      "detected": true,
+      "holdout_ene_hits": null,
+      "sample_hit": {
+        "part": "PartC_CT_Autokey",
+        "desc": "C_CT/AK_STD_KRYPTOS_STD_Beau/L=4/two_sp=true/sep=E/rt=row_boust_w3_s1"
+      }
+    }
+  ],
+  "negative_shuffles": {
+    "count": 10,
+    "a_periodic_p2_11_hits": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "a_periodic_p12_hits": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "a_periodic_p13_hits": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "a_q3_64strips_p2_10_hits": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "a_holdout_p2_5_best_ene": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "b_primary_rk_41streams_hits": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "c_pt_autokey_L1_8_hits": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "c_ct_autokey_L1_7_hits": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  }
+}

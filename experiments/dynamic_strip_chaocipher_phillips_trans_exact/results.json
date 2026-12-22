@@ -1,0 +1,264 @@
+{
+  "experiment_id": "H302",
+  "title": "Exact Verification of Self-Updating Paper Strips (Chaocipher/MTF/State-Rot), ACA Phillips-8 & Wheatstone 27:26 x 105,982 Routes",
+  "elapsed_sec": 20.367,
+  "threads": 6,
+  "oracle_checks_passed": 213,
+  "n_routes": 105982,
+  "n_phillips_progressions": 1024,
+  "k4": {
+    "id": "K4",
+    "a1_chaocipher_26fact_hits": 0,
+    "a1_mtf_swap_8rules_26fact_hits": 0,
+    "a2_state_rot_26fact_hits": 0,
+    "a3_mtfp_mtbp_sub_trans_hits": 0,
+    "b_phillips_1024_hits": 0,
+    "b_phillips_holdout_bc_hits": 0,
+    "b_phillips_holdout_best_ene": 0,
+    "c_wheatstone_27fact_hits": 0,
+    "best_a": null,
+    "best_b": null,
+    "best_c": null
+  },
+  "positive_controls": [
+    {
+      "id": "pos_A1_1_trans_chaocipher_rand26factR",
+      "kind": "A1_chao",
+      "detected": true,
+      "exact_97_recovered": false,
+      "holdout_ene_hits": null,
+      "best_witness": {
+        "family": "PartA1_Trans_Chaocipher_26FactR",
+        "desc": "A1/Chaocipher/L=KRYPTOS_rot14/rt=col_w7_5324601",
+        "key_spec": "P_init=ODFGJMPIRQNUCVSHTKLEWAXYBZ",
+        "ene_hits": 13,
+        "bc_hits": 11,
+        "unk_ll": -224.014923,
+        "pt": "ASGULLEWOUTBXTHEROOTSEASTNORTHEASTEWATHERANWMRGHILLIGSDLAREWSOSBERLINCLOCKUBXBEDANTOCRXDILBERTHAW"
+      }
+    },
+    {
+      "id": "pos_A1_2_trans_chaocipher_kw",
+      "kind": "A1_chao",
+      "detected": true,
+      "exact_97_recovered": true,
+      "holdout_ene_hits": null,
+      "best_witness": {
+        "family": "PartA1_Trans_Chaocipher_26FactR",
+        "desc": "A1/Chaocipher/L=STD_PALIMPSEST_rot13/rt=amsco_w5_s1_seq_02341",
+        "key_spec": "P_init=ABSCIDEFGHJKLMNOPQRTUVWXYZ",
+        "ene_hits": 13,
+        "bc_hits": 11,
+        "unk_ll": -184.166731,
+        "pt": "RSKIRTSISHALLFEELTHATEASTNORTHEASTTOTHEMANDBEVERYDIGNIFIEDITWONBERLINCLOCKLIEVEINFAIRIESTHENIMAFR"
+      }
+    },
+    {
+      "id": "pos_A1_3_trans_mtfc_mtbp_rand26factP",
+      "kind": "A1_mtf",
+      "detected": true,
+      "exact_97_recovered": false,
+      "holdout_ene_hits": null,
+      "best_witness": {
+        "family": "PartA1_Trans_DynamicStrip_26FactP",
+        "desc": "A1/mtf_c_mtb_p/C=STD_EASTNORTHEAST/rt=kwcol_ALEXANDERPLATZ_14",
+        "key_spec": "P_init=RTAEDSFOGJBMPQUNVWXKHYZILC",
+        "ene_hits": 13,
+        "bc_hits": 11,
+        "unk_ll": -204.508612,
+        "pt": "HEVRASSJASSOTHICKANUSEASTNORTHEASTOOKEUASIWTHEFHAUNOROODTOBREATBERLINCLOCKLACEWORTHEDIUONTEYENKNO"
+      }
+    },
+    {
+      "id": "pos_A1_4_trans_swap_adjp_rand26factP",
+      "kind": "A1_mtf",
+      "detected": true,
+      "exact_97_recovered": false,
+      "holdout_ene_hits": null,
+      "best_witness": {
+        "family": "PartA1_Trans_DynamicStrip_26FactP",
+        "desc": "A1/swap_adj_p/C=KRYPTOS/rt=spiral_cw_w4",
+        "key_spec": "P_init=DFLGJMNPAKQCURBSEVWXIOTYZH",
+        "ene_hits": 13,
+        "bc_hits": 11,
+        "unk_ll": -209.688114,
+        "pt": "HOMBEENLEUINTOAGGEARIEASTNORTHEASTETINZORUINARILDHEMASFERDYIWEUBERLINCLOCKHECALLEUAZENGRADERPEETI"
+      }
+    },
+    {
+      "id": "pos_A2_trans_state_rot_pos_rand26factP",
+      "kind": "A2",
+      "detected": true,
+      "exact_97_recovered": false,
+      "holdout_ene_hits": null,
+      "best_witness": {
+        "family": "PartA2_Trans_StateRotated_26FactP",
+        "desc": "A2/rot_pos/C=STD_BERLINCLOCK/dir=+/off=1/rt=rail_r18_o7_inv",
+        "key_spec": "P_init=ERDFOHKGJSMIPQCUVNWXLABYZT",
+        "ene_hits": 13,
+        "bc_hits": 11,
+        "unk_ll": -273.787516,
+        "pt": "ATVAIJNOHEEJTOHISJOLEEASTNORTHEASTCHESHEFASRYNNINMHEREANJTHEREOBERLINCLOCKINSVECTINMROOQSANJCYVBO"
+      }
+    },
+    {
+      "id": "pos_A3_mtfp_sub_trans_both_rand26fact",
+      "kind": "A3",
+      "detected": true,
+      "exact_97_recovered": false,
+      "holdout_ene_hits": null,
+      "best_witness": null
+    },
+    {
+      "id": "pos_B1_phillips8_sub_trans_holdout",
+      "kind": "B_hold",
+      "detected": true,
+      "exact_97_recovered": true,
+      "holdout_ene_hits": 13,
+      "best_witness": {
+        "family": "PartB_Phillips8_SubTrans",
+        "desc": "B/SubTrans/STD_PALIMPSEST/2x13/C/+1+1/b=5/rt=col_w7_6413052_inv",
+        "key_spec": "phillips=STD_PALIMPSEST/2x13/C/+1+1/b=5/order=SubTrans",
+        "ene_hits": 13,
+        "bc_hits": 11,
+        "unk_ll": -170.202471,
+        "pt": "EARDPETERCROWPETERTHEEASTNORTHEASTSALWAYSTHUSTHATHESIGNALLEDHISBERLINCLOCKERTHEYWHISPEREDANDGATHE"
+      }
+    },
+    {
+      "id": "pos_B2_phillips8_trans_sub",
+      "kind": "B",
+      "detected": true,
+      "exact_97_recovered": true,
+      "holdout_ene_hits": null,
+      "best_witness": {
+        "family": "PartB_Phillips8_TransSub",
+        "desc": "B/TransSub/KRYPTOS/2x13/C/-1-1/b=7/rt=mysz_w6_011123_inv",
+        "key_spec": "phillips=KRYPTOS/2x13/C/-1-1/b=7/order=TransSub",
+        "ene_hits": 13,
+        "bc_hits": 11,
+        "unk_ll": -176.788179,
+        "pt": "HOOKORMETHISTIMEHEHADEASTNORTHEASTHATHENOWWENTONTICKINGWITHOUTKBERLINCLOCKEWASDOINGITHADHEKNOWNHE"
+      }
+    },
+    {
+      "id": "pos_C1_trans_wheatstone_rand27fact",
+      "kind": "C",
+      "detected": true,
+      "exact_97_recovered": false,
+      "holdout_ene_hits": null,
+      "best_witness": {
+        "family": "PartC_Trans_Wheatstone_27FactOuter",
+        "desc": "C/Wheatstone/in=KRYPTOS_REV/ccw_26/rt=col_w6_530124",
+        "key_spec": "outer27=SDTFIKGNJMPQUVAWLBXRCYOHEZ+;pt27=LETXINVVIELTOAXRIONMAEASTNORTHEASTRAFEJORONESECOMARFLQBDTLETDEVBERLINCLOCKIEFAETSTHESCARECREMEETL",
+        "ene_hits": 13,
+        "bc_hits": 11,
+        "unk_ll": -246.170269,
+        "pt": "LETXINVVIELTOAXRIONMAEASTNORTHEASTRAFEJORONESECOMARFLQBDTLETDEVBERLINCLOCKIEFAETSTHESCARECREMEETL"
+      }
+    },
+    {
+      "id": "pos_C2_trans_wheatstone_rand27fact",
+      "kind": "C",
+      "detected": true,
+      "exact_97_recovered": false,
+      "holdout_ene_hits": null,
+      "best_witness": {
+        "family": "PartC_Trans_Wheatstone_27FactOuter",
+        "desc": "C/Wheatstone/in=STD_PALIMPSEST/cw_26/rt=col_w7_1546203_inv",
+        "key_spec": "outer27=NSDFGJIMPAQLBETKURVWXCYZO+H;pt27=INTOWROWERSHAWTTHEMIEEASTNORTHEASTTLQTOMEEHERFIRSTTHEREYASASTRIBERLINCLOCKETSILKTHENASTRIWOFVAEKM",
+        "ene_hits": 13,
+        "bc_hits": 11,
+        "unk_ll": -207.726208,
+        "pt": "INTOWROWERSHAWTTHEMIEEASTNORTHEASTTLQTOMEEHERFIRSTTHEREYASASTRIBERLINCLOCKETSILKTHENASTRIWOFVAEKM"
+      }
+    }
+  ],
+  "negative_shuffles": {
+    "count": 10,
+    "a1_chaocipher_26fact_hits": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "a1_mtf_swap_8rules_26fact_hits": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "a2_state_rot_26fact_hits": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "a3_mtfp_mtbp_sub_trans_hits": [
+      2,
+      1,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "b_phillips_1024_hits": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "b_phillips_holdout_best_ene": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "c_wheatstone_27fact_hits": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  }
+}

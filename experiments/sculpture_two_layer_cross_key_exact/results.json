@@ -1,0 +1,221 @@
+{
+  "experiment_id": "H305",
+  "title": "Exact Verification of Sculpture Two-Layer Cross-Tableau Keys (434=434 Lower-Half Extra-L & K1-K3 Dual-Stream) x 105,982 Routes",
+  "elapsed_sec": 7.367,
+  "threads": 6,
+  "oracle_checks_passed": 42,
+  "n_routes": 105982,
+  "n_diagonals": 4917,
+  "n_part_a_cross_key_windows": 4874696,
+  "n_part_b_primary_windows": 16528,
+  "k4": {
+    "id": "K4",
+    "a_cross_key_sub_trans_hits": 0,
+    "a_holdout_bc_hits": 0,
+    "a_holdout_best_ene": 0,
+    "b_cross_key_trans_sub_hits": 0,
+    "best_a": null,
+    "best_b": null
+  },
+  "positive_controls": [
+    {
+      "id": "pos_1_lower434_sync_extral_sub_trans_holdout",
+      "kind": "A_hold",
+      "detected": true,
+      "exact_97_recovered": true,
+      "holdout_ene_hits": 13,
+      "best_witness": {
+        "family": "PartA_TwoLayerCrossKey_SubTrans",
+        "desc": "A/SubTrans/Lower434_K3xRightExtraL/s1=0/s2=0/ExtraL_RightEdge_Body/ac=KRY/ap=KRY/ak=STD/sp=1/sk=1/d=7/rt=col_w7_4602513_inv",
+        "key_spec": "k97=UXHDGVAORFDMMDMCTBJVDFSHDSRLZFUIQMORSQIHCYMFHSSGAEZHMNXNZOAWKLBBPRUJDYOGLRQPZQTESKICAMWLMEHGNFSSE;ac=KRY;ap=KRY;ak=STD;sp=1;sk=1;d=7;order=SubTrans",
+        "ene_hits": 13,
+        "bc_hits": 11,
+        "unk_ll": -188.550983,
+        "pt": "ASPULLEDOUTBYTHEROOTSEASTNORTHEASTEDATHERANDMRPHILLIPSGLAREDSOSBERLINCLOCKUBYBEGANTOCRYGILBERTHAD"
+      }
+    },
+    {
+      "id": "pos_2_lower434_offset_119_203_sub_trans",
+      "kind": "A",
+      "detected": true,
+      "exact_97_recovered": true,
+      "holdout_ene_hits": null,
+      "best_witness": {
+        "family": "PartA_TwoLayerCrossKey_SubTrans",
+        "desc": "A/SubTrans/Lower434_K3xRightExtraL/s1=119/s2=203/RowSTD_ScanBodyKRY_ColSTD/ac=STD/ap=KRY/ak=KRY/sp=-1/sk=1/d=19/rt=amsco_w5_s2_seq_32104",
+        "key_spec": "k97=IFWHTIAEYNPAMZSINVSPKBHXENXBCUGQKNKWKHLYRCCGWLPOSBUMAICREMCBKFGUBMVLMMETCQOJFDSEEZWNJPEOUHEFTSZWV;ac=STD;ap=KRY;ak=KRY;sp=-1;sk=1;d=19;order=SubTrans",
+        "ene_hits": 13,
+        "bc_hits": 11,
+        "unk_ll": -184.166731,
+        "pt": "RSKIRTSISHALLFEELTHATEASTNORTHEASTTOTHEMANDBEVERYDIGNIFIEDITWONBERLINCLOCKLIEVEINFAIRIESTHENIMAFR"
+      }
+    },
+    {
+      "id": "pos_3_k123_ctxpt_sync56_sub_trans",
+      "kind": "A",
+      "detected": true,
+      "exact_97_recovered": true,
+      "holdout_ene_hits": null,
+      "best_witness": {
+        "family": "PartA_TwoLayerCrossKey_SubTrans",
+        "desc": "A/SubTrans/K123_CTxPT_IntendedSync/s1=56/s2=56/RowSTD_ColSTD_BodyKRY/ac=KRY/ap=KRY/ak=KRY/sp=1/sk=-1/d=11/rt=kwcol_POLYGRAPHIC_11_inv",
+        "key_spec": "k97=KCEUQNJPXECFVMWADAYRFNPXTBUHWMIXXWCSLMXXTBUHVWJKCWQYVWJJBLZVWCAVTIZRDLPJDFWSWIPWUMQFSVPNTECFNSWRL;ac=KRY;ap=KRY;ak=KRY;sp=1;sk=-1;d=11;order=SubTrans",
+        "ene_hits": 13,
+        "bc_hits": 11,
+        "unk_ll": -179.161883,
+        "pt": "HEGRASSWASSOTHICKANDSEASTNORTHEASTOOKEDASIFTHEYHADNOROOMTOBREATBERLINCLOCKLACEFORTHEMIDONTEVENKNO"
+      }
+    },
+    {
+      "id": "pos_4_k123_ctxpt_off_310_512_sub_trans",
+      "kind": "A",
+      "detected": true,
+      "exact_97_recovered": true,
+      "holdout_ene_hits": null,
+      "best_witness": {
+        "family": "PartA_TwoLayerCrossKey_SubTrans",
+        "desc": "A/SubTrans/K123_CTxPT_Carved/s1=310/s2=512/RowKRY_ColKRY_BodySTD/ac=KRY/ap=STD/ak=STD/sp=1/sk=1/d=3/rt=spiral_cw_w16_inv",
+        "key_spec": "k97=TVQLPACNMULASOUNHYXVVGKDKADZISKJFLTIXLTQLYNTZTRBKSMQIJGCUYCCVFYAZWDISSFCEZUAYQSKPCDGPSDLAOOYZMDSZ;ac=KRY;ap=STD;ak=STD;sp=1;sk=1;d=3;order=SubTrans",
+        "ene_hits": 13,
+        "bc_hits": 11,
+        "unk_ll": -189.291776,
+        "pt": "HOWBEENLEDINTOAPPEARIEASTNORTHEASTETINGORDINARILYHEWASVERYFIXEDBERLINCLOCKHECALLEDAGENPRAYERMEETI"
+      }
+    },
+    {
+      "id": "pos_5_k123_pt_selflag59_sub_trans",
+      "kind": "A",
+      "detected": true,
+      "exact_97_recovered": true,
+      "holdout_ene_hits": null,
+      "best_witness": {
+        "family": "PartA_TwoLayerCrossKey_SubTrans",
+        "desc": "A/SubTrans/K123_PT_SelfLag/s1=56/s2=115/RowSTD_ColSTD_BodyKRY/ac=STD/ap=STD/ak=KRY/sp=-1/sk=-1/d=22/rt=col_w8_01475263",
+        "key_spec": "k97=WPSMHRLRRXOKWZVWTMYJKKVCQRTFURMMEGKFVMCVERXAFXTEFTFVFEAXGQWXXPQKKAFVYMYLUJEIQIVIOAZKGJEYLHEMNSTEY;ac=STD;ap=STD;ak=KRY;sp=-1;sk=-1;d=22;order=SubTrans",
+        "ene_hits": 13,
+        "bc_hits": 11,
+        "unk_ll": -184.152693,
+        "pt": "ATPAIDNOHEEDTOHISDOLEEASTNORTHEASTCHESHEWASRUNNINGHEREANDTHEREOBERLINCLOCKINSPECTINGROOMSANDCUPBO"
+      }
+    },
+    {
+      "id": "pos_6_upper_x_rightlower_sub_trans",
+      "kind": "A",
+      "detected": true,
+      "exact_97_recovered": true,
+      "holdout_ene_hits": null,
+      "best_witness": {
+        "family": "PartA_TwoLayerCrossKey_SubTrans",
+        "desc": "A/SubTrans/Upper432_x_RightLower434/s1=44/s2=180/ExtraL_RightEdge_Body/ac=KRY/ap=KRY/ak=STD/sp=1/sk=1/d=14/rt=rail_r18_o8_inv",
+        "key_spec": "k97=AXKCBXNSIDLEDZQLAAVMWEGZCEFJCAJSHHFKQSBTHPNABTTJURXYKFJLEZVGRMOIQDDEBZTHOXDTFGZJKBZLOJBWKVAWOQQQT;ac=KRY;ap=KRY;ak=STD;sp=1;sk=1;d=14;order=SubTrans",
+        "ene_hits": 13,
+        "bc_hits": 11,
+        "unk_ll": -183.076282,
+        "pt": "DMIRATIONTOADAGAINTOAEASTNORTHEASTOUTONTHETOPWHOWASITGOTTHEMTOGBERLINCLOCKWHOMANAGEDTOGETONTHEFRO"
+      }
+    },
+    {
+      "id": "pos_7_k0morse_x_k3_sub_trans",
+      "kind": "A",
+      "detected": true,
+      "exact_97_recovered": true,
+      "holdout_ene_hits": null,
+      "best_witness": {
+        "family": "PartA_TwoLayerCrossKey_SubTrans",
+        "desc": "A/SubTrans/K0Morse_x_LeftLowerK3/s1=17/s2=88/RowSTD_ScanBodyKRY_ColSTD/ac=KRY/ap=STD/ak=KRY/sp=-1/sk=1/d=5/rt=mysz_w6_010001_inv",
+        "key_spec": "k97=LEBBHESTPGRLNWUPIHVBKTMLSWFGQCMDTURCECFCZWNREDBQTRYQOMDJMAYTFRNRHBKSVMTXDYQMKWGKMHQZYDZHTDAJHUMAE;ac=KRY;ap=STD;ak=KRY;sp=-1;sk=1;d=5;order=SubTrans",
+        "ene_hits": 13,
+        "bc_hits": 11,
+        "unk_ll": -170.202471,
+        "pt": "EARDPETERCROWPETERTHEEASTNORTHEASTSALWAYSTHUSTHATHESIGNALLEDHISBERLINCLOCKERTHEYWHISPEREDANDGATHE"
+      }
+    },
+    {
+      "id": "pos_8_trans_sub_lower434_sync0",
+      "kind": "B",
+      "detected": true,
+      "exact_97_recovered": true,
+      "holdout_ene_hits": null,
+      "best_witness": {
+        "family": "PartB_TwoLayerCrossKey_TransSub",
+        "desc": "B/TransSub/Lower434_K3xRightExtraL/sync_w=0/ExtraL_RightEdge_Body/KRY_KRY_KRY_P-K/rt=col_w6_012435",
+        "key_spec": "k97=UXHDGVAORFDMMDMCTBJVDFSHDSRLZFUIQMORSQIHCYMFHSSGAEZHMNXNZOAWKLBBPRUJDYOGLRQPZQTESKICAMWLMEHGNFSSE;ac=KRY;ap=KRY;ak=KRY;sp=1;sk=-1;d=0;order=TransSub",
+        "ene_hits": 13,
+        "bc_hits": 11,
+        "unk_ll": -176.788179,
+        "pt": "HOOKORMETHISTIMEHEHADEASTNORTHEASTHATHENOWWENTONTICKINGWITHOUTKBERLINCLOCKEWASDOINGITHADHEKNOWNHE"
+      }
+    },
+    {
+      "id": "pos_9_trans_sub_k123_ctxpt_sync115",
+      "kind": "B",
+      "detected": true,
+      "exact_97_recovered": true,
+      "holdout_ene_hits": null,
+      "best_witness": {
+        "family": "PartB_TwoLayerCrossKey_TransSub",
+        "desc": "B/TransSub/K123_CTxPT_Carved/sync_w=115/RowSTD_ColSTD_BodyKRY/STD_KRY_STD_-P+K/rt=col_w7_6154032_inv",
+        "key_spec": "k97=VWCAVTIZRDLPJDFWSWIPWUMQFSVPNTECFNSWRLLQYSFHWNSEFCYWWLFGHFIMVNEGHFVNATEEMFMIWDMHUVYNWIFUHWAAWKAQC;ac=STD;ap=KRY;ak=STD;sp=-1;sk=1;d=0;order=TransSub",
+        "ene_hits": 13,
+        "bc_hits": 11,
+        "unk_ll": -190.122169,
+        "pt": "THESCARECROWTHELIONWAEASTNORTHEASTRADEFORONESOCOWARDLYBUTLETUSGBERLINCLOCKIEDTHESLEEPINGGIRLTOAPR"
+      }
+    },
+    {
+      "id": "pos_10_trans_sub_pt_selflag59",
+      "kind": "B",
+      "detected": true,
+      "exact_97_recovered": true,
+      "holdout_ene_hits": null,
+      "best_witness": {
+        "family": "PartB_TwoLayerCrossKey_TransSub",
+        "desc": "B/TransSub/K123_PT_SelfLag/s1=56_s2=115/RowSTD_ScanBodyKRY_ColSTD/KRY_KRY_STD_P+K/rt=row_boust_w15_s1",
+        "key_spec": "k97=YVYPFFYWWNMXSDRYTDNHGRXJKGTLYFBPNGHLZXJTCGIGLUDVMALBLEGRTTSUVPVPGGLXFONPPQIEMNXWCQYTTFCRYKRPNNYEY;ac=KRY;ap=KRY;ak=STD;sp=1;sk=1;d=0;order=TransSub",
+        "ene_hits": 13,
+        "bc_hits": 11,
+        "unk_ll": -184.780631,
+        "pt": "INTOPROPERSHAPETHEGIREASTNORTHEASTTLYTOGETHERFIRSTTHEREWASASTRIBERLINCLOCKENSILKTHENASTRIPOFDARKG"
+      }
+    }
+  ],
+  "negative_shuffles": {
+    "count": 10,
+    "a_cross_key_sub_trans_hits": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "a_holdout_best_ene": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "b_cross_key_trans_sub_hits": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  }
+}

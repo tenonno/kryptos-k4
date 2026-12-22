@@ -1,0 +1,233 @@
+{
+  "experiment_id": "H311",
+  "title": "Exact Verification of Fleissner 10x10 4-Turn Grilles (16 Configs x ALL 4^25 = 1.13e15 Grilles) & 180-deg/Flip 2-Turn Grilles (104 Configs x ALL 2^49 = 5.63e14 Grilles) x Periodic/48-KW Q3, PT/CT-Autokey, and 41-Stream Primary RK (Both Orders)",
+  "elapsed_sec": 561.081,
+  "threads": 6,
+  "oracle_checks_passed": 188,
+  "n_2turn_configs": 104,
+  "n_10x10_plans": 16,
+  "n_kw48_phases": 5680,
+  "k4": {
+    "id": "K4",
+    "a1_2turn_periodic_kw_hits": 0,
+    "a1_2turn_holdout_best_bc": 0,
+    "a2_2turn_autokey_hits": 0,
+    "a3_2turn_primary_rk_hits": 0,
+    "b1_10x10_periodic_kw_hits": 0,
+    "b1_10x10_holdout_best_bc": 0,
+    "b2_10x10_autokey_hits": 0,
+    "b3_10x10_primary_rk_hits": 0,
+    "sample_hit": null
+  },
+  "positive_controls": [
+    {
+      "id": "pos_1_rot180_qmark0_rand2pow49_PALIMPSEST",
+      "layer": "a1",
+      "detected": true,
+      "reencrypt_97_verified": true,
+      "holdout_bc_hits": null,
+      "sample_hit": {
+        "part": "PartA1_2Turn_KW_SubGrille",
+        "desc": "rot180_98_d0/Q3_KRYPTOS_Vig/PALIMPSEST+0"
+      }
+    },
+    {
+      "id": "pos_2_vflip14x7_tail_GrilleSub_ABSCISSA",
+      "layer": "a1",
+      "detected": true,
+      "reencrypt_97_verified": true,
+      "holdout_bc_hits": null,
+      "sample_hit": {
+        "part": "PartA1_2Turn_KW_GrilleSub",
+        "desc": "vflip14x7_d97/Q3_STD_WELTZEITUHR_Vig/ABSCISSA+0"
+      }
+    },
+    {
+      "id": "pos_3_rot180_dead41_Grille_CTAutokey_L9",
+      "layer": "a2",
+      "detected": true,
+      "reencrypt_97_verified": true,
+      "holdout_bc_hits": null,
+      "sample_hit": {
+        "part": "PartA2_2Turn_CTAutokey_GrilleSub",
+        "desc": "rot180_98_d41/AK_KRYPTOS_KRYPTOS_KRYPTOS_Vig/L=9"
+      }
+    },
+    {
+      "id": "pos_4_rot180_head1_berlin_RK",
+      "layer": "a3",
+      "detected": true,
+      "reencrypt_97_verified": true,
+      "holdout_bc_hits": null,
+      "sample_hit": {
+        "part": "PartA3_2Turn_PrimaryRK_SubGrille",
+        "desc": "rot180_98_d97/berlin_reagan_1987/pos=250/AK_STD_STD_STD_Vig"
+      }
+    },
+    {
+      "id": "pos_5_10x10_center3_CW_rand4pow25_WELTZEITUHR",
+      "layer": "b1",
+      "detected": true,
+      "reencrypt_97_verified": true,
+      "holdout_bc_hits": null,
+      "sample_hit": {
+        "part": "PartB1_10x10_KW_SubGrille",
+        "desc": "Center3_Last_CW/Q3_KRYPTOS_Vig/WELTZEITUHR+0"
+      }
+    },
+    {
+      "id": "pos_6_10x10_corners3_CCW_GrilleSub_CHABAROWSK",
+      "layer": "b1",
+      "detected": true,
+      "reencrypt_97_verified": true,
+      "holdout_bc_hits": null,
+      "sample_hit": {
+        "part": "PartB1_10x10_KW_GrilleSub",
+        "desc": "Corners3_CCW/Q3_STD_PALIMPSEST_Vig/CHABAROWSK+0"
+      }
+    },
+    {
+      "id": "pos_7_10x10_tail3_CW_p1_R_holdout_ENE_to_BC",
+      "layer": "b1_hold",
+      "detected": true,
+      "reencrypt_97_verified": true,
+      "holdout_bc_hits": 11,
+      "sample_hit": {
+        "part": "PartB1_10x10_All26p_SubGrille",
+        "desc": "Tail3_CW/Q3_KRYPTOS_Vig/p=1"
+      }
+    },
+    {
+      "id": "pos_8_10x10_misspell3A_PTAutokey_L3",
+      "layer": "b2",
+      "detected": true,
+      "reencrypt_97_verified": true,
+      "holdout_bc_hits": null,
+      "sample_hit": {
+        "part": "PartB2_10x10_PTAutokey_SubGrille",
+        "desc": "Misspell3_A_CW/AK_STD_STD_STD_Vig/L=3"
+      }
+    },
+    {
+      "id": "pos_9_10x10_YAR3_CCW_Grille_CTAutokey_L10",
+      "layer": "b2",
+      "detected": true,
+      "reencrypt_97_verified": true,
+      "holdout_bc_hits": null,
+      "sample_hit": {
+        "part": "PartB2_10x10_CTAutokey_GrilleSub",
+        "desc": "Head3_CCW/AK_STD_STD_STD_Vig/L=10"
+      }
+    },
+    {
+      "id": "pos_10_10x10_center3_CW_carter_vol1_RK",
+      "layer": "b3",
+      "detected": true,
+      "reencrypt_97_verified": true,
+      "holdout_bc_hits": null,
+      "sample_hit": {
+        "part": "PartB3_10x10_PrimaryRK_SubGrille",
+        "desc": "Center3_Last_CW/carter_vol1_doran_raw/pos=128115/AK_KRYPTOS_KRYPTOS_KRYPTOS_Vig"
+      }
+    }
+  ],
+  "negative_shuffles": {
+    "count": 10,
+    "a1_2turn_periodic_kw_hits": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "a1_2turn_holdout_best_bc": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "a2_2turn_autokey_hits": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "a3_2turn_primary_rk_hits": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "b1_10x10_periodic_kw_hits": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "b1_10x10_holdout_best_bc": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "b2_10x10_autokey_hits": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "b3_10x10_primary_rk_hits": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  }
+}

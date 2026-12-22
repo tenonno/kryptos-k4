@@ -1,0 +1,483 @@
+{
+  "experiment_id": "H300",
+  "title": "Exact Verification of Gapped / Interrupted Primary-Source Running Keys & Non-Zero Shift x 105,982 Routes",
+  "elapsed_sec": 251.025,
+  "threads": 6,
+  "oracle_checks_passed": 206,
+  "corpus_summary": {
+    "total_streams": 41,
+    "total_chars": 2214276,
+    "part_c_core_streams": 22,
+    "part_c_core_chars": 73930,
+    "groups": {
+      "sculpture": {
+        "streams": 7,
+        "chars": 6733,
+        "part_c_core_streams": 7
+      },
+      "k0_morse": {
+        "streams": 5,
+        "chars": 976,
+        "part_c_core_streams": 5
+      },
+      "berlin_docs": {
+        "streams": 7,
+        "chars": 24651,
+        "part_c_core_streams": 7
+      },
+      "carter_journals": {
+        "streams": 15,
+        "chars": 390756,
+        "part_c_core_streams": 2
+      },
+      "carter_vol1": {
+        "streams": 4,
+        "chars": 842058,
+        "part_c_core_streams": 1
+      },
+      "carter_vol23": {
+        "streams": 3,
+        "chars": 949102,
+        "part_c_core_streams": 0
+      }
+    }
+  },
+  "search_space": {
+    "part_a_routes": 105982,
+    "tableau_shift_models_832": 832,
+    "part_b1_maps": 652,
+    "part_b2_canonical_maps": 92,
+    "part_b2_gap_range": [
+      -256,
+      256
+    ],
+    "part_c_nonzero_gaps_40": [
+      -62,
+      -31,
+      -30,
+      -24,
+      -16,
+      -15,
+      -14,
+      -13,
+      -12,
+      -11,
+      -10,
+      -9,
+      -8,
+      -7,
+      -6,
+      -5,
+      -4,
+      -3,
+      -2,
+      -1,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      24,
+      30,
+      31,
+      62
+    ]
+  },
+  "k4": {
+    "id": "K4",
+    "a_ene_13_hits": 0,
+    "a_bc_11_hits": 4,
+    "a_gapped_24_pairs": 0,
+    "a_contiguous_24_hits": 0,
+    "a_bc_holdout_best_ene_hits": 0,
+    "a_bc_holdout_best_unk_ll": -465.482625,
+    "a_best": null,
+    "b1_ene_13_hits": 0,
+    "b1_bc_11_hits": 0,
+    "b1_gapped_24_pairs": 0,
+    "b1_contiguous_24_hits": 0,
+    "b1_best": null,
+    "b2_gapped_err_hits": 0,
+    "b2_best": null,
+    "c_tested": true,
+    "c_gapped_sat_hits": 0,
+    "c_unknown_hits": 0,
+    "c_best": null
+  },
+  "positive_controls": [
+    {
+      "id": "pos_A1_vol1_kwcol_d7_gap9",
+      "target_part": "A",
+      "detected": true,
+      "exact_unknown73_or_97_recovered": true,
+      "a_gapped_24_pairs": 32,
+      "b1_gapped_24_pairs": 0,
+      "b2_gapped_err_hits": 0,
+      "c_gapped_sat_hits": 0,
+      "best_candidate": {
+        "part": "PartA_RK_Then_Trans_105k",
+        "desc": "A/rt=col_w7_1356240/C:KRY/P:STD/K:STD/Vig(++ )/d'=7/ene=carter_vol1_doran_raw:127495(fwd)/bc=carter_vol1_doran_raw:127546(fwd)",
+        "ene_hits": 13,
+        "bc_hits": 11,
+        "delta": 9,
+        "u_split": 48,
+        "unk_ll": -188.550983,
+        "pt": "ASPULLEDOUTBYTHEROOTSEASTNORTHEASTEDATHERANDMRPHILLIPSGLAREDSOSBERLINCLOCKUBYBEGANTOCRYGILBERTHAD"
+      }
+    },
+    {
+      "id": "pos_A2_berlin_amsco_d19_gap_neg18",
+      "target_part": "A",
+      "detected": true,
+      "exact_unknown73_or_97_recovered": true,
+      "a_gapped_24_pairs": 2,
+      "b1_gapped_24_pairs": 0,
+      "b2_gapped_err_hits": 0,
+      "c_gapped_sat_hits": 0,
+      "best_candidate": {
+        "part": "PartA_RK_Then_Trans_105k",
+        "desc": "A/rt=amsco_w5_s1_seq_41302/C:STD/P:KRY/K:KRY/Beau(-+)/d'=19/ene=berlin_reagan_1987:1500(fwd)/bc=berlin_reagan_1987:1524(fwd)",
+        "ene_hits": 13,
+        "bc_hits": 11,
+        "delta": -18,
+        "u_split": 48,
+        "unk_ll": -184.166731,
+        "pt": "RSKIRTSISHALLFEELTHATEASTNORTHEASTTOTHEMANDBEVERYDIGNIFIEDITWONBERLINCLOCKLIEVEINFAIRIESTHENIMAFR"
+      }
+    },
+    {
+      "id": "pos_A3_journal_spiral_d11_gap47",
+      "target_part": "A",
+      "detected": true,
+      "exact_unknown73_or_97_recovered": true,
+      "a_gapped_24_pairs": 4,
+      "b1_gapped_24_pairs": 0,
+      "b2_gapped_err_hits": 0,
+      "c_gapped_sat_hits": 0,
+      "best_candidate": {
+        "part": "PartA_RK_Then_Trans_105k",
+        "desc": "A/rt=spiral_ccw_rev_w32_inv/C:KRY/P:KRY/K:KRY/Var(+-)/d'=11/ene=journal_season-1_journal:9978(rev)/bc=journal_season-1_journal:9891(rev)",
+        "ene_hits": 13,
+        "bc_hits": 11,
+        "delta": -47,
+        "u_split": 48,
+        "unk_ll": -179.161883,
+        "pt": "HEGRASSWASSOTHICKANDSEASTNORTHEASTOOKEDASIFTHEYHADNOROOMTOBREATBERLINCLOCKLACEFORTHEMIDONTEVENKNO"
+      }
+    },
+    {
+      "id": "pos_A4_twodoc_vol1_plus_reagan",
+      "target_part": "A",
+      "detected": true,
+      "exact_unknown73_or_97_recovered": true,
+      "a_gapped_24_pairs": 2,
+      "b1_gapped_24_pairs": 0,
+      "b2_gapped_err_hits": 0,
+      "c_gapped_sat_hits": 0,
+      "best_candidate": {
+        "part": "PartA_RK_Then_Trans_105k",
+        "desc": "A/rt=kwcol_SOMEWHERE_9/C:STD/P:STD/K:KRY/Vig(++ )/d'=23/ene=carter_vol1_doran_raw:60894(fwd)/bc=berlin_reagan_1987:2100(fwd)",
+        "ene_hits": 13,
+        "bc_hits": 11,
+        "delta": 999999,
+        "u_split": 48,
+        "unk_ll": -189.291776,
+        "pt": "HOWBEENLEDINTOAPPEARIEASTNORTHEASTETINGORDINARILYHEWASVERYFIXEDBERLINCLOCKHECALLEDAGENPRAYERMEETI"
+      }
+    },
+    {
+      "id": "pos_B1_extmap_vol2_gap14",
+      "target_part": "B1",
+      "detected": true,
+      "exact_unknown73_or_97_recovered": true,
+      "a_gapped_24_pairs": 0,
+      "b1_gapped_24_pairs": 1,
+      "b2_gapped_err_hits": 0,
+      "c_gapped_sat_hits": 0,
+      "best_candidate": {
+        "part": "PartB1_NonContigMaps_UnboundedGap",
+        "desc": "B1/map=103:ext_trans_rk/col_w3_012_inv/rev/C:KRY/P:STD/K:STD/Beau(-+)/d'=15/ene=carter_vol2_doran_1927_clean:40000/bc=carter_vol2_doran_1927_clean:40014",
+        "ene_hits": 13,
+        "bc_hits": 11,
+        "delta": 14,
+        "u_split": 48,
+        "unk_ll": -184.152693,
+        "pt": "ATPAIDNOHEEDTOHISDOLEEASTNORTHEASTCHESHEWASRUNNINGHEREANDTHEREOBERLINCLOCKINSPECTINGROOMSANDCUPBO"
+      }
+    },
+    {
+      "id": "pos_B2_map92_vol3_gap_neg31",
+      "target_part": "B1",
+      "detected": true,
+      "exact_unknown73_or_97_recovered": true,
+      "a_gapped_24_pairs": 0,
+      "b1_gapped_24_pairs": 1,
+      "b2_gapped_err_hits": 1,
+      "c_gapped_sat_hits": 0,
+      "best_candidate": {
+        "part": "PartB1_NonContigMaps_UnboundedGap",
+        "desc": "B1/map=79:k3_plain_window/first97/fwd|trans_then_rk|rev/C:KRY/P:STD/K:KRY/Beau(-+)/d'=4/ene=carter_vol3_cassell_1933_ignca_clean:75000/bc=carter_vol3_cassell_1933_ignca_clean:74969",
+        "ene_hits": 13,
+        "bc_hits": 11,
+        "delta": -31,
+        "u_split": 48,
+        "unk_ll": -183.076282,
+        "pt": "DMIRATIONTOADAGAINTOAEASTNORTHEASTOUTONTHETOPWHOWASITGOTTHEMTOGBERLINCLOCKWHOMANAGEDTOGETONTHEFRO"
+      }
+    },
+    {
+      "id": "pos_B3_1err_each_vol1_gap11",
+      "target_part": "B2",
+      "detected": true,
+      "exact_unknown73_or_97_recovered": true,
+      "a_gapped_24_pairs": 0,
+      "b1_gapped_24_pairs": 0,
+      "b2_gapped_err_hits": 2,
+      "c_gapped_sat_hits": 0,
+      "best_candidate": {
+        "part": "PartB2_92Maps_1ErrEach_Gap256",
+        "desc": "B2/map=29:ragged_4_31x3/col_bt_rl/fwd|trans_then_rk|rev/C:KRY/P:STD/K:STD/Vig(++ )/d'=9/st=carter_vol1_doran_clean/s=88000/sb=88011",
+        "ene_hits": 12,
+        "bc_hits": 10,
+        "delta": 11,
+        "u_split": 48,
+        "unk_ll": -170.202471,
+        "pt": "EARDPETERCROWPETERTHEEASTNTRTHEASTSALWAYSTHUSTHATHESIGNALLEDHISBERLINHLOCKERTHEYWHISPEREDANDGATHE"
+      }
+    },
+    {
+      "id": "pos_B4_1err_each_journal_gap_neg42",
+      "target_part": "B2",
+      "detected": true,
+      "exact_unknown73_or_97_recovered": true,
+      "a_gapped_24_pairs": 0,
+      "b1_gapped_24_pairs": 0,
+      "b2_gapped_err_hits": 2,
+      "c_gapped_sat_hits": 0,
+      "best_candidate": {
+        "part": "PartB2_92Maps_1ErrEach_Gap256",
+        "desc": "B2/map=20:ragged_4_31x3/col_tb_rl/fwd|trans_then_rk|fwd/C:STD/P:STD/K:STD/Var(+-)/d'=18/st=journal_season-2_journal/s=18389/sb=18347",
+        "ene_hits": 12,
+        "bc_hits": 10,
+        "delta": -42,
+        "u_split": 48,
+        "unk_ll": -176.788179,
+        "pt": "HOOKORMETHISTIMEHEHADEASTNJRTHEASTHATHENOWWENTONTICKINGWITHOUTKBERLINXLOCKEWASDOINGITHADHEKNOWNHE"
+      }
+    },
+    {
+      "id": "pos_C1_sculp_s26_gap5",
+      "target_part": "C",
+      "detected": true,
+      "exact_unknown73_or_97_recovered": false,
+      "a_gapped_24_pairs": 0,
+      "b1_gapped_24_pairs": 0,
+      "b2_gapped_err_hits": 0,
+      "c_gapped_sat_hits": 2,
+      "best_candidate": {
+        "part": "PartC_ArbitraryS26_GappedRK",
+        "desc": "C/map=88:k3_plain_window/last97/inv|rk_then_trans|fwd/mode=vig/st=sculp_k123_pt_carved/se=210/delta=5/alpha=RZWUGHBJKFNIMPETQCASODLVXY",
+        "ene_hits": 13,
+        "bc_hits": 11,
+        "delta": 5,
+        "u_split": 48,
+        "unk_ll": -199.110978,
+        "pt": "THESCARECROWTHELIONWKEASTNORTHEASTRADEFORONESOCOWARDLYBUTLEGUSGBERLINCLOCKIEITHESDEEVINGGIRLTHAVR"
+      }
+    },
+    {
+      "id": "pos_C2_k0_morse_s26_gap_neg12",
+      "target_part": "C",
+      "detected": true,
+      "exact_unknown73_or_97_recovered": false,
+      "a_gapped_24_pairs": 0,
+      "b1_gapped_24_pairs": 0,
+      "b2_gapped_err_hits": 0,
+      "c_gapped_sat_hits": 3,
+      "best_candidate": {
+        "part": "PartC_ArbitraryS26_GappedRK",
+        "desc": "C/map=3:ragged_4_31x3/col_tb_lr/fwd|rk_then_trans|rev/mode=beau/st=k0_with_e_actual_2x/se=35/delta=-12/alpha=XVGQRMPAHZFTDLEJWCKSNYIUOB",
+        "ene_hits": 13,
+        "bc_hits": 11,
+        "delta": -12,
+        "u_split": 48,
+        "unk_ll": -207.264945,
+        "pt": "INTOMROMERSHHMETHEGYREASTNORTHEASTTLITOGETHLRFIRSTTZEREWASAKTRIBERLINCLOCKENSULKTHENASTRIMOFDARKG"
+      }
+    },
+    {
+      "id": "pos_C3_berlin_s26_gap15",
+      "target_part": "C",
+      "detected": true,
+      "exact_unknown73_or_97_recovered": true,
+      "a_gapped_24_pairs": 0,
+      "b1_gapped_24_pairs": 0,
+      "b2_gapped_err_hits": 0,
+      "c_gapped_sat_hits": 2,
+      "best_candidate": {
+        "part": "PartC_ArbitraryS26_GappedRK",
+        "desc": "C/map=55:ragged_4_31x3/row_lr_bt/fwd|rk_then_trans|rev/mode=var/st=berlin_reagan_1987/se=3400/delta=15/alpha=PMKBRAXJSZFNWQULOEYVICGTDH",
+        "ene_hits": 13,
+        "bc_hits": 11,
+        "delta": 15,
+        "u_split": 48,
+        "unk_ll": -180.620915,
+        "pt": "NEISALIVETHISECSTASYTEASTNORTHEASTESSOFLIVINGCOMESTOTHEARTISTCABERLINCLOCKTOFHIMSELFINASHEETOFFLA"
+      }
+    },
+    {
+      "id": "pos_C4_carter_ch5_s26_gap31",
+      "target_part": "C",
+      "detected": true,
+      "exact_unknown73_or_97_recovered": false,
+      "a_gapped_24_pairs": 0,
+      "b1_gapped_24_pairs": 0,
+      "b2_gapped_err_hits": 0,
+      "c_gapped_sat_hits": 2,
+      "best_candidate": {
+        "part": "PartC_ArbitraryS26_GappedRK",
+        "desc": "C/map=38:ragged_4_31x3/col_snake_lr/inv|rk_then_trans|fwd/mode=vig/st=carter_vol1_ch5_finding_tomb/se=6100/delta=31/alpha=DBMIRXAHUVZKGWYFPTLCEOQNJS",
+        "ene_hits": 13,
+        "bc_hits": 11,
+        "delta": 31,
+        "u_split": 48,
+        "unk_ll": -245.981919,
+        "pt": "ITIELFBECAMEMSTQEAMLEEASTNORTHEASTUPITANQINGPEAKSWHINHMARKEQTKEBERLINCLOCKHEFOCTINECTJOHNWKORNTON"
+      }
+    }
+  ],
+  "negative_shuffles": {
+    "count": 10,
+    "a_ene_13_hits": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "a_bc_11_hits": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "a_gapped_24_pairs": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "a_bc_holdout_best_ene_hits": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "b1_ene_13_hits": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "b1_bc_11_hits": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "b1_gapped_24_pairs": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "b2_gapped_err_hits": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "c_gapped_sat_hits": [
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      2,
+      0,
+      0,
+      0
+    ],
+    "c_best_unk_lls": [
+      -385.072875,
+      null,
+      null,
+      null,
+      null,
+      null,
+      -358.519131,
+      null,
+      null,
+      null
+    ]
+  }
+}

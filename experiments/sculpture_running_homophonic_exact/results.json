@@ -1,0 +1,271 @@
+{
+  "experiment_id": "H298",
+  "title": "Sculpture K1-K3 & Right-Tableau Occurrence-Consuming Running-Homophonic / Non-Arithmetic Pointer Cipher x 105,982-Route Exact Verification",
+  "elapsed_sec": 79.456,
+  "rust_solver_sec": 77.0191,
+  "threads": 6,
+  "oracle_checks_passed": 4,
+  "reencryption_candidates_verified": 24,
+  "pools_560": {
+    "count": 560,
+    "sha16": "c249f220b717d2ac",
+    "sample_names": [
+      "PTcarved_to_CTcarved_row_lr",
+      "CTcarved_to_PTcarved_row_lr",
+      "PTcarved_to_CTcarved_row_rl",
+      "CTcarved_to_PTcarved_row_rl",
+      "PTcarved_to_CTcarved_bot_lr",
+      "CTcarved_to_PTcarved_bot_lr",
+      "PTcarved_to_CTcarved_bot_rl",
+      "CTcarved_to_PTcarved_bot_rl",
+      "PTcarved_to_CTcarved_boust_lr",
+      "CTcarved_to_PTcarved_boust_lr",
+      "PTcarved_to_CTcarved_boust_rl",
+      "CTcarved_to_PTcarved_boust_rl",
+      "PTcarved_to_CTcarved_col_tb_lr",
+      "CTcarved_to_PTcarved_col_tb_lr",
+      "PTcarved_to_CTcarved_col_tb_rl",
+      "CTcarved_to_PTcarved_col_tb_rl"
+    ]
+  },
+  "route_bank": {
+    "total_routes": 105982,
+    "holdout_core_routes": 15362,
+    "family_counts": {
+      "identity_rev": 2,
+      "col_w2_all": 4,
+      "col_w3_all": 12,
+      "col_w4_all": 48,
+      "col_w5_all": 240,
+      "col_w6_all": 1440,
+      "col_w7_all": 10080,
+      "col_w8_all": 80640,
+      "amsco_w2_6": 6472,
+      "amsco_kw_w7_14": 388,
+      "myszkowski_w4_6": 510,
+      "rail_fence": 1096,
+      "grid_routes_w2_32": 709,
+      "physical_routes24": 22,
+      "k3_double_rot_w4_24": 3409,
+      "wide_kw_col_w9_20": 910
+    }
+  },
+  "k4": {
+    "a1_hom_to_trans_sat": 0,
+    "a1_holdout_bc_sat": 0,
+    "a1_holdout_best": null,
+    "a2_trans_to_hom_sat": 0,
+    "part_a_top": [],
+    "b1_ctdirect_revhom_sat": 0,
+    "b2_invtrans_revhom_sat": 0,
+    "b_holdout_bc_sat": 0,
+    "b_holdout_best": null,
+    "part_b_top": []
+  },
+  "positive_controls": {
+    "total": 10,
+    "detected": 10,
+    "exact_pt_top1": 0,
+    "records": [
+      {
+        "id": "pos_A1_hom_untrans_PT_to_CT",
+        "sub_part": "A1",
+        "sat_count": 2,
+        "detected": true,
+        "exact_pt_top1": false,
+        "exact_pt_in_top": false,
+        "holdout_ene_hits": 11,
+        "top1_unk_ll": -194.291797
+      },
+      {
+        "id": "pos_A2_hom_amsco_PT_to_Tab",
+        "sub_part": "A1",
+        "sat_count": 1,
+        "detected": true,
+        "exact_pt_top1": false,
+        "exact_pt_in_top": false,
+        "holdout_ene_hits": 12,
+        "top1_unk_ll": -199.882707
+      },
+      {
+        "id": "pos_A3_hom_rail_PTint_to_CTint",
+        "sub_part": "A1",
+        "sat_count": 2,
+        "detected": true,
+        "exact_pt_top1": false,
+        "exact_pt_in_top": false,
+        "holdout_ene_hits": 13,
+        "top1_unk_ll": -196.549467
+      },
+      {
+        "id": "pos_A4_hom_k3_SelfPtr_plus31",
+        "sub_part": "A1",
+        "sat_count": 3,
+        "detected": true,
+        "exact_pt_top1": false,
+        "exact_pt_in_top": false,
+        "holdout_ene_hits": null,
+        "top1_unk_ll": -199.973834
+      },
+      {
+        "id": "pos_A5_hom_col8_CT_to_TabMir",
+        "sub_part": "A1",
+        "sat_count": 1,
+        "detected": true,
+        "exact_pt_top1": false,
+        "exact_pt_in_top": false,
+        "holdout_ene_hits": null,
+        "top1_unk_ll": -199.288794
+      },
+      {
+        "id": "pos_A6_hom_phys_Tab_to_CT",
+        "sub_part": "A1",
+        "sat_count": 1,
+        "detected": true,
+        "exact_pt_top1": false,
+        "exact_pt_in_top": false,
+        "holdout_ene_hits": null,
+        "top1_unk_ll": -203.689727
+      },
+      {
+        "id": "pos_A7_tr_to_hom_mysz_PT_to_CT",
+        "sub_part": "A2",
+        "sat_count": 2,
+        "detected": true,
+        "exact_pt_top1": false,
+        "exact_pt_in_top": false,
+        "holdout_ene_hits": null,
+        "top1_unk_ll": -197.493116
+      },
+      {
+        "id": "pos_A8_tr_to_hom_phys_SelfTab_p1",
+        "sub_part": "A2",
+        "sat_count": 1,
+        "detected": true,
+        "exact_pt_top1": false,
+        "exact_pt_in_top": false,
+        "holdout_ene_hits": null,
+        "top1_unk_ll": -177.220754
+      },
+      {
+        "id": "pos_A9_tr_to_hom_spiral_PT_TabMir",
+        "sub_part": "A2",
+        "sat_count": 1,
+        "detected": true,
+        "exact_pt_top1": false,
+        "exact_pt_in_top": false,
+        "holdout_ene_hits": null,
+        "top1_unk_ll": -207.644668
+      },
+      {
+        "id": "pos_A10_tr_to_hom_kwcol_SelfCT_p8",
+        "sub_part": "A2",
+        "sat_count": 1,
+        "detected": true,
+        "exact_pt_top1": false,
+        "exact_pt_in_top": false,
+        "holdout_ene_hits": null,
+        "top1_unk_ll": -201.471332
+      }
+    ]
+  },
+  "negative_shuffles": {
+    "count": 10,
+    "a1_totals": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "a2_totals": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "a1_holdout_totals": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "a1_holdout_ene_hits": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "b1_totals": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "b2_totals": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "b_holdout_totals": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "b_holdout_ene_hits": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  }
+}
